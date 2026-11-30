@@ -1,7 +1,12 @@
 description: "Onboarding offer screen headline. The number is the months the discount equals."
 source: "%lld months of Pro, free"
-platforms:
+deprecated:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+platforms:
   - apple
   - windows
   - linux

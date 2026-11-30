@@ -1,7 +1,12 @@
 description: "Onboarding offer screen: the single primary button. The number is the months the discount equals."
 source: "Start free trial with %lld months free"
-platforms:
+deprecated:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+platforms:
   - apple
   - windows
   - linux

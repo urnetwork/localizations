@@ -1,0 +1,42 @@
+description: "Onboarding offer screen, and the plan picker while the welcome offer is active: the single primary button. The number is the percent off the first year (the welcome offer is 25% off the first year; this replaces the old \"3 months free\" wording)."
+source: "Start free trial with %lld%% off your first year"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: percent
+    type: int
+localizations:
+  en: "Start free trial with {percent}% off your first year"
+  ar: "ابدأ التجربة المجانية مع خصم {percent}% على سنتك الأولى"
+  cs: "Začít zkušební období se slevou {percent} % na první rok"
+  de: "Kostenlos testen, mit {percent} % Rabatt auf dein erstes Jahr"
+  el: "Ξεκίνα τη δωρεάν δοκιμή με {percent}% έκπτωση στον πρώτο χρόνο"
+  es: "Empezar la prueba gratis con un {percent}% de descuento en tu primer año"
+  es-419: "Empezar la prueba gratis con {percent}% de descuento en tu primer año"
+  es-MX: "Empezar la prueba gratis con {percent}% de descuento en tu primer año"
+  fa: "شروع دورهٔ آزمایشی رایگان با {percent}% تخفیف برای سال اول"
+  fr: "Essai gratuit avec {percent} % de réduction sur votre première année"
+  he: "התחילו ניסיון בחינם עם {percent}% הנחה על השנה הראשונה"
+  hi: "पहले साल पर {percent}% की छूट के साथ ट्रायल शुरू करें"
+  id: "Mulai uji coba gratis dengan diskon {percent}% untuk tahun pertama"
+  it: "Inizia la prova gratuita con il {percent}% di sconto sul primo anno"
+  ja: "無料トライアルを開始（初年度{percent}%オフ）"
+  ko: "무료 체험 시작 + 첫해 {percent}% 할인"
+  nl: "Start gratis proefperiode met {percent}% korting op je eerste jaar"
+  pl: "Rozpocznij okres próbny ze zniżką {percent}% na pierwszy rok"
+  pt: "Começar o teste grátis com {percent}% de desconto no primeiro ano"
+  pt-BR: "Começar o teste grátis com {percent}% de desconto no primeiro ano"
+  pt-PT: "Começar o teste grátis com {percent}% de desconto no primeiro ano"
+  ru: "Начать пробный период со скидкой {percent}% на первый год"
+  sv: "Starta gratis provperiod med {percent} % rabatt på ditt första år"
+  sw: "Anza jaribio la bila malipo na punguzo la {percent}% kwa mwaka wako wa kwanza"
+  th: "เริ่มทดลองใช้ฟรี พร้อมลด {percent}% สำหรับปีแรก"
+  tr: "Ücretsiz denemeyi başlat (ilk yılınızda %{percent} indirim)"
+  uk: "Почати пробний період зі знижкою {percent}% на перший рік"
+  vi: "Bắt đầu dùng thử miễn phí, giảm {percent}% cho năm đầu tiên"
+  zh: "开始免费试用，首年立减 {percent}%"
+  zh-HK: "開始免費試用，首年減 {percent}%"
