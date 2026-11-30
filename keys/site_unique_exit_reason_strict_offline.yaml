@@ -1,0 +1,11 @@
+description: "Proxies list: a strict-mode unique exit proxy holds its traffic because its exit is offline or unreachable (state_reason offline or unreachable, replace_mode strict); traffic resumes when the pinned address answers again, or the customer rotates it"
+source: "Exit offline. Traffic is paused until it's back. Rotate exit to choose a new one."
+platforms:
+  - site
+localizations:
+  ar: "المخرج غير متصل. حركة المرور متوقفة مؤقتًا حتى يعود. اختر «تغيير المخرج» لاختيار مخرج جديد."
+  de: "Ausgang offline. Der Datenverkehr ist angehalten, bis er zurück ist. Wähle „Ausgang wechseln“, um einen neuen zu bekommen."
+  en: "Exit offline. Traffic is paused until it's back. Rotate exit to choose a new one."
+  es: "La salida está desconectada. El tráfico está en pausa hasta que vuelva. Usa «Cambiar salida» para elegir una nueva."
+  ru: "Выход недоступен. Трафик приостановлен, пока он не вернётся. Нажмите «Сменить выход», чтобы выбрать новый."
+  zh: "出口已离线。流量已暂停，直到它恢复。点击「更换出口」选择一个新的出口。"

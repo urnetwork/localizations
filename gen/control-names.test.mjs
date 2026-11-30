@@ -19,6 +19,11 @@ const NAMES_CONTROL = {
 	extender_activation_unreachable: "extender",
 	// ur.io's note on its post-quantum option: the reader finds the option in the apps by its label
 	site_post_quantum_encryption_in_apps: "post_quantum_encryption",
+	// the Proxies list's held unique exits: a manual or strict proxy waits for Rotate exit
+	site_unique_exit_reason_manual: "site_unique_exit_rotate",
+	site_unique_exit_reason_strict_offline: "site_unique_exit_rotate",
+	site_unique_exit_reason_strict_ip_changed: "site_unique_exit_rotate",
+	site_unique_exit_reason_strict_exit_class: "site_unique_exit_rotate",
 };
 
 test("a line that names a control names it in every locale", () => {
