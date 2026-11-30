@@ -1,8 +1,7 @@
-description: "The auto-connect offer's button on Apple, Windows and Linux: turns the setting on."
+description: "The auto-connect offer's button on Apple and Linux: turns the setting on (on Linux, both launch at startup and connect when the app starts)."
 source: "Turn on"
 platforms:
   - apple
-  - windows
   - linux
 localizations:
   en: "Turn on"
