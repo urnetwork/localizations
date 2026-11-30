@@ -1,10 +1,6 @@
 description: "Shown when a code from a discounted gift pack (2 or more gift years bought in one order, at the lower per-gift price) is redeemed on the account that bought it. The server refuses it and nothing was used up: the code can still be redeemed by someone else. In the redeem flow of the apps and ur.io. Share = pass the code on to someone else."
 source: "This gift can't be redeemed by the account that bought it. Share it with someone else."
 platforms:
-  - android
-  - apple
-  - windows
-  - linux
   - site
 localizations:
   ar: "لا يمكن استرداد هذه الهدية بالحساب الذي اشتراها. شاركها مع شخص آخر."
