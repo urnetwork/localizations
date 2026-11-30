@@ -1,0 +1,42 @@
+description: "Account settings, under the email field: the address is confirmed and product updates go there. The placeholder is the email address; keep it as it is."
+source: "Product updates go to %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: email
+    type: string
+localizations:
+  en: "Product updates go to {email}."
+  ar: "تصل تحديثات المنتج إلى {email}."
+  cs: "Novinky o produktu chodí na {email}."
+  de: "Produkt-Updates gehen an {email}."
+  el: "Οι ενημερώσεις του προϊόντος στέλνονται στο {email}."
+  es: "Las novedades del producto llegan a {email}."
+  es-419: "Las novedades del producto llegan a {email}."
+  es-MX: "Las novedades del producto llegan a {email}."
+  fa: "به‌روزرسانی‌های محصول به {email} ارسال می‌شود."
+  fr: "Les nouveautés du produit sont envoyées à {email}."
+  he: "עדכוני המוצר נשלחים אל {email}."
+  hi: "प्रोडक्ट अपडेट {email} पर भेजे जाते हैं।"
+  id: "Pembaruan produk dikirim ke {email}."
+  it: "Gli aggiornamenti sul prodotto arrivano a {email}."
+  ja: "製品のアップデートは {email} に届きます。"
+  ko: "제품 업데이트는 {email}(으)로 보내 드립니다."
+  nl: "Productupdates gaan naar {email}."
+  pl: "Aktualizacje produktu trafiają na {email}."
+  pt: "As atualizações do produto vão para {email}."
+  pt-BR: "As atualizações do produto vão para {email}."
+  pt-PT: "As atualizações do produto vão para {email}."
+  ru: "Новости о продукте приходят на {email}."
+  sv: "Produktuppdateringar skickas till {email}."
+  sw: "Masasisho ya bidhaa yanatumwa kwa {email}."
+  th: "ข้อมูลอัปเดตผลิตภัณฑ์จะส่งไปที่ {email}"
+  tr: "Ürün güncellemeleri {email} adresine gider."
+  uk: "Оновлення продукту надходять на {email}."
+  vi: "Cập nhật sản phẩm được gửi đến {email}."
+  zh: "产品更新将发送至 {email}。"
+  zh-HK: "產品更新會傳送至 {email}。"
