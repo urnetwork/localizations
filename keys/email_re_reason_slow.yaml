@@ -1,7 +1,11 @@
-description: "Re-engagement R2 one-tap reason button."
+description: "Re-engagement R2 one-tap reason button. Also one of the five one-tap answers on the apps' welcome-back sheet."
 source: "It was too slow"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "It was too slow"
   ar: "كان بطيئاً أكثر من اللازم"

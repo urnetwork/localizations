@@ -1,7 +1,10 @@
-description: "Re-engagement R2 one-tap reason button."
+description: "Re-engagement R2 one-tap reason button. Also one of the five one-tap answers on the apps' welcome-back sheet; the apple app reads the same text through email_e4_reason_other."
 source: "Something else"
 platforms:
   - email
+  - android
+  - windows
+  - linux
 localizations:
   en: "Something else"
   ar: "شيء آخر"
