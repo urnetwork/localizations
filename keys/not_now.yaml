@@ -1,7 +1,10 @@
-description: "macOS button that dismisses the prompt to enable the VPN system extension for now."
+description: "macOS button that dismisses the prompt to enable the VPN system extension for now. Also the dismiss button of the apps' welcome-back sheet and auto-connect offer."
 source: "Not now"
 platforms:
   - apple
+  - android
+  - windows
+  - linux
 localizations:
   ar: "ليس الآن"
   cs: "Teď ne"

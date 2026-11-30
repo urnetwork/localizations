@@ -1,7 +1,11 @@
-description: "Re-engagement 'what changed' item. 'Post Quantum Encryption' is the switch's name in the app (keep it identical to the app's label). Sent only once the post-quantum connection fix is live."
+description: "Re-engagement 'what changed' item. 'Post Quantum Encryption' is the switch's name in the app (keep it identical to the app's label). Sent only once the post-quantum connection fix is live. Also a 'what changed' item on the apps' welcome-back sheet, under the same rule."
 source: "Post Quantum Encryption is in the app. Turn it on in the connection options on the Connect screen to seal your session between your device and the provider."
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "Post Quantum Encryption is in the app. Turn it on in the connection options on the Connect screen to seal your session between your device and the provider."
   ar: "«التشفير ما بعد الكمومي» متوفر في التطبيق. فعّله من خيارات الاتصال في شاشة «اربط» لتكون جلستك محكمة الإغلاق بين جهازك والمزوّد."

@@ -1,7 +1,11 @@
-description: "Re-engagement 'what changed' item for readers in mainland China. 'Connection region' is the setting's name in the app (keep it identical to the app's label). Sent only once the build the reader can install has the setting."
+description: "Re-engagement 'what changed' item for readers in mainland China. 'Connection region' is the setting's name in the app (keep it identical to the app's label). Sent only once the build the reader can install has the setting. Also a 'what changed' item on the apps' welcome-back sheet, under the same rule."
 source: "A Connection region setting for people in mainland China. Choose China, and the app finds our servers through local resolvers when the usual ones are blocked."
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "A Connection region setting for people in mainland China. Choose China, and the app finds our servers through local resolvers when the usual ones are blocked."
   ar: "إعداد «منطقة الاتصال» للأشخاص في البر الرئيسي للصين. اختر الصين، وسيجد التطبيق خوادمنا عبر محلّلات DNS محلية عندما تكون المحلّلات المعتادة محجوبة."

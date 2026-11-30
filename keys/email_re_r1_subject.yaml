@@ -1,7 +1,11 @@
-description: "Re-engagement email R1 subject (users who connected before and then stopped for 30+ days). 25-40 characters, no emoji. It must hold for every item R1 can carry, the outage notice alone included, so it says what changed, not what's new (2026-11-13 review)."
+description: "Re-engagement email R1 subject (users who connected before and then stopped for 30+ days). 25-40 characters, no emoji. It must hold for every item R1 can carry, the outage notice alone included, so it says what changed, not what's new (2026-11-13 review). Also the heading over the 'what changed' items on the apps' welcome-back sheet."
 source: "What changed since you last connected"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "What changed since you last connected"
   ar: "ما الذي تغيّر منذ آخر اتصال لك"
