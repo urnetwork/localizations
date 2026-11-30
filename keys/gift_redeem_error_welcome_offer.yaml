@@ -1,6 +1,10 @@
 description: "Shown when a code from a discounted gift pack (2 or more gift years bought in one order, at the lower per-gift price) is redeemed on an account that already got the welcome offer (the discounted first year of Pro for new members; use the words of welcome_offer_eyebrow). The server refuses it and nothing was used up: the code can still be redeemed by someone else. In the redeem flow of the apps and ur.io. Share = pass the code on to someone else."
 source: "This discounted gift can't be redeemed by an account that already got the welcome offer. Share it with someone else."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
 localizations:
   ar: "لا يمكن استرداد هذه الهدية المخفّضة بحساب حصل بالفعل على عرض الترحيب. شاركها مع شخص آخر."
