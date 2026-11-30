@@ -1,0 +1,38 @@
+description: "Setup help email: the one step left, above the Connect button. {platform} is the device name the server knows (\"iPhone\", \"Android\", \"Windows PC\"), or the locale's word for device; in cs, pl, ru and uk the server writes that word in the locative, so keep the \"on your {platform}\" frame (as in email_e1_reply). Connect is the `connect` key's word."
+source: "Open URnetwork on your {platform} and tap Connect. That's the whole setup."
+platforms:
+  - email
+placeholders:
+  - name: platform
+    type: string
+localizations:
+  en: "Open URnetwork on your {platform} and tap Connect. That's the whole setup."
+  ar: "افتح URnetwork على {platform} لديك واضغط على «اربط». هذا كل ما في الإعداد."
+  cs: "Otevřete URnetwork na vašem {platform} a klepněte na Připojit. To je celé nastavení."
+  de: "Öffne URnetwork auf deinem {platform} und tippe auf „Verbinde“. Das ist die ganze Einrichtung."
+  el: "Άνοιξε το URnetwork στο {platform} σου και πάτησε Σύνδεση. Αυτή είναι όλη η ρύθμιση."
+  es: "Abre URnetwork en tu {platform} y toca Conecta. Esa es toda la configuración."
+  es-419: "Abre URnetwork en tu {platform} y toca Conecta. Esa es toda la configuración."
+  es-MX: "Abre URnetwork en tu {platform} y toca Conecta. Esa es toda la configuración."
+  fa: "URnetwork را روی {platform} خود باز کنید و روی «اتصال» بزنید. کل راه‌اندازی همین است."
+  fr: "Ouvre URnetwork sur ton {platform} et appuie sur Connecte. C'est toute la configuration."
+  he: "פותחים את URnetwork ב{platform} שלך ומקישים על התחבר. זו כל ההגדרה."
+  hi: "अपने {platform} पर URnetwork खोलें और कनेक्ट करें पर टैप करें। पूरा सेटअप बस इतना ही है।"
+  id: "Buka URnetwork di {platform} kamu dan ketuk Hubungkan. Itu saja penyiapannya."
+  it: "Apri URnetwork sul tuo {platform} e tocca Connetti. È tutta la configurazione."
+  ja: "お使いの {platform} で URnetwork を開き、「接続」をタップしてください。設定はこれだけです。"
+  ko: "{platform}에서 URnetwork를 열고 연결을 누르세요. 설정은 이게 전부입니다."
+  nl: "Open URnetwork op je {platform} en tik op Verbinden. Dat is de hele installatie."
+  pl: "Otwórz URnetwork na twoim {platform} i dotknij Połącz. To cała konfiguracja."
+  pt: "Abra a URnetwork no seu {platform} e toque em Conecte. Essa é toda a configuração."
+  pt-BR: "Abra a URnetwork no seu {platform} e toque em Conecte. Essa é toda a configuração."
+  pt-PT: "Abra a URnetwork no seu {platform} e toque em Ligar. É toda a configuração."
+  ru: "Откройте URnetwork на вашем {platform} и нажмите «Подключить». Вот и вся настройка."
+  sv: "Öppna URnetwork på din {platform} och tryck på Anslut. Det är hela installationen."
+  sw: "Fungua URnetwork kwenye {platform} yako na ugonge Unganisha. Hayo ndiyo maandalizi yote."
+  th: "เปิด URnetwork บน {platform} ของคุณแล้วแตะ เชื่อมต่อ การตั้งค่ามีแค่นี้"
+  tr: "{platform} cihazınızda URnetwork'ü açın ve “Bağlan”a dokunun. Kurulumun tamamı bu."
+  uk: "Відкрийте URnetwork на вашому {platform} і натисніть «Підключитися». Ось і все налаштування."
+  vi: "Mở URnetwork trên {platform} của bạn và chạm Kết nối. Đó là toàn bộ phần thiết lập."
+  zh: "在你的 {platform} 上打开 URnetwork，点按“连接”。设置就这么多。"
+  zh-HK: "在你的 {platform} 上打開 URnetwork，點按「連接」。設定就這麼多。"

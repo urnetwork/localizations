@@ -1,7 +1,11 @@
-description: "Re-engagement R2 one-tap reason button."
+description: "Re-engagement R2 one-tap reason button. Also one of the five one-tap answers on the apps' welcome-back sheet."
 source: "I don't need a VPN right now"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "I don't need a VPN right now"
   ar: "لا أحتاج إلى VPN حالياً"

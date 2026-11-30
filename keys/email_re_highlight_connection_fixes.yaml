@@ -1,7 +1,11 @@
-description: "Re-engagement 'what changed' item. Sent only once a store release with the connection fixes has reached the reader's platform."
+description: "Re-engagement 'what changed' item. Sent only once a store release with the connection fixes has reached the reader's platform. Also a 'what changed' item on the apps' welcome-back sheet, under the same rule."
 source: "Steadier connections. The new version of the app fixes many of the drops and reconnects people wrote to us about."
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "Steadier connections. The new version of the app fixes many of the drops and reconnects people wrote to us about."
   ar: "اتصالات أكثر ثباتاً. يُصلح الإصدار الجديد من التطبيق كثيراً من حالات الانقطاع وإعادة الاتصال التي كتب إلينا الناس عنها."

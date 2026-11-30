@@ -1,0 +1,41 @@
+description: "Body of the trial reminder notification (title: trial_reminder_title, \"Your free trial ends {date}\"), when the plan after the trial is yearly. Then = when the trial ends. {price} is the yearly price charged then, with its currency (for example $39.99). Keep UR Pro (the plan's name) unchanged."
+source: "UR Pro then renews at %@ per year. You can cancel anytime before then."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "بعد ذلك يتجدد UR Pro بسعر {price} سنويًا. يمكنك الإلغاء في أي وقت قبل ذلك."
+  cs: "Poté se UR Pro obnoví za {price} ročně. Do té doby ho můžete kdykoli zrušit."
+  de: "Danach verlängert sich UR Pro für {price} pro Jahr. Bis dahin kannst du jederzeit kündigen."
+  el: "Στη συνέχεια το UR Pro ανανεώνεται με {price} τον χρόνο. Μπορείτε να ακυρώσετε οποιαδήποτε στιγμή πριν από τότε."
+  en: "UR Pro then renews at {price} per year. You can cancel anytime before then."
+  es: "Después, UR Pro se renueva por {price} al año. Puedes cancelar cuando quieras antes de esa fecha."
+  es-419: "Después, UR Pro se renueva por {price} al año. Puedes cancelar cuando quieras antes de esa fecha."
+  es-MX: "Después, UR Pro se renueva por {price} al año. Puedes cancelar cuando quieras antes de esa fecha."
+  fa: "پس از آن UR Pro با قیمت سالانه {price} تمدید می‌شود. تا پیش از آن هر زمان که بخواهید می‌توانید لغو کنید."
+  fr: "UR Pro sera ensuite renouvelé à {price} par an. Vous pouvez annuler à tout moment d’ici là."
+  he: "לאחר מכן UR Pro יתחדש במחיר {price} לשנה. אפשר לבטל בכל עת לפני כן."
+  hi: "उसके बाद UR Pro हर साल {price} पर नवीनीकृत होगा। आप उससे पहले कभी भी रद्द कर सकते हैं।"
+  id: "Setelah itu, UR Pro diperpanjang seharga {price} per tahun. Anda dapat membatalkan kapan saja sebelum itu."
+  it: "Poi UR Pro si rinnova a {price} all’anno. Puoi annullare quando vuoi prima di allora."
+  ja: "その後、UR Pro は年額 {price} で更新されます。それまではいつでもキャンセルできます。"
+  ko: "이후 UR Pro는 연 {price}에 갱신됩니다. 그 전에 언제든지 취소할 수 있습니다."
+  nl: "Daarna wordt UR Pro verlengd voor {price} per jaar. Tot dan kun je altijd opzeggen."
+  pl: "Potem UR Pro odnowi się w cenie {price} rocznie. Do tego czasu możesz anulować w dowolnym momencie."
+  pt: "Depois, o UR Pro é renovado pelo preço de {price} por ano. Pode cancelar a qualquer momento antes disso."
+  pt-BR: "Depois, o UR Pro é renovado por {price} ao ano. Você pode cancelar quando quiser antes disso."
+  pt-PT: "Depois, o UR Pro é renovado pelo preço de {price} por ano. Pode cancelar a qualquer momento antes disso."
+  ru: "Затем UR Pro будет продлён по цене {price} в год. До этого можно отменить в любой момент."
+  sv: "Därefter förnyas UR Pro för {price} per år. Du kan avsluta när som helst innan dess."
+  sw: "Kisha UR Pro itasasishwa kwa {price} kwa mwaka. Unaweza kughairi wakati wowote kabla ya hapo."
+  th: "จากนั้น UR Pro จะต่ออายุในราคา {price} ต่อปี คุณยกเลิกได้ทุกเมื่อก่อนหน้านั้น"
+  tr: "Ardından UR Pro yıllık {price} ücretle yenilenir. O tarihe kadar istediğiniz zaman iptal edebilirsiniz."
+  uk: "Потім UR Pro буде продовжено за ціною {price} на рік. До цього можна скасувати будь-коли."
+  vi: "Sau đó, UR Pro sẽ được gia hạn với giá {price} mỗi năm. Bạn có thể hủy bất cứ lúc nào trước thời điểm đó."
+  zh: "届时 UR Pro 将以每年 {price} 的价格续订。在此之前，您可以随时取消。"
+  zh-HK: "屆時 UR Pro 將以每年 {price} 的價格續訂。在此之前，你可以隨時取消。"
