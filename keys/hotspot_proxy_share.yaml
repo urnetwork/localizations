@@ -2,6 +2,9 @@ description: "Label of the switch that turns the hotspot proxy on, on the Hotspo
 source: "Share with hotspot devices"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "المشاركة مع أجهزة نقطة الاتصال"
   cs: "Sdílet se zařízeními na hotspotu"

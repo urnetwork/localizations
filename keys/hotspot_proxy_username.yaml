@@ -2,6 +2,9 @@ description: "Label of the generated user name a shared device signs in to the h
 source: "Username"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "اسم المستخدم"
   cs: "Uživatelské jméno"

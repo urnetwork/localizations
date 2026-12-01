@@ -2,6 +2,9 @@ description: "Button on the Hotspot proxy screen that copies the proxy addresses
 source: "Copy connection details"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "نسخ تفاصيل الاتصال"
   cs: "Kopírovat údaje pro připojení"
