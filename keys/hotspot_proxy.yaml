@@ -1,7 +1,10 @@
-description: "The hotspot proxy: its row in Settings and the title of its screen. The android app runs an HTTP and a SOCKS5 proxy on the phone so the devices on its Wi-Fi hotspot or USB tethering can use URnetwork."
+description: "The hotspot proxy: its row in Settings and the title of its screen. The app runs an HTTP and a SOCKS5 proxy on the device so the devices on its hotspot (a phone's Wi-Fi hotspot or USB tethering, iOS Personal Hotspot, a computer's mobile hotspot or Internet sharing) can use URnetwork."
 source: "Hotspot proxy"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "وكيل نقطة الاتصال"
   cs: "Proxy pro hotspot"

@@ -2,6 +2,9 @@ description: "Error on the Hotspot proxy screen when the proxy could not listen 
 source: "The proxy could not start on your hotspot. Another app may be using its ports."
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "تعذّر تشغيل الوكيل على نقطة الاتصال. ربما يستخدم تطبيق آخر منافذه."
   cs: "Proxy se na vašem hotspotu nepodařilo spustit. Jeho porty možná používá jiná aplikace."

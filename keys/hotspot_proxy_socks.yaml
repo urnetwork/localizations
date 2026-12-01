@@ -2,6 +2,9 @@ description: "Label of the SOCKS5 proxy address (host:port) on the Hotspot proxy
 source: "SOCKS5 proxy"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "وكيل SOCKS5"
   cs: "Proxy SOCKS5"
