@@ -40,6 +40,6 @@
 		"release:major": "npm version major && git push && git push --tags && npm publish --access public"
 	},
 	"dependencies": {
-		"js-yaml": "^4.1.1"
+		"js-yaml": "^5.5.0"
 	}
 }

@@ -6,7 +6,7 @@
 // and picks the viewer's locale with a fallback to "en".
 import fs from "fs";
 import path from "path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { REPO, LOCALES } from "./store.mjs";
 
 export const RELEASE_NOTES_SOURCE = path.join(REPO, "release-notes", "latest.yaml");
@@ -25,7 +25,7 @@ const str = (v, where) => {
 };
 
 export function loadReleaseNotes(file = RELEASE_NOTES_SOURCE) {
-	const doc = yaml.load(fs.readFileSync(file, "utf8"));
+	const doc = yaml.load(fs.readFileSync(file, "utf8"), { schema: yaml.YAML11_SCHEMA });
 	str(doc.version, "version");
 	if (!/^\d{4}-\d{2}-\d{2}$/.test(String(doc.date))) throw new Error("release-notes: date must be YYYY-MM-DD");
 	const src = doc.localizations || {};

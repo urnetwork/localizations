@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -32,7 +32,7 @@ export function loadAllKeys({ platform = "web" } = {}) {
 	const keys = {};
 	files.forEach((file) => {
 		const keyName = file.replace(".yaml", "");
-		const content = yaml.load(fs.readFileSync(path.join(keysDir, file), "utf8"));
+		const content = yaml.load(fs.readFileSync(path.join(keysDir, file), "utf8"), { schema: yaml.YAML11_SCHEMA });
 
 		if (platform && !(content.platforms || []).includes(platform)) return;
 
