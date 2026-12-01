@@ -1,0 +1,109 @@
+description: "Desktop menu bar and tray menu: the last line of a long Devices or Listeners submenu, how many more there are than the menu lists. {count} is that number, never 0."
+source: "%lld more"
+platforms:
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} أخرى"
+    one: "واحد آخر"
+    two: "اثنان آخران"
+    few: "{count} أخرى"
+    many: "{count} أخرى"
+    other: "{count} أخرى"
+  cs:
+    one: "{count} další"
+    few: "{count} další"
+    many: "{count} dalšího"
+    other: "{count} dalších"
+  de:
+    one: "{count} weiteres"
+    other: "{count} weitere"
+  el:
+    one: "{count} ακόμη"
+    other: "{count} ακόμη"
+  en:
+    one: "{count} more"
+    other: "{count} more"
+  es:
+    one: "{count} más"
+    other: "{count} más"
+  es-419:
+    one: "{count} más"
+    other: "{count} más"
+  es-MX:
+    one: "{count} más"
+    other: "{count} más"
+  fa:
+    one: "{count} مورد دیگر"
+    other: "{count} مورد دیگر"
+  fr:
+    one: "{count} de plus"
+    other: "{count} de plus"
+  he:
+    one: "עוד אחד"
+    two: "עוד שניים"
+    many: "עוד {count}"
+    other: "עוד {count}"
+  hi:
+    one: "{count} और"
+    other: "{count} और"
+  id:
+    other: "{count} lagi"
+  it:
+    one: "{count} altro"
+    other: "altri {count}"
+  ja:
+    other: "他 {count} 件"
+  ko:
+    other: "외 {count}개"
+  nl:
+    one: "nog {count}"
+    other: "nog {count}"
+  pl:
+    one: "jeszcze {count}"
+    few: "jeszcze {count}"
+    many: "jeszcze {count}"
+    other: "jeszcze {count}"
+  pt:
+    one: "mais {count}"
+    other: "mais {count}"
+  pt-BR:
+    one: "mais {count}"
+    other: "mais {count}"
+  pt-PT:
+    one: "mais {count}"
+    other: "mais {count}"
+  ru:
+    one: "ещё {count}"
+    few: "ещё {count}"
+    many: "ещё {count}"
+    other: "ещё {count}"
+  sv:
+    one: "{count} till"
+    other: "{count} till"
+  sw:
+    one: "{count} zaidi"
+    other: "{count} zaidi"
+  th:
+    other: "อีก {count} รายการ"
+  tr:
+    one: "{count} tane daha"
+    other: "{count} tane daha"
+  uk:
+    one: "ще {count}"
+    few: "ще {count}"
+    many: "ще {count}"
+    other: "ще {count}"
+  vi:
+    other: "Thêm {count}"
+  zh:
+    other: "还有 {count} 个"
+  zh-HK:
+    other: "還有 {count} 個"
