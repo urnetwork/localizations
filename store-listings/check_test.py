@@ -9,7 +9,7 @@ import yaml
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-PLAY_LOCALES = {"cs-CZ", "el-GR", "es-US", "iw-IL", "nl-NL", "pt-PT", "ru-RU",
+PLAY_LOCALES = {"cs-CZ", "el-GR", "es-US", "fa", "iw-IL", "nl-NL", "pt-PT", "ru-RU",
                 "sv-SE", "sw", "uk", "zh-HK", "zh-TW"}
 ASC_LOCALES = {"ar-SA", "cs", "de-DE", "el", "es-ES", "es-MX", "fr-FR", "he", "hi",
                "id", "it", "ja", "ko", "nl-NL", "pl", "pt-BR", "pt-PT", "ru", "sv",
