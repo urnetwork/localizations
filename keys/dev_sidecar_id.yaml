@@ -1,0 +1,38 @@
+description: "Developer screen (Settings > Developer), debug builds only: the sidecar block beside the five-tab shell's switch, where developers see the sidecar host's state. This device's sidecar id; {id} is the id as is. Sidecar is the component's name and stays in English."
+source: "Sidecar id: {id}"
+platforms:
+  - android
+placeholders:
+  - name: id
+    type: string
+localizations:
+  ar: "معرّف Sidecar: {id}"
+  cs: "ID Sidecar: {id}"
+  de: "Sidecar-ID: {id}"
+  el: "Αναγνωριστικό Sidecar: {id}"
+  en: "Sidecar id: {id}"
+  es: "ID de Sidecar: {id}"
+  es-419: "ID de Sidecar: {id}"
+  es-MX: "ID de Sidecar: {id}"
+  fa: "شناسه Sidecar: {id}"
+  fr: "Identifiant Sidecar : {id}"
+  he: "מזהה Sidecar: {id}"
+  hi: "Sidecar ID: {id}"
+  id: "ID Sidecar: {id}"
+  it: "ID Sidecar: {id}"
+  ja: "Sidecar ID：{id}"
+  ko: "Sidecar ID: {id}"
+  nl: "Sidecar-ID: {id}"
+  pl: "ID Sidecar: {id}"
+  pt: "ID do Sidecar: {id}"
+  pt-BR: "ID do Sidecar: {id}"
+  pt-PT: "ID do Sidecar: {id}"
+  ru: "ID Sidecar: {id}"
+  sv: "Sidecar-ID: {id}"
+  sw: "Kitambulisho cha Sidecar: {id}"
+  th: "รหัส Sidecar: {id}"
+  tr: "Sidecar kimliği: {id}"
+  uk: "ID Sidecar: {id}"
+  vi: "ID Sidecar: {id}"
+  zh: "Sidecar ID：{id}"
+  zh-HK: "Sidecar ID：{id}"

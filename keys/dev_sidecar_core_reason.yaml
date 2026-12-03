@@ -1,0 +1,38 @@
+description: "Developer screen (Settings > Developer), debug builds only: the sidecar block beside the five-tab shell's switch, where developers see the sidecar host's state. The reason the sidecar core gives for its state, exactly as it names it (expired, refused, parent_lost, session_ended, keystore_lost, subprotocol_store_failed or signed); {reason} is that name, untranslated."
+source: "Reason: {reason}"
+platforms:
+  - android
+placeholders:
+  - name: reason
+    type: string
+localizations:
+  ar: "السبب: {reason}"
+  cs: "Důvod: {reason}"
+  de: "Grund: {reason}"
+  el: "Αιτία: {reason}"
+  en: "Reason: {reason}"
+  es: "Motivo: {reason}"
+  es-419: "Motivo: {reason}"
+  es-MX: "Motivo: {reason}"
+  fa: "دلیل: {reason}"
+  fr: "Raison : {reason}"
+  he: "סיבה: {reason}"
+  hi: "कारण: {reason}"
+  id: "Alasan: {reason}"
+  it: "Motivo: {reason}"
+  ja: "理由：{reason}"
+  ko: "사유: {reason}"
+  nl: "Reden: {reason}"
+  pl: "Powód: {reason}"
+  pt: "Motivo: {reason}"
+  pt-BR: "Motivo: {reason}"
+  pt-PT: "Motivo: {reason}"
+  ru: "Причина: {reason}"
+  sv: "Orsak: {reason}"
+  sw: "Sababu: {reason}"
+  th: "เหตุผล: {reason}"
+  tr: "Neden: {reason}"
+  uk: "Причина: {reason}"
+  vi: "Lý do: {reason}"
+  zh: "原因：{reason}"
+  zh-HK: "原因：{reason}"

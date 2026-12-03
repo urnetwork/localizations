@@ -1,0 +1,38 @@
+description: "Developer screen (Settings > Developer), debug builds only: the sidecar block beside the five-tab shell's switch, where developers see the sidecar host's state. The sidecar core's own state name, exactly as the core reports it (locked, unenrolled, offline, online or revoked); {state} is that name, untranslated."
+source: "Core state: {state}"
+platforms:
+  - android
+placeholders:
+  - name: state
+    type: string
+localizations:
+  ar: "حالة النواة: {state}"
+  cs: "Stav jádra: {state}"
+  de: "Status des Kerns: {state}"
+  el: "Κατάσταση πυρήνα: {state}"
+  en: "Core state: {state}"
+  es: "Estado del núcleo: {state}"
+  es-419: "Estado del núcleo: {state}"
+  es-MX: "Estado del núcleo: {state}"
+  fa: "وضعیت هسته: {state}"
+  fr: "État du cœur : {state}"
+  he: "מצב הליבה: {state}"
+  hi: "कोर की स्थिति: {state}"
+  id: "Status inti: {state}"
+  it: "Stato del core: {state}"
+  ja: "コアの状態：{state}"
+  ko: "코어 상태: {state}"
+  nl: "Status van de kern: {state}"
+  pl: "Stan rdzenia: {state}"
+  pt: "Estado do núcleo: {state}"
+  pt-BR: "Estado do núcleo: {state}"
+  pt-PT: "Estado do núcleo: {state}"
+  ru: "Состояние ядра: {state}"
+  sv: "Kärnans status: {state}"
+  sw: "Hali ya kiini: {state}"
+  th: "สถานะของแกนหลัก: {state}"
+  tr: "Çekirdek durumu: {state}"
+  uk: "Стан ядра: {state}"
+  vi: "Trạng thái lõi: {state}"
+  zh: "核心状态：{state}"
+  zh-HK: "核心狀態：{state}"
