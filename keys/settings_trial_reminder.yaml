@@ -1,0 +1,38 @@
+description: "A switch in Settings, on by default: while it is on, the app sends a local notification 2 days before a free trial ends (trial_reminder_title). Trial = the free trial, the plan's state (offer_timeline_trial_starts). The line under it is settings_trial_reminder_description."
+source: "Trial reminder"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "تذكير التجربة المجانية"
+  cs: "Připomenutí zkušebního období"
+  de: "Erinnerung an die Testphase"
+  el: "Υπενθύμιση δωρεάν δοκιμής"
+  en: "Trial reminder"
+  es: "Recordatorio de la prueba gratuita"
+  es-419: "Recordatorio de la prueba gratuita"
+  es-MX: "Recordatorio de la prueba gratuita"
+  fa: "یادآوری دورهٔ آزمایشی"
+  fr: "Rappel de fin d’essai"
+  he: "תזכורת על תקופת הניסיון"
+  hi: "ट्रायल रिमाइंडर"
+  id: "Pengingat uji coba"
+  it: "Promemoria della prova gratuita"
+  ja: "無料トライアルのリマインダー"
+  ko: "무료 체험 알림"
+  nl: "Herinnering aan proefperiode"
+  pl: "Przypomnienie o okresie próbnym"
+  pt: "Lembrete do teste grátis"
+  pt-BR: "Lembrete do teste grátis"
+  pt-PT: "Lembrete do teste grátis"
+  ru: "Напоминание о пробном периоде"
+  sv: "Påminnelse om provperiod"
+  sw: "Kikumbusho cha jaribio la bila malipo"
+  th: "แจ้งเตือนช่วงทดลองใช้"
+  tr: "Ücretsiz deneme hatırlatıcısı"
+  uk: "Нагадування про пробний період"
+  vi: "Nhắc nhở dùng thử"
+  zh: "试用提醒"
+  zh-HK: "試用提醒"

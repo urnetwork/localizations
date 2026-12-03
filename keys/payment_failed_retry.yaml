@@ -1,0 +1,39 @@
+description: "Button on the payment failed notice (payment_failed_trial_notice): opens the payment page of the failing invoice, where the same card or another one pays it."
+source: "Retry payment"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "إعادة محاولة الدفع"
+  cs: "Zopakovat platbu"
+  de: "Zahlung wiederholen"
+  el: "Επανάληψη πληρωμής"
+  en: "Retry payment"
+  es: "Reintentar pago"
+  es-419: "Reintentar pago"
+  es-MX: "Reintentar pago"
+  fa: "تلاش دوباره برای پرداخت"
+  fr: "Réessayer le paiement"
+  he: "ניסיון תשלום חוזר"
+  hi: "भुगतान का पुनः प्रयास करें"
+  id: "Ulangi pembayaran"
+  it: "Riprova il pagamento"
+  ja: "お支払いを再試行"
+  ko: "결제 다시 시도"
+  nl: "Betaling opnieuw proberen"
+  pl: "Ponów płatność"
+  pt: "Repetir pagamento"
+  pt-BR: "Tentar pagar novamente"
+  pt-PT: "Repetir pagamento"
+  ru: "Повторить оплату"
+  sv: "Försök betala igen"
+  sw: "Jaribu kulipa tena"
+  th: "ลองชำระเงินอีกครั้ง"
+  tr: "Ödemeyi yeniden dene"
+  uk: "Повторити оплату"
+  vi: "Thử thanh toán lại"
+  zh: "重试付款"
+  zh-HK: "重試付款"

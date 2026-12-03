@@ -1,0 +1,39 @@
+description: "In-app notice while the first payment after a free trial has failed (a declined card, for example) and the store is retrying it. Its actions are payment_failed_retry and payment_failed_pay_with_crypto. A failed renewal of a paid plan shows payment_past_due_notice instead. \"Free trial\" is the plan's state, as in offer_timeline_trial_starts. Keep Pro (the plan's name) unchanged. Didn't go through = failed."
+source: "Your free trial has ended, but the first payment didn't go through. Retry the payment to keep Pro."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "انتهت تجربتك المجانية، لكن الدفعة الأولى لم تنجح. أعد محاولة الدفع للاحتفاظ بـ Pro."
+  cs: "Vaše zkušební období zdarma skončilo, ale první platba neproběhla. Zopakujte platbu, abyste si Pro ponechali."
+  de: "Deine kostenlose Testphase ist abgelaufen, aber die erste Zahlung ist fehlgeschlagen. Wiederhole die Zahlung, um Pro zu behalten."
+  el: "Η δωρεάν δοκιμή σας έληξε, αλλά η πρώτη πληρωμή δεν ολοκληρώθηκε. Επαναλάβετε την πληρωμή για να διατηρήσετε το Pro."
+  en: "Your free trial has ended, but the first payment didn't go through. Retry the payment to keep Pro."
+  es: "Tu prueba gratuita ha terminado, pero el primer pago no se ha completado. Reintenta el pago para mantener Pro."
+  es-419: "Tu prueba gratuita terminó, pero el primer pago no se completó. Reintenta el pago para conservar Pro."
+  es-MX: "Tu prueba gratuita terminó, pero el primer pago no se completó. Reintenta el pago para conservar Pro."
+  fa: "دورهٔ آزمایشی رایگان شما به پایان رسید، اما اولین پرداخت انجام نشد. برای حفظ Pro، پرداخت را دوباره امتحان کنید."
+  fr: "Votre essai gratuit est terminé, mais le premier paiement n’a pas abouti. Réessayez le paiement pour conserver Pro."
+  he: "תקופת הניסיון בחינם שלכם הסתיימה, אבל התשלום הראשון לא עבר. נסו לשלם שוב כדי לשמור על Pro."
+  hi: "आपका मुफ़्त ट्रायल खत्म हो गया है, लेकिन पहला भुगतान पूरा नहीं हो सका। Pro बनाए रखने के लिए फिर से भुगतान करने की कोशिश करें।"
+  id: "Uji coba gratis Anda telah berakhir, tetapi pembayaran pertama tidak berhasil. Ulangi pembayaran agar tetap menggunakan Pro."
+  it: "La tua prova gratuita è terminata, ma il primo pagamento non è andato a buon fine. Riprova il pagamento per mantenere Pro."
+  ja: "無料トライアルは終了しましたが、初回のお支払いが完了しませんでした。Pro を継続するには、お支払いを再試行してください。"
+  ko: "무료 체험이 종료되었지만 첫 결제가 처리되지 않았습니다. Pro를 계속 이용하려면 결제를 다시 시도하세요."
+  nl: "Je gratis proefperiode is afgelopen, maar de eerste betaling is niet gelukt. Probeer de betaling opnieuw om Pro te houden."
+  pl: "Twój bezpłatny okres próbny dobiegł końca, ale pierwsza płatność nie powiodła się. Ponów płatność, aby zachować Pro."
+  pt: "O seu teste grátis terminou, mas o primeiro pagamento não foi concluído. Repita o pagamento para manter o Pro."
+  pt-BR: "Seu teste grátis terminou, mas o primeiro pagamento não foi concluído. Tente pagar novamente para continuar com o Pro."
+  pt-PT: "O seu teste grátis terminou, mas o primeiro pagamento não foi concluído. Repita o pagamento para manter o Pro."
+  ru: "Ваш бесплатный пробный период закончился, но первый платёж не прошёл. Повторите оплату, чтобы сохранить Pro."
+  sv: "Din gratis provperiod har tagit slut, men den första betalningen gick inte igenom. Försök betala igen för att behålla Pro."
+  sw: "Jaribio lako la bila malipo limeisha, lakini malipo ya kwanza hayakufanikiwa. Jaribu kulipa tena ili kuendelea na Pro."
+  th: "ช่วงทดลองใช้ฟรีของคุณสิ้นสุดแล้ว แต่การชำระเงินครั้งแรกไม่สำเร็จ ลองชำระเงินอีกครั้งเพื่อใช้ Pro ต่อ"
+  tr: "Ücretsiz denemeniz sona erdi ancak ilk ödeme alınamadı. Pro'yu kullanmaya devam etmek için ödemeyi yeniden deneyin."
+  uk: "Ваш безкоштовний пробний період закінчився, але перший платіж не пройшов. Повторіть оплату, щоб зберегти Pro."
+  vi: "Thời gian dùng thử miễn phí của bạn đã kết thúc, nhưng khoản thanh toán đầu tiên không thành công. Hãy thử thanh toán lại để giữ Pro."
+  zh: "您的免费试用已结束，但首次付款未成功。请重试付款以保留 Pro。"
+  zh-HK: "你的免費試用已結束，但首次付款未能完成。請重試付款以保留 Pro。"

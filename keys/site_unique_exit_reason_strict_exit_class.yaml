@@ -1,0 +1,11 @@
+description: "Proxies list: a strict-mode unique exit proxy with the residential lock holds its traffic because its exit no longer counts as residential (state_reason exit_class); the customer rotates it to a new residential exit"
+source: "Exit no longer residential. Traffic is paused. Rotate exit to choose a new one."
+platforms:
+  - site
+localizations:
+  ar: "لم يعد المخرج سكنيًا. حركة المرور متوقفة مؤقتًا. اختر «تغيير المخرج» لاختيار مخرج جديد."
+  de: "Der Ausgang ist kein Privatanschluss mehr. Der Datenverkehr ist angehalten. Wähle „Ausgang wechseln“, um einen neuen zu bekommen."
+  en: "Exit no longer residential. Traffic is paused. Rotate exit to choose a new one."
+  es: "La salida ya no es residencial. El tráfico está en pausa. Usa «Cambiar salida» para elegir una nueva."
+  ru: "Выход больше не резидентный. Трафик приостановлен. Нажмите «Сменить выход», чтобы выбрать новый."
+  zh: "出口已不再是住宅网络。流量已暂停。点击「更换出口」选择一个新的出口。"

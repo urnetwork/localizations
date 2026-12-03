@@ -1,5 +1,8 @@
 description: "dns settings"
 source: "this region"
+deprecated:
+  - apple
+  - linux
 platforms:
   - android
   - apple
@@ -14,6 +17,7 @@ localizations:
   es: "esta región"
   es-419: "esta región"
   es-MX: "esta región"
+  fa: "این منطقه"
   fr: "Cette région"
   he: "אזור זה"
   hi: "इस क्षेत्र"
@@ -30,6 +34,7 @@ localizations:
   sv: "denna region"
   sw: "eneo hili"
   th: "ภูมิภาคนี้"
+  tr: "bu bölge"
   uk: "цього регіону"
   vi: "khu vực này"
   zh: "此地区"

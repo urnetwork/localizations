@@ -1,0 +1,41 @@
+description: "Local reminder notification, after 14 or 30 days without a connection on this device, when the connection fixes reached the device's platform after its last connection. The placeholder is the platform's product name (Android, iOS, macOS, Windows or Linux); keep it as it is."
+source: "Connections on %@ got more reliable since you last connected."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: platform
+    type: string
+localizations:
+  en: "Connections on {platform} got more reliable since you last connected."
+  ar: "أصبحت الاتصالات على {platform} أكثر موثوقية منذ آخر اتصال لك."
+  cs: "Od vašeho posledního připojení jsou připojení na platformě {platform} spolehlivější."
+  de: "Seit deiner letzten Verbindung sind die Verbindungen unter {platform} zuverlässiger geworden."
+  el: "Από την τελευταία σου σύνδεση, οι συνδέσεις στο {platform} έγιναν πιο αξιόπιστες."
+  es: "Desde tu última conexión, las conexiones en {platform} son más fiables."
+  es-419: "Desde tu última conexión, las conexiones en {platform} son más confiables."
+  es-MX: "Desde tu última conexión, las conexiones en {platform} son más confiables."
+  fa: "از آخرین اتصال شما، اتصال‌ها در {platform} پایدارتر شده‌اند."
+  fr: "Depuis ta dernière connexion, les connexions sur {platform} sont plus fiables."
+  he: "מאז החיבור האחרון שלכם, החיבורים ב-{platform} נעשו אמינים יותר."
+  hi: "आपके पिछली बार कनेक्ट होने के बाद से {platform} पर कनेक्शन ज़्यादा भरोसेमंद हो गए हैं।"
+  id: "Sejak terakhir kamu terhubung, koneksi di {platform} jadi lebih andal."
+  it: "Dalla tua ultima connessione, le connessioni su {platform} sono diventate più affidabili."
+  ja: "前回の接続以降、{platform} での接続の信頼性が向上しました。"
+  ko: "마지막으로 연결한 이후 {platform}에서 연결이 더 안정적으로 바뀌었습니다."
+  nl: "Sinds je laatste verbinding zijn verbindingen op {platform} betrouwbaarder geworden."
+  pl: "Od twojego ostatniego połączenia aplikacja na platformie {platform} łączy się niezawodniej."
+  pt: "Desde a sua última ligação, as ligações no {platform} ficaram mais fiáveis."
+  pt-BR: "Desde a sua última conexão, as conexões no {platform} ficaram mais confiáveis."
+  pt-PT: "Desde a sua última ligação, as ligações no {platform} ficaram mais fiáveis."
+  ru: "С вашего последнего подключения соединения на {platform} стали надёжнее."
+  sv: "Sedan du senast anslöt har anslutningarna på {platform} blivit mer pålitliga."
+  sw: "Tangu ulipounganisha mara ya mwisho, miunganisho kwenye {platform} imekuwa ya kuaminika zaidi."
+  th: "ตั้งแต่คุณเชื่อมต่อครั้งล่าสุด การเชื่อมต่อบน {platform} เสถียรขึ้นแล้ว"
+  tr: "Son bağlandığınızdan beri {platform} üzerindeki bağlantılar daha güvenilir hale geldi."
+  uk: "Відколи ви востаннє підключалися, з'єднання на {platform} стали надійнішими."
+  vi: "Từ lần kết nối gần nhất của bạn, kết nối trên {platform} đã ổn định hơn."
+  zh: "自你上次连接以来，{platform} 上的连接变得更可靠了。"
+  zh-HK: "自你上次連線以來，{platform} 上的連線變得更可靠了。"

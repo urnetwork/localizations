@@ -1,0 +1,11 @@
+description: "Proxies list: a strict-mode unique exit proxy holds its traffic because its exit answered from another IP address than the one it was pinned to (state_reason ip_changed); traffic resumes if the original address comes back, or the customer rotates it"
+source: "Exit IP changed. Traffic is paused until the original IP is back. Rotate exit to choose a new one."
+platforms:
+  - site
+localizations:
+  ar: "تغيّر عنوان IP الخاص بالمخرج. حركة المرور متوقفة مؤقتًا حتى يعود العنوان الأصلي. اختر «تغيير المخرج» لاختيار مخرج جديد."
+  de: "Ausgangs-IP geändert. Der Datenverkehr ist angehalten, bis die ursprüngliche IP zurück ist. Wähle „Ausgang wechseln“, um einen neuen zu bekommen."
+  en: "Exit IP changed. Traffic is paused until the original IP is back. Rotate exit to choose a new one."
+  es: "Cambió la IP de la salida. El tráfico está en pausa hasta que vuelva la IP original. Usa «Cambiar salida» para elegir una nueva."
+  ru: "IP выхода изменился. Трафик приостановлен, пока не вернётся исходный IP. Нажмите «Сменить выход», чтобы выбрать новый."
+  zh: "出口 IP 已变更。流量已暂停，直到原来的 IP 恢复。点击「更换出口」选择一个新的出口。"

@@ -1,10 +1,11 @@
-description: "Provider list group title for devices"
+description: "Provider list group title for devices; also the desktop menu bar and tray menu's submenu that lists the network's devices"
 source: "Devices"
 platforms:
   - android
   - web
   - linux
   - windows
+  - apple
 localizations:
   ar: "الأجهزة"
   cs: "Zařízení"
@@ -14,6 +15,7 @@ localizations:
   es: "Dispositivos"
   es-419: "Dispositivos"
   es-MX: "Dispositivos"
+  fa: "دستگاه‌ها"
   fr: "Appareils"
   he: "מכשירים"
   hi: "डिवाइस"
@@ -30,6 +32,7 @@ localizations:
   sv: "Enheter"
   sw: "Vifaa"
   th: "อุปกรณ์"
+  tr: "Cihazlar"
   uk: "Пристрої"
   vi: "Thiết bị"
   zh: "设备"

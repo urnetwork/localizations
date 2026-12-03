@@ -1,0 +1,41 @@
+description: "DNS settings, recent lookups: how long a lookup took, in milliseconds. {ms} is the number."
+source: "%lld ms"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+placeholders:
+  - name: ms
+    type: int
+localizations:
+  ar: "{ms} مللي ثانية"
+  cs: "{ms} ms"
+  de: "{ms} ms"
+  el: "{ms} ms"
+  en: "{ms} ms"
+  es: "{ms} ms"
+  es-419: "{ms} ms"
+  es-MX: "{ms} ms"
+  fa: "{ms} میلی‌ثانیه"
+  fr: "{ms} ms"
+  he: "{ms} ms"
+  hi: "{ms} मिलीसेकंड"
+  id: "{ms} ms"
+  it: "{ms} ms"
+  ja: "{ms} ミリ秒"
+  ko: "{ms}ms"
+  nl: "{ms} ms"
+  pl: "{ms} ms"
+  pt: "{ms} ms"
+  pt-BR: "{ms} ms"
+  pt-PT: "{ms} ms"
+  ru: "{ms} мс"
+  sv: "{ms} ms"
+  sw: "{ms} ms"
+  th: "{ms} มิลลิวินาที"
+  tr: "{ms} ms"
+  uk: "{ms} мс"
+  vi: "{ms} ms"
+  zh: "{ms} 毫秒"
+  zh-HK: "{ms} 毫秒"

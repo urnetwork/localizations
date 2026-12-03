@@ -1,7 +1,8 @@
-description: "Call to action"
+description: "Shown when there is no log file: after Save logs on windows and linux, and after Export Logs and in View Logs on android and apple."
 source: "No log file found"
 platforms:
   - android
+  - apple
   - linux
   - windows
 localizations:
@@ -13,6 +14,7 @@ localizations:
   es: "No se encontró el archivo de registro"
   es-419: "No se encontró el archivo de registro"
   es-MX: "No se encontró el archivo de registro"
+  fa: "هیچ فایل لاگی یافت نشد"
   fr: "Aucun fichier journal trouvé"
   he: "לא נמצא קובץ לוג"
   hi: "कोई लॉग फ़ाइल नहीं मिली"
@@ -29,6 +31,7 @@ localizations:
   sv: "Ingen loggfil hittades"
   sw: "Hakuna faili la logi lililopatikana"
   th: "ไม่พบไฟล์บันทึก"
+  tr: "Günlük dosyası bulunamadı"
   uk: "Файл логів не знайдено"
   vi: "Không tìm thấy tệp nhật ký"
   zh: "未找到日志文件"

@@ -1,4 +1,4 @@
-description: "Payment method row: the note under a coin that is switched on but cannot be quoted right now (exchange rates or the payment service are unavailable). The coin can't be chosen until it clears."
+description: "Payment method row: the note under a coin that is switched on but cannot be quoted right now (exchange rates or the payment service are unavailable). The coin can't be chosen until it clears. In the More coins list it is the note on such a coin, which stays visible with its label greyed; its icon is never dimmed and stays at full contrast."
 source: "Temporarily unavailable"
 platforms:
   - android
@@ -15,6 +15,7 @@ localizations:
   es: "No disponible temporalmente"
   es-419: "No disponible temporalmente"
   es-MX: "No disponible temporalmente"
+  fa: "موقتاً در دسترس نیست"
   fr: "Temporairement indisponible"
   he: "לא זמין זמנית"
   hi: "अस्थायी रूप से उपलब्ध नहीं"
@@ -31,6 +32,7 @@ localizations:
   sv: "Tillfälligt otillgänglig"
   sw: "Haipatikani kwa muda"
   th: "ไม่พร้อมใช้งานชั่วคราว"
+  tr: "Geçici olarak kullanılamıyor"
   uk: "Тимчасово недоступно"
   vi: "Tạm thời không khả dụng"
   zh: "暂时不可用"

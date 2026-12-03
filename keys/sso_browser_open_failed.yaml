@@ -1,8 +1,9 @@
-description: "Error when the app could not open the browser for a sign-in page (macOS: adding a sign-in method; Windows: the browser sign-in)."
+description: "Error when the app could not open the browser for a sign-in page (macOS: adding a sign-in method; Windows: the browser sign-in; Windows and Linux: the ur.io wallet bridge page of a Solana sign-in, which the wallet never saw)."
 source: "Could not open the browser. Please try again."
 platforms:
   - apple
   - windows
+  - linux
 localizations:
   ar: "تعذّر فتح المتصفح. يُرجى المحاولة مرة أخرى."
   cs: "Prohlížeč se nepodařilo otevřít. Zkuste to prosím znovu."
@@ -12,6 +13,7 @@ localizations:
   es: "No se pudo abrir el navegador. Inténtalo de nuevo."
   es-419: "No se pudo abrir el navegador. Inténtalo de nuevo."
   es-MX: "No se pudo abrir el navegador. Inténtalo de nuevo."
+  fa: "مرورگر باز نشد. لطفاً دوباره امتحان کنید."
   fr: "Impossible d’ouvrir le navigateur. Veuillez réessayer."
   he: "לא ניתן היה לפתוח את הדפדפן. נסו שוב."
   hi: "ब्राउज़र नहीं खुल सका। कृपया फिर से कोशिश करें।"
@@ -28,6 +30,7 @@ localizations:
   sv: "Det gick inte att öppna webbläsaren. Försök igen."
   sw: "Imeshindwa kufungua kivinjari. Tafadhali jaribu tena."
   th: "เปิดเบราว์เซอร์ไม่ได้ โปรดลองอีกครั้ง"
+  tr: "Tarayıcı açılamadı. Lütfen tekrar deneyin."
   uk: "Не вдалося відкрити браузер. Спробуйте ще раз."
   vi: "Không thể mở trình duyệt. Vui lòng thử lại."
   zh: "无法打开浏览器。请重试。"

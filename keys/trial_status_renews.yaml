@@ -1,0 +1,42 @@
+description: "Status line on the account and plan screens while the account is in a store's free trial (App Store, Google Play or card), when the price charged after the trial is not known (otherwise trial_status_then_yearly or trial_status_then_monthly). \"Free trial\" is the plan's state (the account is on a free trial), not a plan name: use the free trial word of offer_timeline_trial_starts. {date} is the day the trial ends, formatted by the app for the reader's locale. Then = on that day."
+source: "Free trial ends %@. Your plan renews then."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تنتهي التجربة المجانية في {date}. تتجدد خطتك في ذلك اليوم."
+  cs: "Zkušební období zdarma končí {date}. Váš plán se pak obnoví."
+  de: "Die kostenlose Testphase endet am {date}. Dann verlängert sich dein Plan."
+  el: "Η δωρεάν δοκιμή λήγει στις {date}. Τότε θα ανανεωθεί το πρόγραμμά σας."
+  en: "Free trial ends {date}. Your plan renews then."
+  es: "La prueba gratuita termina el {date}. Ese día se renueva tu plan."
+  es-419: "La prueba gratuita termina el {date}. Ese día se renueva tu plan."
+  es-MX: "La prueba gratuita termina el {date}. Ese día se renueva tu plan."
+  fa: "دورهٔ آزمایشی رایگان در {date} به پایان می‌رسد. طرح شما در همان روز تمدید می‌شود."
+  fr: "L’essai gratuit se termine le {date}. Votre plan sera alors renouvelé."
+  he: "תקופת הניסיון בחינם מסתיימת ב-{date}. אז התוכנית שלכם תתחדש."
+  hi: "मुफ़्त ट्रायल {date} को खत्म होगा। तब आपकी योजना नवीनीकृत हो जाएगी।"
+  id: "Uji coba gratis berakhir pada {date}. Paket Anda akan diperpanjang pada hari itu."
+  it: "La prova gratuita termina il {date}. A quel punto il tuo piano si rinnoverà."
+  ja: "無料トライアルは {date} に終了します。その時点でプランが更新されます。"
+  ko: "무료 체험이 {date}에 종료됩니다. 그때 플랜이 갱신됩니다."
+  nl: "De gratis proefperiode eindigt op {date}. Je plan wordt dan verlengd."
+  pl: "Bezpłatny okres próbny kończy się {date}. Wtedy Twój plan się odnowi."
+  pt: "O teste grátis termina a {date}. Nessa data, o seu plano é renovado."
+  pt-BR: "O teste grátis termina em {date}. Nessa data, seu plano é renovado."
+  pt-PT: "O teste grátis termina a {date}. Nessa data, o seu plano é renovado."
+  ru: "Бесплатный пробный период заканчивается {date}. В этот день ваш тариф будет продлён."
+  sv: "Den gratis provperioden slutar den {date}. Då förnyas din plan."
+  sw: "Jaribio la bila malipo linaisha tarehe {date}. Mpango wako utasasishwa siku hiyo."
+  th: "ช่วงทดลองใช้ฟรีสิ้นสุดในวันที่ {date} แพ็กเกจของคุณจะต่ออายุในวันนั้น"
+  tr: "Ücretsiz deneme {date} tarihinde sona erecek. Planınız o tarihte yenilenecek."
+  uk: "Безкоштовний пробний період закінчується {date}. Того дня ваш план буде продовжено."
+  vi: "Thời gian dùng thử miễn phí kết thúc vào {date}. Gói của bạn sẽ được gia hạn vào ngày đó."
+  zh: "免费试用将于 {date} 结束。届时将自动续订。"
+  zh-HK: "免費試用將於 {date} 結束。屆時將自動續訂。"
