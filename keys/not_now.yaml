@@ -1,7 +1,10 @@
-description: "macOS button that dismisses the prompt to enable the VPN system extension for now."
+description: "macOS button that dismisses the prompt to enable the VPN system extension for now. Also the dismiss button of the apps' welcome-back sheet and auto-connect offer."
 source: "Not now"
 platforms:
   - apple
+  - android
+  - windows
+  - linux
 localizations:
   ar: "ليس الآن"
   cs: "Teď ne"
@@ -11,6 +14,7 @@ localizations:
   es: "Ahora no"
   es-419: "Ahora no"
   es-MX: "Ahora no"
+  fa: "فعلاً نه"
   fr: "Pas maintenant"
   he: "לא עכשיו"
   hi: "अभी नहीं"
@@ -27,6 +31,7 @@ localizations:
   sv: "Inte nu"
   sw: "Si sasa"
   th: "ไม่ใช่ตอนนี้"
+  tr: "Şimdi değil"
   uk: "Не зараз"
   vi: "Để sau"
   zh: "以后再说"

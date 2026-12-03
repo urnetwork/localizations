@@ -1,4 +1,4 @@
-description: "dns settings"
+description: "DNS settings: heading of the group of adblock providers that block ads and trackers (AdGuard DNS, Control D, DNS4EU), beside \"Block malware\" and \"Family\". Screens that haven't moved to dns_builtin_blocker_label also label URnetwork's own blocker's toggle with it, so it reads both as a heading and as an action."
 source: "Block ads and trackers"
 platforms:
   - android
@@ -14,6 +14,7 @@ localizations:
   es: "Bloquear anuncios y rastreadores"
   es-419: "Bloquear anuncios y rastreadores"
   es-MX: "Bloquear anuncios y rastreadores"
+  fa: "مسدود کردن تبلیغات و ردیاب‌ها"
   fr: "Bloquer les publicités et les traqueurs"
   he: "חסום פרסומות ורכיבי מעקב"
   hi: "विज्ञापन और ट्रैकर ब्लॉक करें"
@@ -30,6 +31,7 @@ localizations:
   sv: "Blockera annonser och spårare"
   sw: "Zuia matangazo na vifuatiliaji"
   th: "บล็อกโฆษณาและตัวติดตาม"
+  tr: "Reklamları ve izleyicileri engelle"
   uk: "Блокувати рекламу та трекери"
   vi: "Chặn quảng cáo và trình theo dõi"
   zh: "拦截广告和跟踪器"

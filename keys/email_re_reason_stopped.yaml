@@ -1,7 +1,11 @@
-description: "Re-engagement R2 one-tap reason button."
+description: "Re-engagement R2 one-tap reason button. Also one of the five one-tap answers on the apps' welcome-back sheet."
 source: "It stopped working"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "It stopped working"
   ar: "توقف عن العمل"
@@ -11,6 +15,7 @@ localizations:
   es: "Dejó de funcionar"
   es-419: "Dejó de funcionar"
   es-MX: "Dejó de funcionar"
+  fa: "دیگر کار نکرد"
   fr: "Ça ne marche plus"
   he: "זה הפסיק לעבוד"
   hi: "इसने काम करना बंद कर दिया"
@@ -27,6 +32,7 @@ localizations:
   sv: "Det slutade fungera"
   sw: "Iliacha kufanya kazi"
   th: "มันหยุดทำงาน"
+  tr: "Çalışmayı bıraktı"
   uk: "Перестало працювати"
   vi: "Nó ngừng hoạt động"
   zh: "不能用了"

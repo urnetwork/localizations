@@ -1,0 +1,38 @@
+description: "Setup help email: one line on what URnetwork does. {daily_data_gb} is the free daily data preformatted by the server, e.g. \"30 GiB\". A provider is a device in the network that carries the reader's traffic; sites see its IP address, not the reader's (true by default; keep it to that claim). Keep the words for provider and free data used in the other emails."
+source: "When you connect, the sites you visit see a provider's IP address instead of yours, and you get {daily_data_gb} of free data every day."
+platforms:
+  - email
+placeholders:
+  - name: daily_data_gb
+    type: string
+localizations:
+  en: "When you connect, the sites you visit see a provider's IP address instead of yours, and you get {daily_data_gb} of free data every day."
+  ar: "عندما تتصل، ترى المواقع التي تزورها عنوان IP الخاص بمزوّد بدلاً من عنوانك، وتحصل على {daily_data_gb} من البيانات المجانية كل يوم."
+  cs: "Když se připojíte, weby, které navštěvujete, uvidí IP adresu poskytovatele místo té vaší, a každý den dostanete {daily_data_gb} dat zdarma."
+  de: "Wenn du verbunden bist, sehen die Websites, die du besuchst, die IP-Adresse eines Anbieters statt deiner, und du bekommst jeden Tag {daily_data_gb} kostenloses Datenvolumen."
+  el: "Όταν συνδέεσαι, οι ιστότοποι που επισκέπτεσαι βλέπουν τη διεύθυνση IP ενός παρόχου αντί για τη δική σου, και παίρνεις {daily_data_gb} δωρεάν δεδομένα κάθε μέρα."
+  es: "Cuando te conectas, los sitios que visitas ven la dirección IP de un proveedor en lugar de la tuya, y recibes {daily_data_gb} de datos gratis cada día."
+  es-419: "Cuando te conectas, los sitios que visitas ven la dirección IP de un proveedor en lugar de la tuya, y recibes {daily_data_gb} de datos gratis cada día."
+  es-MX: "Cuando te conectas, los sitios que visitas ven la dirección IP de un proveedor en lugar de la tuya, y recibes {daily_data_gb} de datos gratis cada día."
+  fa: "وقتی متصل می‌شوید، سایت‌هایی که بازدید می‌کنید به‌جای آدرس IP شما آدرس IP یک ارائه‌دهنده را می‌بینند، و هر روز {daily_data_gb} دادهٔ رایگان دریافت می‌کنید."
+  fr: "Quand tu es connecté, les sites que tu visites voient l'adresse IP d'un fournisseur au lieu de la tienne, et tu reçois {daily_data_gb} de données gratuites chaque jour."
+  he: "כשמתחברים, האתרים שאתם מבקרים בהם רואים את כתובת ה-IP של ספק במקום את שלכם, ומקבלים {daily_data_gb} של נתונים בחינם בכל יום."
+  hi: "कनेक्ट करने पर, आप जिन साइटों पर जाते हैं वे आपके IP पते की जगह किसी प्रदाता का IP पता देखती हैं, और आपको हर दिन {daily_data_gb} मुफ़्त डेटा मिलता है।"
+  id: "Saat kamu terhubung, situs yang kamu kunjungi melihat alamat IP penyedia, bukan alamat IP-mu, dan kamu mendapat {daily_data_gb} data gratis setiap hari."
+  it: "Quando sei connesso, i siti che visiti vedono l'indirizzo IP di un provider invece del tuo, e ricevi {daily_data_gb} di dati gratis ogni giorno."
+  ja: "接続すると、アクセスしたサイトにはあなたの IP アドレスではなくプロバイダーの IP アドレスが見えます。さらに、毎日 {daily_data_gb} の無料データがもらえます。"
+  ko: "연결하면 방문하는 사이트에는 내 IP 주소 대신 제공자의 IP 주소가 보이고, 매일 {daily_data_gb}의 무료 데이터를 받습니다."
+  nl: "Als je verbinding maakt, zien de sites die je bezoekt het IP-adres van een provider in plaats van dat van jou, en je krijgt elke dag {daily_data_gb} gratis data."
+  pl: "Gdy się połączysz, odwiedzane strony widzą adres IP dostawcy zamiast twojego, a ty codziennie dostajesz {daily_data_gb} darmowych danych."
+  pt: "Quando você se conecta, os sites que você visita veem o endereço IP de um provedor em vez do seu, e você recebe {daily_data_gb} de dados grátis todo dia."
+  pt-BR: "Quando você se conecta, os sites que você visita veem o endereço IP de um provedor em vez do seu, e você recebe {daily_data_gb} de dados grátis todo dia."
+  pt-PT: "Quando se liga, os sites que visita veem o endereço IP de um fornecedor em vez do seu, e recebe {daily_data_gb} de dados grátis todos os dias."
+  ru: "Когда вы подключены, сайты, которые вы открываете, видят IP-адрес провайдера, а не ваш, и каждый день вы получаете {daily_data_gb} бесплатного трафика."
+  sv: "När du är ansluten ser sajterna du besöker en leverantörs IP-adress i stället för din, och du får {daily_data_gb} gratis data varje dag."
+  sw: "Unapounganisha, tovuti unazotembelea huona anwani ya IP ya mtoa huduma badala ya yako, na unapata {daily_data_gb} za data bila malipo kila siku."
+  th: "เมื่อคุณเชื่อมต่อ เว็บไซต์ที่คุณเข้าจะเห็นที่อยู่ IP ของผู้ให้บริการแทนที่อยู่ IP ของคุณ และคุณจะได้ข้อมูลฟรี {daily_data_gb} ทุกวัน"
+  tr: "Bağlandığınızda, ziyaret ettiğiniz siteler sizin IP adresiniz yerine bir sağlayıcının IP adresini görür ve her gün {daily_data_gb} ücretsiz veri alırsınız."
+  uk: "Коли ви підключені, сайти, які ви відкриваєте, бачать IP-адресу провайдера, а не вашу, і щодня ви отримуєте {daily_data_gb} безкоштовного трафіку."
+  vi: "Khi bạn kết nối, các trang bạn truy cập sẽ thấy địa chỉ IP của một nhà cung cấp thay vì của bạn, và mỗi ngày bạn nhận {daily_data_gb} dữ liệu miễn phí."
+  zh: "连接后，你访问的网站看到的是提供者的 IP 地址，而不是你的，而且你每天都有 {daily_data_gb} 的免费流量。"
+  zh-HK: "連接後，你瀏覽的網站看到的是提供者的 IP 地址，而不是你的，而且你每天都有 {daily_data_gb} 的免費流量。"

@@ -1,7 +1,11 @@
-description: "Re-engagement R2 one-tap reason button."
+description: "Re-engagement R2 one-tap reason button. Also one of the five one-tap answers on the apps' welcome-back sheet."
 source: "It was too slow"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "It was too slow"
   ar: "كان بطيئاً أكثر من اللازم"
@@ -11,6 +15,7 @@ localizations:
   es: "Era demasiado lento"
   es-419: "Era demasiado lento"
   es-MX: "Era demasiado lento"
+  fa: "خیلی کند بود"
   fr: "C'était trop lent"
   he: "זה היה איטי מדי"
   hi: "यह बहुत धीमा था"
@@ -27,6 +32,7 @@ localizations:
   sv: "Det var för långsamt"
   sw: "Ilikuwa polepole mno"
   th: "มันช้าเกินไป"
+  tr: "Çok yavaştı"
   uk: "Працювало надто повільно"
   vi: "Nó quá chậm"
   zh: "太慢了"

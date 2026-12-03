@@ -1,4 +1,4 @@
-description: "Onboarding offer screen sub-line under the headline. The number is the percent off the first year."
+description: "Onboarding offer screen headline, under the Welcome offer eyebrow, and the welcome offer line on the Account plan row: the welcome offer itself. The number is the percent off the first year (25)."
 source: "%lld%% off your first year"
 platforms:
   - android
@@ -18,6 +18,7 @@ localizations:
   es: "{percent}% de descuento en tu primer año"
   es-419: "{percent}% de descuento en tu primer año"
   es-MX: "{percent}% de descuento en tu primer año"
+  fa: "{percent}% تخفیف برای سال اول"
   fr: "{percent} % de réduction sur votre première année"
   he: "{percent}% הנחה על השנה הראשונה"
   hi: "पहले साल पर {percent}% की छूट"
@@ -34,6 +35,7 @@ localizations:
   sv: "{percent} % rabatt på ditt första år"
   sw: "Punguzo la {percent}% kwa mwaka wako wa kwanza"
   th: "ลด {percent}% สำหรับปีแรก"
+  tr: "İlk yılınızda %{percent} indirim"
   uk: "Знижка {percent}% на перший рік"
   vi: "Giảm {percent}% cho năm đầu tiên"
   zh: "首年立减 {percent}%"

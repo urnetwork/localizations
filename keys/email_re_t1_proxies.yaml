@@ -1,0 +1,38 @@
+description: "Re-engagement email T1, second bullet: Pro's cap on active hosted proxies against the free plan's 1 (server model/network_client_proxy_limit.go). {pro_proxies} is the Pro cap the server enforces, grouped as the language writes numbers (\"1,000\" in English today; it changes with the cap, e.g. to \"20\"), so build the sentence without a noun that must agree with the number. Write the free plan's 1 as the language's word for one where that word agrees with the noun."
+source: "Hosted proxies: up to {pro_proxies} at a time, instead of 1 on the free plan."
+platforms:
+  - email
+placeholders:
+  - name: pro_proxies
+    type: string
+localizations:
+  en: "Hosted proxies: up to {pro_proxies} at a time, instead of 1 on the free plan."
+  ar: "الوكلاء المستضافون: ما يصل إلى {pro_proxies} في الوقت نفسه، بدلاً من وكيل واحد في الخطة المجانية."
+  cs: "Hostované proxy: až {pro_proxies} najednou místo jedné v bezplatném plánu."
+  de: "Gehostete Proxys: bis zu {pro_proxies} gleichzeitig statt nur einem im kostenlosen Tarif."
+  el: "Φιλοξενούμενοι διακομιστές μεσολάβησης: έως {pro_proxies} ταυτόχρονα, αντί για έναν στο δωρεάν πρόγραμμα."
+  es: "Proxies alojados: hasta {pro_proxies} a la vez, en lugar de uno en el plan gratuito."
+  es-419: "Proxies alojados: hasta {pro_proxies} a la vez, en lugar de uno en el plan gratuito."
+  es-MX: "Proxies alojados: hasta {pro_proxies} a la vez, en lugar de uno en el plan gratuito."
+  fa: "پروکسی‌های میزبانی‌شده: تا {pro_proxies} هم‌زمان، به‌جای 1 پروکسی در طرح رایگان."
+  fr: "Proxys hébergés : jusqu'à {pro_proxies} à la fois, au lieu d'un seul avec l'offre gratuite."
+  he: "פרוקסי מתארחים: עד {pro_proxies} בו-זמנית, במקום 1 בתוכנית החינמית."
+  hi: "होस्ट की गई प्रॉक्सी: एक साथ {pro_proxies} तक, मुफ़्त योजना की 1 के बजाय।"
+  id: "Proxy terhosting: hingga {pro_proxies} sekaligus, bukan 1 seperti di paket gratis."
+  it: "Proxy ospitati: fino a {pro_proxies} contemporaneamente, invece di uno solo nel piano gratuito."
+  ja: "ホスト型プロキシ：無料プランの 1 個ではなく、同時に最大 {pro_proxies} 個まで。"
+  ko: "호스팅 프록시: 무료 플랜의 1개 대신 한 번에 최대 {pro_proxies}개."
+  nl: "Gehoste proxy's: tot {pro_proxies} tegelijk, in plaats van één met het gratis abonnement."
+  pl: "Hostowane serwery proxy: do {pro_proxies} jednocześnie zamiast jednego w darmowym planie."
+  pt: "Proxies hospedados: até {pro_proxies} ao mesmo tempo, em vez de um no plano gratuito."
+  pt-BR: "Proxies hospedados: até {pro_proxies} ao mesmo tempo, em vez de um no plano gratuito."
+  pt-PT: "Proxies alojados: até {pro_proxies} em simultâneo, em vez de um no plano gratuito."
+  ru: "Размещённые прокси: до {pro_proxies} одновременно вместо одного на бесплатном тарифе."
+  sv: "Värdbaserade proxyer: upp till {pro_proxies} samtidigt i stället för 1 med gratisplanen."
+  sw: "Proksi zilizopangishwa: hadi {pro_proxies} kwa wakati mmoja, badala ya 1 kwenye mpango wa bure."
+  th: "พร็อกซีที่โฮสต์ไว้: ใช้ได้พร้อมกันสูงสุด {pro_proxies} ตัว แทนที่จะเป็น 1 ตัวในแพ็กเกจฟรี"
+  tr: "Barındırılan proxy'ler: ücretsiz plandaki 1 yerine aynı anda en fazla {pro_proxies}."
+  uk: "Розміщені проксі: до {pro_proxies} одночасно замість одного на безкоштовному плані."
+  vi: "Proxy được lưu trữ: tối đa {pro_proxies} cùng lúc, thay vì 1 ở gói miễn phí."
+  zh: "托管代理：最多可同时使用 {pro_proxies} 个，免费方案只有 1 个。"
+  zh-HK: "託管代理：最多可同時使用 {pro_proxies} 個，免費方案只有 1 個。"

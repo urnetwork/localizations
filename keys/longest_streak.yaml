@@ -1,4 +1,4 @@
-description: "Points leaderboard: secondary stat, the best run of consecutive blocks with points."
+description: "Points leaderboard: secondary stat, the best run of consecutive weeks (blocks) with points; a week whose points couldn't be awarded doesn't break a run."
 source: "Longest streak"
 platforms:
   - android
@@ -15,6 +15,7 @@ localizations:
   es: "Racha más larga"
   es-419: "Racha más larga"
   es-MX: "Racha más larga"
+  fa: "طولانی‌ترین زنجیره"
   fr: "Plus longue série"
   he: "הרצף הארוך ביותר"
   hi: "सबसे लंबी स्ट्रीक"
@@ -31,6 +32,7 @@ localizations:
   sv: "Längsta svit"
   sw: "Mfululizo mrefu zaidi"
   th: "ต่อเนื่องยาวนานที่สุด"
+  tr: "En uzun seri"
   uk: "Найдовша серія"
   vi: "Chuỗi dài nhất"
   zh: "最长连续"

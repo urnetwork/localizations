@@ -1,0 +1,39 @@
+description: "Shown when the server refuses a Stripe card for the free trial because the card's bank declined a temporary authorization of it (verify-stripe-checkout answers error.code card_declined). The authorization is released at once and nothing was or will be charged; the trial did not start. \"Free trial\" is the plan's state, as in offer_timeline_trial_starts. Shown with a Try again action that opens a new payment form, as checkout_error_incorrect_cvc is. Apps: the Android builds outside Google Play, the macOS direct download, Windows and Linux; the site: the checkout return page."
+source: "Your card was declined when we checked it with your bank, so the free trial didn't start. Try another card."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تم رفض بطاقتك عندما تحققنا منها لدى البنك الذي تتعامل معه، لذا لم تبدأ التجربة المجانية. جرّب بطاقة أخرى."
+  cs: "Vaše karta byla zamítnuta při ověření u vaší banky, takže zkušební období zdarma nezačalo. Zkuste jinou kartu."
+  de: "Deine Karte wurde abgelehnt, als wir sie bei deiner Bank geprüft haben, daher hat die kostenlose Testphase nicht begonnen. Versuche es mit einer anderen Karte."
+  el: "Η κάρτα σας απορρίφθηκε όταν την ελέγξαμε με την τράπεζά σας, οπότε η δωρεάν δοκιμή δεν ξεκίνησε. Δοκιμάστε άλλη κάρτα."
+  en: "Your card was declined when we checked it with your bank, so the free trial didn't start. Try another card."
+  es: "Tu tarjeta ha sido rechazada al comprobarla con tu banco, así que la prueba gratuita no ha empezado. Prueba con otra tarjeta."
+  es-419: "Tu tarjeta fue rechazada al verificarla con tu banco, así que la prueba gratuita no comenzó. Prueba con otra tarjeta."
+  es-MX: "Tu tarjeta fue rechazada al verificarla con tu banco, así que la prueba gratuita no comenzó. Prueba con otra tarjeta."
+  fa: "کارت شما هنگام بررسی با بانکتان رد شد، بنابراین دورهٔ آزمایشی رایگان شروع نشد. کارت دیگری را امتحان کنید."
+  fr: "Votre carte a été refusée lors de sa vérification auprès de votre banque, l’essai gratuit n’a donc pas commencé. Essayez une autre carte."
+  he: "הכרטיס שלכם נדחה כשבדקנו אותו מול הבנק שלכם, ולכן תקופת הניסיון בחינם לא התחילה. נסו כרטיס אחר."
+  hi: "जब हमने आपके बैंक से आपके कार्ड की जाँच की, तो उसे अस्वीकार कर दिया गया, इसलिए मुफ़्त ट्रायल शुरू नहीं हुआ। कोई दूसरा कार्ड आज़माएँ।"
+  id: "Kartu Anda ditolak saat kami memeriksanya ke bank Anda, jadi uji coba gratis tidak dimulai. Coba kartu lain."
+  it: "La tua carta è stata rifiutata durante la verifica con la tua banca, quindi la prova gratuita non è iniziata. Prova con un’altra carta."
+  ja: "ご利用の銀行でカードを確認したところ承認されなかったため、無料トライアルは開始されませんでした。別のカードをお試しください。"
+  ko: "카드 발급사를 통해 카드를 확인하는 중 카드가 거절되어 무료 체험이 시작되지 않았습니다. 다른 카드를 사용해 보세요."
+  nl: "Je kaart is geweigerd toen we die bij je bank controleerden, dus de gratis proefperiode is niet gestart. Probeer een andere kaart."
+  pl: "Twoja karta została odrzucona podczas weryfikacji w Twoim banku, więc bezpłatny okres próbny się nie rozpoczął. Spróbuj użyć innej karty."
+  pt: "O seu cartão foi recusado quando o verificámos junto do seu banco, por isso o teste grátis não começou. Experimente outro cartão."
+  pt-BR: "Seu cartão foi recusado quando o verificamos com seu banco, então o teste grátis não começou. Tente outro cartão."
+  pt-PT: "O seu cartão foi recusado quando o verificámos junto do seu banco, por isso o teste grátis não começou. Experimente outro cartão."
+  ru: "Ваш банк отклонил карту при проверке, поэтому бесплатный пробный период не начался. Попробуйте другую карту."
+  sv: "Ditt kort nekades när vi kontrollerade det hos din bank, så den gratis provperioden startade inte. Prova ett annat kort."
+  sw: "Kadi yako ilikataliwa tulipoikagua na benki yako, kwa hivyo jaribio la bila malipo halikuanza. Jaribu kadi nyingine."
+  th: "บัตรของคุณถูกปฏิเสธเมื่อเราตรวจสอบกับธนาคารของคุณ ช่วงทดลองใช้ฟรีจึงยังไม่เริ่ม ลองใช้บัตรใบอื่น"
+  tr: "Kartınız bankanız üzerinden doğrulanırken reddedildi, bu yüzden ücretsiz deneme başlamadı. Başka bir kart deneyin."
+  uk: "Ваш банк відхилив картку під час перевірки, тож безкоштовний пробний період не почався. Спробуйте іншу картку."
+  vi: "Thẻ của bạn đã bị từ chối khi chúng tôi kiểm tra với ngân hàng của bạn, nên thời gian dùng thử miễn phí chưa bắt đầu. Hãy thử thẻ khác."
+  zh: "您的银行卡在我们向您的银行验证时被拒绝，因此免费试用未开始。请换一张卡。"
+  zh-HK: "你的信用卡在我們向你的銀行核實時被拒絕，因此免費試用未有開始。請改用另一張卡。"

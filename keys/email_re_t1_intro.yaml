@@ -1,0 +1,38 @@
+description: "Re-engagement email T1 opening line, before two bullets (Pro's data and hosted proxies). {trial_end_date} is the end of the reader's free trial, a localized date written by the server (\"Dec 15\" in English, a numeric date such as \"15.12.2026\" in most languages): build the sentence so either reads naturally."
+source: "Your free Pro trial runs until {trial_end_date}. Here's what it adds while you try it:"
+platforms:
+  - email
+placeholders:
+  - name: trial_end_date
+    type: string
+localizations:
+  en: "Your free Pro trial runs until {trial_end_date}. Here's what it adds while you try it:"
+  ar: "تستمر تجربتك المجانية لـ Pro حتى {trial_end_date}. إليك ما تضيفه أثناء تجربتك لها:"
+  cs: "Vaše bezplatné zkušební období Pro trvá do {trial_end_date}. Tohle vám po dobu vyzkoušení přidává:"
+  de: "Deine kostenlose Pro-Testphase läuft bis zum {trial_end_date}. Das bekommst du dazu, während du Pro ausprobierst:"
+  el: "Η δωρεάν δοκιμή σου στο Pro διαρκεί έως τις {trial_end_date}. Δες τι προσθέτει όσο το δοκιμάζεις:"
+  es: "Tu prueba gratis de Pro dura hasta el {trial_end_date}. Esto es lo que añade mientras la pruebas:"
+  es-419: "Tu prueba gratis de Pro dura hasta el {trial_end_date}. Esto es lo que agrega mientras la pruebas:"
+  es-MX: "Tu prueba gratis de Pro dura hasta el {trial_end_date}. Esto es lo que agrega mientras la pruebas:"
+  fa: "دورهٔ آزمایشی رایگان Pro شما تا {trial_end_date} ادامه دارد. در مدت آزمایش، این امکانات به حساب شما اضافه می‌شود:"
+  fr: "Ton essai gratuit de Pro dure jusqu'au {trial_end_date}. Voici ce qu'il ajoute pendant que tu l'essaies :"
+  he: "תקופת הניסיון החינמית שלכם ב-Pro נמשכת עד {trial_end_date}. הנה מה שהיא מוסיפה בזמן שאתם מנסים:"
+  hi: "आपका मुफ़्त Pro ट्रायल {trial_end_date} तक चलेगा। इसे आज़माते समय आपको यह सब और मिलता है:"
+  id: "Uji coba gratis Pro-mu berlaku sampai {trial_end_date}. Ini yang kamu dapatkan selama mencobanya:"
+  it: "La tua prova gratuita di Pro dura fino al {trial_end_date}. Ecco cosa aggiunge mentre la provi:"
+  ja: "Pro の無料トライアルは {trial_end_date} まで続きます。トライアル中は、次の特典が加わります："
+  ko: "Pro 무료 체험은 {trial_end_date}까지입니다. 체험하는 동안 다음이 추가됩니다:"
+  nl: "Je gratis Pro-proefperiode loopt tot {trial_end_date}. Dit krijg je erbij zolang je Pro uitprobeert:"
+  pl: "Twój bezpłatny okres próbny Pro trwa do {trial_end_date}. Oto co dostajesz w tym czasie:"
+  pt: "Seu teste grátis do Pro vai até {trial_end_date}. Veja o que ele acrescenta enquanto você experimenta:"
+  pt-BR: "Seu teste grátis do Pro vai até {trial_end_date}. Veja o que ele acrescenta enquanto você experimenta:"
+  pt-PT: "O seu período experimental gratuito do Pro dura até {trial_end_date}. Veja o que acrescenta enquanto o experimenta:"
+  ru: "Ваш бесплатный пробный период Pro продлится до {trial_end_date}. Вот что он даёт, пока вы пробуете:"
+  sv: "Din kostnadsfria provperiod av Pro pågår till {trial_end_date}. Det här får du medan du provar:"
+  sw: "Kipindi chako cha majaribio cha bure cha Pro kinaendelea hadi {trial_end_date}. Hiki ndicho kinachoongezwa wakati unakijaribu:"
+  th: "ช่วงทดลองใช้ Pro ฟรีของคุณใช้ได้ถึง {trial_end_date} ระหว่างที่ทดลองใช้ คุณจะได้รับเพิ่ม:"
+  tr: "Ücretsiz Pro denemeniz {trial_end_date} tarihine kadar sürüyor. Denediğiniz süre boyunca size şunları sağlıyor:"
+  uk: "Ваш безкоштовний пробний період Pro триває до {trial_end_date}. Ось що він додає, поки ви пробуєте:"
+  vi: "Gói dùng thử Pro miễn phí của bạn kéo dài đến {trial_end_date}. Trong thời gian dùng thử, bạn có thêm:"
+  zh: "你的 Pro 免费试用到 {trial_end_date} 结束。试用期间，你可以额外获得："
+  zh-HK: "你的 Pro 免費試用到 {trial_end_date} 結束。試用期間，你可以額外獲得："

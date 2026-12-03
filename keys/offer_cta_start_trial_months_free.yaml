@@ -1,7 +1,12 @@
 description: "Onboarding offer screen: the single primary button. The number is the months the discount equals."
 source: "Start free trial with %lld months free"
-platforms:
+deprecated:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+platforms:
   - apple
   - windows
   - linux
@@ -42,6 +47,9 @@ localizations:
   es-MX:
     one: "Empezar la prueba gratis con {months} mes gratis"
     other: "Empezar la prueba gratis con {months} meses gratis"
+  fa:
+    one: "شروع دورهٔ آزمایشی رایگان با {months} ماه رایگان"
+    other: "شروع دورهٔ آزمایشی رایگان با {months} ماه رایگان"
   fr:
     one: "Essai gratuit avec {months} mois offert"
     other: "Essai gratuit avec {months} mois offerts"
@@ -92,6 +100,9 @@ localizations:
     other: "Anza jaribio la bila malipo na miezi {months} bila malipo"
   th:
     other: "เริ่มทดลองใช้ฟรี พร้อมฟรี {months} เดือน"
+  tr:
+    one: "Ücretsiz denemeyi başlat ({months} ay ücretsiz)"
+    other: "Ücretsiz denemeyi başlat ({months} ay ücretsiz)"
   uk:
     one: "Почати пробний період із {months} безкоштовним місяцем"
     few: "Почати пробний період із {months} безкоштовними місяцями"

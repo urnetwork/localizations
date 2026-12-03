@@ -1,0 +1,38 @@
+description: "Re-engagement email T1, first bullet: Pro's data. Pro keeps the free plan's daily data, so its 10 TiB a month comes on top of it: \"on top of\", not \"instead of\". {daily_data_gb} is the free daily data preformatted by the server, e.g. \"30 GiB\". TiB is the unit used in the app; keep the numbers."
+source: "10 TiB of data a month, on top of the {daily_data_gb} you get every day."
+platforms:
+  - email
+placeholders:
+  - name: daily_data_gb
+    type: string
+localizations:
+  en: "10 TiB of data a month, on top of the {daily_data_gb} you get every day."
+  ar: "10 TiB من البيانات شهرياً، إضافةً إلى {daily_data_gb} التي تحصل عليها كل يوم."
+  cs: "10 TiB dat měsíčně, navíc k {daily_data_gb}, které dostáváte každý den."
+  de: "10 TiB Datenvolumen im Monat, zusätzlich zu den {daily_data_gb}, die du jeden Tag bekommst."
+  el: "10 TiB δεδομένα τον μήνα, επιπλέον των {daily_data_gb} που παίρνεις κάθε μέρα."
+  es: "10 TiB de datos al mes, además de los {daily_data_gb} que recibes cada día."
+  es-419: "10 TiB de datos al mes, además de los {daily_data_gb} que recibes cada día."
+  es-MX: "10 TiB de datos al mes, además de los {daily_data_gb} que recibes cada día."
+  fa: "ماهانه 10 TiB داده، علاوه بر {daily_data_gb} که هر روز دریافت می‌کنید."
+  fr: "10 TiB de données par mois, en plus des {daily_data_gb} que tu reçois chaque jour."
+  he: "10 TiB של נתונים בחודש, בנוסף ל-{daily_data_gb} שאתם מקבלים כל יום."
+  hi: "हर महीने 10 TiB डेटा, उन {daily_data_gb} के अलावा जो आपको हर दिन मिलते हैं।"
+  id: "10 TiB data per bulan, di luar {daily_data_gb} yang kamu dapatkan setiap hari."
+  it: "10 TiB di dati al mese, in più rispetto ai {daily_data_gb} che ricevi ogni giorno."
+  ja: "毎日の {daily_data_gb} に加えて、毎月 10 TiB のデータ。"
+  ko: "매일 받는 {daily_data_gb}에 더해 매달 10 TiB의 데이터."
+  nl: "10 TiB data per maand, bovenop de {daily_data_gb} die je elke dag krijgt."
+  pl: "10 TiB danych miesięcznie, oprócz {daily_data_gb}, które dostajesz każdego dnia."
+  pt: "10 TiB de dados por mês, além dos {daily_data_gb} que você recebe todo dia."
+  pt-BR: "10 TiB de dados por mês, além dos {daily_data_gb} que você recebe todo dia."
+  pt-PT: "10 TiB de dados por mês, além dos {daily_data_gb} que recebe todos os dias."
+  ru: "10 TiB трафика в месяц сверх {daily_data_gb}, которые вы получаете каждый день."
+  sv: "10 TiB data i månaden, utöver de {daily_data_gb} du får varje dag."
+  sw: "10 TiB za data kwa mwezi, juu ya {daily_data_gb} unazopata kila siku."
+  th: "ข้อมูล 10 TiB ต่อเดือน เพิ่มจาก {daily_data_gb} ที่คุณได้รับทุกวัน"
+  tr: "Her gün aldığınız {daily_data_gb} veriye ek olarak ayda 10 TiB veri."
+  uk: "10 TiB трафіку на місяць понад {daily_data_gb}, які ви отримуєте щодня."
+  vi: "10 TiB dữ liệu mỗi tháng, ngoài {daily_data_gb} bạn nhận được mỗi ngày."
+  zh: "每天 {daily_data_gb} 之外，每月再加 10 TiB 流量。"
+  zh-HK: "每日 {daily_data_gb} 以外，每月再加 10 TiB 流量。"
