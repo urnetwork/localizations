@@ -1,7 +1,11 @@
-description: "Re-engagement email R1 subject (users who connected before and then stopped for 30+ days). 25-40 characters, no emoji. It must hold for every item R1 can carry, the outage notice alone included, so it says what changed, not what's new (2026-11-13 review)."
+description: "Re-engagement email R1 subject (users who connected before and then stopped for 30+ days). 25-40 characters, no emoji. It must hold for every item R1 can carry, the outage notice alone included, so it says what changed, not what's new (2026-11-13 review). Also the heading over the 'what changed' items on the apps' welcome-back sheet."
 source: "What changed since you last connected"
 platforms:
   - email
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "What changed since you last connected"
   ar: "ما الذي تغيّر منذ آخر اتصال لك"
@@ -11,6 +15,7 @@ localizations:
   es: "Qué cambió desde tu última conexión"
   es-419: "Qué cambió desde tu última conexión"
   es-MX: "Qué cambió desde tu última conexión"
+  fa: "آنچه از آخرین اتصال شما تغییر کرده"
   fr: "Ce qui a changé depuis ta dernière connexion"
   he: "מה השתנה מאז החיבור האחרון שלכם"
   hi: "पिछले कनेक्शन के बाद से क्या बदला"
@@ -27,6 +32,7 @@ localizations:
   sv: "Det här har ändrats sedan du senast anslöt"
   sw: "Kilichobadilika tangu muunganisho wako wa mwisho"
   th: "มีอะไรเปลี่ยนไปบ้างตั้งแต่คุณเชื่อมต่อครั้งล่าสุด"
+  tr: "Son bağlantınızdan beri neler değişti"
   uk: "Що змінилося з вашого останнього підключення"
   vi: "Những gì đã thay đổi từ lần cuối bạn kết nối"
   zh: "你上次连接之后的变化"

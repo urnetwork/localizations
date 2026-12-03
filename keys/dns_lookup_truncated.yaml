@@ -1,0 +1,38 @@
+description: "DNS settings, recent lookups: the result of a lookup whose answer was too large for a UDP reply, so the app asked again over TCP, which shows as its own lookup. UDP and TCP are protocol names, written as is."
+source: "Too large, retried over TCP"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+localizations:
+  ar: "كبيرة جدًا، أُعيدت المحاولة عبر TCP"
+  cs: "Příliš velká, opakováno přes TCP"
+  de: "Zu groß, über TCP erneut versucht"
+  el: "Πολύ μεγάλη, επανάληψη μέσω TCP"
+  en: "Too large, retried over TCP"
+  es: "Demasiado grande, reintentada por TCP"
+  es-419: "Demasiado grande, reintentada por TCP"
+  es-MX: "Demasiado grande, reintentada por TCP"
+  fa: "بیش از حد بزرگ، از طریق TCP دوباره امتحان شد"
+  fr: "Trop volumineuse, renvoyée via TCP"
+  he: "גדול מדי, נוסה שוב דרך TCP"
+  hi: "बहुत बड़ा, TCP पर दोबारा कोशिश की गई"
+  id: "Terlalu besar, dicoba lagi lewat TCP"
+  it: "Troppo grande, ripetuta via TCP"
+  ja: "大きすぎるため TCP で再試行"
+  ko: "너무 커서 TCP로 다시 시도함"
+  nl: "Te groot, opnieuw geprobeerd via TCP"
+  pl: "Za duże, ponowiono przez TCP"
+  pt: "Demasiado grande, repetida por TCP"
+  pt-BR: "Grande demais, repetida por TCP"
+  pt-PT: "Demasiado grande, repetida por TCP"
+  ru: "Слишком большой ответ, повтор через TCP"
+  sv: "För stort, försökte igen via TCP"
+  sw: "Kubwa mno, imejaribiwa tena kupitia TCP"
+  th: "ใหญ่เกินไป ลองใหม่ผ่าน TCP"
+  tr: "Çok büyük, TCP üzerinden yeniden denendi"
+  uk: "Завелика відповідь, повтор через TCP"
+  vi: "Quá lớn, đã thử lại qua TCP"
+  zh: "过大，已通过 TCP 重试"
+  zh-HK: "過大，已透過 TCP 重試"

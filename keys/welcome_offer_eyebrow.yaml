@@ -1,11 +1,10 @@
 description: "Onboarding offer screen: the small uppercase eyebrow above the headline."
 source: "Welcome offer"
-deprecated:
-  - linux
-  - windows
 platforms:
   - android
   - apple
+  - windows
+  - linux
   - site
 localizations:
   en: "Welcome offer"
@@ -16,6 +15,7 @@ localizations:
   es: "Oferta de bienvenida"
   es-419: "Oferta de bienvenida"
   es-MX: "Oferta de bienvenida"
+  fa: "پیشنهاد خوش‌آمدگویی"
   fr: "Offre de bienvenue"
   he: "מבצע קבלת פנים"
   hi: "स्वागत ऑफ़र"
@@ -32,6 +32,7 @@ localizations:
   sv: "Välkomsterbjudande"
   sw: "Ofa ya karibu"
   th: "ข้อเสนอต้อนรับ"
+  tr: "Hoş geldiniz teklifi"
   uk: "Вітальна пропозиція"
   vi: "Ưu đãi chào mừng"
   zh: "欢迎优惠"

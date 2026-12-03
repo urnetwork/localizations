@@ -1,0 +1,11 @@
+description: "Proxies list: a strict-mode unique exit proxy's new exit, after a create or a rotate, is not confirmed yet (exit.state pending); the proxy carries no traffic until its first check through its own tunnel, which runs on its first use"
+source: "Exit not confirmed yet. Traffic starts after its first check."
+platforms:
+  - site
+localizations:
+  ar: "لم يتم تأكيد المخرج بعد. تبدأ حركة المرور بعد أول فحص له."
+  de: "Ausgang noch nicht bestätigt. Der Datenverkehr beginnt nach der ersten Prüfung."
+  en: "Exit not confirmed yet. Traffic starts after its first check."
+  es: "La salida aún no está confirmada. El tráfico empieza tras su primera comprobación."
+  ru: "Выход ещё не подтверждён. Трафик пойдёт после первой проверки."
+  zh: "出口尚未确认。首次检查完成后开始传输流量。"

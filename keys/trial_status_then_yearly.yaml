@@ -1,0 +1,44 @@
+description: "Status line on the account and plan screens while the account is in a store's free trial (App Store, Google Play or card), when the plan it turns into is yearly (trial_status_then_monthly is the monthly plan's). \"Free trial\" is the plan's state (the account is on a free trial), not a plan name: use the free trial word of offer_timeline_trial_starts. {date} is the day the trial ends, formatted by the app for the reader's locale. {price} is the yearly price charged then, with its currency (for example $39.99)."
+source: "Free trial ends %@. Then %@ per year."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+  - name: price
+    type: string
+localizations:
+  ar: "تنتهي التجربة المجانية في {date}. بعد ذلك {price} سنويًا."
+  cs: "Zkušební období zdarma končí {date}. Poté {price} ročně."
+  de: "Die kostenlose Testphase endet am {date}. Danach {price} pro Jahr."
+  el: "Η δωρεάν δοκιμή λήγει στις {date}. Έπειτα {price} τον χρόνο."
+  en: "Free trial ends {date}. Then {price} per year."
+  es: "La prueba gratuita termina el {date}. Después, {price} al año."
+  es-419: "La prueba gratuita termina el {date}. Después, {price} al año."
+  es-MX: "La prueba gratuita termina el {date}. Después, {price} al año."
+  fa: "دورهٔ آزمایشی رایگان در {date} به پایان می‌رسد. پس از آن سالانه {price}."
+  fr: "L’essai gratuit se termine le {date}. Ensuite, {price} par an."
+  he: "תקופת הניסיון בחינם מסתיימת ב-{date}. לאחר מכן {price} לשנה."
+  hi: "मुफ़्त ट्रायल {date} को खत्म होगा। उसके बाद हर साल {price}।"
+  id: "Uji coba gratis berakhir pada {date}. Setelah itu {price} per tahun."
+  it: "La prova gratuita termina il {date}. Poi {price} all’anno."
+  ja: "無料トライアルは {date} に終了します。その後は年額 {price} です。"
+  ko: "무료 체험이 {date}에 종료됩니다. 이후 연 {price}입니다."
+  nl: "De gratis proefperiode eindigt op {date}. Daarna {price} per jaar."
+  pl: "Bezpłatny okres próbny kończy się {date}. Potem {price} rocznie."
+  pt: "O teste grátis termina a {date}. Depois, {price} por ano."
+  pt-BR: "O teste grátis termina em {date}. Depois, {price} por ano."
+  pt-PT: "O teste grátis termina a {date}. Depois, {price} por ano."
+  ru: "Бесплатный пробный период заканчивается {date}. Затем {price} в год."
+  sv: "Den gratis provperioden slutar den {date}. Därefter {price} per år."
+  sw: "Jaribio la bila malipo linaisha tarehe {date}. Kisha {price} kwa mwaka."
+  th: "ช่วงทดลองใช้ฟรีสิ้นสุดในวันที่ {date} จากนั้น {price} ต่อปี"
+  tr: "Ücretsiz deneme {date} tarihinde sona erecek. Ardından yıllık {price}."
+  uk: "Безкоштовний пробний період закінчується {date}. Потім {price} на рік."
+  vi: "Thời gian dùng thử miễn phí kết thúc vào {date}. Sau đó là {price} mỗi năm."
+  zh: "免费试用将于 {date} 结束。之后每年 {price}。"
+  zh-HK: "免費試用將於 {date} 結束。之後每年 {price}。"
