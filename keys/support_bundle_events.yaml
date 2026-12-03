@@ -1,0 +1,107 @@
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The support bundle's preview: how many events it holds. {count} is the number."
+source: "{count} events"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أحداث"
+    one: "حدث واحد"
+    two: "حدثان"
+    few: "{count} أحداث"
+    many: "{count} حدثًا"
+    other: "{count} حدث"
+  cs:
+    one: "{count} událost"
+    few: "{count} události"
+    many: "{count} události"
+    other: "{count} událostí"
+  de:
+    one: "{count} Ereignis"
+    other: "{count} Ereignisse"
+  el:
+    one: "{count} συμβάν"
+    other: "{count} συμβάντα"
+  en:
+    one: "{count} event"
+    other: "{count} events"
+  es:
+    one: "{count} evento"
+    other: "{count} eventos"
+  es-419:
+    one: "{count} evento"
+    other: "{count} eventos"
+  es-MX:
+    one: "{count} evento"
+    other: "{count} eventos"
+  fa:
+    one: "{count} رویداد"
+    other: "{count} رویداد"
+  fr:
+    one: "{count} événement"
+    other: "{count} événements"
+  he:
+    one: "אירוע אחד"
+    two: "{count} אירועים"
+    many: "{count} אירועים"
+    other: "{count} אירועים"
+  hi:
+    one: "{count} घटना"
+    other: "{count} घटनाएँ"
+  id:
+    other: "{count} peristiwa"
+  it:
+    one: "{count} evento"
+    other: "{count} eventi"
+  ja:
+    other: "イベント {count} 件"
+  ko:
+    other: "이벤트 {count}개"
+  nl:
+    one: "{count} gebeurtenis"
+    other: "{count} gebeurtenissen"
+  pl:
+    one: "{count} zdarzenie"
+    few: "{count} zdarzenia"
+    many: "{count} zdarzeń"
+    other: "{count} zdarzenia"
+  pt:
+    one: "{count} evento"
+    other: "{count} eventos"
+  pt-BR:
+    one: "{count} evento"
+    other: "{count} eventos"
+  pt-PT:
+    one: "{count} evento"
+    other: "{count} eventos"
+  ru:
+    one: "{count} событие"
+    few: "{count} события"
+    many: "{count} событий"
+    other: "{count} события"
+  sv:
+    one: "{count} händelse"
+    other: "{count} händelser"
+  sw:
+    one: "Tukio {count}"
+    other: "Matukio {count}"
+  th:
+    other: "{count} เหตุการณ์"
+  tr:
+    one: "{count} olay"
+    other: "{count} olay"
+  uk:
+    one: "{count} подія"
+    few: "{count} події"
+    many: "{count} подій"
+    other: "{count} події"
+  vi:
+    other: "{count} sự kiện"
+  zh:
+    other: "{count} 个事件"
+  zh-HK:
+    other: "{count} 個事件"

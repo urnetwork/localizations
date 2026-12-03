@@ -1,0 +1,107 @@
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The support bundle's preview: how many of its oldest events were left out to keep it small. {count} is the number."
+source: "{count} older events left out"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لم يُستبعد أي حدث أقدم"
+    one: "استُبعد حدث أقدم واحد"
+    two: "استُبعد حدثان أقدم"
+    few: "استُبعدت {count} أحداث أقدم"
+    many: "استُبعد {count} حدثًا أقدم"
+    other: "استُبعد {count} حدث أقدم"
+  cs:
+    one: "{count} starší událost vynechána"
+    few: "{count} starší události vynechány"
+    many: "{count} starší události vynecháno"
+    other: "{count} starších událostí vynecháno"
+  de:
+    one: "{count} älteres Ereignis ausgelassen"
+    other: "{count} ältere Ereignisse ausgelassen"
+  el:
+    one: "{count} παλαιότερο συμβάν παραλείφθηκε"
+    other: "{count} παλαιότερα συμβάντα παραλείφθηκαν"
+  en:
+    one: "{count} older event left out"
+    other: "{count} older events left out"
+  es:
+    one: "{count} evento anterior omitido"
+    other: "{count} eventos anteriores omitidos"
+  es-419:
+    one: "{count} evento anterior omitido"
+    other: "{count} eventos anteriores omitidos"
+  es-MX:
+    one: "{count} evento anterior omitido"
+    other: "{count} eventos anteriores omitidos"
+  fa:
+    one: "{count} رویداد قدیمی‌تر کنار گذاشته شد"
+    other: "{count} رویداد قدیمی‌تر کنار گذاشته شد"
+  fr:
+    one: "{count} événement plus ancien omis"
+    other: "{count} événements plus anciens omis"
+  he:
+    one: "אירוע ישן אחד הושמט"
+    two: "{count} אירועים ישנים הושמטו"
+    many: "{count} אירועים ישנים הושמטו"
+    other: "{count} אירועים ישנים הושמטו"
+  hi:
+    one: "{count} पुरानी घटना छोड़ी गई"
+    other: "{count} पुरानी घटनाएँ छोड़ी गईं"
+  id:
+    other: "{count} peristiwa lama tidak disertakan"
+  it:
+    one: "{count} evento più vecchio omesso"
+    other: "{count} eventi più vecchi omessi"
+  ja:
+    other: "古いイベント {count} 件は省かれました"
+  ko:
+    other: "오래된 이벤트 {count}개 제외됨"
+  nl:
+    one: "{count} oudere gebeurtenis weggelaten"
+    other: "{count} oudere gebeurtenissen weggelaten"
+  pl:
+    one: "Pominięto {count} starsze zdarzenie"
+    few: "Pominięto {count} starsze zdarzenia"
+    many: "Pominięto {count} starszych zdarzeń"
+    other: "Pominięto {count} starszego zdarzenia"
+  pt:
+    one: "{count} evento mais antigo omitido"
+    other: "{count} eventos mais antigos omitidos"
+  pt-BR:
+    one: "{count} evento mais antigo omitido"
+    other: "{count} eventos mais antigos omitidos"
+  pt-PT:
+    one: "{count} evento mais antigo omitido"
+    other: "{count} eventos mais antigos omitidos"
+  ru:
+    one: "{count} более старое событие пропущено"
+    few: "{count} более старых события пропущено"
+    many: "{count} более старых событий пропущено"
+    other: "{count} более старого события пропущено"
+  sv:
+    one: "{count} äldre händelse utelämnad"
+    other: "{count} äldre händelser utelämnade"
+  sw:
+    one: "Tukio {count} la zamani limeachwa"
+    other: "Matukio {count} ya zamani yameachwa"
+  th:
+    other: "เว้นเหตุการณ์เก่า {count} รายการ"
+  tr:
+    one: "{count} eski olay dışarıda bırakıldı"
+    other: "{count} eski olay dışarıda bırakıldı"
+  uk:
+    one: "{count} давнішу подію пропущено"
+    few: "{count} давніші події пропущено"
+    many: "{count} давніших подій пропущено"
+    other: "{count} давнішої події пропущено"
+  vi:
+    other: "Đã bỏ qua {count} sự kiện cũ hơn"
+  zh:
+    other: "已省略 {count} 个较早的事件"
+  zh-HK:
+    other: "已省略 {count} 個較早的事件"

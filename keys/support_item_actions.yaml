@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. Read by a screen reader for the menu button beside an item's number. {entry} is the item's number, such as 100171."
+source: "Actions for #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "إجراءات #{entry}"
+  cs: "Akce pro #{entry}"
+  de: "Aktionen für #{entry}"
+  el: "Ενέργειες για #{entry}"
+  en: "Actions for #{entry}"
+  es: "Acciones de #{entry}"
+  es-419: "Acciones de #{entry}"
+  es-MX: "Acciones de #{entry}"
+  fa: "کارهای #{entry}"
+  fr: "Actions pour #{entry}"
+  he: "פעולות עבור #{entry}"
+  hi: "#{entry} के लिए कार्रवाइयाँ"
+  id: "Tindakan untuk #{entry}"
+  it: "Azioni per #{entry}"
+  ja: "#{entry} の操作"
+  ko: "#{entry} 작업"
+  nl: "Acties voor #{entry}"
+  pl: "Działania dla #{entry}"
+  pt: "Ações de #{entry}"
+  pt-BR: "Ações de #{entry}"
+  pt-PT: "Ações de #{entry}"
+  ru: "Действия с #{entry}"
+  sv: "Åtgärder för #{entry}"
+  sw: "Vitendo vya #{entry}"
+  th: "การดำเนินการสำหรับ #{entry}"
+  tr: "#{entry} için işlemler"
+  uk: "Дії з #{entry}"
+  vi: "Thao tác cho #{entry}"
+  zh: "#{entry} 的操作"
+  zh-HK: "#{entry} 的操作"

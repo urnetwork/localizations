@@ -1,0 +1,38 @@
+description: "A notification about the Support tab's conversation. It never carries a word of support's reply. Support replied on one of the person's items. {entry} is the item's number, such as 100171."
+source: "URnetwork support replied on #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "ردّ دعم URnetwork على #{entry}"
+  cs: "Podpora URnetwork odpověděla k #{entry}"
+  de: "Der URnetwork-Support hat auf #{entry} geantwortet"
+  el: "Η υποστήριξη του URnetwork απάντησε στο #{entry}"
+  en: "URnetwork support replied on #{entry}"
+  es: "El soporte de URnetwork respondió en #{entry}"
+  es-419: "El soporte de URnetwork respondió en #{entry}"
+  es-MX: "El soporte de URnetwork respondió en #{entry}"
+  fa: "پشتیبانی URnetwork به #{entry} پاسخ داد"
+  fr: "L’assistance URnetwork a répondu à #{entry}"
+  he: "התמיכה של URnetwork השיבה ל-#{entry}"
+  hi: "URnetwork सहायता ने #{entry} पर जवाब दिया"
+  id: "Dukungan URnetwork membalas di #{entry}"
+  it: "L’assistenza URnetwork ha risposto a #{entry}"
+  ja: "URnetwork サポートが #{entry} に返信しました"
+  ko: "URnetwork 고객 지원이 #{entry}에 답장했습니다"
+  nl: "URnetwork-support heeft geantwoord op #{entry}"
+  pl: "Pomoc techniczna URnetwork odpowiedziała w #{entry}"
+  pt: "O suporte do URnetwork respondeu em #{entry}"
+  pt-BR: "O suporte do URnetwork respondeu em #{entry}"
+  pt-PT: "O suporte do URnetwork respondeu em #{entry}"
+  ru: "Поддержка URnetwork ответила по #{entry}"
+  sv: "URnetworks support svarade på #{entry}"
+  sw: "Usaidizi wa URnetwork umejibu #{entry}"
+  th: "ฝ่ายสนับสนุน URnetwork ตอบกลับใน #{entry}"
+  tr: "URnetwork desteği #{entry} için yanıt verdi"
+  uk: "Підтримка URnetwork відповіла щодо #{entry}"
+  vi: "Hỗ trợ URnetwork đã trả lời #{entry}"
+  zh: "URnetwork 客户支持回复了 #{entry}"
+  zh-HK: "URnetwork 支援已回覆 #{entry}"

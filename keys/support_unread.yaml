@@ -1,0 +1,107 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. Read by a screen reader for the number on the Support tab. {count} is the number."
+source: "{count} unread replies from support"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا توجد ردود غير مقروءة من الدعم"
+    one: "رد واحد غير مقروء من الدعم"
+    two: "ردّان غير مقروءين من الدعم"
+    few: "{count} ردود غير مقروءة من الدعم"
+    many: "{count} ردًا غير مقروء من الدعم"
+    other: "{count} رد غير مقروء من الدعم"
+  cs:
+    one: "{count} nepřečtená odpověď podpory"
+    few: "{count} nepřečtené odpovědi podpory"
+    many: "{count} nepřečtené odpovědi podpory"
+    other: "{count} nepřečtených odpovědí podpory"
+  de:
+    one: "{count} ungelesene Antwort vom Support"
+    other: "{count} ungelesene Antworten vom Support"
+  el:
+    one: "{count} μη αναγνωσμένη απάντηση από την υποστήριξη"
+    other: "{count} μη αναγνωσμένες απαντήσεις από την υποστήριξη"
+  en:
+    one: "{count} unread reply from support"
+    other: "{count} unread replies from support"
+  es:
+    one: "{count} respuesta de soporte sin leer"
+    other: "{count} respuestas de soporte sin leer"
+  es-419:
+    one: "{count} respuesta de soporte sin leer"
+    other: "{count} respuestas de soporte sin leer"
+  es-MX:
+    one: "{count} respuesta de soporte sin leer"
+    other: "{count} respuestas de soporte sin leer"
+  fa:
+    one: "{count} پاسخ خوانده‌نشده از پشتیبانی"
+    other: "{count} پاسخ خوانده‌نشده از پشتیبانی"
+  fr:
+    one: "{count} réponse non lue de l’assistance"
+    other: "{count} réponses non lues de l’assistance"
+  he:
+    one: "תשובה אחת שלא נקראה מהתמיכה"
+    two: "{count} תשובות שלא נקראו מהתמיכה"
+    many: "{count} תשובות שלא נקראו מהתמיכה"
+    other: "{count} תשובות שלא נקראו מהתמיכה"
+  hi:
+    one: "सहायता का {count} अपठित जवाब"
+    other: "सहायता के {count} अपठित जवाब"
+  id:
+    other: "{count} balasan dukungan belum dibaca"
+  it:
+    one: "{count} risposta non letta dell’assistenza"
+    other: "{count} risposte non lette dell’assistenza"
+  ja:
+    other: "サポートからの未読の返信 {count} 件"
+  ko:
+    other: "고객 지원의 읽지 않은 답장 {count}개"
+  nl:
+    one: "{count} ongelezen antwoord van support"
+    other: "{count} ongelezen antwoorden van support"
+  pl:
+    one: "{count} nieprzeczytana odpowiedź pomocy technicznej"
+    few: "{count} nieprzeczytane odpowiedzi pomocy technicznej"
+    many: "{count} nieprzeczytanych odpowiedzi pomocy technicznej"
+    other: "{count} nieprzeczytanej odpowiedzi pomocy technicznej"
+  pt:
+    one: "{count} resposta do suporte por ler"
+    other: "{count} respostas do suporte por ler"
+  pt-BR:
+    one: "{count} resposta do suporte não lida"
+    other: "{count} respostas do suporte não lidas"
+  pt-PT:
+    one: "{count} resposta do suporte por ler"
+    other: "{count} respostas do suporte por ler"
+  ru:
+    one: "{count} непрочитанный ответ поддержки"
+    few: "{count} непрочитанных ответа поддержки"
+    many: "{count} непрочитанных ответов поддержки"
+    other: "{count} непрочитанного ответа поддержки"
+  sv:
+    one: "{count} oläst svar från supporten"
+    other: "{count} olästa svar från supporten"
+  sw:
+    one: "Jibu {count} la usaidizi ambalo halijasomwa"
+    other: "Majibu {count} ya usaidizi ambayo hayajasomwa"
+  th:
+    other: "การตอบกลับจากฝ่ายสนับสนุนที่ยังไม่ได้อ่าน {count} รายการ"
+  tr:
+    one: "Destekten {count} okunmamış yanıt"
+    other: "Destekten {count} okunmamış yanıt"
+  uk:
+    one: "{count} непрочитана відповідь підтримки"
+    few: "{count} непрочитані відповіді підтримки"
+    many: "{count} непрочитаних відповідей підтримки"
+    other: "{count} непрочитаної відповіді підтримки"
+  vi:
+    other: "{count} phản hồi chưa đọc từ bộ phận hỗ trợ"
+  zh:
+    other: "客户支持的 {count} 条未读回复"
+  zh-HK:
+    other: "{count} 則未讀的支援回覆"

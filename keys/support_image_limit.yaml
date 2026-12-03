@@ -1,0 +1,107 @@
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The person chose more screenshots than one message takes. {count} is the number."
+source: "At most {count} screenshots in one message"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا يمكن إرفاق لقطات شاشة بالرسالة"
+    one: "لقطة شاشة واحدة على الأكثر في الرسالة الواحدة"
+    two: "لقطتا شاشة على الأكثر في الرسالة الواحدة"
+    few: "{count} لقطات شاشة على الأكثر في الرسالة الواحدة"
+    many: "{count} لقطة شاشة على الأكثر في الرسالة الواحدة"
+    other: "{count} لقطة شاشة على الأكثر في الرسالة الواحدة"
+  cs:
+    one: "Nejvýše {count} snímek obrazovky v jedné zprávě"
+    few: "Nejvýše {count} snímky obrazovky v jedné zprávě"
+    many: "Nejvýše {count} snímku obrazovky v jedné zprávě"
+    other: "Nejvýše {count} snímků obrazovky v jedné zprávě"
+  de:
+    one: "Höchstens {count} Screenshot pro Nachricht"
+    other: "Höchstens {count} Screenshots pro Nachricht"
+  el:
+    one: "Το πολύ {count} στιγμιότυπο οθόνης ανά μήνυμα"
+    other: "Το πολύ {count} στιγμιότυπα οθόνης ανά μήνυμα"
+  en:
+    one: "At most {count} screenshot in one message"
+    other: "At most {count} screenshots in one message"
+  es:
+    one: "Como máximo {count} captura por mensaje"
+    other: "Como máximo {count} capturas por mensaje"
+  es-419:
+    one: "Como máximo {count} captura por mensaje"
+    other: "Como máximo {count} capturas por mensaje"
+  es-MX:
+    one: "Como máximo {count} captura por mensaje"
+    other: "Como máximo {count} capturas por mensaje"
+  fa:
+    one: "حداکثر {count} نماگرفت در هر پیام"
+    other: "حداکثر {count} نماگرفت در هر پیام"
+  fr:
+    one: "{count} capture d’écran au maximum par message"
+    other: "{count} captures d’écran au maximum par message"
+  he:
+    one: "לכל היותר צילום מסך אחד בהודעה"
+    two: "לכל היותר {count} צילומי מסך בהודעה"
+    many: "לכל היותר {count} צילומי מסך בהודעה"
+    other: "לכל היותר {count} צילומי מסך בהודעה"
+  hi:
+    one: "एक संदेश में ज़्यादा से ज़्यादा {count} स्क्रीनशॉट"
+    other: "एक संदेश में ज़्यादा से ज़्यादा {count} स्क्रीनशॉट"
+  id:
+    other: "Paling banyak {count} tangkapan layar dalam satu pesan"
+  it:
+    one: "Al massimo {count} screenshot per messaggio"
+    other: "Al massimo {count} screenshot per messaggio"
+  ja:
+    other: "1件のメッセージに付けられるスクリーンショットは {count} 枚までです"
+  ko:
+    other: "메시지 하나에 스크린샷을 최대 {count}장까지 넣을 수 있습니다"
+  nl:
+    one: "Hoogstens {count} schermafbeelding per bericht"
+    other: "Hoogstens {count} schermafbeeldingen per bericht"
+  pl:
+    one: "Najwyżej {count} zrzut ekranu w jednej wiadomości"
+    few: "Najwyżej {count} zrzuty ekranu w jednej wiadomości"
+    many: "Najwyżej {count} zrzutów ekranu w jednej wiadomości"
+    other: "Najwyżej {count} zrzutu ekranu w jednej wiadomości"
+  pt:
+    one: "No máximo {count} captura de ecrã por mensagem"
+    other: "No máximo {count} capturas de ecrã por mensagem"
+  pt-BR:
+    one: "No máximo {count} captura de tela por mensagem"
+    other: "No máximo {count} capturas de tela por mensagem"
+  pt-PT:
+    one: "No máximo {count} captura de ecrã por mensagem"
+    other: "No máximo {count} capturas de ecrã por mensagem"
+  ru:
+    one: "Не больше {count} снимка экрана в одном сообщении"
+    few: "Не больше {count} снимков экрана в одном сообщении"
+    many: "Не больше {count} снимков экрана в одном сообщении"
+    other: "Не больше {count} снимка экрана в одном сообщении"
+  sv:
+    one: "Högst {count} skärmbild i ett meddelande"
+    other: "Högst {count} skärmbilder i ett meddelande"
+  sw:
+    one: "Picha {count} ya skrini kwa kila ujumbe, si zaidi"
+    other: "Picha {count} za skrini kwa kila ujumbe, si zaidi"
+  th:
+    other: "แนบภาพหน้าจอได้ไม่เกิน {count} ภาพต่อข้อความ"
+  tr:
+    one: "Bir mesajda en fazla {count} ekran görüntüsü"
+    other: "Bir mesajda en fazla {count} ekran görüntüsü"
+  uk:
+    one: "Не більше {count} знімка екрана в одному повідомленні"
+    few: "Не більше {count} знімків екрана в одному повідомленні"
+    many: "Не більше {count} знімків екрана в одному повідомленні"
+    other: "Не більше {count} знімка екрана в одному повідомленні"
+  vi:
+    other: "Tối đa {count} ảnh chụp màn hình trong một tin nhắn"
+  zh:
+    other: "一条消息最多 {count} 张屏幕截图"
+  zh-HK:
+    other: "一則訊息最多 {count} 張螢幕截圖"

@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The status chip beside an item's number: the problem is fixed in a version of the app; {version} is its number, such as 2.31."
+source: "Fixed in {version}"
+platforms:
+  - android
+placeholders:
+  - name: version
+    type: string
+localizations:
+  ar: "تم الإصلاح في {version}"
+  cs: "Opraveno ve verzi {version}"
+  de: "Behoben in {version}"
+  el: "Διορθώθηκε στην {version}"
+  en: "Fixed in {version}"
+  es: "Corregido en {version}"
+  es-419: "Corregido en {version}"
+  es-MX: "Corregido en {version}"
+  fa: "در نسخه {version} برطرف شد"
+  fr: "Corrigé dans {version}"
+  he: "תוקן בגרסה {version}"
+  hi: "{version} में ठीक किया गया"
+  id: "Diperbaiki di {version}"
+  it: "Risolto nella {version}"
+  ja: "{version} で修正済み"
+  ko: "{version}에서 해결됨"
+  nl: "Opgelost in {version}"
+  pl: "Naprawione w {version}"
+  pt: "Corrigido na {version}"
+  pt-BR: "Corrigido na {version}"
+  pt-PT: "Corrigido na {version}"
+  ru: "Исправлено в {version}"
+  sv: "Åtgärdat i {version}"
+  sw: "Imerekebishwa katika {version}"
+  th: "แก้ไขแล้วใน {version}"
+  tr: "{version} sürümünde düzeltildi"
+  uk: "Виправлено у {version}"
+  vi: "Đã sửa trong {version}"
+  zh: "已在 {version} 中修复"
+  zh-HK: "已在 {version} 修正"

@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. An item could not be deleted at support. The app's own message is beneath it. {entry} is the item's number, such as 100171."
+source: "Couldn’t delete #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "تعذّر حذف #{entry}"
+  cs: "#{entry} se nepodařilo smazat"
+  de: "#{entry} konnte nicht gelöscht werden"
+  el: "Δεν ήταν δυνατή η διαγραφή του #{entry}"
+  en: "Couldn’t delete #{entry}"
+  es: "No se pudo eliminar #{entry}"
+  es-419: "No se pudo eliminar #{entry}"
+  es-MX: "No se pudo eliminar #{entry}"
+  fa: "#{entry} حذف نشد"
+  fr: "Impossible de supprimer #{entry}"
+  he: "לא ניתן היה למחוק את #{entry}"
+  hi: "#{entry} को हटाया नहीं जा सका"
+  id: "Tidak dapat menghapus #{entry}"
+  it: "Impossibile eliminare #{entry}"
+  ja: "#{entry} を削除できませんでした"
+  ko: "#{entry}을(를) 삭제할 수 없습니다"
+  nl: "Kan #{entry} niet verwijderen"
+  pl: "Nie udało się usunąć #{entry}"
+  pt: "Não foi possível eliminar #{entry}"
+  pt-BR: "Não foi possível excluir #{entry}"
+  pt-PT: "Não foi possível eliminar #{entry}"
+  ru: "Не удалось удалить #{entry}"
+  sv: "Det gick inte att ta bort #{entry}"
+  sw: "Imeshindwa kufuta #{entry}"
+  th: "ลบ #{entry} ไม่สำเร็จ"
+  tr: "#{entry} silinemedi"
+  uk: "Не вдалося видалити #{entry}"
+  vi: "Không thể xóa #{entry}"
+  zh: "无法删除 #{entry}"
+  zh-HK: "無法刪除 #{entry}"

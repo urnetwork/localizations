@@ -1,0 +1,107 @@
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. How many screenshots go with the message, under the Screenshot row and above the message field. {count} is the number."
+source: "{count} screenshots"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا لقطات شاشة"
+    one: "لقطة شاشة واحدة"
+    two: "لقطتا شاشة"
+    few: "{count} لقطات شاشة"
+    many: "{count} لقطة شاشة"
+    other: "{count} لقطة شاشة"
+  cs:
+    one: "{count} snímek obrazovky"
+    few: "{count} snímky obrazovky"
+    many: "{count} snímku obrazovky"
+    other: "{count} snímků obrazovky"
+  de:
+    one: "{count} Screenshot"
+    other: "{count} Screenshots"
+  el:
+    one: "{count} στιγμιότυπο οθόνης"
+    other: "{count} στιγμιότυπα οθόνης"
+  en:
+    one: "{count} screenshot"
+    other: "{count} screenshots"
+  es:
+    one: "{count} captura de pantalla"
+    other: "{count} capturas de pantalla"
+  es-419:
+    one: "{count} captura de pantalla"
+    other: "{count} capturas de pantalla"
+  es-MX:
+    one: "{count} captura de pantalla"
+    other: "{count} capturas de pantalla"
+  fa:
+    one: "{count} نماگرفت"
+    other: "{count} نماگرفت"
+  fr:
+    one: "{count} capture d’écran"
+    other: "{count} captures d’écran"
+  he:
+    one: "צילום מסך אחד"
+    two: "{count} צילומי מסך"
+    many: "{count} צילומי מסך"
+    other: "{count} צילומי מסך"
+  hi:
+    one: "{count} स्क्रीनशॉट"
+    other: "{count} स्क्रीनशॉट"
+  id:
+    other: "{count} tangkapan layar"
+  it:
+    one: "{count} screenshot"
+    other: "{count} screenshot"
+  ja:
+    other: "スクリーンショット {count} 枚"
+  ko:
+    other: "스크린샷 {count}장"
+  nl:
+    one: "{count} schermafbeelding"
+    other: "{count} schermafbeeldingen"
+  pl:
+    one: "{count} zrzut ekranu"
+    few: "{count} zrzuty ekranu"
+    many: "{count} zrzutów ekranu"
+    other: "{count} zrzutu ekranu"
+  pt:
+    one: "{count} captura de ecrã"
+    other: "{count} capturas de ecrã"
+  pt-BR:
+    one: "{count} captura de tela"
+    other: "{count} capturas de tela"
+  pt-PT:
+    one: "{count} captura de ecrã"
+    other: "{count} capturas de ecrã"
+  ru:
+    one: "{count} снимок экрана"
+    few: "{count} снимка экрана"
+    many: "{count} снимков экрана"
+    other: "{count} снимка экрана"
+  sv:
+    one: "{count} skärmbild"
+    other: "{count} skärmbilder"
+  sw:
+    one: "Picha {count} ya skrini"
+    other: "Picha {count} za skrini"
+  th:
+    other: "ภาพหน้าจอ {count} ภาพ"
+  tr:
+    one: "{count} ekran görüntüsü"
+    other: "{count} ekran görüntüsü"
+  uk:
+    one: "{count} знімок екрана"
+    few: "{count} знімки екрана"
+    many: "{count} знімків екрана"
+    other: "{count} знімка екрана"
+  vi:
+    other: "{count} ảnh chụp màn hình"
+  zh:
+    other: "{count} 张屏幕截图"
+  zh-HK:
+    other: "{count} 張螢幕截圖"

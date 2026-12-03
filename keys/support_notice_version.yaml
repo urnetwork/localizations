@@ -1,0 +1,40 @@
+description: "The Support tab's notice of who reads what is sent to support (S3 in DESIGN-UI.md), shown whole before the first message and whenever its facts change. The notice's own text comes from a signed policy, not from here. The notice's own name and its version, at its foot. {id} is the name, support:urnetwork, and {version} a number."
+source: "{id}, version {version}"
+platforms:
+  - android
+placeholders:
+  - name: id
+    type: string
+  - name: version
+    type: string
+localizations:
+  ar: "{id}، الإصدار {version}"
+  cs: "{id}, verze {version}"
+  de: "{id}, Version {version}"
+  el: "{id}, έκδοση {version}"
+  en: "{id}, version {version}"
+  es: "{id}, versión {version}"
+  es-419: "{id}, versión {version}"
+  es-MX: "{id}, versión {version}"
+  fa: "{id}، نسخه {version}"
+  fr: "{id}, version {version}"
+  he: "{id}, גרסה {version}"
+  hi: "{id}, संस्करण {version}"
+  id: "{id}, versi {version}"
+  it: "{id}, versione {version}"
+  ja: "{id}、バージョン {version}"
+  ko: "{id}, 버전 {version}"
+  nl: "{id}, versie {version}"
+  pl: "{id}, wersja {version}"
+  pt: "{id}, versão {version}"
+  pt-BR: "{id}, versão {version}"
+  pt-PT: "{id}, versão {version}"
+  ru: "{id}, версия {version}"
+  sv: "{id}, version {version}"
+  sw: "{id}, toleo {version}"
+  th: "{id} เวอร์ชัน {version}"
+  tr: "{id}, sürüm {version}"
+  uk: "{id}, версія {version}"
+  vi: "{id}, phiên bản {version}"
+  zh: "{id}，版本 {version}"
+  zh-HK: "{id}，版本 {version}"

@@ -1,0 +1,38 @@
+description: "A notification about the Support tab's conversation. It never carries a word of support's reply. Support changed the status of one of the person's items. {entry} is the item's number, such as 100171."
+source: "URnetwork support updated #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "حدّث دعم URnetwork الطلب #{entry}"
+  cs: "Podpora URnetwork aktualizovala #{entry}"
+  de: "Der URnetwork-Support hat #{entry} aktualisiert"
+  el: "Η υποστήριξη του URnetwork ενημέρωσε το #{entry}"
+  en: "URnetwork support updated #{entry}"
+  es: "El soporte de URnetwork actualizó #{entry}"
+  es-419: "El soporte de URnetwork actualizó #{entry}"
+  es-MX: "El soporte de URnetwork actualizó #{entry}"
+  fa: "پشتیبانی URnetwork #{entry} را به‌روز کرد"
+  fr: "L’assistance URnetwork a mis à jour #{entry}"
+  he: "התמיכה של URnetwork עדכנה את #{entry}"
+  hi: "URnetwork सहायता ने #{entry} को अपडेट किया"
+  id: "Dukungan URnetwork memperbarui #{entry}"
+  it: "L’assistenza URnetwork ha aggiornato #{entry}"
+  ja: "URnetwork サポートが #{entry} を更新しました"
+  ko: "URnetwork 고객 지원이 #{entry}을(를) 업데이트했습니다"
+  nl: "URnetwork-support heeft #{entry} bijgewerkt"
+  pl: "Pomoc techniczna URnetwork zaktualizowała #{entry}"
+  pt: "O suporte do URnetwork atualizou #{entry}"
+  pt-BR: "O suporte do URnetwork atualizou #{entry}"
+  pt-PT: "O suporte do URnetwork atualizou #{entry}"
+  ru: "Поддержка URnetwork обновила #{entry}"
+  sv: "URnetworks support uppdaterade #{entry}"
+  sw: "Usaidizi wa URnetwork umesasisha #{entry}"
+  th: "ฝ่ายสนับสนุน URnetwork อัปเดต #{entry}"
+  tr: "URnetwork desteği #{entry} kaydını güncelledi"
+  uk: "Підтримка URnetwork оновила #{entry}"
+  vi: "Hỗ trợ URnetwork đã cập nhật #{entry}"
+  zh: "URnetwork 客户支持更新了 #{entry}"
+  zh-HK: "URnetwork 支援已更新 #{entry}"

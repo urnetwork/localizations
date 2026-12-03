@@ -1,0 +1,107 @@
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The sheet's button: adds what the person checked to the message. {count} is the number."
+source: "Add {count} items"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا شيء لإضافته"
+    one: "إضافة عنصر واحد"
+    two: "إضافة عنصرين"
+    few: "إضافة {count} عناصر"
+    many: "إضافة {count} عنصرًا"
+    other: "إضافة {count} عنصر"
+  cs:
+    one: "Přidat {count} položku"
+    few: "Přidat {count} položky"
+    many: "Přidat {count} položky"
+    other: "Přidat {count} položek"
+  de:
+    one: "{count} Element hinzufügen"
+    other: "{count} Elemente hinzufügen"
+  el:
+    one: "Προσθήκη {count} στοιχείου"
+    other: "Προσθήκη {count} στοιχείων"
+  en:
+    one: "Add {count} item"
+    other: "Add {count} items"
+  es:
+    one: "Añadir {count} elemento"
+    other: "Añadir {count} elementos"
+  es-419:
+    one: "Agregar {count} elemento"
+    other: "Agregar {count} elementos"
+  es-MX:
+    one: "Agregar {count} elemento"
+    other: "Agregar {count} elementos"
+  fa:
+    one: "افزودن {count} مورد"
+    other: "افزودن {count} مورد"
+  fr:
+    one: "Ajouter {count} élément"
+    other: "Ajouter {count} éléments"
+  he:
+    one: "הוספת פריט אחד"
+    two: "הוספת {count} פריטים"
+    many: "הוספת {count} פריטים"
+    other: "הוספת {count} פריטים"
+  hi:
+    one: "{count} आइटम जोड़ें"
+    other: "{count} आइटम जोड़ें"
+  id:
+    other: "Tambahkan {count} item"
+  it:
+    one: "Aggiungi {count} elemento"
+    other: "Aggiungi {count} elementi"
+  ja:
+    other: "{count} 件を追加"
+  ko:
+    other: "{count}개 추가"
+  nl:
+    one: "{count} item toevoegen"
+    other: "{count} items toevoegen"
+  pl:
+    one: "Dodaj {count} element"
+    few: "Dodaj {count} elementy"
+    many: "Dodaj {count} elementów"
+    other: "Dodaj {count} elementu"
+  pt:
+    one: "Adicionar {count} item"
+    other: "Adicionar {count} itens"
+  pt-BR:
+    one: "Adicionar {count} item"
+    other: "Adicionar {count} itens"
+  pt-PT:
+    one: "Adicionar {count} item"
+    other: "Adicionar {count} itens"
+  ru:
+    one: "Добавить {count} элемент"
+    few: "Добавить {count} элемента"
+    many: "Добавить {count} элементов"
+    other: "Добавить {count} элемента"
+  sv:
+    one: "Lägg till {count} objekt"
+    other: "Lägg till {count} objekt"
+  sw:
+    one: "Ongeza kipengee {count}"
+    other: "Ongeza vipengee {count}"
+  th:
+    other: "เพิ่ม {count} รายการ"
+  tr:
+    one: "{count} öğe ekle"
+    other: "{count} öğe ekle"
+  uk:
+    one: "Додати {count} елемент"
+    few: "Додати {count} елементи"
+    many: "Додати {count} елементів"
+    other: "Додати {count} елемента"
+  vi:
+    other: "Thêm {count} mục"
+  zh:
+    other: "添加 {count} 项"
+  zh-HK:
+    other: "加入 {count} 項"

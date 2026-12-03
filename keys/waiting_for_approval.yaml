@@ -1,9 +1,10 @@
-description: "Used in Shared/Views/UpgradeSubscriptionSheet.swift."
+description: "Something waits for a person to approve it. Apple, Windows, Linux: the upgrade sheet, a purchase waiting for approval (Shared/Views/UpgradeSubscriptionSheet.swift). Android: the Support tab, the status of an agent's message that waits for the person's approval before it is sent."
 source: "Waiting for approval"
 platforms:
   - apple
   - linux
   - windows
+  - android
 localizations:
   ar: "في انتظار الموافقة"
   cs: "Čeká se na schválení"

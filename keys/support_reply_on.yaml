@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A menu entry on an item, and the label above the message field once it is chosen: the next message continues this item. {entry} is the item's number, such as 100171."
+source: "Reply on #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "الرد على #{entry}"
+  cs: "Odpovědět k #{entry}"
+  de: "Auf #{entry} antworten"
+  el: "Απάντηση στο #{entry}"
+  en: "Reply on #{entry}"
+  es: "Responder en #{entry}"
+  es-419: "Responder en #{entry}"
+  es-MX: "Responder en #{entry}"
+  fa: "پاسخ به #{entry}"
+  fr: "Répondre à #{entry}"
+  he: "תשובה ל-#{entry}"
+  hi: "#{entry} पर जवाब दें"
+  id: "Balas di #{entry}"
+  it: "Rispondi a #{entry}"
+  ja: "#{entry} に返信"
+  ko: "#{entry}에 답장"
+  nl: "Antwoorden op #{entry}"
+  pl: "Odpowiedz w #{entry}"
+  pt: "Responder em #{entry}"
+  pt-BR: "Responder em #{entry}"
+  pt-PT: "Responder em #{entry}"
+  ru: "Ответить по #{entry}"
+  sv: "Svara på #{entry}"
+  sw: "Jibu #{entry}"
+  th: "ตอบกลับใน #{entry}"
+  tr: "#{entry} için yanıtla"
+  uk: "Відповісти щодо #{entry}"
+  vi: "Trả lời #{entry}"
+  zh: "回复 #{entry}"
+  zh-HK: "回覆 #{entry}"

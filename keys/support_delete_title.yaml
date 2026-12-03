@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The title of the dialog that asks before an item is deleted at support. {entry} is the item's number, such as 100171."
+source: "Delete #{entry}?"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "هل تريد حذف #{entry}؟"
+  cs: "Smazat #{entry}?"
+  de: "#{entry} löschen?"
+  el: "Διαγραφή του #{entry};"
+  en: "Delete #{entry}?"
+  es: "¿Eliminar #{entry}?"
+  es-419: "¿Eliminar #{entry}?"
+  es-MX: "¿Eliminar #{entry}?"
+  fa: "#{entry} حذف شود؟"
+  fr: "Supprimer #{entry} ?"
+  he: "למחוק את #{entry}?"
+  hi: "#{entry} हटाएँ?"
+  id: "Hapus #{entry}?"
+  it: "Eliminare #{entry}?"
+  ja: "#{entry} を削除しますか？"
+  ko: "#{entry}을(를) 삭제할까요?"
+  nl: "#{entry} verwijderen?"
+  pl: "Usunąć #{entry}?"
+  pt: "Eliminar #{entry}?"
+  pt-BR: "Excluir #{entry}?"
+  pt-PT: "Eliminar #{entry}?"
+  ru: "Удалить #{entry}?"
+  sv: "Ta bort #{entry}?"
+  sw: "Ungependa kufuta #{entry}?"
+  th: "ลบ #{entry} หรือไม่"
+  tr: "#{entry} silinsin mi?"
+  uk: "Видалити #{entry}?"
+  vi: "Xóa #{entry}?"
+  zh: "要删除 #{entry} 吗？"
+  zh-HK: "要刪除 #{entry} 嗎？"
