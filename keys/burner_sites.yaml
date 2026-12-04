@@ -1,0 +1,107 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. A category is one throwaway email address made for one use, with the logins of the sites that use it. How many sites use one, on its row."
+source: "{count} sites"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا مواقع"
+    one: "موقع واحد"
+    two: "موقعان"
+    few: "{count} مواقع"
+    many: "{count} موقعًا"
+    other: "{count} موقع"
+  cs:
+    one: "{count} web"
+    few: "{count} weby"
+    many: "{count} webu"
+    other: "{count} webů"
+  de:
+    one: "{count} Website"
+    other: "{count} Websites"
+  el:
+    one: "{count} ιστότοπος"
+    other: "{count} ιστότοποι"
+  en:
+    one: "{count} site"
+    other: "{count} sites"
+  es:
+    one: "{count} sitio"
+    other: "{count} sitios"
+  es-419:
+    one: "{count} sitio"
+    other: "{count} sitios"
+  es-MX:
+    one: "{count} sitio"
+    other: "{count} sitios"
+  fa:
+    one: "{count} سایت"
+    other: "{count} سایت"
+  fr:
+    one: "{count} site"
+    other: "{count} sites"
+  he:
+    one: "אתר אחד"
+    two: "{count} אתרים"
+    many: "{count} אתרים"
+    other: "{count} אתרים"
+  hi:
+    one: "{count} साइट"
+    other: "{count} साइटें"
+  id:
+    other: "{count} situs"
+  it:
+    one: "{count} sito"
+    other: "{count} siti"
+  ja:
+    other: "{count} サイト"
+  ko:
+    other: "사이트 {count}개"
+  nl:
+    one: "{count} site"
+    other: "{count} sites"
+  pl:
+    one: "{count} witryna"
+    few: "{count} witryny"
+    many: "{count} witryn"
+    other: "{count} witryny"
+  pt:
+    one: "{count} site"
+    other: "{count} sites"
+  pt-BR:
+    one: "{count} site"
+    other: "{count} sites"
+  pt-PT:
+    one: "{count} site"
+    other: "{count} sites"
+  ru:
+    one: "{count} сайт"
+    few: "{count} сайта"
+    many: "{count} сайтов"
+    other: "{count} сайта"
+  sv:
+    one: "{count} webbplats"
+    other: "{count} webbplatser"
+  sw:
+    one: "Tovuti {count}"
+    other: "Tovuti {count}"
+  th:
+    other: "{count} เว็บไซต์"
+  tr:
+    one: "{count} site"
+    other: "{count} site"
+  uk:
+    one: "{count} сайт"
+    few: "{count} сайти"
+    many: "{count} сайтів"
+    other: "{count} сайту"
+  vi:
+    other: "{count} trang web"
+  zh:
+    other: "{count} 个网站"
+  zh-HK:
+    other: "{count} 個網站"

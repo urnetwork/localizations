@@ -1,0 +1,107 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. A category is one throwaway email address made for one use, with the logins of the sites that use it. The button that shows or hides the burned ones, whose addresses were ended for good."
+source: "{count} burned categories"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا فئات محروقة"
+    one: "فئة محروقة واحدة"
+    two: "فئتان محروقتان"
+    few: "{count} فئات محروقة"
+    many: "{count} فئة محروقة"
+    other: "{count} فئة محروقة"
+  cs:
+    one: "{count} spálená kategorie"
+    few: "{count} spálené kategorie"
+    many: "{count} spálené kategorie"
+    other: "{count} spálených kategorií"
+  de:
+    one: "{count} verbrannte Kategorie"
+    other: "{count} verbrannte Kategorien"
+  el:
+    one: "{count} καμένη κατηγορία"
+    other: "{count} καμένες κατηγορίες"
+  en:
+    one: "{count} burned category"
+    other: "{count} burned categories"
+  es:
+    one: "{count} categoría quemada"
+    other: "{count} categorías quemadas"
+  es-419:
+    one: "{count} categoría quemada"
+    other: "{count} categorías quemadas"
+  es-MX:
+    one: "{count} categoría quemada"
+    other: "{count} categorías quemadas"
+  fa:
+    one: "{count} دستهٔ سوزانده‌شده"
+    other: "{count} دستهٔ سوزانده‌شده"
+  fr:
+    one: "{count} catégorie brûlée"
+    other: "{count} catégories brûlées"
+  he:
+    one: "קטגוריה שרופה אחת"
+    two: "{count} קטגוריות שרופות"
+    many: "{count} קטגוריות שרופות"
+    other: "{count} קטגוריות שרופות"
+  hi:
+    one: "{count} जलाई गई श्रेणी"
+    other: "{count} जलाई गई श्रेणियाँ"
+  id:
+    other: "{count} kategori dibakar"
+  it:
+    one: "{count} categoria bruciata"
+    other: "{count} categorie bruciate"
+  ja:
+    other: "焼却済みのカテゴリ {count} 件"
+  ko:
+    other: "소각된 카테고리 {count}개"
+  nl:
+    one: "{count} verbrande categorie"
+    other: "{count} verbrande categorieën"
+  pl:
+    one: "{count} spalona kategoria"
+    few: "{count} spalone kategorie"
+    many: "{count} spalonych kategorii"
+    other: "{count} spalonej kategorii"
+  pt:
+    one: "{count} categoria queimada"
+    other: "{count} categorias queimadas"
+  pt-BR:
+    one: "{count} categoria queimada"
+    other: "{count} categorias queimadas"
+  pt-PT:
+    one: "{count} categoria queimada"
+    other: "{count} categorias queimadas"
+  ru:
+    one: "{count} сожжённая категория"
+    few: "{count} сожжённые категории"
+    many: "{count} сожжённых категорий"
+    other: "{count} сожжённой категории"
+  sv:
+    one: "{count} bränd kategori"
+    other: "{count} brända kategorier"
+  sw:
+    one: "Aina {count} iliyochomwa"
+    other: "Aina {count} zilizochomwa"
+  th:
+    other: "หมวดหมู่ที่เผาทิ้ง {count} รายการ"
+  tr:
+    one: "{count} yakılmış kategori"
+    other: "{count} yakılmış kategori"
+  uk:
+    one: "{count} спалена категорія"
+    few: "{count} спалені категорії"
+    many: "{count} спалених категорій"
+    other: "{count} спаленої категорії"
+  vi:
+    other: "{count} danh mục đã đốt"
+  zh:
+    other: "{count} 个已销毁的类别"
+  zh-HK:
+    other: "{count} 個已銷毀的類別"

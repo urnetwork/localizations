@@ -1,0 +1,38 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Its line about the indexer, an always-on device (a computer, a NAS, a cloud machine) that receives the network's mail while the app is closed. When the newest message came. The time is the platform's own words, such as 2 min. ago."
+source: "Last mail {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر بريد {time}"
+  cs: "Poslední pošta {time}"
+  de: "Letzte E-Mail {time}"
+  el: "Τελευταίο μήνυμα {time}"
+  en: "Last mail {time}"
+  es: "Último correo: {time}"
+  es-419: "Último correo: {time}"
+  es-MX: "Último correo: {time}"
+  fa: "آخرین ایمیل {time}"
+  fr: "Dernier message {time}"
+  he: "דואר אחרון {time}"
+  hi: "पिछला मेल {time}"
+  id: "Email terakhir {time}"
+  it: "Ultimo messaggio {time}"
+  ja: "最新のメール: {time}"
+  ko: "최근 메일 {time}"
+  nl: "Laatste mail {time}"
+  pl: "Ostatnia poczta {time}"
+  pt: "Último correio {time}"
+  pt-BR: "Último e-mail {time}"
+  pt-PT: "Último correio {time}"
+  ru: "Последнее письмо {time}"
+  sv: "Senaste e-post {time}"
+  sw: "Barua ya mwisho {time}"
+  th: "อีเมลล่าสุด {time}"
+  tr: "Son e-posta {time}"
+  uk: "Останній лист {time}"
+  vi: "Thư gần nhất {time}"
+  zh: "最近一封邮件：{time}"
+  zh-HK: "最近一封郵件：{time}"

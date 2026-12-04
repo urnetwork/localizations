@@ -1,0 +1,107 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. What a screen reader says for a row's count of unread emails."
+source: "{count} unread messages"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا رسائل غير مقروءة"
+    one: "رسالة واحدة غير مقروءة"
+    two: "رسالتان غير مقروءتين"
+    few: "{count} رسائل غير مقروءة"
+    many: "{count} رسالة غير مقروءة"
+    other: "{count} رسالة غير مقروءة"
+  cs:
+    one: "{count} nepřečtená zpráva"
+    few: "{count} nepřečtené zprávy"
+    many: "{count} nepřečtené zprávy"
+    other: "{count} nepřečtených zpráv"
+  de:
+    one: "{count} ungelesene Nachricht"
+    other: "{count} ungelesene Nachrichten"
+  el:
+    one: "{count} μη αναγνωσμένο μήνυμα"
+    other: "{count} μη αναγνωσμένα μηνύματα"
+  en:
+    one: "{count} unread message"
+    other: "{count} unread messages"
+  es:
+    one: "{count} mensaje sin leer"
+    other: "{count} mensajes sin leer"
+  es-419:
+    one: "{count} mensaje sin leer"
+    other: "{count} mensajes sin leer"
+  es-MX:
+    one: "{count} mensaje sin leer"
+    other: "{count} mensajes sin leer"
+  fa:
+    one: "{count} پیام خوانده‌نشده"
+    other: "{count} پیام خوانده‌نشده"
+  fr:
+    one: "{count} message non lu"
+    other: "{count} messages non lus"
+  he:
+    one: "הודעה אחת שלא נקראה"
+    two: "{count} הודעות שלא נקראו"
+    many: "{count} הודעות שלא נקראו"
+    other: "{count} הודעות שלא נקראו"
+  hi:
+    one: "{count} अपठित संदेश"
+    other: "{count} अपठित संदेश"
+  id:
+    other: "{count} pesan belum dibaca"
+  it:
+    one: "{count} messaggio non letto"
+    other: "{count} messaggi non letti"
+  ja:
+    other: "未読メッセージ {count} 件"
+  ko:
+    other: "읽지 않은 메시지 {count}개"
+  nl:
+    one: "{count} ongelezen bericht"
+    other: "{count} ongelezen berichten"
+  pl:
+    one: "{count} nieprzeczytana wiadomość"
+    few: "{count} nieprzeczytane wiadomości"
+    many: "{count} nieprzeczytanych wiadomości"
+    other: "{count} nieprzeczytanej wiadomości"
+  pt:
+    one: "{count} mensagem por ler"
+    other: "{count} mensagens por ler"
+  pt-BR:
+    one: "{count} mensagem não lida"
+    other: "{count} mensagens não lidas"
+  pt-PT:
+    one: "{count} mensagem por ler"
+    other: "{count} mensagens por ler"
+  ru:
+    one: "{count} непрочитанное сообщение"
+    few: "{count} непрочитанных сообщения"
+    many: "{count} непрочитанных сообщений"
+    other: "{count} непрочитанного сообщения"
+  sv:
+    one: "{count} oläst meddelande"
+    other: "{count} olästa meddelanden"
+  sw:
+    one: "Ujumbe {count} haujasomwa"
+    other: "Jumbe {count} hazijasomwa"
+  th:
+    other: "ข้อความที่ยังไม่ได้อ่าน {count} รายการ"
+  tr:
+    one: "{count} okunmamış ileti"
+    other: "{count} okunmamış ileti"
+  uk:
+    one: "{count} непрочитане повідомлення"
+    few: "{count} непрочитані повідомлення"
+    many: "{count} непрочитаних повідомлень"
+    other: "{count} непрочитаного повідомлення"
+  vi:
+    other: "{count} thư chưa đọc"
+  zh:
+    other: "{count} 封未读邮件"
+  zh-HK:
+    other: "{count} 封未讀郵件"

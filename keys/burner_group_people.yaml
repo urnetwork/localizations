@@ -1,0 +1,107 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. How many people a group has, where none can be named."
+source: "{count} people"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أشخاص"
+    one: "شخص واحد"
+    two: "شخصان"
+    few: "{count} أشخاص"
+    many: "{count} شخصًا"
+    other: "{count} شخص"
+  cs:
+    one: "{count} člověk"
+    few: "{count} lidé"
+    many: "{count} člověka"
+    other: "{count} lidí"
+  de:
+    one: "{count} Person"
+    other: "{count} Personen"
+  el:
+    one: "{count} άτομο"
+    other: "{count} άτομα"
+  en:
+    one: "{count} person"
+    other: "{count} people"
+  es:
+    one: "{count} persona"
+    other: "{count} personas"
+  es-419:
+    one: "{count} persona"
+    other: "{count} personas"
+  es-MX:
+    one: "{count} persona"
+    other: "{count} personas"
+  fa:
+    one: "{count} نفر"
+    other: "{count} نفر"
+  fr:
+    one: "{count} personne"
+    other: "{count} personnes"
+  he:
+    one: "אדם אחד"
+    two: "{count} אנשים"
+    many: "{count} אנשים"
+    other: "{count} אנשים"
+  hi:
+    one: "{count} व्यक्ति"
+    other: "{count} लोग"
+  id:
+    other: "{count} orang"
+  it:
+    one: "{count} persona"
+    other: "{count} persone"
+  ja:
+    other: "{count} 人"
+  ko:
+    other: "{count}명"
+  nl:
+    one: "{count} persoon"
+    other: "{count} personen"
+  pl:
+    one: "{count} osoba"
+    few: "{count} osoby"
+    many: "{count} osób"
+    other: "{count} osoby"
+  pt:
+    one: "{count} pessoa"
+    other: "{count} pessoas"
+  pt-BR:
+    one: "{count} pessoa"
+    other: "{count} pessoas"
+  pt-PT:
+    one: "{count} pessoa"
+    other: "{count} pessoas"
+  ru:
+    one: "{count} человек"
+    few: "{count} человека"
+    many: "{count} человек"
+    other: "{count} человека"
+  sv:
+    one: "{count} person"
+    other: "{count} personer"
+  sw:
+    one: "Mtu {count}"
+    other: "Watu {count}"
+  th:
+    other: "{count} คน"
+  tr:
+    one: "{count} kişi"
+    other: "{count} kişi"
+  uk:
+    one: "{count} особа"
+    few: "{count} особи"
+    many: "{count} осіб"
+    other: "{count} особи"
+  vi:
+    other: "{count} người"
+  zh:
+    other: "{count} 人"
+  zh-HK:
+    other: "{count} 人"

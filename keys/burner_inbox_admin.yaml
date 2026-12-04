@@ -1,0 +1,40 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. The line under the admin@ address. The two placeholders are the addresses postmaster@ and abuse@, which the app gives."
+source: "Admin. Mail to {postmaster} and {abuse} lands here."
+platforms:
+  - android
+placeholders:
+  - name: postmaster
+    type: string
+  - name: abuse
+    type: string
+localizations:
+  ar: "المشرف. يصل هنا البريد المرسل إلى {postmaster} و{abuse}."
+  cs: "Správce. Sem chodí pošta pro {postmaster} a {abuse}."
+  de: "Admin. E-Mails an {postmaster} und {abuse} landen hier."
+  el: "Διαχειριστής. Εδώ φτάνουν τα μηνύματα προς {postmaster} και {abuse}."
+  en: "Admin. Mail to {postmaster} and {abuse} lands here."
+  es: "Administración. Aquí llega el correo para {postmaster} y {abuse}."
+  es-419: "Administración. Aquí llega el correo para {postmaster} y {abuse}."
+  es-MX: "Administración. Aquí llega el correo para {postmaster} y {abuse}."
+  fa: "مدیر. ایمیل‌های {postmaster} و {abuse} اینجا می‌رسند."
+  fr: "Administration. Le courrier de {postmaster} et {abuse} arrive ici."
+  he: "ניהול. דואר אל {postmaster} ו-{abuse} מגיע לכאן."
+  hi: "एडमिन। {postmaster} और {abuse} का मेल यहीं आता है।"
+  id: "Admin. Email ke {postmaster} dan {abuse} masuk ke sini."
+  it: "Amministrazione. Qui arriva la posta per {postmaster} e {abuse}."
+  ja: "管理者。{postmaster} と {abuse} 宛のメールもここに届きます。"
+  ko: "관리자. {postmaster}와 {abuse}로 온 메일도 여기로 옵니다."
+  nl: "Beheer. Mail aan {postmaster} en {abuse} komt hier aan."
+  pl: "Administracja. Tu trafia poczta do {postmaster} i {abuse}."
+  pt: "Administração. O correio para {postmaster} e {abuse} chega aqui."
+  pt-BR: "Administração. Os e-mails para {postmaster} e {abuse} chegam aqui."
+  pt-PT: "Administração. O correio para {postmaster} e {abuse} chega aqui."
+  ru: "Администратор. Сюда приходят письма для {postmaster} и {abuse}."
+  sv: "Administratör. E-post till {postmaster} och {abuse} hamnar här."
+  sw: "Msimamizi. Barua za {postmaster} na {abuse} hufika hapa."
+  th: "ผู้ดูแล อีเมลถึง {postmaster} และ {abuse} จะมาที่นี่"
+  tr: "Yönetici. {postmaster} ve {abuse} adreslerine gelen e-postalar buraya düşer."
+  uk: "Адміністратор. Сюди надходять листи для {postmaster} і {abuse}."
+  vi: "Quản trị. Thư gửi đến {postmaster} và {abuse} vào đây."
+  zh: "管理员。发往 {postmaster} 和 {abuse} 的邮件会到这里。"
+  zh-HK: "管理員。寄往 {postmaster} 和 {abuse} 的郵件會到這裡。"

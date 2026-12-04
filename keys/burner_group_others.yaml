@@ -1,0 +1,107 @@
+description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. How many more people a group has, last in its line of people, as in: you, dana, 2 others."
+source: "{count} others"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أحد غيرهم"
+    one: "شخص آخر"
+    two: "شخصان آخران"
+    few: "{count} آخرون"
+    many: "{count} آخرون"
+    other: "{count} آخرون"
+  cs:
+    one: "{count} další"
+    few: "{count} další"
+    many: "{count} dalšího"
+    other: "{count} dalších"
+  de:
+    one: "{count} weitere"
+    other: "{count} weitere"
+  el:
+    one: "{count} ακόμη"
+    other: "{count} ακόμη"
+  en:
+    one: "{count} other"
+    other: "{count} others"
+  es:
+    one: "{count} más"
+    other: "{count} más"
+  es-419:
+    one: "{count} más"
+    other: "{count} más"
+  es-MX:
+    one: "{count} más"
+    other: "{count} más"
+  fa:
+    one: "{count} نفر دیگر"
+    other: "{count} نفر دیگر"
+  fr:
+    one: "{count} autre"
+    other: "{count} autres"
+  he:
+    one: "עוד אחד"
+    two: "עוד {count}"
+    many: "עוד {count}"
+    other: "עוד {count}"
+  hi:
+    one: "{count} और"
+    other: "{count} और"
+  id:
+    other: "{count} lainnya"
+  it:
+    one: "{count} altra persona"
+    other: "altre {count} persone"
+  ja:
+    other: "ほか {count} 人"
+  ko:
+    other: "외 {count}명"
+  nl:
+    one: "{count} andere"
+    other: "{count} anderen"
+  pl:
+    one: "{count} inna osoba"
+    few: "{count} inne osoby"
+    many: "{count} innych osób"
+    other: "{count} innej osoby"
+  pt:
+    one: "mais {count}"
+    other: "mais {count}"
+  pt-BR:
+    one: "mais {count}"
+    other: "mais {count}"
+  pt-PT:
+    one: "mais {count}"
+    other: "mais {count}"
+  ru:
+    one: "ещё {count}"
+    few: "ещё {count}"
+    many: "ещё {count}"
+    other: "ещё {count}"
+  sv:
+    one: "{count} till"
+    other: "{count} till"
+  sw:
+    one: "mwingine {count}"
+    other: "wengine {count}"
+  th:
+    other: "อีก {count} คน"
+  tr:
+    one: "{count} kişi daha"
+    other: "{count} kişi daha"
+  uk:
+    one: "ще {count}"
+    few: "ще {count}"
+    many: "ще {count}"
+    other: "ще {count}"
+  vi:
+    other: "{count} người khác"
+  zh:
+    other: "另外 {count} 人"
+  zh-HK:
+    other: "另外 {count} 人"
