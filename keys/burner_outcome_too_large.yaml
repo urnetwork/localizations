@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. The email did not go there because of its size, and the sizes themselves are not known."
+source: "Too large for {domain}."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "أكبر من أن يقبلها {domain}."
+  cs: "Pro {domain} je příliš velká."
+  de: "Zu groß für {domain}."
+  el: "Πολύ μεγάλο για το {domain}."
+  en: "Too large for {domain}."
+  es: "Demasiado grande para {domain}."
+  es-419: "Demasiado grande para {domain}."
+  es-MX: "Demasiado grande para {domain}."
+  fa: "برای {domain} بیش از حد بزرگ است."
+  fr: "Trop volumineux pour {domain}."
+  he: "גדולה מדי עבור {domain}."
+  hi: "{domain} के लिए बहुत बड़ा है।"
+  id: "Terlalu besar untuk {domain}."
+  it: "Troppo grande per {domain}."
+  ja: "{domain} には大きすぎます。"
+  ko: "{domain}에는 너무 큽니다."
+  nl: "Te groot voor {domain}."
+  pl: "Za duża dla {domain}."
+  pt: "Demasiado grande para {domain}."
+  pt-BR: "Grande demais para {domain}."
+  pt-PT: "Demasiado grande para {domain}."
+  ru: "Слишком большое для {domain}."
+  sv: "För stort för {domain}."
+  sw: "Ni mkubwa mno kwa {domain}."
+  th: "ใหญ่เกินไปสำหรับ {domain}"
+  tr: "{domain} için fazla büyük."
+  uk: "Завеликий для {domain}."
+  vi: "Quá lớn đối với {domain}."
+  zh: "对 {domain} 来说太大。"
+  zh-HK: "對 {domain} 來說太大。"

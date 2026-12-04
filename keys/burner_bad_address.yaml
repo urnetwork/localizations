@@ -1,0 +1,38 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. What the person entered as an address cannot be one. The placeholder is what they entered."
+source: "Check this address: {address}"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "تحقق من هذا العنوان: {address}"
+  cs: "Zkontrolujte tuto adresu: {address}"
+  de: "Prüf diese Adresse: {address}"
+  el: "Ελέγξτε αυτή τη διεύθυνση: {address}"
+  en: "Check this address: {address}"
+  es: "Revisa esta dirección: {address}"
+  es-419: "Revisa esta dirección: {address}"
+  es-MX: "Revisa esta dirección: {address}"
+  fa: "این نشانی را بررسی کنید: {address}"
+  fr: "Vérifiez cette adresse : {address}"
+  he: "בדקו את הכתובת הזו: {address}"
+  hi: "यह पता जाँचें: {address}"
+  id: "Periksa alamat ini: {address}"
+  it: "Controlla questo indirizzo: {address}"
+  ja: "このアドレスを確認してください: {address}"
+  ko: "이 주소를 확인하세요: {address}"
+  nl: "Controleer dit adres: {address}"
+  pl: "Sprawdź ten adres: {address}"
+  pt: "Verifique este endereço: {address}"
+  pt-BR: "Confira este endereço: {address}"
+  pt-PT: "Verifique este endereço: {address}"
+  ru: "Проверьте этот адрес: {address}"
+  sv: "Kontrollera den här adressen: {address}"
+  sw: "Angalia anwani hii: {address}"
+  th: "ตรวจสอบที่อยู่นี้: {address}"
+  tr: "Bu adresi kontrol edin: {address}"
+  uk: "Перевірте цю адресу: {address}"
+  vi: "Kiểm tra địa chỉ này: {address}"
+  zh: "请检查此地址：{address}"
+  zh-HK: "請檢查此地址：{address}"

@@ -1,0 +1,40 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The line above the words of the email being answered, which are quoted under the person's own. {date} is a date and time; {sender} is a name or an email address, or both."
+source: "On {date}, {sender} wrote:"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+  - name: sender
+    type: string
+localizations:
+  ar: "في {date}، كتب {sender}:"
+  cs: "{date} napsal(a) {sender}:"
+  de: "Am {date} schrieb {sender}:"
+  el: "Στις {date}, ο/η {sender} έγραψε:"
+  en: "On {date}, {sender} wrote:"
+  es: "El {date}, {sender} escribió:"
+  es-419: "El {date}, {sender} escribió:"
+  es-MX: "El {date}, {sender} escribió:"
+  fa: "در {date}، {sender} نوشت:"
+  fr: "Le {date}, {sender} a écrit :"
+  he: "ב-{date}, {sender} כתב/ה:"
+  hi: "{date} को {sender} ने लिखा:"
+  id: "Pada {date}, {sender} menulis:"
+  it: "Il {date}, {sender} ha scritto:"
+  ja: "{date}、{sender} のメッセージ:"
+  ko: "{date}에 {sender}님이 작성:"
+  nl: "Op {date} schreef {sender}:"
+  pl: "{date} {sender} napisał(a):"
+  pt: "Em {date}, {sender} escreveu:"
+  pt-BR: "Em {date}, {sender} escreveu:"
+  pt-PT: "Em {date}, {sender} escreveu:"
+  ru: "{date}, {sender} пишет:"
+  sv: "Den {date} skrev {sender}:"
+  sw: "Tarehe {date}, {sender} aliandika:"
+  th: "เมื่อ {date} {sender} เขียนว่า:"
+  tr: "{date} tarihinde {sender} şunu yazdı:"
+  uk: "{date}, {sender} пише:"
+  vi: "Vào {date}, {sender} đã viết:"
+  zh: "{date}，{sender} 写道："
+  zh-HK: "{date}，{sender} 寫道："

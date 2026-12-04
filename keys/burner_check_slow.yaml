@@ -1,0 +1,40 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. {delay} is a length of time in the platform's own words, such as 40 minutes or 1 hour, 20 minutes."
+source: "Sending to {domain} takes about {delay}."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+  - name: delay
+    type: string
+localizations:
+  ar: "يستغرق الإرسال إلى {domain} نحو {delay}."
+  cs: "Odeslání na {domain} trvá asi {delay}."
+  de: "Das Senden an {domain} dauert etwa {delay}."
+  el: "Η αποστολή στο {domain} διαρκεί περίπου {delay}."
+  en: "Sending to {domain} takes about {delay}."
+  es: "Enviar a {domain} tarda aproximadamente {delay}."
+  es-419: "Enviar a {domain} tarda aproximadamente {delay}."
+  es-MX: "Enviar a {domain} tarda aproximadamente {delay}."
+  fa: "ارسال به {domain} حدود {delay} طول می‌کشد."
+  fr: "L’envoi à {domain} prend environ {delay}."
+  he: "השליחה אל {domain} נמשכת בערך {delay}."
+  hi: "{domain} को भेजने में लगभग {delay} लगते हैं।"
+  id: "Mengirim ke {domain} perlu sekitar {delay}."
+  it: "L’invio a {domain} richiede circa {delay}."
+  ja: "{domain} への送信には約 {delay} かかります。"
+  ko: "{domain}(으)로 보내는 데 약 {delay} 걸립니다."
+  nl: "Verzenden naar {domain} duurt ongeveer {delay}."
+  pl: "Czas wysyłania do {domain}, w przybliżeniu: {delay}."
+  pt: "Enviar para {domain} demora cerca de {delay}."
+  pt-BR: "Enviar para {domain} leva cerca de {delay}."
+  pt-PT: "Enviar para {domain} demora cerca de {delay}."
+  ru: "Отправка на {domain} занимает примерно: {delay}."
+  sv: "Att skicka till {domain} tar ungefär {delay}."
+  sw: "Kutuma kwa {domain} huchukua takriban {delay}."
+  th: "การส่งถึง {domain} ใช้เวลาประมาณ {delay}"
+  tr: "{domain} adresine gönderme yaklaşık {delay} sürer."
+  uk: "Надсилання на {domain} триває приблизно: {delay}."
+  vi: "Gửi đến {domain} mất khoảng {delay}."
+  zh: "发送到 {domain} 大约需要 {delay}。"
+  zh-HK: "傳送到 {domain} 大約需要 {delay}。"

@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. An edge is one of URnetwork's own servers that mail passes through. URnetwork is a product name. The email was held back because that server could not be ruled out as a reader of it."
+source: "Didn’t send to {domain}: its mail server can’t be authenticated, so an active URnetwork edge could read the message."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "لم تُرسل إلى {domain}: لا يمكن التحقق من هوية خادم بريده، لذا قد يتمكن خادم حافة نشط من URnetwork من قراءة الرسالة."
+  cs: "Na {domain} se neodeslalo: jeho poštovní server nelze ověřit, takže by zprávu mohl číst aktivní okrajový server URnetwork."
+  de: "Nicht an {domain} gesendet: Der Mailserver lässt sich nicht authentifizieren, daher könnte ein aktiver Edge-Server von URnetwork die Nachricht lesen."
+  el: "Δεν στάλθηκε στο {domain}: ο διακομιστής αλληλογραφίας του δεν μπορεί να πιστοποιηθεί, οπότε ένας ενεργός ακραίος διακομιστής του URnetwork θα μπορούσε να διαβάσει το μήνυμα."
+  en: "Didn’t send to {domain}: its mail server can’t be authenticated, so an active URnetwork edge could read the message."
+  es: "No se envió a {domain}: su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer el mensaje."
+  es-419: "No se envió a {domain}: su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer el mensaje."
+  es-MX: "No se envió a {domain}: su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer el mensaje."
+  fa: "به {domain} فرستاده نشد: هویت سرور ایمیل آن قابل تأیید نیست، پس یک سرور لبهٔ فعال URnetwork می‌تواند پیام را بخواند."
+  fr: "Pas envoyé à {domain} : son serveur de messagerie ne peut pas être authentifié, donc un serveur de périphérie actif d’URnetwork pourrait lire le message."
+  he: "לא נשלחה אל {domain}: אי אפשר לאמת את שרת הדואר שלו, ולכן שרת קצה פעיל של URnetwork יכול לקרוא את ההודעה."
+  hi: "{domain} को नहीं भेजा गया: उसके मेल सर्वर की पहचान जाँची नहीं जा सकती, इसलिए URnetwork का कोई सक्रिय एज सर्वर संदेश पढ़ सकता है।"
+  id: "Tidak dikirim ke {domain}: server emailnya tidak dapat diautentikasi, sehingga server tepi URnetwork yang aktif bisa membaca pesan."
+  it: "Non inviato a {domain}: il suo server di posta non può essere autenticato, quindi un server perimetrale attivo di URnetwork potrebbe leggere il messaggio."
+  ja: "{domain} には送信していません。メールサーバーを認証できないため、稼働中の URnetwork のエッジサーバーがメッセージを読める可能性があります。"
+  ko: "{domain}(으)로 보내지 않았습니다. 메일 서버를 인증할 수 없어, 활성 상태의 URnetwork 에지 서버가 메시지를 읽을 수 있습니다."
+  nl: "Niet verzonden naar {domain}: de mailserver is niet te verifiëren, dus een actieve edgeserver van URnetwork zou het bericht kunnen lezen."
+  pl: "Nie wysłano do {domain}: nie można uwierzytelnić serwera pocztowego, więc aktywny serwer brzegowy URnetwork mógłby odczytać wiadomość."
+  pt: "Não enviada para {domain}: o servidor de correio não pode ser autenticado, por isso um servidor de periferia ativo da URnetwork poderia ler a mensagem."
+  pt-BR: "Não enviada para {domain}: o servidor de e-mail não pode ser autenticado, então um servidor de borda ativo da URnetwork poderia ler a mensagem."
+  pt-PT: "Não enviada para {domain}: o servidor de correio não pode ser autenticado, por isso um servidor de periferia ativo da URnetwork poderia ler a mensagem."
+  ru: "Не отправлено на {domain}: подлинность его почтового сервера нельзя проверить, и активный пограничный сервер URnetwork мог бы прочитать письмо."
+  sv: "Skickades inte till {domain}: e-postservern kan inte autentiseras, så en aktiv edge-server hos URnetwork skulle kunna läsa meddelandet."
+  sw: "Haukutumwa kwa {domain}: seva yake ya barua pepe haiwezi kuthibitishwa, kwa hiyo seva ya ukingo inayotumika ya URnetwork ingeweza kuusoma ujumbe."
+  th: "ไม่ได้ส่งถึง {domain}: ยืนยันตัวตนเซิร์ฟเวอร์อีเมลไม่ได้ เซิร์ฟเวอร์ขอบของ URnetwork ที่ทำงานอยู่จึงอาจอ่านข้อความได้"
+  tr: "{domain} adresine gönderilmedi: posta sunucusu doğrulanamıyor, bu yüzden etkin bir URnetwork uç sunucusu iletiyi okuyabilir."
+  uk: "Не надіслано на {domain}: справжність його поштового сервера не можна перевірити, тож активний граничний сервер URnetwork міг би прочитати лист."
+  vi: "Không gửi đến {domain}: không xác thực được máy chủ thư của họ, nên một máy chủ biên đang hoạt động của URnetwork có thể đọc thư."
+  zh: "未发送到 {domain}：无法验证其邮件服务器的身份，因此活动的 URnetwork 边缘服务器可能读到这封邮件。"
+  zh-HK: "未傳送到 {domain}：無法驗證其郵件伺服器的身分，因此活動中的 URnetwork 邊緣伺服器可能讀到這封郵件。"

@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com."
+source: "Couldn’t send to {domain}."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "تعذّر الإرسال إلى {domain}."
+  cs: "Na {domain} se nepodařilo odeslat."
+  de: "Senden an {domain} war nicht möglich."
+  el: "Δεν ήταν δυνατή η αποστολή στο {domain}."
+  en: "Couldn’t send to {domain}."
+  es: "No se pudo enviar a {domain}."
+  es-419: "No se pudo enviar a {domain}."
+  es-MX: "No se pudo enviar a {domain}."
+  fa: "ارسال به {domain} ممکن نشد."
+  fr: "Impossible d’envoyer à {domain}."
+  he: "לא ניתן היה לשלוח אל {domain}."
+  hi: "{domain} को नहीं भेजा जा सका।"
+  id: "Tidak dapat mengirim ke {domain}."
+  it: "Impossibile inviare a {domain}."
+  ja: "{domain} に送信できませんでした。"
+  ko: "{domain}(으)로 보내지 못했습니다."
+  nl: "Verzenden naar {domain} is niet gelukt."
+  pl: "Nie udało się wysłać do {domain}."
+  pt: "Não foi possível enviar para {domain}."
+  pt-BR: "Não foi possível enviar para {domain}."
+  pt-PT: "Não foi possível enviar para {domain}."
+  ru: "Не удалось отправить на {domain}."
+  sv: "Det gick inte att skicka till {domain}."
+  sw: "Imeshindikana kutuma kwa {domain}."
+  th: "ส่งถึง {domain} ไม่ได้"
+  tr: "{domain} adresine gönderilemedi."
+  uk: "Не вдалося надіслати на {domain}."
+  vi: "Không gửi được đến {domain}."
+  zh: "无法发送到 {domain}。"
+  zh-HK: "無法傳送到 {domain}。"

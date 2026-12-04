@@ -1,0 +1,40 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. That domain's mail server would not take the email. {code} is the server's own number, such as 550."
+source: "{domain} refused it ({code})."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+  - name: code
+    type: string
+localizations:
+  ar: "رفضها {domain} ({code})."
+  cs: "{domain} ji odmítl ({code})."
+  de: "{domain} hat sie abgelehnt ({code})."
+  el: "Το {domain} το απέρριψε ({code})."
+  en: "{domain} refused it ({code})."
+  es: "{domain} lo rechazó ({code})."
+  es-419: "{domain} lo rechazó ({code})."
+  es-MX: "{domain} lo rechazó ({code})."
+  fa: "{domain} آن را نپذیرفت ({code})."
+  fr: "{domain} l’a refusé ({code})."
+  he: "{domain} סירב לקבל אותה ({code})."
+  hi: "{domain} ने इसे अस्वीकार किया ({code})।"
+  id: "{domain} menolaknya ({code})."
+  it: "{domain} lo ha rifiutato ({code})."
+  ja: "{domain} に拒否されました（{code}）。"
+  ko: "{domain}에서 거부했습니다({code})."
+  nl: "{domain} heeft het geweigerd ({code})."
+  pl: "Serwer {domain} ją odrzucił ({code})."
+  pt: "{domain} recusou-a ({code})."
+  pt-BR: "{domain} a recusou ({code})."
+  pt-PT: "{domain} recusou-a ({code})."
+  ru: "{domain} отклонил его ({code})."
+  sv: "{domain} avvisade det ({code})."
+  sw: "{domain} imeukataa ({code})."
+  th: "{domain} ปฏิเสธ ({code})"
+  tr: "{domain} reddetti ({code})."
+  uk: "{domain} відхилив його ({code})."
+  vi: "{domain} đã từ chối ({code})."
+  zh: "{domain} 拒收了它（{code}）。"
+  zh-HK: "{domain} 拒收了它（{code}）。"

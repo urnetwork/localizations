@@ -1,0 +1,42 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. Nothing is known yet of that domain's mail server. {cap} is the most an older kind takes and {size} is the email's size, such as 1.0 MB."
+source: "If {domain}’s mail server is an older kind, it accepts only up to {cap}, and this message is {size}."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+  - name: cap
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "إذا كان خادم بريد {domain} من نوع أقدم، فلن يقبل أكثر من {cap}، وحجم هذه الرسالة {size}."
+  cs: "Pokud je poštovní server {domain} staršího typu, přijme jen do {cap} a tato zpráva má {size}."
+  de: "Falls der Mailserver von {domain} ein älterer ist, nimmt er nur bis {cap} an, und diese Nachricht hat {size}."
+  el: "Αν ο διακομιστής αλληλογραφίας του {domain} είναι παλαιότερου τύπου, δέχεται μόνο έως {cap}, και αυτό το μήνυμα είναι {size}."
+  en: "If {domain}’s mail server is an older kind, it accepts only up to {cap}, and this message is {size}."
+  es: "Si el servidor de correo de {domain} es de un tipo antiguo, solo acepta hasta {cap}, y este mensaje ocupa {size}."
+  es-419: "Si el servidor de correo de {domain} es de un tipo antiguo, solo acepta hasta {cap}, y este mensaje ocupa {size}."
+  es-MX: "Si el servidor de correo de {domain} es de un tipo antiguo, solo acepta hasta {cap}, y este mensaje ocupa {size}."
+  fa: "اگر سرور ایمیل {domain} از نوع قدیمی‌تر باشد، فقط تا {cap} می‌پذیرد و این پیام {size} است."
+  fr: "Si le serveur de messagerie de {domain} est d’un type ancien, il n’accepte que {cap} au plus, et ce message fait {size}."
+  he: "אם שרת הדואר של {domain} הוא מסוג ישן יותר, הוא מקבל רק עד {cap}, וההודעה הזו בגודל {size}."
+  hi: "अगर {domain} का मेल सर्वर पुराने तरह का है, तो वह केवल {cap} तक लेता है, और यह संदेश {size} का है।"
+  id: "Jika server email {domain} jenis lama, server itu hanya menerima hingga {cap}, dan pesan ini {size}."
+  it: "Se il server di posta di {domain} è di tipo meno recente, accetta solo fino a {cap}, e questo messaggio è di {size}."
+  ja: "{domain} のメールサーバーが古い種類の場合、受け付けるのは {cap} までで、このメッセージは {size} です。"
+  ko: "{domain}의 메일 서버가 오래된 종류라면 {cap}까지만 받는데, 이 메시지는 {size}입니다."
+  nl: "Als de mailserver van {domain} van een ouder type is, accepteert die alleen tot {cap}, en dit bericht is {size}."
+  pl: "Jeśli serwer pocztowy {domain} jest starszego typu, przyjmuje tylko do {cap}, a ta wiadomość ma {size}."
+  pt: "Se o servidor de correio de {domain} for de um tipo mais antigo, só aceita até {cap}, e esta mensagem tem {size}."
+  pt-BR: "Se o servidor de e-mail de {domain} for de um tipo mais antigo, ele só aceita até {cap}, e esta mensagem tem {size}."
+  pt-PT: "Se o servidor de correio de {domain} for de um tipo mais antigo, só aceita até {cap}, e esta mensagem tem {size}."
+  ru: "Если почтовый сервер {domain} старого типа, он принимает только до {cap}, а это письмо — {size}."
+  sv: "Om e-postservern hos {domain} är av äldre slag tar den bara emot upp till {cap}, och det här meddelandet är {size}."
+  sw: "Ikiwa seva ya barua pepe ya {domain} ni ya aina ya zamani, hupokea hadi {cap} tu, na ujumbe huu ni {size}."
+  th: "หากเซิร์ฟเวอร์อีเมลของ {domain} เป็นแบบเก่า จะรับได้ไม่เกิน {cap} และข้อความนี้มีขนาด {size}"
+  tr: "{domain} posta sunucusu eski türdense yalnızca {cap} boyutuna kadar kabul eder; bu ileti {size}."
+  uk: "Якщо поштовий сервер {domain} старішого типу, він приймає лише до {cap}, а цей лист — {size}."
+  vi: "Nếu máy chủ thư của {domain} thuộc loại cũ, nó chỉ nhận tối đa {cap}, còn thư này là {size}."
+  zh: "如果 {domain} 的邮件服务器是较旧的类型，它只接受不超过 {cap} 的邮件，而这封为 {size}。"
+  zh-HK: "如果 {domain} 的郵件伺服器是較舊的類型，它只接受不超過 {cap} 的郵件，而這封為 {size}。"

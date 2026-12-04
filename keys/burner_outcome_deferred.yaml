@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. It did not go through and is tried again by itself. {time} is a time of day, or a date with a time of day."
+source: "Sending again at {time}."
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "إعادة الإرسال: {time}."
+  cs: "Další pokus: {time}."
+  de: "Nächster Versuch: {time}."
+  el: "Νέα αποστολή: {time}."
+  en: "Sending again at {time}."
+  es: "Se enviará de nuevo: {time}."
+  es-419: "Se enviará de nuevo: {time}."
+  es-MX: "Se enviará de nuevo: {time}."
+  fa: "ارسال دوباره: {time}."
+  fr: "Nouvel envoi : {time}."
+  he: "שליחה חוזרת: {time}."
+  hi: "फिर से भेजा जाएगा: {time}।"
+  id: "Dikirim lagi: {time}."
+  it: "Nuovo invio: {time}."
+  ja: "再送信: {time}"
+  ko: "다시 보내는 시각: {time}"
+  nl: "Volgende poging: {time}."
+  pl: "Kolejna próba: {time}."
+  pt: "Novo envio: {time}."
+  pt-BR: "Novo envio: {time}."
+  pt-PT: "Novo envio: {time}."
+  ru: "Повторная отправка: {time}."
+  sv: "Skickas igen: {time}."
+  sw: "Itatumwa tena: {time}."
+  th: "ส่งอีกครั้งเวลา {time}"
+  tr: "Yeniden gönderilecek: {time}."
+  uk: "Повторне надсилання: {time}."
+  vi: "Sẽ gửi lại lúc {time}."
+  zh: "将于 {time} 重新发送。"
+  zh-HK: "將於 {time} 再次傳送。"

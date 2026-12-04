@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. That domain's mail server would not take the email, and gave no number."
+source: "{domain} refused it."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "رفضها {domain}."
+  cs: "{domain} ji odmítl."
+  de: "{domain} hat sie abgelehnt."
+  el: "Το {domain} το απέρριψε."
+  en: "{domain} refused it."
+  es: "{domain} lo rechazó."
+  es-419: "{domain} lo rechazó."
+  es-MX: "{domain} lo rechazó."
+  fa: "{domain} آن را نپذیرفت."
+  fr: "{domain} l’a refusé."
+  he: "{domain} סירב לקבל אותה."
+  hi: "{domain} ने इसे अस्वीकार किया।"
+  id: "{domain} menolaknya."
+  it: "{domain} lo ha rifiutato."
+  ja: "{domain} に拒否されました。"
+  ko: "{domain}에서 거부했습니다."
+  nl: "{domain} heeft het geweigerd."
+  pl: "Serwer {domain} ją odrzucił."
+  pt: "{domain} recusou-a."
+  pt-BR: "{domain} a recusou."
+  pt-PT: "{domain} recusou-a."
+  ru: "{domain} отклонил его."
+  sv: "{domain} avvisade det."
+  sw: "{domain} imeukataa."
+  th: "{domain} ปฏิเสธ"
+  tr: "{domain} reddetti."
+  uk: "{domain} відхилив його."
+  vi: "{domain} đã từ chối."
+  zh: "{domain} 拒收了它。"
+  zh-HK: "{domain} 拒收了它。"

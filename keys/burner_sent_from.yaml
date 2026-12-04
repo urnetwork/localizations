@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. Under the email's subject. The placeholder is the person's own address it went out from."
+source: "from {address}"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "من {address}"
+  cs: "z {address}"
+  de: "von {address}"
+  el: "από {address}"
+  en: "from {address}"
+  es: "desde {address}"
+  es-419: "desde {address}"
+  es-MX: "desde {address}"
+  fa: "از {address}"
+  fr: "de {address}"
+  he: "מ-{address}"
+  hi: "{address} से"
+  id: "dari {address}"
+  it: "da {address}"
+  ja: "{address} から"
+  ko: "{address}에서"
+  nl: "van {address}"
+  pl: "z {address}"
+  pt: "de {address}"
+  pt-BR: "de {address}"
+  pt-PT: "de {address}"
+  ru: "с {address}"
+  sv: "från {address}"
+  sw: "kutoka {address}"
+  th: "จาก {address}"
+  tr: "{address} adresinden"
+  uk: "з {address}"
+  vi: "từ {address}"
+  zh: "发自 {address}"
+  zh-HK: "寄自 {address}"

@@ -1,0 +1,38 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The email names more addresses than one email can go to. The placeholder is the most it can go to."
+source: "Too many addresses. The most is {count}."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "عناوين كثيرة جدًا. الحد الأقصى هو {count}."
+  cs: "Příliš mnoho adres. Nejvíc je {count}."
+  de: "Zu viele Adressen. Das Maximum ist {count}."
+  el: "Πάρα πολλές διευθύνσεις. Το μέγιστο είναι {count}."
+  en: "Too many addresses. The most is {count}."
+  es: "Demasiadas direcciones. El máximo es {count}."
+  es-419: "Demasiadas direcciones. El máximo es {count}."
+  es-MX: "Demasiadas direcciones. El máximo es {count}."
+  fa: "نشانی‌ها زیادند. حداکثر {count} است."
+  fr: "Trop d’adresses. Le maximum est {count}."
+  he: "יותר מדי כתובות. המקסימום הוא {count}."
+  hi: "बहुत ज़्यादा पते। अधिकतम {count} है।"
+  id: "Terlalu banyak alamat. Maksimal {count}."
+  it: "Troppi indirizzi. Il massimo è {count}."
+  ja: "アドレスが多すぎます。上限は {count} です。"
+  ko: "주소가 너무 많습니다. 최대 {count}개입니다."
+  nl: "Te veel adressen. Het maximum is {count}."
+  pl: "Za dużo adresów. Maksimum to {count}."
+  pt: "Demasiados endereços. O máximo é {count}."
+  pt-BR: "Endereços demais. O máximo é {count}."
+  pt-PT: "Demasiados endereços. O máximo é {count}."
+  ru: "Слишком много адресов. Максимум — {count}."
+  sv: "För många adresser. Det högsta är {count}."
+  sw: "Anwani ni nyingi mno. Kikomo ni {count}."
+  th: "ที่อยู่มากเกินไป สูงสุดคือ {count}"
+  tr: "Çok fazla adres. En fazla {count} olabilir."
+  uk: "Забагато адрес. Максимум — {count}."
+  vi: "Quá nhiều địa chỉ. Tối đa là {count}."
+  zh: "地址过多。最多 {count} 个。"
+  zh-HK: "地址過多。最多 {count} 個。"

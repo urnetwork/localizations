@@ -1,0 +1,42 @@
+description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. The email is larger than that domain's mail server takes from this person's devices. {cap} is the most it takes and {size} is the email's size, such as 1.0 MB. Also what is said of a sent email that did not go there for the same reason."
+source: "{domain} accepts messages only up to {cap} from your devices, and this one is {size}. Send {domain} a smaller message; your other recipients aren’t affected."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+  - name: cap
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "يقبل {domain} من أجهزتك رسائل لا تتجاوز {cap}، وحجم هذه الرسالة {size}. أرسل إلى {domain} رسالة أصغر؛ لا يتأثر المستلمون الآخرون."
+  cs: "{domain} přijímá z vašich zařízení zprávy jen do {cap} a tato má {size}. Pošlete na {domain} menší zprávu; ostatních příjemců se to netýká."
+  de: "{domain} nimmt von deinen Geräten nur Nachrichten bis {cap} an, und diese hat {size}. Schick {domain} eine kleinere Nachricht; deine anderen Empfänger sind nicht betroffen."
+  el: "Το {domain} δέχεται από τις συσκευές σας μηνύματα μόνο έως {cap}, και αυτό είναι {size}. Στείλτε στο {domain} μικρότερο μήνυμα· οι άλλοι παραλήπτες δεν επηρεάζονται."
+  en: "{domain} accepts messages only up to {cap} from your devices, and this one is {size}. Send {domain} a smaller message; your other recipients aren’t affected."
+  es: "{domain} solo acepta de tus dispositivos mensajes de hasta {cap}, y este ocupa {size}. Envía a {domain} un mensaje más pequeño; tus otros destinatarios no se ven afectados."
+  es-419: "{domain} solo acepta de tus dispositivos mensajes de hasta {cap}, y este ocupa {size}. Envía a {domain} un mensaje más pequeño; tus otros destinatarios no se ven afectados."
+  es-MX: "{domain} solo acepta de tus dispositivos mensajes de hasta {cap}, y este ocupa {size}. Envía a {domain} un mensaje más pequeño; tus otros destinatarios no se ven afectados."
+  fa: "{domain} از دستگاه‌های شما فقط پیام‌های تا {cap} را می‌پذیرد و این یکی {size} است. برای {domain} پیام کوچک‌تری بفرستید؛ این بر گیرندگان دیگر اثری ندارد."
+  fr: "{domain} n’accepte de vos appareils que des messages de {cap} au plus, et celui-ci fait {size}. Envoyez à {domain} un message plus petit ; vos autres destinataires ne sont pas concernés."
+  he: "{domain} מקבל מהמכשירים שלכם הודעות של עד {cap} בלבד, וזו בגודל {size}. שלחו אל {domain} הודעה קטנה יותר; הנמענים האחרים לא מושפעים."
+  hi: "{domain} आपके डिवाइसों से केवल {cap} तक के संदेश लेता है, और यह {size} का है। {domain} को छोटा संदेश भेजें; आपके दूसरे प्राप्तकर्ताओं पर असर नहीं पड़ेगा।"
+  id: "{domain} hanya menerima pesan hingga {cap} dari perangkat Anda, dan pesan ini {size}. Kirim pesan yang lebih kecil ke {domain}; penerima lain tidak terpengaruh."
+  it: "{domain} accetta dai tuoi dispositivi solo messaggi fino a {cap}, e questo è di {size}. Invia a {domain} un messaggio più piccolo; gli altri destinatari non sono interessati."
+  ja: "{domain} がお使いのデバイスから受け付けるのは {cap} までのメッセージで、このメッセージは {size} です。{domain} には小さいメッセージを送ってください。ほかの宛先には影響しません。"
+  ko: "{domain}은(는) 내 기기에서 {cap}까지의 메시지만 받는데, 이 메시지는 {size}입니다. {domain}에는 더 작은 메시지를 보내세요. 다른 받는사람에게는 영향이 없습니다."
+  nl: "{domain} accepteert van je apparaten alleen berichten tot {cap}, en dit is {size}. Stuur {domain} een kleiner bericht; je andere ontvangers merken er niets van."
+  pl: "{domain} przyjmuje z Twoich urządzeń wiadomości tylko do {cap}, a ta ma {size}. Wyślij do {domain} mniejszą wiadomość; nie dotyczy to pozostałych odbiorców."
+  pt: "{domain} só aceita dos seus dispositivos mensagens até {cap}, e esta tem {size}. Envie a {domain} uma mensagem mais pequena; os outros destinatários não são afetados."
+  pt-BR: "{domain} só aceita dos seus dispositivos mensagens de até {cap}, e esta tem {size}. Envie a {domain} uma mensagem menor; os outros destinatários não são afetados."
+  pt-PT: "{domain} só aceita dos seus dispositivos mensagens até {cap}, e esta tem {size}. Envie a {domain} uma mensagem mais pequena; os outros destinatários não são afetados."
+  ru: "{domain} принимает с ваших устройств письма только до {cap}, а это — {size}. Отправьте на {domain} письмо поменьше; других получателей это не касается."
+  sv: "{domain} tar bara emot meddelanden på upp till {cap} från dina enheter, och det här är {size}. Skicka ett mindre meddelande till {domain}; dina andra mottagare påverkas inte."
+  sw: "{domain} hupokea kutoka vifaa vyako ujumbe wa hadi {cap} tu, na huu ni {size}. Tuma {domain} ujumbe mdogo zaidi; wapokeaji wako wengine hawaathiriki."
+  th: "{domain} รับข้อความจากอุปกรณ์ของคุณได้ไม่เกิน {cap} และข้อความนี้มีขนาด {size} ส่งข้อความที่เล็กลงให้ {domain} ผู้รับคนอื่นไม่ได้รับผลกระทบ"
+  tr: "{domain}, cihazlarınızdan yalnızca {cap} boyutuna kadar iletileri kabul ediyor; bu ileti {size}. {domain} adresine daha küçük bir ileti gönderin; diğer alıcılarınız etkilenmez."
+  uk: "{domain} приймає з ваших пристроїв листи лише до {cap}, а цей — {size}. Надішліть на {domain} менший лист; інших отримувачів це не стосується."
+  vi: "{domain} chỉ nhận thư tối đa {cap} từ thiết bị của bạn, còn thư này là {size}. Hãy gửi cho {domain} một thư nhỏ hơn; những người nhận khác không bị ảnh hưởng."
+  zh: "{domain} 只接受来自你设备的不超过 {cap} 的邮件，而这封为 {size}。请给 {domain} 发送小一些的邮件；其他收件人不受影响。"
+  zh-HK: "{domain} 只接受來自你裝置、不超過 {cap} 的郵件，而這封為 {size}。請給 {domain} 傳送較小的郵件；其他收件人不受影響。"
