@@ -1,0 +1,38 @@
+description: "Burner search (B5 in DESIGN-UI.md). The named indexer device is offline."
+source: "{device} is offline"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "{device} غير متصل"
+  cs: "{device} je offline"
+  de: "{device} ist offline"
+  el: "Η συσκευή {device} είναι εκτός σύνδεσης"
+  en: "{device} is offline"
+  es: "{device} está sin conexión"
+  es-419: "{device} está sin conexión"
+  es-MX: "{device} está sin conexión"
+  fa: "{device} آفلاین است"
+  fr: "{device} est hors ligne"
+  he: "המכשיר {device} לא מחובר"
+  hi: "{device} ऑफ़लाइन है"
+  id: "{device} sedang offline"
+  it: "{device} è offline"
+  ja: "{device} はオフラインです"
+  ko: "{device} 기기가 오프라인 상태입니다"
+  nl: "{device} is offline"
+  pl: "Urządzenie {device} jest offline"
+  pt: "{device} está offline"
+  pt-BR: "{device} está off-line"
+  pt-PT: "{device} está offline"
+  ru: "Устройство {device} не в сети"
+  sv: "{device} är offline"
+  sw: "{device} hakijaunganishwa"
+  th: "{device} ออฟไลน์"
+  tr: "{device} çevrimdışı"
+  uk: "Пристрій {device} не в мережі"
+  vi: "{device} đang ngoại tuyến"
+  zh: "{device} 已离线"
+  zh-HK: "{device} 已離線"

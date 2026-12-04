@@ -1,0 +1,38 @@
+description: "Burner search (B5 in DESIGN-UI.md). A current number of displayed mail matches."
+source: "Matches shown: {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "النتائج المعروضة: {count}"
+  cs: "Zobrazené shody: {count}"
+  de: "Angezeigte Treffer: {count}"
+  el: "Εμφανιζόμενες αντιστοιχίες: {count}"
+  en: "Matches shown: {count}"
+  es: "Coincidencias mostradas: {count}"
+  es-419: "Coincidencias mostradas: {count}"
+  es-MX: "Coincidencias mostradas: {count}"
+  fa: "موارد مطابق نمایش‌داده‌شده: {count}"
+  fr: "Résultats affichés : {count}"
+  he: "התאמות שמוצגות: {count}"
+  hi: "दिखाए गए नतीजे: {count}"
+  id: "Hasil ditampilkan: {count}"
+  it: "Risultati mostrati: {count}"
+  ja: "表示した一致件数: {count} 件"
+  ko: "표시된 결과: {count}개"
+  nl: "Getoonde overeenkomsten: {count}"
+  pl: "Wyświetlone wyniki: {count}"
+  pt: "Resultados apresentados: {count}"
+  pt-BR: "Resultados exibidos: {count}"
+  pt-PT: "Resultados apresentados: {count}"
+  ru: "Показано совпадений: {count}"
+  sv: "Visade träffar: {count}"
+  sw: "Matokeo yanayoonyeshwa: {count}"
+  th: "ผลที่แสดง: {count}"
+  tr: "Gösterilen eşleşmeler: {count}"
+  uk: "Показано збігів: {count}"
+  vi: "Kết quả được hiển thị: {count}"
+  zh: "显示的匹配项：{count}"
+  zh-HK: "顯示的相符項目：{count}"

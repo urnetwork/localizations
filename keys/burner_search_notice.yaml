@@ -1,0 +1,42 @@
+description: "Burner search (B5 in DESIGN-UI.md). Before asking another member’s indexer, the app names its device, member and the shared mailbox."
+source: "Search more asks {device} ({member}) to search {group} for you. The device sees only the words you search for in that shared inbox."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+  - name: member
+    type: string
+  - name: group
+    type: string
+localizations:
+  ar: "يطلب البحث الموسّع من {device} ({member}) البحث في {group} نيابةً عنك. لا يرى الجهاز إلا الكلمات التي تبحث عنها في صندوق الوارد المشترك هذا."
+  cs: "Rozšířené hledání požádá zařízení {device} ({member}), aby pro vás prohledalo {group}. Zařízení uvidí jen slova hledaná v této sdílené schránce."
+  de: "Bei der erweiterten Suche durchsucht {device} ({member}) für dich {group}. Das Gerät sieht nur die Wörter, nach denen du in diesem gemeinsamen Posteingang suchst."
+  el: "Η διευρυμένη αναζήτηση ζητά από τη συσκευή {device} ({member}) να ψάξει στο {group} για εσάς. Η συσκευή βλέπει μόνο τις λέξεις που αναζητάτε στα συγκεκριμένα κοινόχρηστα εισερχόμενα."
+  en: "Search more asks {device} ({member}) to search {group} for you. The device sees only the words you search for in that shared inbox."
+  es: "La búsqueda ampliada pide a {device} ({member}) que busque por ti en {group}. El dispositivo solo ve las palabras que buscas en esa bandeja compartida."
+  es-419: "La búsqueda ampliada pide a {device} ({member}) que busque por ti en {group}. El dispositivo solo ve las palabras que buscas en esa bandeja compartida."
+  es-MX: "La búsqueda ampliada pide a {device} ({member}) que busque por ti en {group}. El dispositivo solo ve las palabras que buscas en esa bandeja compartida."
+  fa: "جستجوی گسترده از {device} ({member}) می‌خواهد به‌جای شما در {group} جستجو کند. دستگاه فقط واژه‌هایی را می‌بیند که در آن صندوق ورودی مشترک جستجو می‌کنید."
+  fr: "La recherche étendue demande à {device} ({member}) de rechercher dans {group} pour vous. L’appareil ne voit que les mots que vous recherchez dans cette boîte de réception partagée."
+  he: "בחיפוש מורחב, {device} ({member}) יתבקש לחפש בשבילכם ב־{group}. המכשיר רואה רק את המילים שחיפשתם בתיבת הדואר המשותפת הזו."
+  hi: "विस्तृत खोज में {device} ({member}) आपके लिए {group} में खोजता है। उस डिवाइस को केवल वही शब्द दिखते हैं जिन्हें आप उस साझा इनबॉक्स में खोजते हैं।"
+  id: "Pencarian lanjutan meminta {device} ({member}) untuk menelusuri {group} bagi Anda. Perangkat itu hanya melihat kata yang Anda cari di kotak masuk bersama tersebut."
+  it: "La ricerca estesa chiede a {device} ({member}) di cercare in {group} per te. Il dispositivo vede solo le parole che cerchi in quella casella condivisa."
+  ja: "検索を広げると、{device}（{member}）に {group} の検索を依頼します。そのデバイスに表示されるのは、この共有受信トレイで検索する語句だけです。"
+  ko: "검색 범위를 넓히면 {device}({member})에 {group} 검색을 요청합니다. 해당 기기에는 그 공유 받은편지함에서 검색하는 단어만 표시됩니다."
+  nl: "Uitgebreid zoeken vraagt {device} ({member}) om voor jou in {group} te zoeken. Het apparaat ziet alleen de woorden die je in dat gedeelde postvak zoekt."
+  pl: "Wyszukiwanie rozszerzone prosi urządzenie {device} ({member}) o przeszukanie {group}. Urządzenie widzi tylko słowa wyszukiwane w tej współdzielonej skrzynce."
+  pt: "A pesquisa alargada pede a {device} ({member}) que pesquise em {group} por si. O dispositivo só vê as palavras que pesquisa nessa caixa de entrada partilhada."
+  pt-BR: "A busca ampliada pede a {device} ({member}) para pesquisar em {group} por você. O dispositivo só vê as palavras que você busca nessa caixa de entrada compartilhada."
+  pt-PT: "A pesquisa alargada pede a {device} ({member}) que pesquise em {group} por si. O dispositivo só vê as palavras que pesquisa nessa caixa de entrada partilhada."
+  ru: "Расширенный поиск попросит устройство {device} ({member}) выполнить поиск в {group} за вас. Устройство увидит только слова, которые вы ищете в этой общей папке входящих."
+  sv: "En utökad sökning ber {device} ({member}) att söka i {group} åt dig. Enheten ser bara orden du söker efter i den delade inkorgen."
+  sw: "Utafutaji mpana huomba {device} ({member}) ikutafutie katika {group}. Kifaa huona tu maneno unayotafuta kwenye kikasha hicho cha pamoja."
+  th: "การค้นหาเพิ่มเติมขอให้ {device} ({member}) ค้นหาใน {group} ให้คุณ อุปกรณ์จะเห็นเฉพาะคำที่คุณค้นหาในกล่องจดหมายที่แชร์นั้น"
+  tr: "Genişletilmiş arama, {device} ({member}) cihazından sizin için {group} içinde arama yapmasını ister. Cihaz yalnızca o paylaşılan gelen kutusunda aradığınız sözcükleri görür."
+  uk: "Розширений пошук попросить пристрій {device} ({member}) пошукати для вас у {group}. Пристрій бачить лише слова, які ви шукаєте в цій спільній скриньці."
+  vi: "Tìm kiếm mở rộng yêu cầu {device} ({member}) tìm trong {group} giúp bạn. Thiết bị chỉ thấy các từ bạn tìm trong hộp thư đến dùng chung đó."
+  zh: "扩大搜索范围会请 {device}（{member}）为你搜索 {group}。该设备只能看到你在此共享收件箱中搜索的词。"
+  zh-HK: "擴大搜尋範圍會請 {device}（{member}）為你搜尋 {group}。該裝置只會看到你在這個共用收件箱中搜尋的詞語。"

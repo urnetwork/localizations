@@ -1,0 +1,38 @@
+description: "Burner search (B5 in DESIGN-UI.md). The named indexer checked a possible hit and found no match."
+source: "No match found by {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لم يجد {device} مطابقة"
+  cs: "Zařízení {device} nenašlo shodu"
+  de: "{device} hat keinen Treffer gefunden"
+  el: "Η συσκευή {device} δεν βρήκε αντιστοιχία"
+  en: "No match found by {device}"
+  es: "{device} no encontró coincidencias"
+  es-419: "{device} no encontró coincidencias"
+  es-MX: "{device} no encontró coincidencias"
+  fa: "{device} مورد مطابقی پیدا نکرد"
+  fr: "Aucune correspondance trouvée par {device}"
+  he: "לא נמצאה התאמה על ידי {device}"
+  hi: "{device} को कोई मेल खाता नतीजा नहीं मिला"
+  id: "{device} tidak menemukan hasil yang cocok"
+  it: "Nessuna corrispondenza trovata da {device}"
+  ja: "{device} では一致する結果が見つかりませんでした"
+  ko: "{device}에서 일치하는 결과를 찾지 못함"
+  nl: "{device} heeft geen overeenkomst gevonden"
+  pl: "Urządzenie {device} nie znalazło wyniku"
+  pt: "{device} não encontrou correspondências"
+  pt-BR: "{device} não encontrou correspondências"
+  pt-PT: "{device} não encontrou correspondências"
+  ru: "Устройство {device} не нашло совпадений"
+  sv: "{device} hittade ingen träff"
+  sw: "{device} hakikupata inayolingana"
+  th: "{device} ไม่พบผลตรงกัน"
+  tr: "{device} eşleşme bulamadı"
+  uk: "Пристрій {device} не знайшов збігів"
+  vi: "{device} không tìm thấy kết quả khớp"
+  zh: "{device} 未找到匹配项"
+  zh-HK: "{device} 未找到相符項目"

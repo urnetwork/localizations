@@ -1,0 +1,38 @@
+description: "Burner search (B5 in DESIGN-UI.md). The named indexer verified a search hit."
+source: "Verified by {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تحقّق {device} من المطابقة"
+  cs: "Ověřeno zařízením {device}"
+  de: "Von {device} bestätigt"
+  el: "Επαληθεύτηκε από τη συσκευή {device}"
+  en: "Verified by {device}"
+  es: "Verificado por {device}"
+  es-419: "Verificado por {device}"
+  es-MX: "Verificado por {device}"
+  fa: "تأییدشده توسط {device}"
+  fr: "Vérifié par {device}"
+  he: "אומת על ידי {device}"
+  hi: "{device} ने पुष्टि की"
+  id: "Diverifikasi oleh {device}"
+  it: "Verificato da {device}"
+  ja: "{device} が確認済み"
+  ko: "{device}에서 확인함"
+  nl: "Gecontroleerd door {device}"
+  pl: "Zweryfikowano przez {device}"
+  pt: "Verificado por {device}"
+  pt-BR: "Verificado por {device}"
+  pt-PT: "Verificado por {device}"
+  ru: "Проверено устройством {device}"
+  sv: "Verifierad av {device}"
+  sw: "Imethibitishwa na {device}"
+  th: "ยืนยันโดย {device}"
+  tr: "{device} tarafından doğrulandı"
+  uk: "Перевірено пристроєм {device}"
+  vi: "Đã được {device} xác minh"
+  zh: "由 {device} 验证"
+  zh-HK: "由 {device} 驗證"
