@@ -1,0 +1,107 @@
+description: "A list of mail in the Burner tab (B3 and B4 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. How many files came with an email."
+source: "{count} attachments"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا مرفقات"
+    one: "مرفق واحد"
+    two: "مرفقان"
+    few: "{count} مرفقات"
+    many: "{count} مرفقًا"
+    other: "{count} مرفق"
+  cs:
+    one: "{count} příloha"
+    few: "{count} přílohy"
+    many: "{count} přílohy"
+    other: "{count} příloh"
+  de:
+    one: "{count} Anhang"
+    other: "{count} Anhänge"
+  el:
+    one: "{count} συνημμένο"
+    other: "{count} συνημμένα"
+  en:
+    one: "{count} attachment"
+    other: "{count} attachments"
+  es:
+    one: "{count} archivo adjunto"
+    other: "{count} archivos adjuntos"
+  es-419:
+    one: "{count} archivo adjunto"
+    other: "{count} archivos adjuntos"
+  es-MX:
+    one: "{count} archivo adjunto"
+    other: "{count} archivos adjuntos"
+  fa:
+    one: "{count} پیوست"
+    other: "{count} پیوست"
+  fr:
+    one: "{count} pièce jointe"
+    other: "{count} pièces jointes"
+  he:
+    one: "קובץ מצורף אחד"
+    two: "{count} קבצים מצורפים"
+    many: "{count} קבצים מצורפים"
+    other: "{count} קבצים מצורפים"
+  hi:
+    one: "{count} अटैचमेंट"
+    other: "{count} अटैचमेंट"
+  id:
+    other: "{count} lampiran"
+  it:
+    one: "{count} allegato"
+    other: "{count} allegati"
+  ja:
+    other: "添付ファイル {count} 件"
+  ko:
+    other: "첨부파일 {count}개"
+  nl:
+    one: "{count} bijlage"
+    other: "{count} bijlagen"
+  pl:
+    one: "{count} załącznik"
+    few: "{count} załączniki"
+    many: "{count} załączników"
+    other: "{count} załącznika"
+  pt:
+    one: "{count} anexo"
+    other: "{count} anexos"
+  pt-BR:
+    one: "{count} anexo"
+    other: "{count} anexos"
+  pt-PT:
+    one: "{count} anexo"
+    other: "{count} anexos"
+  ru:
+    one: "{count} вложение"
+    few: "{count} вложения"
+    many: "{count} вложений"
+    other: "{count} вложения"
+  sv:
+    one: "{count} bilaga"
+    other: "{count} bilagor"
+  sw:
+    one: "Kiambatisho {count}"
+    other: "Viambatisho {count}"
+  th:
+    other: "ไฟล์แนบ {count} รายการ"
+  tr:
+    one: "{count} ek"
+    other: "{count} ek"
+  uk:
+    one: "{count} вкладення"
+    few: "{count} вкладення"
+    many: "{count} вкладень"
+    other: "{count} вкладення"
+  vi:
+    other: "{count} tệp đính kèm"
+  zh:
+    other: "{count} 个附件"
+  zh-HK:
+    other: "{count} 個附件"

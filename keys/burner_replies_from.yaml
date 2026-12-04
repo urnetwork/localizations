@@ -1,0 +1,38 @@
+description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Which of the person's addresses an answer would come from. The placeholder is the address."
+source: "Replies go out from {address}"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "تُرسل الردود من {address}"
+  cs: "Odpovědi odejdou z {address}"
+  de: "Antworten gehen von {address} aus"
+  el: "Οι απαντήσεις φεύγουν από {address}"
+  en: "Replies go out from {address}"
+  es: "Las respuestas salen de {address}"
+  es-419: "Las respuestas salen de {address}"
+  es-MX: "Las respuestas salen de {address}"
+  fa: "پاسخ‌ها از {address} فرستاده می‌شوند"
+  fr: "Les réponses partent de {address}"
+  he: "תשובות יוצאות מ-{address}"
+  hi: "जवाब {address} से जाते हैं"
+  id: "Balasan dikirim dari {address}"
+  it: "Le risposte partono da {address}"
+  ja: "返信は {address} から送られます"
+  ko: "답장은 {address}에서 보내집니다"
+  nl: "Antwoorden gaan uit van {address}"
+  pl: "Odpowiedzi wychodzą z {address}"
+  pt: "As respostas saem de {address}"
+  pt-BR: "As respostas saem de {address}"
+  pt-PT: "As respostas saem de {address}"
+  ru: "Ответы уходят с {address}"
+  sv: "Svar skickas från {address}"
+  sw: "Majibu hutoka {address}"
+  th: "คำตอบจะส่งจาก {address}"
+  tr: "Yanıtlar {address} adresinden gider"
+  uk: "Відповіді йдуть з {address}"
+  vi: "Thư trả lời gửi từ {address}"
+  zh: "回复将从 {address} 发出"
+  zh-HK: "回覆會從 {address} 寄出"

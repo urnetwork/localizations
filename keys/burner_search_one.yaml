@@ -1,0 +1,38 @@
+description: "A list of mail in the Burner tab (B3 and B4 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. The search row over one inbox. A tap opens search of that inbox. The placeholder is its address, such as sam@."
+source: "Search {address}"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "البحث في {address}"
+  cs: "Hledat v {address}"
+  de: "{address} durchsuchen"
+  el: "Αναζήτηση στο {address}"
+  en: "Search {address}"
+  es: "Buscar en {address}"
+  es-419: "Buscar en {address}"
+  es-MX: "Buscar en {address}"
+  fa: "جستجو در {address}"
+  fr: "Rechercher dans {address}"
+  he: "חיפוש ב-{address}"
+  hi: "{address} में खोजें"
+  id: "Cari di {address}"
+  it: "Cerca in {address}"
+  ja: "{address} を検索"
+  ko: "{address} 검색"
+  nl: "{address} doorzoeken"
+  pl: "Szukaj w {address}"
+  pt: "Procurar em {address}"
+  pt-BR: "Buscar em {address}"
+  pt-PT: "Procurar em {address}"
+  ru: "Искать в {address}"
+  sv: "Sök i {address}"
+  sw: "Tafuta katika {address}"
+  th: "ค้นหาใน {address}"
+  tr: "{address} içinde ara"
+  uk: "Шукати в {address}"
+  vi: "Tìm trong {address}"
+  zh: "搜索 {address}"
+  zh-HK: "搜尋 {address}"

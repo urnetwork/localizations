@@ -1,0 +1,38 @@
+description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Which of the person's addresses the email came to. The placeholder is the address."
+source: "To {address}"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "إلى {address}"
+  cs: "Komu: {address}"
+  de: "An {address}"
+  el: "Προς {address}"
+  en: "To {address}"
+  es: "Para {address}"
+  es-419: "Para {address}"
+  es-MX: "Para {address}"
+  fa: "به {address}"
+  fr: "À {address}"
+  he: "אל {address}"
+  hi: "{address} को"
+  id: "Ke {address}"
+  it: "A {address}"
+  ja: "宛先: {address}"
+  ko: "받는 주소: {address}"
+  nl: "Aan {address}"
+  pl: "Do: {address}"
+  pt: "Para {address}"
+  pt-BR: "Para {address}"
+  pt-PT: "Para {address}"
+  ru: "Кому: {address}"
+  sv: "Till {address}"
+  sw: "Kwa {address}"
+  th: "ถึง {address}"
+  tr: "Alıcı: {address}"
+  uk: "Кому: {address}"
+  vi: "Đến {address}"
+  zh: "发至 {address}"
+  zh-HK: "寄至 {address}"

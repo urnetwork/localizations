@@ -1,0 +1,38 @@
+description: "The Spam folder of an inbox in the Burner tab (B20 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Why an email is there: the person's own spam filter, and how sure it was. The placeholder is a percentage, such as 97%."
+source: "Your filter, {percent} sure"
+platforms:
+  - android
+placeholders:
+  - name: percent
+    type: string
+localizations:
+  ar: "المرشّح لديك، متأكد بنسبة {percent}"
+  cs: "Váš filtr, jistota {percent}"
+  de: "Dein Filter, zu {percent} sicher"
+  el: "Το φίλτρο σας, {percent} βέβαιο"
+  en: "Your filter, {percent} sure"
+  es: "Tu filtro, {percent} de seguridad"
+  es-419: "Tu filtro, {percent} de seguridad"
+  es-MX: "Tu filtro, {percent} de seguridad"
+  fa: "فیلتر شما، {percent} مطمئن"
+  fr: "Votre filtre, sûr à {percent}"
+  he: "המסנן שלכם, {percent} ודאות"
+  hi: "आपका फ़िल्टर, {percent} निश्चित"
+  id: "Filter Anda, {percent} yakin"
+  it: "Il tuo filtro, sicuro al {percent}"
+  ja: "フィルター、確度 {percent}"
+  ko: "내 필터, 확신도 {percent}"
+  nl: "Jouw filter, {percent} zeker"
+  pl: "Twój filtr, pewność {percent}"
+  pt: "O seu filtro, {percent} de certeza"
+  pt-BR: "Seu filtro, {percent} de certeza"
+  pt-PT: "O seu filtro, {percent} de certeza"
+  ru: "Ваш фильтр, уверенность {percent}"
+  sv: "Ditt filter, {percent} säkert"
+  sw: "Kichujio chako, uhakika {percent}"
+  th: "ตัวกรองของคุณ มั่นใจ {percent}"
+  tr: "Filtreniz, {percent} emin"
+  uk: "Ваш фільтр, упевненість {percent}"
+  vi: "Bộ lọc của bạn, chắc {percent}"
+  zh: "你的过滤器，{percent} 确定"
+  zh-HK: "你的過濾器，{percent} 確定"
