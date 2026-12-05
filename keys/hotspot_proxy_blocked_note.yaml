@@ -1,0 +1,38 @@
+description: "Hotspot proxy screen: the muted note under Blocked devices. A block is on the device's address, so a blocked device that the hotspot gives another address (or that changes its hardware address) is not blocked."
+source: "A blocked device that gets a new address can connect again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "يمكن للجهاز المحظور الاتصال مجددًا إذا حصل على عنوان جديد."
+  cs: "Blokované zařízení, které získá novou adresu, se může znovu připojit."
+  de: "Ein blockiertes Gerät, das eine neue Adresse bekommt, kann sich wieder verbinden."
+  el: "Μια αποκλεισμένη συσκευή που παίρνει νέα διεύθυνση μπορεί να συνδεθεί ξανά."
+  en: "A blocked device that gets a new address can connect again."
+  es: "Un dispositivo bloqueado que obtiene una dirección nueva puede volver a conectarse."
+  es-419: "Un dispositivo bloqueado que obtiene una dirección nueva puede volver a conectarse."
+  es-MX: "Un dispositivo bloqueado que obtiene una dirección nueva puede volver a conectarse."
+  fa: "دستگاه مسدودشده‌ای که نشانی جدیدی بگیرد، می‌تواند دوباره وصل شود."
+  fr: "Un appareil bloqué qui obtient une nouvelle adresse peut se reconnecter."
+  he: "מכשיר חסום שמקבל כתובת חדשה יכול להתחבר שוב."
+  hi: "ब्लॉक किया गया डिवाइस नया पता मिलने पर फिर से कनेक्ट हो सकता है।"
+  id: "Perangkat yang diblokir dapat terhubung lagi jika mendapat alamat baru."
+  it: "Un dispositivo bloccato che ottiene un nuovo indirizzo può riconnettersi."
+  ja: "ブロックしたデバイスも、新しいアドレスを取得すると再び接続できます。"
+  ko: "차단된 기기가 새 주소를 받으면 다시 연결할 수 있습니다."
+  nl: "Een geblokkeerd apparaat dat een nieuw adres krijgt, kan weer verbinding maken."
+  pl: "Zablokowane urządzenie, które otrzyma nowy adres, może połączyć się ponownie."
+  pt: "Um dispositivo bloqueado que obtenha um novo endereço pode voltar a ligar-se."
+  pt-BR: "Um dispositivo bloqueado que receber um novo endereço pode se conectar novamente."
+  pt-PT: "Um dispositivo bloqueado que obtenha um novo endereço pode voltar a ligar-se."
+  ru: "Заблокированное устройство, получившее новый адрес, сможет подключиться снова."
+  sv: "En blockerad enhet som får en ny adress kan ansluta igen."
+  sw: "Kifaa kilichozuiwa kinachopata anwani mpya kinaweza kuunganisha tena."
+  th: "อุปกรณ์ที่ถูกบล็อกซึ่งได้รับที่อยู่ใหม่จะเชื่อมต่อได้อีกครั้ง"
+  tr: "Engellenen bir cihaz yeni bir adres alırsa yeniden bağlanabilir."
+  uk: "Заблокований пристрій, який отримає нову адресу, зможе підключитися знову."
+  vi: "Thiết bị bị chặn nếu nhận được địa chỉ mới thì có thể kết nối lại."
+  zh: "被阻止的设备获得新地址后可以再次连接。"
+  zh-HK: "被封鎖的裝置取得新地址後可以再次連接。"
