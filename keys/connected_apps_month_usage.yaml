@@ -1,0 +1,40 @@
+description: "Account Connected apps (A5): the paid data this site used in the reported UTC month. {bytes} is a formatted size including its unit, and {month} is a localized month and year."
+source: "{bytes} of paid data in {month}"
+platforms:
+  - android
+placeholders:
+  - name: bytes
+    type: string
+  - name: month
+    type: string
+localizations:
+  ar: "{bytes} من البيانات المدفوعة في {month}"
+  cs: "{bytes} placených dat za {month}"
+  de: "{bytes} bezahlte Daten im {month}"
+  el: "{bytes} πληρωμένων δεδομένων τον μήνα {month}"
+  en: "{bytes} of paid data in {month}"
+  es: "{bytes} de datos pagados en {month}"
+  es-419: "{bytes} de datos pagados en {month}"
+  es-MX: "{bytes} de datos pagados en {month}"
+  fa: "{bytes} داده پرداخت‌شده در {month}"
+  fr: "{bytes} de données payées en {month}"
+  he: "{bytes} של נתונים בתשלום בחודש {month}"
+  hi: "{month} में {bytes} का सशुल्क डेटा"
+  id: "{bytes} data berbayar pada {month}"
+  it: "{bytes} di dati pagati a {month}"
+  ja: "{month}に支払ったデータ通信量は{bytes}"
+  ko: "{month}에 결제한 데이터 {bytes}"
+  nl: "{bytes} aan betaalde data in {month}"
+  pl: "{bytes} opłaconych danych za {month}"
+  pt: "{bytes} de dados pagos em {month}"
+  pt-BR: "{bytes} de dados pagos em {month}"
+  pt-PT: "{bytes} de dados pagos em {month}"
+  ru: "{bytes} оплаченных данных за {month}"
+  sv: "{bytes} betald data i {month}"
+  sw: "{bytes} za data iliyolipiwa katika {month}"
+  th: "ข้อมูลที่ชำระแล้ว {bytes} ในเดือน {month}"
+  tr: "{month} döneminde ödenen veri: {bytes}"
+  uk: "{bytes} оплачених даних за {month}"
+  vi: "{bytes} dữ liệu đã trả phí trong {month}"
+  zh: "{month}的已付费流量为 {bytes}"
+  zh-HK: "{month}的已付費流量為 {bytes}"
