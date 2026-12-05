@@ -91,12 +91,13 @@ test("Disconnect and Allow read as buttons on a device in Czech and Ukrainian", 
 });
 
 // Shown under the notify switch while the system blocks the app's
-// notifications, over a button to the system's notification settings (owner,
-// 2026-12-05).
+// notifications (the controller's GetNotificationsBlocked), over a button to
+// the system's notification settings: the interface's two strings (sdk
+// PROXY-DEVICES.md, owner 2026-12-05).
 test("the blocked notifications line and its settings button, in the four apps and every locale", () => {
 	const english = {
-		hotspot_proxy_notifications_blocked: "Notifications are off for URnetwork, so you won't see when a device joins.",
-		hotspot_proxy_notification_settings: "Notification settings",
+		hotspot_proxy_notifications_blocked: "Notifications are off for URnetwork. Turn them on in Settings to be told when a device joins.",
+		hotspot_proxy_open_notification_settings: "Open Settings",
 	};
 	for (const [id, en] of Object.entries(english)) {
 		const k = keys.get(id);
