@@ -68,6 +68,54 @@ test("apple shows the two shared texts from the older keys", () => {
 	}
 });
 
+// The device sheet's buttons on apple are the older keys' labels, so they read
+// as a button that acts on the device: Czech a verb, not the noun "Odpojení",
+// and Ukrainian the transitive verb, not the reflexive "Відключитися" (owner,
+// 2026-12-05); the VPN's Disconnect reads the same, and the other apps' device
+// buttons agree.
+test("Disconnect and Allow read as buttons on a device in Czech and Ukrainian", () => {
+	const labels = {
+		disconnect: { cs: "Odpojit", uk: "Відключити" },
+		direct_update_allow: { cs: "Povolit", uk: "Дозволити" },
+	};
+	for (const [id, want] of Object.entries(labels)) {
+		for (const [loc, label] of Object.entries(want)) {
+			assert.equal(keys.get(id).localizations[loc], label, `${id}[${loc}]`);
+		}
+	}
+	for (const [id, appleId] of Object.entries(APPLE_SHARED)) {
+		for (const loc of ["cs", "uk"]) {
+			assert.equal(keys.get(id).localizations[loc], keys.get(appleId).localizations[loc], `${id}[${loc}]`);
+		}
+	}
+});
+
+// Shown under the notify switch while the system blocks the app's
+// notifications, over a button to the system's notification settings (owner,
+// 2026-12-05).
+test("the blocked notifications line and its settings button, in the four apps and every locale", () => {
+	const english = {
+		hotspot_proxy_notifications_blocked: "Notifications are off for URnetwork, so you won't see when a device joins.",
+		hotspot_proxy_notification_settings: "Notification settings",
+	};
+	for (const [id, en] of Object.entries(english)) {
+		const k = keys.get(id);
+		assert.ok(k, `${id} is missing`);
+		assert.deepEqual([...k.platforms].sort(), APPS, `${id} platforms`);
+		assert.equal(k.source, en, `${id} source`);
+		assert.equal(k.localizations.en, en, `${id} en`);
+		assert.deepEqual(k.placeholders, [], `${id} placeholders`);
+		for (const loc of LOCALES) {
+			const v = k.localizations[loc];
+			assert.ok(v, `${id}[${loc}] is missing`);
+			assert.doesNotMatch(v, /[{}%]/, `${id}[${loc}]`);
+		}
+	}
+	for (const loc of LOCALES) {
+		assert.ok(keys.get("hotspot_proxy_notifications_blocked").localizations[loc].includes("URnetwork"), `[${loc}] names URnetwork`);
+	}
+});
+
 test("apple keys each string by the literal its Text or notification uses", () => {
 	const sources = {
 		hotspot_proxy_device_count_full: "%lld of %lld devices",
