@@ -1,6 +1,7 @@
 description: "Title of the Appearance setting in Settings, above a three-part control with Dark, Light and Auto. It chooses whether the app uses its dark colors, its light colors, or follows the device's light or dark setting."
 source: "Appearance"
-platforms: []
+platforms:
+  - windows
 localizations:
   ar: "المظهر"
   cs: "Vzhled"

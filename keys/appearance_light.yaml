@@ -1,6 +1,7 @@
 description: "One of the three choices of the Appearance setting in Settings (Dark, Light and Auto, side by side in one row): the app always uses its light colors. Keep it short: the three choices share one row."
 source: "Light"
-platforms: []
+platforms:
+  - windows
 localizations:
   ar: "فاتح"
   cs: "Světlý"
