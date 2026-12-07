@@ -1,0 +1,38 @@
+description: "Android Bot Sessions (T9 in DESIGN-UI.md). The returned session result count, even when the search was incomplete."
+source: "Returned matches: {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "النتائج المطابقة المُعادة: {count}"
+  cs: "Nalezené shody: {count}"
+  de: "Gefundene Treffer: {count}"
+  el: "Αποτελέσματα που βρέθηκαν: {count}"
+  en: "Returned matches: {count}"
+  es: "Coincidencias devueltas: {count}"
+  es-419: "Coincidencias devueltas: {count}"
+  es-MX: "Coincidencias devueltas: {count}"
+  fa: "نتایج منطبقِ برگشتی: {count}"
+  fr: "Résultats trouvés : {count}"
+  he: "תוצאות שהוחזרו: {count}"
+  hi: "मिले नतीजे: {count}"
+  id: "Hasil yang ditemukan: {count}"
+  it: "Corrispondenze trovate: {count}"
+  ja: "一致した件数: {count}"
+  ko: "반환된 검색 결과: {count}"
+  nl: "Gevonden resultaten: {count}"
+  pl: "Znalezione wyniki: {count}"
+  pt: "Resultados devolvidos: {count}"
+  pt-BR: "Resultados retornados: {count}"
+  pt-PT: "Resultados devolvidos: {count}"
+  ru: "Найдено совпадений: {count}"
+  sv: "Hittade träffar: {count}"
+  sw: "Matokeo yaliyopatikana: {count}"
+  th: "จำนวนผลลัพธ์ที่พบ: {count}"
+  tr: "Bulunan eşleşmeler: {count}"
+  uk: "Знайдено збігів: {count}"
+  vi: "Kết quả tìm được: {count}"
+  zh: "返回的匹配项：{count}"
+  zh-HK: "傳回的相符項目：{count}"
