@@ -3,6 +3,7 @@ source: "%lld providers"
 platforms:
   - apple
   - android
+  - windows
 placeholders:
   - name: count
     type: int

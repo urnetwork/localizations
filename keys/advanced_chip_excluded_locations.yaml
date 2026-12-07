@@ -3,6 +3,7 @@ source: "%lld regions excluded"
 platforms:
   - android
   - apple
+  - windows
 placeholders:
   - name: count
     type: int
