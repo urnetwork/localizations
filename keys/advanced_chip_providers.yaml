@@ -1,0 +1,38 @@
+description: "Connect drawer, the Advanced row: a small chip that summarizes the provider range the user chose, as in '3–6 providers': {min} is the fewest and {max} the most providers the connection keeps; {max} is always 2 to 10. Not a plural key, since Apple would pick the form by {min}: where the noun must agree with a number, write it as a label before the range ('Providers: 3–6'). Keep it short: it sits in a small pill beside other chips."
+source: "%lld–%lld providers"
+placeholders:
+  - name: min
+    type: int
+  - name: max
+    type: int
+localizations:
+  ar: "المزوّدون: {min}–{max}"
+  cs: "Poskytovatelé: {min}–{max}"
+  de: "{min}–{max} Anbieter"
+  el: "{min}–{max} πάροχοι"
+  en: "{min}–{max} providers"
+  es: "{min}–{max} proveedores"
+  es-419: "{min}–{max} proveedores"
+  es-MX: "{min}–{max} proveedores"
+  fa: "{min}–{max} ارائه‌دهنده"
+  fr: "{min}–{max} fournisseurs"
+  he: "{min}–{max} ספקים"
+  hi: "{min}–{max} प्रदाता"
+  id: "{min}–{max} penyedia"
+  it: "{min}–{max} provider"
+  ja: "{min}〜{max} プロバイダー"
+  ko: "제공자 {min}~{max}개"
+  nl: "{min}–{max} providers"
+  pl: "Dostawcy: {min}–{max}"
+  pt: "{min}–{max} fornecedores"
+  pt-BR: "{min}–{max} provedores"
+  pt-PT: "{min}–{max} fornecedores"
+  ru: "Провайдеры: {min}–{max}"
+  sv: "{min}–{max} leverantörer"
+  sw: "Watoa huduma {min}–{max}"
+  th: "ผู้ให้บริการ {min}–{max} ราย"
+  tr: "{min}–{max} sağlayıcı"
+  uk: "Провайдери: {min}–{max}"
+  vi: "{min}–{max} nhà cung cấp"
+  zh: "{min}–{max} 个提供商"
+  zh-HK: "{min}–{max} 個供應商"

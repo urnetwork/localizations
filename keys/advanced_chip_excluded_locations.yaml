@@ -1,0 +1,105 @@
+description: "Connect drawer, the Advanced row: a small chip that counts the places (countries, regions, cities) in the user's Excluded exit locations list, as in '2 regions excluded'. Keep it short."
+source: "%lld regions excluded"
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} منطقة مستبعدة"
+    one: "منطقة واحدة مستبعدة"
+    two: "منطقتان مستبعدتان"
+    few: "{count} مناطق مستبعدة"
+    many: "{count} منطقة مستبعدة"
+    other: "{count} منطقة مستبعدة"
+  cs:
+    one: "{count} vyloučený region"
+    few: "{count} vyloučené regiony"
+    many: "{count} vyloučeného regionu"
+    other: "{count} vyloučených regionů"
+  de:
+    one: "{count} Region ausgeschlossen"
+    other: "{count} Regionen ausgeschlossen"
+  el:
+    one: "{count} εξαιρεμένη περιοχή"
+    other: "{count} εξαιρεμένες περιοχές"
+  en:
+    one: "{count} region excluded"
+    other: "{count} regions excluded"
+  es:
+    one: "{count} región excluida"
+    other: "{count} regiones excluidas"
+  es-419:
+    one: "{count} región excluida"
+    other: "{count} regiones excluidas"
+  es-MX:
+    one: "{count} región excluida"
+    other: "{count} regiones excluidas"
+  fa:
+    one: "{count} منطقهٔ مستثناشده"
+    other: "{count} منطقهٔ مستثناشده"
+  fr:
+    one: "{count} région exclue"
+    other: "{count} régions exclues"
+  he:
+    one: "{count} אזור מוחרג"
+    two: "{count} אזורים מוחרגים"
+    many: "{count} אזורים מוחרגים"
+    other: "{count} אזורים מוחרגים"
+  hi:
+    one: "{count} क्षेत्र बाहर रखा गया"
+    other: "{count} क्षेत्र बाहर रखे गए"
+  id:
+    other: "{count} wilayah dikecualikan"
+  it:
+    one: "{count} regione esclusa"
+    other: "{count} regioni escluse"
+  ja:
+    other: "{count} 地域を除外"
+  ko:
+    other: "제외된 지역 {count}개"
+  nl:
+    one: "{count} regio uitgesloten"
+    other: "{count} regio's uitgesloten"
+  pl:
+    one: "{count} wykluczony region"
+    few: "{count} wykluczone regiony"
+    many: "{count} wykluczonych regionów"
+    other: "Wykluczone regiony: {count}"
+  pt:
+    one: "{count} região excluída"
+    other: "{count} regiões excluídas"
+  pt-BR:
+    one: "{count} região excluída"
+    other: "{count} regiões excluídas"
+  pt-PT:
+    one: "{count} região excluída"
+    other: "{count} regiões excluídas"
+  ru:
+    one: "{count} регион исключён"
+    few: "{count} региона исключены"
+    many: "{count} регионов исключено"
+    other: "Исключено регионов: {count}"
+  sv:
+    one: "{count} region utesluten"
+    other: "{count} regioner uteslutna"
+  sw:
+    one: "Eneo {count} limeondolewa"
+    other: "Maeneo {count} yameondolewa"
+  th:
+    other: "ยกเว้น {count} ภูมิภาค"
+  tr:
+    one: "{count} bölge hariç tutuldu"
+    other: "{count} bölge hariç tutuldu"
+  uk:
+    one: "{count} регіон виключено"
+    few: "{count} регіони виключено"
+    many: "{count} регіонів виключено"
+    other: "Виключено регіонів: {count}"
+  vi:
+    other: "{count} khu vực bị loại trừ"
+  zh:
+    other: "已排除 {count} 个地区"
+  zh-HK:
+    other: "已排除 {count} 個地區"
