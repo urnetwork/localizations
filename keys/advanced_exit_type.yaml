@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the heading of the section with the Residential exits only and Unique IP switches, which choose what kind of exit (the provider whose internet connection the traffic leaves from) the connection uses."
 source: "Exit type"
+platforms:
+  - apple
 localizations:
   ar: "نوع المخرج"
   cs: "Typ výstupu"

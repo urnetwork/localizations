@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the label of the row that picks the backup exit (a provider or a location) Fixed IP uses if its own exit goes offline; its value is None or the backup's name."
 source: "Backup exit"
+platforms:
+  - apple
 localizations:
   ar: "مخرج احتياطي"
   cs: "Záložní výstup"

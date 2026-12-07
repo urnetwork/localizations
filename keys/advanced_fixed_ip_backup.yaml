@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the heading of the section that picks a backup exit for Fixed IP, used only if the fixed exit goes offline; also the chip on the Advanced row while a backup is set. Use the same name for Fixed IP as the Fixed IP switch of the connect drawer (the fixed_ip key)."
 source: "Fixed IP backup"
+platforms:
+  - apple
 localizations:
   ar: "احتياطي IP ثابت"
   cs: "Záloha pevné IP"
