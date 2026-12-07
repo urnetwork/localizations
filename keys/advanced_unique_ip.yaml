@@ -1,5 +1,7 @@
 description: "Advanced provider settings (a screen opened from the connect drawer): the label of a Pro switch that asks for an exit IP address no other device in the user's network uses; also the chip on the Advanced row while it is on. Keep the term IP."
 source: "Unique IP"
+platforms:
+  - android
 localizations:
   ar: "IP فريد"
   cs: "Unikátní IP"

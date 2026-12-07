@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the label beside a − / + stepper that sets the fewest providers (exits) the connection keeps connected in Web and Streaming mode."
 source: "Fewest providers"
+platforms:
+  - android
 localizations:
   ar: "الحد الأدنى من المزودين"
   cs: "Minimum poskytovatelů"
