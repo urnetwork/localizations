@@ -1,0 +1,38 @@
+description: "Setup help email, update branch: the reader's app on {platform} is older than the release with the connection fixes, so the button is \"Get the new version\" (email_re_cta_update), which opens the store listing or the download page. {platform} as in email_setup_step: keep the \"on your {platform}\" frame (the server writes the device word in the locative in cs, pl, ru and uk). Connect is the `connect` key's word."
+source: "The URnetwork app on your {platform} is an older version. Get the new version, then open it and tap Connect."
+platforms:
+  - email
+placeholders:
+  - name: platform
+    type: string
+localizations:
+  en: "The URnetwork app on your {platform} is an older version. Get the new version, then open it and tap Connect."
+  ar: "تطبيق URnetwork على {platform} لديك إصدار قديم. احصل على الإصدار الجديد، ثم افتحه واضغط على «اربط»."
+  cs: "Na vašem {platform} máte starší verzi aplikace URnetwork. Stáhněte si novou verzi, otevřete ji a klepněte na Připojit."
+  de: "Die URnetwork-App auf deinem {platform} ist eine ältere Version. Hol dir die neue Version, öffne sie dann und tippe auf „Verbinde“."
+  el: "Η εφαρμογή URnetwork στο {platform} σου είναι παλαιότερη έκδοση. Κατέβασε τη νέα έκδοση, μετά άνοιξέ την και πάτησε Σύνδεση."
+  es: "La app de URnetwork en tu {platform} es una versión anterior. Obtén la nueva versión, ábrela y toca Conecta."
+  es-419: "La app de URnetwork en tu {platform} es una versión anterior. Obtén la nueva versión, ábrela y toca Conecta."
+  es-MX: "La app de URnetwork en tu {platform} es una versión anterior. Obtén la nueva versión, ábrela y toca Conecta."
+  fa: "برنامهٔ URnetwork روی {platform} شما نسخهٔ قدیمی است. نسخهٔ جدید را دریافت کنید، سپس آن را باز کنید و روی «اتصال» بزنید."
+  fr: "L'app URnetwork sur ton {platform} est une ancienne version. Installe la nouvelle version, puis ouvre-la et appuie sur Connecte."
+  he: "האפליקציה של URnetwork ב{platform} שלך היא גרסה ישנה. מורידים את הגרסה החדשה, פותחים אותה ומקישים על התחבר."
+  hi: "आपके {platform} पर URnetwork ऐप का पुराना संस्करण है। नया संस्करण पाएं, फिर उसे खोलें और कनेक्ट करें पर टैप करें।"
+  id: "Aplikasi URnetwork di {platform} kamu versi lama. Dapatkan versi barunya, lalu buka dan ketuk Hubungkan."
+  it: "L'app URnetwork sul tuo {platform} è una versione precedente. Scarica la nuova versione, poi aprila e tocca Connetti."
+  ja: "お使いの {platform} の URnetwork アプリは古いバージョンです。新しいバージョンを入手してから開き、「接続」をタップしてください。"
+  ko: "{platform}에 있는 URnetwork 앱은 이전 버전입니다. 새 버전을 받은 다음 앱을 열고 연결을 누르세요."
+  nl: "De URnetwork-app op je {platform} is een oudere versie. Download de nieuwe versie, open die en tik op Verbinden."
+  pl: "Na twoim {platform} jest starsza wersja aplikacji URnetwork. Pobierz nową wersję, a potem otwórz ją i dotknij Połącz."
+  pt: "O app da URnetwork no seu {platform} é uma versão antiga. Baixe a nova versão, depois abra e toque em Conecte."
+  pt-BR: "O app da URnetwork no seu {platform} é uma versão antiga. Baixe a nova versão, depois abra e toque em Conecte."
+  pt-PT: "A app da URnetwork no seu {platform} é uma versão antiga. Obtenha a nova versão, depois abra-a e toque em Ligar."
+  ru: "На вашем {platform} установлена устаревшая версия приложения URnetwork. Скачайте новую версию, затем откройте её и нажмите «Подключить»."
+  sv: "URnetwork-appen på din {platform} är en äldre version. Hämta den nya versionen, öppna den och tryck sedan på Anslut."
+  sw: "Programu ya URnetwork kwenye {platform} yako ni toleo la zamani. Pata toleo jipya, kisha ulifungue na ugonge Unganisha."
+  th: "แอป URnetwork บน {platform} ของคุณเป็นเวอร์ชันเก่า รับเวอร์ชันใหม่ แล้วเปิดแอปและแตะ เชื่อมต่อ"
+  tr: "{platform} cihazınızdaki URnetwork uygulaması eski bir sürüm. Yeni sürümü indirin, ardından açıp “Bağlan”a dokunun."
+  uk: "На вашому {platform} встановлено застарілу версію застосунку URnetwork. Завантажте нову версію, потім відкрийте її і натисніть «Підключитися»."
+  vi: "Ứng dụng URnetwork trên {platform} của bạn là phiên bản cũ. Hãy tải phiên bản mới, rồi mở ứng dụng và chạm Kết nối."
+  zh: "你的 {platform} 上的 URnetwork 应用是旧版本。请获取新版本，然后打开它，点按“连接”。"
+  zh-HK: "你的 {platform} 上的 URnetwork 應用程式是舊版本。請取得新版本，然後打開它，點按「連接」。"

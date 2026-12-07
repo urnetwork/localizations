@@ -1,0 +1,42 @@
+description: "Status line on the account and plan screens while the account is in a store's free trial (App Store, Google Play or card), when the customer has turned off renewal: the plan ends with the trial and nothing is charged. \"Free trial\" is the plan's state (the account is on a free trial), not a plan name: use the free trial word of offer_timeline_trial_starts. {date} is the day the trial ends, formatted by the app for the reader's locale. It = the plan."
+source: "Free trial ends %@. It won't renew, so you won't be charged."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تنتهي التجربة المجانية في {date}. لن تتجدد خطتك، لذا لن يتم تحصيل أي رسوم منك."
+  cs: "Zkušební období zdarma končí {date}. Váš plán se neobnoví, takže vám nebude nic účtováno."
+  de: "Die kostenlose Testphase endet am {date}. Dein Plan verlängert sich nicht, daher wird dir nichts berechnet."
+  el: "Η δωρεάν δοκιμή λήγει στις {date}. Το πρόγραμμά σας δεν θα ανανεωθεί, οπότε δεν θα χρεωθείτε."
+  en: "Free trial ends {date}. It won't renew, so you won't be charged."
+  es: "La prueba gratuita termina el {date}. Tu plan no se renovará, así que no se te cobrará nada."
+  es-419: "La prueba gratuita termina el {date}. Tu plan no se renovará, así que no se te cobrará nada."
+  es-MX: "La prueba gratuita termina el {date}. Tu plan no se renovará, así que no se te cobrará nada."
+  fa: "دورهٔ آزمایشی رایگان در {date} به پایان می‌رسد. طرح شما تمدید نمی‌شود، بنابراین هیچ مبلغی از شما دریافت نمی‌شود."
+  fr: "L’essai gratuit se termine le {date}. Votre plan ne sera pas renouvelé, donc rien ne vous sera facturé."
+  he: "תקופת הניסיון בחינם מסתיימת ב-{date}. התוכנית שלכם לא תתחדש, כך שלא תחויבו."
+  hi: "मुफ़्त ट्रायल {date} को खत्म होगा। आपकी योजना नवीनीकृत नहीं होगी, इसलिए आपसे कोई शुल्क नहीं लिया जाएगा।"
+  id: "Uji coba gratis berakhir pada {date}. Paket Anda tidak akan diperpanjang, jadi Anda tidak akan ditagih."
+  it: "La prova gratuita termina il {date}. Il tuo piano non si rinnoverà, quindi non ti verrà addebitato nulla."
+  ja: "無料トライアルは {date} に終了します。自動更新されないため、料金は請求されません。"
+  ko: "무료 체험이 {date}에 종료됩니다. 자동 갱신되지 않으므로 요금이 청구되지 않습니다."
+  nl: "De gratis proefperiode eindigt op {date}. Je plan wordt niet verlengd, dus er wordt niets in rekening gebracht."
+  pl: "Bezpłatny okres próbny kończy się {date}. Twój plan się nie odnowi, więc nic nie zapłacisz."
+  pt: "O teste grátis termina a {date}. O seu plano não será renovado, por isso não lhe será cobrado nada."
+  pt-BR: "O teste grátis termina em {date}. Seu plano não será renovado, então nada será cobrado."
+  pt-PT: "O teste grátis termina a {date}. O seu plano não será renovado, por isso não lhe será cobrado nada."
+  ru: "Бесплатный пробный период заканчивается {date}. Ваш тариф не будет продлён, поэтому с вас ничего не спишут."
+  sv: "Den gratis provperioden slutar den {date}. Din plan förnyas inte, så du debiteras ingenting."
+  sw: "Jaribio la bila malipo linaisha tarehe {date}. Mpango wako hautasasishwa, kwa hivyo hutatozwa chochote."
+  th: "ช่วงทดลองใช้ฟรีสิ้นสุดในวันที่ {date} แพ็กเกจของคุณจะไม่ต่ออายุ คุณจึงจะไม่ถูกเรียกเก็บเงิน"
+  tr: "Ücretsiz deneme {date} tarihinde sona erecek. Planınız yenilenmeyecek, bu yüzden sizden ücret alınmayacak."
+  uk: "Безкоштовний пробний період закінчується {date}. Ваш план не буде продовжено, тож з вас нічого не спишуть."
+  vi: "Thời gian dùng thử miễn phí kết thúc vào {date}. Gói của bạn sẽ không được gia hạn nên bạn sẽ không bị tính phí."
+  zh: "免费试用将于 {date} 结束。不会自动续订，因此不会向您收费。"
+  zh-HK: "免費試用將於 {date} 結束。不會自動續訂，因此不會向你收費。"

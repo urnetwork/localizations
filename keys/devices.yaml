@@ -1,10 +1,11 @@
-description: "Provider list group title for devices"
+description: "Provider list group title for devices; also the desktop menu bar and tray menu's submenu that lists the network's devices"
 source: "Devices"
 platforms:
   - android
   - web
   - linux
   - windows
+  - apple
 localizations:
   ar: "الأجهزة"
   cs: "Zařízení"

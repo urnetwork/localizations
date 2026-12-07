@@ -1,0 +1,43 @@
+description: "Hotspot proxy screen: beside the Connected devices heading in place of the plain count, only while the list is full (the proxy takes at most {max} devices at once, today 64). {count} is the devices connected, {max} the limit. Not a plural: worded so it reads right for any count, since {count} and {max} are both shown."
+source: "%lld of %lld devices"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+  - name: max
+    type: int
+localizations:
+  ar: "الأجهزة: {count} من {max}"
+  cs: "Zařízení: {count} z {max}"
+  de: "{count} von {max} Geräten"
+  el: "{count} από {max} συσκευές"
+  en: "{count} of {max} devices"
+  es: "{count} de {max} dispositivos"
+  es-419: "{count} de {max} dispositivos"
+  es-MX: "{count} de {max} dispositivos"
+  fa: "{count} از {max} دستگاه"
+  fr: "{count} sur {max} appareils"
+  he: "{count} מתוך {max} מכשירים"
+  hi: "{max} में से {count} डिवाइस"
+  id: "{count} dari {max} perangkat"
+  it: "{count} di {max} dispositivi"
+  ja: "{max} 台中 {count} 台"
+  ko: "{max}대 중 {count}대"
+  nl: "{count} van {max} apparaten"
+  pl: "Urządzenia: {count} z {max}"
+  pt: "{count} de {max} dispositivos"
+  pt-BR: "{count} de {max} dispositivos"
+  pt-PT: "{count} de {max} dispositivos"
+  ru: "Устройств: {count} из {max}"
+  sv: "{count} av {max} enheter"
+  sw: "Vifaa {count} kati ya {max}"
+  th: "อุปกรณ์ {count} จาก {max} เครื่อง"
+  tr: "{count}/{max} cihaz"
+  uk: "Пристроїв: {count} з {max}"
+  vi: "{count}/{max} thiết bị"
+  zh: "{count}/{max} 台设备"
+  zh-HK: "{count}/{max} 部裝置"

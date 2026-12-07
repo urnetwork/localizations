@@ -5,7 +5,7 @@
 // for the schema.
 import fs from "fs";
 import path from "path";
-import yaml from "js-yaml";
+import * as yaml from "js-yaml";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -152,7 +152,7 @@ export function loadStore() {
 	const keys = [];
 	for (const f of fs.readdirSync(KEYS_DIR).filter((f) => f.endsWith(".yaml")).sort()) {
 		const id = f.slice(0, -5);
-		const k = yaml.load(fs.readFileSync(path.join(KEYS_DIR, f), "utf8"));
+		const k = yaml.load(fs.readFileSync(path.join(KEYS_DIR, f), "utf8"), { schema: yaml.YAML11_SCHEMA });
 		k.id = id;
 		k.platforms = k.platforms || [];
 		k.aliases = k.aliases || [];

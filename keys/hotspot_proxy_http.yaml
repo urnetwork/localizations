@@ -2,6 +2,9 @@ description: "Label of the HTTP proxy address (host:port) on the Hotspot proxy s
 source: "HTTP proxy"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
 localizations:
   ar: "وكيل HTTP"
   cs: "Proxy HTTP"
