@@ -3,6 +3,7 @@ source: "%lld–%lld providers"
 platforms:
   - android
   - apple
+  - linux
 placeholders:
   - name: min
     type: int

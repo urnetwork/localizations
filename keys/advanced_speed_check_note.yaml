@@ -3,6 +3,7 @@ source: "Measure latency and speed through each connected provider, then drop th
 platforms:
   - android
   - apple
+  - linux
 localizations:
   ar: "قِس زمن الاستجابة والسرعة عبر كل مزود متصل، ثم أزِل المزودين البطيئين."
   cs: "Změřte latenci a rychlost přes každého připojeného poskytovatele a pak odeberte ty pomalé."

@@ -3,6 +3,7 @@ source: "Carrier: %@"
 platforms:
   - android
   - apple
+  - linux
 placeholders:
   - name: carrier
     type: string
