@@ -1,6 +1,7 @@
 description: "Connection status while the app has providers but none is proven to work yet (Linux and Windows Connect page headline, Windows tray tooltip)."
 source: "Finding providers…"
 platforms:
+  - android
   - linux
   - windows
 localizations:
