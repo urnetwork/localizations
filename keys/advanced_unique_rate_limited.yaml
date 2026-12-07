@@ -1,6 +1,7 @@
 description: "Connect screen and Advanced provider settings: a status shown when Unique IP is on and the network refuses the device a new unique exit for now, because it changed exits (by changing location or asking for a new IP) too often. The device keeps the exit it has."
 source: "Too many unique exit changes. Try again later."
 platforms:
+  - android
   - windows
 localizations:
   ar: "تغييرات كثيرة جدًا للمخرج الفريد. يرجى المحاولة مرة أخرى لاحقًا."
