@@ -1,6 +1,7 @@
 description: "Connect screen and Advanced provider settings: a status shown when Unique IP is on and the network has no exit for the chosen location that no other device in the user's network uses."
 source: "No unique exit is available here right now."
 platforms:
+  - android
   - apple
 localizations:
   ar: "لا يتوفر مخرج فريد هنا حاليًا."
