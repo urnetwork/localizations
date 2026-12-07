@@ -1,5 +1,7 @@
 description: "Advanced provider settings, speed check table: shown in place of the rows before any test has run."
 source: "Run a test to see each provider here."
+deprecated:
+  - apple
 platforms:
   - apple
 localizations:
