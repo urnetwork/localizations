@@ -1,6 +1,7 @@
 description: "Advanced provider settings: the label of a Pro switch that keeps the connection on exits that are home internet connections, never data centers or hosting."
 source: "Residential exits only"
 platforms:
+  - android
   - apple
 localizations:
   ar: "مخارج سكنية فقط"

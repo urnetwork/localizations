@@ -1,6 +1,7 @@
 description: "Connect drawer, the Advanced row: a small chip that counts the places (countries, regions, cities) in the user's Excluded exit locations list, as in '2 regions excluded'. Keep it short."
 source: "%lld regions excluded"
 platforms:
+  - android
   - apple
 placeholders:
   - name: count

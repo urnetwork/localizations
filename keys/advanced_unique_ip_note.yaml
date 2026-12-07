@@ -1,6 +1,7 @@
 description: "Advanced provider settings: the note under the Unique IP switch. 'Your network' is the user's account and its devices."
 source: "An exit no other device in your network uses."
 platforms:
+  - android
   - apple
 localizations:
   ar: "مخرج لا يستخدمه أي جهاز آخر في شبكتك."
