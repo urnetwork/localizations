@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the note under the Fewest providers and Most providers steppers. Web, Streaming and Auto are the connection modes of the connect drawer: use exactly the translations their buttons show (the window_type_quality, window_type_speed and window_type_auto keys). 'The most' means the Most providers setting."
 source: "Web and Streaming use both. Auto uses only the most."
+platforms:
+  - android
+  - apple
 localizations:
   ar: "يستخدم «الويب» و«البث» كلا الحدّين. ويستخدم «تلقائي» الحد الأقصى فقط."
   cs: "Režimy Web a Streamování používají obě hodnoty. Režim Automaticky používá jen maximum."

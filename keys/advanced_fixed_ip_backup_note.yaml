@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the note under the Backup exit row. Use the same name for Fixed IP as the Fixed IP switch (the fixed_ip key)."
 source: "Used only if the fixed exit goes offline. Works with Fixed IP on."
+platforms:
+  - android
+  - apple
 localizations:
   ar: "يُستخدم فقط إذا انقطع اتصال المخرج الثابت. يعمل عند تفعيل «IP ثابت»."
   cs: "Použije se, jen když se pevný výstup odpojí. Funguje, když je zapnutá Pevná IP."

@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the note under the Carrier row: the filter works only once the network knows each provider's carrier."
 source: "Needs carrier data on each provider first."
+platforms:
+  - android
+  - apple
 localizations:
   ar: "يحتاج أولًا إلى بيانات المشغّل لكل مزود."
   cs: "Vyžaduje nejprve údaje o operátorovi u každého poskytovatele."

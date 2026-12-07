@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the button that starts a latency and speed measurement through each provider the connection uses now."
 source: "Test connected providers"
+platforms:
+  - android
+  - apple
 localizations:
   ar: "اختبار المزودين المتصلين"
   cs: "Otestovat připojené poskytovatele"

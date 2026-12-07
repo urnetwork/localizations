@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the label beside a − / + stepper that sets the most providers (exits) the connection uses. Auto mode uses only this one."
 source: "Most providers"
+platforms:
+  - android
+  - apple
 localizations:
   ar: "الحد الأقصى من المزودين"
   cs: "Maximum poskytovatelů"
