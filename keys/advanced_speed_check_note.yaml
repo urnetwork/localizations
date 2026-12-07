@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the note under the Speed check heading."
 source: "Measure latency and speed through each connected provider, then drop the slow ones."
+platforms:
+  - apple
 localizations:
   ar: "قِس زمن الاستجابة والسرعة عبر كل مزود متصل، ثم أزِل المزودين البطيئين."
   cs: "Změřte latenci a rychlost přes každého připojeného poskytovatele a pak odeberte ty pomalé."

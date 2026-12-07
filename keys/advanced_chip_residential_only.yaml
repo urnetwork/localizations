@@ -1,5 +1,7 @@
 description: "Connect drawer, the Advanced row: a small chip shown when the user turned on Residential exits only (exits on home internet connections only). Keep it short."
 source: "Residential only"
+platforms:
+  - apple
 localizations:
   ar: "سكنية فقط"
   cs: "Pouze rezidenční"

@@ -1,5 +1,7 @@
 description: "Connect drawer, the Advanced row: a small chip shown when the user chose one mobile carrier for their exits. {carrier} is the carrier's name as the carrier list shows it."
 source: "Carrier: %@"
+platforms:
+  - apple
 placeholders:
   - name: carrier
     type: string

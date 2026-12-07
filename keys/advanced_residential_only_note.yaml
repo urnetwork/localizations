@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the note under the Residential exits only switch: each exit was checked to be a home internet connection within the last day, the same rule as the residential option of the app's hosted proxies. Use the app's word for hosted proxies."
 source: "Home internet connections, checked in the last day. Same rule as hosted proxies."
+platforms:
+  - apple
 localizations:
   ar: "اتصالات إنترنت منزلية، جرى التحقق منها خلال آخر يوم. القاعدة نفسها المطبّقة على الوكلاء المستضافين."
   cs: "Domácí připojení k internetu ověřená během posledního dne. Stejné pravidlo jako u hostovaných proxy."

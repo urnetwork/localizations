@@ -1,5 +1,7 @@
 description: "Advanced provider settings: the label of the row that picks one mobile carrier (cellular network operator) for exits; its value is Any or the carrier's name."
 source: "Carrier"
+platforms:
+  - apple
 localizations:
   ar: "المشغّل"
   cs: "Operátor"
