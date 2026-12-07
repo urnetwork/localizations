@@ -1,8 +1,7 @@
-description: "Button of the one-time prompt (see product_updates_prompt_title) that opens the app's Settings at the product-updates setting. Use the same word for Settings as the key settings."
+description: "Button of the one-time prompt (see product_updates_prompt_title) that opens the app's Settings at the product-updates setting. Use the same word for Settings as the key settings. Apple reads this English from the hotspot_proxy_open_notification_settings entry (one catalog entry per English text), so this key is not tagged apple."
 source: "Open Settings"
 platforms:
   - android
-  - apple
   - windows
   - linux
 localizations:
