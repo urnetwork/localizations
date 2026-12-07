@@ -1,5 +1,7 @@
 description: "Advanced provider settings, speed check: a provider row's status while the test has not reached it yet, or while it waits for its speed test."
 source: "Waiting"
+platforms:
+  - windows
 localizations:
   ar: "في الانتظار"
   cs: "Čeká"
