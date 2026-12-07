@@ -2,6 +2,7 @@ description: "Connect drawer, the Advanced row: a small chip that summarizes the
 source: "%lld–%lld providers"
 platforms:
   - android
+  - apple
 placeholders:
   - name: min
     type: int

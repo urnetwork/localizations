@@ -2,6 +2,7 @@ description: "Connect drawer, the Advanced row: a small chip shown when the user
 source: "Carrier: %@"
 platforms:
   - android
+  - apple
 placeholders:
   - name: carrier
     type: string
