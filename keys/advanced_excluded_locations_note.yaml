@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the note under the Excluded exit locations row: it is the same list the Settings screen edits. Use exactly the app's translations of the Settings screen title and of the excluded_exit_locations key, with the arrow → between them."
 source: "The same list as Settings → Excluded exit locations."
+platforms:
+  - android
+  - apple
 localizations:
   ar: "القائمة نفسها الموجودة في الإعدادات ← مواقع المخارج المستبعدة."
   cs: "Stejný seznam jako v Nastavení → Vyloučená místa výstupu."

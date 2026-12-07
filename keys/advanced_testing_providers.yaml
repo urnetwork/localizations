@@ -1,5 +1,8 @@
 description: "Advanced provider settings: the label of the Test connected providers button while the measurement runs. Use the ellipsis character."
 source: "Testing…"
+platforms:
+  - android
+  - apple
 localizations:
   ar: "جارٍ الاختبار…"
   cs: "Testování…"

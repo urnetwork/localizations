@@ -1,5 +1,8 @@
 description: "Advanced provider settings: a link-style button at the bottom that puts every advanced setting back to its default."
 source: "Reset to defaults"
+platforms:
+  - android
+  - apple
 localizations:
   ar: "استعادة الإعدادات الافتراضية"
   cs: "Obnovit výchozí nastavení"

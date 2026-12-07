@@ -1,6 +1,8 @@
 description: "Line under the Appearance setting's three choices (Dark, Light and Auto) in Settings, saying what Auto does: the app's colors follow the device's light or dark setting (on a computer, the desktop's). Call Auto by the same word as the Auto choice."
 source: "Auto follows your device's light or dark setting."
 platforms:
+  - android
+  - apple
   - windows
 localizations:
   ar: "يتبع الخيار تلقائي إعداد المظهر الفاتح أو الداكن على جهازك."
