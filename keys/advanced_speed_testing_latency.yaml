@@ -1,5 +1,7 @@
 description: "Advanced provider settings, speed check: a provider row's status while its latency (round trip time) is being measured."
 source: "Testing latency…"
+platforms:
+  - android
 localizations:
   ar: "جارٍ اختبار زمن الاستجابة…"
   cs: "Testování latence…"
