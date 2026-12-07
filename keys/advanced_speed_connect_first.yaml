@@ -1,5 +1,7 @@
 description: "Advanced provider settings, speed check: shown in place of the provider rows while the device is not connected, when there are no providers to test and the test button is disabled."
 source: "Connect to test your providers."
+platforms:
+  - android
 localizations:
   ar: "اتصل لاختبار المزودين."
   cs: "Připojte se, abyste mohli otestovat poskytovatele."
