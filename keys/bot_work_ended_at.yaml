@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The run ended with steps left open: {done} of its {total} steps finished."
+source: "Ended at {done} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: done
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "انتهى عند {done} من {total}"
+  cs: "Skončilo na {done} z {total}"
+  de: "Bei {done} von {total} beendet"
+  el: "Τελείωσε στα {done} από {total}"
+  en: "Ended at {done} of {total}"
+  es: "Terminó en {done} de {total}"
+  es-419: "Terminó en {done} de {total}"
+  es-MX: "Terminó en {done} de {total}"
+  fa: "در {done} از {total} پایان یافت"
+  fr: "Terminé à {done} sur {total}"
+  he: "הסתיים ב־{done} מתוך {total}"
+  hi: "{total} में से {done} पर समाप्त"
+  id: "Berakhir di {done} dari {total}"
+  it: "Terminato a {done} di {total}"
+  ja: "{done}/{total} で終了"
+  ko: "{done}/{total}에서 종료됨"
+  nl: "Geëindigd bij {done} van {total}"
+  pl: "Zakończono na {done} z {total}"
+  pt: "Terminou em {done} de {total}"
+  pt-BR: "Terminou em {done} de {total}"
+  pt-PT: "Terminou em {done} de {total}"
+  ru: "Завершено на {done} из {total}"
+  sv: "Avslutad vid {done} av {total}"
+  sw: "Iliisha kwenye {done} kati ya {total}"
+  th: "จบที่ {done} จาก {total}"
+  tr: "{done}/{total} noktasında sona erdi"
+  uk: "Завершено на {done} з {total}"
+  vi: "Đã kết thúc ở {done}/{total}"
+  zh: "在 {done}/{total} 处结束"
+  zh-HK: "在 {done}/{total} 處結束"

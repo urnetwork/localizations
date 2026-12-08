@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. A plan card's title: how many steps this change finished, as \"2 done\"."
+source: "{count} done"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "أُنجز {count}"
+    one: "أُنجز {count}"
+    two: "أُنجز {count}"
+    few: "أُنجز {count}"
+    many: "أُنجز {count}"
+    other: "أُنجز {count}"
+  cs:
+    one: "{count} hotový"
+    few: "{count} hotové"
+    many: "{count} hotových"
+    other: "{count} hotových"
+  de:
+    one: "{count} erledigt"
+    other: "{count} erledigt"
+  el:
+    one: "{count} ολοκληρώθηκε"
+    other: "{count} ολοκληρώθηκαν"
+  en:
+    one: "{count} done"
+    other: "{count} done"
+  es:
+    one: "{count} hecho"
+    other: "{count} hechos"
+  es-419:
+    one: "{count} hecho"
+    other: "{count} hechos"
+  es-MX:
+    one: "{count} hecho"
+    other: "{count} hechos"
+  fa:
+    one: "{count} انجام شد"
+    other: "{count} انجام شد"
+  fr:
+    one: "{count} terminé"
+    other: "{count} terminés"
+  he:
+    one: "{count} בוצע"
+    two: "{count} בוצעו"
+    many: "{count} בוצעו"
+    other: "{count} בוצעו"
+  hi:
+    one: "{count} पूरा"
+    other: "{count} पूरे"
+  id:
+    other: "{count} selesai"
+  it:
+    one: "{count} fatto"
+    other: "{count} fatti"
+  ja:
+    other: "{count} 件完了"
+  ko:
+    other: "{count}개 완료"
+  nl:
+    one: "{count} klaar"
+    other: "{count} klaar"
+  pl:
+    one: "{count} gotowy"
+    few: "{count} gotowe"
+    many: "{count} gotowych"
+    other: "{count} gotowego"
+  pt:
+    one: "{count} concluído"
+    other: "{count} concluídos"
+  pt-BR:
+    one: "{count} concluído"
+    other: "{count} concluídos"
+  pt-PT:
+    one: "{count} concluído"
+    other: "{count} concluídos"
+  ru:
+    one: "выполнено: {count}"
+    few: "выполнено: {count}"
+    many: "выполнено: {count}"
+    other: "выполнено: {count}"
+  sv:
+    one: "{count} klar"
+    other: "{count} klara"
+  sw:
+    one: "{count} imekamilika"
+    other: "{count} zimekamilika"
+  th:
+    other: "เสร็จ {count}"
+  tr:
+    one: "{count} tamamlandı"
+    other: "{count} tamamlandı"
+  uk:
+    one: "виконано: {count}"
+    few: "виконано: {count}"
+    many: "виконано: {count}"
+    other: "виконано: {count}"
+  vi:
+    other: "{count} xong"
+  zh:
+    other: "完成 {count} 项"
+  zh-HK:
+    other: "完成 {count} 項"

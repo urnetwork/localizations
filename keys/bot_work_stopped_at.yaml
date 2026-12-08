@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The person stopped the run with {done} of its {total} steps finished."
+source: "Stopped at {done} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: done
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "توقف عند {done} من {total}"
+  cs: "Zastaveno na {done} z {total}"
+  de: "Bei {done} von {total} gestoppt"
+  el: "Σταμάτησε στα {done} από {total}"
+  en: "Stopped at {done} of {total}"
+  es: "Detenido en {done} de {total}"
+  es-419: "Detenido en {done} de {total}"
+  es-MX: "Detenido en {done} de {total}"
+  fa: "در {done} از {total} متوقف شد"
+  fr: "Arrêté à {done} sur {total}"
+  he: "נעצר ב־{done} מתוך {total}"
+  hi: "{total} में से {done} पर रोका गया"
+  id: "Dihentikan di {done} dari {total}"
+  it: "Interrotto a {done} di {total}"
+  ja: "{done}/{total} で停止"
+  ko: "{done}/{total}에서 중지됨"
+  nl: "Gestopt bij {done} van {total}"
+  pl: "Zatrzymano na {done} z {total}"
+  pt: "Parado em {done} de {total}"
+  pt-BR: "Parado em {done} de {total}"
+  pt-PT: "Parado em {done} de {total}"
+  ru: "Остановлено на {done} из {total}"
+  sv: "Stoppad vid {done} av {total}"
+  sw: "Ilisimamishwa kwenye {done} kati ya {total}"
+  th: "หยุดที่ {done} จาก {total}"
+  tr: "{done}/{total} noktasında durduruldu"
+  uk: "Зупинено на {done} з {total}"
+  vi: "Đã dừng ở {done}/{total}"
+  zh: "在 {done}/{total} 处停止"
+  zh-HK: "在 {done}/{total} 處停止"

@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. On the plan screen on a phone, a folded group of steps: their state ({state}, as \"Done\") and how many ({count})."
+source: "{state} ({count})"
+platforms:
+  - android
+placeholders:
+  - name: state
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "{state} ({count})"
+  cs: "{state} ({count})"
+  de: "{state} ({count})"
+  el: "{state} ({count})"
+  en: "{state} ({count})"
+  es: "{state} ({count})"
+  es-419: "{state} ({count})"
+  es-MX: "{state} ({count})"
+  fa: "{state} ({count})"
+  fr: "{state} ({count})"
+  he: "{state} ({count})"
+  hi: "{state} ({count})"
+  id: "{state} ({count})"
+  it: "{state} ({count})"
+  ja: "{state}（{count}）"
+  ko: "{state} ({count})"
+  nl: "{state} ({count})"
+  pl: "{state} ({count})"
+  pt: "{state} ({count})"
+  pt-BR: "{state} ({count})"
+  pt-PT: "{state} ({count})"
+  ru: "{state} ({count})"
+  sv: "{state} ({count})"
+  sw: "{state} ({count})"
+  th: "{state} ({count})"
+  tr: "{state} ({count})"
+  uk: "{state} ({count})"
+  vi: "{state} ({count})"
+  zh: "{state}（{count}）"
+  zh-HK: "{state}（{count}）"

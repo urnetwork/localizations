@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. A plan card's title: how many steps became blocked (each waits on something) in this change."
+source: "{count} blocked"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} معلّقة"
+    one: "{count} معلّقة"
+    two: "{count} معلّقة"
+    few: "{count} معلّقة"
+    many: "{count} معلّقة"
+    other: "{count} معلّقة"
+  cs:
+    one: "{count} blokován"
+    few: "{count} blokovány"
+    many: "{count} blokováno"
+    other: "{count} blokováno"
+  de:
+    one: "{count} blockiert"
+    other: "{count} blockiert"
+  el:
+    one: "{count} αποκλείστηκε"
+    other: "{count} αποκλείστηκαν"
+  en:
+    one: "{count} blocked"
+    other: "{count} blocked"
+  es:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  es-419:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  es-MX:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  fa:
+    one: "{count} مسدود شد"
+    other: "{count} مسدود شد"
+  fr:
+    one: "{count} bloqué"
+    other: "{count} bloqués"
+  he:
+    one: "{count} נחסם"
+    two: "{count} נחסמו"
+    many: "{count} נחסמו"
+    other: "{count} נחסמו"
+  hi:
+    one: "{count} अवरुद्ध"
+    other: "{count} अवरुद्ध"
+  id:
+    other: "{count} terhambat"
+  it:
+    one: "{count} bloccato"
+    other: "{count} bloccati"
+  ja:
+    other: "{count} 件ブロック中"
+  ko:
+    other: "{count}개 막힘"
+  nl:
+    one: "{count} geblokkeerd"
+    other: "{count} geblokkeerd"
+  pl:
+    one: "{count} zablokowany"
+    few: "{count} zablokowane"
+    many: "{count} zablokowanych"
+    other: "{count} zablokowanego"
+  pt:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  pt-BR:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  pt-PT:
+    one: "{count} bloqueado"
+    other: "{count} bloqueados"
+  ru:
+    one: "заблокировано: {count}"
+    few: "заблокировано: {count}"
+    many: "заблокировано: {count}"
+    other: "заблокировано: {count}"
+  sv:
+    one: "{count} blockerad"
+    other: "{count} blockerade"
+  sw:
+    one: "{count} imezuiwa"
+    other: "{count} zimezuiwa"
+  th:
+    other: "ติดขัด {count}"
+  tr:
+    one: "{count} engellendi"
+    other: "{count} engellendi"
+  uk:
+    one: "заблоковано: {count}"
+    few: "заблоковано: {count}"
+    many: "заблоковано: {count}"
+    other: "заблоковано: {count}"
+  vi:
+    other: "{count} bị chặn"
+  zh:
+    other: "{count} 项受阻"
+  zh-HK:
+    other: "{count} 項受阻"

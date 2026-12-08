@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. Beside the busy dot of an agent whose device can't be reached: when it was last seen. {when} is the phone's own words for how long ago, as \"20 minutes ago\"."
+source: "last seen {when}"
+platforms:
+  - android
+placeholders:
+  - name: when
+    type: string
+localizations:
+  ar: "آخر ظهور {when}"
+  cs: "naposledy viděn {when}"
+  de: "zuletzt gesehen {when}"
+  el: "τελευταία φορά {when}"
+  en: "last seen {when}"
+  es: "visto por última vez {when}"
+  es-419: "visto por última vez {when}"
+  es-MX: "visto por última vez {when}"
+  fa: "آخرین بازدید {when}"
+  fr: "vu pour la dernière fois {when}"
+  he: "נראה לאחרונה {when}"
+  hi: "{when} आख़िरी बार देखा गया"
+  id: "terakhir terlihat {when}"
+  it: "visto l’ultima volta {when}"
+  ja: "最終確認 {when}"
+  ko: "마지막 확인 {when}"
+  nl: "laatst gezien {when}"
+  pl: "ostatnio widziany {when}"
+  pt: "visto pela última vez {when}"
+  pt-BR: "visto pela última vez {when}"
+  pt-PT: "visto pela última vez {when}"
+  ru: "был в сети {when}"
+  sv: "senast sedd {when}"
+  sw: "ilionekana mwisho {when}"
+  th: "เห็นล่าสุด {when}"
+  tr: "son görülme {when}"
+  uk: "був у мережі {when}"
+  vi: "thấy lần cuối {when}"
+  zh: "最后在线 {when}"
+  zh-HK: "最後在線 {when}"

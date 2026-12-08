@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The run ended on an error with {done} of its {total} steps finished."
+source: "Failed at {done} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: done
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "فشل عند {done} من {total}"
+  cs: "Selhalo na {done} z {total}"
+  de: "Bei {done} von {total} fehlgeschlagen"
+  el: "Απέτυχε στα {done} από {total}"
+  en: "Failed at {done} of {total}"
+  es: "Falló en {done} de {total}"
+  es-419: "Falló en {done} de {total}"
+  es-MX: "Falló en {done} de {total}"
+  fa: "در {done} از {total} ناموفق شد"
+  fr: "Échec à {done} sur {total}"
+  he: "נכשל ב־{done} מתוך {total}"
+  hi: "{total} में से {done} पर विफल"
+  id: "Gagal di {done} dari {total}"
+  it: "Non riuscito a {done} di {total}"
+  ja: "{done}/{total} で失敗"
+  ko: "{done}/{total}에서 실패함"
+  nl: "Mislukt bij {done} van {total}"
+  pl: "Niepowodzenie na {done} z {total}"
+  pt: "Falhou em {done} de {total}"
+  pt-BR: "Falhou em {done} de {total}"
+  pt-PT: "Falhou em {done} de {total}"
+  ru: "Сбой на {done} из {total}"
+  sv: "Misslyckades vid {done} av {total}"
+  sw: "Ilishindwa kwenye {done} kati ya {total}"
+  th: "ล้มเหลวที่ {done} จาก {total}"
+  tr: "{done}/{total} noktasında başarısız oldu"
+  uk: "Збій на {done} з {total}"
+  vi: "Thất bại ở {done}/{total}"
+  zh: "在 {done}/{total} 处失败"
+  zh-HK: "在 {done}/{total} 處失敗"

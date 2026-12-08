@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. How many steps (or a step's items) failed: \"1 failed\", in the bar's words and a plan card's title."
+source: "{count} failed"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "فشل {count}"
+    one: "فشل {count}"
+    two: "فشل {count}"
+    few: "فشل {count}"
+    many: "فشل {count}"
+    other: "فشل {count}"
+  cs:
+    one: "{count} selhal"
+    few: "{count} selhaly"
+    many: "{count} selhalo"
+    other: "{count} selhalo"
+  de:
+    one: "{count} fehlgeschlagen"
+    other: "{count} fehlgeschlagen"
+  el:
+    one: "{count} απέτυχε"
+    other: "{count} απέτυχαν"
+  en:
+    one: "{count} failed"
+    other: "{count} failed"
+  es:
+    one: "{count} fallido"
+    other: "{count} fallidos"
+  es-419:
+    one: "{count} fallido"
+    other: "{count} fallidos"
+  es-MX:
+    one: "{count} fallido"
+    other: "{count} fallidos"
+  fa:
+    one: "{count} ناموفق"
+    other: "{count} ناموفق"
+  fr:
+    one: "{count} en échec"
+    other: "{count} en échec"
+  he:
+    one: "{count} נכשל"
+    two: "{count} נכשלו"
+    many: "{count} נכשלו"
+    other: "{count} נכשלו"
+  hi:
+    one: "{count} विफल"
+    other: "{count} विफल"
+  id:
+    other: "{count} gagal"
+  it:
+    one: "{count} non riuscito"
+    other: "{count} non riusciti"
+  ja:
+    other: "{count} 件失敗"
+  ko:
+    other: "{count}개 실패"
+  nl:
+    one: "{count} mislukt"
+    other: "{count} mislukt"
+  pl:
+    one: "{count} nieudany"
+    few: "{count} nieudane"
+    many: "{count} nieudanych"
+    other: "{count} nieudanego"
+  pt:
+    one: "{count} falhou"
+    other: "{count} falharam"
+  pt-BR:
+    one: "{count} falhou"
+    other: "{count} falharam"
+  pt-PT:
+    one: "{count} falhou"
+    other: "{count} falharam"
+  ru:
+    one: "{count} сбой"
+    few: "{count} сбоя"
+    many: "{count} сбоев"
+    other: "{count} сбоя"
+  sv:
+    one: "{count} misslyckades"
+    other: "{count} misslyckades"
+  sw:
+    one: "{count} imeshindwa"
+    other: "{count} zimeshindwa"
+  th:
+    other: "ล้มเหลว {count}"
+  tr:
+    one: "{count} başarısız"
+    other: "{count} başarısız"
+  uk:
+    one: "{count} збій"
+    few: "{count} збої"
+    many: "{count} збоїв"
+    other: "{count} збою"
+  vi:
+    other: "{count} thất bại"
+  zh:
+    other: "{count} 个失败"
+  zh-HK:
+    other: "{count} 個失敗"

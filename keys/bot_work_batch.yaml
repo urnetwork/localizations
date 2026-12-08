@@ -1,0 +1,42 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The step working through a long list, by its title as the agent wrote it ({step}), and how many of the list's items are finished: \"Sort mail: 34 of 120\"."
+source: "{step}: {done} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: step
+    type: string
+  - name: done
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "{step}: {done} من {total}"
+  cs: "{step}: {done} z {total}"
+  de: "{step}: {done} von {total}"
+  el: "{step}: {done} από {total}"
+  en: "{step}: {done} of {total}"
+  es: "{step}: {done} de {total}"
+  es-419: "{step}: {done} de {total}"
+  es-MX: "{step}: {done} de {total}"
+  fa: "{step}: {done} از {total}"
+  fr: "{step} : {done} sur {total}"
+  he: "{step}: {done} מתוך {total}"
+  hi: "{step}: {total} में से {done}"
+  id: "{step}: {done} dari {total}"
+  it: "{step}: {done} di {total}"
+  ja: "{step}: {done}/{total}"
+  ko: "{step}: {done}/{total}"
+  nl: "{step}: {done} van {total}"
+  pl: "{step}: {done} z {total}"
+  pt: "{step}: {done} de {total}"
+  pt-BR: "{step}: {done} de {total}"
+  pt-PT: "{step}: {done} de {total}"
+  ru: "{step}: {done} из {total}"
+  sv: "{step}: {done} av {total}"
+  sw: "{step}: {done} kati ya {total}"
+  th: "{step}: {done} จาก {total}"
+  tr: "{step}: {done}/{total}"
+  uk: "{step}: {done} з {total}"
+  vi: "{step}: {done}/{total}"
+  zh: "{step}：{done}/{total}"
+  zh-HK: "{step}：{done}/{total}"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. On the plan screen, the bar's words ({progress}, as \"12 of 20\") when they are the last the app saw, not live."
+source: "Last seen: {progress}"
+platforms:
+  - android
+placeholders:
+  - name: progress
+    type: string
+localizations:
+  ar: "آخر ما شوهد: {progress}"
+  cs: "Naposledy: {progress}"
+  de: "Zuletzt gesehen: {progress}"
+  el: "Τελευταία ένδειξη: {progress}"
+  en: "Last seen: {progress}"
+  es: "Visto por última vez: {progress}"
+  es-419: "Visto por última vez: {progress}"
+  es-MX: "Visto por última vez: {progress}"
+  fa: "آخرین وضعیت دیده‌شده: {progress}"
+  fr: "Dernier état vu : {progress}"
+  he: "נראה לאחרונה: {progress}"
+  hi: "आख़िरी बार देखा गया: {progress}"
+  id: "Terakhir terlihat: {progress}"
+  it: "Ultimo stato visto: {progress}"
+  ja: "最後の確認: {progress}"
+  ko: "마지막 확인: {progress}"
+  nl: "Laatst gezien: {progress}"
+  pl: "Ostatnio widziane: {progress}"
+  pt: "Visto pela última vez: {progress}"
+  pt-BR: "Visto pela última vez: {progress}"
+  pt-PT: "Visto pela última vez: {progress}"
+  ru: "Последнее известное: {progress}"
+  sv: "Senast sett: {progress}"
+  sw: "Ilionekana mwisho: {progress}"
+  th: "เห็นล่าสุด: {progress}"
+  tr: "Son görülen: {progress}"
+  uk: "Останнє відоме: {progress}"
+  vi: "Lần cuối thấy: {progress}"
+  zh: "最后看到：{progress}"
+  zh-HK: "最後看到：{progress}"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. Beside the busy dot of an idle agent: when it last worked. {when} is the phone's own words for how long ago, as \"5 minutes ago\"."
+source: "active {when}"
+platforms:
+  - android
+placeholders:
+  - name: when
+    type: string
+localizations:
+  ar: "نشط {when}"
+  cs: "aktivní {when}"
+  de: "aktiv {when}"
+  el: "ενεργό {when}"
+  en: "active {when}"
+  es: "activo {when}"
+  es-419: "activo {when}"
+  es-MX: "activo {when}"
+  fa: "فعال {when}"
+  fr: "actif {when}"
+  he: "פעיל {when}"
+  hi: "{when} सक्रिय"
+  id: "aktif {when}"
+  it: "attivo {when}"
+  ja: "{when}に稼働"
+  ko: "{when} 활동"
+  nl: "actief {when}"
+  pl: "aktywny {when}"
+  pt: "ativo {when}"
+  pt-BR: "ativo {when}"
+  pt-PT: "ativo {when}"
+  ru: "был активен {when}"
+  sv: "aktiv {when}"
+  sw: "ilikuwa hai {when}"
+  th: "ใช้งาน {when}"
+  tr: "{when} etkindi"
+  uk: "був активний {when}"
+  vi: "hoạt động {when}"
+  zh: "{when}活跃"
+  zh-HK: "{when}活躍"

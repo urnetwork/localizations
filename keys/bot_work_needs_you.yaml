@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. A chip beside the busy dot: {count} things in the run wait for the person (an approval, a question)."
+source: "Needs you ({count})"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "يحتاج إليك ({count})"
+  cs: "Potřebuje vás ({count})"
+  de: "Braucht dich ({count})"
+  el: "Σας χρειάζεται ({count})"
+  en: "Needs you ({count})"
+  es: "Te necesita ({count})"
+  es-419: "Te necesita ({count})"
+  es-MX: "Te necesita ({count})"
+  fa: "به شما نیاز دارد ({count})"
+  fr: "A besoin de vous ({count})"
+  he: "צריך אותך ({count})"
+  hi: "आपकी ज़रूरत है ({count})"
+  id: "Butuh Anda ({count})"
+  it: "Ha bisogno di te ({count})"
+  ja: "対応が必要 ({count})"
+  ko: "확인 필요 ({count})"
+  nl: "Heeft je nodig ({count})"
+  pl: "Czeka na ciebie ({count})"
+  pt: "Precisa de si ({count})"
+  pt-BR: "Precisa de você ({count})"
+  pt-PT: "Precisa de si ({count})"
+  ru: "Ждёт вас ({count})"
+  sv: "Behöver dig ({count})"
+  sw: "Inakuhitaji ({count})"
+  th: "ต้องการคุณ ({count})"
+  tr: "Sizi bekliyor ({count})"
+  uk: "Чекає на вас ({count})"
+  vi: "Cần bạn ({count})"
+  zh: "需要你处理（{count}）"
+  zh-HK: "需要你處理（{count}）"

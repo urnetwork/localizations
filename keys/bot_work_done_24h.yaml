@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The bar's words for a goal with no end: how many steps it finished in the last 24 hours."
+source: "{count} done in 24 h"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "أُنجز {count} خلال 24 ساعة"
+    one: "أُنجز {count} خلال 24 ساعة"
+    two: "أُنجز {count} خلال 24 ساعة"
+    few: "أُنجز {count} خلال 24 ساعة"
+    many: "أُنجز {count} خلال 24 ساعة"
+    other: "أُنجز {count} خلال 24 ساعة"
+  cs:
+    one: "{count} hotový za 24 h"
+    few: "{count} hotové za 24 h"
+    many: "{count} hotových za 24 h"
+    other: "{count} hotových za 24 h"
+  de:
+    one: "{count} erledigt in 24 Std."
+    other: "{count} erledigt in 24 Std."
+  el:
+    one: "{count} ολοκληρώθηκε σε 24 ώρες"
+    other: "{count} ολοκληρώθηκαν σε 24 ώρες"
+  en:
+    one: "{count} done in 24 h"
+    other: "{count} done in 24 h"
+  es:
+    one: "{count} hecho en 24 h"
+    other: "{count} hechos en 24 h"
+  es-419:
+    one: "{count} hecho en 24 h"
+    other: "{count} hechos en 24 h"
+  es-MX:
+    one: "{count} hecho en 24 h"
+    other: "{count} hechos en 24 h"
+  fa:
+    one: "{count} انجام‌شده در 24 ساعت"
+    other: "{count} انجام‌شده در 24 ساعت"
+  fr:
+    one: "{count} terminé en 24 h"
+    other: "{count} terminés en 24 h"
+  he:
+    one: "{count} בוצע ב־24 שעות"
+    two: "{count} בוצעו ב־24 שעות"
+    many: "{count} בוצעו ב־24 שעות"
+    other: "{count} בוצעו ב־24 שעות"
+  hi:
+    one: "24 घंटे में {count} पूरा"
+    other: "24 घंटे में {count} पूरे"
+  id:
+    other: "{count} selesai dalam 24 jam"
+  it:
+    one: "{count} fatto in 24 h"
+    other: "{count} fatti in 24 h"
+  ja:
+    other: "24 時間で {count} 件完了"
+  ko:
+    other: "24시간 동안 {count}개 완료"
+  nl:
+    one: "{count} klaar in 24 uur"
+    other: "{count} klaar in 24 uur"
+  pl:
+    one: "{count} gotowy w 24 h"
+    few: "{count} gotowe w 24 h"
+    many: "{count} gotowych w 24 h"
+    other: "{count} gotowego w 24 h"
+  pt:
+    one: "{count} concluído em 24 h"
+    other: "{count} concluídos em 24 h"
+  pt-BR:
+    one: "{count} concluído em 24 h"
+    other: "{count} concluídos em 24 h"
+  pt-PT:
+    one: "{count} concluído em 24 h"
+    other: "{count} concluídos em 24 h"
+  ru:
+    one: "выполнено за 24 ч: {count}"
+    few: "выполнено за 24 ч: {count}"
+    many: "выполнено за 24 ч: {count}"
+    other: "выполнено за 24 ч: {count}"
+  sv:
+    one: "{count} klar på 24 tim"
+    other: "{count} klara på 24 tim"
+  sw:
+    one: "{count} imekamilika ndani ya saa 24"
+    other: "{count} zimekamilika ndani ya saa 24"
+  th:
+    other: "เสร็จ {count} รายการใน 24 ชม."
+  tr:
+    one: "24 saatte {count} tamamlandı"
+    other: "24 saatte {count} tamamlandı"
+  uk:
+    one: "виконано за 24 год: {count}"
+    few: "виконано за 24 год: {count}"
+    many: "виконано за 24 год: {count}"
+    other: "виконано за 24 год: {count}"
+  vi:
+    other: "{count} xong trong 24 giờ"
+  zh:
+    other: "24 小时内完成 {count} 项"
+  zh-HK:
+    other: "24 小時內完成 {count} 項"

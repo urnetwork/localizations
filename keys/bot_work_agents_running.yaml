@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The bar's words when no goal is reported: how many of the session's agents still run."
+source: "{count} agents running"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا وكلاء قيد التشغيل"
+    one: "وكيل واحد قيد التشغيل"
+    two: "وكيلان قيد التشغيل"
+    few: "{count} وكلاء قيد التشغيل"
+    many: "{count} وكيلًا قيد التشغيل"
+    other: "{count} وكيل قيد التشغيل"
+  cs:
+    one: "{count} agent běží"
+    few: "{count} agenti běží"
+    many: "{count} agenta běží"
+    other: "{count} agentů běží"
+  de:
+    one: "{count} Agent läuft"
+    other: "{count} Agenten laufen"
+  el:
+    one: "{count} πράκτορας εκτελείται"
+    other: "{count} πράκτορες εκτελούνται"
+  en:
+    one: "{count} agent running"
+    other: "{count} agents running"
+  es:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  es-419:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  es-MX:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  fa:
+    one: "{count} عامل در حال اجرا"
+    other: "{count} عامل در حال اجرا"
+  fr:
+    one: "{count} agent en cours"
+    other: "{count} agents en cours"
+  he:
+    one: "סוכן אחד פועל"
+    two: "{count} סוכנים פועלים"
+    many: "{count} סוכנים פועלים"
+    other: "{count} סוכנים פועלים"
+  hi:
+    one: "{count} एजेंट चल रहा है"
+    other: "{count} एजेंट चल रहे हैं"
+  id:
+    other: "{count} agen berjalan"
+  it:
+    one: "{count} agente in esecuzione"
+    other: "{count} agenti in esecuzione"
+  ja:
+    other: "実行中のエージェント {count}"
+  ko:
+    other: "실행 중인 에이전트 {count}개"
+  nl:
+    one: "{count} agent actief"
+    other: "{count} agents actief"
+  pl:
+    one: "{count} agent działa"
+    few: "{count} agenty działają"
+    many: "{count} agentów działa"
+    other: "{count} agenta działa"
+  pt:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  pt-BR:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  pt-PT:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  ru:
+    one: "{count} агент работает"
+    few: "{count} агента работают"
+    many: "{count} агентов работают"
+    other: "{count} агента работают"
+  sv:
+    one: "{count} agent körs"
+    other: "{count} agenter körs"
+  sw:
+    one: "wakala {count} anaendesha"
+    other: "mawakala {count} wanaendesha"
+  th:
+    other: "เอเจนต์ทำงานอยู่ {count} ตัว"
+  tr:
+    one: "{count} ajan çalışıyor"
+    other: "{count} ajan çalışıyor"
+  uk:
+    one: "{count} агент працює"
+    few: "{count} агенти працюють"
+    many: "{count} агентів працюють"
+    other: "{count} агента працюють"
+  vi:
+    other: "{count} tác tử đang chạy"
+  zh:
+    other: "{count} 个智能体正在运行"
+  zh-HK:
+    other: "{count} 個智能體正在運行"

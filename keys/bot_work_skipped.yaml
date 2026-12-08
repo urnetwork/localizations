@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. A plan card's title: how many steps the agent decided to skip in this change."
+source: "{count} skipped"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تم تخطي {count}"
+    one: "تم تخطي {count}"
+    two: "تم تخطي {count}"
+    few: "تم تخطي {count}"
+    many: "تم تخطي {count}"
+    other: "تم تخطي {count}"
+  cs:
+    one: "{count} přeskočen"
+    few: "{count} přeskočeny"
+    many: "{count} přeskočeno"
+    other: "{count} přeskočeno"
+  de:
+    one: "{count} übersprungen"
+    other: "{count} übersprungen"
+  el:
+    one: "{count} παραλείφθηκε"
+    other: "{count} παραλείφθηκαν"
+  en:
+    one: "{count} skipped"
+    other: "{count} skipped"
+  es:
+    one: "{count} omitido"
+    other: "{count} omitidos"
+  es-419:
+    one: "{count} omitido"
+    other: "{count} omitidos"
+  es-MX:
+    one: "{count} omitido"
+    other: "{count} omitidos"
+  fa:
+    one: "{count} رد شد"
+    other: "{count} رد شد"
+  fr:
+    one: "{count} ignoré"
+    other: "{count} ignorés"
+  he:
+    one: "{count} דולג"
+    two: "{count} דולגו"
+    many: "{count} דולגו"
+    other: "{count} דולגו"
+  hi:
+    one: "{count} छोड़ा गया"
+    other: "{count} छोड़े गए"
+  id:
+    other: "{count} dilewati"
+  it:
+    one: "{count} saltato"
+    other: "{count} saltati"
+  ja:
+    other: "{count} 件スキップ"
+  ko:
+    other: "{count}개 건너뜀"
+  nl:
+    one: "{count} overgeslagen"
+    other: "{count} overgeslagen"
+  pl:
+    one: "{count} pominięty"
+    few: "{count} pominięte"
+    many: "{count} pominiętych"
+    other: "{count} pominiętego"
+  pt:
+    one: "{count} ignorado"
+    other: "{count} ignorados"
+  pt-BR:
+    one: "{count} ignorado"
+    other: "{count} ignorados"
+  pt-PT:
+    one: "{count} ignorado"
+    other: "{count} ignorados"
+  ru:
+    one: "пропущено: {count}"
+    few: "пропущено: {count}"
+    many: "пропущено: {count}"
+    other: "пропущено: {count}"
+  sv:
+    one: "{count} överhoppad"
+    other: "{count} överhoppade"
+  sw:
+    one: "{count} imerukwa"
+    other: "{count} zimerukwa"
+  th:
+    other: "ข้าม {count}"
+  tr:
+    one: "{count} atlandı"
+    other: "{count} atlandı"
+  uk:
+    one: "пропущено: {count}"
+    few: "пропущено: {count}"
+    many: "пропущено: {count}"
+    other: "пропущено: {count}"
+  vi:
+    other: "đã bỏ qua {count}"
+  zh:
+    other: "跳过 {count} 项"
+  zh-HK:
+    other: "略過 {count} 項"

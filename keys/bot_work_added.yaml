@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. How many steps the agent added to its plan: on a plan card's title (\"1 added\") and on the plan screen, where the total grew."
+source: "{count} added"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "أُضيف {count}"
+    one: "أُضيف {count}"
+    two: "أُضيف {count}"
+    few: "أُضيف {count}"
+    many: "أُضيف {count}"
+    other: "أُضيف {count}"
+  cs:
+    one: "{count} přidán"
+    few: "{count} přidány"
+    many: "{count} přidáno"
+    other: "{count} přidáno"
+  de:
+    one: "{count} hinzugefügt"
+    other: "{count} hinzugefügt"
+  el:
+    one: "{count} προστέθηκε"
+    other: "{count} προστέθηκαν"
+  en:
+    one: "{count} added"
+    other: "{count} added"
+  es:
+    one: "{count} añadido"
+    other: "{count} añadidos"
+  es-419:
+    one: "{count} agregado"
+    other: "{count} agregados"
+  es-MX:
+    one: "{count} agregado"
+    other: "{count} agregados"
+  fa:
+    one: "{count} اضافه شد"
+    other: "{count} اضافه شد"
+  fr:
+    one: "{count} ajouté"
+    other: "{count} ajoutés"
+  he:
+    one: "{count} נוסף"
+    two: "{count} נוספו"
+    many: "{count} נוספו"
+    other: "{count} נוספו"
+  hi:
+    one: "{count} जोड़ा गया"
+    other: "{count} जोड़े गए"
+  id:
+    other: "{count} ditambahkan"
+  it:
+    one: "{count} aggiunto"
+    other: "{count} aggiunti"
+  ja:
+    other: "{count} 件追加"
+  ko:
+    other: "{count}개 추가됨"
+  nl:
+    one: "{count} toegevoegd"
+    other: "{count} toegevoegd"
+  pl:
+    one: "{count} dodany"
+    few: "{count} dodane"
+    many: "{count} dodanych"
+    other: "{count} dodanego"
+  pt:
+    one: "{count} adicionado"
+    other: "{count} adicionados"
+  pt-BR:
+    one: "{count} adicionado"
+    other: "{count} adicionados"
+  pt-PT:
+    one: "{count} adicionado"
+    other: "{count} adicionados"
+  ru:
+    one: "добавлено: {count}"
+    few: "добавлено: {count}"
+    many: "добавлено: {count}"
+    other: "добавлено: {count}"
+  sv:
+    one: "{count} tillagd"
+    other: "{count} tillagda"
+  sw:
+    one: "{count} imeongezwa"
+    other: "{count} zimeongezwa"
+  th:
+    other: "เพิ่ม {count}"
+  tr:
+    one: "{count} eklendi"
+    other: "{count} eklendi"
+  uk:
+    one: "додано: {count}"
+    few: "додано: {count}"
+    many: "додано: {count}"
+    other: "додано: {count}"
+  vi:
+    other: "đã thêm {count}"
+  zh:
+    other: "新增 {count} 项"
+  zh-HK:
+    other: "新增 {count} 項"

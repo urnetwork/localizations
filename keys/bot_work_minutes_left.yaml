@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The bar's guess of the time left, rounded, always \"about\": \"about 10 min left\"."
+source: "about {count} min left"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تبقّى نحو {count} دقيقة"
+    one: "تبقّى نحو دقيقة واحدة"
+    two: "تبقّى نحو دقيقتين"
+    few: "تبقّى نحو {count} دقائق"
+    many: "تبقّى نحو {count} دقيقة"
+    other: "تبقّى نحو {count} دقيقة"
+  cs:
+    one: "zbývá asi {count} min"
+    few: "zbývají asi {count} min"
+    many: "zbývá asi {count} min"
+    other: "zbývá asi {count} min"
+  de:
+    one: "noch etwa {count} Min."
+    other: "noch etwa {count} Min."
+  el:
+    one: "απομένει περίπου {count} λεπτό"
+    other: "απομένουν περίπου {count} λεπτά"
+  en:
+    one: "about {count} min left"
+    other: "about {count} min left"
+  es:
+    one: "queda alrededor de {count} min"
+    other: "quedan unos {count} min"
+  es-419:
+    one: "queda alrededor de {count} min"
+    other: "quedan unos {count} min"
+  es-MX:
+    one: "queda alrededor de {count} min"
+    other: "quedan unos {count} min"
+  fa:
+    one: "حدود {count} دقیقه مانده"
+    other: "حدود {count} دقیقه مانده"
+  fr:
+    one: "environ {count} min restante"
+    other: "environ {count} min restantes"
+  he:
+    one: "נותרה בערך דקה אחת"
+    two: "נותרו בערך {count} דקות"
+    many: "נותרו בערך {count} דקות"
+    other: "נותרו בערך {count} דקות"
+  hi:
+    one: "लगभग {count} मिनट बाकी"
+    other: "लगभग {count} मिनट बाकी"
+  id:
+    other: "sekitar {count} mnt lagi"
+  it:
+    one: "circa {count} min rimanente"
+    other: "circa {count} min rimanenti"
+  ja:
+    other: "残り約 {count} 分"
+  ko:
+    other: "약 {count}분 남음"
+  nl:
+    one: "nog ongeveer {count} min"
+    other: "nog ongeveer {count} min"
+  pl:
+    one: "zostało ok. {count} min"
+    few: "zostały ok. {count} min"
+    many: "zostało ok. {count} min"
+    other: "zostało ok. {count} min"
+  pt:
+    one: "falta cerca de {count} min"
+    other: "faltam cerca de {count} min"
+  pt-BR:
+    one: "falta cerca de {count} min"
+    other: "faltam cerca de {count} min"
+  pt-PT:
+    one: "falta cerca de {count} min"
+    other: "faltam cerca de {count} min"
+  ru:
+    one: "осталось около {count} мин"
+    few: "осталось около {count} мин"
+    many: "осталось около {count} мин"
+    other: "осталось около {count} мин"
+  sv:
+    one: "cirka {count} min kvar"
+    other: "cirka {count} min kvar"
+  sw:
+    one: "zimebaki takriban dakika {count}"
+    other: "zimebaki takriban dakika {count}"
+  th:
+    other: "เหลืออีกประมาณ {count} นาที"
+  tr:
+    one: "yaklaşık {count} dk kaldı"
+    other: "yaklaşık {count} dk kaldı"
+  uk:
+    one: "лишилося близько {count} хв"
+    few: "лишилося близько {count} хв"
+    many: "лишилося близько {count} хв"
+    other: "лишилося близько {count} хв"
+  vi:
+    other: "còn khoảng {count} phút"
+  zh:
+    other: "大约还剩 {count} 分钟"
+  zh-HK:
+    other: "大約還剩 {count} 分鐘"

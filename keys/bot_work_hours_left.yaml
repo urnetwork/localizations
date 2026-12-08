@@ -1,0 +1,107 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. The bar's guess of the time left past an hour, rounded, always \"about\": \"about 2 h left\"."
+source: "about {count} h left"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تبقّى نحو {count} ساعة"
+    one: "تبقّى نحو ساعة واحدة"
+    two: "تبقّى نحو ساعتين"
+    few: "تبقّى نحو {count} ساعات"
+    many: "تبقّى نحو {count} ساعة"
+    other: "تبقّى نحو {count} ساعة"
+  cs:
+    one: "zbývá asi {count} h"
+    few: "zbývají asi {count} h"
+    many: "zbývá asi {count} h"
+    other: "zbývá asi {count} h"
+  de:
+    one: "noch etwa {count} Std."
+    other: "noch etwa {count} Std."
+  el:
+    one: "απομένει περίπου {count} ώρα"
+    other: "απομένουν περίπου {count} ώρες"
+  en:
+    one: "about {count} h left"
+    other: "about {count} h left"
+  es:
+    one: "queda alrededor de {count} h"
+    other: "quedan unas {count} h"
+  es-419:
+    one: "queda alrededor de {count} h"
+    other: "quedan unas {count} h"
+  es-MX:
+    one: "queda alrededor de {count} h"
+    other: "quedan unas {count} h"
+  fa:
+    one: "حدود {count} ساعت مانده"
+    other: "حدود {count} ساعت مانده"
+  fr:
+    one: "environ {count} h restante"
+    other: "environ {count} h restantes"
+  he:
+    one: "נותרה בערך שעה אחת"
+    two: "נותרו בערך שעתיים"
+    many: "נותרו בערך {count} שעות"
+    other: "נותרו בערך {count} שעות"
+  hi:
+    one: "लगभग {count} घंटा बाकी"
+    other: "लगभग {count} घंटे बाकी"
+  id:
+    other: "sekitar {count} jam lagi"
+  it:
+    one: "circa {count} h rimanente"
+    other: "circa {count} h rimanenti"
+  ja:
+    other: "残り約 {count} 時間"
+  ko:
+    other: "약 {count}시간 남음"
+  nl:
+    one: "nog ongeveer {count} uur"
+    other: "nog ongeveer {count} uur"
+  pl:
+    one: "została ok. {count} godz."
+    few: "zostały ok. {count} godz."
+    many: "zostało ok. {count} godz."
+    other: "zostało ok. {count} godz."
+  pt:
+    one: "falta cerca de {count} h"
+    other: "faltam cerca de {count} h"
+  pt-BR:
+    one: "falta cerca de {count} h"
+    other: "faltam cerca de {count} h"
+  pt-PT:
+    one: "falta cerca de {count} h"
+    other: "faltam cerca de {count} h"
+  ru:
+    one: "осталось около {count} ч"
+    few: "осталось около {count} ч"
+    many: "осталось около {count} ч"
+    other: "осталось около {count} ч"
+  sv:
+    one: "cirka {count} tim kvar"
+    other: "cirka {count} tim kvar"
+  sw:
+    one: "imebaki takriban saa {count}"
+    other: "zimebaki takriban saa {count}"
+  th:
+    other: "เหลืออีกประมาณ {count} ชั่วโมง"
+  tr:
+    one: "yaklaşık {count} sa kaldı"
+    other: "yaklaşık {count} sa kaldı"
+  uk:
+    one: "лишилося близько {count} год"
+    few: "лишилося близько {count} год"
+    many: "лишилося близько {count} год"
+    other: "лишилося близько {count} год"
+  vi:
+    other: "còn khoảng {count} giờ"
+  zh:
+    other: "大约还剩 {count} 小时"
+  zh-HK:
+    other: "大約還剩 {count} 小時"
