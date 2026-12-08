@@ -1,9 +1,10 @@
 description: "Advanced provider settings, speed check table: the column heading for each provider's measured latency (round-trip time, in milliseconds)."
 source: "Latency"
+deprecated:
+  - windows
 platforms:
   - android
   - apple
-  - windows
   - linux
 localizations:
   ar: "زمن الاستجابة"

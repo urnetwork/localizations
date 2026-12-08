@@ -1,10 +1,11 @@
 description: "Dashboard widget chart title: traffic relayed for others while providing."
 source: "Provider"
+deprecated:
+  - windows
+  - linux
 platforms:
   - apple
   - android
-  - windows
-  - linux
 localizations:
   ar: "المزود"
   cs: "Poskytovatel"
