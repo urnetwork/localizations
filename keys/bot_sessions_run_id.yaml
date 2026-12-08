@@ -1,0 +1,38 @@
+description: "Android Bot Sessions (T9 in DESIGN-UI.md). First line and accessible identifier for a session result. {id} is its stable run identifier."
+source: "Session {id}"
+platforms:
+  - android
+placeholders:
+  - name: id
+    type: string
+localizations:
+  ar: "الجلسة {id}"
+  cs: "Relace {id}"
+  de: "Sitzung {id}"
+  el: "Συνεδρία {id}"
+  en: "Session {id}"
+  es: "Sesión {id}"
+  es-419: "Sesión {id}"
+  es-MX: "Sesión {id}"
+  fa: "نشست {id}"
+  fr: "Session {id}"
+  he: "סשן {id}"
+  hi: "सत्र {id}"
+  id: "Sesi {id}"
+  it: "Sessione {id}"
+  ja: "セッション {id}"
+  ko: "세션 {id}"
+  nl: "Sessie {id}"
+  pl: "Sesja {id}"
+  pt: "Sessão {id}"
+  pt-BR: "Sessão {id}"
+  pt-PT: "Sessão {id}"
+  ru: "Сеанс {id}"
+  sv: "Session {id}"
+  sw: "Kipindi {id}"
+  th: "เซสชัน {id}"
+  tr: "Oturum {id}"
+  uk: "Сеанс {id}"
+  vi: "Phiên {id}"
+  zh: "会话 {id}"
+  zh-HK: "工作階段 {id}"

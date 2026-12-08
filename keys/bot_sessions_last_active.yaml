@@ -1,0 +1,38 @@
+description: "Android Bot Sessions (T9 in DESIGN-UI.md). Last activity detail for a session result. {time} is a localized date and time."
+source: "Last active {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر نشاط: {time}"
+  cs: "Poslední aktivita: {time}"
+  de: "Zuletzt aktiv: {time}"
+  el: "Τελευταία δραστηριότητα: {time}"
+  en: "Last active {time}"
+  es: "Última actividad: {time}"
+  es-419: "Última actividad: {time}"
+  es-MX: "Última actividad: {time}"
+  fa: "آخرین فعالیت: {time}"
+  fr: "Dernière activité : {time}"
+  he: "פעילות אחרונה: {time}"
+  hi: "पिछली गतिविधि: {time}"
+  id: "Terakhir aktif: {time}"
+  it: "Ultima attività: {time}"
+  ja: "最終アクティブ日時: {time}"
+  ko: "마지막 활동: {time}"
+  nl: "Laatst actief: {time}"
+  pl: "Ostatnia aktywność: {time}"
+  pt: "Última atividade: {time}"
+  pt-BR: "Última atividade: {time}"
+  pt-PT: "Última atividade: {time}"
+  ru: "Последняя активность: {time}"
+  sv: "Senast aktiv: {time}"
+  sw: "Shughuli ya mwisho: {time}"
+  th: "ใช้งานล่าสุด: {time}"
+  tr: "Son etkinlik: {time}"
+  uk: "Остання активність: {time}"
+  vi: "Hoạt động gần nhất: {time}"
+  zh: "上次活动：{time}"
+  zh-HK: "上次活動：{time}"

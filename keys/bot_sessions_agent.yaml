@@ -1,0 +1,38 @@
+description: "Android Bot Sessions (T9 in DESIGN-UI.md). Agent detail for a session result. {agent} is the reported agent name or its identifier."
+source: "Agent {agent}"
+platforms:
+  - android
+placeholders:
+  - name: agent
+    type: string
+localizations:
+  ar: "الوكيل {agent}"
+  cs: "Agent {agent}"
+  de: "Agent {agent}"
+  el: "Πράκτορας {agent}"
+  en: "Agent {agent}"
+  es: "Agente {agent}"
+  es-419: "Agente {agent}"
+  es-MX: "Agente {agent}"
+  fa: "عامل {agent}"
+  fr: "Agent {agent}"
+  he: "סוכן {agent}"
+  hi: "एजेंट {agent}"
+  id: "Agen {agent}"
+  it: "Agente {agent}"
+  ja: "エージェント {agent}"
+  ko: "에이전트 {agent}"
+  nl: "Agent {agent}"
+  pl: "Agent {agent}"
+  pt: "Agente {agent}"
+  pt-BR: "Agente {agent}"
+  pt-PT: "Agente {agent}"
+  ru: "Агент {agent}"
+  sv: "Agent {agent}"
+  sw: "Wakala {agent}"
+  th: "เอเจนต์ {agent}"
+  tr: "Aracı {agent}"
+  uk: "Агент {agent}"
+  vi: "Tác nhân {agent}"
+  zh: "代理 {agent}"
+  zh-HK: "代理程式 {agent}"

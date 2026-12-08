@@ -1,0 +1,40 @@
+description: "Android Bot Sessions (T9 in DESIGN-UI.md). A session results group heading. {group} is the recency group or local date. {count} is the number of returned matches in that group."
+source: "{group} ({count})"
+platforms:
+  - android
+placeholders:
+  - name: group
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "{group} ({count})"
+  cs: "{group} ({count})"
+  de: "{group} ({count})"
+  el: "{group} ({count})"
+  en: "{group} ({count})"
+  es: "{group} ({count})"
+  es-419: "{group} ({count})"
+  es-MX: "{group} ({count})"
+  fa: "{group} ({count})"
+  fr: "{group} ({count})"
+  he: "{group} ({count})"
+  hi: "{group} ({count})"
+  id: "{group} ({count})"
+  it: "{group} ({count})"
+  ja: "{group}（{count}）"
+  ko: "{group} ({count})"
+  nl: "{group} ({count})"
+  pl: "{group} ({count})"
+  pt: "{group} ({count})"
+  pt-BR: "{group} ({count})"
+  pt-PT: "{group} ({count})"
+  ru: "{group} ({count})"
+  sv: "{group} ({count})"
+  sw: "{group} ({count})"
+  th: "{group} ({count})"
+  tr: "{group} ({count})"
+  uk: "{group} ({count})"
+  vi: "{group} ({count})"
+  zh: "{group}（{count}）"
+  zh-HK: "{group}（{count}）"
