@@ -1,0 +1,107 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A warning under a low balance: {count} enclaves (private servers the network runs) would stop if the balance runs out."
+source: "{count} enclaves would stop if the balance runs out"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "سيتوقف {count} إنكليف إذا نفد الرصيد"
+    one: "سيتوقف إنكليف واحد إذا نفد الرصيد"
+    two: "سيتوقف إنكليفان إذا نفد الرصيد"
+    few: "ستتوقف {count} إنكليفات إذا نفد الرصيد"
+    many: "سيتوقف {count} إنكليفًا إذا نفد الرصيد"
+    other: "سيتوقف {count} إنكليف إذا نفد الرصيد"
+  cs:
+    one: "Když dojde zůstatek, zastaví se {count} enkláva"
+    few: "Když dojde zůstatek, zastaví se {count} enklávy"
+    many: "Když dojde zůstatek, zastaví se {count} enklávy"
+    other: "Když dojde zůstatek, zastaví se {count} enkláv"
+  de:
+    one: "{count} Enklave würde anhalten, wenn das Guthaben aufgebraucht ist"
+    other: "{count} Enklaven würden anhalten, wenn das Guthaben aufgebraucht ist"
+  el:
+    one: "{count} enclave θα σταματούσε αν εξαντληθεί το υπόλοιπο"
+    other: "{count} enclaves θα σταματούσαν αν εξαντληθεί το υπόλοιπο"
+  en:
+    one: "{count} enclave would stop if the balance runs out"
+    other: "{count} enclaves would stop if the balance runs out"
+  es:
+    one: "{count} enclave se detendría si se agota el saldo"
+    other: "{count} enclaves se detendrían si se agota el saldo"
+  es-419:
+    one: "{count} enclave se detendría si se agota el saldo"
+    other: "{count} enclaves se detendrían si se agota el saldo"
+  es-MX:
+    one: "{count} enclave se detendría si se agota el saldo"
+    other: "{count} enclaves se detendrían si se agota el saldo"
+  fa:
+    one: "اگر موجودی تمام شود، {count} انکلیو متوقف می‌شود"
+    other: "اگر موجودی تمام شود، {count} انکلیو متوقف می‌شود"
+  fr:
+    one: "{count} enclave s’arrêterait si le solde est épuisé"
+    other: "{count} enclaves s’arrêteraient si le solde est épuisé"
+  he:
+    one: "מובלעת אחת תיעצר אם היתרה תיגמר"
+    two: "שתי מובלעות ייעצרו אם היתרה תיגמר"
+    many: "{count} מובלעות ייעצרו אם היתרה תיגמר"
+    other: "{count} מובלעות ייעצרו אם היתרה תיגמר"
+  hi:
+    one: "बैलेंस खत्म होने पर {count} एन्क्लेव रुक जाएगा"
+    other: "बैलेंस खत्म होने पर {count} एन्क्लेव रुक जाएंगे"
+  id:
+    other: "{count} enclave akan berhenti jika saldo habis"
+  it:
+    one: "{count} enclave si fermerebbe se il saldo si esaurisce"
+    other: "{count} enclave si fermerebbero se il saldo si esaurisce"
+  ja:
+    other: "残高がなくなると {count} 個のエンクレーブが停止します"
+  ko:
+    other: "잔액이 소진되면 엔클레이브 {count}개가 중지됩니다"
+  nl:
+    one: "{count} enclave zou stoppen als het saldo op is"
+    other: "{count} enclaves zouden stoppen als het saldo op is"
+  pl:
+    one: "{count} enklawa zatrzyma się, gdy skończy się saldo"
+    few: "{count} enklawy zatrzymają się, gdy skończy się saldo"
+    many: "{count} enklaw zatrzyma się, gdy skończy się saldo"
+    other: "{count} enklawy zatrzyma się, gdy skończy się saldo"
+  pt:
+    one: "{count} enclave pararia se o saldo acabar"
+    other: "{count} enclaves parariam se o saldo acabar"
+  pt-BR:
+    one: "{count} enclave pararia se o saldo acabar"
+    other: "{count} enclaves parariam se o saldo acabar"
+  pt-PT:
+    one: "{count} enclave pararia se o saldo acabar"
+    other: "{count} enclaves parariam se o saldo acabar"
+  ru:
+    one: "{count} анклав остановится, если баланс закончится"
+    few: "{count} анклава остановятся, если баланс закончится"
+    many: "{count} анклавов остановятся, если баланс закончится"
+    other: "{count} анклава остановятся, если баланс закончится"
+  sv:
+    one: "{count} enklav skulle stoppas om saldot tar slut"
+    other: "{count} enklaver skulle stoppas om saldot tar slut"
+  sw:
+    one: "Enclave {count} ingesimama salio likiisha"
+    other: "Enclave {count} zingesimama salio likiisha"
+  th:
+    other: "enclave {count} รายการจะหยุดทำงานหากยอดคงเหลือหมด"
+  tr:
+    one: "Bakiye biterse {count} enclave durur"
+    other: "Bakiye biterse {count} enclave durur"
+  uk:
+    one: "{count} анклав зупиниться, якщо баланс закінчиться"
+    few: "{count} анклави зупиняться, якщо баланс закінчиться"
+    many: "{count} анклавів зупиняться, якщо баланс закінчиться"
+    other: "{count} анклава зупиняться, якщо баланс закінчиться"
+  vi:
+    other: "{count} enclave sẽ dừng nếu hết số dư"
+  zh:
+    other: "余额用尽时将停止 {count} 个隔离区"
+  zh-HK:
+    other: "餘額用盡時將停止 {count} 個隔離區"

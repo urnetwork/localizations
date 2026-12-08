@@ -1,0 +1,40 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the top-up's field on the auto-renew sheet: it takes whole dollars from {min} to {max}, each a dollar amount such as \"$1\" or \"$500\"."
+source: "Whole dollars, {min} to {max}"
+platforms:
+  - android
+placeholders:
+  - name: min
+    type: string
+  - name: max
+    type: string
+localizations:
+  ar: "دولارات كاملة، من {min} إلى {max}"
+  cs: "Celé dolary, {min} až {max}"
+  de: "Ganze Dollar, {min} bis {max}"
+  el: "Ακέραια δολάρια, {min} έως {max}"
+  en: "Whole dollars, {min} to {max}"
+  es: "Dólares enteros, de {min} a {max}"
+  es-419: "Dólares enteros, de {min} a {max}"
+  es-MX: "Dólares enteros, de {min} a {max}"
+  fa: "دلار کامل، از {min} تا {max}"
+  fr: "Dollars entiers, de {min} à {max}"
+  he: "דולרים שלמים, {min} עד {max}"
+  hi: "पूरे डॉलर, {min} से {max}"
+  id: "Dolar bulat, {min} hingga {max}"
+  it: "Dollari interi, da {min} a {max}"
+  ja: "ドル単位、{min}～{max}"
+  ko: "달러 단위, {min}~{max}"
+  nl: "Hele dollars, {min} tot {max}"
+  pl: "Pełne dolary, od {min} do {max}"
+  pt: "Dólares inteiros, de {min} a {max}"
+  pt-BR: "Dólares inteiros, de {min} a {max}"
+  pt-PT: "Dólares inteiros, de {min} a {max}"
+  ru: "Целые доллары, от {min} до {max}"
+  sv: "Hela dollar, {min} till {max}"
+  sw: "Dola kamili, {min} hadi {max}"
+  th: "ดอลลาร์เต็มจำนวน {min} ถึง {max}"
+  tr: "Tam dolar, {min} ile {max} arası"
+  uk: "Цілі долари, від {min} до {max}"
+  vi: "Đô la chẵn, từ {min} đến {max}"
+  zh: "整数美元，{min} 至 {max}"
+  zh-HK: "整數美元，{min} 至 {max}"

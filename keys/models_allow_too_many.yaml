@@ -1,0 +1,109 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models an agent can use, by where they run, and which ones the network allows. While an Owner or Admin changes the allowed models: the models checked take {count} names (one for each effort a model runs at), more than the {max} the list holds; Save waits until fewer are checked."
+source: "The models checked take {count} names (one for each effort), but the list holds at most {max}. Check fewer, or allow every model."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+  - name: max
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تأخذ النماذج المحددة {count} اسم (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+    one: "تأخذ النماذج المحددة اسمًا واحدًا (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+    two: "تأخذ النماذج المحددة اسمين (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+    few: "تأخذ النماذج المحددة {count} أسماء (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+    many: "تأخذ النماذج المحددة {count} اسمًا (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+    other: "تأخذ النماذج المحددة {count} اسم (اسم لكل مستوى جهد)، لكن القائمة تتسع لـ {max} على الأكثر. اختر عددًا أقل، أو اسمح بكل النماذج."
+  cs:
+    one: "Vybrané modely zabírají {count} název (jeden pro každou úroveň úsilí), ale seznam pojme nejvýše {max}. Vyberte méně, nebo povolte všechny modely."
+    few: "Vybrané modely zabírají {count} názvy (jeden pro každou úroveň úsilí), ale seznam pojme nejvýše {max}. Vyberte méně, nebo povolte všechny modely."
+    many: "Vybrané modely zabírají {count} názvu (jeden pro každou úroveň úsilí), ale seznam pojme nejvýše {max}. Vyberte méně, nebo povolte všechny modely."
+    other: "Vybrané modely zabírají {count} názvů (jeden pro každou úroveň úsilí), ale seznam pojme nejvýše {max}. Vyberte méně, nebo povolte všechny modely."
+  de:
+    one: "Die gewählten Modelle belegen {count} Namen (einen je Aufwandsstufe), die Liste fasst aber höchstens {max}. Wähle weniger aus oder erlaube alle Modelle."
+    other: "Die gewählten Modelle belegen {count} Namen (einen je Aufwandsstufe), die Liste fasst aber höchstens {max}. Wähle weniger aus oder erlaube alle Modelle."
+  el:
+    one: "Τα επιλεγμένα μοντέλα καταλαμβάνουν {count} όνομα (ένα για κάθε επίπεδο προσπάθειας), αλλά η λίστα χωράει το πολύ {max}. Επιλέξτε λιγότερα ή επιτρέψτε όλα τα μοντέλα."
+    other: "Τα επιλεγμένα μοντέλα καταλαμβάνουν {count} ονόματα (ένα για κάθε επίπεδο προσπάθειας), αλλά η λίστα χωράει το πολύ {max}. Επιλέξτε λιγότερα ή επιτρέψτε όλα τα μοντέλα."
+  en:
+    one: "The models checked take {count} name (one for each effort), but the list holds at most {max}. Check fewer, or allow every model."
+    other: "The models checked take {count} names (one for each effort), but the list holds at most {max}. Check fewer, or allow every model."
+  es:
+    one: "Los modelos marcados ocupan {count} nombre (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+    other: "Los modelos marcados ocupan {count} nombres (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+  es-419:
+    one: "Los modelos marcados ocupan {count} nombre (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+    other: "Los modelos marcados ocupan {count} nombres (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+  es-MX:
+    one: "Los modelos marcados ocupan {count} nombre (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+    other: "Los modelos marcados ocupan {count} nombres (uno por nivel de esfuerzo), pero la lista admite como máximo {max}. Marca menos o permite todos los modelos."
+  fa:
+    one: "مدل‌های علامت‌خورده {count} نام می‌گیرند (یکی برای هر سطح تلاش)، اما فهرست حداکثر {max} نام را جا می‌دهد. تعداد کمتری علامت بزنید یا همهٔ مدل‌ها را مجاز کنید."
+    other: "مدل‌های علامت‌خورده {count} نام می‌گیرند (یکی برای هر سطح تلاش)، اما فهرست حداکثر {max} نام را جا می‌دهد. تعداد کمتری علامت بزنید یا همهٔ مدل‌ها را مجاز کنید."
+  fr:
+    one: "Les modèles cochés occupent {count} nom (un par niveau d’effort), mais la liste en contient au plus {max}. Cochez-en moins ou autorisez tous les modèles."
+    other: "Les modèles cochés occupent {count} noms (un par niveau d’effort), mais la liste en contient au plus {max}. Cochez-en moins ou autorisez tous les modèles."
+  he:
+    one: "המודלים המסומנים תופסים שם אחד (אחד לכל רמת מאמץ), אבל הרשימה מכילה {max} לכל היותר. סמנו פחות, או התירו את כל המודלים."
+    two: "המודלים המסומנים תופסים שני שמות (אחד לכל רמת מאמץ), אבל הרשימה מכילה {max} לכל היותר. סמנו פחות, או התירו את כל המודלים."
+    many: "המודלים המסומנים תופסים {count} שמות (אחד לכל רמת מאמץ), אבל הרשימה מכילה {max} לכל היותר. סמנו פחות, או התירו את כל המודלים."
+    other: "המודלים המסומנים תופסים {count} שמות (אחד לכל רמת מאמץ), אבל הרשימה מכילה {max} לכל היותר. סמנו פחות, או התירו את כל המודלים."
+  hi:
+    one: "चुने गए मॉडल {count} नाम लेते हैं (हर प्रयास स्तर के लिए एक), पर सूची में अधिकतम {max} आ सकते हैं। कम चुनें, या सभी मॉडल की अनुमति दें।"
+    other: "चुने गए मॉडल {count} नाम लेते हैं (हर प्रयास स्तर के लिए एक), पर सूची में अधिकतम {max} आ सकते हैं। कम चुनें, या सभी मॉडल की अनुमति दें।"
+  id:
+    other: "Model yang dicentang memakai {count} nama (satu per tingkat upaya), sedangkan daftar memuat paling banyak {max}. Centang lebih sedikit, atau izinkan semua model."
+  it:
+    one: "I modelli selezionati occupano {count} nome (uno per livello di impegno), ma l’elenco ne contiene al massimo {max}. Selezionane meno o consenti tutti i modelli."
+    other: "I modelli selezionati occupano {count} nomi (uno per livello di impegno), ma l’elenco ne contiene al massimo {max}. Selezionane meno o consenti tutti i modelli."
+  ja:
+    other: "チェックしたモデルは {count} 個の名前（推論レベルごとに 1 つ）を使いますが、リストに入るのは最大 {max} 個です。チェックを減らすか、すべてのモデルを許可してください。"
+  ko:
+    other: "선택한 모델이 이름 {count}개(추론 수준마다 1개)를 차지하지만 목록에는 최대 {max}개까지 들어갑니다. 더 적게 선택하거나 모든 모델을 허용하세요."
+  nl:
+    one: "De aangevinkte modellen nemen {count} naam in (één per inspanningsniveau), maar de lijst bevat er hoogstens {max}. Vink er minder aan of sta alle modellen toe."
+    other: "De aangevinkte modellen nemen {count} namen in (één per inspanningsniveau), maar de lijst bevat er hoogstens {max}. Vink er minder aan of sta alle modellen toe."
+  pl:
+    one: "Zaznaczone modele zajmują {count} nazwę (po jednej na poziom wysiłku), a lista mieści najwyżej {max}. Zaznacz mniej albo zezwól na wszystkie modele."
+    few: "Zaznaczone modele zajmują {count} nazwy (po jednej na poziom wysiłku), a lista mieści najwyżej {max}. Zaznacz mniej albo zezwól na wszystkie modele."
+    many: "Zaznaczone modele zajmują {count} nazw (po jednej na poziom wysiłku), a lista mieści najwyżej {max}. Zaznacz mniej albo zezwól na wszystkie modele."
+    other: "Zaznaczone modele zajmują {count} nazwy (po jednej na poziom wysiłku), a lista mieści najwyżej {max}. Zaznacz mniej albo zezwól na wszystkie modele."
+  pt:
+    one: "Os modelos marcados ocupam {count} nome (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+    other: "Os modelos marcados ocupam {count} nomes (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+  pt-BR:
+    one: "Os modelos marcados ocupam {count} nome (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+    other: "Os modelos marcados ocupam {count} nomes (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+  pt-PT:
+    one: "Os modelos marcados ocupam {count} nome (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+    other: "Os modelos marcados ocupam {count} nomes (um por nível de esforço), mas a lista comporta no máximo {max}. Marque menos ou permita todos os modelos."
+  ru:
+    one: "Отмеченные модели занимают {count} имя (по одному на уровень усилий), а список вмещает не более {max}. Отметьте меньше или разрешите все модели."
+    few: "Отмеченные модели занимают {count} имени (по одному на уровень усилий), а список вмещает не более {max}. Отметьте меньше или разрешите все модели."
+    many: "Отмеченные модели занимают {count} имён (по одному на уровень усилий), а список вмещает не более {max}. Отметьте меньше или разрешите все модели."
+    other: "Отмеченные модели занимают {count} имени (по одному на уровень усилий), а список вмещает не более {max}. Отметьте меньше или разрешите все модели."
+  sv:
+    one: "De markerade modellerna tar {count} namn (ett per insatsnivå), men listan rymmer högst {max}. Markera färre eller tillåt alla modeller."
+    other: "De markerade modellerna tar {count} namn (ett per insatsnivå), men listan rymmer högst {max}. Markera färre eller tillåt alla modeller."
+  sw:
+    one: "Modeli zilizowekwa alama zinachukua jina {count} (moja kwa kila kiwango cha juhudi), lakini orodha inabeba hadi {max} tu. Weka alama kwenye chache zaidi, au ruhusu kila modeli."
+    other: "Modeli zilizowekwa alama zinachukua majina {count} (moja kwa kila kiwango cha juhudi), lakini orodha inabeba hadi {max} tu. Weka alama kwenye chache zaidi, au ruhusu kila modeli."
+  th:
+    other: "โมเดลที่เลือกใช้ชื่อ {count} ชื่อ (หนึ่งชื่อต่อระดับความพยายาม) แต่รายการรับได้สูงสุด {max} ชื่อ เลือกให้น้อยลง หรืออนุญาตทุกโมเดล"
+  tr:
+    one: "İşaretli modeller {count} ad kaplıyor (her çaba düzeyi için bir), ancak liste en fazla {max} ad alır. Daha azını işaretle veya tüm modellere izin ver."
+    other: "İşaretli modeller {count} ad kaplıyor (her çaba düzeyi için bir), ancak liste en fazla {max} ad alır. Daha azını işaretle veya tüm modellere izin ver."
+  uk:
+    one: "Позначені моделі займають {count} назву (по одній на рівень зусиль), а список вміщує не більше {max}. Позначте менше або дозвольте всі моделі."
+    few: "Позначені моделі займають {count} назви (по одній на рівень зусиль), а список вміщує не більше {max}. Позначте менше або дозвольте всі моделі."
+    many: "Позначені моделі займають {count} назв (по одній на рівень зусиль), а список вміщує не більше {max}. Позначте менше або дозвольте всі моделі."
+    other: "Позначені моделі займають {count} назви (по одній на рівень зусиль), а список вміщує не більше {max}. Позначте менше або дозвольте всі моделі."
+  vi:
+    other: "Các mô hình đã đánh dấu chiếm {count} tên (mỗi mức nỗ lực một tên), nhưng danh sách chỉ chứa tối đa {max}. Hãy đánh dấu ít hơn hoặc cho phép mọi mô hình."
+  zh:
+    other: "已勾选的模型占用 {count} 个名称（每个推理强度一个），但列表最多容纳 {max} 个。请少勾选一些，或允许所有模型。"
+  zh-HK:
+    other: "已剔選的模型佔用 {count} 個名稱（每個推理強度一個），但清單最多容納 {max} 個。請少剔選一些，或允許所有模型。"
