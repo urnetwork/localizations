@@ -1,0 +1,40 @@
+description: "Android Programs (T13 in DESIGN-UI.md). A finite progress count. {finished} and {total} are localized numbers."
+source: "{finished} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: finished
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "{finished} من {total}"
+  cs: "{finished} z {total}"
+  de: "{finished} von {total}"
+  el: "{finished} από {total}"
+  en: "{finished} of {total}"
+  es: "{finished} de {total}"
+  es-419: "{finished} de {total}"
+  es-MX: "{finished} de {total}"
+  fa: "{finished} از {total}"
+  fr: "{finished} sur {total}"
+  he: "{finished} מתוך {total}"
+  hi: "{total} में से {finished}"
+  id: "{finished} dari {total}"
+  it: "{finished} di {total}"
+  ja: "{total} 中 {finished}"
+  ko: "{total} 중 {finished}"
+  nl: "{finished} van {total}"
+  pl: "{finished} z {total}"
+  pt: "{finished} de {total}"
+  pt-BR: "{finished} de {total}"
+  pt-PT: "{finished} de {total}"
+  ru: "{finished} из {total}"
+  sv: "{finished} av {total}"
+  sw: "{finished} kati ya {total}"
+  th: "{finished} จาก {total}"
+  tr: "{total} içinden {finished}"
+  uk: "{finished} із {total}"
+  vi: "{finished} trên {total}"
+  zh: "{finished}/{total}"
+  zh-HK: "{finished}/{total}"

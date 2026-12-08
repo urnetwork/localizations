@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Last activity of an idle run. {time} is already formatted as a localized relative time."
+source: "active {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "نشط {time}"
+  cs: "aktivní {time}"
+  de: "aktiv {time}"
+  el: "ενεργό {time}"
+  en: "active {time}"
+  es: "activo {time}"
+  es-419: "activo {time}"
+  es-MX: "activo {time}"
+  fa: "فعال در {time}"
+  fr: "actif {time}"
+  he: "היה פעיל {time}"
+  hi: "{time} सक्रिय था"
+  id: "aktif {time}"
+  it: "attivo {time}"
+  ja: "最終アクティブ: {time}"
+  ko: "마지막 활동: {time}"
+  nl: "actief {time}"
+  pl: "aktywny {time}"
+  pt: "ativo {time}"
+  pt-BR: "ativo {time}"
+  pt-PT: "ativo {time}"
+  ru: "активность {time}"
+  sv: "aktiv {time}"
+  sw: "ilitumika {time}"
+  th: "ทำงานล่าสุด {time}"
+  tr: "{time} etkin"
+  uk: "активність {time}"
+  vi: "hoạt động {time}"
+  zh: "{time}活跃"
+  zh-HK: "{time}活躍"

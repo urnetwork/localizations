@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Number of finished steps or items that failed. {count} is a localized number."
+source: "{count} failed"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "الإخفاقات: {count}"
+  cs: "Selhání: {count}"
+  de: "{count} fehlgeschlagen"
+  el: "Αποτυχίες: {count}"
+  en: "{count} failed"
+  es: "Fallos: {count}"
+  es-419: "Fallos: {count}"
+  es-MX: "Fallos: {count}"
+  fa: "ناموفق: {count}"
+  fr: "Échecs : {count}"
+  he: "כשלים: {count}"
+  hi: "विफल: {count}"
+  id: "Gagal: {count}"
+  it: "Non riusciti: {count}"
+  ja: "失敗: {count}"
+  ko: "실패: {count}"
+  nl: "Mislukt: {count}"
+  pl: "Niepowodzenia: {count}"
+  pt: "Falhas: {count}"
+  pt-BR: "Falhas: {count}"
+  pt-PT: "Falhas: {count}"
+  ru: "С ошибками: {count}"
+  sv: "Misslyckade: {count}"
+  sw: "Zilizoshindwa: {count}"
+  th: "ล้มเหลว: {count}"
+  tr: "Başarısız: {count}"
+  uk: "З помилками: {count}"
+  vi: "Thất bại: {count}"
+  zh: "失败：{count}"
+  zh-HK: "失敗：{count}"
