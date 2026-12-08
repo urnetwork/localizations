@@ -62,8 +62,16 @@ export const APPLE_LOCALE = {
 // Localizable). AppShortcuts holds the App Shortcuts phrases Siri matches
 // (Shortcuts.swift's AppShortcutsProvider): Apple reads them only from a table
 // of that name, generated as one AppShortcuts.strings per language next to
-// Localizable.xcstrings.
-export const APPLE_TABLES = ["Localizable", "AppShortcuts"];
+// Localizable.xcstrings. Advanced is a second string catalog,
+// Advanced.xcstrings, for the Advanced editor's words whose English another of
+// the app's strings already has with another meaning: a catalog keys a string
+// by its English, one entry per table, so the same English with its own
+// translations needs its own table (advanced_speed_slow's "Slow", a slow
+// provider, beside the Dynamic Island's slow_internet_short). The app looks it
+// up with tableName: "Advanced"; the other platforms read the key as any other.
+export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced"];
+// the tables generated as a string catalog, <table>.xcstrings
+export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced"];
 export const appleTable = (k) => k.table ?? "Localizable";
 
 // The store locales Siri speaks, which App Shortcuts phrases are translated
@@ -186,8 +194,10 @@ export function validate(keys) {
 		}
 		if (k.table !== undefined) {
 			if (!APPLE_TABLES.includes(k.table)) errs.push(`${k.id}: unknown apple table ${k.table}`);
-			// another table's catalog is apple's alone
-			if (k.platforms.join() !== "apple") errs.push(`${k.id}: a key of the ${k.table} table is tagged apple only`);
+			// a table other than Localizable is apple's
+			if (!k.platforms.includes("apple")) errs.push(`${k.id}: a key of the ${k.table} table is tagged apple`);
+			// App Shortcuts phrases are Siri's alone
+			if (k.table === "AppShortcuts" && k.platforms.join() !== "apple") errs.push(`${k.id}: a key of the ${k.table} table is tagged apple only`);
 		}
 		if (k.table === "AppShortcuts") {
 			const count = (t) => t.split(APPLICATION_NAME).length - 1;
@@ -291,10 +301,10 @@ export const requiredLocales = (k) => {
 export const isTaggedFor = (k, platform) =>
 	k.platforms.includes(platform) && !k.deprecated.includes(platform);
 
-// A key of an apple table other than Localizable: only that table reads it (an
-// App Shortcuts phrase means nothing outside Siri), so the Windows and Linux
-// outputs, which otherwise carry every live key, leave it out.
-export const isAppleTableOnly = (k) => appleTable(k) !== "Localizable";
+// A key only an apple table reads: an App Shortcuts phrase, which means
+// nothing outside Siri, so the Windows and Linux outputs, which otherwise carry
+// every live key, leave it out. A key of the Advanced table is any platform's.
+export const isAppleTableOnly = (k) => appleTable(k) === "AppShortcuts";
 
 // -------------------------------------------------------------- ICU lowering
 // The canonical text carries named ICU placeholders: "{count} hosts".
