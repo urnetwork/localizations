@@ -2,6 +2,10 @@ description: "Snackbar error when the Stripe subscription management page (Manag
 source: "Couldn't open the subscription portal. Please try again."
 platforms:
   - apple
+  - android
+  - windows
+  - linux
+  - site
 localizations:
   ar: "تعذّر فتح بوابة الاشتراك. يُرجى المحاولة مرة أخرى."
   cs: "Portál předplatného se nepodařilo otevřít. Zkuste to prosím znovu."

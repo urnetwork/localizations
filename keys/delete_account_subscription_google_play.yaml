@@ -1,0 +1,42 @@
+description: "Delete account sheet: the warning's line for a Google Play subscription that will bill again. {date} is the end of its current period, already formatted by the app (\"Jan 8, 2027\"), inserted as is."
+source: "Your Google Play subscription renews on %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يتجدد اشتراكك في Google Play في {date}."
+  cs: "Vaše předplatné v Google Play se obnoví {date}."
+  de: "Dein Google-Play-Abo verlängert sich am {date}."
+  el: "Η συνδρομή σας στο Google Play ανανεώνεται στις {date}."
+  en: "Your Google Play subscription renews on {date}."
+  es: "Su suscripción de Google Play se renueva el {date}."
+  es-419: "Su suscripción de Google Play se renueva el {date}."
+  es-MX: "Tu suscripción de Google Play se renueva el {date}."
+  fa: "اشتراک Google Play شما در {date} تمدید می‌شود."
+  fr: "Votre abonnement Google Play sera renouvelé le {date}."
+  he: "המינוי שלך ב-Google Play מתחדש ב-{date}."
+  hi: "आपकी Google Play सदस्यता {date} को नवीनीकृत होगी।"
+  id: "Langganan Google Play Anda diperpanjang pada {date}."
+  it: "Il tuo abbonamento di Google Play si rinnova il {date}."
+  ja: "Google Play のサブスクリプションは {date} に更新されます。"
+  ko: "Google Play 구독이 {date}에 갱신됩니다."
+  nl: "Je Google Play-abonnement wordt verlengd op {date}."
+  pl: "Twoja subskrypcja w Google Play odnowi się {date}."
+  pt: "A sua subscrição do Google Play renova a {date}."
+  pt-BR: "Sua assinatura do Google Play renova em {date}."
+  pt-PT: "A sua subscrição do Google Play renova a {date}."
+  ru: "Продление вашей подписки в Google Play: {date}."
+  sv: "Din prenumeration i Google Play förnyas {date}."
+  sw: "Usajili wako wa Google Play utasasishwa {date}."
+  th: "การสมัครสมาชิก Google Play ของคุณจะต่ออายุในวันที่ {date}"
+  tr: "Google Play aboneliğiniz {date} tarihinde yenilenecek."
+  uk: "Ваша підписка в Google Play продовжиться {date}."
+  vi: "Gói đăng ký Google Play của bạn sẽ gia hạn vào {date}."
+  zh: "你的 Google Play 订阅将于 {date} 续订。"
+  zh-HK: "你的 Google Play 訂閱將於 {date} 續訂。"

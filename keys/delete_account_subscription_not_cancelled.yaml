@@ -1,0 +1,39 @@
+description: "Delete account sheet: under a subscription's line, for one that deleting the account does not cancel (an App Store subscription: only its customer can cancel it; the sdk's deletion_cancels false)."
+source: "Deleting your account doesn't cancel this subscription. Cancel it first, or it keeps charging you."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "حذف حسابك لا يلغي هذا الاشتراك. ألغِه أولًا، وإلا فسيستمر الخصم منك."
+  cs: "Smazáním účtu se toto předplatné nezruší. Nejdřív ho zrušte, jinak vám bude dál účtováno."
+  de: "Wenn du dein Konto löschst, wird dieses Abo nicht gekündigt. Kündige es zuerst, sonst wird es dir weiter berechnet."
+  el: "Η διαγραφή του λογαριασμού σας δεν ακυρώνει αυτή τη συνδρομή. Ακυρώστε την πρώτα, αλλιώς θα συνεχίσετε να χρεώνεστε."
+  en: "Deleting your account doesn't cancel this subscription. Cancel it first, or it keeps charging you."
+  es: "Eliminar su cuenta no cancela esta suscripción. Cancélela primero o se le seguirá cobrando."
+  es-419: "Eliminar su cuenta no cancela esta suscripción. Cancélela primero o se le seguirá cobrando."
+  es-MX: "Eliminar tu cuenta no cancela esta suscripción. Cancélala primero o se te seguirá cobrando."
+  fa: "حذف حساب، این اشتراک را لغو نمی‌کند. ابتدا آن را لغو کنید، وگرنه همچنان از شما هزینه دریافت می‌شود."
+  fr: "Supprimer votre compte n'annule pas cet abonnement. Annulez-le d'abord, sinon il continuera de vous être facturé."
+  he: "מחיקת החשבון לא מבטלת את המינוי הזה. בטל אותו קודם, אחרת תמשיך להיות מחויב."
+  hi: "अकाउंट डिलीट करने से यह सदस्यता रद्द नहीं होती। पहले इसे रद्द करें, वरना आपसे शुल्क लिया जाता रहेगा।"
+  id: "Menghapus akun tidak membatalkan langganan ini. Batalkan terlebih dahulu, atau Anda akan terus ditagih."
+  it: "Eliminare l'account non annulla questo abbonamento. Annullalo prima, altrimenti continuerà a esserti addebitato."
+  ja: "アカウントを削除しても、このサブスクリプションは解約されません。先に解約しないと、請求が続きます。"
+  ko: "계정을 삭제해도 이 구독은 취소되지 않습니다. 먼저 취소하지 않으면 계속 요금이 청구됩니다."
+  nl: "Als je je account verwijdert, wordt dit abonnement niet opgezegd. Zeg het eerst op, anders blijf je ervoor betalen."
+  pl: "Usunięcie konta nie anuluje tej subskrypcji. Najpierw ją anuluj, w przeciwnym razie opłaty będą dalej pobierane."
+  pt: "Eliminar a conta não cancela esta subscrição. Cancele-a primeiro ou continuará a ser cobrado."
+  pt-BR: "Excluir sua conta não cancela esta assinatura. Cancele-a primeiro ou você continuará sendo cobrado."
+  pt-PT: "Eliminar a conta não cancela esta subscrição. Cancele-a primeiro ou continuará a ser cobrado."
+  ru: "Удаление аккаунта не отменяет эту подписку. Сначала отмените её, иначе списания продолжатся."
+  sv: "Om du raderar ditt konto avslutas inte den här prenumerationen. Avsluta den först, annars fortsätter du att debiteras."
+  sw: "Kufuta akaunti yako hakughairi usajili huu. Ughairi kwanza, la sivyo utaendelea kutozwa."
+  th: "การลบบัญชีไม่ได้ยกเลิกการสมัครสมาชิกนี้ โปรดยกเลิกก่อน มิฉะนั้นคุณจะถูกเรียกเก็บเงินต่อไป"
+  tr: "Hesabınızı silmek bu aboneliği iptal etmez. Önce iptal edin, aksi halde ücretlendirilmeye devam edersiniz."
+  uk: "Видалення облікового запису не скасовує цю підписку. Спочатку скасуйте її, інакше оплата стягуватиметься й надалі."
+  vi: "Xóa tài khoản không hủy gói đăng ký này. Hãy hủy nó trước, nếu không bạn sẽ tiếp tục bị tính phí."
+  zh: "删除账户不会取消此订阅。请先取消，否则将继续扣费。"
+  zh-HK: "刪除帳戶不會取消此訂閱。請先取消，否則會繼續收費。"
