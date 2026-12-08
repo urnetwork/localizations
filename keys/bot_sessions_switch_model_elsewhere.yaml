@@ -1,0 +1,38 @@
+description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Shown when the session's model can't run on this device. {model} is a model's name, such as gemma-4-12b, never translated."
+source: "It used {model}, which this device can’t run. Choose a model this device may use."
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "كانت تستخدم {model}، ولا يستطيع هذا الجهاز تشغيله. اختر نموذجًا يمكن لهذا الجهاز استخدامه."
+  cs: "Používala model {model}, který toto zařízení nemůže spustit. Vyberte model, který toto zařízení smí používat."
+  de: "Sie nutzte {model}, das dieses Gerät nicht ausführen kann. Wähle ein Modell, das dieses Gerät nutzen darf."
+  el: "Χρησιμοποιούσε το {model}, που αυτή η συσκευή δεν μπορεί να εκτελέσει. Επιλέξτε ένα μοντέλο που μπορεί να χρησιμοποιήσει αυτή η συσκευή."
+  en: "It used {model}, which this device can’t run. Choose a model this device may use."
+  es: "Usaba {model}, que este dispositivo no puede ejecutar. Elige un modelo que este dispositivo pueda usar."
+  es-419: "Usaba {model}, que este dispositivo no puede ejecutar. Elige un modelo que este dispositivo pueda usar."
+  es-MX: "Usaba {model}, que este dispositivo no puede ejecutar. Elige un modelo que este dispositivo pueda usar."
+  fa: "از {model} استفاده می‌کرد که این دستگاه نمی‌تواند اجرا کند. مدلی را انتخاب کنید که این دستگاه بتواند استفاده کند."
+  fr: "Elle utilisait {model}, que cet appareil ne peut pas exécuter. Choisissez un modèle que cet appareil peut utiliser."
+  he: "הוא השתמש ב-{model}, שהמכשיר הזה לא יכול להריץ. בחרו מודל שהמכשיר הזה רשאי להשתמש בו."
+  hi: "इसमें {model} का उपयोग हुआ था, जिसे यह डिवाइस नहीं चला सकता। ऐसा मॉडल चुनें जिसे यह डिवाइस उपयोग कर सके।"
+  id: "Sesi ini memakai {model}, yang tidak dapat dijalankan perangkat ini. Pilih model yang boleh dipakai perangkat ini."
+  it: "Usava {model}, che questo dispositivo non può eseguire. Scegli un modello che questo dispositivo può usare."
+  ja: "{model} を使用していましたが、このデバイスでは実行できません。このデバイスで使えるモデルを選んでください。"
+  ko: "{model}을(를) 사용했지만 이 기기에서는 실행할 수 없습니다. 이 기기에서 사용할 수 있는 모델을 선택하세요."
+  nl: "Er werd {model} gebruikt, dat dit apparaat niet kan uitvoeren. Kies een model dat dit apparaat mag gebruiken."
+  pl: "Używała modelu {model}, którego to urządzenie nie może uruchomić. Wybierz model, którego to urządzenie może używać."
+  pt: "Usava {model}, que este dispositivo não consegue executar. Escolha um modelo que este dispositivo possa usar."
+  pt-BR: "Ela usava {model}, que este dispositivo não consegue executar. Escolha um modelo que este dispositivo possa usar."
+  pt-PT: "Usava {model}, que este dispositivo não consegue executar. Escolha um modelo que este dispositivo possa usar."
+  ru: "В нём использовалась модель {model}, которую это устройство не может запустить. Выберите модель, доступную этому устройству."
+  sv: "Den använde {model}, som den här enheten inte kan köra. Välj en modell som den här enheten får använda."
+  sw: "Kilitumia {model}, ambayo kifaa hiki hakiwezi kuendesha. Chagua modeli ambayo kifaa hiki kinaweza kutumia."
+  th: "เซสชันนี้ใช้ {model} ซึ่งอุปกรณ์นี้เรียกใช้ไม่ได้ เลือกโมเดลที่อุปกรณ์นี้ใช้ได้"
+  tr: "{model} kullanıyordu ve bu cihaz bu modeli çalıştıramaz. Bu cihazın kullanabileceği bir model seçin."
+  uk: "У ньому використовувалася модель {model}, яку цей пристрій не може запустити. Виберіть модель, доступну цьому пристрою."
+  vi: "Phiên này dùng {model}, mô hình mà thiết bị này không chạy được. Hãy chọn một mô hình thiết bị này được dùng."
+  zh: "它使用的是 {model}，此设备无法运行。请选择此设备可以使用的模型。"
+  zh-HK: "它使用的是 {model}，此裝置無法執行。請選擇此裝置可以使用的模型。"

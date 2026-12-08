@@ -1,0 +1,107 @@
+description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Beside this device's harness: how many agents it holds now."
+source: "{count} agents"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا وكلاء"
+    one: "وكيل واحد"
+    two: "وكيلان"
+    few: "{count} وكلاء"
+    many: "{count} وكيلًا"
+    other: "{count} وكيل"
+  cs:
+    one: "{count} agent"
+    few: "{count} agenti"
+    many: "{count} agenta"
+    other: "{count} agentů"
+  de:
+    one: "{count} Agent"
+    other: "{count} Agenten"
+  el:
+    one: "{count} πράκτορας"
+    other: "{count} πράκτορες"
+  en:
+    one: "{count} agent"
+    other: "{count} agents"
+  es:
+    one: "{count} agente"
+    other: "{count} agentes"
+  es-419:
+    one: "{count} agente"
+    other: "{count} agentes"
+  es-MX:
+    one: "{count} agente"
+    other: "{count} agentes"
+  fa:
+    one: "{count} عامل"
+    other: "{count} عامل"
+  fr:
+    one: "{count} agent"
+    other: "{count} agents"
+  he:
+    one: "סוכן אחד"
+    two: "{count} סוכנים"
+    many: "{count} סוכנים"
+    other: "{count} סוכנים"
+  hi:
+    one: "{count} एजेंट"
+    other: "{count} एजेंट"
+  id:
+    other: "{count} agen"
+  it:
+    one: "{count} agente"
+    other: "{count} agenti"
+  ja:
+    other: "エージェント {count} 個"
+  ko:
+    other: "에이전트 {count}개"
+  nl:
+    one: "{count} agent"
+    other: "{count} agents"
+  pl:
+    one: "{count} agent"
+    few: "{count} agenty"
+    many: "{count} agentów"
+    other: "{count} agenta"
+  pt:
+    one: "{count} agente"
+    other: "{count} agentes"
+  pt-BR:
+    one: "{count} agente"
+    other: "{count} agentes"
+  pt-PT:
+    one: "{count} agente"
+    other: "{count} agentes"
+  ru:
+    one: "{count} агент"
+    few: "{count} агента"
+    many: "{count} агентов"
+    other: "{count} агента"
+  sv:
+    one: "{count} agent"
+    other: "{count} agenter"
+  sw:
+    one: "wakala {count}"
+    other: "mawakala {count}"
+  th:
+    other: "เอเจนต์ {count} ตัว"
+  tr:
+    one: "{count} ajan"
+    other: "{count} ajan"
+  uk:
+    one: "{count} агент"
+    few: "{count} агенти"
+    many: "{count} агентів"
+    other: "{count} агента"
+  vi:
+    other: "{count} tác tử"
+  zh:
+    other: "{count} 个智能体"
+  zh-HK:
+    other: "{count} 個智能體"

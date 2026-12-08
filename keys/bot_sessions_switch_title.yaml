@@ -1,0 +1,38 @@
+description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. The sheet's title. {session} is the session's name: its agent's name, such as limiter-fix, or Session and a short id."
+source: "Switch to {session}"
+platforms:
+  - android
+placeholders:
+  - name: session
+    type: string
+localizations:
+  ar: "التبديل إلى {session}"
+  cs: "Přepnout na {session}"
+  de: "Zu {session} wechseln"
+  el: "Εναλλαγή σε {session}"
+  en: "Switch to {session}"
+  es: "Cambiar a {session}"
+  es-419: "Cambiar a {session}"
+  es-MX: "Cambiar a {session}"
+  fa: "جابه‌جایی به {session}"
+  fr: "Basculer vers {session}"
+  he: "מעבר אל {session}"
+  hi: "{session} पर स्विच करें"
+  id: "Beralih ke {session}"
+  it: "Passa a {session}"
+  ja: "{session} に切り替え"
+  ko: "{session}(으)로 전환"
+  nl: "Overschakelen naar {session}"
+  pl: "Przełącz na {session}"
+  pt: "Mudar para {session}"
+  pt-BR: "Mudar para {session}"
+  pt-PT: "Mudar para {session}"
+  ru: "Переключиться на {session}"
+  sv: "Byt till {session}"
+  sw: "Badilisha hadi {session}"
+  th: "สลับไปที่ {session}"
+  tr: "{session} oturumuna geç"
+  uk: "Перемкнутися на {session}"
+  vi: "Chuyển sang {session}"
+  zh: "切换到 {session}"
+  zh-HK: "切換至 {session}"
