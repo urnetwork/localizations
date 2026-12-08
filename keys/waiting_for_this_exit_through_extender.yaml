@@ -1,7 +1,10 @@
 description: "Shown in the Provider Locations sheet when the connection stays on an exit through a pinned extender and that exit is not connected right now. The placeholder is the extender's IP address (EXTENDER.md K10)."
 source: "Waiting for this exit through extender %@."
 platforms:
+  - android
   - apple
+  - linux
+  - windows
 placeholders:
   - name: address
     type: string

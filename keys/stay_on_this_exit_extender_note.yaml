@@ -1,7 +1,10 @@
 description: "Muted note under a selected provider row reached through an extender, in the Provider Locations sheet, above Stay on this exit: staying pins the extender as well as the exit (EXTENDER.md K10)."
 source: "Keeps this provider's IP address and extender until either goes offline."
 platforms:
+  - android
   - apple
+  - linux
+  - windows
 localizations:
   ar: "يحتفظ بعنوان IP لهذا المزوّد وبالموسّع حتى يصبح أيٌّ منهما غير متصل."
   cs: "Ponechá IP adresu tohoto poskytovatele i extender, dokud jeden z nich nepřejde do režimu offline."

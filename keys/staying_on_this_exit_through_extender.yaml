@@ -1,7 +1,10 @@
 description: "Muted line on the provider the connection stays on through a pinned extender (after Stay on this exit on a row reached through one), in the Provider Locations sheet. The placeholder is the extender's IP address (EXTENDER.md K10)."
 source: "Staying on this exit through extender %@. If either goes offline, choose another location."
 platforms:
+  - android
   - apple
+  - linux
+  - windows
 placeholders:
   - name: address
     type: string
