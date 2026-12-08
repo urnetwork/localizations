@@ -1,0 +1,109 @@
+description: "Android Storage sync status (ST2 in DESIGN-UI.md). The named storage holder is reachable, and {count} changes are waiting to reach it."
+source: "{count} changes waiting for {holder}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+  - name: holder
+    type: string
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} تغييرات بانتظار {holder}"
+    one: "{count} تغيير بانتظار {holder}"
+    two: "تغييران ({count}) بانتظار {holder}"
+    few: "{count} تغييرات بانتظار {holder}"
+    many: "{count} تغييرًا بانتظار {holder}"
+    other: "{count} تغيير بانتظار {holder}"
+  cs:
+    one: "{count} změna čeká na {holder}"
+    few: "{count} změny čekají na {holder}"
+    many: "{count} změn čeká na {holder}"
+    other: "{count} změn čeká na {holder}"
+  de:
+    one: "{count} Änderung wartet auf {holder}"
+    other: "{count} Änderungen warten auf {holder}"
+  el:
+    one: "{count} αλλαγή περιμένει το {holder}"
+    other: "{count} αλλαγές περιμένουν το {holder}"
+  en:
+    one: "{count} change waiting for {holder}"
+    other: "{count} changes waiting for {holder}"
+  es:
+    one: "{count} cambio en espera para {holder}"
+    other: "{count} cambios en espera para {holder}"
+  es-419:
+    one: "{count} cambio en espera para {holder}"
+    other: "{count} cambios en espera para {holder}"
+  es-MX:
+    one: "{count} cambio en espera para {holder}"
+    other: "{count} cambios en espera para {holder}"
+  fa:
+    one: "{count} تغییر در انتظار {holder}"
+    other: "{count} تغییر در انتظار {holder}"
+  fr:
+    one: "{count} modification en attente pour {holder}"
+    other: "{count} modifications en attente pour {holder}"
+  he:
+    one: "שינוי אחד ({count}) ממתין ל־{holder}"
+    two: "שני שינויים ({count}) ממתינים ל־{holder}"
+    many: "{count} שינויים ממתינים ל־{holder}"
+    other: "{count} שינויים ממתינים ל־{holder}"
+  hi:
+    one: "{count} बदलाव {holder} का इंतज़ार कर रहा है"
+    other: "{count} बदलाव {holder} का इंतज़ार कर रहे हैं"
+  id:
+    other: "{count} perubahan menunggu {holder}"
+  it:
+    one: "{count} modifica in attesa di {holder}"
+    other: "{count} modifiche in attesa di {holder}"
+  ja:
+    other: "{holder} への同期を待機中の変更: {count} 件"
+  ko:
+    other: "{holder}에 동기화 대기 중인 변경사항 {count}개"
+  nl:
+    one: "{count} wijziging wacht op {holder}"
+    other: "{count} wijzigingen wachten op {holder}"
+  pl:
+    one: "{count} zmiana czeka na {holder}"
+    few: "{count} zmiany czekają na {holder}"
+    many: "{count} zmian czeka na {holder}"
+    other: "{count} zmian czeka na {holder}"
+  pt:
+    one: "{count} alteração a aguardar {holder}"
+    other: "{count} alterações a aguardar {holder}"
+  pt-BR:
+    one: "{count} alteração aguardando {holder}"
+    other: "{count} alterações aguardando {holder}"
+  pt-PT:
+    one: "{count} alteração a aguardar {holder}"
+    other: "{count} alterações a aguardar {holder}"
+  ru:
+    one: "{count} изменение ждёт синхронизации с {holder}"
+    few: "{count} изменения ждут синхронизации с {holder}"
+    many: "{count} изменений ждут синхронизации с {holder}"
+    other: "{count} изменений ждут синхронизации с {holder}"
+  sv:
+    one: "{count} ändring väntar på {holder}"
+    other: "{count} ändringar väntar på {holder}"
+  sw:
+    one: "Badiliko {count} linasubiri {holder}"
+    other: "Mabadiliko {count} yanasubiri {holder}"
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการกำลังรอ {holder}"
+  tr:
+    one: "{count} değişiklik {holder} için bekliyor"
+    other: "{count} değişiklik {holder} için bekliyor"
+  uk:
+    one: "{count} зміна чекає на {holder}"
+    few: "{count} зміни чекають на {holder}"
+    many: "{count} змін чекають на {holder}"
+    other: "{count} змін чекають на {holder}"
+  vi:
+    other: "{count} thay đổi đang chờ đồng bộ với {holder}"
+  zh:
+    other: "{count} 项更改正在等待同步到 {holder}"
+  zh-HK:
+    other: "{count} 項變更正在等待同步到 {holder}"
