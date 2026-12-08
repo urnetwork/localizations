@@ -1,6 +1,8 @@
 description: "Error message shown when the verification code input is invalid."
 source: "There was a problem authenticating your verification code."
 platforms:
+  - android
+  - apple
   - web
   - linux
   - windows
