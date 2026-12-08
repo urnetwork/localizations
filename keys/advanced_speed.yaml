@@ -1,9 +1,10 @@
 description: "Advanced provider settings, speed check table: the column heading for each provider's measured download speed (in Mbps)."
 source: "Speed"
+deprecated:
+  - windows
 platforms:
   - android
   - apple
-  - windows
   - linux
 localizations:
   ar: "السرعة"
