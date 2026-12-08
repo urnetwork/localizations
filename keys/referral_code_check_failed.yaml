@@ -1,0 +1,38 @@
+description: "Sign-up: the neutral note under the optional referral code field when its check could not reach the server (the sdk's ReferralCodeVerdictCheckFailed). Not an error and not a verdict on the code: the code still goes with network create, and the server checks it there."
+source: "Couldn't check this code. It will be checked when you create your network."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+localizations:
+  ar: "تعذّر التحقق من هذا الرمز. سيتم التحقق منه عند إنشاء شبكتك."
+  cs: "Tento kód se nepodařilo ověřit. Ověří se při vytvoření vaší sítě."
+  de: "Dieser Code konnte nicht geprüft werden. Er wird geprüft, wenn du dein Netzwerk erstellst."
+  el: "Δεν ήταν δυνατός ο έλεγχος αυτού του κωδικού. Θα ελεγχθεί όταν δημιουργήσετε το δίκτυό σας."
+  en: "Couldn't check this code. It will be checked when you create your network."
+  es: "No se pudo comprobar este código. Se comprobará cuando crees tu red."
+  es-419: "No se pudo comprobar este código. Se comprobará cuando crees tu red."
+  es-MX: "No se pudo comprobar este código. Se comprobará cuando crees tu red."
+  fa: "بررسی این کد ممکن نشد. هنگام ساختن شبکه‌تان بررسی می‌شود."
+  fr: "Impossible de vérifier ce code. Il sera vérifié lors de la création de votre réseau."
+  he: "לא ניתן היה לבדוק את הקוד הזה. הוא ייבדק כשתיצור את הרשת שלך."
+  hi: "इस कोड की जाँच नहीं हो सकी। आपका नेटवर्क बनाते समय इसकी जाँच की जाएगी।"
+  id: "Kode ini tidak dapat diperiksa. Kode akan diperiksa saat Anda membuat jaringan."
+  it: "Impossibile verificare questo codice. Verrà verificato quando crei la tua rete."
+  ja: "このコードを確認できませんでした。ネットワークの作成時に確認されます。"
+  ko: "이 코드를 확인할 수 없습니다. 네트워크를 만들 때 확인됩니다."
+  nl: "Deze code kon niet worden gecontroleerd. Hij wordt gecontroleerd wanneer je je netwerk aanmaakt."
+  pl: "Nie udało się sprawdzić tego kodu. Zostanie sprawdzony podczas tworzenia sieci."
+  pt: "Não foi possível verificar este código. Será verificado quando criar a sua rede."
+  pt-BR: "Não foi possível verificar este código. Ele será verificado quando você criar sua rede."
+  pt-PT: "Não foi possível verificar este código. Será verificado quando criar a sua rede."
+  ru: "Не удалось проверить этот код. Он будет проверен при создании вашей сети."
+  sv: "Koden kunde inte kontrolleras. Den kontrolleras när du skapar ditt nätverk."
+  sw: "Imeshindikana kukagua msimbo huu. Utakaguliwa utakapounda mtandao wako."
+  th: "ตรวจสอบรหัสนี้ไม่ได้ ระบบจะตรวจสอบเมื่อคุณสร้างเครือข่าย"
+  tr: "Bu kod kontrol edilemedi. Ağınızı oluşturduğunuzda kontrol edilecek."
+  uk: "Не вдалося перевірити цей код. Його буде перевірено під час створення вашої мережі."
+  vi: "Không thể kiểm tra mã này. Mã sẽ được kiểm tra khi bạn tạo mạng."
+  zh: "无法检查此代码。创建网络时会再次检查。"
+  zh-HK: "無法檢查此代碼。建立網絡時會再次檢查。"
