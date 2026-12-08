@@ -26,10 +26,23 @@ test("a slow provider's Slow is in Advanced.xcstrings in every language, the Dyn
 	const files = build(["apple"]);
 	const advanced = JSON.parse(files["apple/app/network/Shared/Resources/Advanced.xcstrings"]);
 	const localizable = JSON.parse(files["apple/app/network/Shared/Resources/Localizable.xcstrings"]);
-	assert.deepEqual(Object.keys(advanced.strings), ["Slow"]);
+	assert.deepEqual(Object.keys(advanced.strings), ["Slow", "Waiting"]);
 	assert.ok(Object.keys(advanced.strings.Slow.localizations).length >= 29);
 	assert.equal(advanced.strings.Slow.localizations.ru.stringUnit.value, "Медленный");
 	assert.equal(localizable.strings.Slow.localizations.ru.stringUnit.value, "Медленно");
+});
+
+// A speed check row waiting for its test reads as the speed check's
+// (advanced_speed_waiting, German "Wartet"), not as the desktop menu's badge
+// (network_menu_badge_waiting, "Ausstehend", pending), which keeps Localizable's
+// "Waiting".
+test("a speed check row's Waiting is in Advanced.xcstrings, the menu badge's in Localizable", () => {
+	const files = build(["apple"]);
+	const advanced = JSON.parse(files["apple/app/network/Shared/Resources/Advanced.xcstrings"]);
+	const localizable = JSON.parse(files["apple/app/network/Shared/Resources/Localizable.xcstrings"]);
+	assert.ok(Object.keys(advanced.strings.Waiting.localizations).length >= 29);
+	assert.equal(advanced.strings.Waiting.localizations.de.stringUnit.value, "Wartet");
+	assert.equal(localizable.strings.Waiting.localizations.de.stringUnit.value, "Ausstehend");
 });
 
 test("the Windows and Linux catalogs keep a key of the Advanced table", () => {
