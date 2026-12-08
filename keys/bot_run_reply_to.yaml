@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. The placeholder of the message field during a session. {name} is the session's name, such as limiter-fix."
+source: "Reply to {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "رد على {name}"
+  cs: "Odpovědět: {name}"
+  de: "Antwort an {name}"
+  el: "Απάντηση στο {name}"
+  en: "Reply to {name}"
+  es: "Responder a {name}"
+  es-419: "Responder a {name}"
+  es-MX: "Responder a {name}"
+  fa: "پاسخ به {name}"
+  fr: "Répondre à {name}"
+  he: "תשובה ל-{name}"
+  hi: "{name} को जवाब दें"
+  id: "Balas ke {name}"
+  it: "Rispondi a {name}"
+  ja: "{name} に返信"
+  ko: "{name}에 답장"
+  nl: "Antwoord aan {name}"
+  pl: "Odpowiedz: {name}"
+  pt: "Responder a {name}"
+  pt-BR: "Responder a {name}"
+  pt-PT: "Responder a {name}"
+  ru: "Ответ для {name}"
+  sv: "Svara {name}"
+  sw: "Jibu {name}"
+  th: "ตอบกลับ {name}"
+  tr: "{name} oturumuna yanıt ver"
+  uk: "Відповідь для {name}"
+  vi: "Trả lời {name}"
+  zh: "回复 {name}"
+  zh-HK: "回覆 {name}"

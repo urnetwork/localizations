@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when the agent starts a helper agent. {name} is the helper's name, written by the agent."
+source: "Started {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "بدأ {name}"
+  cs: "Spuštěn {name}"
+  de: "{name} gestartet"
+  el: "Ξεκίνησε ο {name}"
+  en: "Started {name}"
+  es: "Se inició {name}"
+  es-419: "Se inició {name}"
+  es-MX: "Se inició {name}"
+  fa: "{name} شروع شد"
+  fr: "{name} démarré"
+  he: "{name} הופעל"
+  hi: "{name} शुरू हुआ"
+  id: "{name} dimulai"
+  it: "Avviato {name}"
+  ja: "{name} を開始しました"
+  ko: "{name} 시작됨"
+  nl: "{name} gestart"
+  pl: "Uruchomiono: {name}"
+  pt: "{name} iniciado"
+  pt-BR: "{name} iniciado"
+  pt-PT: "{name} iniciado"
+  ru: "Запущен {name}"
+  sv: "Startade {name}"
+  sw: "{name} imeanzishwa"
+  th: "เริ่ม {name} แล้ว"
+  tr: "{name} başlatıldı"
+  uk: "Запущено {name}"
+  vi: "Đã khởi động {name}"
+  zh: "已启动 {name}"
+  zh-HK: "已啟動 {name}"

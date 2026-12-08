@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when a helper agent the agent started has finished. {name} is the helper's name, written by the agent."
+source: "{name} finished"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "انتهى {name}"
+  cs: "{name} skončil"
+  de: "{name} ist fertig"
+  el: "Ο {name} ολοκληρώθηκε"
+  en: "{name} finished"
+  es: "{name} terminó"
+  es-419: "{name} terminó"
+  es-MX: "{name} terminó"
+  fa: "{name} تمام شد"
+  fr: "{name} a terminé"
+  he: "{name} סיים"
+  hi: "{name} पूरा हुआ"
+  id: "{name} selesai"
+  it: "{name} ha finito"
+  ja: "{name} が終了しました"
+  ko: "{name} 완료됨"
+  nl: "{name} is klaar"
+  pl: "Zakończono: {name}"
+  pt: "{name} terminou"
+  pt-BR: "{name} terminou"
+  pt-PT: "{name} terminou"
+  ru: "{name} завершил работу"
+  sv: "{name} är klar"
+  sw: "{name} imemaliza"
+  th: "{name} ทำงานเสร็จแล้ว"
+  tr: "{name} bitti"
+  uk: "{name} завершив роботу"
+  vi: "{name} đã xong"
+  zh: "{name} 已完成"
+  zh-HK: "{name} 已完成"

@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run once the session's conversation was summarized: how many tokens (the units an AI model reads) the context held before, and about how many it holds now. {before} and {after} are numbers."
+source: "Context compacted from {before} to about {after} tokens"
+platforms:
+  - android
+placeholders:
+  - name: before
+    type: int
+  - name: after
+    type: int
+localizations:
+  ar: "تم ضغط السياق من {before} إلى نحو {after} رمز"
+  cs: "Kontext zhuštěn z {before} na přibližně {after} tokenů"
+  de: "Kontext von {before} auf etwa {after} Tokens verdichtet"
+  el: "Το περιβάλλον συμπυκνώθηκε από {before} σε περίπου {after} tokens"
+  en: "Context compacted from {before} to about {after} tokens"
+  es: "Contexto compactado de {before} a unos {after} tokens"
+  es-419: "Contexto compactado de {before} a unos {after} tokens"
+  es-MX: "Contexto compactado de {before} a unos {after} tokens"
+  fa: "زمینه از {before} به حدود {after} توکن فشرده شد"
+  fr: "Contexte compacté de {before} à environ {after} jetons"
+  he: "ההקשר כווץ מ-{before} לכ-{after} אסימונים"
+  hi: "संदर्भ {before} से लगभग {after} टोकन तक संक्षिप्त किया गया"
+  id: "Konteks dipadatkan dari {before} menjadi sekitar {after} token"
+  it: "Contesto compattato da {before} a circa {after} token"
+  ja: "コンテキストを {before} から約 {after} トークンに圧縮しました"
+  ko: "컨텍스트를 {before}에서 약 {after} 토큰으로 압축했습니다"
+  nl: "Context gecomprimeerd van {before} naar ongeveer {after} tokens"
+  pl: "Skompaktowano kontekst z {before} do około {after} tokenów"
+  pt: "Contexto compactado de {before} para cerca de {after} tokens"
+  pt-BR: "Contexto compactado de {before} para cerca de {after} tokens"
+  pt-PT: "Contexto compactado de {before} para cerca de {after} tokens"
+  ru: "Контекст сжат с {before} до примерно {after} токенов"
+  sv: "Kontexten komprimerades från {before} till cirka {after} token"
+  sw: "Muktadha umebanwa kutoka tokeni {before} hadi takriban {after}"
+  th: "ย่อบริบทจาก {before} เหลือประมาณ {after} โทเค็น"
+  tr: "Bağlam {before} belirteçten yaklaşık {after} belirtece sıkıştırıldı"
+  uk: "Контекст стиснуто з {before} до приблизно {after} токенів"
+  vi: "Đã thu gọn ngữ cảnh từ {before} xuống khoảng {after} token"
+  zh: "上下文已从 {before} 个令牌压缩到约 {after} 个"
+  zh-HK: "上下文已由 {before} 個詞元壓縮至約 {after} 個"

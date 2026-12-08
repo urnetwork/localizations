@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the compact sheet: how many tokens (the units an AI model reads) the session's context holds, of how many the model can hold. {used} and {window} are numbers."
+source: "Context in use: {used} of {window} tokens"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: int
+  - name: window
+    type: int
+localizations:
+  ar: "السياق المستخدم: {used} من {window} رمز"
+  cs: "Využitý kontext: {used} z {window} tokenů"
+  de: "Belegter Kontext: {used} von {window} Tokens"
+  el: "Περιβάλλον σε χρήση: {used} από {window} tokens"
+  en: "Context in use: {used} of {window} tokens"
+  es: "Contexto en uso: {used} de {window} tokens"
+  es-419: "Contexto en uso: {used} de {window} tokens"
+  es-MX: "Contexto en uso: {used} de {window} tokens"
+  fa: "زمینه در حال استفاده: {used} از {window} توکن"
+  fr: "Contexte utilisé : {used} sur {window} jetons"
+  he: "הקשר בשימוש: {used} מתוך {window} אסימונים"
+  hi: "उपयोग में संदर्भ: {window} में से {used} टोकन"
+  id: "Konteks terpakai: {used} dari {window} token"
+  it: "Contesto in uso: {used} di {window} token"
+  ja: "使用中のコンテキスト: {window} トークン中 {used}"
+  ko: "사용 중인 컨텍스트: {window} 토큰 중 {used}"
+  nl: "Context in gebruik: {used} van {window} tokens"
+  pl: "Używany kontekst: {used} z {window} tokenów"
+  pt: "Contexto em uso: {used} de {window} tokens"
+  pt-BR: "Contexto em uso: {used} de {window} tokens"
+  pt-PT: "Contexto em uso: {used} de {window} tokens"
+  ru: "Используется контекста: {used} из {window} токенов"
+  sv: "Kontext som används: {used} av {window} token"
+  sw: "Muktadha unaotumika: tokeni {used} kati ya {window}"
+  th: "บริบทที่ใช้อยู่: {used} จาก {window} โทเค็น"
+  tr: "Kullanılan bağlam: {window} belirteçten {used}"
+  uk: "Використано контексту: {used} з {window} токенів"
+  vi: "Ngữ cảnh đang dùng: {used}/{window} token"
+  zh: "已用上下文：{used} / {window} 个令牌"
+  zh-HK: "已用上下文：{used} / {window} 個詞元"

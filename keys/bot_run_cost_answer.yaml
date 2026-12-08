@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Part of the line under each of the agent's answers: what producing this answer cost. {amount} is a US dollar amount such as $0.0012, already formatted."
+source: "this answer {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "هذه الإجابة {amount}"
+  cs: "tato odpověď {amount}"
+  de: "diese Antwort {amount}"
+  el: "αυτή η απάντηση {amount}"
+  en: "this answer {amount}"
+  es: "esta respuesta {amount}"
+  es-419: "esta respuesta {amount}"
+  es-MX: "esta respuesta {amount}"
+  fa: "این پاسخ {amount}"
+  fr: "cette réponse {amount}"
+  he: "התשובה הזו {amount}"
+  hi: "यह जवाब {amount}"
+  id: "jawaban ini {amount}"
+  it: "questa risposta {amount}"
+  ja: "この回答 {amount}"
+  ko: "이 답변 {amount}"
+  nl: "dit antwoord {amount}"
+  pl: "ta odpowiedź {amount}"
+  pt: "esta resposta {amount}"
+  pt-BR: "esta resposta {amount}"
+  pt-PT: "esta resposta {amount}"
+  ru: "этот ответ {amount}"
+  sv: "det här svaret {amount}"
+  sw: "jibu hili {amount}"
+  th: "คำตอบนี้ {amount}"
+  tr: "bu yanıt {amount}"
+  uk: "ця відповідь {amount}"
+  vi: "câu trả lời này {amount}"
+  zh: "本次回答 {amount}"
+  zh-HK: "本次回答 {amount}"

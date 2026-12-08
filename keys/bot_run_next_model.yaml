@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line above the message field after the person chose a model with no session open: the next session will use it. {model} is the model's name, such as qwen3.8-27b."
+source: "The next session starts on {model}"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "ستبدأ الجلسة التالية على {model}"
+  cs: "Další relace začne na modelu {model}"
+  de: "Die nächste Sitzung startet mit {model}"
+  el: "Η επόμενη συνεδρία ξεκινά με {model}"
+  en: "The next session starts on {model}"
+  es: "La próxima sesión empieza con {model}"
+  es-419: "La próxima sesión empieza con {model}"
+  es-MX: "La próxima sesión empieza con {model}"
+  fa: "جلسه بعدی با {model} شروع می‌شود"
+  fr: "La prochaine session démarrera avec {model}"
+  he: "הסשן הבא יתחיל עם {model}"
+  hi: "अगला सत्र {model} पर शुरू होगा"
+  id: "Sesi berikutnya dimulai dengan {model}"
+  it: "La prossima sessione inizierà con {model}"
+  ja: "次のセッションは {model} で開始します"
+  ko: "다음 세션은 {model}(으)로 시작합니다"
+  nl: "De volgende sessie start met {model}"
+  pl: "Następna sesja rozpocznie się na modelu {model}"
+  pt: "A próxima sessão começa com {model}"
+  pt-BR: "A próxima sessão começa com {model}"
+  pt-PT: "A próxima sessão começa com {model}"
+  ru: "Следующий сеанс начнётся с модели {model}"
+  sv: "Nästa session startar med {model}"
+  sw: "Kipindi kijacho kitaanza kwa {model}"
+  th: "เซสชันถัดไปจะเริ่มด้วย {model}"
+  tr: "Sonraki oturum {model} ile başlar"
+  uk: "Наступний сеанс почнеться з моделі {model}"
+  vi: "Phiên tiếp theo sẽ bắt đầu với {model}"
+  zh: "下一个会话将使用 {model}"
+  zh-HK: "下一個工作階段將使用 {model}"

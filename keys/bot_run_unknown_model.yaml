@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line above the message field when the person named a model after /model that the list does not have. {name} is what they typed."
+source: "No model is named {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "لا يوجد نموذج باسم {name}"
+  cs: "Žádný model se nejmenuje {name}"
+  de: "Kein Modell heißt {name}"
+  el: "Κανένα μοντέλο δεν ονομάζεται {name}"
+  en: "No model is named {name}"
+  es: "Ningún modelo se llama {name}"
+  es-419: "Ningún modelo se llama {name}"
+  es-MX: "Ningún modelo se llama {name}"
+  fa: "هیچ مدلی با نام {name} وجود ندارد"
+  fr: "Aucun modèle ne s’appelle {name}"
+  he: "אין מודל בשם {name}"
+  hi: "{name} नाम का कोई मॉडल नहीं है"
+  id: "Tidak ada model bernama {name}"
+  it: "Nessun modello si chiama {name}"
+  ja: "{name} という名前のモデルはありません"
+  ko: "{name}(이)라는 모델이 없습니다"
+  nl: "Er is geen model met de naam {name}"
+  pl: "Żaden model nie nazywa się {name}"
+  pt: "Nenhum modelo se chama {name}"
+  pt-BR: "Nenhum modelo se chama {name}"
+  pt-PT: "Nenhum modelo se chama {name}"
+  ru: "Нет модели с именем {name}"
+  sv: "Ingen modell heter {name}"
+  sw: "Hakuna modeli inayoitwa {name}"
+  th: "ไม่มีโมเดลชื่อ {name}"
+  tr: "{name} adında bir model yok"
+  uk: "Немає моделі з назвою {name}"
+  vi: "Không có mô hình nào tên {name}"
+  zh: "没有名为 {name} 的模型"
+  zh-HK: "沒有名為 {name} 的模型"

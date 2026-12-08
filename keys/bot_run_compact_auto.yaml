@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A faint line on the compact sheet: compacting on its own once the context is that full is not available yet. {percent} is a whole number, such as 90."
+source: "Compacting automatically at {percent}% is coming"
+platforms:
+  - android
+placeholders:
+  - name: percent
+    type: int
+localizations:
+  ar: "الضغط التلقائي عند {percent}٪ قادم قريبًا"
+  cs: "Automatické zhušťování při {percent} % připravujeme"
+  de: "Automatisches Verdichten bei {percent} % kommt bald"
+  el: "Η αυτόματη συμπύκνωση στο {percent}% έρχεται σύντομα"
+  en: "Compacting automatically at {percent}% is coming"
+  es: "Pronto podrás compactar automáticamente al {percent} %"
+  es-419: "Pronto podrás compactar automáticamente al {percent} %"
+  es-MX: "Pronto podrás compactar automáticamente al {percent} %"
+  fa: "فشرده‌سازی خودکار در {percent}٪ به‌زودی می‌آید"
+  fr: "Le compactage automatique à {percent} % arrive bientôt"
+  he: "כיווץ אוטומטי ב-{percent}% יגיע בקרוב"
+  hi: "{percent}% पर अपने-आप संक्षिप्त करना जल्द आ रहा है"
+  id: "Pemadatan otomatis pada {percent}% segera hadir"
+  it: "La compattazione automatica al {percent}% arriverà presto"
+  ja: "{percent}% での自動圧縮は近日対応予定です"
+  ko: "{percent}%에서 자동 압축 기능이 곧 제공됩니다"
+  nl: "Automatisch comprimeren bij {percent}% komt eraan"
+  pl: "Automatyczne kompaktowanie przy {percent}% już wkrótce"
+  pt: "A compactação automática a {percent}% está para breve"
+  pt-BR: "A compactação automática em {percent}% está chegando"
+  pt-PT: "A compactação automática a {percent}% está para breve"
+  ru: "Автоматическое сжатие при {percent}% скоро появится"
+  sv: "Automatisk komprimering vid {percent} % kommer snart"
+  sw: "Kubana kiotomatiki kwa {percent}% kunakuja"
+  th: "การย่ออัตโนมัติที่ {percent}% กำลังจะมา"
+  tr: "%{percent} doluluğunda otomatik sıkıştırma yakında geliyor"
+  uk: "Автоматичне стиснення на {percent}% незабаром"
+  vi: "Tính năng tự động thu gọn ở mức {percent}% sắp có"
+  zh: "{percent}% 时自动压缩即将推出"
+  zh-HK: "{percent}% 時自動壓縮即將推出"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line above the message field when the person typed a slash command this screen does not have. {command} is what they typed, such as /sessions."
+source: "{command} isn’t a command here"
+platforms:
+  - android
+placeholders:
+  - name: command
+    type: string
+localizations:
+  ar: "{command} ليس أمرًا هنا"
+  cs: "{command} tu není příkaz"
+  de: "{command} ist hier kein Befehl"
+  el: "Το {command} δεν είναι εντολή εδώ"
+  en: "{command} isn’t a command here"
+  es: "{command} no es un comando aquí"
+  es-419: "{command} no es un comando aquí"
+  es-MX: "{command} no es un comando aquí"
+  fa: "{command} اینجا فرمان نیست"
+  fr: "{command} n’est pas une commande ici"
+  he: "{command} אינה פקודה כאן"
+  hi: "{command} यहाँ कोई कमांड नहीं है"
+  id: "{command} bukan perintah di sini"
+  it: "{command} non è un comando valido qui"
+  ja: "{command} はここでは使えないコマンドです"
+  ko: "{command}은(는) 여기에서 쓸 수 있는 명령이 아닙니다"
+  nl: "{command} is hier geen opdracht"
+  pl: "{command} nie jest tu poleceniem"
+  pt: "{command} não é um comando aqui"
+  pt-BR: "{command} não é um comando aqui"
+  pt-PT: "{command} não é um comando aqui"
+  ru: "{command} здесь не команда"
+  sv: "{command} är inget kommando här"
+  sw: "{command} si amri hapa"
+  th: "{command} ไม่ใช่คำสั่งที่ใช้ได้ที่นี่"
+  tr: "{command} burada bir komut değil"
+  uk: "{command} тут не є командою"
+  vi: "{command} không phải là lệnh ở đây"
+  zh: "{command} 不是此处的命令"
+  zh-HK: "{command} 不是此處的指令"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Part of the line under each of the agent's answers: what the whole run has cost so far. {amount} is a US dollar amount such as $0.04, already formatted."
+source: "this run {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "هذا التشغيل {amount}"
+  cs: "tento běh {amount}"
+  de: "dieser Lauf {amount}"
+  el: "αυτή η εκτέλεση {amount}"
+  en: "this run {amount}"
+  es: "esta ejecución {amount}"
+  es-419: "esta ejecución {amount}"
+  es-MX: "esta ejecución {amount}"
+  fa: "این اجرا {amount}"
+  fr: "cette exécution {amount}"
+  he: "ההרצה הזו {amount}"
+  hi: "यह रन {amount}"
+  id: "proses ini {amount}"
+  it: "questa esecuzione {amount}"
+  ja: "この実行 {amount}"
+  ko: "이번 실행 {amount}"
+  nl: "deze run {amount}"
+  pl: "to uruchomienie {amount}"
+  pt: "esta execução {amount}"
+  pt-BR: "esta execução {amount}"
+  pt-PT: "esta execução {amount}"
+  ru: "этот запуск {amount}"
+  sv: "den här körningen {amount}"
+  sw: "uendeshaji huu {amount}"
+  th: "การทำงานนี้ {amount}"
+  tr: "bu çalıştırma {amount}"
+  uk: "цей запуск {amount}"
+  vi: "lần chạy này {amount}"
+  zh: "本次运行 {amount}"
+  zh-HK: "本次執行 {amount}"

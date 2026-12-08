@@ -1,0 +1,40 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when a call to the AI model failed and is being tried again. {attempt} is this try's number and {max} how many tries there are in all."
+source: "Trying again: {attempt} of {max}"
+platforms:
+  - android
+placeholders:
+  - name: attempt
+    type: int
+  - name: max
+    type: int
+localizations:
+  ar: "إعادة المحاولة: {attempt} من {max}"
+  cs: "Nový pokus: {attempt} z {max}"
+  de: "Neuer Versuch: {attempt} von {max}"
+  el: "Νέα προσπάθεια: {attempt} από {max}"
+  en: "Trying again: {attempt} of {max}"
+  es: "Reintentando: {attempt} de {max}"
+  es-419: "Reintentando: {attempt} de {max}"
+  es-MX: "Reintentando: {attempt} de {max}"
+  fa: "تلاش دوباره: {attempt} از {max}"
+  fr: "Nouvel essai : {attempt} sur {max}"
+  he: "מנסה שוב: {attempt} מתוך {max}"
+  hi: "फिर से कोशिश: {max} में से {attempt}"
+  id: "Mencoba lagi: {attempt} dari {max}"
+  it: "Nuovo tentativo: {attempt} di {max}"
+  ja: "再試行中: {max} 回中 {attempt} 回目"
+  ko: "다시 시도 중: {max}회 중 {attempt}회"
+  nl: "Opnieuw proberen: {attempt} van {max}"
+  pl: "Ponowna próba: {attempt} z {max}"
+  pt: "A tentar novamente: {attempt} de {max}"
+  pt-BR: "Tentando novamente: {attempt} de {max}"
+  pt-PT: "A tentar novamente: {attempt} de {max}"
+  ru: "Повторная попытка: {attempt} из {max}"
+  sv: "Försöker igen: {attempt} av {max}"
+  sw: "Inajaribu tena: {attempt} kati ya {max}"
+  th: "กำลังลองใหม่: ครั้งที่ {attempt} จาก {max}"
+  tr: "Yeniden deneniyor: {attempt}/{max}"
+  uk: "Повторна спроба: {attempt} з {max}"
+  vi: "Đang thử lại: {attempt}/{max}"
+  zh: "正在重试：第 {attempt} 次，共 {max} 次"
+  zh-HK: "正在重試：第 {attempt} 次，共 {max} 次"

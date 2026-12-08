@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A small line above the message field for each message the person sent while the agent worked and that has not reached it yet. {text} is the message."
+source: "Waiting to go: {text}"
+platforms:
+  - android
+placeholders:
+  - name: text
+    type: string
+localizations:
+  ar: "في انتظار الإرسال: {text}"
+  cs: "Čeká na odeslání: {text}"
+  de: "Wartet: {text}"
+  el: "Σε αναμονή: {text}"
+  en: "Waiting to go: {text}"
+  es: "En espera: {text}"
+  es-419: "En espera: {text}"
+  es-MX: "En espera: {text}"
+  fa: "در انتظار ارسال: {text}"
+  fr: "En attente : {text}"
+  he: "ממתין: {text}"
+  hi: "भेजे जाने की प्रतीक्षा में: {text}"
+  id: "Menunggu dikirim: {text}"
+  it: "In attesa: {text}"
+  ja: "送信待ち: {text}"
+  ko: "전송 대기 중: {text}"
+  nl: "Wacht: {text}"
+  pl: "Czeka: {text}"
+  pt: "A aguardar: {text}"
+  pt-BR: "Aguardando: {text}"
+  pt-PT: "A aguardar: {text}"
+  ru: "Ожидает отправки: {text}"
+  sv: "Väntar: {text}"
+  sw: "Inasubiri kutumwa: {text}"
+  th: "รอส่ง: {text}"
+  tr: "Gönderilmeyi bekliyor: {text}"
+  uk: "Очікує: {text}"
+  vi: "Đang chờ gửi: {text}"
+  zh: "等待发送：{text}"
+  zh-HK: "等待傳送：{text}"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Beside a finished tool call: how long it took, in seconds, such as 2.1 s. {seconds} is the number, already written with one decimal."
+source: "{seconds} s"
+platforms:
+  - android
+placeholders:
+  - name: seconds
+    type: string
+localizations:
+  ar: "{seconds} ث"
+  cs: "{seconds} s"
+  de: "{seconds} s"
+  el: "{seconds} δ"
+  en: "{seconds} s"
+  es: "{seconds} s"
+  es-419: "{seconds} s"
+  es-MX: "{seconds} s"
+  fa: "{seconds} ثانیه"
+  fr: "{seconds} s"
+  he: "{seconds} שנ׳"
+  hi: "{seconds} से॰"
+  id: "{seconds} dtk"
+  it: "{seconds} s"
+  ja: "{seconds} 秒"
+  ko: "{seconds}초"
+  nl: "{seconds} s"
+  pl: "{seconds} s"
+  pt: "{seconds} s"
+  pt-BR: "{seconds} s"
+  pt-PT: "{seconds} s"
+  ru: "{seconds} с"
+  sv: "{seconds} s"
+  sw: "sek {seconds}"
+  th: "{seconds} วิ"
+  tr: "{seconds} sn"
+  uk: "{seconds} с"
+  vi: "{seconds} giây"
+  zh: "{seconds} 秒"
+  zh-HK: "{seconds} 秒"

@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Read aloud for the agents pill, which shows only a number: how many of the person's agents are active now. {count} is the number."
+source: "Active agents: {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "الوكلاء النشطون: {count}"
+  cs: "Aktivní agenti: {count}"
+  de: "Aktive Agenten: {count}"
+  el: "Ενεργοί πράκτορες: {count}"
+  en: "Active agents: {count}"
+  es: "Agentes activos: {count}"
+  es-419: "Agentes activos: {count}"
+  es-MX: "Agentes activos: {count}"
+  fa: "عامل‌های فعال: {count}"
+  fr: "Agents actifs : {count}"
+  he: "סוכנים פעילים: {count}"
+  hi: "सक्रिय एजेंट: {count}"
+  id: "Agen aktif: {count}"
+  it: "Agenti attivi: {count}"
+  ja: "稼働中のエージェント: {count}"
+  ko: "활성 에이전트: {count}"
+  nl: "Actieve agents: {count}"
+  pl: "Aktywni agenci: {count}"
+  pt: "Agentes ativos: {count}"
+  pt-BR: "Agentes ativos: {count}"
+  pt-PT: "Agentes ativos: {count}"
+  ru: "Активные агенты: {count}"
+  sv: "Aktiva agenter: {count}"
+  sw: "Mawakala walio hai: {count}"
+  th: "เอเจนต์ที่ทำงานอยู่: {count}"
+  tr: "Etkin ajanlar: {count}"
+  uk: "Активні агенти: {count}"
+  vi: "Tác tử đang hoạt động: {count}"
+  zh: "活跃的智能体：{count}"
+  zh-HK: "活躍的智能體：{count}"

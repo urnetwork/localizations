@@ -1,0 +1,38 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Read aloud for the agents pill when a dot shows on it: how many agents are active, and that one of them waits for the person's answer. {count} is the number."
+source: "Active agents: {count}. One is waiting for you."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "الوكلاء النشطون: {count}. أحدهم ينتظرك."
+  cs: "Aktivní agenti: {count}. Jeden čeká na vás."
+  de: "Aktive Agenten: {count}. Einer wartet auf dich."
+  el: "Ενεργοί πράκτορες: {count}. Ένας σας περιμένει."
+  en: "Active agents: {count}. One is waiting for you."
+  es: "Agentes activos: {count}. Uno te está esperando."
+  es-419: "Agentes activos: {count}. Uno te está esperando."
+  es-MX: "Agentes activos: {count}. Uno te está esperando."
+  fa: "عامل‌های فعال: {count}. یکی منتظر شماست."
+  fr: "Agents actifs : {count}. L’un d’eux vous attend."
+  he: "סוכנים פעילים: {count}. אחד מהם ממתין לך."
+  hi: "सक्रिय एजेंट: {count}. एक आपका इंतज़ार कर रहा है।"
+  id: "Agen aktif: {count}. Satu menunggu Anda."
+  it: "Agenti attivi: {count}. Uno ti sta aspettando."
+  ja: "稼働中のエージェント: {count}。1 つがあなたを待っています。"
+  ko: "활성 에이전트: {count}. 하나가 응답을 기다리고 있습니다."
+  nl: "Actieve agents: {count}. Eén wacht op jou."
+  pl: "Aktywni agenci: {count}. Jeden czeka na Ciebie."
+  pt: "Agentes ativos: {count}. Um está à sua espera."
+  pt-BR: "Agentes ativos: {count}. Um está esperando por você."
+  pt-PT: "Agentes ativos: {count}. Um está à sua espera."
+  ru: "Активные агенты: {count}. Один ждёт вас."
+  sv: "Aktiva agenter: {count}. En väntar på dig."
+  sw: "Mawakala walio hai: {count}. Mmoja anakusubiri."
+  th: "เอเจนต์ที่ทำงานอยู่: {count} มีหนึ่งตัวรอคุณอยู่"
+  tr: "Etkin ajanlar: {count}. Biri sizi bekliyor."
+  uk: "Активні агенти: {count}. Один чекає на вас."
+  vi: "Tác tử đang hoạt động: {count}. Một tác tử đang chờ bạn."
+  zh: "活跃的智能体：{count}。有一个在等你。"
+  zh-HK: "活躍的智能體：{count}。有一個在等你。"
