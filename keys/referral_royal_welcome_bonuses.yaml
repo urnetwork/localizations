@@ -1,0 +1,44 @@
+description: "Detail line under the royal-welcome headline when a referral code is accepted. {you} is the daily bonus in GiB the network that entered the code earns (pro.yml referred_bonus); {friend} is the daily bonus its referrer earns for the referral (pro.yml referral_bonus). Both come from the referral terms the server reports, currently 3 each."
+source: "Referral confirmed — you get +%lld GiB/day and your friend gets +%lld GiB/day of free data, for life."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+placeholders:
+  - name: you
+    type: int
+  - name: friend
+    type: int
+localizations:
+  ar: "تم تأكيد الإحالة — تحصل على +{you} GiB يوميًا ويحصل صديقك على +{friend} GiB يوميًا من البيانات المجانية، مدى الحياة."
+  cs: "Doporučení potvrzeno — získáte +{you} GiB/den a váš přítel získá +{friend} GiB/den dat zdarma, na celý život."
+  de: "Empfehlung bestätigt – du erhältst +{you} GiB/Tag und dein Freund +{friend} GiB/Tag an kostenlosen Daten, ein Leben lang."
+  el: "Η παραπομπή επιβεβαιώθηκε — παίρνεις +{you} GiB/ημέρα και ο φίλος σου +{friend} GiB/ημέρα δωρεάν δεδομένα, για πάντα."
+  en: "Referral confirmed — you get +{you} GiB/day and your friend gets +{friend} GiB/day of free data, for life."
+  es: "Referido confirmado: tú obtienes +{you} GiB/día y tu amigo obtiene +{friend} GiB/día de datos gratis, de por vida."
+  es-419: "Referido confirmado: tú obtienes +{you} GiB/día y tu amigo obtiene +{friend} GiB/día de datos gratis, de por vida."
+  es-MX: "Referido confirmado: tú obtienes +{you} GiB/día y tu amigo obtiene +{friend} GiB/día de datos gratis, de por vida."
+  fa: "دعوت تأیید شد — شما روزانه +{you} GiB و دوستتان روزانه +{friend} GiB دادهٔ رایگان دریافت می‌کنید، برای همیشه."
+  fr: "Parrainage confirmé — vous recevez +{you} GiB/jour et votre ami +{friend} GiB/jour de données gratuites, à vie."
+  he: "ההפניה אושרה — אתה מקבל +{you} GiB ליום וחברך מקבל +{friend} GiB ליום של נתונים חינם, לכל החיים."
+  hi: "रेफ़रल की पुष्टि हो गई — आपको जीवनभर +{you} GiB/दिन और आपके दोस्त को +{friend} GiB/दिन मुफ़्त डेटा मिलेगा।"
+  id: "Referensi dikonfirmasi — Anda mendapat +{you} GiB/hari dan teman Anda mendapat +{friend} GiB/hari data gratis, seumur hidup."
+  it: "Invito confermato: tu ricevi +{you} GiB/giorno e il tuo amico +{friend} GiB/giorno di dati gratuiti, a vita."
+  ja: "紹介が確定しました。あなたには毎日+{you} GiB、友達には毎日+{friend} GiBの無料データを一生プレゼント。"
+  ko: "추천이 확인되었습니다. 나는 평생 매일 +{you} GiB, 친구는 매일 +{friend} GiB의 무료 데이터를 받습니다."
+  nl: "Verwijzing bevestigd — jij krijgt +{you} GiB/dag en je vriend krijgt +{friend} GiB/dag aan gratis data, levenslang."
+  pl: "Polecenie potwierdzone — otrzymujesz +{you} GiB dziennie, a twój znajomy +{friend} GiB dziennie darmowych danych, na całe życie."
+  pt: "Referência confirmada — você recebe +{you} GiB/dia e o seu amigo recebe +{friend} GiB/dia de dados grátis, para toda a vida."
+  pt-BR: "Indicação confirmada — você ganha +{you} GiB/dia e seu amigo ganha +{friend} GiB/dia de dados grátis, para sempre."
+  pt-PT: "Referência confirmada — você recebe +{you} GiB/dia e o seu amigo recebe +{friend} GiB/dia de dados grátis, para toda a vida."
+  ru: "Реферал подтверждён — вы получаете +{you} GiB бесплатных данных в день, а ваш друг — +{friend} GiB в день, навсегда."
+  sv: "Rekommendationen bekräftad – du får +{you} GiB/dag och din vän får +{friend} GiB/dag i gratis data, livet ut."
+  sw: "Rufaa imethibitishwa — unapata +{you} GiB kwa siku na rafiki yako anapata +{friend} GiB kwa siku za data bila malipo, maisha yote."
+  th: "ยืนยันการแนะนำแล้ว — คุณจะได้รับข้อมูลฟรี +{you} GiB/วัน และเพื่อนของคุณจะได้รับ +{friend} GiB/วัน ตลอดชีวิต"
+  tr: "Davet onaylandı — siz ömür boyu günde +{you} GiB, arkadaşınız günde +{friend} GiB ücretsiz veri kazanıyor."
+  uk: "Реферал підтверджено — ви отримуєте +{you} GiB безкоштовних даних на день, а ваш друг — +{friend} GiB на день, довічно."
+  vi: "Đã xác nhận giới thiệu — bạn nhận +{you} GiB/ngày và bạn bè của bạn nhận +{friend} GiB/ngày dữ liệu miễn phí, trọn đời."
+  zh: "推荐已确认——你每天获得 +{you} GiB，好友每天获得 +{friend} GiB 免费流量，终身有效。"
+  zh-HK: "推薦已確認——你每日獲得 +{you} GiB，好友每日獲得 +{friend} GiB 免費流量，終身有效。"
