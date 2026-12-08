@@ -2,6 +2,8 @@ description: "Used in Authenticate/CreateNetwork/CreateNetworkViewModel.swift."
 source: "There was an error checking the network name"
 deprecated:
   - apple
+  - windows
+  - linux
 platforms:
   - apple
   - windows
