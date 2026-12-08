@@ -1,6 +1,7 @@
 description: "Advanced provider settings, speed check: the button in place of the test button while a test runs; it stops the test, keeping what was already measured."
 source: "Stop testing"
 platforms:
+  - android
   - apple
 localizations:
   ar: "إيقاف الاختبار"
