@@ -1,0 +1,38 @@
+description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. Beside the message box, always: who the message goes to (agent names, or All agents); also on each message in the feed."
+source: "To: {recipients}"
+platforms:
+  - android
+placeholders:
+  - name: recipients
+    type: string
+localizations:
+  ar: "إلى: {recipients}"
+  cs: "Komu: {recipients}"
+  de: "An: {recipients}"
+  el: "Προς: {recipients}"
+  en: "To: {recipients}"
+  es: "Para: {recipients}"
+  es-419: "Para: {recipients}"
+  es-MX: "Para: {recipients}"
+  fa: "به: {recipients}"
+  fr: "À : {recipients}"
+  he: "אל: {recipients}"
+  hi: "प्रति: {recipients}"
+  id: "Kepada: {recipients}"
+  it: "A: {recipients}"
+  ja: "宛先: {recipients}"
+  ko: "받는 대상: {recipients}"
+  nl: "Aan: {recipients}"
+  pl: "Do: {recipients}"
+  pt: "Para: {recipients}"
+  pt-BR: "Para: {recipients}"
+  pt-PT: "Para: {recipients}"
+  ru: "Кому: {recipients}"
+  sv: "Till: {recipients}"
+  sw: "Kwa: {recipients}"
+  th: "ถึง: {recipients}"
+  tr: "Alıcı: {recipients}"
+  uk: "Кому: {recipients}"
+  vi: "Gửi tới: {recipients}"
+  zh: "发给：{recipients}"
+  zh-HK: "發給：{recipients}"

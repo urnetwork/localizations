@@ -1,0 +1,107 @@
+description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. On a run of the agent: how many steps (messages and tool calls) it recorded."
+source: "{count} steps"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا خطوات"
+    one: "خطوة واحدة"
+    two: "خطوتان"
+    few: "{count} خطوات"
+    many: "{count} خطوة"
+    other: "{count} خطوة"
+  cs:
+    one: "{count} krok"
+    few: "{count} kroky"
+    many: "{count} kroku"
+    other: "{count} kroků"
+  de:
+    one: "{count} Schritt"
+    other: "{count} Schritte"
+  el:
+    one: "{count} βήμα"
+    other: "{count} βήματα"
+  en:
+    one: "{count} step"
+    other: "{count} steps"
+  es:
+    one: "{count} paso"
+    other: "{count} pasos"
+  es-419:
+    one: "{count} paso"
+    other: "{count} pasos"
+  es-MX:
+    one: "{count} paso"
+    other: "{count} pasos"
+  fa:
+    one: "{count} گام"
+    other: "{count} گام"
+  fr:
+    one: "{count} étape"
+    other: "{count} étapes"
+  he:
+    one: "צעד אחד"
+    two: "{count} צעדים"
+    many: "{count} צעדים"
+    other: "{count} צעדים"
+  hi:
+    one: "{count} चरण"
+    other: "{count} चरण"
+  id:
+    other: "{count} langkah"
+  it:
+    one: "{count} passaggio"
+    other: "{count} passaggi"
+  ja:
+    other: "{count} ステップ"
+  ko:
+    other: "{count}단계"
+  nl:
+    one: "{count} stap"
+    other: "{count} stappen"
+  pl:
+    one: "{count} krok"
+    few: "{count} kroki"
+    many: "{count} kroków"
+    other: "{count} kroku"
+  pt:
+    one: "{count} passo"
+    other: "{count} passos"
+  pt-BR:
+    one: "{count} passo"
+    other: "{count} passos"
+  pt-PT:
+    one: "{count} passo"
+    other: "{count} passos"
+  ru:
+    one: "{count} шаг"
+    few: "{count} шага"
+    many: "{count} шагов"
+    other: "{count} шага"
+  sv:
+    one: "{count} steg"
+    other: "{count} steg"
+  sw:
+    one: "hatua {count}"
+    other: "hatua {count}"
+  th:
+    other: "{count} ขั้นตอน"
+  tr:
+    one: "{count} adım"
+    other: "{count} adım"
+  uk:
+    one: "{count} крок"
+    few: "{count} кроки"
+    many: "{count} кроків"
+    other: "{count} кроку"
+  vi:
+    other: "{count} bước"
+  zh:
+    other: "{count} 步"
+  zh-HK:
+    other: "{count} 步"

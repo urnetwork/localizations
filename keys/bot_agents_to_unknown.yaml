@@ -1,0 +1,38 @@
+description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. Beside the message box when the message @mentions names that are no agent's; names is the @names, comma-separated. Send waits until they are fixed."
+source: "No such agent: {names}"
+platforms:
+  - android
+placeholders:
+  - name: names
+    type: string
+localizations:
+  ar: "لا يوجد وكيل بهذا الاسم: {names}"
+  cs: "Takový agent neexistuje: {names}"
+  de: "Kein solcher Agent: {names}"
+  el: "Δεν υπάρχει τέτοιος πράκτορας: {names}"
+  en: "No such agent: {names}"
+  es: "No existe ese agente: {names}"
+  es-419: "No existe ese agente: {names}"
+  es-MX: "No existe ese agente: {names}"
+  fa: "چنین عاملی وجود ندارد: {names}"
+  fr: "Agent introuvable : {names}"
+  he: "אין סוכן כזה: {names}"
+  hi: "ऐसा कोई एजेंट नहीं: {names}"
+  id: "Agen tidak ditemukan: {names}"
+  it: "Agente inesistente: {names}"
+  ja: "該当するエージェントがありません: {names}"
+  ko: "해당 에이전트 없음: {names}"
+  nl: "Onbekende agent: {names}"
+  pl: "Nie ma takiego agenta: {names}"
+  pt: "Agente inexistente: {names}"
+  pt-BR: "Agente inexistente: {names}"
+  pt-PT: "Agente inexistente: {names}"
+  ru: "Нет такого агента: {names}"
+  sv: "Ingen sådan agent: {names}"
+  sw: "Hakuna wakala huyo: {names}"
+  th: "ไม่มีเอเจนต์นี้: {names}"
+  tr: "Böyle bir ajan yok: {names}"
+  uk: "Немає такого агента: {names}"
+  vi: "Không có tác tử này: {names}"
+  zh: "没有此智能体：{names}"
+  zh-HK: "沒有此智能體：{names}"
