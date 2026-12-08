@@ -1,0 +1,39 @@
+description: "Delete account sheet: shown when the app could not check the account's subscriptions (the sdk's AccountDeletionViewController, check_failed). Deleting the account cancels Google Play and Stripe subscriptions, but never an App Store one, so the caution names the App Store."
+source: "Couldn't check your subscriptions. Deleting your account doesn't cancel an App Store subscription, so if you have one, cancel it first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر التحقق من اشتراكاتك. حذف حسابك لا يلغي اشتراك App Store، لذا إن كان لديك اشتراك فألغِه أولًا."
+  cs: "Předplatná se nepodařilo zkontrolovat. Smazáním účtu se předplatné v App Storu nezruší, takže pokud nějaké máte, nejdřív ho zrušte."
+  de: "Deine Abos konnten nicht geprüft werden. Wenn du dein Konto löschst, wird ein App-Store-Abo nicht gekündigt. Falls du eins hast, kündige es zuerst."
+  el: "Δεν ήταν δυνατός ο έλεγχος των συνδρομών σας. Η διαγραφή του λογαριασμού σας δεν ακυρώνει μια συνδρομή στο App Store, οπότε αν έχετε, ακυρώστε την πρώτα."
+  en: "Couldn't check your subscriptions. Deleting your account doesn't cancel an App Store subscription, so if you have one, cancel it first."
+  es: "No se pudieron comprobar sus suscripciones. Eliminar su cuenta no cancela una suscripción del App Store, así que, si tiene una, cancélela primero."
+  es-419: "No se pudieron verificar sus suscripciones. Eliminar su cuenta no cancela una suscripción de App Store, así que, si tiene una, cancélela primero."
+  es-MX: "No se pudieron verificar tus suscripciones. Eliminar tu cuenta no cancela una suscripción de App Store, así que, si tienes una, cancélala primero."
+  fa: "بررسی اشتراک‌های شما ممکن نشد. حذف حساب، اشتراک App Store را لغو نمی‌کند؛ پس اگر چنین اشتراکی دارید، ابتدا آن را لغو کنید."
+  fr: "Impossible de vérifier vos abonnements. Supprimer votre compte n'annule pas un abonnement App Store : si vous en avez un, annulez-le d'abord."
+  he: "לא הצלחנו לבדוק את המינויים שלך. מחיקת החשבון לא מבטלת מינוי ב-App Store, אז אם יש לך מינוי כזה, בטל אותו קודם."
+  hi: "आपकी सदस्यताएँ जाँची नहीं जा सकीं। अकाउंट डिलीट करने से App Store सदस्यता रद्द नहीं होती, इसलिए अगर आपकी कोई सदस्यता है, तो पहले उसे रद्द करें।"
+  id: "Tidak dapat memeriksa langganan Anda. Menghapus akun tidak membatalkan langganan App Store, jadi jika Anda punya, batalkan terlebih dahulu."
+  it: "Impossibile verificare gli abbonamenti. Eliminare l'account non annulla un abbonamento dell'App Store: se ne hai uno, annullalo prima."
+  ja: "サブスクリプションを確認できませんでした。アカウントを削除しても App Store のサブスクリプションは解約されません。お持ちの場合は先に解約してください。"
+  ko: "구독을 확인할 수 없습니다. 계정을 삭제해도 App Store 구독은 취소되지 않으니, 구독 중이라면 먼저 취소하세요."
+  nl: "Je abonnementen konden niet worden gecontroleerd. Als je je account verwijdert, wordt een App Store-abonnement niet opgezegd. Heb je er een, zeg het dan eerst op."
+  pl: "Nie udało się sprawdzić Twoich subskrypcji. Usunięcie konta nie anuluje subskrypcji w App Store, więc jeśli ją masz, najpierw ją anuluj."
+  pt: "Não foi possível verificar as suas subscrições. Eliminar a conta não cancela uma subscrição da App Store; se tiver uma, cancele-a primeiro."
+  pt-BR: "Não foi possível verificar suas assinaturas. Excluir sua conta não cancela uma assinatura da App Store; se você tiver uma, cancele-a primeiro."
+  pt-PT: "Não foi possível verificar as suas subscrições. Eliminar a conta não cancela uma subscrição da App Store; se tiver uma, cancele-a primeiro."
+  ru: "Не удалось проверить ваши подписки. Удаление аккаунта не отменяет подписку в App Store, поэтому, если она у вас есть, сначала отмените её."
+  sv: "Det gick inte att kontrollera dina prenumerationer. Om du raderar ditt konto avslutas inte en prenumeration i App Store, så om du har en, avsluta den först."
+  sw: "Imeshindwa kukagua usajili wako. Kufuta akaunti yako hakughairi usajili wa App Store, kwa hivyo ikiwa unao, ughairi kwanza."
+  th: "ไม่สามารถตรวจสอบการสมัครสมาชิกของคุณได้ การลบบัญชีไม่ได้ยกเลิกการสมัครสมาชิกใน App Store หากคุณมี โปรดยกเลิกก่อน"
+  tr: "Abonelikleriniz kontrol edilemedi. Hesabınızı silmek App Store aboneliğini iptal etmez; varsa önce onu iptal edin."
+  uk: "Не вдалося перевірити ваші підписки. Видалення облікового запису не скасовує підписку в App Store, тож якщо вона у вас є, спочатку скасуйте її."
+  vi: "Không thể kiểm tra các gói đăng ký của bạn. Xóa tài khoản không hủy gói đăng ký App Store, vì vậy nếu bạn có, hãy hủy nó trước."
+  zh: "无法检查你的订阅。删除账户不会取消 App Store 订阅，如果你有，请先取消。"
+  zh-HK: "無法檢查你的訂閱。刪除帳戶不會取消 App Store 訂閱，如有訂閱，請先取消。"
