@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. Under a local model while its files download: how far along, as a whole percent."
+source: "Downloading… {percent}%"
+platforms:
+  - android
+placeholders:
+  - name: percent
+    type: int
+localizations:
+  ar: "جارٍ التنزيل… {percent}%"
+  cs: "Stahování… {percent} %"
+  de: "Wird heruntergeladen… {percent} %"
+  el: "Λήψη… {percent}%"
+  en: "Downloading… {percent}%"
+  es: "Descargando… {percent} %"
+  es-419: "Descargando… {percent} %"
+  es-MX: "Descargando… {percent} %"
+  fa: "در حال دانلود… {percent}٪"
+  fr: "Téléchargement… {percent} %"
+  he: "מוריד… {percent}%"
+  hi: "डाउनलोड हो रहा है… {percent}%"
+  id: "Mengunduh… {percent}%"
+  it: "Download in corso… {percent}%"
+  ja: "ダウンロード中… {percent}%"
+  ko: "다운로드 중… {percent}%"
+  nl: "Downloaden… {percent}%"
+  pl: "Pobieranie… {percent}%"
+  pt: "A transferir… {percent}%"
+  pt-BR: "Baixando… {percent}%"
+  pt-PT: "A transferir… {percent}%"
+  ru: "Загрузка… {percent} %"
+  sv: "Laddar ned… {percent} %"
+  sw: "Inapakua… {percent}%"
+  th: "กำลังดาวน์โหลด… {percent}%"
+  tr: "İndiriliyor… %{percent}"
+  uk: "Завантаження… {percent}%"
+  vi: "Đang tải xuống… {percent}%"
+  zh: "正在下载… {percent}%"
+  zh-HK: "正在下載… {percent}%"

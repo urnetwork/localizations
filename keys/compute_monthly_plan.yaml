@@ -1,0 +1,38 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the auto-renew switch: the monthly plan is on; {amount} is a dollar amount such as \"$25.00\"."
+source: "Monthly plan: {amount} a month"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "الخطة الشهرية: {amount} شهريًا"
+  cs: "Měsíční plán: {amount} měsíčně"
+  de: "Monatsplan: {amount} im Monat"
+  el: "Μηνιαίο πρόγραμμα: {amount} τον μήνα"
+  en: "Monthly plan: {amount} a month"
+  es: "Plan mensual: {amount} al mes"
+  es-419: "Plan mensual: {amount} al mes"
+  es-MX: "Plan mensual: {amount} al mes"
+  fa: "طرح ماهانه: {amount} در ماه"
+  fr: "Forfait mensuel : {amount} par mois"
+  he: "תוכנית חודשית: {amount} לחודש"
+  hi: "मासिक प्लान: {amount} प्रति माह"
+  id: "Paket bulanan: {amount} per bulan"
+  it: "Piano mensile: {amount} al mese"
+  ja: "月額プラン：月 {amount}"
+  ko: "월간 플랜: 월 {amount}"
+  nl: "Maandplan: {amount} per maand"
+  pl: "Plan miesięczny: {amount} miesięcznie"
+  pt: "Plano mensal: {amount} por mês"
+  pt-BR: "Plano mensal: {amount} por mês"
+  pt-PT: "Plano mensal: {amount} por mês"
+  ru: "Ежемесячный план: {amount} в месяц"
+  sv: "Månadsplan: {amount} i månaden"
+  sw: "Mpango wa kila mwezi: {amount} kwa mwezi"
+  th: "แผนรายเดือน: เดือนละ {amount}"
+  tr: "Aylık plan: ayda {amount}"
+  uk: "Щомісячний план: {amount} на місяць"
+  vi: "Gói hằng tháng: {amount} mỗi tháng"
+  zh: "月度方案：每月 {amount}"
+  zh-HK: "月費計劃：每月 {amount}"

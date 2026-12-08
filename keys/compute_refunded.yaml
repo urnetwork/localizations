@@ -1,0 +1,38 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under a spend amount: it already has {amount} (as \"$1.20\") of refunds taken off."
+source: "after {amount} refunded"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "بعد استرداد {amount}"
+  cs: "po vrácení {amount}"
+  de: "nach {amount} Erstattung"
+  el: "μετά από επιστροφή {amount}"
+  en: "after {amount} refunded"
+  es: "tras reembolsar {amount}"
+  es-419: "tras reembolsar {amount}"
+  es-MX: "tras reembolsar {amount}"
+  fa: "پس از بازپرداخت {amount}"
+  fr: "après {amount} remboursés"
+  he: "לאחר החזר של {amount}"
+  hi: "{amount} रिफ़ंड के बाद"
+  id: "setelah {amount} dikembalikan"
+  it: "dopo {amount} rimborsati"
+  ja: "{amount} の返金後"
+  ko: "{amount} 환불 후"
+  nl: "na {amount} terugbetaald"
+  pl: "po zwrocie {amount}"
+  pt: "após o reembolso de {amount}"
+  pt-BR: "após o reembolso de {amount}"
+  pt-PT: "após o reembolso de {amount}"
+  ru: "с учётом возврата {amount}"
+  sv: "efter {amount} i återbetalning"
+  sw: "baada ya {amount} kurejeshwa"
+  th: "หลังคืนเงิน {amount}"
+  tr: "{amount} iade sonrası"
+  uk: "з урахуванням повернення {amount}"
+  vi: "sau khi hoàn {amount}"
+  zh: "已扣除退款 {amount}"
+  zh-HK: "已扣除退款 {amount}"

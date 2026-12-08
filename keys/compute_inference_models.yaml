@@ -1,0 +1,107 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the inference service: models on the phone cost nothing, and {count} models run by providers were charged in the window."
+source: "Local models free · {count} remote models"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "النماذج المحلية مجانية · {count} نموذج بعيد"
+    one: "النماذج المحلية مجانية · نموذج بعيد واحد"
+    two: "النماذج المحلية مجانية · نموذجان بعيدان"
+    few: "النماذج المحلية مجانية · {count} نماذج بعيدة"
+    many: "النماذج المحلية مجانية · {count} نموذجًا بعيدًا"
+    other: "النماذج المحلية مجانية · {count} نموذج بعيد"
+  cs:
+    one: "Místní modely zdarma · {count} vzdálený model"
+    few: "Místní modely zdarma · {count} vzdálené modely"
+    many: "Místní modely zdarma · {count} vzdáleného modelu"
+    other: "Místní modely zdarma · {count} vzdálených modelů"
+  de:
+    one: "Lokale Modelle kostenlos · {count} entferntes Modell"
+    other: "Lokale Modelle kostenlos · {count} entfernte Modelle"
+  el:
+    one: "Τοπικά μοντέλα δωρεάν · {count} απομακρυσμένο μοντέλο"
+    other: "Τοπικά μοντέλα δωρεάν · {count} απομακρυσμένα μοντέλα"
+  en:
+    one: "Local models free · {count} remote model"
+    other: "Local models free · {count} remote models"
+  es:
+    one: "Modelos locales gratis · {count} modelo remoto"
+    other: "Modelos locales gratis · {count} modelos remotos"
+  es-419:
+    one: "Modelos locales gratis · {count} modelo remoto"
+    other: "Modelos locales gratis · {count} modelos remotos"
+  es-MX:
+    one: "Modelos locales gratis · {count} modelo remoto"
+    other: "Modelos locales gratis · {count} modelos remotos"
+  fa:
+    one: "مدل‌های محلی رایگان · {count} مدل راه‌دور"
+    other: "مدل‌های محلی رایگان · {count} مدل راه‌دور"
+  fr:
+    one: "Modèles locaux gratuits · {count} modèle distant"
+    other: "Modèles locaux gratuits · {count} modèles distants"
+  he:
+    one: "מודלים מקומיים בחינם · מודל מרוחק אחד"
+    two: "מודלים מקומיים בחינם · {count} מודלים מרוחקים"
+    many: "מודלים מקומיים בחינם · {count} מודלים מרוחקים"
+    other: "מודלים מקומיים בחינם · {count} מודלים מרוחקים"
+  hi:
+    one: "स्थानीय मॉडल मुफ़्त · {count} रिमोट मॉडल"
+    other: "स्थानीय मॉडल मुफ़्त · {count} रिमोट मॉडल"
+  id:
+    other: "Model lokal gratis · {count} model jarak jauh"
+  it:
+    one: "Modelli locali gratuiti · {count} modello remoto"
+    other: "Modelli locali gratuiti · {count} modelli remoti"
+  ja:
+    other: "ローカルモデルは無料 · リモートモデル {count} 件"
+  ko:
+    other: "로컬 모델 무료 · 원격 모델 {count}개"
+  nl:
+    one: "Lokale modellen gratis · {count} extern model"
+    other: "Lokale modellen gratis · {count} externe modellen"
+  pl:
+    one: "Modele lokalne za darmo · {count} model zdalny"
+    few: "Modele lokalne za darmo · {count} modele zdalne"
+    many: "Modele lokalne za darmo · {count} modeli zdalnych"
+    other: "Modele lokalne za darmo · {count} modelu zdalnego"
+  pt:
+    one: "Modelos locais grátis · {count} modelo remoto"
+    other: "Modelos locais grátis · {count} modelos remotos"
+  pt-BR:
+    one: "Modelos locais grátis · {count} modelo remoto"
+    other: "Modelos locais grátis · {count} modelos remotos"
+  pt-PT:
+    one: "Modelos locais grátis · {count} modelo remoto"
+    other: "Modelos locais grátis · {count} modelos remotos"
+  ru:
+    one: "Локальные модели бесплатно · {count} удалённая модель"
+    few: "Локальные модели бесплатно · {count} удалённые модели"
+    many: "Локальные модели бесплатно · {count} удалённых моделей"
+    other: "Локальные модели бесплатно · {count} удалённой модели"
+  sv:
+    one: "Lokala modeller gratis · {count} fjärrmodell"
+    other: "Lokala modeller gratis · {count} fjärrmodeller"
+  sw:
+    one: "Modeli za ndani bure · modeli {count} ya mbali"
+    other: "Modeli za ndani bure · modeli {count} za mbali"
+  th:
+    other: "โมเดลในเครื่องฟรี · โมเดลระยะไกล {count} รายการ"
+  tr:
+    one: "Yerel modeller ücretsiz · {count} uzak model"
+    other: "Yerel modeller ücretsiz · {count} uzak model"
+  uk:
+    one: "Локальні моделі безкоштовно · {count} віддалена модель"
+    few: "Локальні моделі безкоштовно · {count} віддалені моделі"
+    many: "Локальні моделі безкоштовно · {count} віддалених моделей"
+    other: "Локальні моделі безкоштовно · {count} віддаленої моделі"
+  vi:
+    other: "Mô hình cục bộ miễn phí · {count} mô hình từ xa"
+  zh:
+    other: "本地模型免费 · {count} 个远程模型"
+  zh-HK:
+    other: "本地模型免費 · {count} 個遠端模型"

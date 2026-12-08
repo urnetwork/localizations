@@ -1,0 +1,38 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the clause: the network accepted it on {date} (the phone's words for a date)."
+source: "Accepted on {date}."
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تم القبول في {date}."
+  cs: "Přijato {date}."
+  de: "Angenommen am {date}."
+  el: "Έγινε αποδεκτό στις {date}."
+  en: "Accepted on {date}."
+  es: "Aceptado el {date}."
+  es-419: "Aceptado el {date}."
+  es-MX: "Aceptado el {date}."
+  fa: "در {date} پذیرفته شد."
+  fr: "Accepté le {date}."
+  he: "אושר ב-{date}."
+  hi: "{date} को स्वीकार किया गया।"
+  id: "Diterima pada {date}."
+  it: "Accettato il {date}."
+  ja: "{date} に同意済み。"
+  ko: "{date}에 동의함."
+  nl: "Geaccepteerd op {date}."
+  pl: "Zaakceptowano {date}."
+  pt: "Aceite a {date}."
+  pt-BR: "Aceito em {date}."
+  pt-PT: "Aceite a {date}."
+  ru: "Принято {date}."
+  sv: "Godkänt {date}."
+  sw: "Ilikubaliwa tarehe {date}."
+  th: "ยอมรับเมื่อ {date}"
+  tr: "{date} tarihinde kabul edildi."
+  uk: "Прийнято {date}."
+  vi: "Đã chấp nhận vào {date}."
+  zh: "已于 {date} 接受。"
+  zh-HK: "已於 {date} 接受。"

@@ -1,0 +1,38 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. The spend card's headline: {amount} (as \"$40.15\") spent in the chosen window."
+source: "{amount} spent"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "تم إنفاق {amount}"
+  cs: "Utraceno {amount}"
+  de: "{amount} ausgegeben"
+  el: "Δαπανήθηκαν {amount}"
+  en: "{amount} spent"
+  es: "{amount} gastados"
+  es-419: "{amount} gastados"
+  es-MX: "{amount} gastados"
+  fa: "{amount} خرج شد"
+  fr: "{amount} dépensés"
+  he: "הוצאו {amount}"
+  hi: "{amount} खर्च हुए"
+  id: "{amount} terpakai"
+  it: "{amount} spesi"
+  ja: "{amount} 使用"
+  ko: "{amount} 사용"
+  nl: "{amount} uitgegeven"
+  pl: "Wydano {amount}"
+  pt: "{amount} gastos"
+  pt-BR: "{amount} gastos"
+  pt-PT: "{amount} gastos"
+  ru: "Потрачено {amount}"
+  sv: "{amount} förbrukat"
+  sw: "{amount} zimetumika"
+  th: "ใช้ไป {amount}"
+  tr: "{amount} harcandı"
+  uk: "Витрачено {amount}"
+  vi: "Đã dùng {amount}"
+  zh: "已花费 {amount}"
+  zh-HK: "已花費 {amount}"

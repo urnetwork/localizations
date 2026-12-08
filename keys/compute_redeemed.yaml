@@ -1,0 +1,40 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. After a promotion code worked: {amount} of credit (as \"$5.00\") was added, and it expires on {date} (the phone's own words for a date)."
+source: "{amount} added. It lapses on {date}."
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "تمت إضافة {amount}. ينتهي في {date}."
+  cs: "Přidáno {amount}. Platnost vyprší {date}."
+  de: "{amount} hinzugefügt. Gültig bis {date}."
+  el: "Προστέθηκαν {amount}. Λήγει στις {date}."
+  en: "{amount} added. It lapses on {date}."
+  es: "Se añadieron {amount}. Vence el {date}."
+  es-419: "Se agregaron {amount}. Vence el {date}."
+  es-MX: "Se agregaron {amount}. Vence el {date}."
+  fa: "{amount} اضافه شد. در {date} منقضی می‌شود."
+  fr: "{amount} ajoutés. Expire le {date}."
+  he: "נוספו {amount}. בתוקף עד {date}."
+  hi: "{amount} जोड़ा गया। यह {date} को समाप्त होगा।"
+  id: "{amount} ditambahkan. Berlaku hingga {date}."
+  it: "{amount} aggiunti. Scade il {date}."
+  ja: "{amount} を追加しました。有効期限は {date} です。"
+  ko: "{amount}이(가) 추가되었습니다. {date}에 만료됩니다."
+  nl: "{amount} toegevoegd. Verloopt op {date}."
+  pl: "Dodano {amount}. Wygasa {date}."
+  pt: "{amount} adicionados. Expira a {date}."
+  pt-BR: "{amount} adicionados. Expira em {date}."
+  pt-PT: "{amount} adicionados. Expira a {date}."
+  ru: "Добавлено {amount}. Действует до {date}."
+  sv: "{amount} har lagts till. Upphör {date}."
+  sw: "{amount} imeongezwa. Itaisha tarehe {date}."
+  th: "เพิ่ม {amount} แล้ว หมดอายุวันที่ {date}"
+  tr: "{amount} eklendi. {date} tarihinde sona erer."
+  uk: "Додано {amount}. Діє до {date}."
+  vi: "Đã thêm {amount}. Hết hạn vào {date}."
+  zh: "已添加 {amount}，将于 {date} 过期。"
+  zh-HK: "已加入 {amount}，將於 {date} 到期。"

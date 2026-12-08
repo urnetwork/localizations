@@ -1,0 +1,40 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Read aloud for one bar of the daily spend chart: the day ({day}, as the locale writes a date: \"Dec 8, 2026\" in English) and its amount ({amount}, as \"$4.10\")."
+source: "{day}: {amount}"
+platforms:
+  - android
+placeholders:
+  - name: day
+    type: string
+  - name: amount
+    type: string
+localizations:
+  ar: "{day}: {amount}"
+  cs: "{day}: {amount}"
+  de: "{day}: {amount}"
+  el: "{day}: {amount}"
+  en: "{day}: {amount}"
+  es: "{day}: {amount}"
+  es-419: "{day}: {amount}"
+  es-MX: "{day}: {amount}"
+  fa: "{day}: {amount}"
+  fr: "{day} : {amount}"
+  he: "{day}: {amount}"
+  hi: "{day}: {amount}"
+  id: "{day}: {amount}"
+  it: "{day}: {amount}"
+  ja: "{day}：{amount}"
+  ko: "{day}: {amount}"
+  nl: "{day}: {amount}"
+  pl: "{day}: {amount}"
+  pt: "{day}: {amount}"
+  pt-BR: "{day}: {amount}"
+  pt-PT: "{day}: {amount}"
+  ru: "{day}: {amount}"
+  sv: "{day}: {amount}"
+  sw: "{day}: {amount}"
+  th: "{day}: {amount}"
+  tr: "{day}: {amount}"
+  uk: "{day}: {amount}"
+  vi: "{day}: {amount}"
+  zh: "{day}：{amount}"
+  zh-HK: "{day}：{amount}"

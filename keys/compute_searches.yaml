@@ -1,0 +1,107 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the web search service: how many searches were charged in the window."
+source: "{count} searches"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} عملية بحث"
+    one: "عملية بحث واحدة"
+    two: "عمليتا بحث"
+    few: "{count} عمليات بحث"
+    many: "{count} عملية بحث"
+    other: "{count} عملية بحث"
+  cs:
+    one: "{count} vyhledávání"
+    few: "{count} vyhledávání"
+    many: "{count} vyhledávání"
+    other: "{count} vyhledávání"
+  de:
+    one: "{count} Suche"
+    other: "{count} Suchen"
+  el:
+    one: "{count} αναζήτηση"
+    other: "{count} αναζητήσεις"
+  en:
+    one: "{count} search"
+    other: "{count} searches"
+  es:
+    one: "{count} búsqueda"
+    other: "{count} búsquedas"
+  es-419:
+    one: "{count} búsqueda"
+    other: "{count} búsquedas"
+  es-MX:
+    one: "{count} búsqueda"
+    other: "{count} búsquedas"
+  fa:
+    one: "{count} جست‌وجو"
+    other: "{count} جست‌وجو"
+  fr:
+    one: "{count} recherche"
+    other: "{count} recherches"
+  he:
+    one: "חיפוש אחד"
+    two: "{count} חיפושים"
+    many: "{count} חיפושים"
+    other: "{count} חיפושים"
+  hi:
+    one: "{count} खोज"
+    other: "{count} खोज"
+  id:
+    other: "{count} penelusuran"
+  it:
+    one: "{count} ricerca"
+    other: "{count} ricerche"
+  ja:
+    other: "{count} 回の検索"
+  ko:
+    other: "검색 {count}회"
+  nl:
+    one: "{count} zoekopdracht"
+    other: "{count} zoekopdrachten"
+  pl:
+    one: "{count} wyszukiwanie"
+    few: "{count} wyszukiwania"
+    many: "{count} wyszukiwań"
+    other: "{count} wyszukiwania"
+  pt:
+    one: "{count} pesquisa"
+    other: "{count} pesquisas"
+  pt-BR:
+    one: "{count} pesquisa"
+    other: "{count} pesquisas"
+  pt-PT:
+    one: "{count} pesquisa"
+    other: "{count} pesquisas"
+  ru:
+    one: "{count} поиск"
+    few: "{count} поиска"
+    many: "{count} поисков"
+    other: "{count} поиска"
+  sv:
+    one: "{count} sökning"
+    other: "{count} sökningar"
+  sw:
+    one: "utafutaji {count}"
+    other: "utafutaji {count}"
+  th:
+    other: "ค้นหา {count} ครั้ง"
+  tr:
+    one: "{count} arama"
+    other: "{count} arama"
+  uk:
+    one: "{count} пошук"
+    few: "{count} пошуки"
+    many: "{count} пошуків"
+    other: "{count} пошуку"
+  vi:
+    other: "{count} lượt tìm kiếm"
+  zh:
+    other: "{count} 次搜索"
+  zh-HK:
+    other: "{count} 次搜尋"

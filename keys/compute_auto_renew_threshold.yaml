@@ -1,0 +1,42 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the auto-renew switch: {pack} is what each top-up buys, {below} the balance that starts one, {limit} the most it charges in a month; each a dollar amount such as \"$20.00\"."
+source: "Adds {pack} when the balance falls under {below}, up to {limit} a month"
+platforms:
+  - android
+placeholders:
+  - name: pack
+    type: string
+  - name: below
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "يضيف {pack} عندما ينخفض الرصيد عن {below}، بحد أقصى {limit} شهريًا"
+  cs: "Přidá {pack}, když zůstatek klesne pod {below}, nejvýše {limit} měsíčně"
+  de: "Lädt {pack} auf, wenn das Guthaben unter {below} fällt, bis zu {limit} im Monat"
+  el: "Προσθέτει {pack} όταν το υπόλοιπο πέσει κάτω από {below}, έως {limit} τον μήνα"
+  en: "Adds {pack} when the balance falls under {below}, up to {limit} a month"
+  es: "Añade {pack} cuando el saldo baja de {below}, hasta {limit} al mes"
+  es-419: "Agrega {pack} cuando el saldo baja de {below}, hasta {limit} al mes"
+  es-MX: "Agrega {pack} cuando el saldo baja de {below}, hasta {limit} al mes"
+  fa: "وقتی موجودی کمتر از {below} شود {pack} اضافه می‌کند، تا سقف {limit} در ماه"
+  fr: "Ajoute {pack} quand le solde passe sous {below}, jusqu’à {limit} par mois"
+  he: "מוסיף {pack} כשהיתרה יורדת מתחת ל-{below}, עד {limit} בחודש"
+  hi: "बैलेंस {below} से कम होने पर {pack} जोड़ता है, महीने में अधिकतम {limit}"
+  id: "Menambah {pack} saat saldo di bawah {below}, hingga {limit} per bulan"
+  it: "Aggiunge {pack} quando il saldo scende sotto {below}, fino a {limit} al mese"
+  ja: "残高が {below} を下回ると {pack} を追加（月 {limit} まで）"
+  ko: "잔액이 {below} 미만이 되면 {pack} 추가, 월 최대 {limit}"
+  nl: "Voegt {pack} toe als het saldo onder {below} zakt, tot {limit} per maand"
+  pl: "Dodaje {pack}, gdy saldo spadnie poniżej {below}, maksymalnie {limit} miesięcznie"
+  pt: "Adiciona {pack} quando o saldo desce abaixo de {below}, até {limit} por mês"
+  pt-BR: "Adiciona {pack} quando o saldo fica abaixo de {below}, até {limit} por mês"
+  pt-PT: "Adiciona {pack} quando o saldo desce abaixo de {below}, até {limit} por mês"
+  ru: "Добавляет {pack}, когда баланс опускается ниже {below}, не более {limit} в месяц"
+  sv: "Lägger till {pack} när saldot går under {below}, högst {limit} i månaden"
+  sw: "Huongeza {pack} salio likishuka chini ya {below}, hadi {limit} kwa mwezi"
+  th: "เติม {pack} เมื่อยอดคงเหลือต่ำกว่า {below} สูงสุด {limit} ต่อเดือน"
+  tr: "Bakiye {below} altına düşünce {pack} ekler, ayda en fazla {limit}"
+  uk: "Додає {pack}, коли баланс падає нижче {below}, до {limit} на місяць"
+  vi: "Nạp {pack} khi số dư xuống dưới {below}, tối đa {limit} mỗi tháng"
+  zh: "余额低于 {below} 时充值 {pack}，每月最多 {limit}"
+  zh-HK: "餘額低於 {below} 時增值 {pack}，每月最多 {limit}"

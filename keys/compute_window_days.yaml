@@ -1,0 +1,40 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. The 7 days the spend covers, counted as UTC days: {first} and {last} are the phone's own words for two dates."
+source: "{first} – {last}, UTC days"
+platforms:
+  - android
+placeholders:
+  - name: first
+    type: string
+  - name: last
+    type: string
+localizations:
+  ar: "{first} – {last}، بأيام UTC"
+  cs: "{first} – {last}, dny v UTC"
+  de: "{first} – {last}, Tage in UTC"
+  el: "{first} – {last}, ημέρες UTC"
+  en: "{first} – {last}, UTC days"
+  es: "{first} – {last}, días UTC"
+  es-419: "{first} – {last}, días UTC"
+  es-MX: "{first} – {last}, días UTC"
+  fa: "{first} – {last}، روزهای UTC"
+  fr: "{first} – {last}, jours UTC"
+  he: "{first} – {last}, ימים לפי UTC"
+  hi: "{first} – {last}, UTC दिन"
+  id: "{first} – {last}, hari UTC"
+  it: "{first} – {last}, giorni UTC"
+  ja: "{first}～{last}（UTC の日付）"
+  ko: "{first} – {last}, UTC 기준"
+  nl: "{first} – {last}, UTC-dagen"
+  pl: "{first} – {last}, dni UTC"
+  pt: "{first} – {last}, dias UTC"
+  pt-BR: "{first} – {last}, dias UTC"
+  pt-PT: "{first} – {last}, dias UTC"
+  ru: "{first} – {last}, дни по UTC"
+  sv: "{first} – {last}, UTC-dagar"
+  sw: "{first} – {last}, siku za UTC"
+  th: "{first} – {last} ตามวัน UTC"
+  tr: "{first} – {last}, UTC günleri"
+  uk: "{first} – {last}, дні за UTC"
+  vi: "{first} – {last}, theo ngày UTC"
+  zh: "{first} – {last}（UTC 日期）"
+  zh-HK: "{first} – {last}（UTC 日期）"

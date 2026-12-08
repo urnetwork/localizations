@@ -1,0 +1,38 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A button on the Add credit sheet: a monthly plan of {amount}, a dollar amount such as \"$25.00\"."
+source: "{amount} a month"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} شهريًا"
+  cs: "{amount} měsíčně"
+  de: "{amount} im Monat"
+  el: "{amount} τον μήνα"
+  en: "{amount} a month"
+  es: "{amount} al mes"
+  es-419: "{amount} al mes"
+  es-MX: "{amount} al mes"
+  fa: "{amount} در ماه"
+  fr: "{amount} par mois"
+  he: "{amount} לחודש"
+  hi: "{amount} प्रति माह"
+  id: "{amount} per bulan"
+  it: "{amount} al mese"
+  ja: "月 {amount}"
+  ko: "월 {amount}"
+  nl: "{amount} per maand"
+  pl: "{amount} miesięcznie"
+  pt: "{amount} por mês"
+  pt-BR: "{amount} por mês"
+  pt-PT: "{amount} por mês"
+  ru: "{amount} в месяц"
+  sv: "{amount} i månaden"
+  sw: "{amount} kwa mwezi"
+  th: "เดือนละ {amount}"
+  tr: "ayda {amount}"
+  uk: "{amount} на місяць"
+  vi: "{amount} mỗi tháng"
+  zh: "每月 {amount}"
+  zh-HK: "每月 {amount}"

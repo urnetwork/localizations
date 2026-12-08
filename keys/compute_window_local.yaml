@@ -1,0 +1,40 @@
+description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. The same 7 UTC days' start and end in the phone's time zone: {start} and {end} are a date with a time."
+source: "{start} to {end} your time"
+platforms:
+  - android
+placeholders:
+  - name: start
+    type: string
+  - name: end
+    type: string
+localizations:
+  ar: "من {start} إلى {end} بتوقيتك"
+  cs: "{start} až {end} ve vašem čase"
+  de: "{start} bis {end} deiner Zeit"
+  el: "{start} έως {end} στην ώρα σας"
+  en: "{start} to {end} your time"
+  es: "De {start} a {end} en tu hora"
+  es-419: "De {start} a {end} en tu hora"
+  es-MX: "De {start} a {end} en tu hora"
+  fa: "{start} تا {end} به وقت شما"
+  fr: "De {start} à {end}, heure locale"
+  he: "{start} עד {end} לפי השעה שלך"
+  hi: "आपके समय से {start} से {end}"
+  id: "{start} sampai {end} waktu Anda"
+  it: "Da {start} a {end}, ora locale"
+  ja: "現地時間 {start}～{end}"
+  ko: "현지 시간 {start} – {end}"
+  nl: "{start} tot {end} jouw tijd"
+  pl: "Od {start} do {end} czasu lokalnego"
+  pt: "De {start} a {end}, hora local"
+  pt-BR: "De {start} a {end} no seu horário"
+  pt-PT: "De {start} a {end}, hora local"
+  ru: "С {start} по {end} по вашему времени"
+  sv: "{start} till {end} i din tid"
+  sw: "{start} hadi {end} kwa saa yako"
+  th: "{start} ถึง {end} ตามเวลาของคุณ"
+  tr: "Yerel saatle {start} – {end}"
+  uk: "З {start} до {end} за вашим часом"
+  vi: "Từ {start} đến {end} theo giờ của bạn"
+  zh: "当地时间 {start} 至 {end}"
+  zh-HK: "本地時間 {start} 至 {end}"

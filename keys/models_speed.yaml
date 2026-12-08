@@ -1,0 +1,109 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. Beside a local model's size: about {rate} tokens of text a second, as measured on {device}, a phone's name such as \"Pixel 9\"."
+source: "About {rate} tokens a second on {device}"
+platforms:
+  - android
+placeholders:
+  - name: rate
+    type: int
+  - name: device
+    type: string
+plurals:
+  select: rate
+localizations:
+  ar:
+    zero: "نحو {rate} رمز في الثانية على {device}"
+    one: "نحو رمز واحد في الثانية على {device}"
+    two: "نحو رمزين في الثانية على {device}"
+    few: "نحو {rate} رموز في الثانية على {device}"
+    many: "نحو {rate} رمزًا في الثانية على {device}"
+    other: "نحو {rate} رمز في الثانية على {device}"
+  cs:
+    one: "Asi {rate} token za sekundu na {device}"
+    few: "Asi {rate} tokeny za sekundu na {device}"
+    many: "Asi {rate} tokenu za sekundu na {device}"
+    other: "Asi {rate} tokenů za sekundu na {device}"
+  de:
+    one: "Etwa {rate} Token pro Sekunde auf {device}"
+    other: "Etwa {rate} Token pro Sekunde auf {device}"
+  el:
+    one: "Περίπου {rate} token το δευτερόλεπτο σε {device}"
+    other: "Περίπου {rate} tokens το δευτερόλεπτο σε {device}"
+  en:
+    one: "About {rate} token a second on {device}"
+    other: "About {rate} tokens a second on {device}"
+  es:
+    one: "Unos {rate} token por segundo en {device}"
+    other: "Unos {rate} tokens por segundo en {device}"
+  es-419:
+    one: "Unos {rate} token por segundo en {device}"
+    other: "Unos {rate} tokens por segundo en {device}"
+  es-MX:
+    one: "Unos {rate} token por segundo en {device}"
+    other: "Unos {rate} tokens por segundo en {device}"
+  fa:
+    one: "حدود {rate} توکن در ثانیه روی {device}"
+    other: "حدود {rate} توکن در ثانیه روی {device}"
+  fr:
+    one: "Environ {rate} jeton par seconde sur {device}"
+    other: "Environ {rate} jetons par seconde sur {device}"
+  he:
+    one: "כטוקן אחד בשנייה ב-{device}"
+    two: "כ-{rate} טוקנים בשנייה ב-{device}"
+    many: "כ-{rate} טוקנים בשנייה ב-{device}"
+    other: "כ-{rate} טוקנים בשנייה ב-{device}"
+  hi:
+    one: "{device} पर लगभग {rate} टोकन प्रति सेकंड"
+    other: "{device} पर लगभग {rate} टोकन प्रति सेकंड"
+  id:
+    other: "Sekitar {rate} token per detik di {device}"
+  it:
+    one: "Circa {rate} token al secondo su {device}"
+    other: "Circa {rate} token al secondo su {device}"
+  ja:
+    other: "{device} で毎秒約 {rate} トークン"
+  ko:
+    other: "{device}에서 초당 약 {rate}토큰"
+  nl:
+    one: "Ongeveer {rate} token per seconde op {device}"
+    other: "Ongeveer {rate} tokens per seconde op {device}"
+  pl:
+    one: "Około {rate} token na sekundę na {device}"
+    few: "Około {rate} tokeny na sekundę na {device}"
+    many: "Około {rate} tokenów na sekundę na {device}"
+    other: "Około {rate} tokena na sekundę na {device}"
+  pt:
+    one: "Cerca de {rate} token por segundo em {device}"
+    other: "Cerca de {rate} tokens por segundo em {device}"
+  pt-BR:
+    one: "Cerca de {rate} token por segundo em {device}"
+    other: "Cerca de {rate} tokens por segundo em {device}"
+  pt-PT:
+    one: "Cerca de {rate} token por segundo em {device}"
+    other: "Cerca de {rate} tokens por segundo em {device}"
+  ru:
+    one: "Около {rate} токена в секунду на {device}"
+    few: "Около {rate} токенов в секунду на {device}"
+    many: "Около {rate} токенов в секунду на {device}"
+    other: "Около {rate} токена в секунду на {device}"
+  sv:
+    one: "Cirka {rate} token per sekund på {device}"
+    other: "Cirka {rate} token per sekund på {device}"
+  sw:
+    one: "Takriban tokeni {rate} kwa sekunde kwenye {device}"
+    other: "Takriban tokeni {rate} kwa sekunde kwenye {device}"
+  th:
+    other: "ประมาณ {rate} โทเค็นต่อวินาทีบน {device}"
+  tr:
+    one: "{device} üzerinde saniyede yaklaşık {rate} token"
+    other: "{device} üzerinde saniyede yaklaşık {rate} token"
+  uk:
+    one: "Близько {rate} токена за секунду на {device}"
+    few: "Близько {rate} токенів за секунду на {device}"
+    many: "Близько {rate} токенів за секунду на {device}"
+    other: "Близько {rate} токена за секунду на {device}"
+  vi:
+    other: "Khoảng {rate} token mỗi giây trên {device}"
+  zh:
+    other: "在 {device} 上每秒约 {rate} 个 token"
+  zh-HK:
+    other: "在 {device} 上每秒約 {rate} 個 token"

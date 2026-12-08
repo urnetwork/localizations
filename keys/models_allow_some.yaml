@@ -1,0 +1,107 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. Beside Allowed models: how many models are allowed."
+source: "{count} models"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} نموذج"
+    one: "نموذج واحد"
+    two: "نموذجان"
+    few: "{count} نماذج"
+    many: "{count} نموذجًا"
+    other: "{count} نموذج"
+  cs:
+    one: "{count} model"
+    few: "{count} modely"
+    many: "{count} modelu"
+    other: "{count} modelů"
+  de:
+    one: "{count} Modell"
+    other: "{count} Modelle"
+  el:
+    one: "{count} μοντέλο"
+    other: "{count} μοντέλα"
+  en:
+    one: "{count} model"
+    other: "{count} models"
+  es:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  es-419:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  es-MX:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  fa:
+    one: "{count} مدل"
+    other: "{count} مدل"
+  fr:
+    one: "{count} modèle"
+    other: "{count} modèles"
+  he:
+    one: "מודל אחד"
+    two: "{count} מודלים"
+    many: "{count} מודלים"
+    other: "{count} מודלים"
+  hi:
+    one: "{count} मॉडल"
+    other: "{count} मॉडल"
+  id:
+    other: "{count} model"
+  it:
+    one: "{count} modello"
+    other: "{count} modelli"
+  ja:
+    other: "{count} 件のモデル"
+  ko:
+    other: "모델 {count}개"
+  nl:
+    one: "{count} model"
+    other: "{count} modellen"
+  pl:
+    one: "{count} model"
+    few: "{count} modele"
+    many: "{count} modeli"
+    other: "{count} modelu"
+  pt:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  pt-BR:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  pt-PT:
+    one: "{count} modelo"
+    other: "{count} modelos"
+  ru:
+    one: "{count} модель"
+    few: "{count} модели"
+    many: "{count} моделей"
+    other: "{count} модели"
+  sv:
+    one: "{count} modell"
+    other: "{count} modeller"
+  sw:
+    one: "modeli {count}"
+    other: "modeli {count}"
+  th:
+    other: "{count} โมเดล"
+  tr:
+    one: "{count} model"
+    other: "{count} model"
+  uk:
+    one: "{count} модель"
+    few: "{count} моделі"
+    many: "{count} моделей"
+    other: "{count} моделі"
+  vi:
+    other: "{count} mô hình"
+  zh:
+    other: "{count} 个模型"
+  zh-HK:
+    other: "{count} 個模型"
