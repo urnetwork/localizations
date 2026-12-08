@@ -1,6 +1,7 @@
 description: "Advanced provider settings, speed check: shown on a provider's row once its test is done and it counts as slow, compared with the other providers or because its test did not work. It describes the provider (masculine where the language needs a gender)."
 source: "Slow"
 platforms:
+  - android
   - windows
 localizations:
   ar: "بطيء"
