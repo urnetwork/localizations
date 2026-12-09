@@ -1,10 +1,12 @@
 description: "Advanced provider settings: a link-style button that disconnects the providers the speed check found slow compared with the others; the connection keeps at least its fewest providers."
 source: "Remove slow providers"
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - linux
+platforms:
+  - apple
 localizations:
   ar: "إزالة المزودين البطيئين"
   cs: "Odebrat pomalé poskytovatele"
