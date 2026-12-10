@@ -1,0 +1,11 @@
+description: "Proxies list: under a WireGuard proxy whose config has a shared secret, so the list cannot show it again; a new config can be made, and the one in use keeps working 30 days"
+source: "This config was shown only once, when it was made. If you need it again, make a new config. The old one keeps working for 30 days."
+platforms:
+  - site
+localizations:
+  ar: "عُرضت هذه الإعدادات مرة واحدة فقط عند إنشائها. إذا احتجت إليها مرة أخرى، فأنشئ إعدادات جديدة. تظل الإعدادات القديمة تعمل لمدة 30 يومًا."
+  de: "Diese Konfiguration wurde nur einmal angezeigt, als sie erstellt wurde. Wenn du sie wieder brauchst, erstelle eine neue Konfiguration. Die alte funktioniert noch 30 Tage weiter."
+  en: "This config was shown only once, when it was made. If you need it again, make a new config. The old one keeps working for 30 days."
+  es: "Esta configuración solo se mostró una vez, cuando se creó. Si la necesitas de nuevo, crea una configuración nueva. La anterior sigue funcionando durante 30 días."
+  ru: "Этот конфиг был показан только один раз, при создании. Если он снова нужен, создайте новый конфиг. Старый продолжит работать 30 дней."
+  zh: "此配置仅在创建时显示过一次。如需再次使用，请创建新配置。旧配置将继续有效 30 天。"
