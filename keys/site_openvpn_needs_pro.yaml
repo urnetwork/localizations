@@ -1,0 +1,11 @@
+description: "Proxies list: an OpenVPN proxy of a network without Pro, which keeps its profiles but cannot connect with them or make new ones until it has Pro again; also when a new profile is refused because the network has no Pro. Keep OpenVPN and UR Pro as they are"
+source: "OpenVPN is part of UR Pro. Upgrade to connect with OpenVPN and make new profiles."
+platforms:
+  - site
+localizations:
+  ar: "OpenVPN جزء من UR Pro. قم بالترقية للاتصال عبر OpenVPN وإنشاء ملفات تعريف جديدة."
+  de: "OpenVPN ist Teil von UR Pro. Führe ein Upgrade durch, um dich über OpenVPN zu verbinden und neue Profile zu erstellen."
+  en: "OpenVPN is part of UR Pro. Upgrade to connect with OpenVPN and make new profiles."
+  es: "OpenVPN forma parte de UR Pro. Pásate a UR Pro para conectarte con OpenVPN y crear perfiles nuevos."
+  ru: "OpenVPN входит в UR Pro. Перейдите на UR Pro, чтобы подключаться через OpenVPN и создавать новые профили."
+  zh: "OpenVPN是UR Pro的一部分。升级后即可通过OpenVPN连接并创建新的配置文件。"
