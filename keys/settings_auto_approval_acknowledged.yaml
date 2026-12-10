@@ -1,0 +1,38 @@
+description: "The local settings snapshot confirms the exact current disclosure version."
+source: "Disclosure version {version} acknowledged."
+platforms:
+  - android
+placeholders:
+  - name: version
+    type: string
+localizations:
+  ar: "تم الإقرار بالإصدار {version} من الإفصاح."
+  cs: "Seznámení s oznámením verze {version} bylo potvrzeno."
+  de: "Der Hinweis in Version {version} wurde bestätigt."
+  el: "Η ενημέρωση έκδοσης {version} επιβεβαιώθηκε."
+  en: "Disclosure version {version} acknowledged."
+  es: "Se ha confirmado la lectura del aviso de la versión {version}."
+  es-419: "Se ha confirmado la lectura del aviso de la versión {version}."
+  es-MX: "Se ha confirmado la lectura del aviso de la versión {version}."
+  fa: "مطالعهٔ نسخهٔ {version} اطلاعیه تأیید شده است."
+  fr: "La lecture de la notice version {version} a été confirmée."
+  he: "קריאת ההודעה בגרסה {version} אושרה."
+  hi: "सूचना के संस्करण {version} को पढ़ने की पुष्टि हो गई है।"
+  id: "Pemberitahuan versi {version} telah dikonfirmasi sudah dibaca."
+  it: "La presa visione dell’informativa versione {version} è stata confermata."
+  ja: "開示事項のバージョン {version} は確認済みです。"
+  ko: "안내문 버전 {version}을 확인했습니다."
+  nl: "De lezing van kennisgeving versie {version} is bevestigd."
+  pl: "Potwierdzono zapoznanie się z informacją w wersji {version}."
+  pt: "A leitura do aviso na versão {version} foi confirmada."
+  pt-BR: "A leitura do aviso na versão {version} foi confirmada."
+  pt-PT: "A leitura do aviso na versão {version} foi confirmada."
+  ru: "Прочтение уведомления версии {version} подтверждено."
+  sv: "Meddelandet i version {version} har bekräftats."
+  sw: "Usomaji wa taarifa ya toleo la {version} umethibitishwa."
+  th: "รับทราบคำชี้แจงฉบับ {version} แล้ว"
+  tr: "Bildirimin {version} sürümünün okunduğu doğrulandı."
+  uk: "Ознайомлення зі сповіщенням версії {version} підтверджено."
+  vi: "Đã xác nhận đọc thông báo phiên bản {version}."
+  zh: "已确认阅读第 {version} 版披露说明。"
+  zh-HK: "已確認閱讀第 {version} 版披露說明。"
