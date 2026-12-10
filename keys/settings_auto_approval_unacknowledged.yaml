@@ -1,0 +1,38 @@
+description: "The local settings snapshot has no acknowledgment for this exact current disclosure version."
+source: "Disclosure version {version} has not been acknowledged."
+platforms:
+  - android
+placeholders:
+  - name: version
+    type: string
+localizations:
+  ar: "لم يتم الإقرار بالإصدار {version} من الإفصاح."
+  cs: "Seznámení s oznámením verze {version} nebylo potvrzeno."
+  de: "Der Hinweis in Version {version} wurde noch nicht bestätigt."
+  el: "Η ενημέρωση έκδοσης {version} δεν έχει επιβεβαιωθεί."
+  en: "Disclosure version {version} has not been acknowledged."
+  es: "Aún no se ha confirmado la lectura del aviso de la versión {version}."
+  es-419: "Aún no se ha confirmado la lectura del aviso de la versión {version}."
+  es-MX: "Aún no se ha confirmado la lectura del aviso de la versión {version}."
+  fa: "مطالعهٔ نسخهٔ {version} اطلاعیه تأیید نشده است."
+  fr: "La lecture de la notice version {version} n’a pas été confirmée."
+  he: "קריאת ההודעה בגרסה {version} טרם אושרה."
+  hi: "सूचना के संस्करण {version} को पढ़ने की पुष्टि नहीं हुई है।"
+  id: "Pemberitahuan versi {version} belum dikonfirmasi sudah dibaca."
+  it: "La presa visione dell’informativa versione {version} non è stata confermata."
+  ja: "開示事項のバージョン {version} は未確認です。"
+  ko: "안내문 버전 {version}을 아직 확인하지 않았습니다."
+  nl: "De lezing van kennisgeving versie {version} is nog niet bevestigd."
+  pl: "Nie potwierdzono zapoznania się z informacją w wersji {version}."
+  pt: "A leitura do aviso na versão {version} ainda não foi confirmada."
+  pt-BR: "A leitura do aviso na versão {version} ainda não foi confirmada."
+  pt-PT: "A leitura do aviso na versão {version} ainda não foi confirmada."
+  ru: "Прочтение уведомления версии {version} ещё не подтверждено."
+  sv: "Meddelandet i version {version} har inte bekräftats."
+  sw: "Usomaji wa taarifa ya toleo la {version} bado haujathibitishwa."
+  th: "ยังไม่ได้รับทราบคำชี้แจงฉบับ {version}"
+  tr: "Bildirimin {version} sürümünün okunduğu henüz doğrulanmadı."
+  uk: "Ознайомлення зі сповіщенням версії {version} ще не підтверджено."
+  vi: "Chưa xác nhận đọc thông báo phiên bản {version}."
+  zh: "尚未确认阅读第 {version} 版披露说明。"
+  zh-HK: "尚未確認閱讀第 {version} 版披露說明。"
