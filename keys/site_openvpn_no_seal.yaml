@@ -1,0 +1,11 @@
+description: "Create proxy and proxies list: under the OpenVPN choice and every new OpenVPN profile; the bridge's end of the tunnel runs inside the operator, so it has no sealed session, and the native apps are the most private path"
+source: "OpenVPN has no sealed session: the tunnel ends on our servers. Where a device can run the URnetwork app, the app is the most private path."
+platforms:
+  - site
+localizations:
+  ar: "لا جلسة مختومة في OpenVPN: ينتهي النفق عند خوادمنا. وحيث يستطيع الجهاز تشغيل تطبيق URnetwork، فالتطبيق هو المسار الأكثر خصوصية."
+  de: "OpenVPN hat keine versiegelte Sitzung: Der Tunnel endet auf unseren Servern. Wo ein Gerät die URnetwork-App ausführen kann, ist die App der privateste Weg."
+  en: "OpenVPN has no sealed session: the tunnel ends on our servers. Where a device can run the URnetwork app, the app is the most private path."
+  es: "OpenVPN no tiene sesión sellada: el túnel termina en nuestros servidores. Si un dispositivo puede ejecutar la app de URnetwork, la app es la ruta más privada."
+  ru: "У OpenVPN нет запечатанного сеанса: туннель заканчивается на наших серверах. Если устройство может запустить приложение URnetwork, приложение — самый приватный путь."
+  zh: "OpenVPN没有密封会话：隧道终止于我们的服务器。如果设备能运行URnetwork应用，应用就是最私密的路径。"
