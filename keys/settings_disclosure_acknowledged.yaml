@@ -1,0 +1,38 @@
+description: "Status of the recorded personal acknowledgment and whether it covers current use. Acknowledged version: {version}"
+source: "Acknowledged version: {version}"
+platforms:
+  - android
+placeholders:
+  - name: version
+    type: string
+localizations:
+  ar: "الإصدار الذي تم الإقرار به: {version}"
+  cs: "Potvrzená verze: {version}"
+  de: "Bestätigte Version: {version}"
+  el: "Επιβεβαιωμένη έκδοση: {version}"
+  en: "Acknowledged version: {version}"
+  es: "Versión confirmada: {version}"
+  es-419: "Versión confirmada: {version}"
+  es-MX: "Versión confirmada: {version}"
+  fa: "نسخهٔ تأییدشده: {version}"
+  fr: "Version prise en compte : {version}"
+  he: "הגרסה שאושרה: {version}"
+  hi: "पुष्टि किया गया संस्करण: {version}"
+  id: "Versi yang dikonfirmasi: {version}"
+  it: "Versione per cui è stata confermata la presa visione: {version}"
+  ja: "確認済みのバージョン：{version}"
+  ko: "확인한 버전: {version}"
+  nl: "Bevestigde versie: {version}"
+  pl: "Potwierdzona wersja: {version}"
+  pt: "Versão confirmada: {version}"
+  pt-BR: "Versão confirmada: {version}"
+  pt-PT: "Versão confirmada: {version}"
+  ru: "Версия, с которой вы ознакомились: {version}"
+  sv: "Bekräftad version: {version}"
+  sw: "Toleo lililothibitishwa: {version}"
+  th: "เวอร์ชันที่รับทราบแล้ว: {version}"
+  tr: "Onaylanan sürüm: {version}"
+  uk: "Підтверджена версія: {version}"
+  vi: "Phiên bản đã xác nhận: {version}"
+  zh: "已确认的版本：{version}"
+  zh-HK: "已確認的版本：{version}"
