@@ -1,6 +1,7 @@
 description: "Desktop menu bar and tray menu: a listener's badge. Another program listens on the same port on a narrower address, so the network can't reach this one."
 source: "Shared port"
 platforms:
+  - android
   - apple
   - windows
   - linux

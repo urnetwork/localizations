@@ -1,6 +1,7 @@
 description: "Desktop menu bar and tray menu: the header above the network's devices that are not connected now, in the Devices submenu; also a listener's badge, when its device's list is old and the device does not answer."
 source: "Offline"
 platforms:
+  - android
   - apple
   - windows
   - linux

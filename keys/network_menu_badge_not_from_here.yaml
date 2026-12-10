@@ -1,6 +1,7 @@
 description: "Desktop menu bar and tray menu: a listener's badge. This device can't send into the network's private addresses right now, so it can't reach the listener from here."
 source: "Not from here"
 platforms:
+  - android
   - apple
   - windows
   - linux
