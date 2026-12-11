@@ -1,4 +1,4 @@
-description: "Title of a notice on the app's main screen and above the list of proxies (the device list, ur.io's Proxies page), shown before the free plan loses SOCKS and WireGuard: the account is not on Pro, and its hosted proxies hold SOCKS or WireGuard, which are Pro features. pro_features_upgrade_message is the body, and Get Pro the button. Keep Pro as it is."
+description: "Title of a notice on the app's main screen and above the list of proxies (the device list, ur.io's Proxies page), shown before the free plan loses SOCKS, WireGuard and OpenVPN: the account is not on Pro, and its hosted proxies hold SOCKS or WireGuard, or connected over OpenVPN, which are Pro features. pro_features_upgrade_message is the body, and Get Pro the button. Keep Pro as it is."
 source: "Pro features in use"
 platforms:
   - android
