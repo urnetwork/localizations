@@ -1,0 +1,42 @@
+description: "Android Settings, signed network disclosure review. Policy {policy} · Revision {revision} · {locale}"
+source: "Policy {policy} · Revision {revision} · {locale}"
+platforms:
+  - android
+placeholders:
+  - name: policy
+    type: string
+  - name: revision
+    type: string
+  - name: locale
+    type: string
+localizations:
+  ar: "السياسة {policy} · المراجعة {revision} · {locale}"
+  cs: "Zásady {policy} · Revize {revision} · {locale}"
+  de: "Richtlinie {policy} · Revision {revision} · {locale}"
+  el: "Πολιτική {policy} · Αναθεώρηση {revision} · {locale}"
+  en: "Policy {policy} · Revision {revision} · {locale}"
+  es: "Política {policy} · Revisión {revision} · {locale}"
+  es-419: "Política {policy} · Revisión {revision} · {locale}"
+  es-MX: "Política {policy} · Revisión {revision} · {locale}"
+  fa: "سیاست {policy} · بازبینی {revision} · {locale}"
+  fr: "Politique {policy} · Révision {revision} · {locale}"
+  he: "מדיניות {policy} · עדכון {revision} · {locale}"
+  hi: "नीति {policy} · संशोधन {revision} · {locale}"
+  id: "Kebijakan {policy} · Revisi {revision} · {locale}"
+  it: "Informativa {policy} · Revisione {revision} · {locale}"
+  ja: "ポリシー {policy} · 改訂 {revision} · {locale}"
+  ko: "정책 {policy} · 개정 {revision} · {locale}"
+  nl: "Beleid {policy} · Revisie {revision} · {locale}"
+  pl: "Zasady {policy} · Rewizja {revision} · {locale}"
+  pt: "Política {policy} · Revisão {revision} · {locale}"
+  pt-BR: "Política {policy} · Revisão {revision} · {locale}"
+  pt-PT: "Política {policy} · Revisão {revision} · {locale}"
+  ru: "Политика {policy} · Редакция {revision} · {locale}"
+  sv: "Policy {policy} · Revision {revision} · {locale}"
+  sw: "Sera {policy} · Marekebisho {revision} · {locale}"
+  th: "นโยบาย {policy} · ฉบับแก้ไข {revision} · {locale}"
+  tr: "İlke {policy} · Düzeltme {revision} · {locale}"
+  uk: "Політика {policy} · Редакція {revision} · {locale}"
+  vi: "Chính sách {policy} · Bản sửa đổi {revision} · {locale}"
+  zh: "政策 {policy} · 修订版 {revision} · {locale}"
+  zh-HK: "政策 {policy} · 修訂版 {revision} · {locale}"
