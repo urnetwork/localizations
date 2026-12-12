@@ -17,10 +17,10 @@ const all = loadAllKeys({ platform: null });
 
 const KEYS = {
 	pro_features_in_use: "Pro features in use",
-	pro_features_upgrade_message: "SOCKS and WireGuard proxies are part of Pro. Upgrade to keep using them.",
-	pro_features_stopped: "SOCKS and WireGuard stopped working",
+	pro_features_upgrade_message: "SOCKS, WireGuard and OpenVPN proxies are part of Pro. Upgrade to keep using them.",
+	pro_features_stopped: "SOCKS, WireGuard and OpenVPN stopped working",
 	pro_features_stopped_message:
-		"SOCKS and WireGuard are part of Pro, so they no longer work on your proxies. HTTP and HTTPS still work. Upgrade to turn them back on. WireGuard can take up to 30 minutes to reconnect.",
+		"SOCKS, WireGuard and OpenVPN are part of Pro, so they no longer work on your proxies. HTTP and HTTPS still work. Upgrade to turn them back on. WireGuard can take up to 30 minutes to reconnect, and OpenVPN devices need to connect again.",
 };
 
 test("the notice says the owner's words before enforcement, and what stopped after", () => {
