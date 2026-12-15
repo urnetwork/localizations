@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. The button under the plan's disclosure: go on to the sign-in page of {company} (OpenAI or xAI, company names)."
+source: "Continue to {company}"
+platforms:
+  - android
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "المتابعة إلى {company}"
+  cs: "Pokračovat na {company}"
+  de: "Weiter zu {company}"
+  el: "Συνέχεια στην {company}"
+  en: "Continue to {company}"
+  es: "Continuar en {company}"
+  es-419: "Continuar en {company}"
+  es-MX: "Continuar en {company}"
+  fa: "ادامه در {company}"
+  fr: "Continuer vers {company}"
+  he: "המשך אל {company}"
+  hi: "{company} पर जारी रखें"
+  id: "Lanjutkan ke {company}"
+  it: "Continua su {company}"
+  ja: "{company} に進む"
+  ko: "{company}(으)로 계속"
+  nl: "Doorgaan naar {company}"
+  pl: "Przejdź do {company}"
+  pt: "Continuar para a {company}"
+  pt-BR: "Continuar para a {company}"
+  pt-PT: "Continuar para a {company}"
+  ru: "Перейти к {company}"
+  sv: "Fortsätt till {company}"
+  sw: "Endelea kwa {company}"
+  th: "ไปต่อที่ {company}"
+  tr: "{company} ile devam et"
+  uk: "Перейти до {company}"
+  vi: "Tiếp tục đến {company}"
+  zh: "继续前往 {company}"
+  zh-HK: "繼續前往 {company}"

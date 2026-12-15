@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Above a short code shown for Grok's sign-in: open the address {address} (a web address) in any browser, on any device, and type the code there."
+source: "Open {address} in any browser and enter this code:"
+platforms:
+  - android
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "افتح {address} في أي متصفح وأدخل هذا الرمز:"
+  cs: "Otevřete {address} v libovolném prohlížeči a zadejte tento kód:"
+  de: "Öffnen Sie {address} in einem beliebigen Browser und geben Sie diesen Code ein:"
+  el: "Ανοίξτε το {address} σε οποιοδήποτε πρόγραμμα περιήγησης και εισαγάγετε αυτόν τον κωδικό:"
+  en: "Open {address} in any browser and enter this code:"
+  es: "Abre {address} en cualquier navegador e introduce este código:"
+  es-419: "Abre {address} en cualquier navegador e ingresa este código:"
+  es-MX: "Abre {address} en cualquier navegador e ingresa este código:"
+  fa: "{address} را در هر مرورگری باز کنید و این کد را وارد کنید:"
+  fr: "Ouvrez {address} dans n’importe quel navigateur et saisissez ce code :"
+  he: "פתחו את {address} בכל דפדפן והזינו את הקוד הזה:"
+  hi: "किसी भी ब्राउज़र में {address} खोलें और यह कोड डालें:"
+  id: "Buka {address} di browser apa pun dan masukkan kode ini:"
+  it: "Apri {address} in un browser qualsiasi e inserisci questo codice:"
+  ja: "任意のブラウザで {address} を開き、このコードを入力してください："
+  ko: "아무 브라우저에서 {address}을(를) 열고 이 코드를 입력하세요:"
+  nl: "Open {address} in een willekeurige browser en voer deze code in:"
+  pl: "Otwórz {address} w dowolnej przeglądarce i wpisz ten kod:"
+  pt: "Abra {address} em qualquer navegador e introduza este código:"
+  pt-BR: "Abra {address} em qualquer navegador e digite este código:"
+  pt-PT: "Abra {address} em qualquer navegador e introduza este código:"
+  ru: "Откройте {address} в любом браузере и введите этот код:"
+  sv: "Öppna {address} i valfri webbläsare och ange den här koden:"
+  sw: "Fungua {address} kwenye kivinjari chochote na uweke msimbo huu:"
+  th: "เปิด {address} ในเบราว์เซอร์ใดก็ได้ แล้วป้อนรหัสนี้:"
+  tr: "{address} adresini herhangi bir tarayıcıda açın ve bu kodu girin:"
+  uk: "Відкрийте {address} у будь-якому браузері та введіть цей код:"
+  vi: "Mở {address} trong trình duyệt bất kỳ và nhập mã này:"
+  zh: "在任意浏览器中打开 {address}，然后输入此代码："
+  zh-HK: "在任何瀏覽器中開啟 {address}，然後輸入此代碼："

@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Under that question: the login at {company} (OpenAI or xAI) ends on all the person's devices and is removed."
+source: "This ends the login at {company} on all your devices, and removes it."
+platforms:
+  - android
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "سيُنهي هذا تسجيل الدخول لدى {company} على كل أجهزتك ويحذفه."
+  cs: "Tím se ukončí přihlášení u {company} na všech vašich zařízeních a odstraní se."
+  de: "Damit endet die Anmeldung bei {company} auf allen Ihren Geräten und wird entfernt."
+  el: "Έτσι τερματίζεται η σύνδεση στην {company} σε όλες τις συσκευές σας και αφαιρείται."
+  en: "This ends the login at {company} on all your devices, and removes it."
+  es: "Esto cierra la sesión en {company} en todos tus dispositivos y la elimina."
+  es-419: "Esto cierra la sesión en {company} en todos tus dispositivos y la elimina."
+  es-MX: "Esto cierra la sesión en {company} en todos tus dispositivos y la elimina."
+  fa: "با این کار، ورود در {company} روی همهٔ دستگاه‌هایتان پایان می‌یابد و حذف می‌شود."
+  fr: "Cela met fin à la connexion chez {company} sur tous vos appareils et la supprime."
+  he: "פעולה זו מסיימת את הכניסה ב־{company} בכל המכשירים שלך ומסירה אותה."
+  hi: "इससे आपके सभी डिवाइस पर {company} का साइन-इन खत्म होकर हट जाएगा।"
+  id: "Ini mengakhiri login di {company} pada semua perangkat Anda dan menghapusnya."
+  it: "In questo modo l’accesso a {company} termina su tutti i tuoi dispositivi e viene rimosso."
+  ja: "すべてのデバイスで {company} のログインが終了し、削除されます。"
+  ko: "모든 기기에서 {company} 로그인이 종료되고 삭제됩니다."
+  nl: "Hiermee eindigt de aanmelding bij {company} op al je apparaten en wordt deze verwijderd."
+  pl: "To zakończy logowanie w {company} na wszystkich Twoich urządzeniach i je usunie."
+  pt: "Isto termina o início de sessão na {company} em todos os seus dispositivos e remove-o."
+  pt-BR: "Isso encerra o login na {company} em todos os seus dispositivos e o remove."
+  pt-PT: "Isto termina o início de sessão na {company} em todos os seus dispositivos e remove-o."
+  ru: "Вход в {company} завершится на всех ваших устройствах и будет удалён."
+  sv: "Det avslutar inloggningen hos {company} på alla dina enheter och tar bort den."
+  sw: "Hii inamaliza na kuondoa kuingia kwenye {company} katika vifaa vyako vyote."
+  th: "การดำเนินการนี้จะสิ้นสุดการลงชื่อเข้าใช้ที่ {company} บนอุปกรณ์ทุกเครื่องของคุณและนำออก"
+  tr: "Bu, tüm cihazlarınızda {company} oturumunu sonlandırır ve kaldırır."
+  uk: "Вхід у {company} завершиться на всіх ваших пристроях і буде видалений."
+  vi: "Thao tác này kết thúc lần đăng nhập tại {company} trên mọi thiết bị của bạn và xóa nó."
+  zh: "这会在你的所有设备上结束并移除 {company} 的登录。"
+  zh-HK: "這會在你的所有裝置上結束並移除 {company} 的登入。"

@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. The question before Disconnect: the plan {name} (ChatGPT or Grok, product names)."
+source: "Disconnect {name}?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد فصل {name}؟"
+  cs: "Odpojit {name}?"
+  de: "{name} trennen?"
+  el: "Αποσύνδεση του {name};"
+  en: "Disconnect {name}?"
+  es: "¿Desconectar {name}?"
+  es-419: "¿Desconectar {name}?"
+  es-MX: "¿Desconectar {name}?"
+  fa: "{name} قطع شود؟"
+  fr: "Déconnecter {name} ?"
+  he: "לנתק את {name}?"
+  hi: "{name} डिस्कनेक्ट करें?"
+  id: "Putuskan {name}?"
+  it: "Scollegare {name}?"
+  ja: "{name} を切断しますか？"
+  ko: "{name} 연결을 해제할까요?"
+  nl: "{name} ontkoppelen?"
+  pl: "Rozłączyć {name}?"
+  pt: "Desligar o {name}?"
+  pt-BR: "Desconectar o {name}?"
+  pt-PT: "Desligar o {name}?"
+  ru: "Отключить {name}?"
+  sv: "Koppla från {name}?"
+  sw: "Ungependa kutenganisha {name}?"
+  th: "ยกเลิกการเชื่อมต่อ {name} ไหม"
+  tr: "{name} bağlantısı kesilsin mi?"
+  uk: "Відключити {name}?"
+  vi: "Ngắt kết nối {name}?"
+  zh: "要断开 {name} 吗？"
+  zh-HK: "要中斷 {name} 嗎？"

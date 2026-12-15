@@ -1,0 +1,40 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. One row under that heading: the app {harness} (such as Codex) on the computer {device} (its name, such as \"laptop\"); On or Off follows beside it."
+source: "{harness} on {device}"
+platforms:
+  - android
+placeholders:
+  - name: harness
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "{harness} على {device}"
+  cs: "{harness} na zařízení {device}"
+  de: "{harness} auf {device}"
+  el: "{harness} στη συσκευή {device}"
+  en: "{harness} on {device}"
+  es: "{harness} en {device}"
+  es-419: "{harness} en {device}"
+  es-MX: "{harness} en {device}"
+  fa: "{harness} روی {device}"
+  fr: "{harness} sur {device}"
+  he: "{harness} ב־{device}"
+  hi: "{device} पर {harness}"
+  id: "{harness} di {device}"
+  it: "{harness} su {device}"
+  ja: "{device} の {harness}"
+  ko: "{device}의 {harness}"
+  nl: "{harness} op {device}"
+  pl: "{harness} na {device}"
+  pt: "{harness} em {device}"
+  pt-BR: "{harness} em {device}"
+  pt-PT: "{harness} em {device}"
+  ru: "{harness} на {device}"
+  sv: "{harness} på {device}"
+  sw: "{harness} kwenye {device}"
+  th: "{harness} บน {device}"
+  tr: "{device} üzerinde {harness}"
+  uk: "{harness} на {device}"
+  vi: "{harness} trên {device}"
+  zh: "{device} 上的 {harness}"
+  zh-HK: "{device} 上的 {harness}"
