@@ -3,6 +3,8 @@ source: "The VPN keeps stopping as it starts. URnetwork will keep trying, less o
 platforms:
   - android
   - apple
+  - linux
+  - windows
 localizations:
   ar: "يتوقف VPN كلما بدأ. سيواصل URnetwork المحاولة، بوتيرة أقل."
   cs: "VPN se při spuštění opakovaně zastavuje. URnetwork to bude zkoušet dál, méně často."
