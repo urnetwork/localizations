@@ -1,0 +1,39 @@
+description: "Change email, entering the codes: the confirmation's outcome is unknown and the sdk's re-check could not tell. The codes step stays, the next attempt is held a few seconds, and a code the first copy did not use still works."
+source: "We couldn't confirm the change yet. Wait a moment, then try again: a code that wasn't used still works."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من التغيير بعد. انتظر قليلًا، ثم حاول مرة أخرى: الرمز الذي لم يُستخدم لا يزال صالحًا."
+  cs: "Změnu se zatím nepodařilo ověřit. Chvíli počkejte a pak to zkuste znovu: kód, který nebyl použit, stále platí."
+  de: "Wir konnten die Änderung noch nicht bestätigen. Warte einen Moment und versuche es dann erneut: Ein Code, der nicht verwendet wurde, funktioniert noch."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ακόμη η αλλαγή. Περιμένετε λίγο και δοκιμάστε ξανά: ένας κωδικός που δεν χρησιμοποιήθηκε εξακολουθεί να ισχύει."
+  en: "We couldn't confirm the change yet. Wait a moment, then try again: a code that wasn't used still works."
+  es: "Todavía no pudimos confirmar el cambio. Espera un momento y vuelve a intentarlo: un código que no se usó sigue funcionando."
+  es-419: "Todavía no pudimos confirmar el cambio. Espera un momento y vuelve a intentarlo: un código que no se usó sigue funcionando."
+  es-MX: "Todavía no pudimos confirmar el cambio. Espera un momento y vuelve a intentarlo: un código que no se usó sigue funcionando."
+  fa: "هنوز نتوانستیم تغییر را تأیید کنیم. کمی صبر کنید، سپس دوباره امتحان کنید: کدی که استفاده نشده هنوز کار می‌کند."
+  fr: "Nous n’avons pas encore pu confirmer le changement. Patientez un instant, puis réessayez : un code qui n’a pas été utilisé fonctionne toujours."
+  he: "עדיין לא הצלחנו לאשר את השינוי. המתינו רגע ואז נסו שוב: קוד שלא נעשה בו שימוש עדיין תקף."
+  hi: "हम अभी बदलाव की पुष्टि नहीं कर सके। थोड़ी देर रुकें, फिर दोबारा कोशिश करें: जो कोड इस्तेमाल नहीं हुआ, वह अब भी काम करता है।"
+  id: "Kami belum dapat memastikan perubahannya. Tunggu sebentar, lalu coba lagi: kode yang belum digunakan masih berlaku."
+  it: "Non siamo ancora riusciti a confermare la modifica. Attendi un momento, poi riprova: un codice non usato funziona ancora."
+  ja: "変更をまだ確認できませんでした。少し待ってからもう一度お試しください。使われていないコードはまだ有効です。"
+  ko: "아직 변경을 확인할 수 없습니다. 잠시 기다린 후 다시 시도하세요. 사용하지 않은 코드는 계속 유효합니다."
+  nl: "We konden de wijziging nog niet bevestigen. Wacht even en probeer het dan opnieuw: een code die niet is gebruikt, werkt nog."
+  pl: "Nie udało się jeszcze potwierdzić zmiany. Odczekaj chwilę i spróbuj ponownie: kod, który nie został użyty, nadal działa."
+  pt: "Ainda não foi possível confirmar a alteração. Aguarde um momento e tente novamente: um código que não foi usado continua a funcionar."
+  pt-BR: "Ainda não conseguimos confirmar a alteração. Aguarde um momento e tente de novo: um código que não foi usado continua funcionando."
+  pt-PT: "Ainda não foi possível confirmar a alteração. Aguarde um momento e tente novamente: um código que não foi usado continua a funcionar."
+  ru: "Пока не удалось подтвердить изменение. Подождите немного и попробуйте ещё раз: неиспользованный код по-прежнему действует."
+  sv: "Vi kunde inte bekräfta ändringen än. Vänta en stund och försök sedan igen: en kod som inte har använts fungerar fortfarande."
+  sw: "Bado hatujaweza kuthibitisha mabadiliko. Subiri kidogo, kisha ujaribu tena: msimbo ambao haukutumika bado unafanya kazi."
+  th: "เรายังยืนยันการเปลี่ยนแปลงไม่ได้ รอสักครู่แล้วลองอีกครั้ง รหัสที่ยังไม่ได้ใช้ยังใช้ได้อยู่"
+  tr: "Değişikliği henüz doğrulayamadık. Biraz bekleyip tekrar deneyin: kullanılmamış bir kod hâlâ geçerlidir."
+  uk: "Поки що не вдалося підтвердити зміну. Зачекайте трохи, а потім спробуйте ще раз: невикористаний код усе ще дійсний."
+  vi: "Chúng tôi chưa thể xác nhận thay đổi. Hãy đợi một lát rồi thử lại: mã chưa được dùng vẫn còn hiệu lực."
+  zh: "暂时无法确认更改。请稍等片刻后重试：未使用的验证码仍然有效。"
+  zh-HK: "暫時無法確認更改。請稍等片刻後重試：未使用的驗證碼仍然有效。"

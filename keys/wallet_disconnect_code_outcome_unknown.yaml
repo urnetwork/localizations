@@ -1,0 +1,39 @@
+description: "Disconnect payout wallet, Email me a code: the request's outcome is unknown. The server may still be mailing the code (it can take a few minutes), so the code step opens with no address and a new request is held for a minute; a new code voids the first."
+source: "We couldn't confirm a code was sent. If one arrives, enter it. Otherwise, ask for a new one in a minute."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إرسال رمز. إذا وصلك رمز، فأدخله. وإلا، فاطلب رمزًا جديدًا بعد دقيقة."
+  cs: "Nepodařilo se ověřit, zda byl kód odeslán. Pokud nějaký přijde, zadejte ho. Jinak si za minutu vyžádejte nový."
+  de: "Wir konnten nicht bestätigen, dass ein Code gesendet wurde. Wenn einer ankommt, gib ihn ein. Andernfalls fordere in einer Minute einen neuen an."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι στάλθηκε κωδικός. Αν λάβετε κάποιον, εισαγάγετέ τον. Διαφορετικά, ζητήστε νέο σε ένα λεπτό."
+  en: "We couldn't confirm a code was sent. If one arrives, enter it. Otherwise, ask for a new one in a minute."
+  es: "No pudimos confirmar que se envió un código. Si llega uno, introdúcelo. Si no, pide uno nuevo dentro de un minuto."
+  es-419: "No pudimos confirmar que se envió un código. Si llega uno, ingrésalo. Si no, pide uno nuevo dentro de un minuto."
+  es-MX: "No pudimos confirmar que se envió un código. Si llega uno, ingrésalo. Si no, pide uno nuevo dentro de un minuto."
+  fa: "نتوانستیم ارسال کد را تأیید کنیم. اگر کدی رسید، آن را وارد کنید. در غیر این صورت، یک دقیقه دیگر کد جدیدی درخواست کنید."
+  fr: "Nous n’avons pas pu confirmer l’envoi d’un code. Si vous en recevez un, saisissez-le. Sinon, demandez-en un nouveau dans une minute."
+  he: "לא הצלחנו לאשר שנשלח קוד. אם יגיע קוד, הזינו אותו. אחרת, בקשו קוד חדש בעוד דקה."
+  hi: "हम पुष्टि नहीं कर सके कि कोड भेजा गया। अगर कोई कोड आए, तो उसे दर्ज करें। नहीं तो, एक मिनट बाद नया कोड माँगें।"
+  id: "Kami tidak dapat memastikan kode sudah dikirim. Jika kode masuk, masukkan kode itu. Jika tidak, minta kode baru dalam satu menit."
+  it: "Non siamo riusciti a confermare l’invio di un codice. Se ne arriva uno, inseriscilo. Altrimenti, richiedine uno nuovo tra un minuto."
+  ja: "コードが送信されたか確認できませんでした。コードが届いたら入力してください。届かない場合は、1 分後に新しいコードをリクエストしてください。"
+  ko: "코드가 전송되었는지 확인할 수 없습니다. 코드가 도착하면 입력하세요. 그렇지 않으면 1분 후에 새 코드를 요청하세요."
+  nl: "We konden niet bevestigen dat er een code is verstuurd. Als er een binnenkomt, voer hem dan in. Vraag anders over een minuut een nieuwe aan."
+  pl: "Nie udało się potwierdzić, że kod został wysłany. Jeśli przyjdzie, wpisz go. W przeciwnym razie poproś o nowy za minutę."
+  pt: "Não foi possível confirmar que foi enviado um código. Se chegar algum, introduza-o. Caso contrário, peça um novo daqui a um minuto."
+  pt-BR: "Não conseguimos confirmar que um código foi enviado. Se chegar algum, digite-o. Caso contrário, peça um novo daqui a um minuto."
+  pt-PT: "Não foi possível confirmar que foi enviado um código. Se chegar algum, introduza-o. Caso contrário, peça um novo daqui a um minuto."
+  ru: "Не удалось подтвердить, что код отправлен. Если код придёт, введите его. Иначе запросите новый через минуту."
+  sv: "Vi kunde inte bekräfta att en kod skickades. Om en kod kommer fram anger du den. Annars ber du om en ny om en minut."
+  sw: "Hatukuweza kuthibitisha kuwa msimbo ulitumwa. Ukipokea msimbo, uweke. La sivyo, omba mpya baada ya dakika moja."
+  th: "เรายืนยันไม่ได้ว่าส่งรหัสแล้ว หากได้รับรหัส ให้ป้อนรหัสนั้น หากไม่ได้รับ ให้ขอรหัสใหม่ในอีกหนึ่งนาที"
+  tr: "Kod gönderildiğini doğrulayamadık. Bir kod gelirse girin. Gelmezse bir dakika sonra yeni bir kod isteyin."
+  uk: "Не вдалося підтвердити, що код надіслано. Якщо код надійде, введіть його. Інакше запросіть новий за хвилину."
+  vi: "Chúng tôi không thể xác nhận mã đã được gửi. Nếu nhận được mã, hãy nhập mã đó. Nếu không, hãy yêu cầu mã mới sau một phút."
+  zh: "无法确认验证码是否已发送。如果收到验证码，请输入。否则，请在一分钟后请求新的验证码。"
+  zh-HK: "無法確認驗證碼是否已發送。如果收到驗證碼，請輸入。否則，請在一分鐘後要求新的驗證碼。"
