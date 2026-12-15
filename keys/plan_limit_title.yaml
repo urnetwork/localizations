@@ -1,0 +1,38 @@
+description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. The card's title: the person's plan at {name}, ChatGPT or Grok, reached its limit."
+source: "Your {name} plan reached its limit"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "بلغت خطة {name} الخاصة بك حدّها"
+  cs: "Váš tarif {name} dosáhl limitu"
+  de: "Ihr {name}-Abo hat sein Limit erreicht"
+  el: "Το πρόγραμμά σας {name} έφτασε στο όριό του"
+  en: "Your {name} plan reached its limit"
+  es: "Tu plan de {name} llegó a su límite"
+  es-419: "Tu plan de {name} llegó a su límite"
+  es-MX: "Tu plan de {name} llegó a su límite"
+  fa: "طرح {name} شما به سقف خود رسید"
+  fr: "Votre forfait {name} a atteint sa limite"
+  he: "המינוי שלך ל־{name} הגיע למגבלה"
+  hi: "आपका {name} प्लान अपनी सीमा तक पहुँच गया"
+  id: "Paket {name} Anda mencapai batasnya"
+  it: "Il tuo piano {name} ha raggiunto il limite"
+  ja: "{name} プランが上限に達しました"
+  ko: "{name} 요금제가 한도에 도달했습니다"
+  nl: "Je {name}-abonnement heeft zijn limiet bereikt"
+  pl: "Twój plan {name} osiągnął limit"
+  pt: "O seu plano {name} atingiu o limite"
+  pt-BR: "Seu plano do {name} atingiu o limite"
+  pt-PT: "O seu plano {name} atingiu o limite"
+  ru: "Ваш тариф {name} исчерпал лимит"
+  sv: "Din {name}-plan har nått sin gräns"
+  sw: "Mpango wako wa {name} umefikia kikomo chake"
+  th: "แพ็กเกจ {name} ของคุณถึงขีดจำกัดแล้ว"
+  tr: "{name} planınız sınırına ulaştı"
+  uk: "Ваш тариф {name} вичерпав ліміт"
+  vi: "Gói {name} của bạn đã đạt giới hạn"
+  zh: "你的 {name} 方案已达到上限"
+  zh-HK: "你的 {name} 計劃已達到上限"

@@ -1,0 +1,38 @@
+description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. When the limit resets: {time} is a time, or a date and a time, in the person's format."
+source: "It resets at {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يُعاد ضبطه: {time}"
+  cs: "Obnoví se: {time}"
+  de: "Wird zurückgesetzt: {time}"
+  el: "Επαναφέρεται: {time}"
+  en: "It resets at {time}"
+  es: "Se restablece: {time}"
+  es-419: "Se restablece: {time}"
+  es-MX: "Se restablece: {time}"
+  fa: "بازنشانی: {time}"
+  fr: "Réinitialisation : {time}"
+  he: "מתאפס: {time}"
+  hi: "रीसेट होगा: {time}"
+  id: "Direset: {time}"
+  it: "Si azzera: {time}"
+  ja: "リセット: {time}"
+  ko: "초기화: {time}"
+  nl: "Wordt gereset: {time}"
+  pl: "Odnowi się: {time}"
+  pt: "Repõe-se: {time}"
+  pt-BR: "Será redefinido: {time}"
+  pt-PT: "Repõe-se: {time}"
+  ru: "Сбросится: {time}"
+  sv: "Återställs: {time}"
+  sw: "Itawekwa upya: {time}"
+  th: "รีเซ็ต: {time}"
+  tr: "Sıfırlanma: {time}"
+  uk: "Скинеться: {time}"
+  vi: "Đặt lại lúc: {time}"
+  zh: "重置时间：{time}"
+  zh-HK: "重設時間：{time}"

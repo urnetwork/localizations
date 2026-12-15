@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. A way: one of the person's enclaves by its name {name}."
+source: "{name}, your enclave"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}، بيئتك المعزولة"
+  cs: "{name}, vaše enkláva"
+  de: "{name}, Ihre Enklave"
+  el: "{name}, ο θύλακάς σας"
+  en: "{name}, your enclave"
+  es: "{name}, tu enclave"
+  es-419: "{name}, tu enclave"
+  es-MX: "{name}, tu enclave"
+  fa: "{name}، محیط ایزولهٔ شما"
+  fr: "{name}, votre enclave"
+  he: "{name}, המובלעת שלך"
+  hi: "{name}, आपका एन्क्लेव"
+  id: "{name}, enclave Anda"
+  it: "{name}, la tua enclave"
+  ja: "{name}（あなたのエンクレーブ）"
+  ko: "{name}(내 엔클레이브)"
+  nl: "{name}, je enclave"
+  pl: "{name}, Twoja enklawa"
+  pt: "{name}, o seu enclave"
+  pt-BR: "{name}, seu enclave"
+  pt-PT: "{name}, o seu enclave"
+  ru: "{name}, ваш анклав"
+  sv: "{name}, din enklav"
+  sw: "{name}, enclave yako"
+  th: "{name} enclave ของคุณ"
+  tr: "{name}, yalıtılmış ortamınız"
+  uk: "{name}, ваш анклав"
+  vi: "{name}, enclave của bạn"
+  zh: "{name}（你的安全飞地）"
+  zh-HK: "{name}（你的安全飛地）"

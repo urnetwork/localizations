@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. A way: an exit of the person's network by its name {name} (a computer they or their Team run as an exit, such as \"office\")."
+source: "{name}, an exit of your network"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}، مخرج في شبكتك"
+  cs: "{name}, výstup vaší sítě"
+  de: "{name}, ein Ausgang Ihres Netzwerks"
+  el: "{name}, μια έξοδος του δικτύου σας"
+  en: "{name}, an exit of your network"
+  es: "{name}, una salida de tu red"
+  es-419: "{name}, una salida de tu red"
+  es-MX: "{name}, una salida de tu red"
+  fa: "{name}، یک خروجی شبکهٔ شما"
+  fr: "{name}, une sortie de votre réseau"
+  he: "{name}, יציאה של הרשת שלך"
+  hi: "{name}, आपके नेटवर्क का एक एग्ज़िट"
+  id: "{name}, jalur keluar jaringan Anda"
+  it: "{name}, un’uscita della tua rete"
+  ja: "{name}（ネットワークの出口）"
+  ko: "{name}(내 네트워크의 출구)"
+  nl: "{name}, een uitgang van je netwerk"
+  pl: "{name}, wyjście Twojej sieci"
+  pt: "{name}, uma saída da sua rede"
+  pt-BR: "{name}, uma saída da sua rede"
+  pt-PT: "{name}, uma saída da sua rede"
+  ru: "{name}, выход вашей сети"
+  sv: "{name}, en utgång i ditt nätverk"
+  sw: "{name}, njia ya kutoka ya mtandao wako"
+  th: "{name} ทางออกของเครือข่ายคุณ"
+  tr: "{name}, ağınızın bir çıkışı"
+  uk: "{name}, вихід вашої мережі"
+  vi: "{name}, một lối ra của mạng của bạn"
+  zh: "{name}（你网络中的出口）"
+  zh-HK: "{name}（你網絡中的出口）"
