@@ -1,0 +1,39 @@
+description: "Instant (recovery phrase) sign-up: the create's outcome is unknown (outcome_unknown or in_progress). The sdk resends the same sign-up for 4 minutes, so trying again with the form unchanged (it is locked to the first attempt's terms, product-updates switch and referral code) answers with the first account and its phrase; a changed form would make a second account."
+source: "We couldn't confirm your account was created. Try again now without changing anything: if it was created, its recovery phrase will be shown."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إنشاء حسابك. حاول مرة أخرى الآن دون تغيير أي شيء: إذا كان قد أُنشئ، فستظهر عبارة الاسترداد الخاصة به."
+  cs: "Nepodařilo se ověřit, zda byl váš účet vytvořen. Zkuste to hned znovu a nic neměňte: pokud byl vytvořen, zobrazí se jeho seed fráze."
+  de: "Wir konnten nicht bestätigen, dass dein Konto erstellt wurde. Versuche es jetzt erneut, ohne etwas zu ändern: Falls es erstellt wurde, wird seine Seedphrase angezeigt."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι δημιουργήθηκε ο λογαριασμός σας. Δοκιμάστε ξανά τώρα χωρίς να αλλάξετε τίποτα: αν δημιουργήθηκε, θα εμφανιστεί η φράση ανάκτησής του."
+  en: "We couldn't confirm your account was created. Try again now without changing anything: if it was created, its recovery phrase will be shown."
+  es: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo ahora sin cambiar nada: si se creó, se mostrará su frase semilla."
+  es-419: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo ahora sin cambiar nada: si se creó, se mostrará su frase semilla."
+  es-MX: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo ahora sin cambiar nada: si se creó, se mostrará su frase semilla."
+  fa: "نتوانستیم ایجاد حساب شما را تأیید کنیم. همین حالا بدون تغییر چیزی دوباره امتحان کنید: اگر ایجاد شده باشد، عبارت بازیابی آن نمایش داده می‌شود."
+  fr: "Nous n’avons pas pu confirmer la création de votre compte. Réessayez maintenant sans rien modifier : s’il a été créé, sa phrase de récupération s’affichera."
+  he: "לא הצלחנו לאשר שהחשבון שלכם נוצר. נסו שוב עכשיו בלי לשנות דבר: אם הוא נוצר, ביטוי הסיד שלו יוצג."
+  hi: "हम पुष्टि नहीं कर सके कि आपका खाता बन गया है। अभी कुछ भी बदले बिना फिर से कोशिश करें: अगर खाता बन गया है, तो उसका सीड फ़्रेज़ दिखाया जाएगा।"
+  id: "Kami tidak dapat memastikan akun Anda sudah dibuat. Coba lagi sekarang tanpa mengubah apa pun: jika akun sudah dibuat, frasa pemulihannya akan ditampilkan."
+  it: "Non siamo riusciti a confermare che il tuo account sia stato creato. Riprova ora senza modificare nulla: se è stato creato, verrà mostrata la sua frase seed."
+  ja: "アカウントが作成されたか確認できませんでした。何も変更せずに、今すぐもう一度お試しください。作成されていれば、そのシードフレーズが表示されます。"
+  ko: "계정이 생성되었는지 확인할 수 없습니다. 아무것도 바꾸지 말고 지금 다시 시도하세요. 생성되었다면 해당 계정의 시드 문구가 표시됩니다."
+  nl: "We konden niet bevestigen dat je account is aangemaakt. Probeer het nu opnieuw zonder iets te wijzigen: als het is aangemaakt, wordt de seedphrase ervan getoond."
+  pl: "Nie udało się potwierdzić, że twoje konto zostało utworzone. Spróbuj teraz ponownie, niczego nie zmieniając: jeśli zostało utworzone, zobaczysz jego frazę seed."
+  pt: "Não foi possível confirmar que a sua conta foi criada. Tente novamente agora sem alterar nada: se tiver sido criada, a frase-semente dela será mostrada."
+  pt-BR: "Não conseguimos confirmar que sua conta foi criada. Tente de novo agora sem mudar nada: se ela tiver sido criada, a frase-semente dela será exibida."
+  pt-PT: "Não foi possível confirmar que a sua conta foi criada. Tente novamente agora sem alterar nada: se tiver sido criada, a frase-semente dela será mostrada."
+  ru: "Не удалось подтвердить, что ваш аккаунт создан. Попробуйте ещё раз прямо сейчас, ничего не меняя: если он создан, будет показана его сид-фраза."
+  sv: "Vi kunde inte bekräfta att ditt konto skapades. Försök igen nu utan att ändra något: om det skapades visas dess seedfras."
+  sw: "Hatukuweza kuthibitisha kuwa akaunti yako iliundwa. Jaribu tena sasa bila kubadilisha chochote: ikiwa iliundwa, kifungu chake cha seed kitaonyeshwa."
+  th: "เรายืนยันไม่ได้ว่าสร้างบัญชีของคุณแล้ว ลองอีกครั้งตอนนี้โดยไม่ต้องเปลี่ยนแปลงอะไร หากสร้างบัญชีแล้ว ระบบจะแสดงวลีกู้คืนของบัญชีนั้น"
+  tr: "Hesabınızın oluşturulduğunu doğrulayamadık. Hiçbir şeyi değiştirmeden şimdi tekrar deneyin: oluşturulduysa kurtarma ifadesi gösterilecek."
+  uk: "Не вдалося підтвердити, що ваш обліковий запис створено. Спробуйте ще раз зараз, нічого не змінюючи: якщо його створено, буде показано його сід-фразу."
+  vi: "Chúng tôi không thể xác nhận tài khoản của bạn đã được tạo. Hãy thử lại ngay bây giờ mà không thay đổi gì: nếu tài khoản đã được tạo, cụm từ khôi phục của nó sẽ hiển thị."
+  zh: "无法确认您的账户是否已创建。请立即重试，不要更改任何内容：如果账户已创建，将显示它的助记词。"
+  zh-HK: "無法確認你的帳戶是否已建立。請立即重試，不要更改任何內容：如果帳戶已建立，將顯示它的助記詞。"

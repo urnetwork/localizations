@@ -1,0 +1,38 @@
+description: "Button, with seedphrase_unconfirmed: gives the account a recovery phrase to save through the Regenerate flow, since the first one was never confirmed and is not kept (owner decision 10). Its confirmation is seedphrase_show_warning."
+source: "Show recovery phrase"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "عرض عبارة الاسترداد"
+  cs: "Zobrazit seed frázi"
+  de: "Seedphrase anzeigen"
+  el: "Εμφάνιση φράσης ανάκτησης"
+  en: "Show recovery phrase"
+  es: "Mostrar frase semilla"
+  es-419: "Mostrar frase semilla"
+  es-MX: "Mostrar frase semilla"
+  fa: "نمایش عبارت بازیابی"
+  fr: "Afficher la phrase de récupération"
+  he: "הצגת ביטוי הסיד"
+  hi: "सीड फ़्रेज़ दिखाएँ"
+  id: "Tampilkan frasa pemulihan"
+  it: "Mostra frase seed"
+  ja: "シードフレーズを表示"
+  ko: "시드 문구 보기"
+  nl: "Seedphrase tonen"
+  pl: "Pokaż frazę seed"
+  pt: "Mostrar frase-semente"
+  pt-BR: "Mostrar frase-semente"
+  pt-PT: "Mostrar frase-semente"
+  ru: "Показать сид-фразу"
+  sv: "Visa seedfras"
+  sw: "Onyesha kifungu cha seed"
+  th: "แสดงวลีกู้คืน"
+  tr: "Kurtarma ifadesini göster"
+  uk: "Показати сід-фразу"
+  vi: "Hiện cụm từ khôi phục"
+  zh: "显示助记词"
+  zh-HK: "顯示助記詞"
