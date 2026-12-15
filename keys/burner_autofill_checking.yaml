@@ -1,0 +1,38 @@
+description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in), in the five-tab app. Burner, a product name, is the app's private email and password manager. Shown beside a progress indicator while Burner asks the website of the login the person picked whether the app asking for the login belongs to it. The placeholder is the site's host name, such as shop.example."
+source: "Checking with {site}…"
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "جارٍ التحقق مع {site}…"
+  cs: "Ověřování u {site}…"
+  de: "Wird bei {site} geprüft…"
+  el: "Έλεγχος με το {site}…"
+  en: "Checking with {site}…"
+  es: "Comprobando con {site}…"
+  es-419: "Comprobando con {site}…"
+  es-MX: "Comprobando con {site}…"
+  fa: "در حال بررسی با {site}…"
+  fr: "Vérification auprès de {site}…"
+  he: "בודקים מול {site}…"
+  hi: "{site} से जाँच हो रही है…"
+  id: "Memeriksa dengan {site}…"
+  it: "Verifica con {site}…"
+  ja: "{site} に確認しています…"
+  ko: "{site}에 확인하는 중…"
+  nl: "Controleren bij {site}…"
+  pl: "Sprawdzanie w {site}…"
+  pt: "A verificar com {site}…"
+  pt-BR: "Verificando com {site}…"
+  pt-PT: "A verificar com {site}…"
+  ru: "Проверка на {site}…"
+  sv: "Kontrollerar med {site}…"
+  sw: "Inakagua na {site}…"
+  th: "กำลังตรวจสอบกับ {site}…"
+  tr: "{site} ile kontrol ediliyor…"
+  uk: "Перевірка на {site}…"
+  vi: "Đang kiểm tra với {site}…"
+  zh: "正在向 {site} 确认…"
+  zh-HK: "正在向 {site} 確認…"
