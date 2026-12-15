@@ -1,0 +1,11 @@
+description: "ur.io sign-in dialog: a keyed sign-in (/auth/login, /auth/login-with-password) ended without an answer (outcome_unknown or in_progress); trying again within the minute gets the same session."
+source: "We couldn't confirm you were signed in. Try again."
+platforms:
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من تسجيل دخولك. حاول مرة أخرى."
+  de: "Wir konnten nicht bestätigen, dass du angemeldet wurdest. Versuche es erneut."
+  en: "We couldn't confirm you were signed in. Try again."
+  es: "No pudimos confirmar que hayas iniciado sesión. Inténtalo de nuevo."
+  ru: "Не удалось подтвердить, что вы вошли в аккаунт. Попробуйте ещё раз."
+  zh: "无法确认您是否已登录。请重试。"
