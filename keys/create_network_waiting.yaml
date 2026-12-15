@@ -1,7 +1,8 @@
-description: "Sign-up with email or phone, android, as the screen opens again: the sdk reports this address's sign-up still waiting to resume (pendingSignUp). The app does not keep the password, so the person enters the same one again; the other fields are held to the waiting sign-up."
+description: "Sign-up with email or phone, android and apple, as the screen opens again: the sdk reports this address's sign-up still waiting to resume (pendingSignUp). The app does not keep the password, so the person enters the same one again; the other fields are held to the waiting sign-up."
 source: "Your account may already be created. To finish, enter the same password and continue."
 platforms:
   - android
+  - apple
 localizations:
   ar: "ربما أُنشئ حسابك بالفعل. للإنهاء، أدخل كلمة المرور نفسها وتابع."
   cs: "Váš účet už možná byl vytvořen. Pro dokončení zadejte stejné heslo a pokračujte."

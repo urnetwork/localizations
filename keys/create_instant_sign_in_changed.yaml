@@ -1,7 +1,8 @@
-description: "Instant (recovery phrase) sign-up, android: the account was created, but the app's sign-in changed while the call ran (another sign-in started), so this device is not signed in to it. The phrase is still shown: it is the only way into the created account."
+description: "Instant (recovery phrase) sign-up, android and apple: the account was created, but the app's sign-in changed while the call ran (another sign-in started), so this device is not signed in to it. The phrase is still shown: it is the only way into the created account."
 source: "Sign-in changed. Keep this recovery phrase to access the created account."
 platforms:
   - android
+  - apple
 localizations:
   ar: "تغيّر تسجيل الدخول. احتفظ بعبارة الاسترداد هذه للوصول إلى الحساب الذي أُنشئ."
   cs: "Přihlášení se změnilo. Uschovejte si tuto seed frázi, abyste se dostali k vytvořenému účtu."
