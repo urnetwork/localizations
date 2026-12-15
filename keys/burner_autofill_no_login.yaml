@@ -1,0 +1,38 @@
+description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in), in the five-tab app. Burner, a product name, is the app's private email and password manager. Shown when Burner holds no login for the site whose sign-in form the person asked it to fill. The placeholder is the site's host name, such as shop.example."
+source: "Burner has no login for {site}."
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "لا يحتوي Burner على بيانات تسجيل دخول لـ {site}."
+  cs: "Burner nemá žádné přihlášení pro {site}."
+  de: "Burner hat keine Anmeldung für {site}."
+  el: "Το Burner δεν έχει στοιχεία σύνδεσης για το {site}."
+  en: "Burner has no login for {site}."
+  es: "Burner no tiene ningún inicio de sesión para {site}."
+  es-419: "Burner no tiene ningún inicio de sesión para {site}."
+  es-MX: "Burner no tiene ningún inicio de sesión para {site}."
+  fa: "Burner هیچ ورودی برای {site} ندارد."
+  fr: "Burner n’a aucun identifiant pour {site}."
+  he: "ב-Burner אין פרטי התחברות עבור {site}."
+  hi: "Burner में {site} के लिए कोई लॉगिन नहीं है।"
+  id: "Burner tidak punya login untuk {site}."
+  it: "Burner non ha accessi per {site}."
+  ja: "Burner に {site} のログインはありません。"
+  ko: "Burner에 {site}의 로그인이 없습니다."
+  nl: "Burner heeft geen login voor {site}."
+  pl: "Burner nie ma danych logowania do {site}."
+  pt: "O Burner não tem nenhum início de sessão para {site}."
+  pt-BR: "O Burner não tem nenhum login para {site}."
+  pt-PT: "O Burner não tem nenhum início de sessão para {site}."
+  ru: "В Burner нет данных для входа на {site}."
+  sv: "Burner har ingen inloggning för {site}."
+  sw: "Burner haina kuingia kwa {site}."
+  th: "Burner ไม่มีข้อมูลเข้าสู่ระบบสำหรับ {site}"
+  tr: "Burner’da {site} için giriş yok."
+  uk: "У Burner немає даних для входу на {site}."
+  vi: "Burner không có thông tin đăng nhập cho {site}."
+  zh: "Burner 中没有 {site} 的登录信息。"
+  zh-HK: "Burner 沒有 {site} 的登入資料。"
