@@ -1,0 +1,40 @@
+description: "Android Programs (T13 in DESIGN-UI.md). The confirmed final outcome, alongside the count where that run ended. {outcome} and {progress} are already formatted."
+source: "{outcome} at {progress}"
+platforms:
+  - android
+placeholders:
+  - name: outcome
+    type: string
+  - name: progress
+    type: string
+localizations:
+  ar: "{outcome} عند {progress}"
+  cs: "{outcome} při {progress}"
+  de: "{outcome} bei {progress}"
+  el: "{outcome} στο {progress}"
+  en: "{outcome} at {progress}"
+  es: "{outcome} con {progress}"
+  es-419: "{outcome} con {progress}"
+  es-MX: "{outcome} con {progress}"
+  fa: "{outcome} در {progress}"
+  fr: "{outcome} à {progress}"
+  he: "{outcome} ב־{progress}"
+  hi: "{progress} पर {outcome}"
+  id: "{outcome} pada {progress}"
+  it: "{outcome} a {progress}"
+  ja: "{progress} で{outcome}"
+  ko: "{progress}에서 {outcome}"
+  nl: "{outcome} bij {progress}"
+  pl: "{outcome} przy {progress}"
+  pt: "{outcome} com {progress}"
+  pt-BR: "{outcome} com {progress}"
+  pt-PT: "{outcome} com {progress}"
+  ru: "{outcome} на {progress}"
+  sv: "{outcome} vid {progress}"
+  sw: "{outcome} kwenye {progress}"
+  th: "{outcome} ที่ {progress}"
+  tr: "{progress} aşamasında {outcome}"
+  uk: "{outcome} на {progress}"
+  vi: "{outcome} ở mức {progress}"
+  zh: "{progress} 时{outcome}"
+  zh-HK: "{progress} 時{outcome}"

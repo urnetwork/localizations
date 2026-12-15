@@ -1,0 +1,40 @@
+description: "Android Programs (T13 in DESIGN-UI.md). A finite batch count followed by a supplied unit. {count} is the formatted progress count."
+source: "{count} {unit}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: unit
+    type: string
+localizations:
+  ar: "{count} {unit}"
+  cs: "{count} {unit}"
+  de: "{count} {unit}"
+  el: "{count} {unit}"
+  en: "{count} {unit}"
+  es: "{count} {unit}"
+  es-419: "{count} {unit}"
+  es-MX: "{count} {unit}"
+  fa: "{count} {unit}"
+  fr: "{count} {unit}"
+  he: "{count} {unit}"
+  hi: "{count} {unit}"
+  id: "{count} {unit}"
+  it: "{count} {unit}"
+  ja: "{count}{unit}"
+  ko: "{count}{unit}"
+  nl: "{count} {unit}"
+  pl: "{count} {unit}"
+  pt: "{count} {unit}"
+  pt-BR: "{count} {unit}"
+  pt-PT: "{count} {unit}"
+  ru: "{count} {unit}"
+  sv: "{count} {unit}"
+  sw: "{count} {unit}"
+  th: "{count} {unit}"
+  tr: "{count} {unit}"
+  uk: "{count} {unit}"
+  vi: "{count} {unit}"
+  zh: "{count}{unit}"
+  zh-HK: "{count}{unit}"

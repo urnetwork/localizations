@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Number of open steps in an open-ended plan. {count} is a localized number."
+source: "{count} open"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "المفتوحة: {count}"
+  cs: "Otevřeno: {count}"
+  de: "{count} offen"
+  el: "Ανοιχτά: {count}"
+  en: "{count} open"
+  es: "Pendientes: {count}"
+  es-419: "Pendientes: {count}"
+  es-MX: "Pendientes: {count}"
+  fa: "باز: {count}"
+  fr: "En cours ou à faire : {count}"
+  he: "פתוחים: {count}"
+  hi: "खुले: {count}"
+  id: "Terbuka: {count}"
+  it: "Aperti: {count}"
+  ja: "未完了: {count}"
+  ko: "미완료: {count}"
+  nl: "Open: {count}"
+  pl: "Otwarte: {count}"
+  pt: "Em aberto: {count}"
+  pt-BR: "Em aberto: {count}"
+  pt-PT: "Em aberto: {count}"
+  ru: "Открыто: {count}"
+  sv: "Öppna: {count}"
+  sw: "Zilizo wazi: {count}"
+  th: "ยังไม่เสร็จ: {count}"
+  tr: "Açık: {count}"
+  uk: "Відкрито: {count}"
+  vi: "Đang mở: {count}"
+  zh: "未完成：{count}"
+  zh-HK: "未完成：{count}"

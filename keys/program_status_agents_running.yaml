@@ -1,0 +1,107 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Number of agents running, when the selected run affirmatively has no goal."
+source: "{count} agents running"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "عدد الوكلاء العاملين: {count}"
+    one: "{count} وكيل يعمل"
+    two: "{count} وكيلان يعملان"
+    few: "{count} وكلاء يعملون"
+    many: "عدد الوكلاء العاملين: {count}"
+    other: "عدد الوكلاء العاملين: {count}"
+  cs:
+    one: "Běží {count} agent"
+    few: "Běží {count} agenti"
+    many: "Běží {count} agentů"
+    other: "Běží {count} agentů"
+  de:
+    one: "{count} Agent arbeitet"
+    other: "{count} Agenten arbeiten"
+  el:
+    one: "Εκτελείται {count} πράκτορας"
+    other: "Εκτελούνται {count} πράκτορες"
+  en:
+    one: "{count} agent running"
+    other: "{count} agents running"
+  es:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  es-419:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  es-MX:
+    one: "{count} agente en ejecución"
+    other: "{count} agentes en ejecución"
+  fa:
+    one: "{count} عامل در حال اجراست"
+    other: "{count} عامل در حال اجرا هستند"
+  fr:
+    one: "{count} agent actif"
+    other: "{count} agents actifs"
+  he:
+    one: "סוכן אחד פועל ({count})"
+    two: "שני סוכנים פועלים ({count})"
+    many: "{count} סוכנים פועלים"
+    other: "{count} סוכנים פועלים"
+  hi:
+    one: "{count} एजेंट चल रहा है"
+    other: "{count} एजेंट चल रहे हैं"
+  id:
+    other: "{count} agen berjalan"
+  it:
+    one: "{count} agente in esecuzione"
+    other: "{count} agenti in esecuzione"
+  ja:
+    other: "{count} 個のエージェントが実行中"
+  ko:
+    other: "에이전트 {count}개 실행 중"
+  nl:
+    one: "{count} agent actief"
+    other: "{count} agents actief"
+  pl:
+    one: "Działa {count} agent"
+    few: "Działa {count} agentów"
+    many: "Działa {count} agentów"
+    other: "Działa {count} agentów"
+  pt:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  pt-BR:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  pt-PT:
+    one: "{count} agente em execução"
+    other: "{count} agentes em execução"
+  ru:
+    one: "Работает {count} агент"
+    few: "Работают {count} агента"
+    many: "Работают {count} агентов"
+    other: "Работают {count} агентов"
+  sv:
+    one: "{count} agent körs"
+    other: "{count} agenter körs"
+  sw:
+    one: "Wakala {count} anafanya kazi"
+    other: "Mawakala {count} wanafanya kazi"
+  th:
+    other: "เอเจนต์กำลังทำงาน {count} ตัว"
+  tr:
+    one: "{count} aracı çalışıyor"
+    other: "{count} aracı çalışıyor"
+  uk:
+    one: "Працює {count} агент"
+    few: "Працюють {count} агенти"
+    many: "Працюють {count} агентів"
+    other: "Працюють {count} агентів"
+  vi:
+    other: "{count} tác nhân đang chạy"
+  zh:
+    other: "{count} 个代理正在运行"
+  zh-HK:
+    other: "{count} 個代理程式正在執行"

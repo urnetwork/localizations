@@ -1,0 +1,40 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Number of finished steps in the last {hours} hours. Both placeholders are localized numbers."
+source: "{count} done in {hours} h"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: hours
+    type: string
+localizations:
+  ar: "المكتملة خلال {hours} ساعة: {count}"
+  cs: "Dokončeno za {hours} h: {count}"
+  de: "{count} in {hours} Std. erledigt"
+  el: "Ολοκληρώθηκαν σε {hours} ώρες: {count}"
+  en: "{count} done in {hours} h"
+  es: "Completados en {hours} h: {count}"
+  es-419: "Completados en {hours} h: {count}"
+  es-MX: "Completados en {hours} h: {count}"
+  fa: "انجام‌شده در {hours} ساعت: {count}"
+  fr: "Terminés en {hours} h : {count}"
+  he: "הושלמו ב־{hours} שעות: {count}"
+  hi: "{hours} घंटे में पूरे हुए: {count}"
+  id: "Selesai dalam {hours} jam: {count}"
+  it: "Completati in {hours} h: {count}"
+  ja: "過去 {hours} 時間の完了: {count}"
+  ko: "{hours}시간 내 완료: {count}"
+  nl: "Voltooid in {hours} uur: {count}"
+  pl: "Ukończone w ciągu {hours} godz.: {count}"
+  pt: "Concluídos em {hours} h: {count}"
+  pt-BR: "Concluídos em {hours} h: {count}"
+  pt-PT: "Concluídos em {hours} h: {count}"
+  ru: "Завершено за {hours} ч: {count}"
+  sv: "Klara på {hours} tim: {count}"
+  sw: "Zilizokamilika kwa saa {hours}: {count}"
+  th: "เสร็จใน {hours} ชม.: {count}"
+  tr: "{hours} saatte tamamlanan: {count}"
+  uk: "Завершено за {hours} год: {count}"
+  vi: "Đã xong trong {hours} giờ: {count}"
+  zh: "{hours} 小时内完成：{count}"
+  zh-HK: "{hours} 小時內完成：{count}"

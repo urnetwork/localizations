@@ -1,0 +1,107 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Number of additional running runs besides the selected newest run."
+source: "+{count} runs"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تشغيلات إضافية: {count}"
+    one: "+{count} تشغيل"
+    two: "+{count} تشغيلان"
+    few: "+{count} تشغيلات"
+    many: "تشغيلات إضافية: {count}"
+    other: "تشغيلات إضافية: {count}"
+  cs:
+    one: "+{count} spuštění"
+    few: "+{count} spuštění"
+    many: "+{count} spuštění"
+    other: "+{count} spuštění"
+  de:
+    one: "+{count} Ausführung"
+    other: "+{count} Ausführungen"
+  el:
+    one: "+{count} εκτέλεση"
+    other: "+{count} εκτελέσεις"
+  en:
+    one: "+{count} run"
+    other: "+{count} runs"
+  es:
+    one: "+{count} ejecución"
+    other: "+{count} ejecuciones"
+  es-419:
+    one: "+{count} ejecución"
+    other: "+{count} ejecuciones"
+  es-MX:
+    one: "+{count} ejecución"
+    other: "+{count} ejecuciones"
+  fa:
+    one: "+{count} اجرا"
+    other: "+{count} اجرا"
+  fr:
+    one: "+{count} exécution"
+    other: "+{count} exécutions"
+  he:
+    one: "+{count} הרצה"
+    two: "+{count} הרצות"
+    many: "+{count} הרצות"
+    other: "+{count} הרצות"
+  hi:
+    one: "+{count} रन"
+    other: "+{count} रन"
+  id:
+    other: "+{count} eksekusi"
+  it:
+    one: "+{count} esecuzione"
+    other: "+{count} esecuzioni"
+  ja:
+    other: "+{count} 件の実行"
+  ko:
+    other: "실행 +{count}개"
+  nl:
+    one: "+{count} uitvoering"
+    other: "+{count} uitvoeringen"
+  pl:
+    one: "+{count} uruchomienie"
+    few: "+{count} uruchomienia"
+    many: "+{count} uruchomień"
+    other: "+{count} uruchomień"
+  pt:
+    one: "+{count} execução"
+    other: "+{count} execuções"
+  pt-BR:
+    one: "+{count} execução"
+    other: "+{count} execuções"
+  pt-PT:
+    one: "+{count} execução"
+    other: "+{count} execuções"
+  ru:
+    one: "+{count} запуск"
+    few: "+{count} запуска"
+    many: "+{count} запусков"
+    other: "+{count} запусков"
+  sv:
+    one: "+{count} körning"
+    other: "+{count} körningar"
+  sw:
+    one: "+utekelezaji {count}"
+    other: "+utekelezaji {count}"
+  th:
+    other: "+{count} การเรียกใช้"
+  tr:
+    one: "+{count} çalıştırma"
+    other: "+{count} çalıştırma"
+  uk:
+    one: "+{count} запуск"
+    few: "+{count} запуски"
+    many: "+{count} запусків"
+    other: "+{count} запусків"
+  vi:
+    other: "+{count} lần chạy"
+  zh:
+    other: "+{count} 次运行"
+  zh-HK:
+    other: "+{count} 次執行"

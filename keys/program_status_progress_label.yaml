@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Spoken progress introduction. {progress} is the localized progress and its available counts."
+source: "Progress: {progress}"
+platforms:
+  - android
+placeholders:
+  - name: progress
+    type: string
+localizations:
+  ar: "التقدم: {progress}"
+  cs: "Průběh: {progress}"
+  de: "Fortschritt: {progress}"
+  el: "Πρόοδος: {progress}"
+  en: "Progress: {progress}"
+  es: "Progreso: {progress}"
+  es-419: "Progreso: {progress}"
+  es-MX: "Progreso: {progress}"
+  fa: "پیشرفت: {progress}"
+  fr: "Progression : {progress}"
+  he: "התקדמות: {progress}"
+  hi: "प्रगति: {progress}"
+  id: "Progres: {progress}"
+  it: "Avanzamento: {progress}"
+  ja: "進捗: {progress}"
+  ko: "진행 상황: {progress}"
+  nl: "Voortgang: {progress}"
+  pl: "Postęp: {progress}"
+  pt: "Progresso: {progress}"
+  pt-BR: "Progresso: {progress}"
+  pt-PT: "Progresso: {progress}"
+  ru: "Ход выполнения: {progress}"
+  sv: "Förlopp: {progress}"
+  sw: "Maendeleo: {progress}"
+  th: "ความคืบหน้า: {progress}"
+  tr: "İlerleme: {progress}"
+  uk: "Хід виконання: {progress}"
+  vi: "Tiến độ: {progress}"
+  zh: "进度：{progress}"
+  zh-HK: "進度：{progress}"
