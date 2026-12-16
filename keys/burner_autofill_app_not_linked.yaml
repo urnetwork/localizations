@@ -1,0 +1,38 @@
+description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in), in the five-tab app. Burner, a product name, is the app's private email and password manager. Shown when the website of the login the person picked did not confirm (or could not be reached to confirm) that the app asking for the login belongs to it, so Burner fills nothing. The placeholder is the site's host name, such as shop.example."
+source: "{site} didn’t confirm that this app may use its logins, so Burner won’t fill it."
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "لم يؤكد {site} أن هذا التطبيق يمكنه استخدام بيانات تسجيل الدخول الخاصة به، لذلك لن يملأه Burner."
+  cs: "{site} nepotvrdil, že tato aplikace smí používat jeho přihlášení, takže ji Burner nevyplní."
+  de: "{site} hat nicht bestätigt, dass diese App seine Anmeldungen verwenden darf, daher füllt Burner sie nicht aus."
+  el: "Το {site} δεν επιβεβαίωσε ότι αυτή η εφαρμογή μπορεί να χρησιμοποιεί τα στοιχεία σύνδεσής του, οπότε το Burner δεν θα τη συμπληρώσει."
+  en: "{site} didn’t confirm that this app may use its logins, so Burner won’t fill it."
+  es: "{site} no confirmó que esta app pueda usar sus inicios de sesión, así que Burner no la rellenará."
+  es-419: "{site} no confirmó que esta app pueda usar sus inicios de sesión, así que Burner no la rellenará."
+  es-MX: "{site} no confirmó que esta app pueda usar sus inicios de sesión, así que Burner no la rellenará."
+  fa: "{site} تأیید نکرد که این برنامه می‌تواند از ورودهایش استفاده کند، پس Burner آن را پر نمی‌کند."
+  fr: "{site} n’a pas confirmé que cette app peut utiliser ses identifiants, donc Burner ne la remplira pas."
+  he: "{site} לא אישר שהאפליקציה הזו רשאית להשתמש בפרטי ההתחברות שלו, ולכן Burner לא ימלא אותה."
+  hi: "{site} ने पुष्टि नहीं की कि यह ऐप उसके लॉगिन इस्तेमाल कर सकता है, इसलिए Burner इसे नहीं भरेगा।"
+  id: "{site} tidak mengonfirmasi bahwa aplikasi ini boleh memakai login-nya, jadi Burner tidak akan mengisinya."
+  it: "{site} non ha confermato che questa app può usare i suoi accessi, quindi Burner non la compilerà."
+  ja: "{site} がこのアプリによるログインの使用を確認しなかったため、Burner は入力しません。"
+  ko: "{site}에서 이 앱이 로그인을 사용해도 된다고 확인하지 않아 Burner가 입력하지 않습니다."
+  nl: "{site} heeft niet bevestigd dat deze app zijn logins mag gebruiken, dus Burner vult niets in."
+  pl: "{site} nie potwierdził, że ta aplikacja może używać jego danych logowania, więc Burner jej nie wypełni."
+  pt: "{site} não confirmou que esta app pode usar os seus inícios de sessão, por isso o Burner não a vai preencher."
+  pt-BR: "{site} não confirmou que este app pode usar os logins dele, então o Burner não vai preenchê-lo."
+  pt-PT: "{site} não confirmou que esta app pode usar os seus inícios de sessão, por isso o Burner não a vai preencher."
+  ru: "{site} не подтвердил, что этому приложению можно использовать его данные для входа, поэтому Burner не будет его заполнять."
+  sv: "{site} bekräftade inte att den här appen får använda dess inloggningar, så Burner fyller inte i den."
+  sw: "{site} haikuthibitisha kwamba programu hii inaweza kutumia maelezo yake ya kuingia, kwa hivyo Burner haitaijaza."
+  th: "{site} ไม่ได้ยืนยันว่าแอปนี้ใช้ข้อมูลเข้าสู่ระบบของเว็บไซต์ได้ Burner จึงจะไม่กรอกให้"
+  tr: "{site}, bu uygulamanın girişlerini kullanabileceğini onaylamadı; bu yüzden Burner doldurmayacak."
+  uk: "{site} не підтвердив, що цей застосунок може використовувати його дані для входу, тому Burner його не заповнить."
+  vi: "{site} không xác nhận rằng ứng dụng này được dùng thông tin đăng nhập của trang, nên Burner sẽ không điền."
+  zh: "{site} 未确认此应用可以使用其登录信息，因此 Burner 不会填充。"
+  zh-HK: "{site} 未確認此應用程式可使用其登入資料，因此 Burner 不會填入。"

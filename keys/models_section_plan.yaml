@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. A section heading over the models of the person's own plan at {name}, ChatGPT or Grok (product names): no price, since the person's plan pays."
+source: "Your {name} plan"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "خطة {name} الخاصة بك"
+  cs: "Váš tarif {name}"
+  de: "Ihr {name}-Abo"
+  el: "Το πρόγραμμά σας {name}"
+  en: "Your {name} plan"
+  es: "Tu plan de {name}"
+  es-419: "Tu plan de {name}"
+  es-MX: "Tu plan de {name}"
+  fa: "طرح {name} شما"
+  fr: "Votre forfait {name}"
+  he: "המינוי שלך ל־{name}"
+  hi: "आपका {name} प्लान"
+  id: "Paket {name} Anda"
+  it: "Il tuo piano {name}"
+  ja: "あなたの {name} プラン"
+  ko: "내 {name} 요금제"
+  nl: "Je {name}-abonnement"
+  pl: "Twój plan {name}"
+  pt: "O seu plano {name}"
+  pt-BR: "Seu plano do {name}"
+  pt-PT: "O seu plano {name}"
+  ru: "Ваш тариф {name}"
+  sv: "Din {name}-plan"
+  sw: "Mpango wako wa {name}"
+  th: "แพ็กเกจ {name} ของคุณ"
+  tr: "{name} planınız"
+  uk: "Ваш тариф {name}"
+  vi: "Gói {name} của bạn"
+  zh: "你的 {name} 方案"
+  zh-HK: "你的 {name} 計劃"

@@ -1,0 +1,42 @@
+description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. A choice's button: the run carries on with the paid model {model}, at {input} for input and {output} for output per million tokens (amounts such as \"$0.60\")."
+source: "Carry on with {model}: {input} in, {output} out per million tokens"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+  - name: input
+    type: string
+  - name: output
+    type: string
+localizations:
+  ar: "المتابعة باستخدام {model}: {input} للإدخال و{output} للإخراج لكل مليون رمز"
+  cs: "Pokračovat s {model}: {input} vstup, {output} výstup za milion tokenů"
+  de: "Mit {model} weitermachen: {input} Eingabe, {output} Ausgabe pro Million Token"
+  el: "Συνέχεια με το {model}: {input} είσοδος, {output} έξοδος ανά εκατομμύριο tokens"
+  en: "Carry on with {model}: {input} in, {output} out per million tokens"
+  es: "Seguir con {model}: {input} de entrada y {output} de salida por millón de tokens"
+  es-419: "Seguir con {model}: {input} de entrada y {output} de salida por millón de tokens"
+  es-MX: "Seguir con {model}: {input} de entrada y {output} de salida por millón de tokens"
+  fa: "ادامه با {model}: {input} ورودی، {output} خروجی برای هر میلیون توکن"
+  fr: "Continuer avec {model} : {input} en entrée, {output} en sortie par million de jetons"
+  he: "להמשיך עם {model}: {input} לקלט, {output} לפלט לכל מיליון טוקנים"
+  hi: "{model} के साथ जारी रखें: प्रति दस लाख टोकन {input} इनपुट, {output} आउटपुट"
+  id: "Lanjutkan dengan {model}: {input} masuk, {output} keluar per sejuta token"
+  it: "Continua con {model}: {input} in ingresso, {output} in uscita per milione di token"
+  ja: "{model} で続ける：100 万トークンあたり入力 {input}、出力 {output}"
+  ko: "{model}(으)로 계속하기: 100만 토큰당 입력 {input}, 출력 {output}"
+  nl: "Doorgaan met {model}: {input} in, {output} uit per miljoen tokens"
+  pl: "Kontynuuj z {model}: {input} za wejście, {output} za wyjście na milion tokenów"
+  pt: "Continuar com {model}: {input} de entrada, {output} de saída por milhão de tokens"
+  pt-BR: "Continuar com {model}: {input} de entrada, {output} de saída por milhão de tokens"
+  pt-PT: "Continuar com {model}: {input} de entrada, {output} de saída por milhão de tokens"
+  ru: "Продолжить с {model}: {input} за ввод, {output} за вывод за миллион токенов"
+  sv: "Fortsätt med {model}: {input} in, {output} ut per miljon token"
+  sw: "Endelea na {model}: {input} kuingiza, {output} kutoa kwa kila tokeni milioni"
+  th: "ทำต่อด้วย {model}: ขาเข้า {input} ขาออก {output} ต่อล้านโทเค็น"
+  tr: "{model} ile devam et: milyon token başına giriş {input}, çıkış {output}"
+  uk: "Продовжити з {model}: {input} за вхід, {output} за вихід за мільйон токенів"
+  vi: "Tiếp tục với {model}: {input} đầu vào, {output} đầu ra mỗi triệu token"
+  zh: "使用 {model} 继续：每百万 token 输入 {input}，输出 {output}"
+  zh-HK: "使用 {model} 繼續：每百萬 token 輸入 {input}，輸出 {output}"

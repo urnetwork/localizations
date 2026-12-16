@@ -1,0 +1,109 @@
+description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On each program's row: how many of its agents run now ({running}) out of its agents in all ({total}); the plural follows {total}."
+source: "{running} of {total} agents running"
+platforms:
+  - android
+placeholders:
+  - name: running
+    type: int
+  - name: total
+    type: int
+plurals:
+  select: total
+localizations:
+  ar:
+    zero: "الوكلاء العاملون: {running} من {total}"
+    one: "الوكلاء العاملون: {running} من {total}"
+    two: "الوكلاء العاملون: {running} من {total}"
+    few: "الوكلاء العاملون: {running} من {total}"
+    many: "الوكلاء العاملون: {running} من {total}"
+    other: "الوكلاء العاملون: {running} من {total}"
+  cs:
+    one: "Běží {running} z {total} agenta"
+    few: "Běží {running} z {total} agentů"
+    many: "Běží {running} z {total} agentů"
+    other: "Běží {running} z {total} agentů"
+  de:
+    one: "{running} von {total} Agent aktiv"
+    other: "{running} von {total} Agenten aktiv"
+  el:
+    one: "{running} από {total} πράκτορα σε λειτουργία"
+    other: "{running} από {total} πράκτορες σε λειτουργία"
+  en:
+    one: "{running} of {total} agent running"
+    other: "{running} of {total} agents running"
+  es:
+    one: "{running} de {total} agente en ejecución"
+    other: "{running} de {total} agentes en ejecución"
+  es-419:
+    one: "{running} de {total} agente en ejecución"
+    other: "{running} de {total} agentes en ejecución"
+  es-MX:
+    one: "{running} de {total} agente en ejecución"
+    other: "{running} de {total} agentes en ejecución"
+  fa:
+    one: "{running} از {total} عامل در حال اجرا"
+    other: "{running} از {total} عامل در حال اجرا"
+  fr:
+    one: "Agents actifs : {running} sur {total}"
+    other: "Agents actifs : {running} sur {total}"
+  he:
+    one: "סוכנים פעילים: {running} מתוך {total}"
+    two: "סוכנים פעילים: {running} מתוך {total}"
+    many: "סוכנים פעילים: {running} מתוך {total}"
+    other: "סוכנים פעילים: {running} מתוך {total}"
+  hi:
+    one: "चल रहे एजेंट: {total} में से {running}"
+    other: "चल रहे एजेंट: {total} में से {running}"
+  id:
+    other: "{running} dari {total} agen berjalan"
+  it:
+    one: "{running} di {total} agente in esecuzione"
+    other: "{running} di {total} agenti in esecuzione"
+  ja:
+    other: "{total} 個中 {running} 個のエージェントが実行中"
+  ko:
+    other: "에이전트 {total}개 중 {running}개 실행 중"
+  nl:
+    one: "{running} van {total} agent actief"
+    other: "{running} van {total} agents actief"
+  pl:
+    one: "Działające agenty: {running} z {total}"
+    few: "Działające agenty: {running} z {total}"
+    many: "Działające agenty: {running} z {total}"
+    other: "Działające agenty: {running} z {total}"
+  pt:
+    one: "{running} de {total} agente em execução"
+    other: "{running} de {total} agentes em execução"
+  pt-BR:
+    one: "{running} de {total} agente em execução"
+    other: "{running} de {total} agentes em execução"
+  pt-PT:
+    one: "{running} de {total} agente em execução"
+    other: "{running} de {total} agentes em execução"
+  ru:
+    one: "Работающие агенты: {running} из {total}"
+    few: "Работающие агенты: {running} из {total}"
+    many: "Работающие агенты: {running} из {total}"
+    other: "Работающие агенты: {running} из {total}"
+  sv:
+    one: "{running} av {total} agent körs"
+    other: "{running} av {total} agenter körs"
+  sw:
+    one: "Mawakala wanaofanya kazi: {running} kati ya {total}"
+    other: "Mawakala wanaofanya kazi: {running} kati ya {total}"
+  th:
+    other: "เอเจนต์ที่ทำงานอยู่ {running} จาก {total} ตัว"
+  tr:
+    one: "{total} aracıdan {running} tanesi çalışıyor"
+    other: "{total} aracıdan {running} tanesi çalışıyor"
+  uk:
+    one: "Працюючі агенти: {running} з {total}"
+    few: "Працюючі агенти: {running} з {total}"
+    many: "Працюючі агенти: {running} з {total}"
+    other: "Працюючі агенти: {running} з {total}"
+  vi:
+    other: "{running}/{total} tác nhân đang chạy"
+  zh:
+    other: "{total} 个代理中有 {running} 个正在运行"
+  zh-HK:
+    other: "{total} 個代理程式中有 {running} 個正在執行"

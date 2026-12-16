@@ -1,0 +1,38 @@
+description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in), in the five-tab app. Burner, a product name, is the app's private email and password manager. The title above the logins Burner holds for the site whose sign-in form the person is filling; they pick one. The placeholder is the site's host name, such as shop.example."
+source: "Choose a login for {site}"
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "اختر بيانات تسجيل دخول لـ {site}"
+  cs: "Vyberte přihlášení pro {site}"
+  de: "Anmeldung für {site} auswählen"
+  el: "Επιλέξτε στοιχεία σύνδεσης για το {site}"
+  en: "Choose a login for {site}"
+  es: "Elige un inicio de sesión para {site}"
+  es-419: "Elige un inicio de sesión para {site}"
+  es-MX: "Elige un inicio de sesión para {site}"
+  fa: "یک ورود برای {site} انتخاب کنید"
+  fr: "Choisissez un identifiant pour {site}"
+  he: "בחירת פרטי התחברות עבור {site}"
+  hi: "{site} के लिए लॉगिन चुनें"
+  id: "Pilih login untuk {site}"
+  it: "Scegli un accesso per {site}"
+  ja: "{site} のログインを選択"
+  ko: "{site}의 로그인 선택"
+  nl: "Kies een login voor {site}"
+  pl: "Wybierz dane logowania do {site}"
+  pt: "Escolha um início de sessão para {site}"
+  pt-BR: "Escolha um login para {site}"
+  pt-PT: "Escolha um início de sessão para {site}"
+  ru: "Выберите данные для входа на {site}"
+  sv: "Välj en inloggning för {site}"
+  sw: "Chagua kuingia kwa {site}"
+  th: "เลือกข้อมูลเข้าสู่ระบบสำหรับ {site}"
+  tr: "{site} için bir giriş seçin"
+  uk: "Виберіть дані для входу на {site}"
+  vi: "Chọn thông tin đăng nhập cho {site}"
+  zh: "选择 {site} 的登录信息"
+  zh-HK: "選擇 {site} 的登入資料"

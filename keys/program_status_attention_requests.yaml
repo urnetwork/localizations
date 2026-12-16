@@ -1,0 +1,107 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Accessible label giving the number of outstanding human requests."
+source: "Needs you, {count} requests"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "يحتاج إلى تدخلك، الطلبات: {count}"
+    one: "يحتاج إلى تدخلك، {count} طلب"
+    two: "يحتاج إلى تدخلك، طلبان ({count})"
+    few: "يحتاج إلى تدخلك، {count} طلبات"
+    many: "يحتاج إلى تدخلك، الطلبات: {count}"
+    other: "يحتاج إلى تدخلك، الطلبات: {count}"
+  cs:
+    one: "Vyžaduje vaši pozornost, {count} požadavek"
+    few: "Vyžaduje vaši pozornost, {count} požadavky"
+    many: "Vyžaduje vaši pozornost, {count} požadavků"
+    other: "Vyžaduje vaši pozornost, {count} požadavků"
+  de:
+    one: "Deine Aufmerksamkeit ist gefragt, {count} Anfrage"
+    other: "Deine Aufmerksamkeit ist gefragt, {count} Anfragen"
+  el:
+    one: "Χρειάζεται την προσοχή σας, {count} αίτημα"
+    other: "Χρειάζεται την προσοχή σας, {count} αιτήματα"
+  en:
+    one: "Needs you, {count} request"
+    other: "Needs you, {count} requests"
+  es:
+    one: "Requiere tu atención, {count} solicitud"
+    other: "Requiere tu atención, {count} solicitudes"
+  es-419:
+    one: "Requiere tu atención, {count} solicitud"
+    other: "Requiere tu atención, {count} solicitudes"
+  es-MX:
+    one: "Requiere tu atención, {count} solicitud"
+    other: "Requiere tu atención, {count} solicitudes"
+  fa:
+    one: "به توجه شما نیاز دارد، {count} درخواست"
+    other: "به توجه شما نیاز دارد، {count} درخواست"
+  fr:
+    one: "Votre attention est requise, {count} demande"
+    other: "Votre attention est requise, {count} demandes"
+  he:
+    one: "נדרשת תשומת לבך, {count} בקשה"
+    two: "נדרשת תשומת לבך, {count} בקשות"
+    many: "נדרשת תשומת לבך, {count} בקשות"
+    other: "נדרשת תשומת לבך, {count} בקשות"
+  hi:
+    one: "आपका ध्यान चाहिए, {count} अनुरोध"
+    other: "आपका ध्यान चाहिए, {count} अनुरोध"
+  id:
+    other: "Perlu perhatian Anda, {count} permintaan"
+  it:
+    one: "Richiede la tua attenzione, {count} richiesta"
+    other: "Richiede la tua attenzione, {count} richieste"
+  ja:
+    other: "対応が必要なリクエストが {count} 件あります"
+  ko:
+    other: "확인이 필요한 요청 {count}개"
+  nl:
+    one: "Je aandacht is nodig, {count} verzoek"
+    other: "Je aandacht is nodig, {count} verzoeken"
+  pl:
+    one: "Wymaga Twojej uwagi, {count} prośba"
+    few: "Wymaga Twojej uwagi, {count} prośby"
+    many: "Wymaga Twojej uwagi, {count} próśb"
+    other: "Wymaga Twojej uwagi, {count} próśb"
+  pt:
+    one: "Precisa da sua atenção, {count} pedido"
+    other: "Precisa da sua atenção, {count} pedidos"
+  pt-BR:
+    one: "Precisa da sua atenção, {count} solicitação"
+    other: "Precisa da sua atenção, {count} solicitações"
+  pt-PT:
+    one: "Precisa da sua atenção, {count} pedido"
+    other: "Precisa da sua atenção, {count} pedidos"
+  ru:
+    one: "Требуется ваше участие, {count} запрос"
+    few: "Требуется ваше участие, {count} запроса"
+    many: "Требуется ваше участие, {count} запросов"
+    other: "Требуется ваше участие, {count} запросов"
+  sv:
+    one: "Behöver din hjälp, {count} förfrågan"
+    other: "Behöver din hjälp, {count} förfrågningar"
+  sw:
+    one: "Inahitaji umakini wako, ombi {count}"
+    other: "Inahitaji umakini wako, maombi {count}"
+  th:
+    other: "ต้องการให้คุณดำเนินการ {count} คำขอ"
+  tr:
+    one: "İlginiz gerekiyor, {count} istek"
+    other: "İlginiz gerekiyor, {count} istek"
+  uk:
+    one: "Потребує вашої уваги, {count} запит"
+    few: "Потребує вашої уваги, {count} запити"
+    many: "Потребує вашої уваги, {count} запитів"
+    other: "Потребує вашої уваги, {count} запитів"
+  vi:
+    other: "Cần bạn xử lý, {count} yêu cầu"
+  zh:
+    other: "有 {count} 个请求需要你处理"
+  zh-HK:
+    other: "有 {count} 個要求需要你處理"

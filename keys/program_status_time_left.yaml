@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). A reported time estimate remaining. {duration} is a localized quantity with its time unit."
+source: "about {duration} left"
+platforms:
+  - android
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  ar: "متبقٍ نحو {duration}"
+  cs: "zbývá asi {duration}"
+  de: "noch etwa {duration}"
+  el: "απομένουν περίπου {duration}"
+  en: "about {duration} left"
+  es: "quedan unos {duration}"
+  es-419: "quedan unos {duration}"
+  es-MX: "quedan unos {duration}"
+  fa: "حدود {duration} باقی مانده"
+  fr: "environ {duration} restantes"
+  he: "נותרו כ־{duration}"
+  hi: "लगभग {duration} बाकी"
+  id: "tersisa sekitar {duration}"
+  it: "rimangono circa {duration}"
+  ja: "残り約 {duration}"
+  ko: "약 {duration} 남음"
+  nl: "nog ongeveer {duration}"
+  pl: "pozostało około {duration}"
+  pt: "faltam cerca de {duration}"
+  pt-BR: "faltam cerca de {duration}"
+  pt-PT: "faltam cerca de {duration}"
+  ru: "осталось около {duration}"
+  sv: "cirka {duration} kvar"
+  sw: "takriban {duration} zimesalia"
+  th: "เหลือประมาณ {duration}"
+  tr: "yaklaşık {duration} kaldı"
+  uk: "залишилося близько {duration}"
+  vi: "còn khoảng {duration}"
+  zh: "约剩 {duration}"
+  zh-HK: "約剩 {duration}"

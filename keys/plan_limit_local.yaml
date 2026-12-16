@@ -1,0 +1,38 @@
+description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. A choice's button: the run carries on with the local model {model} (a model's name, such as \"Gemma 3 4B\") on this phone, free."
+source: "Carry on with {model} on this device"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "المتابعة باستخدام {model} على هذا الجهاز"
+  cs: "Pokračovat s {model} na tomto zařízení"
+  de: "Mit {model} auf diesem Gerät weitermachen"
+  el: "Συνέχεια με το {model} σε αυτή τη συσκευή"
+  en: "Carry on with {model} on this device"
+  es: "Seguir con {model} en este dispositivo"
+  es-419: "Seguir con {model} en este dispositivo"
+  es-MX: "Seguir con {model} en este dispositivo"
+  fa: "ادامه با {model} روی این دستگاه"
+  fr: "Continuer avec {model} sur cet appareil"
+  he: "להמשיך עם {model} במכשיר הזה"
+  hi: "इस डिवाइस पर {model} के साथ जारी रखें"
+  id: "Lanjutkan dengan {model} di perangkat ini"
+  it: "Continua con {model} su questo dispositivo"
+  ja: "このデバイスの {model} で続ける"
+  ko: "이 기기의 {model}(으)로 계속하기"
+  nl: "Doorgaan met {model} op dit apparaat"
+  pl: "Kontynuuj z {model} na tym urządzeniu"
+  pt: "Continuar com {model} neste dispositivo"
+  pt-BR: "Continuar com {model} neste dispositivo"
+  pt-PT: "Continuar com {model} neste dispositivo"
+  ru: "Продолжить с {model} на этом устройстве"
+  sv: "Fortsätt med {model} på den här enheten"
+  sw: "Endelea na {model} kwenye kifaa hiki"
+  th: "ทำต่อด้วย {model} บนอุปกรณ์นี้"
+  tr: "Bu cihazda {model} ile devam et"
+  uk: "Продовжити з {model} на цьому пристрої"
+  vi: "Tiếp tục với {model} trên thiết bị này"
+  zh: "在此设备上使用 {model} 继续"
+  zh-HK: "在此裝置上使用 {model} 繼續"

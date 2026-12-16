@@ -1,0 +1,38 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Passive notice with the number of outstanding human requests. {count} is a localized number."
+source: "Needs you ({count})"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "يحتاج إلى تدخلك ({count})"
+  cs: "Vyžaduje vaši pozornost ({count})"
+  de: "Deine Aufmerksamkeit ist gefragt ({count})"
+  el: "Χρειάζεται την προσοχή σας ({count})"
+  en: "Needs you ({count})"
+  es: "Requiere tu atención ({count})"
+  es-419: "Requiere tu atención ({count})"
+  es-MX: "Requiere tu atención ({count})"
+  fa: "به توجه شما نیاز دارد ({count})"
+  fr: "Votre attention est requise ({count})"
+  he: "נדרשת תשומת לבך ({count})"
+  hi: "आपका ध्यान चाहिए ({count})"
+  id: "Perlu perhatian Anda ({count})"
+  it: "Richiede la tua attenzione ({count})"
+  ja: "対応が必要（{count}）"
+  ko: "확인이 필요합니다({count})"
+  nl: "Je aandacht is nodig ({count})"
+  pl: "Wymaga Twojej uwagi ({count})"
+  pt: "Precisa da sua atenção ({count})"
+  pt-BR: "Precisa da sua atenção ({count})"
+  pt-PT: "Precisa da sua atenção ({count})"
+  ru: "Требуется ваше участие ({count})"
+  sv: "Behöver din hjälp ({count})"
+  sw: "Inahitaji umakini wako ({count})"
+  th: "ต้องการให้คุณดำเนินการ ({count})"
+  tr: "İlginiz gerekiyor ({count})"
+  uk: "Потребує вашої уваги ({count})"
+  vi: "Cần bạn xử lý ({count})"
+  zh: "需要你处理（{count}）"
+  zh-HK: "需要你處理（{count}）"

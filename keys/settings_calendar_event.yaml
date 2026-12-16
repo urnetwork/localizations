@@ -1,0 +1,42 @@
+description: "Account Settings, native calendar write approval card. Event {index} · {operation} · {title}"
+source: "Event {index} · {operation} · {title}"
+platforms:
+  - android
+placeholders:
+  - name: index
+    type: string
+  - name: operation
+    type: string
+  - name: title
+    type: string
+localizations:
+  ar: "الحدث {index} · {operation} · {title}"
+  cs: "Událost {index} · {operation} · {title}"
+  de: "Termin {index} · {operation} · {title}"
+  el: "Συμβάν {index} · {operation} · {title}"
+  en: "Event {index} · {operation} · {title}"
+  es: "Evento {index} · {operation} · {title}"
+  es-419: "Evento {index} · {operation} · {title}"
+  es-MX: "Evento {index} · {operation} · {title}"
+  fa: "رویداد {index} · {operation} · {title}"
+  fr: "Événement {index} · {operation} · {title}"
+  he: "אירוע {index} · {operation} · {title}"
+  hi: "इवेंट {index} · {operation} · {title}"
+  id: "Acara {index} · {operation} · {title}"
+  it: "Evento {index} · {operation} · {title}"
+  ja: "予定 {index} · {operation} · {title}"
+  ko: "일정 {index} · {operation} · {title}"
+  nl: "Afspraak {index} · {operation} · {title}"
+  pl: "Wydarzenie {index} · {operation} · {title}"
+  pt: "Evento {index} · {operation} · {title}"
+  pt-BR: "Evento {index} · {operation} · {title}"
+  pt-PT: "Evento {index} · {operation} · {title}"
+  ru: "Событие {index} · {operation} · {title}"
+  sv: "Händelse {index} · {operation} · {title}"
+  sw: "Tukio {index} · {operation} · {title}"
+  th: "กิจกรรม {index} · {operation} · {title}"
+  tr: "Etkinlik {index} · {operation} · {title}"
+  uk: "Подія {index} · {operation} · {title}"
+  vi: "Sự kiện {index} · {operation} · {title}"
+  zh: "日程 {index} · {operation} · {title}"
+  zh-HK: "日程 {index} · {operation} · {title}"

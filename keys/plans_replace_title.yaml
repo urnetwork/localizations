@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. The question before Replace: the plan {name} (ChatGPT or Grok, product names)."
+source: "Replace your {name} login?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد استبدال تسجيل دخولك إلى {name}؟"
+  cs: "Nahradit vaše přihlášení k {name}?"
+  de: "Ihre {name}-Anmeldung ersetzen?"
+  el: "Αντικατάσταση της σύνδεσής σας στο {name};"
+  en: "Replace your {name} login?"
+  es: "¿Sustituir tu inicio de sesión de {name}?"
+  es-419: "¿Reemplazar tu inicio de sesión de {name}?"
+  es-MX: "¿Reemplazar tu inicio de sesión de {name}?"
+  fa: "ورود {name} شما جایگزین شود؟"
+  fr: "Remplacer votre connexion {name} ?"
+  he: "להחליף את הכניסה שלך ל־{name}?"
+  hi: "अपना {name} साइन-इन बदलें?"
+  id: "Ganti login {name} Anda?"
+  it: "Sostituire il tuo accesso a {name}?"
+  ja: "{name} のログインを置き換えますか？"
+  ko: "{name} 로그인을 교체할까요?"
+  nl: "Je {name}-aanmelding vervangen?"
+  pl: "Zastąpić logowanie do {name}?"
+  pt: "Substituir o seu início de sessão do {name}?"
+  pt-BR: "Substituir seu login do {name}?"
+  pt-PT: "Substituir o seu início de sessão do {name}?"
+  ru: "Заменить вход в {name}?"
+  sv: "Ersätta din {name}-inloggning?"
+  sw: "Ungependa kubadilisha kuingia kwako kwa {name}?"
+  th: "แทนที่การลงชื่อเข้าใช้ {name} ของคุณไหม"
+  tr: "{name} oturumunuz değiştirilsin mi?"
+  uk: "Замінити вхід у {name}?"
+  vi: "Thay thế lần đăng nhập {name} của bạn?"
+  zh: "要替换你的 {name} 登录吗？"
+  zh-HK: "要替換你的 {name} 登入嗎？"

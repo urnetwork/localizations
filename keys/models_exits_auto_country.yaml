@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. A way: the calls leave by an exit URnetwork picks in the country {country} (the country's name, such as \"Germany\")."
+source: "URnetwork in {country}"
+platforms:
+  - android
+placeholders:
+  - name: country
+    type: string
+localizations:
+  ar: "URnetwork في {country}"
+  cs: "URnetwork – {country}"
+  de: "URnetwork – {country}"
+  el: "URnetwork – {country}"
+  en: "URnetwork in {country}"
+  es: "URnetwork en {country}"
+  es-419: "URnetwork en {country}"
+  es-MX: "URnetwork en {country}"
+  fa: "URnetwork در {country}"
+  fr: "URnetwork – {country}"
+  he: "URnetwork ב־{country}"
+  hi: "{country} में URnetwork"
+  id: "URnetwork di {country}"
+  it: "URnetwork in {country}"
+  ja: "URnetwork（{country}）"
+  ko: "URnetwork({country})"
+  nl: "URnetwork in {country}"
+  pl: "URnetwork – {country}"
+  pt: "URnetwork – {country}"
+  pt-BR: "URnetwork – {country}"
+  pt-PT: "URnetwork – {country}"
+  ru: "URnetwork – {country}"
+  sv: "URnetwork i {country}"
+  sw: "URnetwork nchini {country}"
+  th: "URnetwork ใน{country}"
+  tr: "URnetwork – {country}"
+  uk: "URnetwork – {country}"
+  vi: "URnetwork tại {country}"
+  zh: "URnetwork（{country}）"
+  zh-HK: "URnetwork（{country}）"

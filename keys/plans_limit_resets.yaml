@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. A plan's line: the company's usage limit was reached, and resets at {time} (a time, such as \"3:30 PM\", or a day and a time, in the person's own format)."
+source: "Limit reached. Resets at {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "تم بلوغ الحد. يُعاد ضبطه في {time}"
+  cs: "Limit vyčerpán. Obnoví se {time}"
+  de: "Limit erreicht. Zurückgesetzt: {time}"
+  el: "Το όριο εξαντλήθηκε. Επαναφορά: {time}"
+  en: "Limit reached. Resets at {time}"
+  es: "Límite alcanzado. Se restablece: {time}"
+  es-419: "Límite alcanzado. Se restablece: {time}"
+  es-MX: "Límite alcanzado. Se restablece: {time}"
+  fa: "به سقف رسید. بازنشانی در {time}"
+  fr: "Limite atteinte. Réinitialisation : {time}"
+  he: "הגעת למגבלה. מתאפס ב־{time}"
+  hi: "सीमा पूरी हो गई। {time} पर रीसेट होगी"
+  id: "Batas tercapai. Direset pada {time}"
+  it: "Limite raggiunto. Si azzera: {time}"
+  ja: "上限に達しました。リセット：{time}"
+  ko: "한도 도달. {time}에 초기화"
+  nl: "Limiet bereikt. Hersteld op {time}"
+  pl: "Osiągnięto limit. Odnowienie: {time}"
+  pt: "Limite atingido. Reposição: {time}"
+  pt-BR: "Limite atingido. Reinicia em {time}"
+  pt-PT: "Limite atingido. Reposição: {time}"
+  ru: "Лимит исчерпан. Обновится: {time}"
+  sv: "Gränsen nådd. Återställs {time}"
+  sw: "Kikomo kimefikiwa. Kitawekwa upya {time}"
+  th: "ถึงขีดจำกัดแล้ว รีเซ็ตเวลา {time}"
+  tr: "Sınıra ulaşıldı. Sıfırlanma: {time}"
+  uk: "Ліміт вичерпано. Оновиться: {time}"
+  vi: "Đã đạt giới hạn. Đặt lại lúc {time}"
+  zh: "已达到上限。重置时间：{time}"
+  zh-HK: "已達到上限。重設時間：{time}"

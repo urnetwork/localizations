@@ -1,0 +1,109 @@
+description: "Android Programs (T13 in DESIGN-UI.md). Accessible finite step count. {finished} is already localized. {total} selects the plural form of steps."
+source: "{finished} of {total} steps done"
+platforms:
+  - android
+placeholders:
+  - name: finished
+    type: string
+  - name: total
+    type: int
+plurals:
+  select: total
+localizations:
+  ar:
+    zero: "المكتمل: {finished} من {total} خطوة"
+    one: "المكتمل: {finished} من {total} خطوة"
+    two: "المكتمل: {finished} من خطوتين ({total})"
+    few: "المكتمل: {finished} من {total} خطوات"
+    many: "المكتمل: {finished} من {total} خطوة"
+    other: "المكتمل: {finished} من {total} خطوة"
+  cs:
+    one: "Dokončeno {finished} z {total} kroku"
+    few: "Dokončeno {finished} ze {total} kroků"
+    many: "Dokončeno {finished} z {total} kroků"
+    other: "Dokončeno {finished} z {total} kroků"
+  de:
+    one: "{finished} von {total} Schritt erledigt"
+    other: "{finished} von {total} Schritten erledigt"
+  el:
+    one: "Ολοκληρώθηκαν {finished} από {total} βήμα"
+    other: "Ολοκληρώθηκαν {finished} από {total} βήματα"
+  en:
+    one: "{finished} of {total} step done"
+    other: "{finished} of {total} steps done"
+  es:
+    one: "{finished} de {total} paso completado"
+    other: "{finished} de {total} pasos completados"
+  es-419:
+    one: "{finished} de {total} paso completado"
+    other: "{finished} de {total} pasos completados"
+  es-MX:
+    one: "{finished} de {total} paso completado"
+    other: "{finished} de {total} pasos completados"
+  fa:
+    one: "{finished} از {total} مرحله انجام شد"
+    other: "{finished} از {total} مرحله انجام شد"
+  fr:
+    one: "Sur {total} étape, terminé : {finished}"
+    other: "Sur {total} étapes, terminé : {finished}"
+  he:
+    one: "הושלמו {finished} מתוך {total} שלב"
+    two: "הושלמו {finished} מתוך {total} שלבים"
+    many: "הושלמו {finished} מתוך {total} שלבים"
+    other: "הושלמו {finished} מתוך {total} שלבים"
+  hi:
+    one: "{total} चरण में से {finished} पूरा"
+    other: "{total} चरणों में से {finished} पूरे"
+  id:
+    other: "{finished} dari {total} langkah selesai"
+  it:
+    one: "Completati: {finished} di {total} passaggio"
+    other: "Completati: {finished} di {total} passaggi"
+  ja:
+    other: "{total} ステップ中 {finished} ステップ完了"
+  ko:
+    other: "{total}단계 중 {finished}단계 완료"
+  nl:
+    one: "{finished} van {total} stap voltooid"
+    other: "{finished} van {total} stappen voltooid"
+  pl:
+    one: "Ukończono {finished} z {total} kroku"
+    few: "Ukończono {finished} z {total} kroków"
+    many: "Ukończono {finished} z {total} kroków"
+    other: "Ukończono {finished} z {total} kroków"
+  pt:
+    one: "{finished} de {total} etapa concluída"
+    other: "{finished} de {total} etapas concluídas"
+  pt-BR:
+    one: "{finished} de {total} etapa concluída"
+    other: "{finished} de {total} etapas concluídas"
+  pt-PT:
+    one: "{finished} de {total} etapa concluída"
+    other: "{finished} de {total} etapas concluídas"
+  ru:
+    one: "Выполнено {finished} из {total} шага"
+    few: "Выполнено {finished} из {total} шагов"
+    many: "Выполнено {finished} из {total} шагов"
+    other: "Выполнено {finished} из {total} шагов"
+  sv:
+    one: "{finished} av {total} steg klart"
+    other: "{finished} av {total} steg klara"
+  sw:
+    one: "Hatua {finished} kati ya {total} zimekamilika"
+    other: "Hatua {finished} kati ya {total} zimekamilika"
+  th:
+    other: "เสร็จแล้ว {finished} จาก {total} ขั้นตอน"
+  tr:
+    one: "{total} adımdan {finished} tamamlandı"
+    other: "{total} adımdan {finished} tamamlandı"
+  uk:
+    one: "Виконано {finished} з {total} кроку"
+    few: "Виконано {finished} з {total} кроків"
+    many: "Виконано {finished} з {total} кроків"
+    other: "Виконано {finished} з {total} кроків"
+  vi:
+    other: "Đã xong {finished} trên {total} bước"
+  zh:
+    other: "已完成 {finished} 步，共 {total} 步"
+  zh-HK:
+    other: "已完成 {finished} 步，共 {total} 步"

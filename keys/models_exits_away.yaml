@@ -1,0 +1,38 @@
+description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. When the way the person chose, {way} (such as \"office, an exit of your network\"), is away: calls wait for it and never leave another way; the person picks one, the app never does."
+source: "{way} is away. Calls never leave another way: choose one."
+platforms:
+  - android
+placeholders:
+  - name: way
+    type: string
+localizations:
+  ar: "{way} غير متاح الآن. لا تغادر الطلبات أبدًا بطريقة أخرى: اختر واحدة."
+  cs: "{way} není dostupné. Volání nikdy neodejdou jinou cestou: vyberte si ji."
+  de: "{way} ist nicht erreichbar. Anfragen gehen nie über einen anderen Weg: Wählen Sie einen."
+  el: "Το {way} δεν είναι διαθέσιμο. Οι κλήσεις δεν φεύγουν ποτέ από άλλη διαδρομή: επιλέξτε μία."
+  en: "{way} is away. Calls never leave another way: choose one."
+  es: "{way} no está disponible. Las llamadas nunca salen por otra vía: elige una."
+  es-419: "{way} no está disponible. Las llamadas nunca salen por otra vía: elige una."
+  es-MX: "{way} no está disponible. Las llamadas nunca salen por otra vía: elige una."
+  fa: "{way} در دسترس نیست. درخواست‌ها هرگز از مسیر دیگری خارج نمی‌شوند: یکی را انتخاب کنید."
+  fr: "{way} est indisponible. Les appels ne partent jamais par un autre chemin : choisissez-en un."
+  he: "{way} לא זמין. קריאות אף פעם לא יוצאות בדרך אחרת: בחרו דרך."
+  hi: "{way} अभी उपलब्ध नहीं है। कॉल कभी किसी दूसरे रास्ते से नहीं निकलते: एक चुनें।"
+  id: "{way} sedang tidak tersedia. Panggilan tidak pernah keluar lewat jalur lain: pilih satu."
+  it: "{way} non è raggiungibile. Le chiamate non partono mai da un altro percorso: scegline uno."
+  ja: "{way} は利用できません。呼び出しが別の経路から送信されることはありません。経路を選んでください。"
+  ko: "{way}에 연결할 수 없습니다. 호출은 다른 경로로 나가지 않습니다. 경로를 선택하세요."
+  nl: "{way} is niet bereikbaar. Aanroepen vertrekken nooit via een andere route: kies er een."
+  pl: "{way} jest niedostępne. Wywołania nigdy nie wychodzą inną trasą: wybierz jedną."
+  pt: "{way} não está disponível. As chamadas nunca saem por outro caminho: escolha um."
+  pt-BR: "{way} não está disponível. As chamadas nunca saem por outro caminho: escolha um."
+  pt-PT: "{way} não está disponível. As chamadas nunca saem por outro caminho: escolha um."
+  ru: "{way} недоступно. Запросы никогда не уходят другим путём: выберите путь."
+  sv: "{way} är inte nåbar. Anrop går aldrig ut en annan väg: välj en."
+  sw: "{way} haipatikani. Maombi hayatoki kamwe kwa njia nyingine: chagua moja."
+  th: "{way} ไม่พร้อมใช้งาน การเรียกจะไม่ออกทางอื่นเด็ดขาด: โปรดเลือกเส้นทาง"
+  tr: "{way} şu anda erişilemiyor. Çağrılar asla başka bir yoldan çıkmaz: birini seçin."
+  uk: "{way} недоступно. Запити ніколи не виходять іншим шляхом: виберіть шлях."
+  vi: "{way} hiện không khả dụng. Lệnh gọi không bao giờ đi bằng đường khác: hãy chọn một đường."
+  zh: "{way} 当前不可用。调用绝不会经由其他方式发出：请选择一种。"
+  zh-HK: "{way} 目前無法使用。呼叫絕不會經由其他方式發出：請選擇一種。"
