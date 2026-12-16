@@ -1,0 +1,38 @@
+description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On a program's row, what its agents cost today. {amount} is a localized amount of money."
+source: "{amount} today"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} اليوم"
+  cs: "{amount} dnes"
+  de: "{amount} heute"
+  el: "{amount} σήμερα"
+  en: "{amount} today"
+  es: "{amount} hoy"
+  es-419: "{amount} hoy"
+  es-MX: "{amount} hoy"
+  fa: "{amount} امروز"
+  fr: "{amount} aujourd'hui"
+  he: "{amount} היום"
+  hi: "आज {amount}"
+  id: "{amount} hari ini"
+  it: "{amount} oggi"
+  ja: "今日 {amount}"
+  ko: "오늘 {amount}"
+  nl: "{amount} vandaag"
+  pl: "{amount} dzisiaj"
+  pt: "{amount} hoje"
+  pt-BR: "{amount} hoje"
+  pt-PT: "{amount} hoje"
+  ru: "{amount} сегодня"
+  sv: "{amount} i dag"
+  sw: "{amount} leo"
+  th: "วันนี้ {amount}"
+  tr: "Bugün {amount}"
+  uk: "{amount} сьогодні"
+  vi: "{amount} hôm nay"
+  zh: "今天 {amount}"
+  zh-HK: "今日 {amount}"

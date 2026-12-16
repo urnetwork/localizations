@@ -1,0 +1,38 @@
+description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On a program's row, when its schedule starts it next. {time} is a localized date and time."
+source: "Next run {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "التشغيل التالي {time}"
+  cs: "Další spuštění {time}"
+  de: "Nächster Lauf {time}"
+  el: "Επόμενη εκτέλεση {time}"
+  en: "Next run {time}"
+  es: "Próxima ejecución: {time}"
+  es-419: "Próxima ejecución: {time}"
+  es-MX: "Próxima ejecución: {time}"
+  fa: "اجرای بعدی {time}"
+  fr: "Prochaine exécution : {time}"
+  he: "ההרצה הבאה {time}"
+  hi: "अगला रन {time}"
+  id: "Jalankan berikutnya {time}"
+  it: "Prossima esecuzione: {time}"
+  ja: "次回の実行 {time}"
+  ko: "다음 실행 {time}"
+  nl: "Volgende run {time}"
+  pl: "Następne uruchomienie: {time}"
+  pt: "Próxima execução: {time}"
+  pt-BR: "Próxima execução: {time}"
+  pt-PT: "Próxima execução: {time}"
+  ru: "Следующий запуск: {time}"
+  sv: "Nästa körning {time}"
+  sw: "Uendeshaji ujao {time}"
+  th: "เรียกใช้ครั้งถัดไป {time}"
+  tr: "Sonraki çalıştırma: {time}"
+  uk: "Наступний запуск: {time}"
+  vi: "Lần chạy tiếp theo {time}"
+  zh: "下次运行 {time}"
+  zh-HK: "下次執行 {time}"
