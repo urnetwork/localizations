@@ -1,4 +1,4 @@
-description: "Body of the low-data banner (data_low_title) and of its notification. {remaining} is the free data left today, preformatted with its unit (e.g. 1.2 GiB); {time} is the time left until the free data is granted again at 00:00 UTC, as a compact duration (e.g. 5h 12m), as in insufficient_balance_refreshes_in. Keep UR Pro and TiB as they are."
+description: "Body of the low-data banner (data_low_title), whose action is Get Pro. The notification has its own body without the Pro line (data_low_notification_body). {remaining} is the free data left today, preformatted with its unit (e.g. 1.2 GiB); {time} is the time left until the free data is granted again at 00:00 UTC, as a compact duration (e.g. 5h 12m), as in insufficient_balance_refreshes_in. Keep UR Pro and TiB as they are."
 source: "%@ left. Free data refreshes in %@. UR Pro adds 10 TiB a month."
 platforms:
   - android

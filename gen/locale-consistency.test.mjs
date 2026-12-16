@@ -86,6 +86,24 @@ test("Russian addresses the reader as вы, never ты", () => {
 	assert.deepEqual(offenders((s) => ty.test(s)), []);
 });
 
+// ------------------------------------------------------------------ French
+
+// French says vous (README, Register): every notification and the
+// welcome-back sheet, never tu. The sheet's email_re_* lines are shared with
+// the emails, which say tu, so they say neither.
+const FRENCH_VOUS =
+	/^(reengage_reminder_|reengage_reminders_setting_description$|reengage_welcome_back_|data_low_|pro_ending_|trial_reminder_|low_data_warning_|hotspot_proxy_device_joined_|bittensor_key_reminder_|conn_failsafe_|email_re_highlight_|email_re_r1_subject$|email_re_reason_)/;
+
+test("French notifications and the welcome-back sheet never say tu", () => {
+	const tu = /(^|[^\p{L}])((tu|te|ton|ta|tes|toi)(?![\p{L}])|t['’])|-(tu|toi)(?![\p{L}])/iu;
+	const scoped = keys.filter((k) => FRENCH_VOUS.test(k.id) && !isDead(k) && k.localizations.fr != null);
+	assert.ok(scoped.some((k) => k.id === "reengage_welcome_back_reasons_title"));
+	assert.deepEqual(
+		scoped.filter((k) => texts(k.localizations.fr).some((s) => tu.test(s))).map((k) => `${k.id}: ${k.localizations.fr}`),
+		[],
+	);
+});
+
 // one term per product concept
 
 test("Russian says код аутентификации for auth code, as on every login screen", () => {

@@ -225,6 +225,27 @@ English everywhere, as `translatable: false`: a product name, a transport name
 protocol or metric token such as `DNS` or `TTFB`. The coverage test asks those
 keys for `en` alone.
 
+## Register
+
+Each language addresses the reader one way, its corpus majority: German *du*,
+Spanish *tú*, Japanese polite *desu/masu*, Russian *вы* (held by
+`gen/locale-consistency.test.mjs`), and so on. Write a new translation in the
+register the language's other strings use.
+
+**French (`fr`) uses *vous*** (owner, 2026-12-16), and always in:
+
+* every notification: the connection reminders, the data and plan alerts, the
+  trial reminder and the state notices;
+* the welcome-back sheet, and the settings line that describes the reminders.
+
+Two exceptions keep *tu*: the onboarding and re-engagement emails
+(`platforms: [email]`), written as a personal note, and text one person sends
+another, such as the referral share message. Siri phrases (`app_shortcut_*`)
+keep the imperative people speak. A key shared by an email and an app screen
+(the welcome-back sheet's `email_re_*` lines) is written impersonally, with
+neither *tu* nor *vous*, so it reads right in both. The Connect button's label
+(`connect`, "Connecte") is quoted as it is wherever a string names the screen.
+
 ## Web
 
 `index.js` reads `keys/` directly. `loadAllKeys()` returns the keys that opt into
