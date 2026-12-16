@@ -1,0 +1,38 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on {holder}, an always-on device of the person's that they chose as the store indexer."
+source: "On {holder}, your store indexer"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+localizations:
+  ar: "على {holder}، مُفهرِس التخزين لديك"
+  cs: "Na {holder}, vašem indexeru úložiště"
+  de: "Auf {holder}, deinem Speicher-Indexer"
+  el: "Στο {holder}, τον ευρετηριαστή αποθήκευσής σας"
+  en: "On {holder}, your store indexer"
+  es: "En {holder}, tu indexador de almacenamiento"
+  es-419: "En {holder}, tu indexador de almacenamiento"
+  es-MX: "En {holder}, tu indexador de almacenamiento"
+  fa: "روی {holder}، نمایه‌ساز ذخیره‌سازی شما"
+  fr: "Sur {holder}, votre indexeur de stockage"
+  he: "ב-{holder}, אינדקסר האחסון שלך"
+  hi: "{holder} पर, आपका स्टोरेज इंडेक्सर"
+  id: "Di {holder}, pengindeks penyimpanan Anda"
+  it: "Su {holder}, il tuo indicizzatore dell'archivio"
+  ja: "{holder}（ストレージインデクサー）上"
+  ko: "{holder}(저장소 인덱서)에"
+  nl: "Op {holder}, je opslagindexer"
+  pl: "Na {holder}, Twoim indekserze magazynu"
+  pt: "Em {holder}, o seu indexador de armazenamento"
+  pt-BR: "Em {holder}, seu indexador de armazenamento"
+  pt-PT: "Em {holder}, o seu indexador de armazenamento"
+  ru: "На {holder}, вашем индексаторе хранилища"
+  sv: "På {holder}, din lagringsindexerare"
+  sw: "Kwenye {holder}, kiindeksi chako cha hifadhi"
+  th: "บน {holder} ตัวทำดัชนีที่จัดเก็บของคุณ"
+  tr: "{holder} üzerinde, depo dizinleyicinizde"
+  uk: "На {holder}, вашому індексаторі сховища"
+  vi: "Trên {holder}, trình lập chỉ mục lưu trữ của bạn"
+  zh: "在 {holder} 上，你的存储索引器"
+  zh-HK: "在 {holder} 上，你的儲存索引器"

@@ -1,0 +1,109 @@
+description: "Android Storage sync status (ST2 in DESIGN-UI.md). The named storage holder is offline and {count} changes are waiting."
+source: "{holder} is offline · {count} changes waiting"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{holder} غير متصل · {count} تغييرات في الانتظار"
+    one: "{holder} غير متصل · {count} تغيير في الانتظار"
+    two: "{holder} غير متصل · تغييران ({count}) في الانتظار"
+    few: "{holder} غير متصل · {count} تغييرات في الانتظار"
+    many: "{holder} غير متصل · {count} تغييرًا في الانتظار"
+    other: "{holder} غير متصل · {count} تغيير في الانتظار"
+  cs:
+    one: "{holder} je offline · {count} změna čeká"
+    few: "{holder} je offline · {count} změny čekají"
+    many: "{holder} je offline · {count} změn čeká"
+    other: "{holder} je offline · {count} změn čeká"
+  de:
+    one: "{holder} ist offline · {count} Änderung wartet"
+    other: "{holder} ist offline · {count} Änderungen warten"
+  el:
+    one: "Η συσκευή {holder} είναι εκτός σύνδεσης · {count} αλλαγή σε αναμονή"
+    other: "Η συσκευή {holder} είναι εκτός σύνδεσης · {count} αλλαγές σε αναμονή"
+  en:
+    one: "{holder} is offline · {count} change waiting"
+    other: "{holder} is offline · {count} changes waiting"
+  es:
+    one: "{holder} está sin conexión · {count} cambio en espera"
+    other: "{holder} está sin conexión · {count} cambios en espera"
+  es-419:
+    one: "{holder} está sin conexión · {count} cambio en espera"
+    other: "{holder} está sin conexión · {count} cambios en espera"
+  es-MX:
+    one: "{holder} está sin conexión · {count} cambio en espera"
+    other: "{holder} está sin conexión · {count} cambios en espera"
+  fa:
+    one: "{holder} آفلاین است · {count} تغییر در انتظار"
+    other: "{holder} آفلاین است · {count} تغییر در انتظار"
+  fr:
+    one: "{holder} est hors ligne · {count} modification en attente"
+    other: "{holder} est hors ligne · {count} modifications en attente"
+  he:
+    one: "המכשיר {holder} לא מחובר · שינוי אחד ({count}) ממתין"
+    two: "המכשיר {holder} לא מחובר · שני שינויים ({count}) ממתינים"
+    many: "המכשיר {holder} לא מחובר · {count} שינויים ממתינים"
+    other: "המכשיר {holder} לא מחובר · {count} שינויים ממתינים"
+  hi:
+    one: "{holder} ऑफ़लाइन है · {count} बदलाव इंतज़ार में है"
+    other: "{holder} ऑफ़लाइन है · {count} बदलाव इंतज़ार में हैं"
+  id:
+    other: "{holder} sedang offline · {count} perubahan menunggu"
+  it:
+    one: "{holder} è offline · {count} modifica in attesa"
+    other: "{holder} è offline · {count} modifiche in attesa"
+  ja:
+    other: "{holder} はオフラインです · 待機中の変更: {count} 件"
+  ko:
+    other: "{holder} 기기가 오프라인 상태입니다 · 대기 중인 변경사항 {count}개"
+  nl:
+    one: "{holder} is offline · {count} wijziging wacht"
+    other: "{holder} is offline · {count} wijzigingen wachten"
+  pl:
+    one: "Urządzenie {holder} jest offline · {count} zmiana czeka"
+    few: "Urządzenie {holder} jest offline · {count} zmiany czekają"
+    many: "Urządzenie {holder} jest offline · {count} zmian czeka"
+    other: "Urządzenie {holder} jest offline · {count} zmian czeka"
+  pt:
+    one: "{holder} está offline · {count} alteração em espera"
+    other: "{holder} está offline · {count} alterações em espera"
+  pt-BR:
+    one: "{holder} está off-line · {count} alteração em espera"
+    other: "{holder} está off-line · {count} alterações em espera"
+  pt-PT:
+    one: "{holder} está offline · {count} alteração em espera"
+    other: "{holder} está offline · {count} alterações em espera"
+  ru:
+    one: "Устройство {holder} не в сети · {count} изменение ожидает"
+    few: "Устройство {holder} не в сети · {count} изменения ожидают"
+    many: "Устройство {holder} не в сети · {count} изменений ожидают"
+    other: "Устройство {holder} не в сети · {count} изменений ожидают"
+  sv:
+    one: "{holder} är offline · {count} ändring väntar"
+    other: "{holder} är offline · {count} ändringar väntar"
+  sw:
+    one: "{holder} hakijaunganishwa · Badiliko {count} linasubiri"
+    other: "{holder} hakijaunganishwa · Mabadiliko {count} yanasubiri"
+  th:
+    other: "{holder} ออฟไลน์ · การเปลี่ยนแปลง {count} รายการกำลังรอ"
+  tr:
+    one: "{holder} çevrimdışı · {count} değişiklik bekliyor"
+    other: "{holder} çevrimdışı · {count} değişiklik bekliyor"
+  uk:
+    one: "Пристрій {holder} не в мережі · {count} зміна очікує"
+    few: "Пристрій {holder} не в мережі · {count} зміни очікують"
+    many: "Пристрій {holder} не в мережі · {count} змін очікують"
+    other: "Пристрій {holder} не в мережі · {count} змін очікують"
+  vi:
+    other: "{holder} đang ngoại tuyến · {count} thay đổi đang chờ"
+  zh:
+    other: "{holder} 已离线 · {count} 项更改正在等待同步"
+  zh-HK:
+    other: "{holder} 已離線 · {count} 項變更正在等待同步"

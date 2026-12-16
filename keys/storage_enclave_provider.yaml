@@ -1,0 +1,38 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on an indexer enclave, a sealed confidential machine, rented from the compute provider {provider} (a company name, such as Hippius)."
+source: "Your data lives on your indexer enclave, on its disk at {provider}. It's sealed: {provider} sees its sizes and timing, never what's in it."
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "بياناتك موجودة على جيب المُفهرِس لديك، على قرصه لدى {provider}. إنها مختومة: يرى {provider} أحجامها وتوقيتها، ولا يرى محتواها أبدًا."
+  cs: "Vaše data jsou na enklávě vašeho indexeru, na jejím disku u {provider}. Jsou zapečetěná: {provider} vidí jejich velikost a časování, nikdy obsah."
+  de: "Deine Daten liegen auf deiner Indexer-Enklave, auf ihrer Festplatte bei {provider}. Sie sind versiegelt: {provider} sieht Größen und Zeitpunkte, nie den Inhalt."
+  el: "Τα δεδομένα σας βρίσκονται στο enclave του ευρετηριαστή σας, στον δίσκο του στην {provider}. Είναι σφραγισμένα: η {provider} βλέπει μεγέθη και χρονισμό, ποτέ το περιεχόμενο."
+  en: "Your data lives on your indexer enclave, on its disk at {provider}. It's sealed: {provider} sees its sizes and timing, never what's in it."
+  es: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
+  es-419: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
+  es-MX: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
+  fa: "داده‌های شما روی انکلیو نمایه‌ساز شماست، روی دیسک آن نزد {provider}. مهروموم است: {provider} اندازه و زمان‌بندی را می‌بیند، نه محتوا را."
+  fr: "Vos données sont sur votre enclave d'indexation, sur son disque chez {provider}. Elles sont scellées : {provider} voit leurs tailles et leur rythme, jamais leur contenu."
+  he: "הנתונים שלך נמצאים במובלעת האינדקסר שלך, בדיסק שלה אצל {provider}. הם חתומים: {provider} רואה גדלים ותזמון, אף פעם לא את התוכן."
+  hi: "आपका डेटा आपके इंडेक्सर एन्क्लेव पर है, {provider} पर उसकी डिस्क में। यह सील है: {provider} इसका आकार और समय देखता है, अंदर क्या है कभी नहीं।"
+  id: "Data Anda ada di enklave pengindeks Anda, di disknya di {provider}. Data tersegel: {provider} melihat ukuran dan waktunya, tidak pernah isinya."
+  it: "I tuoi dati si trovano sulla tua enclave indicizzatrice, sul suo disco presso {provider}. Sono sigillati: {provider} ne vede dimensioni e tempi, mai il contenuto."
+  ja: "データはインデクサーエンクレーブの、{provider} にあるディスク上にあります。封印されているため、{provider} に見えるのはサイズとタイミングだけで、中身は見えません。"
+  ko: "데이터는 {provider}에 있는 인덱서 엔클레이브의 디스크에 있습니다. 봉인되어 있어 {provider}는 크기와 시점만 볼 수 있고 내용은 볼 수 없습니다."
+  nl: "Je gegevens staan op je indexer-enclave, op de schijf ervan bij {provider}. Ze zijn verzegeld: {provider} ziet de grootte en timing, nooit de inhoud."
+  pl: "Twoje dane są w enklawie indeksera, na jej dysku w {provider}. Są zapieczętowane: {provider} widzi ich rozmiar i czas, nigdy zawartość."
+  pt: "Os seus dados estão no seu enclave indexador, no disco dele na {provider}. Estão selados: a {provider} vê tamanhos e tempos, nunca o conteúdo."
+  pt-BR: "Seus dados estão no seu enclave indexador, no disco dele na {provider}. Estão selados: a {provider} vê tamanhos e horários, nunca o conteúdo."
+  pt-PT: "Os seus dados estão no seu enclave indexador, no disco dele na {provider}. Estão selados: a {provider} vê tamanhos e tempos, nunca o conteúdo."
+  ru: "Ваши данные хранятся в анклаве вашего индексатора, на его диске у {provider}. Они запечатаны: {provider} видит размеры и время, но не содержимое."
+  sv: "Dina data finns på din indexerarenklav, på dess disk hos {provider}. De är förseglade: {provider} ser storlekar och tidpunkter, aldrig innehållet."
+  sw: "Data yako iko kwenye enclave ya kiindeksi chako, kwenye diski yake kwa {provider}. Imefungwa: {provider} huona ukubwa na muda wake, kamwe si yaliyomo."
+  th: "ข้อมูลของคุณอยู่บนเอนเคลฟตัวทำดัชนีของคุณ บนดิสก์ที่ {provider} ข้อมูลถูกปิดผนึก: {provider} เห็นแค่ขนาดและเวลา ไม่เห็นเนื้อหาเลย"
+  tr: "Verileriniz dizinleyici enklavınızda, {provider} üzerindeki diskinde durur. Mühürlüdür: {provider} boyutlarını ve zamanlamasını görür, içeriğini asla görmez."
+  uk: "Ваші дані зберігаються в анклаві вашого індексатора, на його диску в {provider}. Вони запечатані: {provider} бачить розміри й час, але не вміст."
+  vi: "Dữ liệu của bạn nằm trên enclave lập chỉ mục của bạn, trên đĩa của nó tại {provider}. Dữ liệu được niêm phong: {provider} chỉ thấy kích thước và thời điểm, không bao giờ thấy nội dung."
+  zh: "你的数据保存在你的索引器安全飞地上，位于 {provider} 的磁盘中。它是密封的：{provider} 只能看到大小和时间，看不到内容。"
+  zh-HK: "你的資料保存在你的索引器安全飛地上，位於 {provider} 的磁碟中。它是密封的：{provider} 只能看到大小和時間，看不到內容。"

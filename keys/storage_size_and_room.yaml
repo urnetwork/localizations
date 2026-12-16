@@ -1,0 +1,40 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the size of the network's store ({size}, such as 1.2 GB) and the free room left ({free}) on the disk of the device that holds it."
+source: "{size} stored · {free} free on its disk"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+  - name: free
+    type: string
+localizations:
+  ar: "{size} مخزّنة · {free} متاحة على قرصه"
+  cs: "Uloženo {size} · na disku volno {free}"
+  de: "{size} gespeichert · {free} frei auf der Festplatte"
+  el: "{size} αποθηκευμένα · {free} ελεύθερα στον δίσκο"
+  en: "{size} stored · {free} free on its disk"
+  es: "{size} almacenados · {free} libres en su disco"
+  es-419: "{size} almacenados · {free} libres en su disco"
+  es-MX: "{size} almacenados · {free} libres en su disco"
+  fa: "{size} ذخیره‌شده · {free} آزاد روی دیسک"
+  fr: "{size} stockés · {free} libres sur son disque"
+  he: "{size} מאוחסנים · {free} פנויים בדיסק"
+  hi: "{size} स्टोर किया गया · डिस्क पर {free} खाली"
+  id: "{size} tersimpan · {free} kosong di disknya"
+  it: "{size} archiviati · {free} liberi sul disco"
+  ja: "{size} 保存済み · ディスクの空き {free}"
+  ko: "{size} 저장됨 · 디스크 여유 공간 {free}"
+  nl: "{size} opgeslagen · {free} vrij op de schijf"
+  pl: "{size} zapisane · {free} wolne na dysku"
+  pt: "{size} guardados · {free} livres no disco"
+  pt-BR: "{size} armazenados · {free} livres no disco"
+  pt-PT: "{size} guardados · {free} livres no disco"
+  ru: "Хранится {size} · свободно на диске {free}"
+  sv: "{size} lagrat · {free} ledigt på disken"
+  sw: "{size} zimehifadhiwa · {free} wazi kwenye diski yake"
+  th: "จัดเก็บ {size} · ว่างบนดิสก์ {free}"
+  tr: "{size} depolandı · diskinde {free} boş"
+  uk: "Збережено {size} · вільно на диску {free}"
+  vi: "Đã lưu {size} · còn trống {free} trên đĩa"
+  zh: "已存储 {size} · 磁盘剩余 {free}"
+  zh-HK: "已儲存 {size} · 磁碟剩餘 {free}"

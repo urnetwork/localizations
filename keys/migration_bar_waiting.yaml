@@ -1,0 +1,113 @@
+description: "The migration bar (ST1 in DESIGN-UI.md), one line above every tab while this device holds content outside its network's current store: {count} repos holding {size} on the device {source} have not moved to the store's holder {destination} yet. The bar's button, Move, opens the migration wizard."
+source: "{count} repos, {size} on {source} aren't on {destination} yet"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+  - name: size
+    type: string
+  - name: source
+    type: string
+  - name: destination
+    type: string
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} مستودعات، {size} على {source} لم تُنقل إلى {destination} بعد"
+    one: "مستودع واحد، {size} على {source} لم يُنقل إلى {destination} بعد"
+    two: "مستودعان، {size} على {source} لم يُنقلا إلى {destination} بعد"
+    few: "{count} مستودعات، {size} على {source} لم تُنقل إلى {destination} بعد"
+    many: "{count} مستودعًا، {size} على {source} لم تُنقل إلى {destination} بعد"
+    other: "{count} مستودع، {size} على {source} لم تُنقل إلى {destination} بعد"
+  cs:
+    one: "{count} repozitář, {size} na {source} ještě není na {destination}"
+    few: "{count} repozitáře, {size} na {source} ještě nejsou na {destination}"
+    many: "{count} repozitáře, {size} na {source} ještě není na {destination}"
+    other: "{count} repozitářů, {size} na {source} ještě není na {destination}"
+  de:
+    one: "{count} Repo, {size} auf {source} ist noch nicht auf {destination}"
+    other: "{count} Repos, {size} auf {source} sind noch nicht auf {destination}"
+  el:
+    one: "{count} αποθετήριο, {size} στο {source} δεν είναι ακόμη στο {destination}"
+    other: "{count} αποθετήρια, {size} στο {source} δεν είναι ακόμη στο {destination}"
+  en:
+    one: "{count} repo, {size} on {source} isn't on {destination} yet"
+    other: "{count} repos, {size} on {source} aren't on {destination} yet"
+  es:
+    one: "{count} repositorio, {size} en {source} aún no está en {destination}"
+    other: "{count} repositorios, {size} en {source} aún no están en {destination}"
+  es-419:
+    one: "{count} repositorio, {size} en {source} aún no está en {destination}"
+    other: "{count} repositorios, {size} en {source} aún no están en {destination}"
+  es-MX:
+    one: "{count} repositorio, {size} en {source} aún no está en {destination}"
+    other: "{count} repositorios, {size} en {source} aún no están en {destination}"
+  fa:
+    one: "{count} مخزن، {size} روی {source} هنوز روی {destination} نیست"
+    other: "{count} مخزن، {size} روی {source} هنوز روی {destination} نیست"
+  fr:
+    one: "{count} dépôt, {size} sur {source} n'est pas encore sur {destination}"
+    other: "{count} dépôts, {size} sur {source} ne sont pas encore sur {destination}"
+  he:
+    one: "מאגר אחד, {size} ב-{source} עדיין לא ב-{destination}"
+    two: "שני מאגרים, {size} ב-{source} עדיין לא ב-{destination}"
+    many: "{count} מאגרים, {size} ב-{source} עדיין לא ב-{destination}"
+    other: "{count} מאגרים, {size} ב-{source} עדיין לא ב-{destination}"
+  hi:
+    one: "{count} रिपो, {source} पर {size} अभी {destination} पर नहीं है"
+    other: "{count} रिपो, {source} पर {size} अभी {destination} पर नहीं हैं"
+  id:
+    other: "{count} repo, {size} di {source} belum ada di {destination}"
+  it:
+    one: "{count} repository, {size} su {source} non è ancora su {destination}"
+    other: "{count} repository, {size} su {source} non sono ancora su {destination}"
+  ja:
+    other: "{count} 個のリポジトリ（{source} 上の {size}）はまだ {destination} にありません"
+  ko:
+    other: "리포지토리 {count}개, {source}의 {size}가 아직 {destination}에 없습니다"
+  nl:
+    one: "{count} repo, {size} op {source} staat nog niet op {destination}"
+    other: "{count} repo's, {size} op {source} staan nog niet op {destination}"
+  pl:
+    one: "{count} repozytorium, {size} na {source} nie jest jeszcze na {destination}"
+    few: "{count} repozytoria, {size} na {source} nie są jeszcze na {destination}"
+    many: "{count} repozytoriów, {size} na {source} nie jest jeszcze na {destination}"
+    other: "{count} repozytorium, {size} na {source} nie jest jeszcze na {destination}"
+  pt:
+    one: "{count} repositório, {size} em {source} ainda não está em {destination}"
+    other: "{count} repositórios, {size} em {source} ainda não estão em {destination}"
+  pt-BR:
+    one: "{count} repositório, {size} em {source} ainda não está em {destination}"
+    other: "{count} repositórios, {size} em {source} ainda não estão em {destination}"
+  pt-PT:
+    one: "{count} repositório, {size} em {source} ainda não está em {destination}"
+    other: "{count} repositórios, {size} em {source} ainda não estão em {destination}"
+  ru:
+    one: "{count} репозиторий, {size} на {source} ещё не на {destination}"
+    few: "{count} репозитория, {size} на {source} ещё не на {destination}"
+    many: "{count} репозиториев, {size} на {source} ещё не на {destination}"
+    other: "{count} репозитория, {size} на {source} ещё не на {destination}"
+  sv:
+    one: "{count} repo, {size} på {source} finns inte på {destination} än"
+    other: "{count} repon, {size} på {source} finns inte på {destination} än"
+  sw:
+    one: "Hifadhi {count}, {size} kwenye {source} bado haipo kwenye {destination}"
+    other: "Hifadhi {count}, {size} kwenye {source} bado hazipo kwenye {destination}"
+  th:
+    other: "{count} รีโพ ({size} บน {source}) ยังไม่อยู่บน {destination}"
+  tr:
+    one: "{count} depo, {source} üzerindeki {size} henüz {destination} üzerinde değil"
+    other: "{count} depo, {source} üzerindeki {size} henüz {destination} üzerinde değil"
+  uk:
+    one: "{count} репозиторій, {size} на {source} ще не на {destination}"
+    few: "{count} репозиторії, {size} на {source} ще не на {destination}"
+    many: "{count} репозиторіїв, {size} на {source} ще не на {destination}"
+    other: "{count} репозиторію, {size} на {source} ще не на {destination}"
+  vi:
+    other: "{count} kho, {size} trên {source} chưa có trên {destination}"
+  zh:
+    other: "{count} 个仓库（{source} 上的 {size}）尚未在 {destination} 上"
+  zh-HK:
+    other: "{count} 個倉庫（{source} 上的 {size}）尚未在 {destination} 上"

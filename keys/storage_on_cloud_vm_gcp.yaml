@@ -1,0 +1,40 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on {holder}, a virtual machine the person runs in their own Google Cloud project {account}. Google Cloud is a product name."
+source: "On {holder}, your VM in Google Cloud project {account}"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+  - name: account
+    type: string
+localizations:
+  ar: "على {holder}، جهازك الافتراضي في مشروع Google Cloud {account}"
+  cs: "Na {holder}, vašem virtuálním počítači v projektu Google Cloud {account}"
+  de: "Auf {holder}, deiner VM im Google-Cloud-Projekt {account}"
+  el: "Στο {holder}, το VM σας στο έργο Google Cloud {account}"
+  en: "On {holder}, your VM in Google Cloud project {account}"
+  es: "En {holder}, tu VM en el proyecto de Google Cloud {account}"
+  es-419: "En {holder}, tu VM en el proyecto de Google Cloud {account}"
+  es-MX: "En {holder}, tu VM en el proyecto de Google Cloud {account}"
+  fa: "روی {holder}، ماشین مجازی شما در پروژهٔ Google Cloud {account}"
+  fr: "Sur {holder}, votre VM dans le projet Google Cloud {account}"
+  he: "ב-{holder}, המכונה הווירטואלית שלך בפרויקט Google Cloud {account}"
+  hi: "{holder} पर, Google Cloud प्रोजेक्ट {account} में आपकी VM"
+  id: "Di {holder}, VM Anda di proyek Google Cloud {account}"
+  it: "Su {holder}, la tua VM nel progetto Google Cloud {account}"
+  ja: "{holder}（Google Cloud プロジェクト {account} の VM）上"
+  ko: "{holder}(Google Cloud 프로젝트 {account}의 VM)에"
+  nl: "Op {holder}, je VM in Google Cloud-project {account}"
+  pl: "Na {holder}, Twojej maszynie wirtualnej w projekcie Google Cloud {account}"
+  pt: "Em {holder}, a sua VM no projeto Google Cloud {account}"
+  pt-BR: "Em {holder}, sua VM no projeto do Google Cloud {account}"
+  pt-PT: "Em {holder}, a sua VM no projeto Google Cloud {account}"
+  ru: "На {holder}, вашей ВМ в проекте Google Cloud {account}"
+  sv: "På {holder}, din VM i Google Cloud-projektet {account}"
+  sw: "Kwenye {holder}, VM yako katika mradi wa Google Cloud {account}"
+  th: "บน {holder} VM ของคุณในโปรเจกต์ Google Cloud {account}"
+  tr: "{holder} üzerinde, Google Cloud projesi {account} içindeki VM'nizde"
+  uk: "На {holder}, вашій ВМ у проєкті Google Cloud {account}"
+  vi: "Trên {holder}, VM của bạn trong dự án Google Cloud {account}"
+  zh: "在 {holder} 上，你在 Google Cloud 项目 {account} 中的虚拟机"
+  zh-HK: "在 {holder} 上，你在 Google Cloud 項目 {account} 中的虛擬機"
