@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. The title of the note when an act on the plan {name} (ChatGPT or Grok) did not take; the reason follows under it in the words the app's core gave."
+source: "{name}: that didn't work"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}: لم ينجح ذلك"
+  cs: "{name}: nepovedlo se to"
+  de: "{name}: Das hat nicht geklappt"
+  el: "{name}: Αυτό δεν λειτούργησε"
+  en: "{name}: that didn't work"
+  es: "{name}: no funcionó"
+  es-419: "{name}: no funcionó"
+  es-MX: "{name}: no funcionó"
+  fa: "{name}: انجام نشد"
+  fr: "{name} : cela n’a pas fonctionné"
+  he: "{name}: זה לא הצליח"
+  hi: "{name}: यह काम नहीं किया"
+  id: "{name}: tidak berhasil"
+  it: "{name}: non è riuscito"
+  ja: "{name}：うまくいきませんでした"
+  ko: "{name}: 실패했습니다"
+  nl: "{name}: dat is niet gelukt"
+  pl: "{name}: nie udało się"
+  pt: "{name}: não resultou"
+  pt-BR: "{name}: não funcionou"
+  pt-PT: "{name}: não resultou"
+  ru: "{name}: не получилось"
+  sv: "{name}: det fungerade inte"
+  sw: "{name}: haikufaulu"
+  th: "{name}: ไม่สำเร็จ"
+  tr: "{name}: bu işe yaramadı"
+  uk: "{name}: не вдалося"
+  vi: "{name}: không thành công"
+  zh: "{name}：操作未成功"
+  zh-HK: "{name}：操作未成功"

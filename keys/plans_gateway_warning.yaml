@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Shown when a computer allowed another app: the company {company} (OpenAI or xAI, company names) gives this login to one app, and may block the account for using it in another."
+source: "{company} gives this login to one app, and may block your account for using it in another."
+platforms:
+  - android
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "تمنح {company} تسجيل الدخول هذا لتطبيق واحد، وقد تحظر حسابك إذا استُخدم في تطبيق آخر."
+  cs: "{company} poskytuje toto přihlášení jedné aplikaci a může váš účet zablokovat, pokud ho použijete v jiné."
+  de: "{company} gibt diese Anmeldung einer einzigen App und kann Ihr Konto sperren, wenn Sie sie in einer anderen nutzen."
+  el: "Η {company} δίνει αυτή τη σύνδεση σε μία εφαρμογή και μπορεί να αποκλείσει τον λογαριασμό σας αν τη χρησιμοποιήσετε σε άλλη."
+  en: "{company} gives this login to one app, and may block your account for using it in another."
+  es: "{company} da este inicio de sesión a una sola app y puede bloquear tu cuenta si lo usas en otra."
+  es-419: "{company} da este inicio de sesión a una sola app y puede bloquear tu cuenta si lo usas en otra."
+  es-MX: "{company} da este inicio de sesión a una sola app y puede bloquear tu cuenta si lo usas en otra."
+  fa: "{company} این ورود را به یک برنامه می‌دهد و ممکن است به خاطر استفاده از آن در برنامه‌ای دیگر، حساب شما را مسدود کند."
+  fr: "{company} accorde cette connexion à une seule app et peut bloquer votre compte si vous l’utilisez dans une autre."
+  he: "{company} נותנת את הכניסה הזו לאפליקציה אחת, ועלולה לחסום את החשבון שלך אם משתמשים בה באחרת."
+  hi: "{company} यह साइन-इन एक ही ऐप को देती है, और इसे किसी दूसरे ऐप में इस्तेमाल करने पर आपका खाता ब्लॉक कर सकती है।"
+  id: "{company} memberikan login ini untuk satu aplikasi, dan dapat memblokir akun Anda jika dipakai di aplikasi lain."
+  it: "{company} concede questo accesso a una sola app e potrebbe bloccare il tuo account se lo usi in un’altra."
+  ja: "{company} はこのログインを 1 つのアプリに与えており、別のアプリで使うとアカウントをブロックすることがあります。"
+  ko: "{company}는 이 로그인을 하나의 앱에만 제공하며, 다른 앱에서 사용하면 계정을 차단할 수 있습니다."
+  nl: "{company} geeft deze aanmelding aan één app en kan je account blokkeren als je hem in een andere gebruikt."
+  pl: "{company} udostępnia to logowanie jednej aplikacji i może zablokować Twoje konto za użycie go w innej."
+  pt: "A {company} concede este início de sessão a uma app e pode bloquear a sua conta se o usar noutra."
+  pt-BR: "A {company} concede este login a um app e pode bloquear sua conta se você o usar em outro."
+  pt-PT: "A {company} concede este início de sessão a uma app e pode bloquear a sua conta se o usar noutra."
+  ru: "{company} выдаёт этот вход одному приложению и может заблокировать ваш аккаунт за использование в другом."
+  sv: "{company} ger den här inloggningen till en app och kan spärra ditt konto om du använder den i en annan."
+  sw: "{company} hutoa kuingia huku kwa programu moja tu, na inaweza kuzuia akaunti yako kikitumika katika programu nyingine."
+  th: "{company} ให้การลงชื่อเข้าใช้นี้กับแอปเดียว และอาจบล็อกบัญชีของคุณหากใช้ในแอปอื่น"
+  tr: "{company} bu oturumu tek bir uygulamaya verir ve başka bir uygulamada kullanırsanız hesabınızı engelleyebilir."
+  uk: "{company} надає цей вхід одному застосунку й може заблокувати ваш обліковий запис за використання в іншому."
+  vi: "{company} cấp lần đăng nhập này cho một ứng dụng và có thể chặn tài khoản của bạn nếu dùng nó trong ứng dụng khác."
+  zh: "{company} 只把此登录提供给一个应用，若在其他应用中使用，可能会封禁你的账号。"
+  zh-HK: "{company} 只把此登入提供給一個應用程式，若在其他應用程式中使用，可能會封鎖你的帳戶。"

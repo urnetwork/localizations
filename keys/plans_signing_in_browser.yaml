@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. While the company's sign-in page is open in the browser: the person finishes there, and the app comes back by itself. {company} is OpenAI or xAI (company names)."
+source: "Finish signing in on the {company} page."
+platforms:
+  - android
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "أكمل تسجيل الدخول في صفحة {company}."
+  cs: "Dokončete přihlášení na stránce {company}."
+  de: "Schließen Sie die Anmeldung auf der Seite von {company} ab."
+  el: "Ολοκληρώστε τη σύνδεση στη σελίδα της {company}."
+  en: "Finish signing in on the {company} page."
+  es: "Termina de iniciar sesión en la página de {company}."
+  es-419: "Termina de iniciar sesión en la página de {company}."
+  es-MX: "Termina de iniciar sesión en la página de {company}."
+  fa: "ورود را در صفحهٔ {company} تمام کنید."
+  fr: "Terminez la connexion sur la page de {company}."
+  he: "סיימו את הכניסה בדף של {company}."
+  hi: "{company} के पेज पर साइन इन पूरा करें।"
+  id: "Selesaikan proses masuk di halaman {company}."
+  it: "Completa l’accesso nella pagina di {company}."
+  ja: "{company} のページでサインインを完了してください。"
+  ko: "{company} 페이지에서 로그인을 완료하세요."
+  nl: "Rond het aanmelden af op de pagina van {company}."
+  pl: "Dokończ logowanie na stronie {company}."
+  pt: "Conclua o início de sessão na página da {company}."
+  pt-BR: "Conclua o login na página da {company}."
+  pt-PT: "Conclua o início de sessão na página da {company}."
+  ru: "Завершите вход на странице {company}."
+  sv: "Slutför inloggningen på sidan hos {company}."
+  sw: "Maliza kuingia kwenye ukurasa wa {company}."
+  th: "ลงชื่อเข้าใช้ให้เสร็จในหน้าของ {company}"
+  tr: "{company} sayfasında oturum açmayı tamamlayın."
+  uk: "Завершіть вхід на сторінці {company}."
+  vi: "Hoàn tất đăng nhập trên trang của {company}."
+  zh: "请在 {company} 的页面上完成登录。"
+  zh-HK: "請在 {company} 的頁面上完成登入。"

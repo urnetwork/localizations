@@ -1,0 +1,38 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Under that question: the login at {company} (OpenAI or xAI) ends on all the person's devices, and they then sign in again."
+source: "This ends the login at {company} on all your devices. Then you sign in again."
+platforms:
+  - android
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "سيُنهي هذا تسجيل الدخول لدى {company} على كل أجهزتك. ثم تسجّل الدخول من جديد."
+  cs: "Tím se ukončí přihlášení u {company} na všech vašich zařízeních. Pak se přihlásíte znovu."
+  de: "Damit endet die Anmeldung bei {company} auf allen Ihren Geräten. Danach melden Sie sich erneut an."
+  el: "Έτσι τερματίζεται η σύνδεση στην {company} σε όλες τις συσκευές σας. Μετά συνδέεστε ξανά."
+  en: "This ends the login at {company} on all your devices. Then you sign in again."
+  es: "Esto cierra la sesión en {company} en todos tus dispositivos. Luego vuelves a iniciar sesión."
+  es-419: "Esto cierra la sesión en {company} en todos tus dispositivos. Luego vuelves a iniciar sesión."
+  es-MX: "Esto cierra la sesión en {company} en todos tus dispositivos. Luego vuelves a iniciar sesión."
+  fa: "با این کار، ورود در {company} روی همهٔ دستگاه‌هایتان پایان می‌یابد. سپس دوباره وارد می‌شوید."
+  fr: "Cela met fin à la connexion chez {company} sur tous vos appareils. Vous vous reconnectez ensuite."
+  he: "פעולה זו מסיימת את הכניסה ב־{company} בכל המכשירים שלך. אחר כך נכנסים שוב."
+  hi: "इससे आपके सभी डिवाइस पर {company} का साइन-इन खत्म हो जाएगा। फिर आप दोबारा साइन इन करेंगे।"
+  id: "Ini mengakhiri login di {company} pada semua perangkat Anda. Lalu Anda masuk lagi."
+  it: "In questo modo l’accesso a {company} termina su tutti i tuoi dispositivi. Poi accedi di nuovo."
+  ja: "すべてのデバイスで {company} のログインが終了します。そのあと、もう一度サインインします。"
+  ko: "모든 기기에서 {company} 로그인이 종료됩니다. 그런 다음 다시 로그인합니다."
+  nl: "Hiermee eindigt de aanmelding bij {company} op al je apparaten. Daarna meld je je opnieuw aan."
+  pl: "To zakończy logowanie w {company} na wszystkich Twoich urządzeniach. Potem zalogujesz się ponownie."
+  pt: "Isto termina o início de sessão na {company} em todos os seus dispositivos. Depois, inicia sessão de novo."
+  pt-BR: "Isso encerra o login na {company} em todos os seus dispositivos. Depois, você entra de novo."
+  pt-PT: "Isto termina o início de sessão na {company} em todos os seus dispositivos. Depois, inicia sessão de novo."
+  ru: "Вход в {company} завершится на всех ваших устройствах. Затем вы войдёте снова."
+  sv: "Det avslutar inloggningen hos {company} på alla dina enheter. Sedan loggar du in igen."
+  sw: "Hii inamaliza kuingia kwenye {company} katika vifaa vyako vyote. Kisha unaingia tena."
+  th: "การดำเนินการนี้จะสิ้นสุดการลงชื่อเข้าใช้ที่ {company} บนอุปกรณ์ทุกเครื่องของคุณ จากนั้นคุณจะลงชื่อเข้าใช้อีกครั้ง"
+  tr: "Bu, tüm cihazlarınızda {company} oturumunu sonlandırır. Ardından yeniden oturum açarsınız."
+  uk: "Вхід у {company} завершиться на всіх ваших пристроях. Потім ви ввійдете знову."
+  vi: "Thao tác này kết thúc lần đăng nhập tại {company} trên mọi thiết bị của bạn. Sau đó bạn đăng nhập lại."
+  zh: "这会在你的所有设备上结束 {company} 的登录。然后你需要重新登录。"
+  zh-HK: "這會在你的所有裝置上結束 {company} 的登入。然後你需要重新登入。"
