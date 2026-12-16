@@ -1,0 +1,38 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on a confidential VM (a sealed machine) in the person's own Google Cloud project {account}. Google Cloud and Google are product and company names."
+source: "Your data lives on your confidential VM in Google Cloud project {account}. It's sealed: Google sees its sizes and timing, never what's in it."
+platforms:
+  - android
+placeholders:
+  - name: account
+    type: string
+localizations:
+  ar: "بياناتك موجودة على جهازك الافتراضي السري في مشروع Google Cloud {account}. إنها مختومة: ترى Google أحجامها وتوقيتها، ولا ترى محتواها أبدًا."
+  cs: "Vaše data jsou na vašem důvěrném virtuálním počítači v projektu Google Cloud {account}. Jsou zapečetěná: Google vidí jejich velikost a časování, nikdy obsah."
+  de: "Deine Daten liegen auf deiner vertraulichen VM im Google-Cloud-Projekt {account}. Sie sind versiegelt: Google sieht Größen und Zeitpunkte, nie den Inhalt."
+  el: "Τα δεδομένα σας βρίσκονται στο εμπιστευτικό VM σας στο έργο Google Cloud {account}. Είναι σφραγισμένα: η Google βλέπει μεγέθη και χρονισμό, ποτέ το περιεχόμενο."
+  en: "Your data lives on your confidential VM in Google Cloud project {account}. It's sealed: Google sees its sizes and timing, never what's in it."
+  es: "Tus datos están en tu VM confidencial del proyecto de Google Cloud {account}. Están sellados: Google ve sus tamaños y tiempos, nunca su contenido."
+  es-419: "Tus datos están en tu VM confidencial del proyecto de Google Cloud {account}. Están sellados: Google ve sus tamaños y tiempos, nunca su contenido."
+  es-MX: "Tus datos están en tu VM confidencial del proyecto de Google Cloud {account}. Están sellados: Google ve sus tamaños y tiempos, nunca su contenido."
+  fa: "داده‌های شما روی ماشین مجازی محرمانهٔ شما در پروژهٔ Google Cloud {account} است. مهروموم است: Google اندازه و زمان‌بندی را می‌بیند، نه محتوا را."
+  fr: "Vos données sont sur votre VM confidentielle du projet Google Cloud {account}. Elles sont scellées : Google voit leurs tailles et leur rythme, jamais leur contenu."
+  he: "הנתונים שלך נמצאים במכונה הווירטואלית החסויה שלך בפרויקט Google Cloud {account}. הם חתומים: Google רואה גדלים ותזמון, אף פעם לא את התוכן."
+  hi: "आपका डेटा Google Cloud प्रोजेक्ट {account} में आपकी गोपनीय VM पर है। यह सील है: Google इसका आकार और समय देखता है, अंदर क्या है कभी नहीं।"
+  id: "Data Anda ada di VM rahasia Anda di proyek Google Cloud {account}. Data tersegel: Google melihat ukuran dan waktunya, tidak pernah isinya."
+  it: "I tuoi dati si trovano sulla tua VM riservata nel progetto Google Cloud {account}. Sono sigillati: Google ne vede dimensioni e tempi, mai il contenuto."
+  ja: "データは Google Cloud プロジェクト {account} のコンフィデンシャル VM にあります。封印されているため、Google に見えるのはサイズとタイミングだけで、中身は見えません。"
+  ko: "데이터는 Google Cloud 프로젝트 {account}의 컨피덴셜 VM에 있습니다. 봉인되어 있어 Google은 크기와 시점만 볼 수 있고 내용은 볼 수 없습니다."
+  nl: "Je gegevens staan op je vertrouwelijke VM in Google Cloud-project {account}. Ze zijn verzegeld: Google ziet de grootte en timing, nooit de inhoud."
+  pl: "Twoje dane są na Twojej poufnej maszynie wirtualnej w projekcie Google Cloud {account}. Są zapieczętowane: Google widzi ich rozmiar i czas, nigdy zawartość."
+  pt: "Os seus dados estão na sua VM confidencial no projeto Google Cloud {account}. Estão selados: a Google vê tamanhos e tempos, nunca o conteúdo."
+  pt-BR: "Seus dados estão na sua VM confidencial no projeto do Google Cloud {account}. Estão selados: o Google vê tamanhos e horários, nunca o conteúdo."
+  pt-PT: "Os seus dados estão na sua VM confidencial no projeto Google Cloud {account}. Estão selados: a Google vê tamanhos e tempos, nunca o conteúdo."
+  ru: "Ваши данные хранятся на вашей конфиденциальной ВМ в проекте Google Cloud {account}. Они запечатаны: Google видит размеры и время, но не содержимое."
+  sv: "Dina data finns på din konfidentiella VM i Google Cloud-projektet {account}. De är förseglade: Google ser storlekar och tidpunkter, aldrig innehållet."
+  sw: "Data yako iko kwenye VM yako ya siri katika mradi wa Google Cloud {account}. Imefungwa: Google huona ukubwa na muda wake, kamwe si yaliyomo."
+  th: "ข้อมูลของคุณอยู่บน Confidential VM ของคุณในโปรเจกต์ Google Cloud {account} ข้อมูลถูกปิดผนึก: Google เห็นแค่ขนาดและเวลา ไม่เห็นเนื้อหาเลย"
+  tr: "Verileriniz Google Cloud projesi {account} içindeki gizli VM'nizde durur. Mühürlüdür: Google boyutlarını ve zamanlamasını görür, içeriğini asla görmez."
+  uk: "Ваші дані зберігаються на вашій конфіденційній ВМ у проєкті Google Cloud {account}. Вони запечатані: Google бачить розміри й час, але не вміст."
+  vi: "Dữ liệu của bạn nằm trên VM bảo mật của bạn trong dự án Google Cloud {account}. Dữ liệu được niêm phong: Google chỉ thấy kích thước và thời điểm, không bao giờ thấy nội dung."
+  zh: "你的数据保存在你在 Google Cloud 项目 {account} 中的机密虚拟机上。它是密封的：Google 只能看到大小和时间，看不到内容。"
+  zh-HK: "你的資料保存在你在 Google Cloud 項目 {account} 中的機密虛擬機上。它是密封的：Google 只能看到大小和時間，看不到內容。"

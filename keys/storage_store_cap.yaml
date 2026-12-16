@@ -1,0 +1,40 @@
+description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): this device holds the network's store, {size}, under a cap of {cap} (sizes such as 1.2 GB and 50 GB) the person set."
+source: "This device holds {size}, capped at {cap}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+  - name: cap
+    type: string
+localizations:
+  ar: "يحتفظ هذا الجهاز بـ {size}، بحدّ أقصى {cap}"
+  cs: "Toto zařízení uchovává {size}, s limitem {cap}"
+  de: "Dieses Gerät hält {size}, begrenzt auf {cap}"
+  el: "Αυτή η συσκευή κρατά {size}, με όριο {cap}"
+  en: "This device holds {size}, capped at {cap}"
+  es: "Este dispositivo guarda {size}, con un límite de {cap}"
+  es-419: "Este dispositivo guarda {size}, con un límite de {cap}"
+  es-MX: "Este dispositivo guarda {size}, con un límite de {cap}"
+  fa: "این دستگاه {size} نگه می‌دارد، با سقف {cap}"
+  fr: "Cet appareil conserve {size}, plafonné à {cap}"
+  he: "המכשיר הזה מחזיק {size}, עם מגבלה של {cap}"
+  hi: "यह डिवाइस {size} रखता है, {cap} की सीमा के साथ"
+  id: "Perangkat ini menyimpan {size}, dibatasi {cap}"
+  it: "Questo dispositivo conserva {size}, con un limite di {cap}"
+  ja: "このデバイスは {size} を保持しています（上限 {cap}）"
+  ko: "이 기기가 {size}를 보관합니다(한도 {cap})"
+  nl: "Dit apparaat bewaart {size}, met een limiet van {cap}"
+  pl: "To urządzenie przechowuje {size}, z limitem {cap}"
+  pt: "Este dispositivo guarda {size}, com limite de {cap}"
+  pt-BR: "Este dispositivo guarda {size}, com limite de {cap}"
+  pt-PT: "Este dispositivo guarda {size}, com limite de {cap}"
+  ru: "Это устройство хранит {size}, ограничение {cap}"
+  sv: "Den här enheten lagrar {size}, med taket {cap}"
+  sw: "Kifaa hiki kinahifadhi {size}, kikomo ni {cap}"
+  th: "อุปกรณ์นี้เก็บ {size} จำกัดที่ {cap}"
+  tr: "Bu cihaz {size} tutuyor, sınır {cap}"
+  uk: "Цей пристрій зберігає {size}, обмеження {cap}"
+  vi: "Thiết bị này giữ {size}, giới hạn {cap}"
+  zh: "此设备保存 {size}，上限为 {cap}"
+  zh-HK: "此裝置保存 {size}，上限為 {cap}"

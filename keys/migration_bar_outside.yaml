@@ -1,0 +1,38 @@
+description: "The migration bar (ST1 in DESIGN-UI.md) when the app knows only how much content ({size}, such as 1.2 GB) is outside the network's current store, not yet which repos. The bar's button, Move, opens the migration wizard."
+source: "{size} isn't in your network's current store yet"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "{size} ليست في مخزن شبكتك الحالي بعد"
+  cs: "{size} ještě není v aktuálním úložišti vaší sítě"
+  de: "{size} sind noch nicht im aktuellen Speicher deines Netzwerks"
+  el: "{size} δεν βρίσκονται ακόμη στον τρέχοντα χώρο αποθήκευσης του δικτύου σας"
+  en: "{size} isn't in your network's current store yet"
+  es: "{size} aún no está en el almacenamiento actual de tu red"
+  es-419: "{size} aún no está en el almacenamiento actual de tu red"
+  es-MX: "{size} aún no está en el almacenamiento actual de tu red"
+  fa: "{size} هنوز در فضای ذخیره‌سازی فعلی شبکه‌تان نیست"
+  fr: "{size} ne sont pas encore dans le stockage actuel de votre réseau"
+  he: "{size} עדיין לא נמצאים באחסון הנוכחי של הרשת שלך"
+  hi: "{size} अभी आपके नेटवर्क के मौजूदा स्टोर में नहीं है"
+  id: "{size} belum ada di penyimpanan jaringan Anda saat ini"
+  it: "{size} non sono ancora nell'archivio attuale della tua rete"
+  ja: "{size} はまだネットワークの現在のストアにありません"
+  ko: "{size}가 아직 네트워크의 현재 저장소에 없습니다"
+  nl: "{size} staat nog niet in de huidige opslag van je netwerk"
+  pl: "{size} nie ma jeszcze w bieżącym magazynie Twojej sieci"
+  pt: "{size} ainda não está no armazenamento atual da sua rede"
+  pt-BR: "{size} ainda não está no armazenamento atual da sua rede"
+  pt-PT: "{size} ainda não está no armazenamento atual da sua rede"
+  ru: "{size} ещё не в текущем хранилище вашей сети"
+  sv: "{size} finns inte i ditt nätverks nuvarande lagring än"
+  sw: "{size} bado haipo kwenye hifadhi ya sasa ya mtandao wako"
+  th: "{size} ยังไม่อยู่ในที่จัดเก็บปัจจุบันของเครือข่ายคุณ"
+  tr: "{size} henüz ağınızın geçerli deposunda değil"
+  uk: "{size} ще не в поточному сховищі вашої мережі"
+  vi: "{size} chưa có trong kho lưu trữ hiện tại của mạng bạn"
+  zh: "{size} 尚未在你网络当前的存储中"
+  zh-HK: "{size} 尚未在你網絡目前的儲存空間中"

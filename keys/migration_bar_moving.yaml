@@ -1,0 +1,42 @@
+description: "The migration bar (ST1 in DESIGN-UI.md) while content moves to the store's holder {destination}: {moved} and {total} are sizes such as 0.4 GB and 1.2 GB. The bar's button, Open, opens the move's progress."
+source: "Moving to {destination}: {moved} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: destination
+    type: string
+  - name: moved
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "جارٍ النقل إلى {destination}: {moved} من {total}"
+  cs: "Přesun na {destination}: {moved} z {total}"
+  de: "Wird nach {destination} verschoben: {moved} von {total}"
+  el: "Μεταφορά στο {destination}: {moved} από {total}"
+  en: "Moving to {destination}: {moved} of {total}"
+  es: "Moviendo a {destination}: {moved} de {total}"
+  es-419: "Moviendo a {destination}: {moved} de {total}"
+  es-MX: "Moviendo a {destination}: {moved} de {total}"
+  fa: "در حال انتقال به {destination}: {moved} از {total}"
+  fr: "Déplacement vers {destination} : {moved} sur {total}"
+  he: "מעביר אל {destination}: {moved} מתוך {total}"
+  hi: "{destination} पर ले जाया जा रहा है: {total} में से {moved}"
+  id: "Memindahkan ke {destination}: {moved} dari {total}"
+  it: "Spostamento su {destination}: {moved} di {total}"
+  ja: "{destination} に移動中: {total} 中 {moved}"
+  ko: "{destination}(으)로 이동 중: {total} 중 {moved}"
+  nl: "Verplaatsen naar {destination}: {moved} van {total}"
+  pl: "Przenoszenie na {destination}: {moved} z {total}"
+  pt: "A mover para {destination}: {moved} de {total}"
+  pt-BR: "Movendo para {destination}: {moved} de {total}"
+  pt-PT: "A mover para {destination}: {moved} de {total}"
+  ru: "Перенос на {destination}: {moved} из {total}"
+  sv: "Flyttar till {destination}: {moved} av {total}"
+  sw: "Inahamishia {destination}: {moved} kati ya {total}"
+  th: "กำลังย้ายไปที่ {destination}: {moved} จาก {total}"
+  tr: "{destination} cihazına taşınıyor: {total} içinden {moved}"
+  uk: "Перенесення на {destination}: {moved} з {total}"
+  vi: "Đang chuyển sang {destination}: {moved} / {total}"
+  zh: "正在移动到 {destination}：{moved} / {total}"
+  zh-HK: "正在移動到 {destination}：{moved} / {total}"

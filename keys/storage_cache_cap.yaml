@@ -1,0 +1,40 @@
+description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): another device holds the network's store; this device keeps a cache of it, {size} of its cap {cap} (sizes such as 400 MB and 2 GB)."
+source: "This device's cache: {size} of {cap}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+  - name: cap
+    type: string
+localizations:
+  ar: "ذاكرة التخزين المؤقت لهذا الجهاز: {size} من {cap}"
+  cs: "Mezipaměť tohoto zařízení: {size} z {cap}"
+  de: "Cache dieses Geräts: {size} von {cap}"
+  el: "Κρυφή μνήμη αυτής της συσκευής: {size} από {cap}"
+  en: "This device's cache: {size} of {cap}"
+  es: "Caché de este dispositivo: {size} de {cap}"
+  es-419: "Caché de este dispositivo: {size} de {cap}"
+  es-MX: "Caché de este dispositivo: {size} de {cap}"
+  fa: "حافظهٔ نهان این دستگاه: {size} از {cap}"
+  fr: "Cache de cet appareil : {size} sur {cap}"
+  he: "המטמון של המכשיר הזה: {size} מתוך {cap}"
+  hi: "इस डिवाइस का कैश: {cap} में से {size}"
+  id: "Cache perangkat ini: {size} dari {cap}"
+  it: "Cache di questo dispositivo: {size} di {cap}"
+  ja: "このデバイスのキャッシュ: {cap} 中 {size}"
+  ko: "이 기기의 캐시: {cap} 중 {size}"
+  nl: "Cache van dit apparaat: {size} van {cap}"
+  pl: "Pamięć podręczna tego urządzenia: {size} z {cap}"
+  pt: "Cache deste dispositivo: {size} de {cap}"
+  pt-BR: "Cache deste dispositivo: {size} de {cap}"
+  pt-PT: "Cache deste dispositivo: {size} de {cap}"
+  ru: "Кеш этого устройства: {size} из {cap}"
+  sv: "Den här enhetens cache: {size} av {cap}"
+  sw: "Akiba ya kifaa hiki: {size} kati ya {cap}"
+  th: "แคชของอุปกรณ์นี้: {size} จาก {cap}"
+  tr: "Bu cihazın önbelleği: {cap} içinden {size}"
+  uk: "Кеш цього пристрою: {size} з {cap}"
+  vi: "Bộ nhớ đệm của thiết bị này: {size} / {cap}"
+  zh: "此设备的缓存：{size} / {cap}"
+  zh-HK: "此裝置的快取：{size} / {cap}"

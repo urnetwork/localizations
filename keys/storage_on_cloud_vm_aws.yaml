@@ -1,0 +1,40 @@
+description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on {holder}, a virtual machine the person runs in their own AWS account {account}. AWS is a product name."
+source: "On {holder}, your VM in AWS account {account}"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+  - name: account
+    type: string
+localizations:
+  ar: "على {holder}، جهازك الافتراضي في حساب AWS {account}"
+  cs: "Na {holder}, vašem virtuálním počítači v účtu AWS {account}"
+  de: "Auf {holder}, deiner VM im AWS-Konto {account}"
+  el: "Στο {holder}, το VM σας στον λογαριασμό AWS {account}"
+  en: "On {holder}, your VM in AWS account {account}"
+  es: "En {holder}, tu VM en la cuenta de AWS {account}"
+  es-419: "En {holder}, tu VM en la cuenta de AWS {account}"
+  es-MX: "En {holder}, tu VM en la cuenta de AWS {account}"
+  fa: "روی {holder}، ماشین مجازی شما در حساب AWS {account}"
+  fr: "Sur {holder}, votre VM dans le compte AWS {account}"
+  he: "ב-{holder}, המכונה הווירטואלית שלך בחשבון AWS {account}"
+  hi: "{holder} पर, AWS खाते {account} में आपकी VM"
+  id: "Di {holder}, VM Anda di akun AWS {account}"
+  it: "Su {holder}, la tua VM nell'account AWS {account}"
+  ja: "{holder}（AWS アカウント {account} の VM）上"
+  ko: "{holder}(AWS 계정 {account}의 VM)에"
+  nl: "Op {holder}, je VM in AWS-account {account}"
+  pl: "Na {holder}, Twojej maszynie wirtualnej na koncie AWS {account}"
+  pt: "Em {holder}, a sua VM na conta AWS {account}"
+  pt-BR: "Em {holder}, sua VM na conta da AWS {account}"
+  pt-PT: "Em {holder}, a sua VM na conta AWS {account}"
+  ru: "На {holder}, вашей ВМ в аккаунте AWS {account}"
+  sv: "På {holder}, din VM i AWS-kontot {account}"
+  sw: "Kwenye {holder}, VM yako katika akaunti ya AWS {account}"
+  th: "บน {holder} VM ของคุณในบัญชี AWS {account}"
+  tr: "{holder} üzerinde, AWS hesabı {account} içindeki VM'nizde"
+  uk: "На {holder}, вашій ВМ в обліковому записі AWS {account}"
+  vi: "Trên {holder}, VM của bạn trong tài khoản AWS {account}"
+  zh: "在 {holder} 上，你在 AWS 账户 {account} 中的虚拟机"
+  zh-HK: "在 {holder} 上，你在 AWS 帳戶 {account} 中的虛擬機"

@@ -1,0 +1,38 @@
+description: "Storage's notice (ST2 in DESIGN-UI.md): the device {holder} that holds the network's data has reached its storage cap, so new files, mail and history are not saved until there is room."
+source: "Storage full on {holder}"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+localizations:
+  ar: "التخزين ممتلئ على {holder}"
+  cs: "Úložiště na {holder} je plné"
+  de: "Speicher auf {holder} ist voll"
+  el: "Ο χώρος αποθήκευσης στο {holder} είναι γεμάτος"
+  en: "Storage full on {holder}"
+  es: "Almacenamiento lleno en {holder}"
+  es-419: "Almacenamiento lleno en {holder}"
+  es-MX: "Almacenamiento lleno en {holder}"
+  fa: "فضای ذخیره‌سازی روی {holder} پر است"
+  fr: "Stockage plein sur {holder}"
+  he: "האחסון ב-{holder} מלא"
+  hi: "{holder} पर स्टोरेज भर गया है"
+  id: "Penyimpanan penuh di {holder}"
+  it: "Spazio pieno su {holder}"
+  ja: "{holder} のストレージがいっぱいです"
+  ko: "{holder}의 저장 공간이 가득 찼습니다"
+  nl: "Opslag vol op {holder}"
+  pl: "Pamięć na {holder} jest pełna"
+  pt: "Armazenamento cheio em {holder}"
+  pt-BR: "Armazenamento cheio em {holder}"
+  pt-PT: "Armazenamento cheio em {holder}"
+  ru: "Хранилище на {holder} заполнено"
+  sv: "Lagringen på {holder} är full"
+  sw: "Hifadhi imejaa kwenye {holder}"
+  th: "พื้นที่จัดเก็บบน {holder} เต็มแล้ว"
+  tr: "{holder} üzerinde depolama dolu"
+  uk: "Сховище на {holder} заповнене"
+  vi: "Bộ nhớ trên {holder} đã đầy"
+  zh: "{holder} 上的存储空间已满"
+  zh-HK: "{holder} 上的儲存空間已滿"

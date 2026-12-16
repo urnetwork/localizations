@@ -1,0 +1,40 @@
+description: "The migration bar (ST1 in DESIGN-UI.md) in quieter words, for a repo the person chose to skip in the migration wizard: the repo {repo} still lives only on the device {source}. The bar's button, Review, opens it."
+source: "{repo} is still only on {source}"
+platforms:
+  - android
+placeholders:
+  - name: repo
+    type: string
+  - name: source
+    type: string
+localizations:
+  ar: "{repo} لا يزال على {source} فقط"
+  cs: "{repo} je stále jen na {source}"
+  de: "{repo} ist noch immer nur auf {source}"
+  el: "Το {repo} βρίσκεται ακόμη μόνο στο {source}"
+  en: "{repo} is still only on {source}"
+  es: "{repo} sigue solo en {source}"
+  es-419: "{repo} sigue solo en {source}"
+  es-MX: "{repo} sigue solo en {source}"
+  fa: "{repo} هنوز فقط روی {source} است"
+  fr: "{repo} est toujours uniquement sur {source}"
+  he: "{repo} עדיין נמצא רק ב-{source}"
+  hi: "{repo} अभी भी सिर्फ़ {source} पर है"
+  id: "{repo} masih hanya ada di {source}"
+  it: "{repo} è ancora solo su {source}"
+  ja: "{repo} はまだ {source} にしかありません"
+  ko: "{repo}은(는) 아직 {source}에만 있습니다"
+  nl: "{repo} staat nog steeds alleen op {source}"
+  pl: "{repo} jest nadal tylko na {source}"
+  pt: "{repo} continua só em {source}"
+  pt-BR: "{repo} ainda está só em {source}"
+  pt-PT: "{repo} continua só em {source}"
+  ru: "{repo} по-прежнему только на {source}"
+  sv: "{repo} finns fortfarande bara på {source}"
+  sw: "{repo} bado ipo kwenye {source} pekee"
+  th: "{repo} ยังอยู่บน {source} เท่านั้น"
+  tr: "{repo} hâlâ yalnızca {source} üzerinde"
+  uk: "{repo} досі лише на {source}"
+  vi: "{repo} vẫn chỉ có trên {source}"
+  zh: "{repo} 仍然只在 {source} 上"
+  zh-HK: "{repo} 仍然只在 {source} 上"

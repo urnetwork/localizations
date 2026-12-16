@@ -1,0 +1,38 @@
+description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): another device holds the network's store; this device keeps a cache of it, {size} (such as 400 MB), with no cap."
+source: "This device's cache: {size}, with no cap"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "ذاكرة التخزين المؤقت لهذا الجهاز: {size}، بلا حدّ أقصى"
+  cs: "Mezipaměť tohoto zařízení: {size}, bez limitu"
+  de: "Cache dieses Geräts: {size}, ohne Obergrenze"
+  el: "Κρυφή μνήμη αυτής της συσκευής: {size}, χωρίς όριο"
+  en: "This device's cache: {size}, with no cap"
+  es: "Caché de este dispositivo: {size}, sin límite"
+  es-419: "Caché de este dispositivo: {size}, sin límite"
+  es-MX: "Caché de este dispositivo: {size}, sin límite"
+  fa: "حافظهٔ نهان این دستگاه: {size}، بدون سقف"
+  fr: "Cache de cet appareil : {size}, sans plafond"
+  he: "המטמון של המכשיר הזה: {size}, ללא מגבלה"
+  hi: "इस डिवाइस का कैश: {size}, बिना किसी सीमा के"
+  id: "Cache perangkat ini: {size}, tanpa batas"
+  it: "Cache di questo dispositivo: {size}, senza limite"
+  ja: "このデバイスのキャッシュ: {size}（上限なし）"
+  ko: "이 기기의 캐시: {size}(한도 없음)"
+  nl: "Cache van dit apparaat: {size}, zonder limiet"
+  pl: "Pamięć podręczna tego urządzenia: {size}, bez limitu"
+  pt: "Cache deste dispositivo: {size}, sem limite"
+  pt-BR: "Cache deste dispositivo: {size}, sem limite"
+  pt-PT: "Cache deste dispositivo: {size}, sem limite"
+  ru: "Кеш этого устройства: {size}, без ограничения"
+  sv: "Den här enhetens cache: {size}, utan tak"
+  sw: "Akiba ya kifaa hiki: {size}, bila kikomo"
+  th: "แคชของอุปกรณ์นี้: {size} ไม่มีขีดจำกัด"
+  tr: "Bu cihazın önbelleği: {size}, sınır yok"
+  uk: "Кеш цього пристрою: {size}, без обмеження"
+  vi: "Bộ nhớ đệm của thiết bị này: {size}, không giới hạn"
+  zh: "此设备的缓存：{size}，无上限"
+  zh-HK: "此裝置的快取：{size}，無上限"
