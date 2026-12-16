@@ -1,6 +1,7 @@
 description: "Browser extension popup, status line at its foot: the kill switch keeps the extension's proxy set although the proxy failed three health checks in a row, so this browser is offline until the proxy answers or the user disconnects. Short."
 source: "Proxy not answering"
-platforms:
+platforms: []
+deprecated:
   - web
 localizations:
   ar: "الوكيل لا يستجيب"
