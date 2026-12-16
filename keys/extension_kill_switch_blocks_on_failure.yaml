@@ -1,6 +1,7 @@
 description: "Browser extension popup, subtitle under the Kill switch toggle while it is on: if the proxy fails, the browser's traffic stops instead of going out without URnetwork. Short."
 source: "Blocks traffic on failure"
-platforms:
+platforms: []
+deprecated:
   - web
 localizations:
   ar: "يحجب حركة البيانات عند حدوث عطل"
