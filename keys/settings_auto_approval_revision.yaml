@@ -1,0 +1,40 @@
+description: "Signed disclosure locale and exact revision printed alongside its version."
+source: "{locale}, revision {revision}"
+platforms:
+  - android
+placeholders:
+  - name: locale
+    type: string
+  - name: revision
+    type: string
+localizations:
+  ar: "{locale}، المراجعة {revision}"
+  cs: "{locale}, revize {revision}"
+  de: "{locale}, Revision {revision}"
+  el: "{locale}, αναθεώρηση {revision}"
+  en: "{locale}, revision {revision}"
+  es: "{locale}, revisión {revision}"
+  es-419: "{locale}, revisión {revision}"
+  es-MX: "{locale}, revisión {revision}"
+  fa: "{locale}، بازبینی {revision}"
+  fr: "{locale}, révision {revision}"
+  he: "{locale}, מהדורה {revision}"
+  hi: "{locale}, संशोधन {revision}"
+  id: "{locale}, revisi {revision}"
+  it: "{locale}, revisione {revision}"
+  ja: "{locale}、改訂 {revision}"
+  ko: "{locale}, 개정 {revision}"
+  nl: "{locale}, revisie {revision}"
+  pl: "{locale}, rewizja {revision}"
+  pt: "{locale}, revisão {revision}"
+  pt-BR: "{locale}, revisão {revision}"
+  pt-PT: "{locale}, revisão {revision}"
+  ru: "{locale}, редакция {revision}"
+  sv: "{locale}, revision {revision}"
+  sw: "{locale}, marekebisho {revision}"
+  th: "{locale} ฉบับแก้ไข {revision}"
+  tr: "{locale}, düzeltme {revision}"
+  uk: "{locale}, редакція {revision}"
+  vi: "{locale}, lần sửa đổi {revision}"
+  zh: "{locale}，修订 {revision}"
+  zh-HK: "{locale}，修訂 {revision}"
