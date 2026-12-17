@@ -1,0 +1,11 @@
+description: "ur.io payment screens (the Pro upgrade sheet, onboarding, the offer, the free trial, data packs, Buy data, the gift card start): a keyed checkout, order or invoice start ended without an answer (the sdk's outcome_unknown or in_progress). The session or order it may have opened was never shown, so nobody can pay it: nothing was charged, and a new attempt is safe."
+source: "We couldn't confirm checkout started. Nothing was charged, so you can try again."
+platforms:
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من بدء الدفع. لم يُخصم أي مبلغ، لذا يمكنك المحاولة مرة أخرى."
+  de: "Wir konnten nicht bestätigen, dass der Bezahlvorgang gestartet wurde. Es wurde nichts berechnet, du kannst es also erneut versuchen."
+  en: "We couldn't confirm checkout started. Nothing was charged, so you can try again."
+  es: "No pudimos confirmar que se inició el pago. No se cobró nada, así que puedes intentarlo de nuevo."
+  ru: "Не удалось подтвердить, что оформление оплаты началось. Ничего не списано, поэтому можно попробовать снова."
+  zh: "无法确认结账是否已开始。未产生任何扣款，您可以重试。"

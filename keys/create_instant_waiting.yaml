@@ -1,0 +1,39 @@
+description: "Instant (recovery phrase) sign-up, as the screen opens: the sdk reports a sign-up still waiting to resume (pendingSignUp; on the web, the pending record shared by tabs). The form is locked to the waiting sign-up's terms, product-updates switch and referral code, and trying again finishes it and shows its phrase."
+source: "Your account may already be created. To finish, try again without changing anything: its recovery phrase will be shown."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "ربما أُنشئ حسابك بالفعل. للإنهاء، حاول مرة أخرى دون تغيير أي شيء: ستظهر عبارة الاسترداد الخاصة به."
+  cs: "Váš účet už možná byl vytvořen. Pro dokončení to zkuste znovu a nic neměňte: zobrazí se jeho seed fráze."
+  de: "Dein Konto wurde möglicherweise schon erstellt. Versuche es zum Abschließen erneut, ohne etwas zu ändern: Seine Seedphrase wird dann angezeigt."
+  el: "Ο λογαριασμός σας μπορεί να έχει ήδη δημιουργηθεί. Για να ολοκληρώσετε, δοκιμάστε ξανά χωρίς να αλλάξετε τίποτα: θα εμφανιστεί η φράση ανάκτησής του."
+  en: "Your account may already be created. To finish, try again without changing anything: its recovery phrase will be shown."
+  es: "Es posible que tu cuenta ya se haya creado. Para terminar, inténtalo de nuevo sin cambiar nada: se mostrará su frase semilla."
+  es-419: "Es posible que tu cuenta ya se haya creado. Para terminar, inténtalo de nuevo sin cambiar nada: se mostrará su frase semilla."
+  es-MX: "Es posible que tu cuenta ya se haya creado. Para terminar, inténtalo de nuevo sin cambiar nada: se mostrará su frase semilla."
+  fa: "ممکن است حساب شما از قبل ایجاد شده باشد. برای تکمیل، بدون تغییر چیزی دوباره امتحان کنید: عبارت بازیابی آن نمایش داده می‌شود."
+  fr: "Votre compte a peut-être déjà été créé. Pour terminer, réessayez sans rien modifier : sa phrase de récupération s’affichera."
+  he: "ייתכן שהחשבון שלכם כבר נוצר. כדי לסיים, נסו שוב בלי לשנות דבר: ביטוי הסיד שלו יוצג."
+  hi: "हो सकता है कि आपका खाता पहले ही बन गया हो। पूरा करने के लिए, कुछ भी बदले बिना फिर से कोशिश करें: उसका सीड फ़्रेज़ दिखाया जाएगा।"
+  id: "Akun Anda mungkin sudah dibuat. Untuk menyelesaikan, coba lagi tanpa mengubah apa pun: frasa pemulihannya akan ditampilkan."
+  it: "Il tuo account potrebbe essere già stato creato. Per completare, riprova senza modificare nulla: verrà mostrata la sua frase seed."
+  ja: "アカウントはすでに作成されている可能性があります。完了するには、何も変更せずにもう一度お試しください。そのシードフレーズが表示されます。"
+  ko: "계정이 이미 생성되었을 수 있습니다. 완료하려면 아무것도 바꾸지 말고 다시 시도하세요. 해당 계정의 시드 문구가 표시됩니다."
+  nl: "Je account is misschien al aangemaakt. Probeer het om af te ronden opnieuw zonder iets te wijzigen: de seedphrase ervan wordt dan getoond."
+  pl: "Twoje konto mogło już zostać utworzone. Aby dokończyć, spróbuj ponownie, niczego nie zmieniając: zobaczysz jego frazę seed."
+  pt: "A sua conta pode já ter sido criada. Para concluir, tente novamente sem alterar nada: a frase-semente dela será mostrada."
+  pt-BR: "Sua conta talvez já tenha sido criada. Para concluir, tente de novo sem mudar nada: a frase-semente dela será exibida."
+  pt-PT: "A sua conta pode já ter sido criada. Para concluir, tente novamente sem alterar nada: a frase-semente dela será mostrada."
+  ru: "Возможно, ваш аккаунт уже создан. Чтобы завершить, попробуйте ещё раз, ничего не меняя: будет показана его сид-фраза."
+  sv: "Ditt konto kan redan ha skapats. Försök igen utan att ändra något för att slutföra: dess seedfras visas då."
+  sw: "Huenda akaunti yako tayari imeundwa. Ili kumaliza, jaribu tena bila kubadilisha chochote: kifungu chake cha seed kitaonyeshwa."
+  th: "บัญชีของคุณอาจสร้างไว้แล้ว หากต้องการดำเนินการให้เสร็จ ให้ลองอีกครั้งโดยไม่ต้องเปลี่ยนแปลงอะไร ระบบจะแสดงวลีกู้คืนของบัญชีนั้น"
+  tr: "Hesabınız zaten oluşturulmuş olabilir. Tamamlamak için hiçbir şeyi değiştirmeden tekrar deneyin: kurtarma ifadesi gösterilecek."
+  uk: "Можливо, ваш обліковий запис уже створено. Щоб завершити, спробуйте ще раз, нічого не змінюючи: буде показано його сід-фразу."
+  vi: "Tài khoản của bạn có thể đã được tạo. Để hoàn tất, hãy thử lại mà không thay đổi gì: cụm từ khôi phục của nó sẽ hiển thị."
+  zh: "您的账户可能已经创建。要完成操作，请重试且不要更改任何内容：将显示它的助记词。"
+  zh-HK: "你的帳戶可能已經建立。要完成操作，請重試且不要更改任何內容：將顯示它的助記詞。"

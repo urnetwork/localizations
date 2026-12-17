@@ -1,0 +1,38 @@
+description: "Account, after a restart: a new account's sign-in was saved before its recovery phrase was confirmed as saved, and the phrase itself is never kept (owner decision 10). Shown with Show recovery phrase."
+source: "You haven't confirmed that you saved your recovery phrase. Without it, you can't recover this account."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "لم تؤكد أنك حفظت عبارة الاسترداد. بدونها، لا يمكنك استرداد هذا الحساب."
+  cs: "Nepotvrdili jste, že jste si uložili seed frázi. Bez ní tento účet neobnovíte."
+  de: "Du hast nicht bestätigt, dass du deine Seedphrase gespeichert hast. Ohne sie kannst du dieses Konto nicht wiederherstellen."
+  el: "Δεν έχετε επιβεβαιώσει ότι αποθηκεύσατε τη φράση ανάκτησης. Χωρίς αυτήν, δεν μπορείτε να ανακτήσετε αυτόν τον λογαριασμό."
+  en: "You haven't confirmed that you saved your recovery phrase. Without it, you can't recover this account."
+  es: "No has confirmado que guardaste tu frase semilla. Sin ella, no puedes recuperar esta cuenta."
+  es-419: "No has confirmado que guardaste tu frase semilla. Sin ella, no puedes recuperar esta cuenta."
+  es-MX: "No has confirmado que guardaste tu frase semilla. Sin ella, no puedes recuperar esta cuenta."
+  fa: "تأیید نکرده‌اید که عبارت بازیابی خود را ذخیره کرده‌اید. بدون آن نمی‌توانید این حساب را بازیابی کنید."
+  fr: "Vous n’avez pas confirmé avoir enregistré votre phrase de récupération. Sans elle, vous ne pouvez pas récupérer ce compte."
+  he: "לא אישרתם ששמרתם את ביטוי הסיד. בלעדיו לא תוכלו לשחזר את החשבון הזה."
+  hi: "आपने पुष्टि नहीं की है कि आपने अपना सीड फ़्रेज़ सहेज लिया है। इसके बिना आप इस खाते को वापस नहीं पा सकते।"
+  id: "Anda belum mengonfirmasi bahwa frasa pemulihan sudah disimpan. Tanpa frasa itu, Anda tidak dapat memulihkan akun ini."
+  it: "Non hai confermato di aver salvato la tua frase seed. Senza di essa, non puoi recuperare questo account."
+  ja: "シードフレーズを保存したことがまだ確認されていません。シードフレーズがないと、このアカウントを復元できません。"
+  ko: "시드 문구를 저장했는지 아직 확인하지 않았습니다. 시드 문구가 없으면 이 계정을 복구할 수 없습니다."
+  nl: "Je hebt niet bevestigd dat je je seedphrase hebt opgeslagen. Zonder die seedphrase kun je dit account niet herstellen."
+  pl: "Nie potwierdzono zapisania frazy seed. Bez niej nie odzyskasz tego konta."
+  pt: "Ainda não confirmou que guardou a sua frase-semente. Sem ela, não pode recuperar esta conta."
+  pt-BR: "Você ainda não confirmou que salvou sua frase-semente. Sem ela, não é possível recuperar esta conta."
+  pt-PT: "Ainda não confirmou que guardou a sua frase-semente. Sem ela, não pode recuperar esta conta."
+  ru: "Вы не подтвердили, что сохранили сид-фразу. Без неё восстановить этот аккаунт нельзя."
+  sv: "Du har inte bekräftat att du har sparat din seedfras. Utan den kan du inte återställa det här kontot."
+  sw: "Hujathibitisha kuwa umehifadhi kifungu chako cha seed. Bila hicho, huwezi kurejesha akaunti hii."
+  th: "คุณยังไม่ได้ยืนยันว่าบันทึกวลีกู้คืนแล้ว หากไม่มีวลีนี้ คุณจะกู้คืนบัญชีนี้ไม่ได้"
+  tr: "Kurtarma ifadenizi kaydettiğinizi onaylamadınız. Bu ifade olmadan bu hesabı kurtaramazsınız."
+  uk: "Ви не підтвердили, що зберегли сід-фразу. Без неї цей обліковий запис не вдасться відновити."
+  vi: "Bạn chưa xác nhận đã lưu cụm từ khôi phục. Nếu không có nó, bạn không thể khôi phục tài khoản này."
+  zh: "您尚未确认已保存助记词。没有助记词，您将无法恢复此账户。"
+  zh-HK: "你尚未確認已儲存助記詞。沒有助記詞，你將無法復原此帳戶。"

@@ -3,6 +3,8 @@ source: "Check the phone number format. Use the country code and digits only, as
 platforms:
   - android
   - apple
+  - windows
+  - linux
 localizations:
   ar: "تحقق من تنسيق رقم الهاتف. استخدم رمز البلد والأرقام فقط، مثل +15551234567."
   cs: "Zkontrolujte formát telefonního čísla. Použijte předvolbu země a pouze číslice, například +15551234567."

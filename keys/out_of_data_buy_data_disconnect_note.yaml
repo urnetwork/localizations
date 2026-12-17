@@ -1,0 +1,40 @@
+description: "Shown when \"Buy data\" (out_of_data_buy_data) disconnects a tunnel that is holding traffic at the data limit before opening ur.io/buy-data (off-store builds). At the data limit a running tunnel holds all traffic, so the page could not load without disconnecting first. Not shown when the app is not connected. Short, one line."
+source: "You'll be disconnected so the page can load."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+  - web
+localizations:
+  ar: "سيُقطع اتصالك حتى تتمكن الصفحة من التحميل."
+  cs: "Připojení se přeruší, aby se stránka mohla načíst."
+  de: "Die Verbindung wird getrennt, damit die Seite laden kann."
+  el: "Θα αποσυνδεθείτε για να μπορέσει να φορτώσει η σελίδα."
+  en: "You'll be disconnected so the page can load."
+  es: "Se cerrará la conexión para que la página pueda cargarse."
+  es-419: "Se cerrará la conexión para que la página pueda cargarse."
+  es-MX: "Se cerrará la conexión para que la página pueda cargarse."
+  fa: "اتصال شما قطع می‌شود تا صفحه بتواند بارگیری شود."
+  fr: "La connexion sera coupée pour que la page puisse se charger."
+  he: "החיבור ינותק כדי שהדף יוכל להיטען."
+  hi: "पेज लोड हो सके, इसके लिए आपका कनेक्शन डिस्कनेक्ट कर दिया जाएगा।"
+  id: "Koneksi Anda akan diputus agar halaman dapat dimuat."
+  it: "La connessione verrà interrotta per consentire il caricamento della pagina."
+  ja: "ページを読み込めるように、接続を切断します。"
+  ko: "페이지를 불러올 수 있도록 연결이 해제됩니다."
+  nl: "De verbinding wordt verbroken zodat de pagina kan laden."
+  pl: "Połączenie zostanie przerwane, aby strona mogła się załadować."
+  pt: "A ligação será interrompida para que a página possa carregar."
+  pt-BR: "A conexão será interrompida para que a página possa carregar."
+  pt-PT: "A ligação será interrompida para que a página possa carregar."
+  ru: "Подключение будет разорвано, чтобы страница могла загрузиться."
+  sv: "Du kopplas från så att sidan kan läsas in."
+  sw: "Utatenganishwa ili ukurasa uweze kupakia."
+  th: "ระบบจะตัดการเชื่อมต่อเพื่อให้หน้าเว็บโหลดได้"
+  tr: "Sayfanın yüklenebilmesi için bağlantınız kesilecek."
+  uk: "Підключення буде розірвано, щоб сторінка могла завантажитися."
+  vi: "Bạn sẽ bị ngắt kết nối để trang có thể tải."
+  zh: "将断开连接，以便页面可以加载。"
+  zh-HK: "將斷開連接，讓頁面可以載入。"

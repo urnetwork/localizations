@@ -1,0 +1,42 @@
+description: "Delete account sheet: the warning's line for an App Store subscription that will bill again. {date} is the end of its current period, already formatted by the app (\"Jan 8, 2027\"), inserted as is."
+source: "Your App Store subscription renews on %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يتجدد اشتراكك في App Store في {date}."
+  cs: "Vaše předplatné v App Storu se obnoví {date}."
+  de: "Dein App-Store-Abo verlängert sich am {date}."
+  el: "Η συνδρομή σας στο App Store ανανεώνεται στις {date}."
+  en: "Your App Store subscription renews on {date}."
+  es: "Su suscripción del App Store se renueva el {date}."
+  es-419: "Su suscripción de App Store se renueva el {date}."
+  es-MX: "Tu suscripción de App Store se renueva el {date}."
+  fa: "اشتراک App Store شما در {date} تمدید می‌شود."
+  fr: "Votre abonnement App Store sera renouvelé le {date}."
+  he: "המינוי שלך ב-App Store מתחדש ב-{date}."
+  hi: "आपकी App Store सदस्यता {date} को नवीनीकृत होगी।"
+  id: "Langganan App Store Anda diperpanjang pada {date}."
+  it: "Il tuo abbonamento dell'App Store si rinnova il {date}."
+  ja: "App Store のサブスクリプションは {date} に更新されます。"
+  ko: "App Store 구독이 {date}에 갱신됩니다."
+  nl: "Je App Store-abonnement wordt verlengd op {date}."
+  pl: "Twoja subskrypcja w App Store odnowi się {date}."
+  pt: "A sua subscrição da App Store renova a {date}."
+  pt-BR: "Sua assinatura da App Store renova em {date}."
+  pt-PT: "A sua subscrição da App Store renova a {date}."
+  ru: "Продление вашей подписки в App Store: {date}."
+  sv: "Din prenumeration i App Store förnyas {date}."
+  sw: "Usajili wako wa App Store utasasishwa {date}."
+  th: "การสมัครสมาชิก App Store ของคุณจะต่ออายุในวันที่ {date}"
+  tr: "App Store aboneliğiniz {date} tarihinde yenilenecek."
+  uk: "Ваша підписка в App Store продовжиться {date}."
+  vi: "Gói đăng ký App Store của bạn sẽ gia hạn vào {date}."
+  zh: "你的 App Store 订阅将于 {date} 续订。"
+  zh-HK: "你的 App Store 訂閱將於 {date} 續訂。"

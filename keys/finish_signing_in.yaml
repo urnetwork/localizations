@@ -1,0 +1,38 @@
+description: "Button: repeats only the client step (registering this device) for an account whose token is saved but has no device client, after a failed client step or after a restart (owner decision 10). It never creates the account again."
+source: "Finish signing in"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "إكمال تسجيل الدخول"
+  cs: "Dokončit přihlášení"
+  de: "Anmeldung abschließen"
+  el: "Ολοκλήρωση σύνδεσης"
+  en: "Finish signing in"
+  es: "Terminar de iniciar sesión"
+  es-419: "Terminar de iniciar sesión"
+  es-MX: "Terminar de iniciar sesión"
+  fa: "تکمیل ورود"
+  fr: "Terminer la connexion"
+  he: "השלמת ההתחברות"
+  hi: "साइन इन पूरा करें"
+  id: "Selesaikan proses masuk"
+  it: "Completa l’accesso"
+  ja: "サインインを完了"
+  ko: "로그인 완료하기"
+  nl: "Aanmelden voltooien"
+  pl: "Dokończ logowanie"
+  pt: "Concluir início de sessão"
+  pt-BR: "Concluir login"
+  pt-PT: "Concluir início de sessão"
+  ru: "Завершить вход"
+  sv: "Slutför inloggningen"
+  sw: "Maliza kuingia"
+  th: "ลงชื่อเข้าใช้ให้เสร็จ"
+  tr: "Girişi tamamla"
+  uk: "Завершити вхід"
+  vi: "Hoàn tất đăng nhập"
+  zh: "完成登录"
+  zh-HK: "完成登入"

@@ -1,6 +1,7 @@
 description: "Browser extension popup, subtitle under the Kill switch toggle while it is off (its default): if the proxy fails, the browser's traffic can go out without URnetwork. Short."
 source: "Traffic may leak on failure"
-platforms:
+platforms: []
+deprecated:
   - web
 localizations:
   ar: "قد تتسرب حركة البيانات عند حدوث عطل"

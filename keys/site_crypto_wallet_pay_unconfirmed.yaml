@@ -1,0 +1,11 @@
+description: "ur.io USDC invoice panel: the browser wallet failed after it was asked to sign and send, so the transfer may have gone out; the QR and wallet buttons wait for the invoice's next status reads."
+source: "We couldn't confirm the payment was sent. Waiting for the network…"
+platforms:
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إرسال الدفعة. جارٍ انتظار الشبكة…"
+  de: "Wir konnten nicht bestätigen, dass die Zahlung gesendet wurde. Warten auf das Netzwerk…"
+  en: "We couldn't confirm the payment was sent. Waiting for the network…"
+  es: "No pudimos confirmar que se envió el pago. Esperando a la red…"
+  ru: "Не удалось подтвердить, что платёж отправлен. Ожидание сети…"
+  zh: "无法确认付款是否已发送。正在等待网络…"

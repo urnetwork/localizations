@@ -1,6 +1,8 @@
-description: "Muted note under the Use WireGuard / SOCKS / HTTPS proxy settings row: the row leaves the app for ur.io, and SOCKS and WireGuard proxies are part of the Pro plan (HTTPS is not)."
+description: "Retired (2026-12-15): the row became \"Use on a TV, console or router\" (use_on_tv_console_router_note). Was: Muted note under the Use WireGuard / SOCKS / HTTPS proxy settings row: the row leaves the app for ur.io, and SOCKS and WireGuard proxies are part of the Pro plan (HTTPS is not)."
 source: "Opens ur.io in your browser. SOCKS and WireGuard need Pro."
 platforms:
+  - apple
+deprecated:
   - android
   - apple
   - linux

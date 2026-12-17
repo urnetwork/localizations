@@ -1,0 +1,38 @@
+description: "Disconnect payout wallet, code step after a code request whose outcome was unknown: the button that asks for a new code once its hold (a minute) has passed. A new code voids the first."
+source: "Send a new code"
+platforms:
+  - android
+  - apple
+  - windows
+  - site
+localizations:
+  ar: "إرسال رمز جديد"
+  cs: "Poslat nový kód"
+  de: "Neuen Code senden"
+  el: "Αποστολή νέου κωδικού"
+  en: "Send a new code"
+  es: "Enviar un código nuevo"
+  es-419: "Enviar un código nuevo"
+  es-MX: "Enviar un código nuevo"
+  fa: "ارسال کد جدید"
+  fr: "Envoyer un nouveau code"
+  he: "שליחת קוד חדש"
+  hi: "नया कोड भेजें"
+  id: "Kirim kode baru"
+  it: "Invia un nuovo codice"
+  ja: "新しいコードを送信"
+  ko: "새 코드 보내기"
+  nl: "Nieuwe code sturen"
+  pl: "Wyślij nowy kod"
+  pt: "Enviar um novo código"
+  pt-BR: "Enviar um novo código"
+  pt-PT: "Enviar um novo código"
+  ru: "Отправить новый код"
+  sv: "Skicka en ny kod"
+  sw: "Tuma msimbo mpya"
+  th: "ส่งรหัสใหม่"
+  tr: "Yeni kod gönder"
+  uk: "Надіслати новий код"
+  vi: "Gửi mã mới"
+  zh: "发送新的验证码"
+  zh-HK: "發送新的驗證碼"

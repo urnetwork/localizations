@@ -1,0 +1,39 @@
+description: "Sign-up with email or phone, single sign-on or a wallet: the create's outcome is unknown (outcome_unknown or in_progress). The sdk resends the same request for 4 minutes and the form is held (a wallet's signed request is kept and resent unchanged), so trying again answers with the first copy's account (for email or phone, its verification step)."
+source: "We couldn't confirm your account was created. Try again without changing anything: if it was created, you'll be signed in to it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إنشاء حسابك. حاول مرة أخرى دون تغيير أي شيء: إذا كان قد أُنشئ، فسيتم تسجيل دخولك إليه."
+  cs: "Nepodařilo se ověřit, zda byl váš účet vytvořen. Zkuste to znovu a nic neměňte: pokud byl vytvořen, budete do něj přihlášeni."
+  de: "Wir konnten nicht bestätigen, dass dein Konto erstellt wurde. Versuche es erneut, ohne etwas zu ändern: Falls es erstellt wurde, wirst du darin angemeldet."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι δημιουργήθηκε ο λογαριασμός σας. Δοκιμάστε ξανά χωρίς να αλλάξετε τίποτα: αν δημιουργήθηκε, θα συνδεθείτε σε αυτόν."
+  en: "We couldn't confirm your account was created. Try again without changing anything: if it was created, you'll be signed in to it."
+  es: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo sin cambiar nada: si se creó, iniciarás sesión en ella."
+  es-419: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo sin cambiar nada: si se creó, iniciarás sesión en ella."
+  es-MX: "No pudimos confirmar que se creó tu cuenta. Inténtalo de nuevo sin cambiar nada: si se creó, iniciarás sesión en ella."
+  fa: "نتوانستیم ایجاد حساب شما را تأیید کنیم. بدون تغییر چیزی دوباره امتحان کنید: اگر ایجاد شده باشد، وارد آن می‌شوید."
+  fr: "Nous n’avons pas pu confirmer la création de votre compte. Réessayez sans rien modifier : s’il a été créé, vous y serez connecté."
+  he: "לא הצלחנו לאשר שהחשבון שלכם נוצר. נסו שוב בלי לשנות דבר: אם הוא נוצר, תחוברו אליו."
+  hi: "हम पुष्टि नहीं कर सके कि आपका खाता बन गया है। कुछ भी बदले बिना फिर से कोशिश करें: अगर खाता बन गया है, तो आप उसमें साइन इन हो जाएँगे।"
+  id: "Kami tidak dapat memastikan akun Anda sudah dibuat. Coba lagi tanpa mengubah apa pun: jika akun sudah dibuat, Anda akan masuk ke akun itu."
+  it: "Non siamo riusciti a confermare che il tuo account sia stato creato. Riprova senza modificare nulla: se è stato creato, accederai a quell’account."
+  ja: "アカウントが作成されたか確認できませんでした。何も変更せずにもう一度お試しください。作成されていれば、そのアカウントにサインインします。"
+  ko: "계정이 생성되었는지 확인할 수 없습니다. 아무것도 바꾸지 말고 다시 시도하세요. 생성되었다면 해당 계정으로 로그인됩니다."
+  nl: "We konden niet bevestigen dat je account is aangemaakt. Probeer het opnieuw zonder iets te wijzigen: als het is aangemaakt, word je erbij aangemeld."
+  pl: "Nie udało się potwierdzić, że twoje konto zostało utworzone. Spróbuj ponownie, niczego nie zmieniając: jeśli zostało utworzone, zostaniesz na nim zalogowany."
+  pt: "Não foi possível confirmar que a sua conta foi criada. Tente novamente sem alterar nada: se tiver sido criada, iniciará sessão nela."
+  pt-BR: "Não conseguimos confirmar que sua conta foi criada. Tente de novo sem mudar nada: se ela tiver sido criada, você entrará nela."
+  pt-PT: "Não foi possível confirmar que a sua conta foi criada. Tente novamente sem alterar nada: se tiver sido criada, iniciará sessão nela."
+  ru: "Не удалось подтвердить, что ваш аккаунт создан. Попробуйте ещё раз, ничего не меняя: если он создан, вы войдёте в него."
+  sv: "Vi kunde inte bekräfta att ditt konto skapades. Försök igen utan att ändra något: om det skapades loggas du in på det."
+  sw: "Hatukuweza kuthibitisha kuwa akaunti yako iliundwa. Jaribu tena bila kubadilisha chochote: ikiwa iliundwa, utaingia kwenye akaunti hiyo."
+  th: "เรายืนยันไม่ได้ว่าสร้างบัญชีของคุณแล้ว ลองอีกครั้งโดยไม่ต้องเปลี่ยนแปลงอะไร หากสร้างบัญชีแล้ว คุณจะได้ลงชื่อเข้าใช้บัญชีนั้น"
+  tr: "Hesabınızın oluşturulduğunu doğrulayamadık. Hiçbir şeyi değiştirmeden tekrar deneyin: oluşturulduysa hesaba giriş yapacaksınız."
+  uk: "Не вдалося підтвердити, що ваш обліковий запис створено. Спробуйте ще раз, нічого не змінюючи: якщо його створено, ви ввійдете в нього."
+  vi: "Chúng tôi không thể xác nhận tài khoản của bạn đã được tạo. Hãy thử lại mà không thay đổi gì: nếu tài khoản đã được tạo, bạn sẽ được đăng nhập vào đó."
+  zh: "无法确认您的账户是否已创建。请重试，不要更改任何内容：如果账户已创建，您将登录该账户。"
+  zh-HK: "無法確認你的帳戶是否已建立。請重試，不要更改任何內容：如果帳戶已建立，你將會登入該帳戶。"

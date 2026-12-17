@@ -1,0 +1,39 @@
+description: "Earnings, Claim now (the SN25α claim relay): the request's outcome is unknown (the sdk's SnErrorCodeOutcomeUnknown or SnErrorCodeInProgress). The claim status is read again; a second tap is safe, since the route deduplicates."
+source: "We couldn't confirm the claim. Checking its status."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من المطالبة. جارٍ التحقق من حالتها."
+  cs: "Nárok se nepodařilo ověřit. Kontrolujeme jeho stav."
+  de: "Wir konnten die Einlösung nicht bestätigen. Ihr Status wird geprüft."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί η διεκδίκηση. Γίνεται έλεγχος της κατάστασής της."
+  en: "We couldn't confirm the claim. Checking its status."
+  es: "No pudimos confirmar la reclamación. Comprobando su estado."
+  es-419: "No pudimos confirmar la reclamación. Comprobando su estado."
+  es-MX: "No pudimos confirmar la reclamación. Comprobando su estado."
+  fa: "نتوانستیم دریافت را تأیید کنیم. در حال بررسی وضعیت آن."
+  fr: "Nous n’avons pas pu confirmer la réclamation. Vérification de son état en cours."
+  he: "לא הצלחנו לאשר את המימוש. בודקים את הסטטוס שלו."
+  hi: "हम दावे की पुष्टि नहीं कर सके। उसकी स्थिति जाँची जा रही है।"
+  id: "Kami tidak dapat memastikan klaim. Sedang memeriksa statusnya."
+  it: "Non siamo riusciti a confermare il riscatto. Ne stiamo controllando lo stato."
+  ja: "受け取りを確認できませんでした。状態を確認しています。"
+  ko: "받기를 확인할 수 없습니다. 상태를 확인하는 중입니다."
+  nl: "We konden de claim niet bevestigen. De status wordt gecontroleerd."
+  pl: "Nie udało się potwierdzić odbioru. Sprawdzamy jego stan."
+  pt: "Não foi possível confirmar a reivindicação. A verificar o estado."
+  pt-BR: "Não conseguimos confirmar o resgate. Verificando o status."
+  pt-PT: "Não foi possível confirmar a reivindicação. A verificar o estado."
+  ru: "Не удалось подтвердить запрос на получение. Проверяем его статус."
+  sv: "Vi kunde inte bekräfta uttaget. Kontrollerar dess status."
+  sw: "Hatukuweza kuthibitisha dai. Tunaangalia hali yake."
+  th: "เรายืนยันคำขอรับไม่ได้ กำลังตรวจสอบสถานะ"
+  tr: "Talebi doğrulayamadık. Durumu kontrol ediliyor."
+  uk: "Не вдалося підтвердити запит на отримання. Перевіряємо його статус."
+  vi: "Chúng tôi không thể xác nhận yêu cầu nhận. Đang kiểm tra trạng thái."
+  zh: "无法确认领取。正在检查其状态。"
+  zh-HK: "無法確認領取。正在檢查其狀態。"

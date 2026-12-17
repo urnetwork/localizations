@@ -106,14 +106,18 @@ const FEATURE = {
 	dns_preset_apply_note: APPS,
 	dns_builtin_blocker_label: APPS,
 	dns_builtin_blocker_note: APPS,
+	// under a preset, or a DoH server a user names, whose resolvers settle on
+	// a plain key exchange (owner 2026-12-09: "Keep it + mark presets")
+	dns_not_post_quantum: APPS,
 	// one platform's own line
 	dns_apple_profiles_note: ["apple"],
 	dns_private_dns_overrides_preset: ["android"],
 };
 
 // the ids the sdk returns for the apps to look up:
-// ValidateDnsPresetPersonalId's errors, DnsPreset.QuotaNoteKey and the
-// presets' names (DnsPreset.NameKey)
+// ValidateDnsPresetPersonalId's errors, DnsPreset.QuotaNoteKey, the
+// presets' names (DnsPreset.NameKey) and the post-quantum label
+// (DnsPick.PostQuantumKey, GetDnsResolverPostQuantumKey)
 const SDK_IDS = [
 	"dns_preset_error_unknown",
 	"dns_preset_error_personal_id_required",
@@ -129,6 +133,7 @@ const SDK_IDS = [
 	"dns_preset_name_child_ads",
 	"dns_preset_name_no_filtering",
 	"dns_preset_name_personal",
+	"dns_not_post_quantum",
 ];
 
 // the presets' names (DnsPreset.NameKey), each the adblock provider's short

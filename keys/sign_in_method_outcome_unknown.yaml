@@ -1,0 +1,38 @@
+description: "Account > sign-in methods, after an add or a remove whose answer was lost (outcome_unknown or in_progress; add-auth and remove-auth are not keyed in the sdk today, so a lost answer may also read failed), when the sign-in methods read again don't show the change. A repeat of a change that went through is refused, so the person checks the list first."
+source: "We couldn't confirm the change to your sign-in methods. Check the list before trying again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "تعذّر علينا التأكد من التغيير على طرق تسجيل الدخول. تحقّق من القائمة قبل المحاولة مرة أخرى."
+  cs: "Nepodařilo se ověřit změnu vašich způsobů přihlášení. Než to zkusíte znovu, zkontrolujte seznam."
+  de: "Wir konnten die Änderung an deinen Anmeldemethoden nicht bestätigen. Sieh in der Liste nach, bevor du es erneut versuchst."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί η αλλαγή στις μεθόδους σύνδεσής σας. Ελέγξτε τη λίστα πριν δοκιμάσετε ξανά."
+  en: "We couldn't confirm the change to your sign-in methods. Check the list before trying again."
+  es: "No pudimos confirmar el cambio en tus métodos de inicio de sesión. Revisa la lista antes de volver a intentarlo."
+  es-419: "No pudimos confirmar el cambio en tus métodos de inicio de sesión. Revisa la lista antes de volver a intentarlo."
+  es-MX: "No pudimos confirmar el cambio en tus métodos de inicio de sesión. Revisa la lista antes de volver a intentarlo."
+  fa: "نتوانستیم تغییر در روش‌های ورود شما را تأیید کنیم. پیش از تلاش دوباره، فهرست را بررسی کنید."
+  fr: "Nous n’avons pas pu confirmer la modification de vos méthodes de connexion. Vérifiez la liste avant de réessayer."
+  he: "לא הצלחנו לאשר את השינוי בשיטות ההתחברות שלכם. בדקו את הרשימה לפני שתנסו שוב."
+  hi: "हम आपकी साइन-इन विधियों में बदलाव की पुष्टि नहीं कर सके। फिर से कोशिश करने से पहले सूची देखें।"
+  id: "Kami tidak dapat memastikan perubahan pada metode masuk Anda. Periksa daftarnya sebelum mencoba lagi."
+  it: "Non siamo riusciti a confermare la modifica ai tuoi metodi di accesso. Controlla l’elenco prima di riprovare."
+  ja: "サインイン方法の変更を確認できませんでした。もう一度試す前に一覧を確認してください。"
+  ko: "로그인 방법 변경을 확인할 수 없습니다. 다시 시도하기 전에 목록을 확인하세요."
+  nl: "We konden de wijziging in je inlogmethoden niet bevestigen. Controleer de lijst voordat je het opnieuw probeert."
+  pl: "Nie udało się potwierdzić zmiany metod logowania. Sprawdź listę, zanim spróbujesz ponownie."
+  pt: "Não foi possível confirmar a alteração aos seus métodos de início de sessão. Verifique a lista antes de tentar novamente."
+  pt-BR: "Não conseguimos confirmar a alteração nos seus métodos de login. Confira a lista antes de tentar de novo."
+  pt-PT: "Não foi possível confirmar a alteração aos seus métodos de início de sessão. Verifique a lista antes de tentar novamente."
+  ru: "Не удалось подтвердить изменение способов входа. Проверьте список, прежде чем пробовать снова."
+  sv: "Vi kunde inte bekräfta ändringen av dina inloggningsmetoder. Kontrollera listan innan du försöker igen."
+  sw: "Hatukuweza kuthibitisha mabadiliko ya njia zako za kuingia. Angalia orodha kabla ya kujaribu tena."
+  th: "เรายืนยันการเปลี่ยนแปลงวิธีลงชื่อเข้าใช้ของคุณไม่ได้ ตรวจสอบรายการก่อนลองอีกครั้ง"
+  tr: "Giriş yöntemlerinizdeki değişikliği doğrulayamadık. Tekrar denemeden önce listeyi kontrol edin."
+  uk: "Не вдалося підтвердити зміну способів входу. Перевірте список, перш ніж пробувати знову."
+  vi: "Chúng tôi không thể xác nhận thay đổi đối với phương thức đăng nhập của bạn. Hãy kiểm tra danh sách trước khi thử lại."
+  zh: "无法确认登录方式的更改。请先查看列表，再重试。"
+  zh-HK: "無法確認登入方式的更改。請先查看清單，再重試。"

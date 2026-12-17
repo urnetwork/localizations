@@ -1,0 +1,41 @@
+description: "The notification's text when a device starts using the hotspot proxy. {name} is the device's name as the screen shows it: the owner's label, its host name, or its address (e.g. 192.168.43.20)."
+source: "%@ is using your hotspot proxy."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يستخدم {name} وكيل نقطة الاتصال الخاص بك."
+  cs: "Zařízení {name} používá vaši proxy pro hotspot."
+  de: "{name} nutzt deinen Hotspot-Proxy."
+  el: "Η συσκευή {name} χρησιμοποιεί τον διακομιστή μεσολάβησης hotspot σας."
+  en: "{name} is using your hotspot proxy."
+  es: "{name} está usando tu proxy del punto de acceso."
+  es-419: "{name} está usando tu proxy del punto de acceso."
+  es-MX: "{name} está usando tu proxy del punto de acceso."
+  fa: "{name} از پروکسی نقطه اتصال شما استفاده می‌کند."
+  fr: "{name} utilise votre proxy du point d'accès."
+  he: "{name} משתמש בפרוקסי לנקודה החמה שלכם."
+  hi: "{name} आपकी हॉटस्पॉट प्रॉक्सी का उपयोग कर रहा है।"
+  id: "{name} sedang menggunakan proxy hotspot Anda."
+  it: "{name} sta usando il tuo proxy dell'hotspot."
+  ja: "{name} がテザリング プロキシを使用しています。"
+  ko: "{name}에서 핫스팟 프록시를 사용하고 있습니다."
+  nl: "{name} gebruikt je hotspotproxy."
+  pl: "{name} korzysta z Twojego proxy hotspotu."
+  pt: "{name} está a usar o seu proxy do ponto de acesso."
+  pt-BR: "{name} está usando seu proxy do ponto de acesso."
+  pt-PT: "{name} está a usar o seu proxy do ponto de acesso."
+  ru: "{name} использует ваш прокси для точки доступа."
+  sv: "{name} använder din proxy för surfzon."
+  sw: "{name} inatumia proksi yako ya hotspot."
+  th: "{name} กำลังใช้พร็อกซีฮอตสปอตของคุณ"
+  tr: "{name}, hotspot proxy'nizi kullanıyor."
+  uk: "{name} використовує ваш проксі для точки доступу."
+  vi: "{name} đang dùng proxy điểm phát sóng của bạn."
+  zh: "{name} 正在使用你的热点代理。"
+  zh-HK: "{name} 正在使用你的熱點代理。"
