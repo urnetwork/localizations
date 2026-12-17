@@ -1,0 +1,11 @@
+description: "Account, compute billing"
+source: "When the balance falls below your limit, we add {block} in compute credit. Stripe bills for these credits at the billing threshold or at month end."
+platforms:
+  - site
+localizations:
+  ar: "عندما يقل الرصيد عن الحد نضيف {block} إلى رصيد الحوسبة. تصدر Stripe فاتورة عند بلوغ حد الفوترة أو في نهاية الشهر."
+  de: "Sinkt das Guthaben unter deinen Grenzwert, laden wir {block} für Rechenleistung auf. Stripe rechnet beim Erreichen der Abrechnungsschwelle oder am Monatsende ab."
+  en: "When the balance falls below your limit, we add {block} in compute credit. Stripe bills for these credits at the billing threshold or at month end."
+  es: "Si el saldo baja del límite, añadimos {block} en crédito de cómputo. Stripe factura estos créditos al alcanzar el umbral de facturación o al final del mes."
+  ru: "Когда баланс падает ниже порога, мы добавляем {block} на вычисления. Stripe выставляет счёт при достижении порога оплаты или в конце месяца."
+  zh: "余额低于设定值时，我们将充值 {block} 的算力额度。Stripe 会在达到计费阈值或月末时收取费用。"

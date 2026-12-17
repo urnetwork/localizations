@@ -1,0 +1,11 @@
+description: "Account, compute billing"
+source: "Until the first invoice is paid, the billing threshold cannot exceed {max}."
+platforms:
+  - site
+localizations:
+  ar: "لا يمكن أن يتجاوز حد الفوترة {max} حتى تُدفع الفاتورة الأولى."
+  de: "Bis die erste Rechnung bezahlt ist, beträgt die Abrechnungsschwelle höchstens {max}."
+  en: "Until the first invoice is paid, the billing threshold cannot exceed {max}."
+  es: "Hasta que se pague la primera factura, el umbral de facturación no puede superar {max}."
+  ru: "До оплаты первого счёта порог оплаты не может превышать {max}."
+  zh: "在首张账单支付前，计费阈值不得超过 {max}。"

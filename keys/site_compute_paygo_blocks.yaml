@@ -1,0 +1,11 @@
+description: "Account, compute billing"
+source: "Set the threshold for billing and the monthly cap in multiples of {block}."
+platforms:
+  - site
+localizations:
+  ar: "حدّد حد الفوترة والحد الشهري بمضاعفات {block}."
+  de: "Lege Abrechnungsschwelle und Monatslimit als Vielfache von {block} fest."
+  en: "Set the threshold for billing and the monthly cap in multiples of {block}."
+  es: "Usa múltiplos de {block} para el umbral de facturación y el límite mensual."
+  ru: "Задайте порог оплаты и месячный лимит, кратные {block}."
+  zh: "计费阈值和每月上限须为 {block} 的整数倍。"
