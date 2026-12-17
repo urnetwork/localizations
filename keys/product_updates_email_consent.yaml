@@ -1,0 +1,39 @@
+description: "Account settings, under the \"Send me product updates\" tick and its email field, shown only to accounts with no email login (seed phrase, wallet, guest). It is part of the consent the tick records (consent text version product_updates_email_1): say plainly that it is product news and tips, by email, to the typed address, only after the address is confirmed from a link we send, and that unsubscribing is always possible. Changing the English needs a new consent text version (sdk ProductUpdatesConsentTextVersion)."
+source: "We'll email product news and tips to this address once you confirm it from the link we send. Unsubscribe anytime."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  en: "We'll email product news and tips to this address once you confirm it from the link we send. Unsubscribe anytime."
+  ar: "سنرسل أخبار المنتج ونصائح الاستخدام إلى هذا العنوان بعد أن تؤكده من الرابط الذي نرسله. يمكنك إلغاء الاشتراك في أي وقت."
+  cs: "Na tuto adresu budeme posílat novinky o produktu a tipy, jakmile ji potvrdíte odkazem, který vám pošleme. Odhlásit se můžete kdykoli."
+  de: "Wir senden Produktneuigkeiten und Tipps an diese Adresse, sobald du sie über den Link bestätigst, den wir dir schicken. Du kannst dich jederzeit abmelden."
+  el: "Θα στέλνουμε νέα και συμβουλές για το προϊόν σε αυτή τη διεύθυνση μόλις την επιβεβαιώσεις από τον σύνδεσμο που θα σου στείλουμε. Μπορείς να διαγραφείς οποιαδήποτε στιγμή."
+  es: "Enviaremos novedades y consejos del producto a esta dirección cuando la confirmes con el enlace que te enviaremos. Puedes darte de baja cuando quieras."
+  es-419: "Enviaremos novedades y consejos del producto a esta dirección cuando la confirmes con el enlace que te enviaremos. Puedes cancelar la suscripción cuando quieras."
+  es-MX: "Enviaremos novedades y consejos del producto a esta dirección cuando la confirmes con el enlace que te enviaremos. Puedes cancelar la suscripción cuando quieras."
+  fa: "پس از اینکه این نشانی را با پیوندی که می‌فرستیم تأیید کنید، اخبار و نکات محصول را به آن ایمیل می‌کنیم. هر زمان بخواهید می‌توانید لغو اشتراک کنید."
+  fr: "Nous enverrons les nouveautés et astuces du produit à cette adresse dès que tu l'auras confirmée grâce au lien que nous t'envoyons. Tu peux te désabonner à tout moment."
+  he: "נשלח חדשות וטיפים על המוצר לכתובת הזו אחרי שתאשרו אותה דרך הקישור שנשלח. אפשר לבטל את המינוי בכל עת."
+  hi: "हमारे भेजे लिंक से इस पते की पुष्टि करने के बाद हम इस पर प्रोडक्ट की खबरें और टिप्स ईमेल करेंगे। आप कभी भी सदस्यता छोड़ सकते हैं।"
+  id: "Kami akan mengirim kabar dan tips produk ke alamat ini setelah kamu mengonfirmasinya lewat tautan yang kami kirim. Berhenti berlangganan kapan saja."
+  it: "Invieremo novità e consigli sul prodotto a questo indirizzo dopo che l'avrai confermato con il link che ti mandiamo. Puoi annullare l'iscrizione quando vuoi."
+  ja: "お送りするリンクでこのアドレスを確認すると、製品のニュースとヒントをメールでお届けします。配信はいつでも停止できます。"
+  ko: "보내 드리는 링크로 이 주소를 확인하면 제품 소식과 팁을 이메일로 보내 드립니다. 언제든지 구독을 해지할 수 있습니다."
+  nl: "We mailen productnieuws en tips naar dit adres zodra je het bevestigt via de link die we je sturen. Je kunt je altijd afmelden."
+  pl: "Będziemy wysyłać nowości i porady o produkcie na ten adres, gdy potwierdzisz go linkiem, który wyślemy. Możesz zrezygnować w każdej chwili."
+  pt: "Vamos enviar novidades e dicas do produto para este endereço quando o confirmares pelo link que te enviamos. Podes cancelar a subscrição a qualquer momento."
+  pt-BR: "Vamos enviar novidades e dicas do produto para este endereço quando você o confirmar pelo link que enviaremos. Cancele a inscrição quando quiser."
+  pt-PT: "Vamos enviar novidades e dicas do produto para este endereço quando o confirmares pelo link que te enviamos. Podes cancelar a subscrição a qualquer momento."
+  ru: "Мы будем присылать новости и советы о продукте на этот адрес, когда вы подтвердите его по ссылке из нашего письма. Отписаться можно в любой момент."
+  sv: "Vi mejlar produktnyheter och tips till den här adressen när du har bekräftat den via länken vi skickar. Du kan avsluta prenumerationen när som helst."
+  sw: "Tutatuma habari na vidokezo vya bidhaa kwa anwani hii baada ya kuithibitisha kupitia kiungo tutakachokutumia. Unaweza kujiondoa wakati wowote."
+  th: "เราจะส่งข่าวสารและเคล็ดลับของผลิตภัณฑ์ไปที่อีเมลนี้หลังจากคุณยืนยันผ่านลิงก์ที่เราส่งให้ ยกเลิกการรับได้ทุกเมื่อ"
+  tr: "Gönderdiğimiz bağlantıyla bu adresi onayladığında ürün haberlerini ve ipuçlarını bu adrese e-postayla göndereceğiz. Aboneliğini istediğin zaman iptal edebilirsin."
+  uk: "Ми надсилатимемо новини та поради про продукт на цю адресу, щойно ви підтвердите її за посиланням із нашого листа. Відписатися можна будь-коли."
+  vi: "Chúng tôi sẽ gửi tin tức và mẹo về sản phẩm đến địa chỉ này sau khi bạn xác nhận bằng liên kết chúng tôi gửi. Bạn có thể hủy đăng ký bất cứ lúc nào."
+  zh: "你通过我们发送的链接确认此地址后，我们会将产品新闻和使用技巧发送到这里。你可以随时退订。"
+  zh-HK: "你透過我們傳送的連結確認此地址後，我們會將產品消息和使用貼士傳送到這裡。你可以隨時取消訂閱。"

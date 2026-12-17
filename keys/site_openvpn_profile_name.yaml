@@ -1,0 +1,14 @@
+description: "Proxies list: one of an OpenVPN proxy's live profiles; id is the first 8 characters of its profile id, as its .ovpn file's name has them"
+source: "Profile {id}"
+platforms:
+  - site
+placeholders:
+  - name: id
+    type: string
+localizations:
+  ar: "ملف التعريف {id}"
+  de: "Profil {id}"
+  en: "Profile {id}"
+  es: "Perfil {id}"
+  ru: "Профиль {id}"
+  zh: "配置文件 {id}"

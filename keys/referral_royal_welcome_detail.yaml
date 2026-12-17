@@ -1,10 +1,12 @@
-description: "Detail line under the royal-welcome headline when a referral code is accepted. {data} is the daily bonus in GiB each side earns (pro.yml referral, currently 3)."
+description: "Retired (2026-12-08): the copy said both sides get the same bonus; referral_royal_welcome_bonuses names each side's. Detail line under the royal-welcome headline when a referral code is accepted. {data} is the daily bonus in GiB each side earns (pro.yml referral, currently 3)."
 source: "Referral confirmed — you and your friend each get +%lld GiB/day of free data, for life."
 platforms:
+  - apple
+deprecated:
   - android
   - apple
-  - site
   - linux
+  - site
   - windows
 placeholders:
   - name: data

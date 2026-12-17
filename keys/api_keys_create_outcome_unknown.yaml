@@ -1,0 +1,39 @@
+description: "API keys screen (Account > API keys): creating a key's outcome is unknown. The list is read again; a key the lost call made shows there, but its secret was only in the lost answer and can't be shown, so it should be deleted."
+source: "We couldn't confirm the API key was created. If a new key appears in the list, its secret can't be shown again: delete it and create another."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إنشاء مفتاح API. إذا ظهر مفتاح جديد في القائمة، فلا يمكن عرض سرّه مرة أخرى: احذفه وأنشئ مفتاحًا آخر."
+  cs: "Nepodařilo se ověřit, zda byl klíč API vytvořen. Pokud se v seznamu objeví nový klíč, jeho tajný kód už nelze znovu zobrazit: smažte ho a vytvořte jiný."
+  de: "Wir konnten nicht bestätigen, dass der API-Schlüssel erstellt wurde. Wenn ein neuer Schlüssel in der Liste erscheint, kann sein Geheimnis nicht erneut angezeigt werden: Lösche ihn und erstelle einen neuen."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι δημιουργήθηκε το κλειδί API. Αν εμφανιστεί νέο κλειδί στη λίστα, το μυστικό του δεν μπορεί να εμφανιστεί ξανά: διαγράψτε το και δημιουργήστε άλλο."
+  en: "We couldn't confirm the API key was created. If a new key appears in the list, its secret can't be shown again: delete it and create another."
+  es: "No pudimos confirmar que se creó la clave de API. Si aparece una clave nueva en la lista, su secreto no se puede volver a mostrar: elimínala y crea otra."
+  es-419: "No pudimos confirmar que se creó la clave de API. Si aparece una clave nueva en la lista, su secreto no se puede volver a mostrar: elimínala y crea otra."
+  es-MX: "No pudimos confirmar que se creó la clave de API. Si aparece una clave nueva en la lista, su secreto no se puede volver a mostrar: elimínala y crea otra."
+  fa: "نتوانستیم ایجاد کلید API را تأیید کنیم. اگر کلید جدیدی در فهرست ظاهر شد، راز آن دیگر نمایش داده نمی‌شود: آن را حذف کنید و کلید دیگری بسازید."
+  fr: "Nous n'avons pas pu confirmer la création de la clé API. Si une nouvelle clé apparaît dans la liste, son secret ne peut plus être affiché : supprimez-la et créez-en une autre."
+  he: "לא הצלחנו לאשר שמפתח ה-API נוצר. אם מפתח חדש מופיע ברשימה, לא ניתן להציג שוב את הסוד שלו: מחקו אותו וצרו מפתח אחר."
+  hi: "हम पुष्टि नहीं कर सके कि API कुंजी बनाई गई। अगर सूची में कोई नई कुंजी दिखे, तो उसका सीक्रेट दोबारा नहीं दिखाया जा सकता: उसे हटाएं और दूसरी बनाएं।"
+  id: "Kami tidak dapat memastikan kunci API sudah dibuat. Jika kunci baru muncul di daftar, rahasianya tidak dapat ditampilkan lagi: hapus kunci itu dan buat yang lain."
+  it: "Non siamo riusciti a confermare la creazione della chiave API. Se nell’elenco compare una nuova chiave, il suo segreto non può essere mostrato di nuovo: eliminala e creane un’altra."
+  ja: "APIキーが作成されたか確認できませんでした。一覧に新しいキーが表示された場合、そのシークレットは再表示できません。削除して別のキーを作成してください。"
+  ko: "API 키가 생성되었는지 확인할 수 없습니다. 목록에 새 키가 나타나면 그 비밀 값은 다시 표시할 수 없습니다. 삭제하고 다른 키를 만드세요."
+  nl: "We konden niet bevestigen dat de API-sleutel is gemaakt. Als er een nieuwe sleutel in de lijst verschijnt, kan het geheim ervan niet opnieuw worden getoond: verwijder hem en maak een andere."
+  pl: "Nie udało się potwierdzić, że klucz API został utworzony. Jeśli na liście pojawi się nowy klucz, jego sekretu nie można ponownie wyświetlić: usuń go i utwórz inny."
+  pt: "Não foi possível confirmar que a chave de API foi criada. Se aparecer uma chave nova na lista, o segredo dela não pode ser mostrado de novo: elimine-a e crie outra."
+  pt-BR: "Não conseguimos confirmar que a chave de API foi criada. Se uma nova chave aparecer na lista, o segredo dela não pode ser exibido de novo: exclua-a e crie outra."
+  pt-PT: "Não foi possível confirmar que a chave de API foi criada. Se aparecer uma chave nova na lista, o segredo dela não pode ser mostrado de novo: elimine-a e crie outra."
+  ru: "Не удалось подтвердить, что ключ API создан. Если в списке появится новый ключ, его секрет нельзя показать снова: удалите его и создайте другой."
+  sv: "Vi kunde inte bekräfta att API-nyckeln skapades. Om en ny nyckel visas i listan kan dess hemlighet inte visas igen: ta bort den och skapa en ny."
+  sw: "Hatukuweza kuthibitisha kuwa ufunguo wa API uliundwa. Ufunguo mpya ukionekana kwenye orodha, siri yake haiwezi kuonyeshwa tena: ufute na uunde mwingine."
+  th: "เรายืนยันไม่ได้ว่าสร้างคีย์ API แล้ว หากมีคีย์ใหม่ปรากฏในรายการ จะแสดงความลับของคีย์นั้นอีกไม่ได้ ให้ลบคีย์นั้นแล้วสร้างคีย์ใหม่"
+  tr: "API anahtarının oluşturulduğunu doğrulayamadık. Listede yeni bir anahtar görünürse gizli değeri tekrar gösterilemez: onu silip başka bir anahtar oluşturun."
+  uk: "Не вдалося підтвердити, що ключ API створено. Якщо в списку з'явиться новий ключ, його секрет не можна показати знову: видаліть його та створіть інший."
+  vi: "Chúng tôi không thể xác nhận khóa API đã được tạo. Nếu một khóa mới xuất hiện trong danh sách, bí mật của nó không thể hiển thị lại: hãy xóa nó và tạo khóa khác."
+  zh: "无法确认 API 密钥是否已创建。如果列表中出现新密钥，其密钥值无法再次显示：请删除它并创建另一个。"
+  zh-HK: "無法確認 API 金鑰是否已建立。如果清單中出現新的金鑰，其密鑰值無法再次顯示：請刪除它並建立另一個。"
