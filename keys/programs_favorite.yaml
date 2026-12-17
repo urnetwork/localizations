@@ -1,6 +1,7 @@
 description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. The spoken name of the star on a program's row that the person marked as a favorite; it is not a button."
 source: "Favorite"
 platforms:
+  - linux
   - android
 localizations:
   ar: "مفضّل"
