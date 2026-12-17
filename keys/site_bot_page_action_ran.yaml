@@ -1,0 +1,9 @@
+description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The record illustration: an action. {command} is a command, shown as code."
+source: "Ran {command}, which failed 3 of 20 runs"
+platforms:
+  - site
+placeholders:
+  - name: command
+    type: string
+localizations:
+  en: "Ran {command}, which failed 3 of 20 runs"
