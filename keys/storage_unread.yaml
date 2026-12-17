@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the app could not read where the network's data lives. A Retry button follows."
 source: "Your storage couldn't be read."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّرت قراءة مساحة التخزين لديك."
