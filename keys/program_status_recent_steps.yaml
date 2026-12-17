@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Number of finished steps in the last {hours} hours. Both placeholders are localized numbers."
 source: "{count} done in {hours} h"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count
