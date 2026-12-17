@@ -271,6 +271,14 @@ export const isCatalogFreeOnly = (k) =>
 // mmm/ur.io/react/scripts/build-locales.mjs).
 export const SITE_LOCALES = ["en", "de", "es", "ru", "zh", "ar"];
 
+// How the description of a draft opens: a key whose English waits for the
+// owner's approval. Growth copy is approved in English before anyone
+// translates it (G13 in mmm/GROWTH-GUARDRAILS.md), so a draft carries English
+// alone until then. Approval drops the mark and adds the translations in one
+// change. gen/beta-strings.test.mjs holds every draft to English alone.
+export const DRAFT_MARK = "DRAFT (G13, owner approval pending)";
+export const isDraft = (k) => typeof k.description === "string" && k.description.startsWith(DRAFT_MARK);
+
 // The locales a key must carry. A missing one fails no build: every platform
 // shows the English text for that string instead, in an otherwise translated
 // screen. So a live key needs all of LOCALES, even on android and apple, which
@@ -278,10 +286,11 @@ export const SITE_LOCALES = ["en", "de", "es", "ru", "zh", "ar"];
 // platforms, and adding a locale to a platform should need only its map above.
 // A key that only the ur.io site uses needs the site's six, and an App Shortcuts
 // phrase the languages Siri speaks (SIRI_LOCALES). A dead key needs nothing,
-// and an untranslatable one only English.
+// and an untranslatable one or a draft (DRAFT_MARK) only English.
 export const requiredLocales = (k) => {
 	if (isDead(k)) return [];
 	if (!k.translatable) return ["en"];
+	if (isDraft(k)) return ["en"];
 	if (k.table === "AppShortcuts") return SIRI_LOCALES;
 	const live = k.platforms.filter((p) => !k.deprecated.includes(p));
 	return live.length > 0 && live.every((p) => p === "site") ? SITE_LOCALES : LOCALES;
