@@ -1,4 +1,4 @@
-description: "Email change and payout wallet disconnect: too many requests or codes were sent (rate limited); the person tries again later."
+description: "Email change, payout wallet disconnect, and the sign-in verify step (a 429: the sdk's VerifyRefusalKindForError too_many_tries): too many requests or codes were sent (rate limited); the person tries again later."
 source: "Too many tries. Please try again later."
 platforms:
   - android
