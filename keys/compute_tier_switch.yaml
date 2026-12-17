@@ -1,0 +1,44 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). Switching writes the first value tokens for the second value. Reading the current cache costs the third value. Cached so far · the fourth value"
+source: "Switching writes {tokens} tokens for {write}. Reading the current cache costs {read}. Cached so far · {share}"
+platforms:
+  - android
+placeholders:
+  - name: tokens
+    type: string
+  - name: write
+    type: string
+  - name: read
+    type: string
+  - name: share
+    type: string
+localizations:
+  ar: "يكتب التبديل {tokens} رمز مقابل {write}. قراءة الذاكرة المؤقتة الحالية تكلف {read}. المخزّن حتى الآن · {share}"
+  cs: "Změna zapíše {tokens} tokenů za {write}. Čtení aktuální mezipaměti stojí {read}. Dosud v mezipaměti · {share}"
+  de: "Beim Wechsel werden {tokens} Token für {write} geschrieben. Das Lesen des aktuellen Caches kostet {read}. Bisher im Cache · {share}"
+  el: "Η αλλαγή γράφει {tokens} διακριτικά για {write}. Η ανάγνωση της τρέχουσας μνήμης κοστίζει {read}. Έως τώρα στην κρυφή μνήμη · {share}"
+  en: "Switching writes {tokens} tokens for {write}. Reading the current cache costs {read}. Cached so far · {share}"
+  es: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
+  es-419: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
+  es-MX: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
+  fa: "با تغییر مدل، نوشتن {tokens} توکن {write} هزینه دارد. خواندن حافظهٔ نهان فعلی {read} هزینه دارد. ذخیره‌شده تا کنون · {share}"
+  fr: "Le changement écrit {tokens} jetons pour {write}. La lecture du cache actuel coûte {read}. Part en cache · {share}"
+  he: "המעבר כותב {tokens} אסימונים בעלות {write}. קריאת המטמון הנוכחי עולה {read}. במטמון עד כה · {share}"
+  hi: "बदलने पर {tokens} टोकन लिखने की लागत {write} है। मौजूदा कैश पढ़ने की लागत {read} है। अब तक कैश में · {share}"
+  id: "Peralihan menulis {tokens} token seharga {write}. Membaca cache saat ini seharga {read}. Dalam cache sejauh ini · {share}"
+  it: "Il cambio scrive {tokens} token per {write}. Leggere la cache attuale costa {read}. Finora in cache · {share}"
+  ja: "切り替えると {tokens} トークンの書き込みに {write} かかります。現在のキャッシュの読み取りは {read} です。キャッシュ済み · {share}"
+  ko: "전환 시 토큰 {tokens}개를 기록하는 데 {write}, 기존 캐시를 읽는 데 {read}가 듭니다. 지금까지 캐시됨 · {share}"
+  nl: "Bij de wissel worden {tokens} tokens geschreven voor {write}. De huidige cache lezen kost {read}. Tot nu toe in cache · {share}"
+  pl: "Zmiana zapisze {tokens} tokenów za {write}. Odczyt bieżącej pamięci podręcznej kosztuje {read}. Dotąd w pamięci · {share}"
+  pt: "A mudança escreve {tokens} tokens por {write}. Ler a cache atual custa {read}. Em cache até agora · {share}"
+  pt-BR: "A mudança escreve {tokens} tokens por {write}. Ler o cache atual custa {read}. Em cache até agora · {share}"
+  pt-PT: "A mudança escreve {tokens} tokens por {write}. Ler a cache atual custa {read}. Em cache até agora · {share}"
+  ru: "При смене модели запись {tokens} токенов стоит {write}. Чтение текущего кэша стоит {read}. Уже в кэше · {share}"
+  sv: "Bytet skriver {tokens} token för {write}. Att läsa nuvarande cache kostar {read}. Cachat hittills · {share}"
+  sw: "Kubadilisha huandika tokeni {tokens} kwa {write}. Kusoma akiba ya sasa hugharimu {read}. Kwenye akiba hadi sasa · {share}"
+  th: "เมื่อเปลี่ยน การเขียน {tokens} โทเค็นมีค่าใช้จ่าย {write} การอ่านแคชปัจจุบันมีค่าใช้จ่าย {read} แคชแล้ว · {share}"
+  tr: "Geçiş {tokens} belirteci {write} karşılığında yazar. Mevcut önbelleği okumak {read} tutar. Şimdiye kadar önbellekte · {share}"
+  uk: "Під час зміни моделі запис {tokens} токенів коштує {write}. Читання поточного кешу коштує {read}. Уже в кеші · {share}"
+  vi: "Khi đổi, ghi {tokens} token tốn {write}. Đọc bộ nhớ đệm hiện tại tốn {read}. Đã lưu đệm · {share}"
+  zh: "切换后写入 {tokens} 个词元需要 {write}。读取当前缓存需要 {read}。已缓存 · {share}"
+  zh-HK: "切換後寫入 {tokens} 個詞元需要 {write}。讀取目前快取需要 {read}。已快取 · {share}"

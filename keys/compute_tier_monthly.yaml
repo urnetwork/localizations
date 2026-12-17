@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). the first value compute credits each month"
+source: "{amount} compute credits each month"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} وحدة حوسبة شهريًا"
+  cs: "Měsíční výpočetní kredity · {amount}"
+  de: "{amount} Rechenpunkte pro Monat"
+  el: "{amount} μονάδες υπολογισμού τον μήνα"
+  en: "{amount} compute credits each month"
+  es: "{amount} créditos de cómputo al mes"
+  es-419: "{amount} créditos de cómputo al mes"
+  es-MX: "{amount} créditos de cómputo al mes"
+  fa: "هر ماه {amount} اعتبار پردازش"
+  fr: "{amount} crédits de calcul par mois"
+  he: "{amount} נקודות מחשוב בכל חודש"
+  hi: "हर महीने {amount} कंप्यूट क्रेडिट"
+  id: "{amount} kredit komputasi setiap bulan"
+  it: "{amount} crediti di calcolo al mese"
+  ja: "毎月 {amount} コンピューティングクレジット"
+  ko: "매월 컴퓨팅 크레딧 {amount}개"
+  nl: "Elke maand {amount} rekencredits"
+  pl: "Kredyty obliczeniowe na miesiąc · {amount}"
+  pt: "{amount} créditos de computação por mês"
+  pt-BR: "{amount} créditos de computação por mês"
+  pt-PT: "{amount} créditos de computação por mês"
+  ru: "Вычислительных кредитов в месяц · {amount}"
+  sv: "{amount} beräkningskrediter per månad"
+  sw: "Vitengo {amount} vya ukokotoaji kila mwezi"
+  th: "เครดิตประมวลผล {amount} เครดิตต่อเดือน"
+  tr: "Her ay {amount} işlem kredisi"
+  uk: "Обчислювальних кредитів на місяць · {amount}"
+  vi: "{amount} tín dụng điện toán mỗi tháng"
+  zh: "每月 {amount} 个计算点数"
+  zh-HK: "每月 {amount} 個運算點數"

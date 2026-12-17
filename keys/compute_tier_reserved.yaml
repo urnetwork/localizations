@@ -1,0 +1,40 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). Reserved until the first value · the second value"
+source: "Reserved until {date} · {amount}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+  - name: amount
+    type: string
+localizations:
+  ar: "محجوز حتى {date} · {amount}"
+  cs: "Rezervováno do {date} · {amount}"
+  de: "Reserviert bis {date} · {amount}"
+  el: "Δέσμευση έως {date} · {amount}"
+  en: "Reserved until {date} · {amount}"
+  es: "Reservado hasta el {date} · {amount}"
+  es-419: "Reservado hasta el {date} · {amount}"
+  es-MX: "Reservado hasta el {date} · {amount}"
+  fa: "رزرو تا {date} · {amount}"
+  fr: "Réservé jusqu’au {date} · {amount}"
+  he: "שמור עד {date} · {amount}"
+  hi: "{date} तक आरक्षित · {amount}"
+  id: "Dicadangkan hingga {date} · {amount}"
+  it: "Riservato fino al {date} · {amount}"
+  ja: "{date} まで確保済み · {amount}"
+  ko: "{date}까지 예약됨 · {amount}"
+  nl: "Gereserveerd tot {date} · {amount}"
+  pl: "Rezerwacja do {date} · {amount}"
+  pt: "Reservado até {date} · {amount}"
+  pt-BR: "Reservado até {date} · {amount}"
+  pt-PT: "Reservado até {date} · {amount}"
+  ru: "Резерв до {date} · {amount}"
+  sv: "Reserverat till {date} · {amount}"
+  sw: "Imehifadhiwa hadi {date} · {amount}"
+  th: "สำรองถึง {date} · {amount}"
+  tr: "{date} tarihine kadar ayrıldı · {amount}"
+  uk: "Резерв до {date} · {amount}"
+  vi: "Dành trước đến {date} · {amount}"
+  zh: "预留至 {date} · {amount}"
+  zh-HK: "預留至 {date} · {amount}"
