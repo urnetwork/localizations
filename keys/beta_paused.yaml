@@ -1,0 +1,11 @@
+description: "DRAFT (G13, owner approval pending). The Burner and Bot beta (mmm/SIDECAR-BETA.md): a signed-in account asks to join, waits on one waitlist, and a daily job lets people in; Burner and Bot are product names, never translated. The beta card while adding people is paused, in place of the waiting line. {reason} is one of three clauses chosen with the pause: beta_pause_reason_capacity, beta_pause_reason_fixing or beta_pause_reason_review (\"while we add capacity\"); translate those clauses to fit this sentence."
+source: "We've paused adding people to the beta %@. You stay on the waitlist, and adding starts again once that's done."
+platforms:
+  - android
+  - apple
+  - site
+placeholders:
+  - name: reason
+    type: string
+localizations:
+  en: "We've paused adding people to the beta {reason}. You stay on the waitlist, and adding starts again once that's done."
