@@ -1,0 +1,38 @@
+description: "Android T25 to T27, a live plan and the steps in it. {count} running at once {count} is the number of steps the plan reports as running at the same time."
+source: "{count} running at once"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "تعمل معًا الآن {count}"
+  cs: "Souběžně běží {count}"
+  de: "{count} laufen gleichzeitig"
+  el: "Εκτελούνται ταυτόχρονα {count}"
+  en: "{count} running at once"
+  es: "{count} en ejecución simultánea"
+  es-419: "{count} en ejecución simultánea"
+  es-MX: "{count} en ejecución simultánea"
+  fa: "{count} مورد هم‌زمان در حال اجرا"
+  fr: "{count} en cours en même temps"
+  he: "{count} פועלים במקביל"
+  hi: "{count} एक साथ चल रहे हैं"
+  id: "{count} berjalan bersamaan"
+  it: "{count} in esecuzione contemporaneamente"
+  ja: "{count} 件を同時に実行中"
+  ko: "{count}개 동시 실행 중"
+  nl: "{count} tegelijk actief"
+  pl: "Równocześnie w toku {count}"
+  pt: "{count} em execução ao mesmo tempo"
+  pt-BR: "{count} em execução ao mesmo tempo"
+  pt-PT: "{count} em execução ao mesmo tempo"
+  ru: "Одновременно выполняется {count}"
+  sv: "{count} körs samtidigt"
+  sw: "{count} zinafanyika kwa wakati mmoja"
+  th: "กำลังทำงานพร้อมกัน {count} รายการ"
+  tr: "{count} tanesi aynı anda çalışıyor"
+  uk: "Одночасно виконується {count}"
+  vi: "{count} đang chạy cùng lúc"
+  zh: "{count} 项同时运行"
+  zh-HK: "{count} 項同時執行"
