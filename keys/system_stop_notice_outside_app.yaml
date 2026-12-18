@@ -2,6 +2,8 @@ description: "Label in the small square notice at the top right of the connect s
 source: "VPN turned off outside the app"
 platforms:
   - apple
+  - linux
+  - windows
 localizations:
   ar: "تم إيقاف VPN من خارج التطبيق"
   cs: "VPN byla vypnuta mimo aplikaci"
