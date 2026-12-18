@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Number of finished steps or items that failed. {count} is a localized number."
 source: "{count} failed"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

@@ -1,6 +1,7 @@
 description: "Android Bot Programs (T13 in DESIGN-UI.md), opened from the programs pill of the Bot's run screen; coming until the app can list programs. A program is a set of agents with a goal and a schedule; keep it as in bot_agent_program. The pill's label and the screen's title."
 source: "Programs"
 platforms:
+  - linux
   - android
 localizations:
   ar: "البرامج"

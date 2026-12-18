@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Number of agents running, when the selected run affirmatively has no goal."
 source: "{count} agents running"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count
