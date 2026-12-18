@@ -1,0 +1,40 @@
+description: "Android Account and Team deletion, A3. Open {team} ({id}) and make another member an Owner before deleting your account."
+source: "Open {team} ({id}) and make another member an Owner before deleting your account."
+platforms:
+  - android
+placeholders:
+  - name: team
+    type: string
+  - name: id
+    type: string
+localizations:
+  ar: "افتح {team} ({id}) وعيّن عضوًا آخر مالكًا قبل حذف حسابك."
+  cs: "Otevřete {team} ({id}) a před smazáním účtu určete jako vlastníka dalšího člena."
+  de: "Öffne {team} ({id}) und mache vor dem Löschen deines Kontos ein anderes Mitglied zum Inhaber."
+  el: "Ανοίξτε το {team} ({id}) και ορίστε άλλο μέλος ως κάτοχο πριν διαγράψετε τον λογαριασμό σας."
+  en: "Open {team} ({id}) and make another member an Owner before deleting your account."
+  es: "Abre {team} ({id}) y nombra propietario a otro miembro antes de eliminar tu cuenta."
+  es-419: "Abre {team} ({id}) y nombra propietario a otro miembro antes de eliminar tu cuenta."
+  es-MX: "Abre {team} ({id}) y nombra propietario a otro miembro antes de eliminar tu cuenta."
+  fa: "پیش از حذف حساب، {team} ({id}) را باز کنید و عضو دیگری را مالک کنید."
+  fr: "Ouvrez {team} ({id}) et désignez un autre membre comme propriétaire avant de supprimer votre compte."
+  he: "יש לפתוח את {team} ({id}) ולמנות חבר אחר לבעלים לפני מחיקת החשבון."
+  hi: "खाता मिटाने से पहले {team} ({id}) खोलें और किसी दूसरे सदस्य को मालिक बनाएँ।"
+  id: "Buka {team} ({id}) dan jadikan anggota lain sebagai Pemilik sebelum menghapus akun."
+  it: "Apri {team} ({id}) e nomina un altro membro proprietario prima di eliminare il tuo account."
+  ja: "アカウントを削除する前に {team}（{id}）を開き、他のメンバーをオーナーにしてください。"
+  ko: "계정을 삭제하기 전에 {team}({id})을 열고 다른 멤버를 소유자로 지정하세요."
+  nl: "Open {team} ({id}) en maak een ander lid eigenaar voordat je je account verwijdert."
+  pl: "Otwórz {team} ({id}) i nadaj innemu członkowi rolę właściciela przed usunięciem konta."
+  pt: "Abra {team} ({id}) e torne outro membro proprietário antes de excluir sua conta."
+  pt-BR: "Abra {team} ({id}) e torne outro membro proprietário antes de excluir sua conta."
+  pt-PT: "Abra {team} ({id}) e torne outro membro proprietário antes de apagar a sua conta."
+  ru: "Откройте {team} ({id}) и назначьте другого владельца перед удалением аккаунта."
+  sv: "Öppna {team} ({id}) och gör en annan medlem till ägare innan du tar bort ditt konto."
+  sw: "Fungua {team} ({id}) na umfanye mwanachama mwingine kuwa mmiliki kabla ya kufuta akaunti yako."
+  th: "เปิด {team} ({id}) แล้วตั้งสมาชิกคนอื่นเป็นเจ้าของก่อนลบบัญชี"
+  tr: "Hesabınızı silmeden önce {team} ({id}) ekibini açıp başka bir üyeyi Sahip yapın."
+  uk: "Відкрийте {team} ({id}) і призначте іншого учасника власником перед видаленням облікового запису."
+  vi: "Mở {team} ({id}) và chỉ định thành viên khác làm chủ sở hữu trước khi xóa tài khoản."
+  zh: "删除账户前，请打开 {team}（{id}）并将其他成员设为所有者。"
+  zh-HK: "刪除帳戶前，請開啟 {team}（{id}）並將其他成員設為擁有人。"
