@@ -1,0 +1,42 @@
+description: "Delete account sheet: the warning's line for a UR Pro subscription billed by Stripe (bought on ur.io or with a card in the app) that will bill again. {date} is the end of its current period, already formatted by the app (\"Jan 8, 2027\"), inserted as is."
+source: "Your UR Pro subscription renews on %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يتجدد اشتراكك في UR Pro في {date}."
+  cs: "Vaše předplatné UR Pro se obnoví {date}."
+  de: "Dein UR Pro-Abo verlängert sich am {date}."
+  el: "Η συνδρομή σας στο UR Pro ανανεώνεται στις {date}."
+  en: "Your UR Pro subscription renews on {date}."
+  es: "Su suscripción a UR Pro se renueva el {date}."
+  es-419: "Su suscripción a UR Pro se renueva el {date}."
+  es-MX: "Tu suscripción a UR Pro se renueva el {date}."
+  fa: "اشتراک UR Pro شما در {date} تمدید می‌شود."
+  fr: "Votre abonnement UR Pro sera renouvelé le {date}."
+  he: "המינוי שלך ל-UR Pro מתחדש ב-{date}."
+  hi: "आपकी UR Pro सदस्यता {date} को नवीनीकृत होगी।"
+  id: "Langganan UR Pro Anda diperpanjang pada {date}."
+  it: "Il tuo abbonamento a UR Pro si rinnova il {date}."
+  ja: "UR Pro のサブスクリプションは {date} に更新されます。"
+  ko: "UR Pro 구독이 {date}에 갱신됩니다."
+  nl: "Je UR Pro-abonnement wordt verlengd op {date}."
+  pl: "Twoja subskrypcja UR Pro odnowi się {date}."
+  pt: "A sua subscrição do UR Pro renova a {date}."
+  pt-BR: "Sua assinatura do UR Pro renova em {date}."
+  pt-PT: "A sua subscrição do UR Pro renova a {date}."
+  ru: "Продление вашей подписки UR Pro: {date}."
+  sv: "Din prenumeration på UR Pro förnyas {date}."
+  sw: "Usajili wako wa UR Pro utasasishwa {date}."
+  th: "การสมัครสมาชิก UR Pro ของคุณจะต่ออายุในวันที่ {date}"
+  tr: "UR Pro aboneliğiniz {date} tarihinde yenilenecek."
+  uk: "Ваша підписка UR Pro продовжиться {date}."
+  vi: "Gói đăng ký UR Pro của bạn sẽ gia hạn vào {date}."
+  zh: "你的 UR Pro 订阅将于 {date} 续订。"
+  zh-HK: "你的 UR Pro 訂閱將於 {date} 續訂。"

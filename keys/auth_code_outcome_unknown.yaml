@@ -1,0 +1,38 @@
+description: "Sign in with an auth code: the sign-in's outcome is unknown. A single-use code the first copy used is refused if sent again, so the field is cleared for a new code."
+source: "We couldn't confirm the sign-in. The code may have been used: get a new code and try again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "تعذّر علينا التأكد من تسجيل الدخول. ربما استُخدم الرمز: احصل على رمز جديد وحاول مرة أخرى."
+  cs: "Nepodařilo se ověřit přihlášení. Kód už mohl být použit: získejte nový kód a zkuste to znovu."
+  de: "Wir konnten die Anmeldung nicht bestätigen. Der Code wurde vielleicht schon verwendet: Hol dir einen neuen Code und versuche es erneut."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί η σύνδεση. Ο κωδικός μπορεί να έχει χρησιμοποιηθεί: πάρτε νέο κωδικό και δοκιμάστε ξανά."
+  en: "We couldn't confirm the sign-in. The code may have been used: get a new code and try again."
+  es: "No pudimos confirmar el inicio de sesión. Puede que el código ya se haya usado: consigue uno nuevo e inténtalo de nuevo."
+  es-419: "No pudimos confirmar el inicio de sesión. Puede que el código ya se haya usado: consigue uno nuevo e inténtalo de nuevo."
+  es-MX: "No pudimos confirmar el inicio de sesión. Puede que el código ya se haya usado: consigue uno nuevo e inténtalo de nuevo."
+  fa: "نتوانستیم ورود را تأیید کنیم. ممکن است کد استفاده شده باشد: کد جدیدی بگیرید و دوباره امتحان کنید."
+  fr: "Nous n’avons pas pu confirmer la connexion. Le code a peut-être été utilisé : obtenez un nouveau code et réessayez."
+  he: "לא הצלחנו לאשר את ההתחברות. ייתכן שכבר נעשה שימוש בקוד: קבלו קוד חדש ונסו שוב."
+  hi: "हम साइन इन की पुष्टि नहीं कर सके। हो सकता है कोड इस्तेमाल हो चुका हो: नया कोड लें और फिर से कोशिश करें।"
+  id: "Kami tidak dapat memastikan proses masuk. Kode mungkin sudah digunakan: dapatkan kode baru dan coba lagi."
+  it: "Non siamo riusciti a confermare l’accesso. Il codice potrebbe essere già stato usato: ottieni un nuovo codice e riprova."
+  ja: "サインインを確認できませんでした。コードはすでに使用された可能性があります。新しいコードを取得して、もう一度お試しください。"
+  ko: "로그인을 확인할 수 없습니다. 코드가 이미 사용되었을 수 있습니다. 새 코드를 받아 다시 시도하세요."
+  nl: "We konden de aanmelding niet bevestigen. De code is misschien al gebruikt: haal een nieuwe code op en probeer het opnieuw."
+  pl: "Nie udało się potwierdzić logowania. Kod mógł już zostać użyty: uzyskaj nowy kod i spróbuj ponownie."
+  pt: "Não foi possível confirmar o início de sessão. O código pode já ter sido usado: obtenha um novo código e tente novamente."
+  pt-BR: "Não conseguimos confirmar o login. O código pode já ter sido usado: obtenha um novo código e tente de novo."
+  pt-PT: "Não foi possível confirmar o início de sessão. O código pode já ter sido usado: obtenha um novo código e tente novamente."
+  ru: "Не удалось подтвердить вход. Возможно, код уже использован: получите новый код и попробуйте ещё раз."
+  sv: "Vi kunde inte bekräfta inloggningen. Koden kan redan ha använts: skaffa en ny kod och försök igen."
+  sw: "Hatukuweza kuthibitisha kuingia. Huenda nambari ilishatumika: pata nambari mpya kisha ujaribu tena."
+  th: "เรายืนยันการลงชื่อเข้าใช้ไม่ได้ รหัสอาจถูกใช้ไปแล้ว ขอรหัสใหม่แล้วลองอีกครั้ง"
+  tr: "Girişi doğrulayamadık. Kod kullanılmış olabilir: yeni bir kod alıp tekrar deneyin."
+  uk: "Не вдалося підтвердити вхід. Можливо, код уже використано: отримайте новий код і спробуйте ще раз."
+  vi: "Chúng tôi không thể xác nhận việc đăng nhập. Mã có thể đã được dùng: hãy lấy mã mới và thử lại."
+  zh: "无法确认登录。授权码可能已被使用：请获取新的授权码后重试。"
+  zh-HK: "無法確認登入。認證碼可能已被使用：請取得新的認證碼後重試。"

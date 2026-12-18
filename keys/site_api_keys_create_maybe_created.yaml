@@ -1,0 +1,14 @@
+description: "ur.io Account > API keys: a create whose answer was lost; the list read again has a new key with the typed name, whose secret is gone. {name} is the key's name as typed, inserted between quotes."
+source: "A key named \"{name}\" may have been created, but its secret can't be shown again. Delete it and create a new one."
+platforms:
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "ربما أُنشئ مفتاح باسم «{name}»، لكن لا يمكن عرض سرّه مرة أخرى. احذفه وأنشئ مفتاحًا جديدًا."
+  de: "Ein Schlüssel namens „{name}“ wurde vielleicht erstellt, aber sein Geheimnis kann nicht noch einmal angezeigt werden. Lösche ihn und erstelle einen neuen."
+  en: "A key named \"{name}\" may have been created, but its secret can't be shown again. Delete it and create a new one."
+  es: "Puede que se haya creado una clave llamada “{name}”, pero su secreto no se puede volver a mostrar. Elimínala y crea una nueva."
+  ru: "Возможно, ключ «{name}» был создан, но его секрет больше нельзя показать. Удалите его и создайте новый."
+  zh: "名为“{name}”的密钥可能已创建，但其密钥值无法再次显示。请删除它并创建一个新的。"

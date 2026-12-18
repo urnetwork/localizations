@@ -1,0 +1,42 @@
+description: "Account settings, under the email field: the \"Send me product updates\" tick is on and the confirmation email waits for its link to be tapped. Nothing is mailed until then. The placeholder is the typed email address; keep it as it is."
+source: "Check %@ and tap the link to confirm. Nothing is sent until you do."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: email
+    type: string
+localizations:
+  en: "Check {email} and tap the link to confirm. Nothing is sent until you do."
+  ar: "افتح بريد {email} واضغط على الرابط للتأكيد. لن نرسل أي شيء قبل ذلك."
+  cs: "Otevřete e-mail na adrese {email} a potvrďte odkazem. Do té doby vám nic nepošleme."
+  de: "Sieh in {email} nach und tippe auf den Link, um zu bestätigen. Bis dahin senden wir nichts."
+  el: "Έλεγξε το {email} και πάτησε τον σύνδεσμο για επιβεβαίωση. Δεν στέλνουμε τίποτα μέχρι τότε."
+  es: "Revisa {email} y toca el enlace para confirmar. No enviaremos nada hasta entonces."
+  es-419: "Revisa {email} y toca el enlace para confirmar. No enviaremos nada hasta entonces."
+  es-MX: "Revisa {email} y toca el enlace para confirmar. No enviaremos nada hasta entonces."
+  fa: "صندوق {email} را بررسی کنید و برای تأیید روی پیوند بزنید. تا آن زمان چیزی ارسال نمی‌شود."
+  fr: "Consulte {email} et touche le lien pour confirmer. Rien n'est envoyé d'ici là."
+  he: "בדקו את {email} והקישו על הקישור כדי לאשר. לא יישלח דבר עד אז."
+  hi: "{email} देखें और पुष्टि के लिए लिंक पर टैप करें। तब तक कुछ नहीं भेजा जाएगा।"
+  id: "Buka {email} dan ketuk tautannya untuk mengonfirmasi. Tidak ada yang dikirim sebelum itu."
+  it: "Controlla {email} e tocca il link per confermare. Fino ad allora non inviamo nulla."
+  ja: "{email} を確認し、リンクをタップして確定してください。確定するまで何も送信されません。"
+  ko: "{email}을(를) 확인하고 링크를 눌러 확인을 완료하세요. 그 전에는 아무것도 보내지 않습니다."
+  nl: "Kijk in {email} en tik op de link om te bevestigen. Tot dan sturen we niets."
+  pl: "Sprawdź skrzynkę {email} i kliknij link, aby potwierdzić. Do tego czasu nic nie wyślemy."
+  pt: "Verifica {email} e toca no link para confirmar. Não enviamos nada até lá."
+  pt-BR: "Confira {email} e toque no link para confirmar. Nada é enviado até lá."
+  pt-PT: "Verifica {email} e toca no link para confirmar. Não enviamos nada até lá."
+  ru: "Проверьте {email} и нажмите на ссылку, чтобы подтвердить. До этого мы ничего не отправим."
+  sv: "Kolla {email} och tryck på länken för att bekräfta. Inget skickas innan dess."
+  sw: "Angalia {email} na uguse kiungo ili kuthibitisha. Hakuna kitakachotumwa hadi ufanye hivyo."
+  th: "ตรวจสอบ {email} แล้วแตะลิงก์เพื่อยืนยัน เราจะไม่ส่งอะไรจนกว่าคุณจะยืนยัน"
+  tr: "{email} adresini kontrol et ve onaylamak için bağlantıya dokun. O zamana kadar hiçbir şey gönderilmez."
+  uk: "Перевірте {email} і натисніть посилання, щоб підтвердити. Доти ми нічого не надсилатимемо."
+  vi: "Kiểm tra {email} và nhấn vào liên kết để xác nhận. Chúng tôi sẽ không gửi gì cho đến khi bạn xác nhận."
+  zh: "请查收 {email} 中的邮件并点击链接确认。确认前我们不会发送任何内容。"
+  zh-HK: "請查看 {email} 的郵件並點按連結確認。確認前我們不會傳送任何內容。"

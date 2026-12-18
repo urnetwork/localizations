@@ -1,0 +1,14 @@
+description: "Proxies list: beside a replaced OpenVPN profile that still works; date is the formatted day it stops"
+source: "stops {date}"
+platforms:
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "ينتهي في {date}"
+  de: "endet am {date}"
+  en: "stops {date}"
+  es: "termina el {date}"
+  ru: "действует до {date}"
+  zh: "{date} 失效"
