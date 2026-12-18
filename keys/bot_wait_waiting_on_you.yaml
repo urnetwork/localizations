@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's waits on the terminal and plan screens. Count of personal approvals or questions while other work continues."
+source: "{count} waiting on you"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "بانتظارك ({count})"
+  cs: "Čeká na vás ({count})"
+  de: "{count} warten auf dich"
+  el: "Σε αναμονή για εσάς ({count})"
+  en: "{count} waiting on you"
+  es: "En espera de tu respuesta ({count})"
+  es-419: "En espera de tu respuesta ({count})"
+  es-MX: "En espera de tu respuesta ({count})"
+  fa: "منتظر شما ({count})"
+  fr: "En attente de vous ({count})"
+  he: "בהמתנה לך ({count})"
+  hi: "आपके जवाब की प्रतीक्षा में ({count})"
+  id: "Menunggu Anda ({count})"
+  it: "In attesa di te ({count})"
+  ja: "あなたの対応待ち（{count}）"
+  ko: "응답 대기 중({count})"
+  nl: "Wacht op jou ({count})"
+  pl: "Czeka na Ciebie ({count})"
+  pt: "À sua espera ({count})"
+  pt-BR: "Aguardando você ({count})"
+  pt-PT: "À sua espera ({count})"
+  ru: "Ждут вас ({count})"
+  sv: "Väntar på dig ({count})"
+  sw: "Inakusubiri ({count})"
+  th: "กำลังรอคุณ ({count})"
+  tr: "Sizi bekleyenler ({count})"
+  uk: "Чекають на вас ({count})"
+  vi: "Đang chờ bạn ({count})"
+  zh: "等你处理（{count}）"
+  zh-HK: "等你處理（{count}）"
