@@ -1,0 +1,11 @@
+description: "Proxies list: under an OpenVPN proxy's profiles; a profile is shown only when it is made, a new one can be made, and the one in use keeps working 30 days unless it is revoked"
+source: "A profile is shown only once, when it's made. If you need it again, make a new profile. The old one keeps working for 30 days unless you revoke it."
+platforms:
+  - site
+localizations:
+  ar: "يُعرض ملف التعريف مرة واحدة فقط عند إنشائه. إذا احتجت إليه مرة أخرى، فأنشئ ملف تعريف جديدًا. يظل القديم يعمل لمدة 30 يومًا ما لم تُبطله."
+  de: "Ein Profil wird nur einmal angezeigt, wenn es erstellt wird. Wenn du es wieder brauchst, erstelle ein neues Profil. Das alte funktioniert noch 30 Tage weiter, außer du widerrufst es."
+  en: "A profile is shown only once, when it's made. If you need it again, make a new profile. The old one keeps working for 30 days unless you revoke it."
+  es: "Un perfil solo se muestra una vez, cuando se crea. Si lo necesitas de nuevo, crea un perfil nuevo. El anterior sigue funcionando durante 30 días, salvo que lo revoques."
+  ru: "Профиль показывается только один раз, при создании. Если он снова нужен, создайте новый профиль. Старый продолжит работать 30 дней, если вы его не отзовёте."
+  zh: "配置文件仅在创建时显示一次。如需再次使用，请创建新配置文件。旧配置文件将继续有效 30 天，除非你将其吊销。"

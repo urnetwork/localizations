@@ -1,6 +1,7 @@
 description: "Browser extension popup, under the Connect button (status Disconnected): the proxy failed three health checks in a row with the kill switch off, so the extension took its proxy setting off, and the browser went back to its own connection (direct, or the proxy its own settings name). Keep URnetwork as is."
 source: "The proxy stopped answering, so the extension turned it off. This browser connects without URnetwork until you connect again."
-platforms:
+platforms: []
+deprecated:
   - web
 localizations:
   ar: "توقف الوكيل عن الاستجابة، لذا أوقفت الإضافة تشغيله. يتصل هذا المتصفح بدون URnetwork حتى تتصل مجددًا."

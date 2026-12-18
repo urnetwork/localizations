@@ -1,0 +1,38 @@
+description: "Sign-in or sign-up, the client step (registering this device, auth-client): its outcome is unknown. Trying again repeats only the client step with the saved account token, never the create or the verify."
+source: "We couldn't confirm this device was signed in. Try again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "تعذّر علينا التأكد من تسجيل دخول هذا الجهاز. حاول مرة أخرى."
+  cs: "Nepodařilo se ověřit, zda bylo toto zařízení přihlášeno. Zkuste to znovu."
+  de: "Wir konnten nicht bestätigen, dass dieses Gerät angemeldet wurde. Versuche es erneut."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι αυτή η συσκευή συνδέθηκε. Δοκιμάστε ξανά."
+  en: "We couldn't confirm this device was signed in. Try again."
+  es: "No pudimos confirmar que este dispositivo haya iniciado sesión. Inténtalo de nuevo."
+  es-419: "No pudimos confirmar que este dispositivo haya iniciado sesión. Inténtalo de nuevo."
+  es-MX: "No pudimos confirmar que este dispositivo haya iniciado sesión. Inténtalo de nuevo."
+  fa: "نتوانستیم ورود این دستگاه را تأیید کنیم. دوباره امتحان کنید."
+  fr: "Nous n’avons pas pu confirmer la connexion de cet appareil. Réessayez."
+  he: "לא הצלחנו לאשר שהמכשיר הזה התחבר. נסו שוב."
+  hi: "हम पुष्टि नहीं कर सके कि यह डिवाइस साइन इन हुआ है। फिर से कोशिश करें।"
+  id: "Kami tidak dapat memastikan perangkat ini sudah masuk. Coba lagi."
+  it: "Non siamo riusciti a confermare l’accesso di questo dispositivo. Riprova."
+  ja: "このデバイスがサインインしたか確認できませんでした。もう一度お試しください。"
+  ko: "이 기기가 로그인되었는지 확인할 수 없습니다. 다시 시도하세요."
+  nl: "We konden niet bevestigen dat dit apparaat is aangemeld. Probeer het opnieuw."
+  pl: "Nie udało się potwierdzić, że to urządzenie zostało zalogowane. Spróbuj ponownie."
+  pt: "Não foi possível confirmar que este dispositivo iniciou sessão. Tente novamente."
+  pt-BR: "Não conseguimos confirmar que este dispositivo entrou na conta. Tente novamente."
+  pt-PT: "Não foi possível confirmar que este dispositivo iniciou sessão. Tente novamente."
+  ru: "Не удалось подтвердить, что на этом устройстве выполнен вход. Попробуйте ещё раз."
+  sv: "Vi kunde inte bekräfta att den här enheten loggades in. Försök igen."
+  sw: "Hatukuweza kuthibitisha kuwa kifaa hiki kiliingia. Jaribu tena."
+  th: "เรายืนยันไม่ได้ว่าอุปกรณ์นี้ลงชื่อเข้าใช้แล้ว ลองอีกครั้ง"
+  tr: "Bu cihazda giriş yapıldığını doğrulayamadık. Tekrar deneyin."
+  uk: "Не вдалося підтвердити, що на цьому пристрої виконано вхід. Спробуйте ще раз."
+  vi: "Chúng tôi không thể xác nhận thiết bị này đã đăng nhập. Hãy thử lại."
+  zh: "无法确认此设备是否已登录。请重试。"
+  zh-HK: "無法確認此裝置是否已登入。請重試。"
