@@ -1,0 +1,38 @@
+description: "Account › Storage › Paired devices (ST18). {device} wants to pair with this device."
+source: "{device} wants to pair with this device."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يريد {device} الاقتران بهذا الجهاز."
+  cs: "Zařízení {device} se chce spárovat s tímto zařízením."
+  de: "{device} möchte sich mit diesem Gerät koppeln."
+  el: "Η συσκευή {device} ζητά σύζευξη με αυτήν τη συσκευή."
+  en: "{device} wants to pair with this device."
+  es: "{device} quiere vincularse con este dispositivo."
+  es-419: "{device} quiere vincularse con este dispositivo."
+  es-MX: "{device} quiere vincularse con este dispositivo."
+  fa: "{device} می‌خواهد با این دستگاه جفت شود."
+  fr: "{device} demande à s’associer à cet appareil."
+  he: "המכשיר {device} מבקש לבצע התאמה למכשיר הזה."
+  hi: "{device} इस डिवाइस से जुड़ना चाहता है।"
+  id: "{device} ingin dipasangkan dengan perangkat ini."
+  it: "{device} vuole abbinarsi a questo dispositivo."
+  ja: "{device} がこのデバイスとのペア設定を求めています。"
+  ko: "{device} 기기가 이 기기와 페어링을 요청합니다."
+  nl: "{device} wil koppelen met dit apparaat."
+  pl: "Urządzenie {device} chce się sparować z tym urządzeniem."
+  pt: "{device} quer emparelhar com este dispositivo."
+  pt-BR: "{device} quer parear com este dispositivo."
+  pt-PT: "{device} quer emparelhar com este dispositivo."
+  ru: "{device} хочет связаться с этим устройством."
+  sv: "{device} vill parkoppla med den här enheten."
+  sw: "{device} kinataka kuoanishwa na kifaa hiki."
+  th: "{device} ต้องการจับคู่กับอุปกรณ์นี้"
+  tr: "{device} bu cihazla eşleşmek istiyor."
+  uk: "Пристрій {device} хоче сполучитися з цим пристроєм."
+  vi: "{device} muốn ghép đôi với thiết bị này."
+  zh: "{device} 想要与此设备配对。"
+  zh-HK: "{device} 想與此裝置配對。"
