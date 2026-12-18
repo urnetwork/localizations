@@ -1,0 +1,40 @@
+description: "The Bot tab shows the run's deadline. Used and total memory on one host."
+source: "RAM {used} / {total}"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "ذاكرة الوصول العشوائي {used} / {total}"
+  cs: "RAM {used} / {total}"
+  de: "Arbeitsspeicher {used} / {total}"
+  el: "Μνήμη RAM {used} / {total}"
+  en: "RAM {used} / {total}"
+  es: "RAM {used} / {total}"
+  es-419: "RAM {used} / {total}"
+  es-MX: "RAM {used} / {total}"
+  fa: "رم {used} / {total}"
+  fr: "Mémoire vive {used} / {total}"
+  he: "זיכרון RAM {used} / {total}"
+  hi: "रैम {used} / {total}"
+  id: "RAM {used} / {total}"
+  it: "RAM {used} / {total}"
+  ja: "メモリ {used} / {total}"
+  ko: "메모리 {used} / {total}"
+  nl: "Werkgeheugen {used} / {total}"
+  pl: "Pamięć RAM {used} / {total}"
+  pt: "RAM {used} / {total}"
+  pt-BR: "RAM {used} / {total}"
+  pt-PT: "RAM {used} / {total}"
+  ru: "ОЗУ {used} / {total}"
+  sv: "RAM {used} / {total}"
+  sw: "RAM {used} / {total}"
+  th: "RAM {used} / {total}"
+  tr: "RAM {used} / {total}"
+  uk: "Оперативна пам’ять {used} / {total}"
+  vi: "RAM {used} / {total}"
+  zh: "内存 {used} / {total}"
+  zh-HK: "記憶體 {used} / {total}"
