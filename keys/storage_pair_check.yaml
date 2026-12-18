@@ -1,0 +1,38 @@
+description: "Account › Storage › Paired devices (ST18). Check that {device} shows the same number."
+source: "Check that {device} shows the same number."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تأكد من ظهور الرقم نفسه على {device}."
+  cs: "Ověřte, že {device} zobrazuje stejné číslo."
+  de: "Prüfe, ob {device} dieselbe Nummer anzeigt."
+  el: "Ελέγξτε αν η συσκευή {device} εμφανίζει τον ίδιο αριθμό."
+  en: "Check that {device} shows the same number."
+  es: "Comprueba que {device} muestre el mismo número."
+  es-419: "Comprueba que {device} muestre el mismo número."
+  es-MX: "Comprueba que {device} muestre el mismo número."
+  fa: "بررسی کنید که {device} همین شماره را نشان دهد."
+  fr: "Vérifiez que {device} affiche le même numéro."
+  he: "יש לוודא שאותו מספר מופיע גם במכשיר {device}."
+  hi: "जाँचें कि {device} पर भी यही नंबर दिख रहा है।"
+  id: "Pastikan {device} menampilkan nomor yang sama."
+  it: "Verifica che {device} mostri lo stesso numero."
+  ja: "{device} に同じ番号が表示されることを確認してください。"
+  ko: "{device} 기기에 같은 번호가 표시되는지 확인하세요."
+  nl: "Controleer of {device} hetzelfde nummer toont."
+  pl: "Sprawdź, czy {device} wyświetla ten sam numer."
+  pt: "Verifique se {device} mostra o mesmo número."
+  pt-BR: "Confira se {device} mostra o mesmo número."
+  pt-PT: "Verifique se {device} mostra o mesmo número."
+  ru: "Проверьте, что на устройстве {device} показан тот же номер."
+  sv: "Kontrollera att {device} visar samma nummer."
+  sw: "Hakikisha {device} kinaonyesha nambari sawa."
+  th: "ตรวจสอบว่า {device} แสดงหมายเลขเดียวกัน"
+  tr: "{device} cihazında aynı numaranın gösterildiğini kontrol edin."
+  uk: "Перевірте, чи на пристрої {device} відображено той самий номер."
+  vi: "Kiểm tra xem {device} có hiển thị cùng số không."
+  zh: "请确认 {device} 显示相同的号码。"
+  zh-HK: "請確認 {device} 顯示相同的號碼。"
