@@ -1,0 +1,39 @@
+description: "Change email, Send codes: the request's outcome is unknown and the sdk's re-check (the change's status) could not tell. Asking again starts a second change, which voids the codes already sent, so Send codes is held a few seconds; closing the sheet now cancels the change it may have left."
+source: "We couldn't confirm the codes were sent. Check your inbox, and wait a moment before asking again: a new request makes the first codes stop working."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من إرسال الرموز. تحقّق من بريدك الوارد، وانتظر قليلًا قبل الطلب مرة أخرى: الطلب الجديد يُبطل الرموز الأولى."
+  cs: "Nepodařilo se ověřit, zda byly kódy odeslány. Zkontrolujte doručenou poštu a chvíli počkejte, než o ně požádáte znovu: nová žádost zneplatní první kódy."
+  de: "Wir konnten nicht bestätigen, dass die Codes gesendet wurden. Sieh in deinem Posteingang nach und warte einen Moment, bevor du sie erneut anforderst: Eine neue Anfrage macht die ersten Codes ungültig."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι στάλθηκαν οι κωδικοί. Ελέγξτε τα εισερχόμενά σας και περιμένετε λίγο πριν τους ζητήσετε ξανά: ένα νέο αίτημα ακυρώνει τους πρώτους κωδικούς."
+  en: "We couldn't confirm the codes were sent. Check your inbox, and wait a moment before asking again: a new request makes the first codes stop working."
+  es: "No pudimos confirmar que se enviaron los códigos. Revisa tu bandeja de entrada y espera un momento antes de pedirlos otra vez: una nueva solicitud hace que los primeros códigos dejen de funcionar."
+  es-419: "No pudimos confirmar que se enviaron los códigos. Revisa tu bandeja de entrada y espera un momento antes de pedirlos otra vez: una nueva solicitud hace que los primeros códigos dejen de funcionar."
+  es-MX: "No pudimos confirmar que se enviaron los códigos. Revisa tu bandeja de entrada y espera un momento antes de pedirlos otra vez: una nueva solicitud hace que los primeros códigos dejen de funcionar."
+  fa: "نتوانستیم ارسال کدها را تأیید کنیم. صندوق ورودی خود را بررسی کنید و پیش از درخواست دوباره کمی صبر کنید: درخواست جدید کدهای اول را باطل می‌کند."
+  fr: "Nous n’avons pas pu confirmer l’envoi des codes. Vérifiez votre boîte de réception et patientez un instant avant d’en redemander : une nouvelle demande rend les premiers codes inutilisables."
+  he: "לא הצלחנו לאשר שהקודים נשלחו. בדקו את תיבת הדואר הנכנס והמתינו רגע לפני שתבקשו שוב: בקשה חדשה מבטלת את הקודים הראשונים."
+  hi: "हम पुष्टि नहीं कर सके कि कोड भेजे गए। अपना इनबॉक्स देखें, और दोबारा माँगने से पहले थोड़ी देर रुकें: नया अनुरोध पहले कोड को बेकार कर देता है।"
+  id: "Kami tidak dapat memastikan kode sudah dikirim. Periksa kotak masuk Anda, dan tunggu sebentar sebelum memintanya lagi: permintaan baru membuat kode pertama tidak berlaku."
+  it: "Non siamo riusciti a confermare l’invio dei codici. Controlla la posta in arrivo e attendi un momento prima di richiederli: una nuova richiesta rende inutilizzabili i primi codici."
+  ja: "コードが送信されたか確認できませんでした。受信トレイを確認し、少し待ってから再度リクエストしてください。新しいリクエストを送ると、最初のコードは使えなくなります。"
+  ko: "코드가 전송되었는지 확인할 수 없습니다. 받은편지함을 확인하고, 다시 요청하기 전에 잠시 기다리세요. 새로 요청하면 처음 코드는 더 이상 작동하지 않습니다."
+  nl: "We konden niet bevestigen dat de codes zijn verstuurd. Kijk in je inbox en wacht even voordat je ze opnieuw aanvraagt: een nieuw verzoek maakt de eerste codes ongeldig."
+  pl: "Nie udało się potwierdzić, że kody zostały wysłane. Sprawdź skrzynkę odbiorczą i odczekaj chwilę, zanim poprosisz ponownie: nowa prośba unieważnia pierwsze kody."
+  pt: "Não foi possível confirmar que os códigos foram enviados. Verifique a sua caixa de entrada e aguarde um momento antes de pedir novamente: um novo pedido faz com que os primeiros códigos deixem de funcionar."
+  pt-BR: "Não conseguimos confirmar que os códigos foram enviados. Confira sua caixa de entrada e aguarde um momento antes de pedir de novo: uma nova solicitação faz os primeiros códigos pararem de funcionar."
+  pt-PT: "Não foi possível confirmar que os códigos foram enviados. Verifique a sua caixa de entrada e aguarde um momento antes de pedir novamente: um novo pedido faz com que os primeiros códigos deixem de funcionar."
+  ru: "Не удалось подтвердить, что коды отправлены. Проверьте входящие и подождите немного, прежде чем запрашивать снова: новый запрос делает первые коды недействительными."
+  sv: "Vi kunde inte bekräfta att koderna skickades. Kolla din inkorg och vänta en stund innan du ber om nya: en ny begäran gör att de första koderna slutar fungera."
+  sw: "Hatukuweza kuthibitisha kuwa misimbo ilitumwa. Angalia kikasha chako, na usubiri kidogo kabla ya kuomba tena: ombi jipya hufanya misimbo ya kwanza isifanye kazi."
+  th: "เรายืนยันไม่ได้ว่าส่งรหัสแล้ว ตรวจสอบกล่องจดหมายของคุณ และรอสักครู่ก่อนขออีกครั้ง คำขอใหม่จะทำให้รหัสชุดแรกใช้ไม่ได้"
+  tr: "Kodların gönderildiğini doğrulayamadık. Gelen kutunuzu kontrol edin ve yeniden istemeden önce biraz bekleyin: yeni bir istek ilk kodları geçersiz kılar."
+  uk: "Не вдалося підтвердити, що коди надіслано. Перевірте вхідні й зачекайте трохи, перш ніж запитувати знову: новий запит робить перші коди недійсними."
+  vi: "Chúng tôi không thể xác nhận mã đã được gửi. Hãy kiểm tra hộp thư đến và đợi một lát trước khi yêu cầu lại: yêu cầu mới sẽ khiến các mã đầu tiên không còn dùng được."
+  zh: "无法确认验证码是否已发送。请查看收件箱，并稍等片刻再重新请求：新的请求会使第一批验证码失效。"
+  zh-HK: "無法確認驗證碼是否已發送。請查看收件匣，並稍等片刻再重新要求：新的要求會令第一批驗證碼失效。"

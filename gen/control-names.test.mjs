@@ -24,6 +24,8 @@ const NAMES_CONTROL = {
 	site_unique_exit_reason_strict_offline: "site_unique_exit_rotate",
 	site_unique_exit_reason_strict_ip_changed: "site_unique_exit_rotate",
 	site_unique_exit_reason_strict_exit_class: "site_unique_exit_rotate",
+	// a recovery phrase Generate whose outcome was unknown: the screen offers Regenerate once a phrase exists
+	seedphrase_generate_outcome_unknown: "regenerate",
 };
 
 test("a line that names a control names it in every locale", () => {

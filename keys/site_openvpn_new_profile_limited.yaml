@@ -1,0 +1,11 @@
+description: "Proxies list: a new OpenVPN profile was refused by the per-proxy limit (one a minute, 20 a day)"
+source: "A proxy can get one new profile a minute and up to 20 a day. Try again later."
+platforms:
+  - site
+localizations:
+  ar: "يمكن للوكيل الحصول على ملف تعريف جديد مرة واحدة في الدقيقة وحتى 20 مرة في اليوم. حاول مرة أخرى لاحقًا."
+  de: "Ein Proxy kann einmal pro Minute und bis zu 20-mal am Tag ein neues Profil bekommen. Versuche es später erneut."
+  en: "A proxy can get one new profile a minute and up to 20 a day. Try again later."
+  es: "Un proxy puede recibir un perfil nuevo una vez por minuto y hasta 20 al día. Inténtalo de nuevo más tarde."
+  ru: "Прокси может получать новый профиль раз в минуту и до 20 раз в день. Попробуйте позже."
+  zh: "每个代理每分钟可获取一次新配置文件，每天最多 20 次。请稍后再试。"

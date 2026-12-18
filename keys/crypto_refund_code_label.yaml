@@ -1,0 +1,38 @@
+description: "Crypto invoice and the success view after a crypto payment: the heading above the payment's refund code (REFUND- and groups of four letters and digits), the value the buyer presents to claim a refund. The app tells the server it shows this code, and the server then unlinks the payment from the account once it is credited and final on its chain, so the code is the only way to a refund. Also the first line of the text file Save writes (\"Your refund code: REFUND-…\"). The same words as ur.io's refund code (buyData.refundCodeLabel)."
+source: "Your refund code"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+localizations:
+  ar: "رمز الاسترداد الخاص بك"
+  cs: "Váš kód pro vrácení peněz"
+  de: "Dein Rückerstattungscode"
+  el: "Ο κωδικός επιστροφής χρημάτων σας"
+  en: "Your refund code"
+  es: "Tu código de reembolso"
+  es-419: "Tu código de reembolso"
+  es-MX: "Tu código de reembolso"
+  fa: "کد استرداد وجه شما"
+  fr: "Votre code de remboursement"
+  he: "קוד ההחזר שלכם"
+  hi: "आपका रिफ़ंड कोड"
+  id: "Kode pengembalian dana Anda"
+  it: "Il tuo codice di rimborso"
+  ja: "返金コード"
+  ko: "환불 코드"
+  nl: "Je terugbetalingscode"
+  pl: "Twój kod zwrotu"
+  pt: "O seu código de reembolso"
+  pt-BR: "Seu código de reembolso"
+  pt-PT: "O seu código de reembolso"
+  ru: "Ваш код возврата"
+  sv: "Din återbetalningskod"
+  sw: "Msimbo wako wa kurejeshewa pesa"
+  th: "รหัสคืนเงินของคุณ"
+  tr: "İade kodunuz"
+  uk: "Ваш код повернення коштів"
+  vi: "Mã hoàn tiền của bạn"
+  zh: "您的退款码"
+  zh-HK: "你的退款碼"

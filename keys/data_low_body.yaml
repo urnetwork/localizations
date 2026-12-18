@@ -1,0 +1,45 @@
+description: "Body of the low-data banner (data_low_title), whose action is Get Pro. The notification has its own body without the Pro line (data_low_notification_body). {remaining} is the free data left today, preformatted with its unit (e.g. 1.2 GiB); {time} is the time left until the free data is granted again at 00:00 UTC, as a compact duration (e.g. 5h 12m), as in insufficient_balance_refreshes_in. Keep UR Pro and TiB as they are."
+source: "%@ left. Free data refreshes in %@. UR Pro adds 10 TiB a month."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+placeholders:
+  - name: remaining
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "المتبقي: {remaining}. تتجدد البيانات المجانية بعد {time}. يضيف UR Pro مساحة 10 TiB شهريًا."
+  cs: "Zbývá {remaining}. Data zdarma se obnoví za {time}. UR Pro přidává 10 TiB měsíčně."
+  de: "Noch {remaining} übrig. Kostenlose Daten werden in {time} erneuert. UR Pro bietet zusätzlich 10 TiB pro Monat."
+  el: "Απομένουν {remaining}. Τα δωρεάν δεδομένα ανανεώνονται σε {time}. Το UR Pro προσθέτει 10 TiB τον μήνα."
+  en: "{remaining} left. Free data refreshes in {time}. UR Pro adds 10 TiB a month."
+  es: "Quedan {remaining}. Los datos gratis se renuevan en {time}. UR Pro añade 10 TiB al mes."
+  es-419: "Quedan {remaining}. Los datos gratis se renuevan en {time}. UR Pro agrega 10 TiB al mes."
+  es-MX: "Quedan {remaining}. Los datos gratis se renuevan en {time}. UR Pro agrega 10 TiB al mes."
+  fa: "{remaining} باقی مانده است. دادهٔ رایگان {time} دیگر تجدید می‌شود. UR Pro ماهانه 10 TiB اضافه می‌کند."
+  fr: "Il reste {remaining}. Les données gratuites seront renouvelées dans {time}. UR Pro ajoute 10 TiB par mois."
+  he: "נותרו {remaining}. הנתונים החינמיים יתחדשו בעוד {time}. UR Pro מוסיף 10 TiB בחודש."
+  hi: "{remaining} बचा है। निःशुल्क डेटा {time} में रीफ़्रेश होगा। UR Pro हर महीने 10 TiB जोड़ता है।"
+  id: "Tersisa {remaining}. Data gratis diperbarui dalam {time}. UR Pro menambahkan 10 TiB per bulan."
+  it: "Restano {remaining}. I dati gratuiti si rinnovano tra {time}. UR Pro aggiunge 10 TiB al mese."
+  ja: "残り {remaining}。無料データはあと {time} で更新されます。UR Pro なら毎月 10 TiB が追加されます。"
+  ko: "{remaining} 남았습니다. 무료 데이터는 {time} 후에 갱신됩니다. UR Pro는 매달 10 TiB를 추가로 제공합니다."
+  nl: "Nog {remaining} over. Gratis data wordt over {time} vernieuwd. UR Pro voegt 10 TiB per maand toe."
+  pl: "Pozostało {remaining}. Darmowe dane odnowią się za {time}. UR Pro dodaje 10 TiB miesięcznie."
+  pt: "Restam {remaining}. Os dados grátis são renovados em {time}. O UR Pro acrescenta 10 TiB por mês."
+  pt-BR: "Restam {remaining}. Os dados grátis são renovados em {time}. O UR Pro adiciona 10 TiB por mês."
+  pt-PT: "Restam {remaining}. Os dados gratuitos são renovados dentro de {time}. O UR Pro acrescenta 10 TiB por mês."
+  ru: "Осталось {remaining}. Бесплатные данные обновятся через {time}. UR Pro добавляет 10 TiB в месяц."
+  sv: "{remaining} kvar. Gratis data förnyas om {time}. UR Pro lägger till 10 TiB i månaden."
+  sw: "Zimebaki {remaining}. Data ya bure itasasishwa baada ya {time}. UR Pro inaongeza 10 TiB kwa mwezi."
+  th: "เหลือ {remaining} ข้อมูลฟรีจะรีเฟรชในอีก {time} UR Pro เพิ่ม 10 TiB ต่อเดือน"
+  tr: "{remaining} kaldı. Ücretsiz veri {time} sonra yenilenir. UR Pro ayda 10 TiB ekler."
+  uk: "Залишилося {remaining}. Безкоштовні дані оновляться через {time}. UR Pro додає 10 TiB на місяць."
+  vi: "Còn {remaining}. Dữ liệu miễn phí sẽ được làm mới sau {time}. UR Pro bổ sung 10 TiB mỗi tháng."
+  zh: "剩余 {remaining}。免费数据将在 {time} 后更新。UR Pro 每月额外提供 10 TiB。"
+  zh-HK: "尚餘 {remaining}。免費數據將於 {time} 後更新。UR Pro 每月額外提供 10 TiB。"
