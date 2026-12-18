@@ -1,0 +1,38 @@
+description: "The Bot model picker, T4, T47 to T49. The date and scope of an observed score. {date} is the signed results date."
+source: "Measured {date} · 8 tasks, 3 rounds each"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "القياس في {date} · 8 مهام، 3 جولات لكل مهمة"
+  cs: "Měřeno {date} · 8 úloh, každá ve 3 kolech"
+  de: "Gemessen am {date} · 8 Aufgaben mit je 3 Durchläufen"
+  el: "Μέτρηση {date} · 8 εργασίες, 3 γύροι η καθεμία"
+  en: "Measured {date} · 8 tasks, 3 rounds each"
+  es: "Medición del {date} · 8 tareas, 3 rondas cada una"
+  es-419: "Medición del {date} · 8 tareas, 3 rondas cada una"
+  es-MX: "Medición del {date} · 8 tareas, 3 rondas cada una"
+  fa: "سنجش {date} · 8 کار، هر کدام 3 دور"
+  fr: "Mesuré le {date} · 8 tâches, 3 essais chacune"
+  he: "נמדד ב־{date} · 8 משימות, 3 סבבים לכל משימה"
+  hi: "मापन {date} · 8 काम, हर एक के 3 दौर"
+  id: "Diukur {date} · 8 tugas, masing-masing 3 putaran"
+  it: "Misurazione del {date} · 8 attività, 3 prove ciascuna"
+  ja: "{date} 測定 · 8 件のタスクを各 3 回"
+  ko: "{date} 측정 · 작업 8개를 각각 3회"
+  nl: "Gemeten op {date} · 8 taken, elk 3 rondes"
+  pl: "Pomiar {date} · 8 zadań, każde po 3 rundy"
+  pt: "Medição de {date} · 8 tarefas, 3 rondas por tarefa"
+  pt-BR: "Medição de {date} · 8 tarefas, 3 rodadas por tarefa"
+  pt-PT: "Medição de {date} · 8 tarefas, 3 rondas por tarefa"
+  ru: "Измерено {date} · 8 задач по 3 раунда"
+  sv: "Uppmätt {date} · 8 uppgifter, 3 omgångar var"
+  sw: "Ilipimwa {date} · kazi 8, raundi 3 kila moja"
+  th: "วัดเมื่อ {date} · 8 งาน งานละ 3 รอบ"
+  tr: "Ölçüm {date} · 8 görev, her biri 3 tur"
+  uk: "Виміряно {date} · 8 завдань по 3 раунди"
+  vi: "Đo ngày {date} · 8 tác vụ, mỗi tác vụ 3 vòng"
+  zh: "测量日期 {date} · 8 项任务，各 3 轮"
+  zh-HK: "測量日期 {date} · 8 項工作，各 3 輪"
