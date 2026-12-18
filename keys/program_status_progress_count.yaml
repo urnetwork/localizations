@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). A finite progress count. {finished} and {total} are localized numbers."
 source: "{finished} of {total}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: finished

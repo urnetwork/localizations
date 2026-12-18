@@ -7,7 +7,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { LOCALES, SIRI_LOCALES, SITE_LOCALES, loadStore, requiredLocales } from "./store.mjs";
+import { DRAFT_MARK, LOCALES, SIRI_LOCALES, SITE_LOCALES, loadStore, requiredLocales } from "./store.mjs";
 
 const key = (platforms, rest = {}) => ({ id: "k", platforms, deprecated: [], translatable: true, ...rest });
 
@@ -29,6 +29,14 @@ test("an App Shortcuts phrase needs the languages Siri speaks", () => {
 test("a dead key needs no locale and an untranslatable one only English", () => {
 	assert.deepEqual(requiredLocales(key(["apple"], { deprecated: ["apple"] })), []);
 	assert.deepEqual(requiredLocales(key(["android"], { translatable: false })), ["en"]);
+});
+
+test("a draft needs only English until the owner approves it", () => {
+	const draft = { description: `${DRAFT_MARK}. A line.` };
+	assert.deepEqual(requiredLocales(key(["android", "apple", "site"], draft)), ["en"]);
+	assert.deepEqual(requiredLocales(key(["site"], draft)), ["en"]);
+	// the mark counts only where the description opens with it
+	assert.deepEqual(requiredLocales(key(["android"], { description: `A line. ${DRAFT_MARK}` })), LOCALES);
 });
 
 test("every key in the store carries every locale it needs", () => {

@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). A finite batch count followed by a supplied unit. {count} is the formatted progress count."
 source: "{count} {unit}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

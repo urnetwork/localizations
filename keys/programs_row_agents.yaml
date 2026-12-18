@@ -1,6 +1,7 @@
 description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On each program's row: how many of its agents run now ({running}) out of its agents in all ({total}); the plural follows {total}."
 source: "{running} of {total} agents running"
 platforms:
+  - linux
   - android
 placeholders:
   - name: running

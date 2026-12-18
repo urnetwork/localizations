@@ -2,6 +2,7 @@ description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data live
 source: "On {holder}, your store indexer"
 platforms:
   - android
+  - linux
 placeholders:
   - name: holder
     type: string
