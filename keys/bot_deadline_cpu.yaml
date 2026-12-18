@@ -1,0 +1,40 @@
+description: "The Bot tab shows the run's deadline. Combined processor usage across the authorized hosts."
+source: "CPU {load}% on {count} hosts"
+platforms:
+  - android
+placeholders:
+  - name: load
+    type: int
+  - name: count
+    type: int
+localizations:
+  ar: "المعالج {load}% على {count} أجهزة"
+  cs: "CPU {load}% na {count} hostitelích"
+  de: "CPU {load}% auf {count} Hosts"
+  el: "CPU {load}% σε {count} υπολογιστές"
+  en: "CPU {load}% on {count} hosts"
+  es: "CPU al {load}% en {count} equipos"
+  es-419: "CPU al {load}% en {count} equipos"
+  es-MX: "CPU al {load}% en {count} equipos"
+  fa: "پردازنده {load}% روی {count} میزبان"
+  fr: "CPU à {load}% sur {count} hôtes"
+  he: "מעבד {load}% ב־{count} מארחים"
+  hi: "{count} होस्ट पर CPU {load}%"
+  id: "CPU {load}% pada {count} host"
+  it: "CPU al {load}% su {count} host"
+  ja: "{count} 台のホストで CPU {load}%"
+  ko: "호스트 {count}대에서 CPU {load}%"
+  nl: "CPU {load}% op {count} hosts"
+  pl: "CPU {load}% na {count} hostach"
+  pt: "CPU a {load}% em {count} máquinas"
+  pt-BR: "CPU a {load}% em {count} máquinas"
+  pt-PT: "CPU a {load}% em {count} máquinas"
+  ru: "ЦП {load}% на {count} узлах"
+  sv: "CPU {load}% på {count} värdar"
+  sw: "CPU {load}% kwenye seva {count}"
+  th: "CPU {load}% บนโฮสต์ {count} เครื่อง"
+  tr: "{count} ana makinede CPU {load}%"
+  uk: "Процесор {load}% на {count} вузлах"
+  vi: "CPU {load}% trên {count} máy"
+  zh: "{count} 台主机的 CPU 使用率为 {load}%"
+  zh-HK: "{count} 部主機的 CPU 使用率為 {load}%"

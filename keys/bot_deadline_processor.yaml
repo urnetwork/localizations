@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's deadline. Processor use on one authorized host."
+source: "CPU {load}%"
+platforms:
+  - android
+placeholders:
+  - name: load
+    type: int
+localizations:
+  ar: "المعالج {load}%"
+  cs: "CPU {load}%"
+  de: "CPU {load} %"
+  el: "CPU {load}%"
+  en: "CPU {load}%"
+  es: "CPU al {load}%"
+  es-419: "CPU al {load}%"
+  es-MX: "CPU al {load}%"
+  fa: "پردازنده {load}%"
+  fr: "CPU à {load} %"
+  he: "מעבד {load}%"
+  hi: "सीपीयू {load}%"
+  id: "CPU {load}%"
+  it: "CPU al {load}%"
+  ja: "CPU {load}%"
+  ko: "CPU {load}%"
+  nl: "CPU {load}%"
+  pl: "Procesor {load}%"
+  pt: "CPU a {load}%"
+  pt-BR: "CPU a {load}%"
+  pt-PT: "CPU a {load}%"
+  ru: "ЦП {load}%"
+  sv: "CPU {load} %"
+  sw: "CPU {load}%"
+  th: "CPU {load}%"
+  tr: "İşlemci %{load}"
+  uk: "Процесор {load}%"
+  vi: "CPU {load}%"
+  zh: "CPU {load}%"
+  zh-HK: "CPU {load}%"

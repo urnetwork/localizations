@@ -1,0 +1,38 @@
+description: "A task sent from Bot to an attached session on a device. Wait."
+source: "Waiting at the prompt on {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "بانتظار الرد على {device}"
+  cs: "Čeká na odpověď na zařízení {device}"
+  de: "Wartet auf Eingabe auf {device}"
+  el: "Αναμονή απάντησης στη συσκευή {device}"
+  en: "Waiting at the prompt on {device}"
+  es: "Esperando una respuesta en {device}"
+  es-419: "Esperando una respuesta en {device}"
+  es-MX: "Esperando una respuesta en {device}"
+  fa: "منتظر پاسخ در {device}"
+  fr: "En attente d’une réponse sur {device}"
+  he: "בהמתנה לתשובה במכשיר {device}"
+  hi: "{device} पर जवाब का इंतज़ार है"
+  id: "Menunggu jawaban di {device}"
+  it: "In attesa di risposta su {device}"
+  ja: "{device} で入力待ち"
+  ko: "{device}에서 응답 대기 중"
+  nl: "Wacht op antwoord op {device}"
+  pl: "Czeka na odpowiedź na urządzeniu {device}"
+  pt: "A aguardar resposta em {device}"
+  pt-BR: "A aguardar resposta em {device}"
+  pt-PT: "A aguardar resposta em {device}"
+  ru: "Ожидание ответа на устройстве {device}"
+  sv: "Väntar på svar på {device}"
+  sw: "Inasubiri jibu kwenye {device}"
+  th: "รอคำตอบที่ {device}"
+  tr: "{device} üzerinde yanıt bekleniyor"
+  uk: "Очікування відповіді на пристрої {device}"
+  vi: "Đang chờ câu trả lời trên {device}"
+  zh: "正在等待你在 {device} 上回应"
+  zh-HK: "正在等候你在 {device} 上回覆"
