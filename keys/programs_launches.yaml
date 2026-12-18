@@ -1,0 +1,40 @@
+description: "Android Programs, T13 through T18. {from} launches {to} {from} is the source agent and {to} the target agent."
+source: "{from} launches {to}"
+platforms:
+  - android
+placeholders:
+  - name: from
+    type: string
+  - name: to
+    type: string
+localizations:
+  ar: "يشغّل {from} الوكيل {to}"
+  cs: "{from} spouští {to}"
+  de: "{from} startet {to}"
+  el: "{from} εκκινεί {to}"
+  en: "{from} launches {to}"
+  es: "{from} inicia {to}"
+  es-419: "{from} inicia {to}"
+  es-MX: "{from} inicia {to}"
+  fa: "{from}، {to} را اجرا می‌کند"
+  fr: "{from} lance {to}"
+  he: "{from} מפעיל את {to}"
+  hi: "{from} ने {to} को शुरू किया"
+  id: "{from} menjalankan {to}"
+  it: "{from} avvia {to}"
+  ja: "{from} が {to} を起動"
+  ko: "{from}에서 {to} 실행"
+  nl: "{from} start {to}"
+  pl: "{from} uruchamia {to}"
+  pt: "{from} inicia {to}"
+  pt-BR: "{from} inicia {to}"
+  pt-PT: "{from} inicia {to}"
+  ru: "{from} запускает {to}"
+  sv: "{from} startar {to}"
+  sw: "{from} anaanzisha {to}"
+  th: "{from} เริ่ม {to}"
+  tr: "{from}, {to} aracısını başlatır"
+  uk: "{from} запускає {to}"
+  vi: "{from} khởi chạy {to}"
+  zh: "{from} 启动 {to}"
+  zh-HK: "{from} 啟動 {to}"

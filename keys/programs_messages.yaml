@@ -1,0 +1,40 @@
+description: "Android Programs, T13 through T18. {from} messages {to} {from} is the source agent and {to} the target agent."
+source: "{from} messages {to}"
+platforms:
+  - android
+placeholders:
+  - name: from
+    type: string
+  - name: to
+    type: string
+localizations:
+  ar: "يراسل {from} الوكيل {to}"
+  cs: "{from} píše {to}"
+  de: "{from} schreibt an {to}"
+  el: "{from} στέλνει μήνυμα σε {to}"
+  en: "{from} messages {to}"
+  es: "{from} envía mensajes a {to}"
+  es-419: "{from} envía mensajes a {to}"
+  es-MX: "{from} envía mensajes a {to}"
+  fa: "{from} به {to} پیام می‌دهد"
+  fr: "{from} écrit à {to}"
+  he: "{from} שולח הודעה אל {to}"
+  hi: "{from} ने {to} को संदेश भेजा"
+  id: "{from} mengirim pesan ke {to}"
+  it: "{from} scrive a {to}"
+  ja: "{from} が {to} にメッセージを送信"
+  ko: "{from}에서 {to}에게 메시지 전송"
+  nl: "{from} stuurt berichten naar {to}"
+  pl: "{from} wysyła wiadomość do {to}"
+  pt: "{from} envia mensagens para {to}"
+  pt-BR: "{from} envia mensagens para {to}"
+  pt-PT: "{from} envia mensagens para {to}"
+  ru: "{from} пишет {to}"
+  sv: "{from} skickar meddelanden till {to}"
+  sw: "{from} anamtumia {to} ujumbe"
+  th: "{from} ส่งข้อความถึง {to}"
+  tr: "{from}, {to} aracısına ileti gönderir"
+  uk: "{from} пише {to}"
+  vi: "{from} nhắn tin cho {to}"
+  zh: "{from} 向 {to} 发送消息"
+  zh-HK: "{from} 向 {to} 傳送訊息"
