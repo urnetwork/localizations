@@ -1,0 +1,38 @@
+description: "Android privacy settings and secure prompts. The questions text."
+source: "Review new secrets ({count})"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "مراجعة الأسرار الجديدة ({count})"
+  cs: "Zkontrolovat nové tajné údaje ({count})"
+  de: "Neue Geheimnisse prüfen ({count})"
+  el: "Έλεγχος νέων μυστικών ({count})"
+  en: "Review new secrets ({count})"
+  es: "Revisar secretos nuevos ({count})"
+  es-419: "Revisar secretos nuevos ({count})"
+  es-MX: "Revisar secretos nuevos ({count})"
+  fa: "بررسی اسرار جدید ({count})"
+  fr: "Examiner les nouveaux secrets ({count})"
+  he: "סקירת סודות חדשים ({count})"
+  hi: "नए गोपनीय डेटा की समीक्षा करें ({count})"
+  id: "Tinjau rahasia baru ({count})"
+  it: "Esamina i nuovi segreti ({count})"
+  ja: "新しい秘密情報を確認（{count}）"
+  ko: "새 비밀 정보 검토({count})"
+  nl: "Nieuwe geheimen controleren ({count})"
+  pl: "Sprawdź nowe sekrety ({count})"
+  pt: "Rever novos segredos ({count})"
+  pt-BR: "Revisar novos segredos ({count})"
+  pt-PT: "Rever novos segredos ({count})"
+  ru: "Проверить новые секреты ({count})"
+  sv: "Granska nya hemligheter ({count})"
+  sw: "Kagua siri mpya ({count})"
+  th: "ตรวจสอบข้อมูลลับใหม่ ({count})"
+  tr: "Yeni gizli bilgileri incele ({count})"
+  uk: "Перевірити нові секрети ({count})"
+  vi: "Xem xét thông tin bí mật mới ({count})"
+  zh: "查看新机密信息（{count}）"
+  zh-HK: "查看新機密資料（{count}）"

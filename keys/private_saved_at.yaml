@@ -1,0 +1,38 @@
+description: "Android privacy settings and secure prompts. The saved at text."
+source: "Saved {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "حُفظ في {time}"
+  cs: "Uloženo {time}"
+  de: "Gespeichert am {time}"
+  el: "Αποθηκεύτηκε στις {time}"
+  en: "Saved {time}"
+  es: "Guardado el {time}"
+  es-419: "Guardado el {time}"
+  es-MX: "Guardado el {time}"
+  fa: "ذخیره در {time}"
+  fr: "Enregistré le {time}"
+  he: "נשמר בתאריך {time}"
+  hi: "{time} को सहेजा गया"
+  id: "Disimpan {time}"
+  it: "Salvato il {time}"
+  ja: "保存日時 {time}"
+  ko: "저장 시간 {time}"
+  nl: "Opgeslagen op {time}"
+  pl: "Zapisano {time}"
+  pt: "Guardado em {time}"
+  pt-BR: "Salvo em {time}"
+  pt-PT: "Guardado em {time}"
+  ru: "Сохранено {time}"
+  sv: "Sparad {time}"
+  sw: "Ilihifadhiwa {time}"
+  th: "บันทึกเมื่อ {time}"
+  tr: "Kaydedildiği zaman {time}"
+  uk: "Збережено {time}"
+  vi: "Đã lưu lúc {time}"
+  zh: "保存于 {time}"
+  zh-HK: "儲存於 {time}"
