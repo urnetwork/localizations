@@ -1,0 +1,107 @@
+description: "Open thread indicator beside the balance. Count each open thread once, even when several runs reported a single problem."
+source: "{count} problems"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "المشكلات {count}"
+    one: "المشكلات {count}"
+    two: "المشكلات {count}"
+    few: "المشكلات {count}"
+    many: "المشكلات {count}"
+    other: "المشكلات {count}"
+  cs:
+    one: "Problémy {count}"
+    few: "Problémy {count}"
+    many: "Problémy {count}"
+    other: "Problémy {count}"
+  de:
+    one: "{count} Problem"
+    other: "{count} Probleme"
+  el:
+    one: "Προβλήματα {count}"
+    other: "Προβλήματα {count}"
+  en:
+    one: "{count} problem"
+    other: "{count} problems"
+  es:
+    one: "{count} problema"
+    other: "{count} problemas"
+  es-419:
+    one: "{count} problema"
+    other: "{count} problemas"
+  es-MX:
+    one: "{count} problema"
+    other: "{count} problemas"
+  fa:
+    one: "مشکلات {count}"
+    other: "مشکلات {count}"
+  fr:
+    one: "{count} problème"
+    other: "{count} problèmes"
+  he:
+    one: "בעיות {count}"
+    two: "בעיות {count}"
+    many: "בעיות {count}"
+    other: "בעיות {count}"
+  hi:
+    one: "समस्याएँ {count}"
+    other: "समस्याएँ {count}"
+  id:
+    other: "{count} masalah"
+  it:
+    one: "{count} problema"
+    other: "{count} problemi"
+  ja:
+    other: "問題{count}件"
+  ko:
+    other: "문제 {count}개"
+  nl:
+    one: "{count} probleem"
+    other: "{count} problemen"
+  pl:
+    one: "Problemy {count}"
+    few: "Problemy {count}"
+    many: "Problemy {count}"
+    other: "Problemy {count}"
+  pt:
+    one: "{count} problema"
+    other: "{count} problemas"
+  pt-BR:
+    one: "{count} problema"
+    other: "{count} problemas"
+  pt-PT:
+    one: "{count} problema"
+    other: "{count} problemas"
+  ru:
+    one: "Проблемы {count}"
+    few: "Проблемы {count}"
+    many: "Проблемы {count}"
+    other: "Проблемы {count}"
+  sv:
+    one: "{count} problem"
+    other: "{count} problem"
+  sw:
+    one: "Matatizo {count}"
+    other: "Matatizo {count}"
+  th:
+    other: "{count} ปัญหา"
+  tr:
+    one: "{count} sorun"
+    other: "{count} sorun"
+  uk:
+    one: "Проблеми {count}"
+    few: "Проблеми {count}"
+    many: "Проблеми {count}"
+    other: "Проблеми {count}"
+  vi:
+    other: "{count} vấn đề"
+  zh:
+    other: "{count} 个故障"
+  zh-HK:
+    other: "{count} 個故障"

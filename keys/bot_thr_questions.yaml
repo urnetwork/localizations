@@ -1,0 +1,107 @@
+description: "Open thread indicator beside the balance. Count each open thread once, even when several runs reported a single problem."
+source: "{count} questions"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "الأسئلة {count}"
+    one: "الأسئلة {count}"
+    two: "الأسئلة {count}"
+    few: "الأسئلة {count}"
+    many: "الأسئلة {count}"
+    other: "الأسئلة {count}"
+  cs:
+    one: "Otázky {count}"
+    few: "Otázky {count}"
+    many: "Otázky {count}"
+    other: "Otázky {count}"
+  de:
+    one: "{count} Frage"
+    other: "{count} Fragen"
+  el:
+    one: "Ερωτήσεις {count}"
+    other: "Ερωτήσεις {count}"
+  en:
+    one: "{count} question"
+    other: "{count} questions"
+  es:
+    one: "{count} pregunta"
+    other: "{count} preguntas"
+  es-419:
+    one: "{count} pregunta"
+    other: "{count} preguntas"
+  es-MX:
+    one: "{count} pregunta"
+    other: "{count} preguntas"
+  fa:
+    one: "پرسش‌ها {count}"
+    other: "پرسش‌ها {count}"
+  fr:
+    one: "{count} question"
+    other: "{count} questions"
+  he:
+    one: "שאלות {count}"
+    two: "שאלות {count}"
+    many: "שאלות {count}"
+    other: "שאלות {count}"
+  hi:
+    one: "{count} सवाल"
+    other: "{count} सवाल"
+  id:
+    other: "{count} pertanyaan"
+  it:
+    one: "{count} domanda"
+    other: "{count} domande"
+  ja:
+    other: "質問{count}件"
+  ko:
+    other: "질문 {count}개"
+  nl:
+    one: "{count} vraag"
+    other: "{count} vragen"
+  pl:
+    one: "Pytania {count}"
+    few: "Pytania {count}"
+    many: "Pytania {count}"
+    other: "Pytania {count}"
+  pt:
+    one: "{count} pergunta"
+    other: "{count} perguntas"
+  pt-BR:
+    one: "{count} pergunta"
+    other: "{count} perguntas"
+  pt-PT:
+    one: "{count} pergunta"
+    other: "{count} perguntas"
+  ru:
+    one: "Вопросы {count}"
+    few: "Вопросы {count}"
+    many: "Вопросы {count}"
+    other: "Вопросы {count}"
+  sv:
+    one: "{count} fråga"
+    other: "{count} frågor"
+  sw:
+    one: "Maswali {count}"
+    other: "Maswali {count}"
+  th:
+    other: "{count} คำถาม"
+  tr:
+    one: "{count} soru"
+    other: "{count} soru"
+  uk:
+    one: "Запитання {count}"
+    few: "Запитання {count}"
+    many: "Запитання {count}"
+    other: "Запитання {count}"
+  vi:
+    other: "{count} câu hỏi"
+  zh:
+    other: "{count} 个问题"
+  zh-HK:
+    other: "{count} 條問題"

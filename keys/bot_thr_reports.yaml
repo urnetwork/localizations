@@ -1,0 +1,38 @@
+description: "Bot thread review (T35 through T37). Runs reporting this problem · {count}. Number of distinct runs reporting this one problem."
+source: "Runs reporting this problem · {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "عمليات التشغيل التي أبلغت عن هذه المشكلة · {count}"
+  cs: "Počet běhů hlásících tento problém · {count}"
+  de: "Läufe mit diesem Problem · {count}"
+  el: "Εκτελέσεις που ανέφεραν το πρόβλημα · {count}"
+  en: "Runs reporting this problem · {count}"
+  es: "Ejecuciones que avisaron del problema · {count}"
+  es-419: "Ejecuciones que avisaron del problema · {count}"
+  es-MX: "Ejecuciones que avisaron del problema · {count}"
+  fa: "اجراهای گزارش‌دهندهٔ این مشکل · {count}"
+  fr: "Exécutions ayant signalé ce problème · {count}"
+  he: "הרצות שדיווחו על הבעיה · {count}"
+  hi: "इस समस्या की रिपोर्ट करने वाले रन · {count}"
+  id: "Proses yang melaporkan masalah ini · {count}"
+  it: "Esecuzioni che hanno segnalato il problema · {count}"
+  ja: "この問題を報告した実行数 · {count}"
+  ko: "이 문제를 보고한 실행 횟수 · {count}"
+  nl: "Uitvoeringen die dit probleem meldden · {count}"
+  pl: "Uruchomienia zgłaszające ten problem · {count}"
+  pt: "Execuções que informaram o problema · {count}"
+  pt-BR: "Execuções que informaram o problema · {count}"
+  pt-PT: "Execuções que comunicaram o problema · {count}"
+  ru: "Запуски, сообщившие об этой проблеме · {count}"
+  sv: "Körningar som rapporterat problemet · {count}"
+  sw: "Uendeshaji ulioripoti tatizo hili · {count}"
+  th: "การทำงานที่รายงานปัญหานี้ · {count}"
+  tr: "Bu sorunu bildiren çalıştırmalar · {count}"
+  uk: "Запуски, які повідомили про проблему · {count}"
+  vi: "Lượt chạy báo lỗi này · {count}"
+  zh: "报告此问题的运行次数 · {count}"
+  zh-HK: "報告此問題的執行次數 · {count}"
