@@ -1,0 +1,40 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "{count} unsigned emails from {prefix} in the last 30 days"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: prefix
+    type: string
+localizations:
+  ar: "{count} رسالة غير موقعة من {prefix} في آخر 30 يومًا"
+  cs: "{count} nepodepsaných zpráv z {prefix} za posledních 30 dní"
+  de: "{count} unsignierte E-Mails von {prefix} in den letzten 30 Tagen"
+  el: "{count} ανυπόγραφα μηνύματα από {prefix} τις τελευταίες 30 ημέρες"
+  en: "{count} unsigned emails from {prefix} in the last 30 days"
+  es: "{count} correos sin firmar de {prefix} en los últimos 30 días"
+  es-419: "{count} correos sin firmar de {prefix} en los últimos 30 días"
+  es-MX: "{count} correos sin firmar de {prefix} en los últimos 30 días"
+  fa: "{count} ایمیل بدون امضا از {prefix} در ۳۰ روز گذشته"
+  fr: "{count} courriels non signés de {prefix} en 30 jours"
+  he: "{count} הודעות לא חתומות מ־{prefix} ב־30 הימים האחרונים"
+  hi: "पिछले 30 दिनों में {prefix} से {count} बिना हस्ताक्षर वाले ईमेल"
+  id: "{count} email tanpa tanda tangan dari {prefix} dalam 30 hari terakhir"
+  it: "{count} email senza firma da {prefix} negli ultimi 30 giorni"
+  ja: "過去 30 日間に {prefix} から署名のないメールが {count} 通"
+  ko: "지난 30일 동안 {prefix}에서 보낸 서명 없는 메일 {count}개"
+  nl: "{count} niet-ondertekende e-mails van {prefix} in de afgelopen 30 dagen"
+  pl: "{count} niepodpisanych wiadomości z {prefix} w ciągu ostatnich 30 dni"
+  pt: "{count} mensagens sem assinatura de {prefix} nos últimos 30 dias"
+  pt-BR: "{count} e-mails sem assinatura de {prefix} nos últimos 30 dias"
+  pt-PT: "{count} mensagens sem assinatura de {prefix} nos últimos 30 dias"
+  ru: "За 30 дней из {prefix} получено писем без подписи — {count}"
+  sv: "{count} osignerade mejl från {prefix} de senaste 30 dagarna"
+  sw: "Barua {count} zisizo na saini kutoka {prefix} katika siku 30 zilizopita"
+  th: "อีเมลไม่ลงนาม {count} ฉบับจาก {prefix} ใน 30 วันที่ผ่านมา"
+  tr: "Son 30 günde {prefix} kaynağından {count} imzasız e-posta"
+  uk: "За 30 днів із {prefix} отримано листів без підпису — {count}"
+  vi: "{count} thư không ký từ {prefix} trong 30 ngày qua"
+  zh: "过去 30 天内来自 {prefix} 的未签名邮件有 {count} 封"
+  zh-HK: "過去 30 天內來自 {prefix} 的未簽署電郵有 {count} 封"

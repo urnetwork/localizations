@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Set up with {host}"
+platforms:
+  - android
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "الإعداد مع {host}"
+  cs: "Nastavit s {host}"
+  de: "Mit {host} einrichten"
+  el: "Ρύθμιση με {host}"
+  en: "Set up with {host}"
+  es: "Configurar con {host}"
+  es-419: "Configurar con {host}"
+  es-MX: "Configurar con {host}"
+  fa: "راه‌اندازی با {host}"
+  fr: "Configurer avec {host}"
+  he: "הגדרה באמצעות {host}"
+  hi: "{host} के साथ सेट अप करें"
+  id: "Siapkan dengan {host}"
+  it: "Configura con {host}"
+  ja: "{host} で設定"
+  ko: "{host}에서 설정"
+  nl: "Instellen met {host}"
+  pl: "Skonfiguruj z {host}"
+  pt: "Configurar com {host}"
+  pt-BR: "Configurar com {host}"
+  pt-PT: "Configurar com {host}"
+  ru: "Настроить через {host}"
+  sv: "Konfigurera med {host}"
+  sw: "Sanidi kwa {host}"
+  th: "ตั้งค่าผ่าน {host}"
+  tr: "{host} ile ayarla"
+  uk: "Налаштувати через {host}"
+  vi: "Thiết lập với {host}"
+  zh: "通过 {host} 设置"
+  zh-HK: "透過 {host} 設定"

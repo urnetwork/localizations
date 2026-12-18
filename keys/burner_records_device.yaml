@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Open sidecar on {device} to restore its key. Your mail still arrives."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "افتح sidecar على {device} لاستعادة مفتاحه. ما زال بريدك يصل."
+  cs: "Otevřete sidecar na {device} a obnovte klíč. Pošta dál přichází."
+  de: "Öffne sidecar auf {device}, um den Schlüssel wiederherzustellen. E-Mails kommen weiter an."
+  el: "Ανοίξτε το sidecar στο {device} για επαναφορά του κλειδιού. Τα μηνύματα φτάνουν κανονικά."
+  en: "Open sidecar on {device} to restore its key. Your mail still arrives."
+  es: "Abre sidecar en {device} para restaurar su clave. El correo sigue llegando."
+  es-419: "Abre sidecar en {device} para restaurar su clave. El correo sigue llegando."
+  es-MX: "Abre sidecar en {device} para restaurar su clave. El correo sigue llegando."
+  fa: "برای بازیابی کلید، sidecar را روی {device} باز کنید. ایمیل همچنان می‌رسد."
+  fr: "Ouvrez sidecar sur {device} pour restaurer sa clé. Vos courriels arrivent toujours."
+  he: "יש לפתוח את sidecar במכשיר {device} לשחזור המפתח. הדואר ממשיך להגיע."
+  hi: "कुंजी बहाल करने के लिए {device} पर sidecar खोलें। आपका मेल आता रहेगा।"
+  id: "Buka sidecar di {device} untuk memulihkan kuncinya. Email tetap masuk."
+  it: "Apri sidecar su {device} per ripristinarne la chiave. La posta arriva comunque."
+  ja: "{device} で sidecar を開き、鍵を復元してください。メールは引き続き届きます。"
+  ko: "{device}에서 sidecar를 열어 키를 복원하세요. 메일은 계속 수신됩니다."
+  nl: "Open sidecar op {device} om de sleutel te herstellen. Je blijft e-mail ontvangen."
+  pl: "Otwórz sidecar na {device}, aby przywrócić klucz. Poczta nadal dociera."
+  pt: "Abra o sidecar em {device} para restaurar a chave. O correio continua a chegar."
+  pt-BR: "Abra o sidecar em {device} para restaurar a chave. O e-mail continua chegando."
+  pt-PT: "Abra o sidecar em {device} para restaurar a chave. O correio continua a chegar."
+  ru: "Откройте sidecar на {device} для восстановления ключа. Почта продолжает поступать."
+  sv: "Öppna sidecar på {device} för att återställa nyckeln. Din e-post kommer fortfarande fram."
+  sw: "Fungua sidecar kwenye {device} urejeshe ufunguo wake. Barua bado zinafika."
+  th: "เปิด sidecar บน {device} เพื่อกู้คืนคีย์ คุณยังได้รับอีเมลตามปกติ"
+  tr: "Anahtarı geri yüklemek için {device} üzerinde sidecar uygulamasını açın. Postanız gelmeye devam eder."
+  uk: "Відкрийте sidecar на {device}, щоб відновити ключ. Пошта продовжує надходити."
+  vi: "Mở sidecar trên {device} để khôi phục khóa. Bạn vẫn nhận được thư."
+  zh: "在 {device} 上打开 sidecar 以恢复其密钥。你仍能收到邮件。"
+  zh-HK: "在 {device} 上開啟 sidecar 以還原其密鑰。你仍可收到電郵。"

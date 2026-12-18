@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Policy held at {stage}"
+platforms:
+  - android
+placeholders:
+  - name: stage
+    type: string
+localizations:
+  ar: "بقيت السياسة عند {stage}"
+  cs: "Zásady zůstávají na {stage}"
+  de: "Richtlinie bleibt bei {stage}"
+  el: "Η πολιτική παραμένει στο {stage}"
+  en: "Policy held at {stage}"
+  es: "Se mantiene la política en {stage}"
+  es-419: "Se mantiene la política en {stage}"
+  es-MX: "Se mantiene la política en {stage}"
+  fa: "سیاست در سطح {stage} باقی ماند"
+  fr: "Politique maintenue à {stage}"
+  he: "המדיניות נשארה ברמה {stage}"
+  hi: "नीति {stage} पर बनी रही"
+  id: "Kebijakan tetap pada {stage}"
+  it: "Criterio invariato a {stage}"
+  ja: "ポリシーを {stage} に維持"
+  ko: "정책이 {stage} 단계로 유지됨"
+  nl: "Beleid blijft op {stage}"
+  pl: "Zasady pozostają na poziomie {stage}"
+  pt: "Política mantida em {stage}"
+  pt-BR: "Política mantida em {stage}"
+  pt-PT: "Política mantida em {stage}"
+  ru: "Политика сохранена на уровне {stage}"
+  sv: "Policyn ligger kvar på {stage}"
+  sw: "Sera imebaki katika {stage}"
+  th: "คงนโยบายไว้ที่ {stage}"
+  tr: "İlke {stage} düzeyinde tutuldu"
+  uk: "Політика залишається на рівні {stage}"
+  vi: "Giữ chính sách ở mức {stage}"
+  zh: "策略保持在 {stage}"
+  zh-HK: "政策維持在 {stage}"
