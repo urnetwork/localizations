@@ -1,0 +1,38 @@
+description: "Android Bot T9 and T2. Identify the active session owner. {holder} is a verified device identifier."
+source: "In use on {holder}"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+localizations:
+  ar: "قيد الاستخدام على {holder}"
+  cs: "Používá se na {holder}"
+  de: "Aktiv auf {holder}"
+  el: "Σε χρήση στο {holder}"
+  en: "In use on {holder}"
+  es: "En uso en {holder}"
+  es-419: "En uso en {holder}"
+  es-MX: "En uso en {holder}"
+  fa: "در حال استفاده در {holder}"
+  fr: "En cours sur {holder}"
+  he: "בשימוש ב־{holder}"
+  hi: "{holder} पर इस्तेमाल में है"
+  id: "Digunakan di {holder}"
+  it: "In uso su {holder}"
+  ja: "{holder} で使用中"
+  ko: "{holder}에서 사용 중"
+  nl: "In gebruik op {holder}"
+  pl: "W użyciu na {holder}"
+  pt: "Em uso em {holder}"
+  pt-BR: "Em uso em {holder}"
+  pt-PT: "Em uso em {holder}"
+  ru: "Используется на {holder}"
+  sv: "Används på {holder}"
+  sw: "Inatumika kwenye {holder}"
+  th: "กำลังใช้งานบน {holder}"
+  tr: "{holder} üzerinde kullanımda"
+  uk: "Використовується на {holder}"
+  vi: "Đang dùng trên {holder}"
+  zh: "正在 {holder} 上使用"
+  zh-HK: "正在 {holder} 上使用"
