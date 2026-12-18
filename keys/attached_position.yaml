@@ -1,0 +1,38 @@
+description: "A task sent from Bot to an attached session on a device. Position."
+source: "Position {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "الموضع {count}"
+  cs: "Pořadí {count}"
+  de: "Platz {count}"
+  el: "Θέση {count}"
+  en: "Position {count}"
+  es: "Posición {count}"
+  es-419: "Posición {count}"
+  es-MX: "Posición {count}"
+  fa: "جایگاه {count}"
+  fr: "Position {count}"
+  he: "מיקום {count}"
+  hi: "स्थान {count}"
+  id: "Posisi {count}"
+  it: "Posizione {count}"
+  ja: "順番 {count}"
+  ko: "순서 {count}"
+  nl: "Positie {count}"
+  pl: "Pozycja {count}"
+  pt: "Posição {count}"
+  pt-BR: "Posição {count}"
+  pt-PT: "Posição {count}"
+  ru: "Место {count}"
+  sv: "Plats {count}"
+  sw: "Nafasi {count}"
+  th: "ลำดับ {count}"
+  tr: "Sıra {count}"
+  uk: "Місце {count}"
+  vi: "Vị trí {count}"
+  zh: "第 {count} 位"
+  zh-HK: "第 {count} 位"
