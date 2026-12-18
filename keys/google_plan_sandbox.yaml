@@ -1,0 +1,38 @@
+description: "Android account plans and the Google AI connection screen. Sandbox {status} {status} is the localized On or Off value."
+source: "Sandbox {status}"
+platforms:
+  - android
+placeholders:
+  - name: status
+    type: string
+localizations:
+  ar: "وضع العزل {status}"
+  cs: "Izolace {status}"
+  de: "Sandbox {status}"
+  el: "Απομόνωση {status}"
+  en: "Sandbox {status}"
+  es: "Entorno aislado {status}"
+  es-419: "Entorno aislado {status}"
+  es-MX: "Entorno aislado {status}"
+  fa: "محیط ایزوله {status}"
+  fr: "Bac à sable {status}"
+  he: "ארגז חול {status}"
+  hi: "सैंडबॉक्स {status}"
+  id: "Sandbox {status}"
+  it: "Sandbox {status}"
+  ja: "サンドボックス {status}"
+  ko: "샌드박스 {status}"
+  nl: "Sandbox {status}"
+  pl: "Piaskownica {status}"
+  pt: "Isolamento {status}"
+  pt-BR: "Isolamento {status}"
+  pt-PT: "Isolamento {status}"
+  ru: "Песочница {status}"
+  sv: "Sandlåda {status}"
+  sw: "Mazingira yaliyotengwa {status}"
+  th: "แซนด์บ็อกซ์ {status}"
+  tr: "Korumalı alan {status}"
+  uk: "Пісочниця {status}"
+  vi: "Hộp cát {status}"
+  zh: "沙盒 {status}"
+  zh-HK: "沙盒 {status}"
