@@ -1,0 +1,38 @@
+description: "Android T14 template provenance. {template} is the original template name and version."
+source: "Changed from {template}"
+platforms:
+  - android
+placeholders:
+  - name: template
+    type: string
+localizations:
+  ar: "عُدّل عن {template}"
+  cs: "Upraveno ze šablony {template}"
+  de: "Abgeändert aus {template}"
+  el: "Τροποποιήθηκε από το {template}"
+  en: "Changed from {template}"
+  es: "Modificado a partir de {template}"
+  es-419: "Modificado a partir de {template}"
+  es-MX: "Modificado a partir de {template}"
+  fa: "تغییریافته از {template}"
+  fr: "Modifié à partir de {template}"
+  he: "גרסה ששונתה מתוך {template}"
+  hi: "{template} से संशोधित"
+  id: "Diubah dari {template}"
+  it: "Modificato da {template}"
+  ja: "{template} から変更済み"
+  ko: "{template}에서 변경됨"
+  nl: "Aangepast vanuit {template}"
+  pl: "Zmieniono na podstawie {template}"
+  pt: "Modificado a partir de {template}"
+  pt-BR: "Modificado a partir de {template}"
+  pt-PT: "Modificado a partir de {template}"
+  ru: "Изменено на основе {template}"
+  sv: "Ändrad från {template}"
+  sw: "Imebadilishwa kutoka {template}"
+  th: "แก้ไขจาก {template}"
+  tr: "{template} üzerinden değiştirildi"
+  uk: "Змінено на основі {template}"
+  vi: "Đã sửa từ {template}"
+  zh: "基于 {template} 修改"
+  zh-HK: "從 {template} 修改"
