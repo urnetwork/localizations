@@ -1,0 +1,38 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "Block Wizard · {count} senders to review"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "معالج الحظر · {count} من المرسلين للمراجعة"
+  cs: "Průvodce blokováním · {count} odesílatelů ke kontrole"
+  de: "Blockierassistent · {count} Absender prüfen"
+  el: "Οδηγός αποκλεισμού · {count} αποστολείς για έλεγχο"
+  en: "Block Wizard · {count} senders to review"
+  es: "Asistente de bloqueo · {count} remitentes por revisar"
+  es-419: "Asistente de bloqueo · {count} remitentes por revisar"
+  es-MX: "Asistente de bloqueo · {count} remitentes por revisar"
+  fa: "راهنمای مسدودسازی · {count} فرستنده برای بررسی"
+  fr: "Assistant de blocage · {count} expéditeurs à examiner"
+  he: "אשף החסימה · {count} שולחים לבדיקה"
+  hi: "ब्लॉक सहायक · {count} भेजने वालों की समीक्षा करें"
+  id: "Panduan blokir · {count} pengirim untuk ditinjau"
+  it: "Blocco guidato · {count} mittenti da controllare"
+  ja: "ブロックウィザード · {count} 件の送信者を確認"
+  ko: "차단 도우미 · 검토할 발신자 {count}명"
+  nl: "Blokkeerwizard · {count} afzenders controleren"
+  pl: "Kreator blokowania · {count} nadawców do sprawdzenia"
+  pt: "Assistente de bloqueio · {count} remetentes a rever"
+  pt-BR: "Assistente de bloqueio · {count} remetentes para revisar"
+  pt-PT: "Assistente de bloqueio · {count} remetentes a rever"
+  ru: "Мастер блокировки · проверить отправителей — {count}"
+  sv: "Blockeringsguide · {count} avsändare att granska"
+  sw: "Mwongozo wa kuzuia · watumaji {count} wa kukagua"
+  th: "ตัวช่วยบล็อก · มีผู้ส่ง {count} รายให้ตรวจสอบ"
+  tr: "Engelleme sihirbazı · incelenecek {count} gönderen"
+  uk: "Майстер блокування · перевірити відправників — {count}"
+  vi: "Trình chặn · {count} người gửi cần xem xét"
+  zh: "屏蔽向导 · 待查看 {count} 个发件人"
+  zh-HK: "封鎖精靈 · 待檢視 {count} 個寄件者"

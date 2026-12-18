@@ -1,0 +1,38 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "Unsubscribing from {count} in the background"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "جارٍ إلغاء الاشتراك في {count} من القوائم في الخلفية"
+  cs: "Na pozadí se ruší {count} odběrů"
+  de: "{count} Abmeldungen im Hintergrund"
+  el: "Κατάργηση {count} εγγραφών στο παρασκήνιο"
+  en: "Unsubscribing from {count} in the background"
+  es: "Cancelando {count} suscripciones en segundo plano"
+  es-419: "Cancelando {count} suscripciones en segundo plano"
+  es-MX: "Cancelando {count} suscripciones en segundo plano"
+  fa: "در حال لغو {count} اشتراک در پس‌زمینه"
+  fr: "Désabonnement de {count} listes en arrière-plan"
+  he: "ביטול {count} מינויים ברקע"
+  hi: "बैकग्राउंड में {count} सदस्यताएँ रद्द हो रही हैं"
+  id: "Membatalkan {count} langganan di latar belakang"
+  it: "Annullamento di {count} iscrizioni in background"
+  ja: "バックグラウンドで {count} 件の登録を解除しています"
+  ko: "백그라운드에서 {count}개 구독 취소 중"
+  nl: "Op de achtergrond afmelden bij {count} lijsten"
+  pl: "Anulowanie {count} subskrypcji w tle"
+  pt: "A cancelar {count} subscrições em segundo plano"
+  pt-BR: "Cancelando {count} inscrições em segundo plano"
+  pt-PT: "A cancelar {count} subscrições em segundo plano"
+  ru: "В фоне отменяются подписки на рассылки ({count})"
+  sv: "Avslutar {count} prenumerationer i bakgrunden"
+  sw: "Inajiondoa kwenye orodha {count} chinichini"
+  th: "กำลังยกเลิกการรับข่าวสาร {count} รายการในเบื้องหลัง"
+  tr: "Arka planda {count} abonelik iptal ediliyor"
+  uk: "У фоновому режимі скасовуються підписки ({count})"
+  vi: "Đang hủy {count} đăng ký trong nền"
+  zh: "正在后台退订 {count} 个列表"
+  zh-HK: "正在背景取消訂閱 {count} 個清單"

@@ -1,0 +1,40 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "{position} of {count}"
+platforms:
+  - android
+placeholders:
+  - name: position
+    type: string
+  - name: count
+    type: string
+localizations:
+  ar: "{position} من {count}"
+  cs: "{position} z {count}"
+  de: "{position} von {count}"
+  el: "{position} από {count}"
+  en: "{position} of {count}"
+  es: "{position} de {count}"
+  es-419: "{position} de {count}"
+  es-MX: "{position} de {count}"
+  fa: "{position} از {count}"
+  fr: "{position} sur {count}"
+  he: "{position} מתוך {count}"
+  hi: "{count} में से {position}"
+  id: "{position} dari {count}"
+  it: "{position} di {count}"
+  ja: "{count} 件中 {position} 件目"
+  ko: "{count}명 중 {position}번째"
+  nl: "{position} van {count}"
+  pl: "{position} z {count}"
+  pt: "{position} de {count}"
+  pt-BR: "{position} de {count}"
+  pt-PT: "{position} de {count}"
+  ru: "{position} из {count}"
+  sv: "{position} av {count}"
+  sw: "{position} kati ya {count}"
+  th: "{position} จาก {count}"
+  tr: "{position} / {count}"
+  uk: "{position} із {count}"
+  vi: "{position} trên {count}"
+  zh: "第 {position} 个，共 {count} 个"
+  zh-HK: "第 {position} 個，共 {count} 個"
