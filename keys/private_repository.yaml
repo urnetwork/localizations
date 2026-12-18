@@ -1,0 +1,38 @@
+description: "A redaction also affects a file name. The repository URL is safe to show. Omit the file name."
+source: "Also in a file's name in {repo}. The name will stay the same."
+platforms:
+  - android
+placeholders:
+  - name: repo
+    type: string
+localizations:
+  ar: "يظهر أيضًا في اسم ملف في {repo}. سيبقى الاسم كما هو."
+  cs: "Je také v názvu souboru v úložišti {repo}. Název zůstane stejný."
+  de: "Auch in einem Dateinamen in {repo} enthalten. Der Name bleibt unverändert."
+  el: "Εμφανίζεται επίσης στο όνομα ενός αρχείου στο {repo}. Το όνομα θα παραμείνει ίδιο."
+  en: "Also in a file's name in {repo}. The name will stay the same."
+  es: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."
+  es-419: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."
+  es-MX: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."
+  fa: "در نام یک فایل در {repo} هم آمده است. نام فایل تغییر نمی‌کند."
+  fr: "Figure aussi dans le nom d’un fichier de {repo}. Ce nom restera inchangé."
+  he: "מופיע גם בשם קובץ ב־{repo}. השם לא ישתנה."
+  hi: "यह {repo} में एक फ़ाइल के नाम में भी है। नाम नहीं बदलेगा।"
+  id: "Juga ada dalam nama berkas di {repo}. Nama berkas tidak akan berubah."
+  it: "Compare anche nel nome di un file in {repo}. Il nome resterà invariato."
+  ja: "{repo} のファイル名にも含まれています。ファイル名は変更されません。"
+  ko: "{repo}의 파일 이름에도 있습니다. 파일 이름은 변경되지 않습니다."
+  nl: "Komt ook voor in een bestandsnaam in {repo}. De naam blijft hetzelfde."
+  pl: "Występuje też w nazwie pliku w {repo}. Nazwa pozostanie bez zmian."
+  pt: "Também aparece no nome de um ficheiro em {repo}. O nome não será alterado."
+  pt-BR: "Também aparece no nome de um arquivo em {repo}. O nome não será alterado."
+  pt-PT: "Também aparece no nome de um ficheiro em {repo}. O nome não será alterado."
+  ru: "Также встречается в имени файла в {repo}. Имя не изменится."
+  sv: "Finns också i ett filnamn i {repo}. Namnet ändras inte."
+  sw: "Pia inapatikana katika jina la faili katika {repo}. Jina halitabadilika."
+  th: "พบในชื่อไฟล์ที่ {repo} ด้วย ชื่อไฟล์จะไม่เปลี่ยนแปลง"
+  tr: "{repo} içindeki bir dosyanın adında da geçiyor. Dosyanın adı değişmeyecek."
+  uk: "Також трапляється в назві файлу в {repo}. Назва не зміниться."
+  vi: "Cũng xuất hiện trong tên tệp ở {repo}. Tên tệp sẽ không thay đổi."
+  zh: "也出现在 {repo} 中的文件名里。文件名将保持不变。"
+  zh-HK: "亦出現在 {repo} 的檔案名稱中。檔案名稱將維持不變。"
