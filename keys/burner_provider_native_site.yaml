@@ -1,0 +1,9 @@
+description: "Draft for Android Burner password and passkey provider. The requesting native app is identified by its package name."
+source: "Enter the website for {app}. Burner will check that the site trusts this app."
+platforms:
+  - android
+placeholders:
+  - name: app
+    type: string
+localizations:
+  en: "Enter the website for {app}. Burner will check that the site trusts this app."

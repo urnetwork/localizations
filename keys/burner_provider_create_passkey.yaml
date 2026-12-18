@@ -1,0 +1,9 @@
+description: "Draft for Android Burner password and passkey provider. The person is registering a passkey with a verified website."
+source: "Create a passkey for {site}"
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Create a passkey for {site}"

@@ -1,0 +1,9 @@
+description: "Draft for Android Burner password and passkey provider. The computer name or identifier comes from a verified active receiver."
+source: "Use {computer} as the store indexer"
+platforms:
+  - android
+placeholders:
+  - name: computer
+    type: string
+localizations:
+  en: "Use {computer} as the store indexer"

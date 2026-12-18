@@ -1,0 +1,9 @@
+description: "Draft for Android Burner password and passkey provider. A human-readable amount of free disk space, including the unit."
+source: "{space} available"
+platforms:
+  - android
+placeholders:
+  - name: space
+    type: string
+localizations:
+  en: "{space} available"

@@ -1,0 +1,9 @@
+description: "Draft for Android Burner password and passkey provider. A verified website starts a sign-up."
+source: "Choose an address for {site}. Burner will generate and save a strong password."
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Choose an address for {site}. Burner will generate and save a strong password."
