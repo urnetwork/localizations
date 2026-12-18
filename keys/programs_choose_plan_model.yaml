@@ -1,0 +1,42 @@
+description: "Android Programs. Consent to use a specific plan model for an agent in a derived program."
+source: "Use {model} for {agent} in {program} with my plan"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+  - name: agent
+    type: string
+  - name: program
+    type: string
+localizations:
+  ar: "استخدام {model} للوكيل {agent} في {program} ضمن خطتي"
+  cs: "Použít {model} pro agenta {agent} v programu {program} v rámci mého tarifu"
+  de: "{model} im Rahmen meines Abos für {agent} in {program} verwenden"
+  el: "Χρήση του {model} για τον {agent} στο {program} με το πρόγραμμά μου"
+  en: "Use {model} for {agent} in {program} with my plan"
+  es: "Usar {model} para {agent} en {program} con mi plan"
+  es-419: "Usar {model} para {agent} en {program} con mi plan"
+  es-MX: "Usar {model} para {agent} en {program} con mi plan"
+  fa: "استفاده از {model} برای {agent} در {program} با طرح من"
+  fr: "Utiliser {model} pour {agent} dans {program} avec mon abonnement"
+  he: "שימוש ב־{model} עבור {agent} ב־{program} במסגרת המינוי שלי"
+  hi: "मेरे प्लान से {program} में {agent} के लिए {model} का इस्तेमाल करें"
+  id: "Gunakan {model} untuk {agent} di {program} dengan paket saya"
+  it: "Usa {model} per {agent} in {program} con il mio piano"
+  ja: "自分のプランで {program} の {agent} に {model} を使用"
+  ko: "내 요금제로 {program}의 {agent}에 {model} 사용"
+  nl: "Gebruik {model} voor {agent} in {program} met mijn abonnement"
+  pl: "Użyj modelu {model} dla agenta {agent} w programie {program} w ramach mojego planu"
+  pt: "Usar {model} para {agent} em {program} com meu plano"
+  pt-BR: "Usar {model} para {agent} em {program} com meu plano"
+  pt-PT: "Utilizar {model} para {agent} em {program} com o meu plano"
+  ru: "Использовать {model} для {agent} в {program} по моей подписке"
+  sv: "Använd {model} för {agent} i {program} med mitt abonnemang"
+  sw: "Tumia {model} kwa {agent} katika {program} kwenye mpango wangu"
+  th: "ใช้ {model} สำหรับ {agent} ใน {program} ด้วยแพ็กเกจของฉัน"
+  tr: "{program} içinde {agent} için {model} modelini kendi planımla kullan"
+  uk: "Використовувати {model} для {agent} у {program} за моєю підпискою"
+  vi: "Dùng {model} cho {agent} trong {program} với gói của tôi"
+  zh: "使用我的套餐为 {program} 中的 {agent} 选用 {model}"
+  zh-HK: "使用我的計劃為 {program} 中的 {agent} 選用 {model}"
