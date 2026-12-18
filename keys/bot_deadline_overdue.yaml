@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's deadline. How long the clock has overrun."
+source: "Overdue {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "متأخر {time}"
+  cs: "Zpoždění {time}"
+  de: "{time} überfällig"
+  el: "Καθυστέρηση {time}"
+  en: "Overdue {time}"
+  es: "Retraso de {time}"
+  es-419: "Retraso de {time}"
+  es-MX: "Retraso de {time}"
+  fa: "تأخیر {time}"
+  fr: "Retard de {time}"
+  he: "איחור של {time}"
+  hi: "{time} की देरी"
+  id: "Terlambat {time}"
+  it: "Ritardo di {time}"
+  ja: "{time} 超過"
+  ko: "{time} 초과"
+  nl: "{time} te laat"
+  pl: "Opóźnienie {time}"
+  pt: "Atraso de {time}"
+  pt-BR: "Atraso de {time}"
+  pt-PT: "Atraso de {time}"
+  ru: "Просрочено на {time}"
+  sv: "{time} försenad"
+  sw: "Imechelewa kwa {time}"
+  th: "เกินกำหนด {time}"
+  tr: "{time} gecikti"
+  uk: "Прострочено на {time}"
+  vi: "Quá hạn {time}"
+  zh: "已超时 {time}"
+  zh-HK: "已超時 {time}"
