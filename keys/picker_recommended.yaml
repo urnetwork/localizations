@@ -1,0 +1,38 @@
+description: "The Bot model picker, T4, T47 to T49. Heading above up to three recommended combinations. {task} is a localized task type."
+source: "Recommended for {task}"
+platforms:
+  - android
+placeholders:
+  - name: task
+    type: string
+localizations:
+  ar: "موصى به لمهمة {task}"
+  cs: "Doporučeno pro {task}"
+  de: "Empfohlen für {task}"
+  el: "Προτάσεις για {task}"
+  en: "Recommended for {task}"
+  es: "Recomendaciones para {task}"
+  es-419: "Recomendaciones para {task}"
+  es-MX: "Recomendaciones para {task}"
+  fa: "پیشنهادها برای {task}"
+  fr: "Recommandations pour {task}"
+  he: "המלצות עבור {task}"
+  hi: "{task} के लिए सुझाव"
+  id: "Rekomendasi untuk {task}"
+  it: "Consigli per {task}"
+  ja: "{task}におすすめ"
+  ko: "{task} 추천"
+  nl: "Aanbevolen voor {task}"
+  pl: "Polecane dla {task}"
+  pt: "Recomendações para {task}"
+  pt-BR: "Recomendações para {task}"
+  pt-PT: "Recomendações para {task}"
+  ru: "Рекомендации для {task}"
+  sv: "Rekommenderat för {task}"
+  sw: "Mapendekezo ya {task}"
+  th: "แนะนำสำหรับ{task}"
+  tr: "{task} için öneriler"
+  uk: "Рекомендації для {task}"
+  vi: "Đề xuất cho {task}"
+  zh: "{task}推荐"
+  zh-HK: "{task}推薦"
