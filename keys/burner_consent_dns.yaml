@@ -1,0 +1,38 @@
+description: "Draft Android Burner consent text for email owners. Preserve all placeholders."
+source: "Your DNS is at {host}"
+platforms:
+  - android
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "تستضيف {host} نظام DNS لديك"
+  cs: "Váš DNS je u {host}"
+  de: "Dein DNS ist bei {host}"
+  el: "Το DNS σας βρίσκεται στον πάροχο {host}"
+  en: "Your DNS is at {host}"
+  es: "Tu DNS está en {host}"
+  es-419: "Tu DNS está en {host}"
+  es-MX: "Tu DNS está en {host}"
+  fa: "میزبان DNS شما {host} است"
+  fr: "Votre DNS est chez {host}"
+  he: "ה-DNS שלך מתארח אצל {host}"
+  hi: "आपका DNS {host} पर है"
+  id: "DNS Anda dikelola oleh {host}"
+  it: "Il tuo DNS è presso {host}"
+  ja: "DNS の管理元は {host} です"
+  ko: "DNS 제공업체는 {host}입니다"
+  nl: "Je DNS staat bij {host}"
+  pl: "Twoją usługę DNS obsługuje {host}"
+  pt: "O seu DNS está em {host}"
+  pt-BR: "Seu DNS está em {host}"
+  pt-PT: "O seu DNS está em {host}"
+  ru: "Ваш DNS обслуживает {host}"
+  sv: "Din DNS finns hos {host}"
+  sw: "DNS yako iko kwa {host}"
+  th: "DNS ของคุณอยู่ที่ {host}"
+  tr: "DNS sağlayıcınız {host}"
+  uk: "Ваш DNS обслуговує {host}"
+  vi: "DNS của bạn ở {host}"
+  zh: "你的 DNS 托管在 {host}"
+  zh-HK: "你的 DNS 由 {host} 託管"
