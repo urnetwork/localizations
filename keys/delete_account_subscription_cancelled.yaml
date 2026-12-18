@@ -1,0 +1,39 @@
+description: "Delete account sheet: under a subscription's line, for one that deleting the account cancels (the server cancels Google Play and Stripe subscriptions when it deletes the account; the sdk's deletion_cancels true)."
+source: "Deleting your account cancels this subscription, and any time left on it is lost."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "حذف حسابك يلغي هذا الاشتراك، ويضيع أي وقت متبقٍ فيه."
+  cs: "Smazáním účtu se toto předplatné zruší a zbývající čas propadne."
+  de: "Wenn du dein Konto löschst, wird dieses Abo gekündigt, und die verbleibende Zeit verfällt."
+  el: "Η διαγραφή του λογαριασμού σας ακυρώνει αυτή τη συνδρομή και ο υπόλοιπος χρόνος της χάνεται."
+  en: "Deleting your account cancels this subscription, and any time left on it is lost."
+  es: "Eliminar su cuenta cancela esta suscripción y se pierde el tiempo que le quede."
+  es-419: "Eliminar su cuenta cancela esta suscripción y se pierde el tiempo que le quede."
+  es-MX: "Eliminar tu cuenta cancela esta suscripción y se pierde el tiempo que le quede."
+  fa: "حذف حساب این اشتراک را لغو می‌کند و زمان باقی‌ماندهٔ آن از بین می‌رود."
+  fr: "Supprimer votre compte annule cet abonnement, et le temps restant est perdu."
+  he: "מחיקת החשבון מבטלת את המינוי הזה, והזמן שנותר בו יאבד."
+  hi: "अकाउंट डिलीट करने से यह सदस्यता रद्द हो जाती है, और इसका बचा हुआ समय खो जाता है।"
+  id: "Menghapus akun akan membatalkan langganan ini, dan sisa waktunya akan hilang."
+  it: "Eliminare l'account annulla questo abbonamento e il tempo rimanente va perso."
+  ja: "アカウントを削除すると、このサブスクリプションは解約され、残りの期間は失われます。"
+  ko: "계정을 삭제하면 이 구독이 취소되며 남은 기간은 사라집니다."
+  nl: "Als je je account verwijdert, wordt dit abonnement opgezegd en vervalt de resterende tijd."
+  pl: "Usunięcie konta anuluje tę subskrypcję, a pozostały czas przepada."
+  pt: "Eliminar a conta cancela esta subscrição, e o tempo restante perde-se."
+  pt-BR: "Excluir sua conta cancela esta assinatura, e o tempo restante é perdido."
+  pt-PT: "Eliminar a conta cancela esta subscrição, e o tempo restante perde-se."
+  ru: "Удаление аккаунта отменяет эту подписку, а оставшееся время сгорает."
+  sv: "Om du raderar ditt konto avslutas den här prenumerationen, och den återstående tiden går förlorad."
+  sw: "Kufuta akaunti yako kunaghairi usajili huu, na muda wowote uliobaki unapotea."
+  th: "การลบบัญชีจะยกเลิกการสมัครสมาชิกนี้ และเวลาที่เหลือจะหายไป"
+  tr: "Hesabınızı silmek bu aboneliği iptal eder ve kalan süre kaybolur."
+  uk: "Видалення облікового запису скасовує цю підписку, а залишок часу згорає."
+  vi: "Xóa tài khoản sẽ hủy gói đăng ký này, và thời gian còn lại sẽ mất."
+  zh: "删除账户会取消此订阅，剩余时长将作废。"
+  zh-HK: "刪除帳戶會取消此訂閱，剩餘時間將會作廢。"

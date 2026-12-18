@@ -1,0 +1,11 @@
+description: "ur.io gift dialog, Pay with Gamma: the gift order's start outcome is unknown and the server's re-check (GET /pay/gift/gamma-orders) could not tell. A deposit that already holds the price is charged on the biller's next run, so a second Give could pay twice. Keep Gamma as is."
+source: "We couldn't confirm the gift order. If your Gamma deposit holds the price, it may already be paid: check your email before giving again."
+platforms:
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من طلب الهدية. إذا كان إيداعك في Gamma يغطي الثمن، فربما دُفع بالفعل: تحقّق من بريدك الإلكتروني قبل الإهداء مرة أخرى."
+  de: "Wir konnten die Geschenkbestellung nicht bestätigen. Wenn dein Gamma-Depot den Preis deckt, ist sie vielleicht schon bezahlt: Sieh in deinen E-Mails nach, bevor du erneut schenkst."
+  en: "We couldn't confirm the gift order. If your Gamma deposit holds the price, it may already be paid: check your email before giving again."
+  es: "No pudimos confirmar el pedido del regalo. Si tu depósito de Gamma cubre el precio, puede que ya esté pagado: revisa tu correo antes de volver a regalar."
+  ru: "Не удалось подтвердить заказ подарка. Если ваш депозит Gamma покрывает цену, заказ, возможно, уже оплачен: проверьте почту, прежде чем дарить снова."
+  zh: "无法确认礼物订单。如果您的 Gamma 存款足以支付价格，订单可能已经付款：请先查看邮件，再重新赠送。"

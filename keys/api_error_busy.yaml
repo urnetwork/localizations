@@ -1,0 +1,39 @@
+description: "Any screen, after an api call the sdk classifies as retry_shortly (ApiErrorKindFor: a 503, such as the idempotency store being unavailable): nothing ran. The action is held for the server's Retry-After, at least a few seconds, then may be tried again. Shared by every keyed and plain call."
+source: "The service is busy right now. Try again in a moment."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "الخدمة مشغولة الآن. حاول مرة أخرى بعد قليل."
+  cs: "Služba je teď vytížená. Zkuste to znovu za chvíli."
+  de: "Der Dienst ist gerade ausgelastet. Versuche es gleich noch einmal."
+  el: "Η υπηρεσία είναι απασχολημένη αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο."
+  en: "The service is busy right now. Try again in a moment."
+  es: "El servicio está ocupado en este momento. Inténtalo de nuevo en un momento."
+  es-419: "El servicio está ocupado en este momento. Inténtalo de nuevo en un momento."
+  es-MX: "El servicio está ocupado en este momento. Inténtalo de nuevo en un momento."
+  fa: "سرویس در حال حاضر شلوغ است. کمی بعد دوباره امتحان کنید."
+  fr: "Le service est occupé pour le moment. Réessayez dans un instant."
+  he: "השירות עמוס כרגע. נסו שוב בעוד רגע."
+  hi: "सेवा अभी व्यस्त है। थोड़ी देर में फिर से कोशिश करें।"
+  id: "Layanan sedang sibuk. Coba lagi sebentar lagi."
+  it: "Il servizio è occupato in questo momento. Riprova tra poco."
+  ja: "現在サービスが混み合っています。しばらくしてからもう一度お試しください。"
+  ko: "지금은 서비스가 혼잡합니다. 잠시 후 다시 시도하세요."
+  nl: "De dienst is op dit moment druk. Probeer het zo meteen opnieuw."
+  pl: "Usługa jest teraz przeciążona. Spróbuj ponownie za chwilę."
+  pt: "O serviço está ocupado neste momento. Tente novamente daqui a pouco."
+  pt-BR: "O serviço está ocupado no momento. Tente de novo em instantes."
+  pt-PT: "O serviço está ocupado neste momento. Tente novamente daqui a pouco."
+  ru: "Сервис сейчас перегружен. Попробуйте ещё раз чуть позже."
+  sv: "Tjänsten är upptagen just nu. Försök igen om en stund."
+  sw: "Huduma ina shughuli nyingi kwa sasa. Jaribu tena baada ya muda mfupi."
+  th: "ขณะนี้บริการไม่ว่าง ลองอีกครั้งในอีกสักครู่"
+  tr: "Hizmet şu anda yoğun. Birazdan tekrar deneyin."
+  uk: "Сервіс зараз перевантажений. Спробуйте ще раз трохи згодом."
+  vi: "Dịch vụ đang bận. Hãy thử lại sau giây lát."
+  zh: "服务当前繁忙。请稍后重试。"
+  zh-HK: "服務目前繁忙。請稍後再試。"

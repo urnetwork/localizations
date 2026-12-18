@@ -1,0 +1,11 @@
+description: "ur.io USDC invoice panel: after a wallet payment it could not confirm, the invoice's status was read again and shows nothing received; the QR and wallet buttons are back."
+source: "The network hasn't seen this payment yet. If your wallet shows it as sent, wait for it before paying again."
+platforms:
+  - site
+localizations:
+  ar: "لم ترصد الشبكة هذه الدفعة بعد. إذا كانت محفظتك تُظهر أنها أُرسلت، فانتظر وصولها قبل الدفع مرة أخرى."
+  de: "Das Netzwerk hat diese Zahlung noch nicht erkannt. Wenn deine Wallet sie als gesendet anzeigt, warte, bis sie ankommt, bevor du erneut bezahlst."
+  en: "The network hasn't seen this payment yet. If your wallet shows it as sent, wait for it before paying again."
+  es: "La red todavía no ha detectado este pago. Si tu billetera lo muestra como enviado, espera a que llegue antes de volver a pagar."
+  ru: "Сеть пока не видит этот платёж. Если ваш кошелёк показывает его как отправленный, дождитесь его поступления, прежде чем платить снова."
+  zh: "网络尚未检测到这笔付款。如果您的钱包显示已发送，请先等待到账，再重新付款。"

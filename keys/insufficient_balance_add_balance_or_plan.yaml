@@ -1,6 +1,7 @@
-description: "Connection status shown when the network has no data balance left."
+description: "Retired on linux (2026-12-15): out_of_data_free_title and data_limit_reached replace it. Was: connection status shown when the network has no data balance left."
 source: "Insufficient balance — add balance or a plan"
-platforms:
+platforms: []
+deprecated:
   - linux
 localizations:
   ar: "رصيد غير كافٍ — أضف رصيدًا أو خطة"

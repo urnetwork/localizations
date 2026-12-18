@@ -1,6 +1,8 @@
-description: "Used in Shared/Views/UpgradeSubscriptionSheet.swift."
+description: "Retired on apple (2026-12-15): it carried the speed claim D6 removed, and no Swift code uses it. Was: Used in Shared/Views/UpgradeSubscriptionSheet.swift."
 source: "You’ll unlock even faster speeds, and first dibs on new features like robust anti-censorship measures and data control."
 platforms:
+  - apple
+deprecated:
   - apple
 localizations:
   ar: "ستحصل على سرعات أعلى، وأولوية الوصول إلى الميزات الجديدة مثل تدابير مكافحة الرقابة القوية والتحكم في البيانات."

@@ -1,8 +1,10 @@
-description: "Instant account: error when the account could not be created."
+description: "Instant (recovery phrase) sign-up: the account could not be created, a definitive failure (the sdk's failed kind, or a refusal with no words of its own). Trying again is a new sign-up; an unknown outcome reads create_instant_outcome_unknown instead."
 source: "Could not create the account. Please try again."
 platforms:
   - linux
   - windows
+  - android
+  - apple
 localizations:
   ar: "تعذّر إنشاء الحساب. يرجى المحاولة مجددًا."
   cs: "Účet se nepodařilo vytvořit. Zkuste to prosím znovu."
