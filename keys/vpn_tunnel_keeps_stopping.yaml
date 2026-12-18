@@ -1,0 +1,38 @@
+description: "Connect screen, under the status line, while the user's VPN is on but its tunnel has stopped as it started several times in a row (sdk TunnelStartBackoff.Failing). The VPN stays on: the app starts the tunnel again at a slower pace, and the Reconnect button next to it starts it now. Keep URnetwork as is."
+source: "The VPN keeps stopping as it starts. URnetwork will keep trying, less often."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+localizations:
+  ar: "يتوقف VPN كلما بدأ. سيواصل URnetwork المحاولة، بوتيرة أقل."
+  cs: "VPN se při spuštění opakovaně zastavuje. URnetwork to bude zkoušet dál, méně často."
+  de: "Das VPN stoppt immer wieder beim Start. URnetwork versucht es weiter, seltener."
+  el: "Το VPN σταματά συνεχώς καθώς ξεκινά. Το URnetwork θα συνεχίσει να προσπαθεί, πιο αραιά."
+  en: "The VPN keeps stopping as it starts. URnetwork will keep trying, less often."
+  es: "La VPN se detiene cada vez que se inicia. URnetwork seguirá intentándolo, con menos frecuencia."
+  es-419: "La VPN se detiene cada vez que se inicia. URnetwork seguirá intentándolo, con menos frecuencia."
+  es-MX: "La VPN se detiene cada vez que se inicia. URnetwork seguirá intentándolo, con menos frecuencia."
+  fa: "VPN هر بار که شروع می‌شود متوقف می‌شود. URnetwork به تلاش ادامه می‌دهد، با فاصلهٔ بیشتر."
+  fr: "Le VPN s’arrête à chaque démarrage. URnetwork continuera d’essayer, moins souvent."
+  he: "ה-VPN נעצר שוב ושוב כשהוא מתחיל. URnetwork ימשיך לנסות, בתדירות נמוכה יותר."
+  hi: "VPN शुरू होते ही बार-बार रुक जाता है। URnetwork कोशिश करता रहेगा, पर कम बार।"
+  id: "VPN terus berhenti saat dimulai. URnetwork akan terus mencoba, lebih jarang."
+  it: "La VPN continua a fermarsi all’avvio. URnetwork continuerà a provare, meno spesso."
+  ja: "VPN が起動するたびに停止しています。URnetwork は間隔を空けて再試行を続けます。"
+  ko: "VPN이 시작될 때마다 계속 멈춥니다. URnetwork가 간격을 늘려 계속 다시 시도합니다."
+  nl: "De VPN stopt steeds bij het starten. URnetwork blijft het proberen, minder vaak."
+  pl: "VPN zatrzymuje się przy każdym uruchomieniu. URnetwork będzie próbować dalej, rzadziej."
+  pt: "A VPN para sempre que inicia. A URnetwork continuará tentando, com menos frequência."
+  pt-BR: "A VPN para sempre que inicia. A URnetwork continuará tentando, com menos frequência."
+  pt-PT: "A VPN para sempre que arranca. A URnetwork continuará a tentar, com menos frequência."
+  ru: "VPN останавливается при каждом запуске. URnetwork продолжит попытки, но реже."
+  sv: "VPN:en stannar hela tiden när den startar. URnetwork fortsätter försöka, mer sällan."
+  sw: "VPN inaendelea kusimama kila inapoanza. URnetwork itaendelea kujaribu, mara chache zaidi."
+  th: "VPN หยุดทำงานทุกครั้งที่เริ่มต้น URnetwork จะลองต่อไปแต่ห่างขึ้น"
+  tr: "VPN her başlatıldığında duruyor. URnetwork daha seyrek olarak denemeye devam edecek."
+  uk: "VPN зупиняється щоразу під час запуску. URnetwork і далі пробуватиме, але рідше."
+  vi: "VPN cứ dừng lại mỗi khi khởi động. URnetwork sẽ tiếp tục thử, thưa hơn."
+  zh: "VPN 每次启动都会停止。URnetwork 会继续尝试，但频率降低。"
+  zh-HK: "VPN 每次啟動都會停止。URnetwork 會繼續嘗試，但頻率降低。"

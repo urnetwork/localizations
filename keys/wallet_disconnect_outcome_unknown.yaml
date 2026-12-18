@@ -1,0 +1,39 @@
+description: "Disconnect payout wallet, code step: the disconnect's outcome is unknown and the sdk's re-check (a wallet read) could not tell. The code step stays with its code, which still works if the lost call did not use it."
+source: "We couldn't confirm the wallet was disconnected. Try again: the code still works if it wasn't used."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من فصل المحفظة. حاول مرة أخرى: لا يزال الرمز صالحًا إن لم يُستخدم."
+  cs: "Nepodařilo se ověřit, zda byla peněženka odpojena. Zkuste to znovu: kód stále platí, pokud nebyl použit."
+  de: "Wir konnten nicht bestätigen, dass die Wallet getrennt wurde. Versuche es erneut: Der Code funktioniert noch, wenn er nicht verwendet wurde."
+  el: "Δεν ήταν δυνατό να επιβεβαιωθεί ότι το πορτοφόλι αποσυνδέθηκε. Δοκιμάστε ξανά: ο κωδικός εξακολουθεί να ισχύει αν δεν χρησιμοποιήθηκε."
+  en: "We couldn't confirm the wallet was disconnected. Try again: the code still works if it wasn't used."
+  es: "No pudimos confirmar que la billetera se desconectó. Inténtalo de nuevo: el código sigue funcionando si no se usó."
+  es-419: "No pudimos confirmar que la billetera se desconectó. Inténtalo de nuevo: el código sigue funcionando si no se usó."
+  es-MX: "No pudimos confirmar que la cartera se desconectó. Inténtalo de nuevo: el código sigue funcionando si no se usó."
+  fa: "نتوانستیم قطع اتصال کیف پول را تأیید کنیم. دوباره امتحان کنید: اگر کد استفاده نشده باشد، هنوز کار می‌کند."
+  fr: "Nous n’avons pas pu confirmer la déconnexion du portefeuille. Réessayez : le code fonctionne toujours s’il n’a pas été utilisé."
+  he: "לא הצלחנו לאשר שהארנק נותק. נסו שוב: הקוד עדיין תקף אם לא נעשה בו שימוש."
+  hi: "हम पुष्टि नहीं कर सके कि वॉलेट डिस्कनेक्ट हुआ। फिर से कोशिश करें: अगर कोड इस्तेमाल नहीं हुआ है, तो वह अब भी काम करता है।"
+  id: "Kami tidak dapat memastikan dompet sudah diputuskan. Coba lagi: kode masih berlaku jika belum digunakan."
+  it: "Non siamo riusciti a confermare che il portafoglio sia stato scollegato. Riprova: il codice funziona ancora se non è stato usato."
+  ja: "ウォレットの接続が解除されたか確認できませんでした。もう一度お試しください。コードは使われていなければまだ有効です。"
+  ko: "지갑 연결이 해제되었는지 확인할 수 없습니다. 다시 시도하세요. 코드를 사용하지 않았다면 계속 유효합니다."
+  nl: "We konden niet bevestigen dat de wallet is ontkoppeld. Probeer het opnieuw: de code werkt nog als hij niet is gebruikt."
+  pl: "Nie udało się potwierdzić, że portfel został odłączony. Spróbuj ponownie: kod nadal działa, jeśli nie został użyty."
+  pt: "Não foi possível confirmar que a carteira foi desligada. Tente novamente: o código continua a funcionar se não tiver sido usado."
+  pt-BR: "Não conseguimos confirmar que a carteira foi desconectada. Tente de novo: o código continua funcionando se não tiver sido usado."
+  pt-PT: "Não foi possível confirmar que a carteira foi desligada. Tente novamente: o código continua a funcionar se não tiver sido usado."
+  ru: "Не удалось подтвердить, что кошелёк отключён. Попробуйте ещё раз: код действует, если его не использовали."
+  sv: "Vi kunde inte bekräfta att plånboken kopplades från. Försök igen: koden fungerar fortfarande om den inte har använts."
+  sw: "Hatukuweza kuthibitisha kuwa pochi ilitenganishwa. Jaribu tena: msimbo bado unafanya kazi ikiwa haukutumika."
+  th: "เรายืนยันไม่ได้ว่ายกเลิกการเชื่อมต่อวอลเล็ตแล้ว ลองอีกครั้ง รหัสยังใช้ได้หากยังไม่ได้ใช้"
+  tr: "Cüzdan bağlantısının kesildiğini doğrulayamadık. Tekrar deneyin: kod kullanılmadıysa hâlâ geçerlidir."
+  uk: "Не вдалося підтвердити, що гаманець від'єднано. Спробуйте ще раз: код дійсний, якщо його не використали."
+  vi: "Chúng tôi không thể xác nhận ví đã được ngắt kết nối. Hãy thử lại: mã vẫn còn hiệu lực nếu chưa được dùng."
+  zh: "无法确认钱包是否已断开。请重试：如果验证码未被使用，它仍然有效。"
+  zh-HK: "無法確認錢包是否已中斷連接。請重試：如果驗證碼未被使用，它仍然有效。"

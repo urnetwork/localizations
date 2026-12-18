@@ -2,6 +2,10 @@ description: "Subscription: the cancel button for a Stripe-billed subscription (
 source: "Cancel subscription"
 platforms:
   - site
+  - android
+  - apple
+  - windows
+  - linux
 localizations:
   en: "Cancel subscription"
   ar: "إلغاء الاشتراك"

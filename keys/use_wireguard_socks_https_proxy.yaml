@@ -1,6 +1,7 @@
-description: "Settings row that opens the cloud proxies page on ur.io (https://ur.io/app/proxies), where the user can create a WireGuard, SOCKS or HTTPS proxy. The app itself has no protocol switch."
+description: "Retired (2026-12-15): the row became \"Use on a TV, console or router\" (use_on_tv_console_router). Was: Settings row that opens the cloud proxies page on ur.io (https://ur.io/app/proxies), where the user can create a WireGuard, SOCKS or HTTPS proxy. The app itself has no protocol switch."
 source: "Use WireGuard / SOCKS / HTTPS proxy"
-platforms:
+platforms: []
+deprecated:
   - android
   - apple
   - linux

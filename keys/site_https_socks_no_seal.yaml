@@ -1,0 +1,11 @@
+description: "Create proxy and proxies list: under the HTTPS and SOCKS choices and every new HTTPS or SOCKS proxy's URL; the proxy's end of the connection runs inside the operator, so it has no sealed session, and the native apps are the most private path"
+source: "HTTPS and SOCKS have no sealed session: the connection ends on our servers. Where a device can run the URnetwork app, the app is the most private path."
+platforms:
+  - site
+localizations:
+  ar: "لا جلسة مختومة في HTTPS وSOCKS: ينتهي الاتصال عند خوادمنا. وحيث يستطيع الجهاز تشغيل تطبيق URnetwork، فالتطبيق هو المسار الأكثر خصوصية."
+  de: "HTTPS und SOCKS haben keine versiegelte Sitzung: Die Verbindung endet auf unseren Servern. Wo ein Gerät die URnetwork-App ausführen kann, ist die App der privateste Weg."
+  en: "HTTPS and SOCKS have no sealed session: the connection ends on our servers. Where a device can run the URnetwork app, the app is the most private path."
+  es: "HTTPS y SOCKS no tienen sesión sellada: la conexión termina en nuestros servidores. Si un dispositivo puede ejecutar la app de URnetwork, la app es la ruta más privada."
+  ru: "У HTTPS и SOCKS нет запечатанного сеанса: соединение заканчивается на наших серверах. Если устройство может запустить приложение URnetwork, приложение — самый приватный путь."
+  zh: "HTTPS和SOCKS没有密封会话：连接终止于我们的服务器。如果设备能运行URnetwork应用，应用就是最私密的路径。"

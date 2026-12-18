@@ -1,0 +1,11 @@
+description: "ur.io crypto payment: an open invoice's keyed re-quote ended without an answer; its new amount, if any, comes with the invoice's next status. The quote is the one crypto_invoice_refresh_quote refreshes; each language names it as that key does."
+source: "We couldn't confirm the new quote. Wait a moment for the amount to update before you send."
+platforms:
+  - site
+localizations:
+  ar: "تعذّر علينا التأكد من عرض السعر الجديد. انتظر قليلًا حتى يتحدّث المبلغ قبل الإرسال."
+  de: "Wir konnten den neuen Kurs nicht bestätigen. Warte einen Moment, bis der Betrag aktualisiert ist, bevor du sendest."
+  en: "We couldn't confirm the new quote. Wait a moment for the amount to update before you send."
+  es: "No pudimos confirmar la nueva cotización. Espera un momento a que se actualice el importe antes de enviar."
+  ru: "Не удалось подтвердить новый курс. Подождите немного, пока сумма обновится, прежде чем отправлять."
+  zh: "无法确认新的报价。请稍候，待金额更新后再发送。"
