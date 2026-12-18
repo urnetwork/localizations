@@ -63,7 +63,10 @@ test("every R.string and R.plurals the android app uses is generated from the st
 	assert.deepEqual(missing, [], "add each to keys/ (tagged android), then `npm run gen`; never hand-edit the generated strings.xml");
 });
 
-test("the system stop notice is android's key in every locale, and apple's own two keys", () => {
+// The desktop apps show apple's two keys after an administrator stops the URnetwork
+// service (owner 2026-12-18, "Yes, admin stop lifts it"): windows and linux use them
+// as they are.
+test("the system stop notice is android's key in every locale, and apple's two keys, which the desktop apps share", () => {
 	const keys = new Map(loadStore().map((k) => [k.id, k]));
 	const android = keys.get("system_stop_notice");
 	assert.ok(android, "system_stop_notice");
@@ -75,7 +78,7 @@ test("the system stop notice is android's key in every locale, and apple's own t
 	]) {
 		const k = keys.get(id);
 		assert.ok(k, id);
-		assert.deepEqual(k.platforms, ["apple"]);
+		assert.deepEqual(k.platforms, ["apple", "linux", "windows"]);
 		// the xcstrings key is the swift literal: Text("…") in SystemStopNotice
 		assert.equal(k.source, source);
 		assert.equal(k.localizations.en, source);

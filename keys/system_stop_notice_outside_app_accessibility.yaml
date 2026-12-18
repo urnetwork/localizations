@@ -2,6 +2,8 @@ description: "What VoiceOver reads for the connect screen's system stop notice o
 source: "VPN turned off outside the app. Connect to turn it back on."
 platforms:
   - apple
+  - linux
+  - windows
 localizations:
   ar: "تم إيقاف VPN من خارج التطبيق. اتصل لتشغيله مرة أخرى."
   cs: "VPN byla vypnuta mimo aplikaci. Připojte se a znovu ji zapněte."
