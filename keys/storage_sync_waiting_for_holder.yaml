@@ -2,6 +2,7 @@ description: "Android Storage sync status (ST2 in DESIGN-UI.md). The named stora
 source: "{count} changes waiting for {holder}"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int
