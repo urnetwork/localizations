@@ -1,0 +1,107 @@
+description: "The compute balance shows billing contacts how many days remain before a suspended network loses its hosted files. The SDK rounds up. The exact local deletion date and time follow."
+source: "Hosted files will be deleted in {count} days."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "ستُحذف الملفات المستضافة اليوم."
+    one: "ستُحذف الملفات المستضافة بعد يوم واحد."
+    two: "ستُحذف الملفات المستضافة بعد يومين."
+    few: "ستُحذف الملفات المستضافة بعد {count} أيام."
+    many: "ستُحذف الملفات المستضافة بعد {count} يومًا."
+    other: "ستُحذف الملفات المستضافة بعد {count} يوم."
+  cs:
+    one: "Hostované soubory budou za {count} den smazány."
+    few: "Hostované soubory budou za {count} dny smazány."
+    many: "Hostované soubory budou za {count} dne smazány."
+    other: "Hostované soubory budou za {count} dní smazány."
+  de:
+    one: "Die gehosteten Dateien werden in {count} Tag gelöscht."
+    other: "Die gehosteten Dateien werden in {count} Tagen gelöscht."
+  el:
+    one: "Τα φιλοξενούμενα αρχεία θα διαγραφούν σε {count} ημέρα."
+    other: "Τα φιλοξενούμενα αρχεία θα διαγραφούν σε {count} ημέρες."
+  en:
+    one: "Hosted files will be deleted in {count} day."
+    other: "Hosted files will be deleted in {count} days."
+  es:
+    one: "Los archivos alojados se eliminarán en {count} día."
+    other: "Los archivos alojados se eliminarán en {count} días."
+  es-419:
+    one: "Los archivos alojados se eliminarán en {count} día."
+    other: "Los archivos alojados se eliminarán en {count} días."
+  es-MX:
+    one: "Los archivos alojados se eliminarán en {count} día."
+    other: "Los archivos alojados se eliminarán en {count} días."
+  fa:
+    one: "فایل‌های میزبانی‌شده تا {count} روز دیگر حذف می‌شوند."
+    other: "فایل‌های میزبانی‌شده تا {count} روز دیگر حذف می‌شوند."
+  fr:
+    one: "Les fichiers hébergés seront supprimés dans {count} jour."
+    other: "Les fichiers hébergés seront supprimés dans {count} jours."
+  he:
+    one: "הקבצים המאוחסנים יימחקו בעוד יום אחד."
+    two: "הקבצים המאוחסנים יימחקו בעוד יומיים."
+    many: "הקבצים המאוחסנים יימחקו בעוד {count} יום."
+    other: "הקבצים המאוחסנים יימחקו בעוד {count} ימים."
+  hi:
+    one: "होस्ट की गई फ़ाइलें {count} दिन में मिट जाएँगी।"
+    other: "होस्ट की गई फ़ाइलें {count} दिन में मिट जाएँगी।"
+  id:
+    other: "File yang dihosting akan dihapus dalam {count} hari."
+  it:
+    one: "I file ospitati saranno eliminati tra {count} giorno."
+    other: "I file ospitati saranno eliminati tra {count} giorni."
+  ja:
+    other: "ホストされているファイルはあと {count} 日で削除されます。"
+  ko:
+    other: "호스팅된 파일은 {count}일 후 삭제됩니다."
+  nl:
+    one: "De gehoste bestanden worden over {count} dag verwijderd."
+    other: "De gehoste bestanden worden over {count} dagen verwijderd."
+  pl:
+    one: "Pliki na serwerze zostaną usunięte za {count} dzień."
+    few: "Pliki na serwerze zostaną usunięte za {count} dni."
+    many: "Pliki na serwerze zostaną usunięte za {count} dni."
+    other: "Pliki na serwerze zostaną usunięte za {count} dnia."
+  pt:
+    one: "Os ficheiros alojados serão eliminados dentro de {count} dia."
+    other: "Os ficheiros alojados serão eliminados dentro de {count} dias."
+  pt-BR:
+    one: "Os arquivos hospedados serão excluídos em {count} dia."
+    other: "Os arquivos hospedados serão excluídos em {count} dias."
+  pt-PT:
+    one: "Os ficheiros alojados serão eliminados dentro de {count} dia."
+    other: "Os ficheiros alojados serão eliminados dentro de {count} dias."
+  ru:
+    one: "Файлы на сервере будут удалены через {count} день."
+    few: "Файлы на сервере будут удалены через {count} дня."
+    many: "Файлы на сервере будут удалены через {count} дней."
+    other: "Файлы на сервере будут удалены через {count} дня."
+  sv:
+    one: "Filerna på servern raderas om {count} dag."
+    other: "Filerna på servern raderas om {count} dagar."
+  sw:
+    one: "Faili zilizohifadhiwa kwenye seva zitafutwa baada ya siku {count}."
+    other: "Faili zilizohifadhiwa kwenye seva zitafutwa baada ya siku {count}."
+  th:
+    other: "ไฟล์ที่ฝากบนเซิร์ฟเวอร์จะถูกลบในอีก {count} วัน"
+  tr:
+    one: "Barındırılan dosyalar {count} gün içinde silinecek."
+    other: "Barındırılan dosyalar {count} gün içinde silinecek."
+  uk:
+    one: "Файли на сервері буде видалено через {count} день."
+    few: "Файли на сервері буде видалено через {count} дні."
+    many: "Файли на сервері буде видалено через {count} днів."
+    other: "Файли на сервері буде видалено через {count} дня."
+  vi:
+    other: "Các tệp trên máy chủ sẽ bị xóa sau {count} ngày."
+  zh:
+    other: "托管文件将在 {count} 天后删除。"
+  zh-HK:
+    other: "託管檔案將於 {count} 天後刪除。"

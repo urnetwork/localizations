@@ -1,0 +1,38 @@
+description: "The suspended storage notice offers the existing local storage migration wizard. The command placeholder is a literal command to run on the user's computer."
+source: "These files are read-only. To move them to local storage islands, run {command} on your computer."
+platforms:
+  - android
+placeholders:
+  - name: command
+    type: string
+localizations:
+  ar: "هذه الملفات للقراءة فقط. لنقلها إلى مساحات تخزين محلية معزولة، شغّل {command} على جهاز الكمبيوتر."
+  cs: "Tyto soubory jsou jen pro čtení. Na místní ostrovy úložiště je přesunete příkazem {command} v počítači."
+  de: "Diese Dateien sind schreibgeschützt. Führe auf deinem Computer {command} aus, um sie auf lokale Speicherinseln zu verschieben."
+  el: "Τα αρχεία είναι μόνο για ανάγνωση. Για να τα μεταφέρετε σε τοπικές νησίδες αποθήκευσης, εκτελέστε την εντολή {command} στον υπολογιστή σας."
+  en: "These files are read-only. To move them to local storage islands, run {command} on your computer."
+  es: "Estos archivos son de solo lectura. Para moverlos a islas de almacenamiento locales, ejecuta {command} en tu ordenador."
+  es-419: "Estos archivos son de solo lectura. Para moverlos a islas de almacenamiento locales, ejecuta {command} en tu computadora."
+  es-MX: "Estos archivos son de solo lectura. Para moverlos a islas de almacenamiento locales, ejecuta {command} en tu computadora."
+  fa: "این فایل‌ها فقط خواندنی هستند. برای انتقال آن‌ها به فضاهای ذخیره‌سازی محلی مجزا، دستور {command} را در رایانه اجرا کنید."
+  fr: "Ces fichiers sont en lecture seule. Pour les déplacer vers des îlots de stockage locaux, exécutez {command} sur votre ordinateur."
+  he: "הקבצים האלה זמינים לקריאה בלבד. כדי להעביר אותם לאיי אחסון מקומיים, יש להריץ את הפקודה {command} במחשב."
+  hi: "ये फ़ाइलें सिर्फ़ पढ़ी जा सकती हैं। इन्हें स्थानीय स्टोरेज आइलैंड पर ले जाने के लिए अपने कंप्यूटर पर {command} चलाएँ।"
+  id: "File ini hanya bisa dibaca. Untuk memindahkannya ke pulau penyimpanan lokal, jalankan {command} di komputer Anda."
+  it: "Questi file sono di sola lettura. Per spostarli su isole di archiviazione locali, esegui {command} sul computer."
+  ja: "これらのファイルは読み取り専用です。独立したローカルストレージに移動するには、パソコンで {command} を実行してください。"
+  ko: "이 파일은 읽기 전용입니다. 독립 로컬 저장소로 옮기려면 컴퓨터에서 {command} 명령을 실행하세요."
+  nl: "Deze bestanden zijn alleen-lezen. Voer {command} uit op je computer om ze naar lokale opslageilanden te verplaatsen."
+  pl: "Te pliki są tylko do odczytu. Aby przenieść je na lokalne wyspy pamięci, uruchom polecenie {command} na komputerze."
+  pt: "Estes ficheiros são só de leitura. Para os mover para ilhas de armazenamento locais, execute {command} no computador."
+  pt-BR: "Esses arquivos são somente leitura. Para movê-los para ilhas de armazenamento locais, execute {command} no computador."
+  pt-PT: "Estes ficheiros são só de leitura. Para os mover para ilhas de armazenamento locais, execute {command} no computador."
+  ru: "Эти файлы доступны только для чтения. Чтобы перенести их на локальные острова хранения, выполните команду {command} на компьютере."
+  sv: "Filerna är skrivskyddade. Kör {command} på datorn för att flytta dem till lokala lagringsöar."
+  sw: "Faili hizi ni za kusoma tu. Ili kuzihamishia kwenye visiwa vya hifadhi vya ndani, endesha amri ya {command} kwenye kompyuta yako."
+  th: "ไฟล์เหล่านี้อ่านได้อย่างเดียว หากต้องการย้ายไปยังพื้นที่เก็บข้อมูลแยกในเครื่อง ให้เรียกใช้คำสั่ง {command} บนคอมพิวเตอร์"
+  tr: "Bu dosyalar salt okunurdur. Dosyaları yerel depolama adalarına taşımak için bilgisayarınızda {command} komutunu çalıştırın."
+  uk: "Ці файли доступні лише для читання. Щоб перемістити їх на локальні острови сховища, виконайте команду {command} на комп’ютері."
+  vi: "Các tệp này ở chế độ chỉ đọc. Để chuyển chúng sang vùng lưu trữ cục bộ, hãy chạy lệnh {command} trên máy tính."
+  zh: "这些文件是只读的。若要将其移至本地存储孤岛，请在电脑上运行 {command}。"
+  zh-HK: "這些檔案僅供讀取。如要將檔案移至本機獨立儲存空間，請在電腦上執行 {command}。"
