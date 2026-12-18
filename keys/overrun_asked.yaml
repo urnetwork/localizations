@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. Your network’s admins were asked whether to keep using {provider}. {provider} is a direct model provider name."
+source: "Your network’s admins were asked whether to keep using {provider}."
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "سُئل مشرفو الشبكة عن متابعة استخدام {provider}."
+  cs: "Správci sítě dostali dotaz, zda dál používat {provider}."
+  de: "Die Netzwerkadmins wurden gefragt, ob {provider} weiter genutzt werden soll."
+  el: "Οι διαχειριστές ρωτήθηκαν αν θα συνεχίσουν με {provider}."
+  en: "Your network’s admins were asked whether to keep using {provider}."
+  es: "Se preguntó a los administradores de tu red si quieren seguir usando {provider}."
+  es-419: "Se preguntó a los administradores de tu red si quieren seguir usando {provider}."
+  es-MX: "Se preguntó a los administradores de tu red si quieren seguir usando {provider}."
+  fa: "دربارهٔ ادامهٔ استفاده از {provider} از مدیران شبکه پرسیده شد."
+  fr: "Les administrateurs ont été invités à décider s’il faut continuer avec {provider}."
+  he: "מנהלי הרשת נשאלו אם להמשיך להשתמש ב־{provider}."
+  hi: "नेटवर्क व्यवस्थापकों से पूछा गया कि {provider} का उपयोग जारी रखें या नहीं।"
+  id: "Admin diminta memutuskan apakah tetap menggunakan {provider}."
+  it: "Agli amministratori è stato chiesto se continuare a usare {provider}."
+  ja: "ネットワーク管理者に {provider} を使い続けるか問い合わせました。"
+  ko: "네트워크 관리자에게 {provider} 사용 지속 여부를 물었습니다."
+  nl: "De netwerkbeheerders is gevraagd of ze {provider} willen blijven gebruiken."
+  pl: "Administratorzy sieci zostali zapytani o dalsze korzystanie z {provider}."
+  pt: "Perguntou-se aos administradores se querem continuar a usar {provider}."
+  pt-BR: "Perguntou-se aos administradores se querem continuar a usar {provider}."
+  pt-PT: "Perguntou-se aos administradores se querem continuar a usar {provider}."
+  ru: "Администраторов сети спросили, продолжать ли использовать {provider}."
+  sv: "Nätverkets administratörer fick frågan om att fortsätta använda {provider}."
+  sw: "Wasimamizi wa mtandao wameulizwa kama waendelee kutumia {provider}."
+  th: "ถามผู้ดูแลเครือข่ายแล้วว่าจะใช้ {provider} ต่อหรือไม่"
+  tr: "Ağ yöneticilerine {provider} kullanılmaya devam edilsin mi diye soruldu."
+  uk: "Адміністраторів мережі запитали, чи використовувати {provider} надалі."
+  vi: "Đã hỏi quản trị viên mạng xem có tiếp tục dùng {provider} không."
+  zh: "已询问网络管理员是否继续使用 {provider}。"
+  zh-HK: "已詢問網絡管理員是否繼續使用 {provider}。"

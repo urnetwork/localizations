@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. Stopping {provider} moves your network’s calls to the other providers you set, or stops them. {provider} is a direct model provider name."
+source: "Stopping {provider} moves your network’s calls to the other providers you set, or stops them."
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "يؤدي إيقاف {provider} إلى نقل الطلبات لموفرين حددتهم أو إيقافها."
+  cs: "Zastavením {provider} se volání přesunou k vašim alternativám nebo se zastaví."
+  de: "Ohne {provider} gehen Anfragen an deine festgelegten Alternativen oder werden gestoppt."
+  el: "Αν σταματήσει το {provider}, οι κλήσεις μεταφέρονται στους εναλλακτικούς παρόχους σας ή σταματούν."
+  en: "Stopping {provider} moves your network’s calls to the other providers you set, or stops them."
+  es: "Al dejar de usar {provider}, las llamadas irán a los proveedores alternativos configurados o se detendrán."
+  es-419: "Al dejar de usar {provider}, las llamadas irán a los proveedores alternativos configurados o se detendrán."
+  es-MX: "Al dejar de usar {provider}, las llamadas irán a los proveedores alternativos configurados o se detendrán."
+  fa: "با توقف {provider} درخواست‌ها به گزینه‌های دیگر شما منتقل یا متوقف می‌شوند."
+  fr: "Sans {provider}, les appels passent aux autres fournisseurs choisis ou s’arrêtent."
+  he: "הפסקת השימוש ב־{provider} תעביר את הקריאות לחלופות שהגדרת או תעצור אותן."
+  hi: "{provider} रोकने पर कॉल चुने गए दूसरे प्रदाताओं पर जाएँगे या रुक जाएँगे।"
+  id: "Menghentikan {provider} mengalihkan panggilan ke penyedia lain pilihan Anda atau menghentikannya."
+  it: "Senza {provider} le chiamate passano agli altri fornitori scelti o si fermano."
+  ja: "{provider} を停止すると、呼び出しは設定した他の提供元に移るか停止します。"
+  ko: "{provider} 사용을 중지하면 호출이 설정된 다른 제공업체로 이동하거나 중지됩니다."
+  nl: "Zonder {provider} gaan oproepen naar je ingestelde alternatieven of stoppen ze."
+  pl: "Po wyłączeniu {provider} wywołania przejdą do innych wybranych dostawców lub zostaną zatrzymane."
+  pt: "Sem {provider}, as chamadas passam para os outros fornecedores escolhidos ou param."
+  pt-BR: "Sem {provider}, as chamadas passam para os outros fornecedores escolhidos ou param."
+  pt-PT: "Sem {provider}, as chamadas passam para os outros fornecedores escolhidos ou param."
+  ru: "При отключении {provider} запросы перейдут к выбранным альтернативам или остановятся."
+  sv: "Utan {provider} går anrop till dina andra valda leverantörer eller stoppas."
+  sw: "Ukimzuia {provider}, maombi yatahamishiwa kwa watoa huduma wengine uliowachagua au yatasimama."
+  th: "เมื่อหยุดใช้ {provider} ระบบจะย้ายคำขอไปยังผู้ให้บริการอื่นที่คุณตั้งไว้หรือหยุดคำขอ"
+  tr: "{provider} durdurulursa çağrılar belirlediğiniz alternatiflere gider veya durur."
+  uk: "Після вимкнення {provider} виклики перейдуть до вибраних альтернатив або зупиняться."
+  vi: "Khi ngừng {provider}, các lệnh gọi chuyển sang nhà cung cấp khác bạn đã chọn hoặc dừng lại."
+  zh: "停止使用 {provider} 后，调用会转到你设置的其他提供商，或停止。"
+  zh-HK: "停止使用 {provider} 後，呼叫會轉至你設定的其他供應商，或停止。"

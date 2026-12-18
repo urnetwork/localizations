@@ -1,0 +1,40 @@
+description: "Android Model providers and the charge summary on Compute balance. {provider} · {count} over budget since your answer {provider} is a direct model provider name. {count} is the overrun count."
+source: "{provider} · {count} over budget since your answer"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "{provider} · التجاوزات منذ الرد {count}"
+  cs: "{provider} · překročení od odpovědi {count}"
+  de: "{provider} · {count} Überschreitungen seit deiner Antwort"
+  el: "{provider} · {count} υπερβάσεις μετά την απάντηση"
+  en: "{provider} · {count} over budget since your answer"
+  es: "{provider} · {count} excesos desde la respuesta"
+  es-419: "{provider} · {count} excesos desde la respuesta"
+  es-MX: "{provider} · {count} excesos desde la respuesta"
+  fa: "{provider} · {count} بار عبور پس از پاسخ"
+  fr: "{provider} · {count} dépassements depuis la réponse"
+  he: "{provider} · {count} חריגות מאז התשובה"
+  hi: "{provider} · जवाब के बाद {count} बार अधिक"
+  id: "{provider} · {count} kali melebihi sejak jawaban"
+  it: "{provider} · {count} sforamenti dopo la risposta"
+  ja: "{provider} · 回答後の超過 {count} 件"
+  ko: "{provider} · 답변 후 {count}건 초과"
+  nl: "{provider} · {count} overschrijdingen sinds je antwoord"
+  pl: "{provider} · przekroczenia od odpowiedzi {count}"
+  pt: "{provider} · {count} excessos desde a resposta"
+  pt-BR: "{provider} · {count} excessos desde a resposta"
+  pt-PT: "{provider} · {count} excessos desde a resposta"
+  ru: "{provider} · превышений после ответа {count}"
+  sv: "{provider} · {count} överskridanden sedan svaret"
+  sw: "{provider} · mara {count} juu ya bajeti tangu jibu"
+  th: "{provider} · เกินงบ {count} ครั้งหลังตอบ"
+  tr: "{provider} · yanıttan sonra {count} aşım"
+  uk: "{provider} · перевищень після відповіді {count}"
+  vi: "{provider} · {count} lần vượt từ khi trả lời"
+  zh: "{provider} · 答复后超支 {count} 次"
+  zh-HK: "{provider} · 答覆後超支 {count} 次"
