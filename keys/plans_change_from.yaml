@@ -1,0 +1,38 @@
+description: "Android account plans replacement confirmation. Current account · {account} {account} is the displayed account name."
+source: "Current account · {account}"
+platforms:
+  - android
+placeholders:
+  - name: account
+    type: string
+localizations:
+  ar: "الحساب الحالي · {account}"
+  cs: "Stávající účet · {account}"
+  de: "Aktuelles Konto · {account}"
+  el: "Τρέχων λογαριασμός · {account}"
+  en: "Current account · {account}"
+  es: "Cuenta actual · {account}"
+  es-419: "Cuenta actual · {account}"
+  es-MX: "Cuenta actual · {account}"
+  fa: "حساب فعلی · {account}"
+  fr: "Compte actuel · {account}"
+  he: "החשבון הנוכחי · {account}"
+  hi: "मौजूदा खाता · {account}"
+  id: "Akun saat ini · {account}"
+  it: "Account attuale · {account}"
+  ja: "現在のアカウント · {account}"
+  ko: "현재 계정 · {account}"
+  nl: "Huidig account · {account}"
+  pl: "Obecne konto · {account}"
+  pt: "Conta atual · {account}"
+  pt-BR: "Conta atual · {account}"
+  pt-PT: "Conta atual · {account}"
+  ru: "Текущий аккаунт · {account}"
+  sv: "Nuvarande konto · {account}"
+  sw: "Akaunti ya sasa · {account}"
+  th: "บัญชีปัจจุบัน · {account}"
+  tr: "Geçerli hesap · {account}"
+  uk: "Поточний обліковий запис · {account}"
+  vi: "Tài khoản hiện tại · {account}"
+  zh: "当前账号 · {account}"
+  zh-HK: "現時帳戶 · {account}"
