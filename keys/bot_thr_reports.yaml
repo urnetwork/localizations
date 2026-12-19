@@ -2,6 +2,7 @@ description: "Bot thread review (T35 through T37). Runs reporting this problem Â
 source: "Runs reporting this problem Â· {count}"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int
