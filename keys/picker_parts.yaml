@@ -1,0 +1,42 @@
+description: "The Bot model picker, T4, T47 to T49. What went into a measured score. {price} is the cost per task in USD, {success} a percentage, and {time} minutes per completed task."
+source: "{price} per finished task · {success} success · {time} min"
+platforms:
+  - android
+placeholders:
+  - name: price
+    type: string
+  - name: success
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "{price} لكل مهمة مكتملة · النجاح {success} · {time} د"
+  cs: "{price} za dokončenou úlohu · úspěšnost {success} · {time} min"
+  de: "{price} pro erledigter Aufgabe · {success} Erfolg · {time} Min."
+  el: "{price} ανά ολοκληρωμένη εργασία · επιτυχία {success} · {time} λεπτά"
+  en: "{price} per finished task · {success} success · {time} min"
+  es: "{price} por tarea completada · éxito del {success} · {time} min"
+  es-419: "{price} por tarea completada · éxito del {success} · {time} min"
+  es-MX: "{price} por tarea completada · éxito del {success} · {time} min"
+  fa: "{price} برای هر کار تکمیل‌شده · موفقیت {success} · {time} دقیقه"
+  fr: "{price} par tâche terminée · {success} de réussite · {time} min"
+  he: "{price} למשימה שהושלמה · {success} הצלחה · {time} דקות"
+  hi: "हर पूरे काम की लागत {price} · सफलता {success} · {time} मिनट"
+  id: "{price} per tugas selesai · keberhasilan {success} · {time} mnt"
+  it: "{price} per attività completata · successo {success} · {time} min"
+  ja: "完了したタスクあたり {price} · 成功率 {success} · {time} 分"
+  ko: "완료된 작업당 {price} · 성공률 {success} · {time}분"
+  nl: "{price} per voltooide taak · {success} geslaagd · {time} min."
+  pl: "{price} za ukończone zadanie · skuteczność {success} · {time} min"
+  pt: "{price} por tarefa concluída · {success} de sucesso · {time} min"
+  pt-BR: "{price} por tarefa concluída · {success} de sucesso · {time} min"
+  pt-PT: "{price} por tarefa concluída · {success} de sucesso · {time} min"
+  ru: "{price} за выполненную задачу · успех {success} · {time} мин"
+  sv: "{price} per slutförd uppgift · {success} lyckade · {time} min"
+  sw: "{price} kwa kazi iliyokamilika · mafanikio {success} · dakika {time}"
+  th: "{price} ต่องานที่เสร็จ · สำเร็จ {success} · {time} นาที"
+  tr: "Tamamlanan görev başına {price} · başarı {success} · {time} dk."
+  uk: "{price} за виконане завдання · успішність {success} · {time} хв"
+  vi: "{price} mỗi tác vụ hoàn tất · thành công {success} · {time} phút"
+  zh: "每项完成的任务 {price} · 成功率 {success} · {time} 分钟"
+  zh-HK: "每項已完成工作 {price} · 成功率 {success} · {time} 分鐘"

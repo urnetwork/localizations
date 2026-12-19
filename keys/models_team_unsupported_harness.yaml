@@ -1,0 +1,38 @@
+description: "The Team has excluded this harness provider. {name} is the name of a supported product such as Codex."
+source: "Your team doesn't allow {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "فريقك لا يسمح باستخدام {name}"
+  cs: "Váš tým nepovoluje {name}"
+  de: "Dein Team erlaubt {name} nicht"
+  el: "Η ομάδα σας δεν επιτρέπει το {name}"
+  en: "Your team doesn't allow {name}"
+  es: "Tu equipo no permite {name}"
+  es-419: "Tu equipo no permite {name}"
+  es-MX: "Tu equipo no permite {name}"
+  fa: "تیم شما اجازهٔ استفاده از {name} را نمی‌دهد"
+  fr: "Votre équipe n’autorise pas {name}"
+  he: "הצוות שלך לא מאפשר שימוש ב־{name}"
+  hi: "आपकी टीम {name} की अनुमति नहीं देती"
+  id: "Tim Anda tidak mengizinkan {name}"
+  it: "Il tuo team non consente {name}"
+  ja: "チームは {name} を許可していません"
+  ko: "팀에서 {name} 사용을 허용하지 않습니다"
+  nl: "Je team staat {name} niet toe"
+  pl: "Twój zespół nie zezwala na korzystanie z {name}"
+  pt: "Sua equipe não permite {name}"
+  pt-BR: "Sua equipe não permite {name}"
+  pt-PT: "A sua equipa não permite {name}"
+  ru: "Ваша команда не разрешает использовать {name}"
+  sv: "Ditt team tillåter inte {name}"
+  sw: "Timu yako hairuhusu {name}"
+  th: "ทีมของคุณไม่อนุญาตให้ใช้ {name}"
+  tr: "Ekibiniz {name} kullanımına izin vermiyor"
+  uk: "Ваша команда не дозволяє використовувати {name}"
+  vi: "Nhóm của bạn không cho phép dùng {name}"
+  zh: "你的团队不允许使用 {name}"
+  zh-HK: "你的團隊不允許使用 {name}"
