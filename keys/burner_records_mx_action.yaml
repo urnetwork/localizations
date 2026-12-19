@@ -1,10 +1,38 @@
-description: "MX is the DNS record type. The action is the localized Copy label."
+description: "MX is the DNS record type. The action is the localized Copy label. Preserve the DNS record name MX in every locale."
 source: "MX · {action}"
-translatable: false
 platforms:
   - android
 placeholders:
   - name: action
     type: string
 localizations:
+  ar: "MX · {action}"
+  cs: "MX · {action}"
+  de: "MX · {action}"
+  el: "MX · {action}"
   en: "MX · {action}"
+  es: "MX · {action}"
+  es-419: "MX · {action}"
+  es-MX: "MX · {action}"
+  fa: "MX · {action}"
+  fr: "MX · {action}"
+  he: "MX · {action}"
+  hi: "MX · {action}"
+  id: "MX · {action}"
+  it: "MX · {action}"
+  ja: "MX · {action}"
+  ko: "MX · {action}"
+  nl: "MX · {action}"
+  pl: "MX · {action}"
+  pt: "MX · {action}"
+  pt-BR: "MX · {action}"
+  pt-PT: "MX · {action}"
+  ru: "MX · {action}"
+  sv: "MX · {action}"
+  sw: "MX · {action}"
+  th: "MX · {action}"
+  tr: "MX · {action}"
+  uk: "MX · {action}"
+  vi: "MX · {action}"
+  zh: "MX · {action}"
+  zh-HK: "MX · {action}"
