@@ -2,6 +2,7 @@ description: "Open thread indicator beside the balance. Count each open thread o
 source: "{count} unmerged"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int
