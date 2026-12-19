@@ -1,0 +1,38 @@
+description: "The enclave selector. The holder is whoever physically controls a machine. A seller claim does not prove location. Cathedral is the proper name of a provider."
+source: "The seller says it’s in {region}"
+platforms:
+  - android
+placeholders:
+  - name: region
+    type: string
+localizations:
+  ar: "يقول البائع إن الجهاز في {region}"
+  cs: "Podle prodejce je stroj v oblasti {region}"
+  de: "Laut Anbieter steht der Rechner in der Region {region}"
+  el: "Ο πωλητής δηλώνει ότι βρίσκεται στην περιοχή {region}"
+  en: "The seller says it’s in {region}"
+  es: "Según el vendedor, está en {region}"
+  es-419: "Según el vendedor, está en {region}"
+  es-MX: "Según el vendedor, está en {region}"
+  fa: "فروشنده می‌گوید ماشین در {region} است"
+  fr: "D’après le vendeur, la machine se trouve dans la région {region}"
+  he: "לדברי הספק, המכונה נמצאת באזור {region}"
+  hi: "विक्रेता के अनुसार मशीन {region} में है"
+  id: "Menurut penjual, mesin berada di {region}"
+  it: "Secondo il venditore, si trova nella regione {region}"
+  ja: "販売者によると、設置地域は {region} です"
+  ko: "판매자가 밝힌 기기 위치는 {region}입니다"
+  nl: "Volgens de verkoper staat de machine in {region}"
+  pl: "Według sprzedawcy maszyna znajduje się w regionie {region}"
+  pt: "Segundo o vendedor, a máquina está na região {region}"
+  pt-BR: "Segundo o vendedor, a máquina fica na região {region}"
+  pt-PT: "Segundo o vendedor, a máquina está na região {region}"
+  ru: "По словам продавца, машина находится в регионе {region}"
+  sv: "Enligt säljaren finns maskinen i {region}"
+  sw: "Muuzaji anasema mashine iko {region}"
+  th: "ผู้ขายระบุว่าเครื่องอยู่ใน {region}"
+  tr: "Satıcıya göre makine {region} bölgesinde"
+  uk: "За словами продавця, машина в регіоні {region}"
+  vi: "Theo người bán, máy đặt tại {region}"
+  zh: "卖家称机器位于 {region}"
+  zh-HK: "賣家稱機器位於 {region}"
