@@ -1,0 +1,40 @@
+description: "The Bot tab shows the run's deadline. Used and total storage on a host volume."
+source: "Storage {used} / {total}"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "التخزين {used} / {total}"
+  cs: "Úložiště {used} / {total}"
+  de: "Speicherplatz {used} / {total}"
+  el: "Αποθηκευτικός χώρος {used} / {total}"
+  en: "Storage {used} / {total}"
+  es: "Almacenamiento {used} / {total}"
+  es-419: "Almacenamiento {used} / {total}"
+  es-MX: "Almacenamiento {used} / {total}"
+  fa: "فضای ذخیره‌سازی {used} / {total}"
+  fr: "Stockage {used} / {total}"
+  he: "אחסון {used} / {total}"
+  hi: "स्टोरेज {used} / {total}"
+  id: "Penyimpanan {used} / {total}"
+  it: "Spazio di archiviazione {used} / {total}"
+  ja: "ストレージ {used} / {total}"
+  ko: "저장 공간 {used} / {total}"
+  nl: "Opslag {used} / {total}"
+  pl: "Miejsce na dysku {used} / {total}"
+  pt: "Armazenamento {used} / {total}"
+  pt-BR: "Armazenamento {used} / {total}"
+  pt-PT: "Armazenamento {used} / {total}"
+  ru: "Хранилище {used} / {total}"
+  sv: "Lagring {used} / {total}"
+  sw: "Hifadhi {used} / {total}"
+  th: "พื้นที่เก็บข้อมูล {used} / {total}"
+  tr: "Depolama {used} / {total}"
+  uk: "Сховище {used} / {total}"
+  vi: "Bộ nhớ lưu trữ {used} / {total}"
+  zh: "存储空间 {used} / {total}"
+  zh-HK: "儲存空間 {used} / {total}"

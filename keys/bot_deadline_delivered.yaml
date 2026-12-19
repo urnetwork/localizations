@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's deadline. When the first pass became available."
+source: "Delivered at {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "سُلّم في {time}"
+  cs: "Dodáno v {time}"
+  de: "Geliefert um {time}"
+  el: "Παραδόθηκε στις {time}"
+  en: "Delivered at {time}"
+  es: "Entregado a las {time}"
+  es-419: "Entregado a las {time}"
+  es-MX: "Entregado a las {time}"
+  fa: "تحویل در {time}"
+  fr: "Livré à {time}"
+  he: "נמסר ב־{time}"
+  hi: "{time} पर सौंपा"
+  id: "Diserahkan pukul {time}"
+  it: "Consegnato alle {time}"
+  ja: "{time} に納品"
+  ko: "{time}에 전달"
+  nl: "Geleverd om {time}"
+  pl: "Dostarczono o {time}"
+  pt: "Entregue às {time}"
+  pt-BR: "Entregue às {time}"
+  pt-PT: "Entregue às {time}"
+  ru: "Передано в {time}"
+  sv: "Levererat {time}"
+  sw: "Imewasilishwa saa {time}"
+  th: "ส่งเมื่อ {time}"
+  tr: "{time} tarihinde teslim edildi"
+  uk: "Передано о {time}"
+  vi: "Đã giao lúc {time}"
+  zh: "已于 {time} 交付"
+  zh-HK: "已於 {time} 交付"

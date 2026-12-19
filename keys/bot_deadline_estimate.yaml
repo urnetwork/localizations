@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's deadline. Estimated time to the first pass."
+source: "First pass in about {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "المرحلة الأولى خلال {time} تقريبًا"
+  cs: "První průchod asi za {time}"
+  de: "Erster Durchlauf in etwa {time}"
+  el: "Πρώτο πέρασμα σε περίπου {time}"
+  en: "First pass in about {time}"
+  es: "Primera pasada en unos {time}"
+  es-419: "Primera pasada en unos {time}"
+  es-MX: "Primera pasada en unos {time}"
+  fa: "مرحلهٔ اول تا حدود {time} دیگر"
+  fr: "Premier passage dans environ {time}"
+  he: "סבב ראשון בעוד כ־{time}"
+  hi: "पहला चरण लगभग {time} में"
+  id: "Tahap pertama dalam sekitar {time}"
+  it: "Prima fase tra circa {time}"
+  ja: "初回作業は約 {time} 後"
+  ko: "약 {time} 후 첫 단계 완료"
+  nl: "Eerste ronde over ongeveer {time}"
+  pl: "Pierwszy etap za około {time}"
+  pt: "Primeira etapa dentro de cerca de {time}"
+  pt-BR: "Primeira etapa dentro de cerca de {time}"
+  pt-PT: "Primeira etapa dentro de cerca de {time}"
+  ru: "Первый этап примерно через {time}"
+  sv: "Första omgången om cirka {time}"
+  sw: "Awamu ya kwanza baada ya takriban {time}"
+  th: "รอบแรกในประมาณ {time}"
+  tr: "İlk aşama yaklaşık {time} sonra"
+  uk: "Перший етап приблизно за {time}"
+  vi: "Lượt đầu sau khoảng {time}"
+  zh: "约 {time} 后完成第一轮"
+  zh-HK: "約 {time} 後完成第一輪"
