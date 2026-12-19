@@ -1,0 +1,38 @@
+description: "Android T18. Amount in USD set aside for the independent reviewer’s two checks."
+source: "Two checks reserve {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يُحجز {amount} لفحصين"
+  cs: "Na dvě kontroly se rezervuje {amount}"
+  de: "Für zwei Prüfungen werden {amount} reserviert"
+  el: "Δεσμεύονται {amount} για δύο ελέγχους"
+  en: "Two checks reserve {amount}"
+  es: "Se reservan {amount} para dos revisiones"
+  es-419: "Se reservan {amount} para dos revisiones"
+  es-MX: "Se reservan {amount} para dos revisiones"
+  fa: "برای دو بررسی {amount} رزرو می‌شود"
+  fr: "Deux vérifications réservent {amount}"
+  he: "לשתי בדיקות נשמר סכום של {amount}"
+  hi: "दो जाँच के लिए {amount} आरक्षित हैं"
+  id: "Dua pemeriksaan mencadangkan {amount}"
+  it: "Vengono riservati {amount} per due verifiche"
+  ja: "2 回の確認に {amount} を確保します"
+  ko: "검사 2회에 {amount}을 확보합니다"
+  nl: "Voor twee controles wordt {amount} gereserveerd"
+  pl: "Na dwie kontrole zarezerwowano {amount}"
+  pt: "São reservados {amount} para duas verificações"
+  pt-BR: "São reservados {amount} para duas verificações"
+  pt-PT: "São reservados {amount} para duas verificações"
+  ru: "На две проверки резервируется {amount}"
+  sv: "Två kontroller reserverar {amount}"
+  sw: "Kiasi cha {amount} kinatengwa kwa ukaguzi mara mbili"
+  th: "กันเงิน {amount} สำหรับการตรวจสอบสองครั้ง"
+  tr: "İki kontrol için {amount} ayrılır"
+  uk: "На дві перевірки резервується {amount}"
+  vi: "Dành trước {amount} cho hai lần kiểm tra"
+  zh: "为两次检查预留 {amount}"
+  zh-HK: "為兩次檢查預留 {amount}"
