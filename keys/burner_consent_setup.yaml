@@ -1,0 +1,38 @@
+description: "Draft Android Burner consent text for email owners. Preserve all placeholders."
+source: "Set up mail for {domain}"
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "إعداد البريد للنطاق {domain}"
+  cs: "Nastavit poštu pro {domain}"
+  de: "E-Mail für {domain} einrichten"
+  el: "Ρύθμιση αλληλογραφίας για {domain}"
+  en: "Set up mail for {domain}"
+  es: "Configurar el correo de {domain}"
+  es-419: "Configurar el correo de {domain}"
+  es-MX: "Configurar el correo de {domain}"
+  fa: "تنظیم ایمیل برای {domain}"
+  fr: "Configurer le courrier pour {domain}"
+  he: "הגדרת דואר עבור {domain}"
+  hi: "{domain} के लिए मेल सेट करें"
+  id: "Siapkan email untuk {domain}"
+  it: "Configura la posta per {domain}"
+  ja: "{domain} のメールを設定"
+  ko: "{domain} 메일 설정"
+  nl: "E-mail instellen voor {domain}"
+  pl: "Skonfiguruj pocztę dla {domain}"
+  pt: "Configurar o correio para {domain}"
+  pt-BR: "Configurar e-mail para {domain}"
+  pt-PT: "Configurar o correio para {domain}"
+  ru: "Настроить почту для {domain}"
+  sv: "Konfigurera e-post för {domain}"
+  sw: "Sanidi barua kwa {domain}"
+  th: "ตั้งค่าอีเมลสำหรับ {domain}"
+  tr: "{domain} için e-postayı ayarla"
+  uk: "Налаштувати пошту для {domain}"
+  vi: "Thiết lập thư cho {domain}"
+  zh: "为 {domain} 设置邮件"
+  zh-HK: "為 {domain} 設定郵件"

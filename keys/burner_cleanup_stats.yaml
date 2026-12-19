@@ -1,0 +1,40 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "{count} emails in 60 days · {opened} opened"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: opened
+    type: string
+localizations:
+  ar: "{count} رسالة في 60 يومًا · فُتحت {opened} منها"
+  cs: "{count} zpráv za 60 dní · otevřeno {opened}"
+  de: "{count} E-Mails in 60 Tagen · {opened} geöffnet"
+  el: "{count} μηνύματα σε 60 ημέρες · {opened} ανοίχτηκαν"
+  en: "{count} emails in 60 days · {opened} opened"
+  es: "{count} correos en 60 días · {opened} abiertos"
+  es-419: "{count} correos en 60 días · {opened} abiertos"
+  es-MX: "{count} correos en 60 días · {opened} abiertos"
+  fa: "{count} ایمیل در ۶۰ روز · {opened} مورد باز شده"
+  fr: "{count} messages en 60 jours · {opened} ouverts"
+  he: "{count} הודעות ב־60 ימים · {opened} נפתחו"
+  hi: "60 दिनों में {count} ईमेल · {opened} खोले गए"
+  id: "{count} email dalam 60 hari · {opened} dibuka"
+  it: "{count} email in 60 giorni · {opened} aperte"
+  ja: "60 日間に {count} 通 · {opened} 通開封"
+  ko: "60일간 메일 {count}개 · {opened}개 열람"
+  nl: "{count} e-mails in 60 dagen · {opened} geopend"
+  pl: "{count} wiadomości w ciągu 60 dni · otwarto {opened}"
+  pt: "{count} mensagens em 60 dias · {opened} abertas"
+  pt-BR: "{count} e-mails em 60 dias · {opened} abertos"
+  pt-PT: "{count} mensagens em 60 dias · {opened} abertas"
+  ru: "За 60 дней писем — {count} · открыто {opened}"
+  sv: "{count} mejl på 60 dagar · {opened} öppnade"
+  sw: "Barua {count} katika siku 60 · {opened} zimefunguliwa"
+  th: "อีเมล {count} ฉบับใน 60 วัน · เปิดแล้ว {opened} ฉบับ"
+  tr: "60 günde {count} e-posta · {opened} tanesi açıldı"
+  uk: "За 60 днів листів — {count} · відкрито {opened}"
+  vi: "{count} thư trong 60 ngày · đã mở {opened}"
+  zh: "60 天内收到 {count} 封邮件 · 已打开 {opened} 封"
+  zh-HK: "60 天內收到 {count} 封郵件 · 已開啟 {opened} 封"

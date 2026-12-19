@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Mail records to fix · {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "سجلات تحتاج إلى إصلاح · {count}"
+  cs: "Záznamy k opravě · {count}"
+  de: "Zu korrigierende Einträge · {count}"
+  el: "Εγγραφές για διόρθωση · {count}"
+  en: "Mail records to fix · {count}"
+  es: "Registros por corregir · {count}"
+  es-419: "Registros por corregir · {count}"
+  es-MX: "Registros por corregir · {count}"
+  fa: "رکوردهای نیازمند اصلاح · {count}"
+  fr: "Enregistrements à corriger · {count}"
+  he: "רשומות לתיקון · {count}"
+  hi: "ठीक करने वाले रिकॉर्ड · {count}"
+  id: "Data yang perlu diperbaiki · {count}"
+  it: "Record da correggere · {count}"
+  ja: "修正が必要なレコード · {count} 件"
+  ko: "수정할 레코드 · {count}개"
+  nl: "Te herstellen records · {count}"
+  pl: "Rekordy do naprawy · {count}"
+  pt: "Registos a corrigir · {count}"
+  pt-BR: "Registros a corrigir · {count}"
+  pt-PT: "Registos a corrigir · {count}"
+  ru: "Записи для исправления · {count}"
+  sv: "Poster att åtgärda · {count}"
+  sw: "Rekodi za kurekebisha · {count}"
+  th: "ระเบียนที่ต้องแก้ไข · {count}"
+  tr: "Düzeltilecek kayıtlar · {count}"
+  uk: "Записи для виправлення · {count}"
+  vi: "Bản ghi cần sửa · {count}"
+  zh: "待修复的记录 · {count}"
+  zh-HK: "待修正的記錄 · {count}"

@@ -1,0 +1,38 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "{count} blocked of 5,000"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "تم حظر {count} من 5,000"
+  cs: "Blokováno {count} z 5 000"
+  de: "{count} von 5.000 blockiert"
+  el: "{count} αποκλεισμένοι από 5.000"
+  en: "{count} blocked of 5,000"
+  es: "{count} de 5000 bloqueados"
+  es-419: "{count} de 5000 bloqueados"
+  es-MX: "{count} de 5000 bloqueados"
+  fa: "{count} از ۵٬۰۰۰ مسدود شده‌اند"
+  fr: "{count} bloqués sur 5 000"
+  he: "נחסמו {count} מתוך 5,000"
+  hi: "5,000 में से {count} ब्लॉक हैं"
+  id: "{count} dari 5.000 diblokir"
+  it: "{count} bloccati su 5.000"
+  ja: "5,000 件中 {count} 件をブロック済み"
+  ko: "5,000개 중 {count}개 차단됨"
+  nl: "{count} van 5.000 geblokkeerd"
+  pl: "Zablokowano {count} z 5000"
+  pt: "{count} de 5000 bloqueados"
+  pt-BR: "{count} de 5.000 bloqueados"
+  pt-PT: "{count} de 5000 bloqueados"
+  ru: "Заблокировано {count} из 5 000"
+  sv: "{count} av 5 000 blockerade"
+  sw: "{count} kati ya 5,000 wamezuiwa"
+  th: "บล็อกแล้ว {count} จาก 5,000 ราย"
+  tr: "5.000 gönderenden {count} tanesi engellendi"
+  uk: "Заблоковано {count} із 5 000"
+  vi: "Đã chặn {count} trên 5.000"
+  zh: "已屏蔽 {count} 个，上限 5,000 个"
+  zh-HK: "已封鎖 {count} 個，上限為 5,000 個"

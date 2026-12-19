@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Checked {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "تم التحقق {time}"
+  cs: "Kontrola {time}"
+  de: "Geprüft {time}"
+  el: "Έλεγχος {time}"
+  en: "Checked {time}"
+  es: "Comprobado {time}"
+  es-419: "Comprobado {time}"
+  es-MX: "Comprobado {time}"
+  fa: "بررسی شد {time}"
+  fr: "Vérification {time}"
+  he: "נבדק {time}"
+  hi: "जाँच का समय {time}"
+  id: "Diperiksa {time}"
+  it: "Controllato {time}"
+  ja: "確認日時 {time}"
+  ko: "확인 시간 {time}"
+  nl: "Gecontroleerd {time}"
+  pl: "Sprawdzono {time}"
+  pt: "Verificado {time}"
+  pt-BR: "Verificado {time}"
+  pt-PT: "Verificado {time}"
+  ru: "Проверено {time}"
+  sv: "Kontrollerat {time}"
+  sw: "Imekaguliwa {time}"
+  th: "ตรวจสอบเมื่อ {time}"
+  tr: "Kontrol zamanı {time}"
+  uk: "Перевірено {time}"
+  vi: "Đã kiểm tra {time}"
+  zh: "检查时间 {time}"
+  zh-HK: "檢查時間 {time}"

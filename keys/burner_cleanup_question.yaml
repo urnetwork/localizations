@@ -1,0 +1,38 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "Block {sender}?"
+platforms:
+  - android
+placeholders:
+  - name: sender
+    type: string
+localizations:
+  ar: "هل تريد حظر {sender}؟"
+  cs: "Blokovat {sender}?"
+  de: "{sender} blockieren?"
+  el: "Αποκλεισμός του {sender};"
+  en: "Block {sender}?"
+  es: "¿Bloquear a {sender}?"
+  es-419: "¿Bloquear a {sender}?"
+  es-MX: "¿Bloquear a {sender}?"
+  fa: "{sender} مسدود شود؟"
+  fr: "Bloquer {sender} ?"
+  he: "לחסום את {sender}?"
+  hi: "{sender} को ब्लॉक करें?"
+  id: "Blokir {sender}?"
+  it: "Bloccare {sender}?"
+  ja: "{sender} をブロックしますか？"
+  ko: "{sender} 님을 차단할까요?"
+  nl: "{sender} blokkeren?"
+  pl: "Zablokować {sender}?"
+  pt: "Bloquear {sender}?"
+  pt-BR: "Bloquear {sender}?"
+  pt-PT: "Bloquear {sender}?"
+  ru: "Заблокировать {sender}?"
+  sv: "Blockera {sender}?"
+  sw: "Umzuie {sender}?"
+  th: "บล็อก {sender} ไหม"
+  tr: "{sender} engellensin mi?"
+  uk: "Заблокувати {sender}?"
+  vi: "Chặn {sender}?"
+  zh: "屏蔽 {sender}？"
+  zh-HK: "封鎖 {sender}？"

@@ -1,0 +1,42 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "{blocked} blocked · {kept} kept · {later} later"
+platforms:
+  - android
+placeholders:
+  - name: blocked
+    type: string
+  - name: kept
+    type: string
+  - name: later
+    type: string
+localizations:
+  ar: "حظر {blocked} · إبقاء {kept} · لاحقًا {later}"
+  cs: "Blokováno {blocked} · ponecháno {kept} · později {later}"
+  de: "{blocked} blockiert · {kept} behalten · {later} später"
+  el: "{blocked} αποκλείστηκαν · {kept} διατηρήθηκαν · {later} αργότερα"
+  en: "{blocked} blocked · {kept} kept · {later} later"
+  es: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
+  es-419: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
+  es-MX: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
+  fa: "{blocked} مسدود · {kept} نگه داشته · {later} بعداً"
+  fr: "{blocked} bloqués · {kept} conservés · {later} pour plus tard"
+  he: "{blocked} נחסמו · {kept} נשמרו · {later} אחר כך"
+  hi: "{blocked} ब्लॉक · {kept} रखे · {later} बाद में"
+  id: "{blocked} diblokir · {kept} dipertahankan · {later} nanti"
+  it: "{blocked} bloccati · {kept} mantenuti · {later} più tardi"
+  ja: "{blocked} 件ブロック · {kept} 件保持 · {later} 件後で"
+  ko: "{blocked}명 차단 · {kept}명 유지 · {later}명 나중에"
+  nl: "{blocked} geblokkeerd · {kept} behouden · {later} later"
+  pl: "Zablokowano {blocked} · zachowano {kept} · później {later}"
+  pt: "{blocked} bloqueados · {kept} mantidos · {later} mais tarde"
+  pt-BR: "{blocked} bloqueados · {kept} mantidos · {later} mais tarde"
+  pt-PT: "{blocked} bloqueados · {kept} mantidos · {later} mais tarde"
+  ru: "Заблокировано {blocked} · оставлено {kept} · позже {later}"
+  sv: "{blocked} blockerade · {kept} behållna · {later} senare"
+  sw: "{blocked} wamezuiwa · {kept} wamewekwa · {later} baadaye"
+  th: "บล็อก {blocked} ราย · เก็บไว้ {kept} ราย · ภายหลัง {later} ราย"
+  tr: "{blocked} engellendi · {kept} tutuldu · {later} daha sonra"
+  uk: "Заблоковано {blocked} · залишено {kept} · пізніше {later}"
+  vi: "Chặn {blocked} · giữ {kept} · để sau {later}"
+  zh: "已屏蔽 {blocked} 个 · 已保留 {kept} 个 · 稍后处理 {later} 个"
+  zh-HK: "已封鎖 {blocked} 個 · 已保留 {kept} 個 · 稍後處理 {later} 個"

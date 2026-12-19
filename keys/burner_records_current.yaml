@@ -1,0 +1,38 @@
+description: "Draft Android Burner records text for email owners. Preserve all placeholders."
+source: "Current value · {value}"
+platforms:
+  - android
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "القيمة الحالية · {value}"
+  cs: "Aktuální hodnota · {value}"
+  de: "Aktueller Wert · {value}"
+  el: "Τρέχουσα τιμή · {value}"
+  en: "Current value · {value}"
+  es: "Valor actual · {value}"
+  es-419: "Valor actual · {value}"
+  es-MX: "Valor actual · {value}"
+  fa: "مقدار کنونی · {value}"
+  fr: "Valeur actuelle · {value}"
+  he: "ערך נוכחי · {value}"
+  hi: "मौजूदा मान · {value}"
+  id: "Nilai saat ini · {value}"
+  it: "Valore attuale · {value}"
+  ja: "現在の値 · {value}"
+  ko: "현재 값 · {value}"
+  nl: "Huidige waarde · {value}"
+  pl: "Bieżąca wartość · {value}"
+  pt: "Valor atual · {value}"
+  pt-BR: "Valor atual · {value}"
+  pt-PT: "Valor atual · {value}"
+  ru: "Текущее значение · {value}"
+  sv: "Aktuellt värde · {value}"
+  sw: "Thamani ya sasa · {value}"
+  th: "ค่าปัจจุบัน · {value}"
+  tr: "Geçerli değer · {value}"
+  uk: "Поточне значення · {value}"
+  vi: "Giá trị hiện tại · {value}"
+  zh: "当前值 · {value}"
+  zh-HK: "目前值 · {value}"

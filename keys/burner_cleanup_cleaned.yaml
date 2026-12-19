@@ -1,0 +1,38 @@
+description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
+source: "Cleaned up {count} senders"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "عدد المرسلين المحظورين {count}"
+  cs: "Počet zablokovaných odesílatelů je {count}"
+  de: "{count} Absender blockiert"
+  el: "Αποκλείστηκαν {count} αποστολείς"
+  en: "Cleaned up {count} senders"
+  es: "Se han bloqueado {count} remitentes"
+  es-419: "Se han bloqueado {count} remitentes"
+  es-MX: "Se han bloqueado {count} remitentes"
+  fa: "{count} فرستنده مسدود شد"
+  fr: "{count} expéditeurs bloqués"
+  he: "נחסמו {count} שולחים"
+  hi: "{count} भेजने वाले ब्लॉक किए गए"
+  id: "{count} pengirim telah diblokir"
+  it: "{count} mittenti bloccati"
+  ja: "{count} 件の送信者を整理しました"
+  ko: "발신자 {count}명 정리 완료"
+  nl: "{count} afzenders geblokkeerd"
+  pl: "Liczba zablokowanych nadawców wynosi {count}"
+  pt: "{count} remetentes bloqueados"
+  pt-BR: "{count} remetentes bloqueados"
+  pt-PT: "{count} remetentes bloqueados"
+  ru: "Заблокировано отправителей — {count}"
+  sv: "{count} avsändare blockerade"
+  sw: "Watumaji {count} wamezuiwa"
+  th: "จัดการผู้ส่งแล้ว {count} ราย"
+  tr: "{count} gönderen temizlendi"
+  uk: "Заблоковано відправників — {count}"
+  vi: "Đã xử lý {count} người gửi"
+  zh: "已清理 {count} 个发件人"
+  zh-HK: "已清理 {count} 個寄件者"
