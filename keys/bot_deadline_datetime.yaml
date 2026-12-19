@@ -1,0 +1,38 @@
+description: "The Bot tab shows the run's deadline. The local date and time in the displayed time zone."
+source: "Date and time ({zone})"
+platforms:
+  - android
+placeholders:
+  - name: zone
+    type: string
+localizations:
+  ar: "التاريخ والوقت ({zone})"
+  cs: "Datum a čas ({zone})"
+  de: "Datum und Uhrzeit ({zone})"
+  el: "Ημερομηνία και ώρα ({zone})"
+  en: "Date and time ({zone})"
+  es: "Fecha y hora ({zone})"
+  es-419: "Fecha y hora ({zone})"
+  es-MX: "Fecha y hora ({zone})"
+  fa: "تاریخ و ساعت ({zone})"
+  fr: "Date et heure ({zone})"
+  he: "תאריך ושעה ({zone})"
+  hi: "तारीख और समय ({zone})"
+  id: "Tanggal dan waktu ({zone})"
+  it: "Data e ora ({zone})"
+  ja: "日付と時刻（{zone}）"
+  ko: "날짜 및 시간({zone})"
+  nl: "Datum en tijd ({zone})"
+  pl: "Data i godzina ({zone})"
+  pt: "Data e hora ({zone})"
+  pt-BR: "Data e hora ({zone})"
+  pt-PT: "Data e hora ({zone})"
+  ru: "Дата и время ({zone})"
+  sv: "Datum och tid ({zone})"
+  sw: "Tarehe na saa ({zone})"
+  th: "วันที่และเวลา ({zone})"
+  tr: "Tarih ve saat ({zone})"
+  uk: "Дата й час ({zone})"
+  vi: "Ngày và giờ ({zone})"
+  zh: "日期和时间（{zone}）"
+  zh-HK: "日期和時間（{zone}）"
