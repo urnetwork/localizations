@@ -1,0 +1,107 @@
+description: "Open thread indicator beside the balance. Count each open thread once, even when several runs reported a single problem."
+source: "{count} unmerged"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "غير مدمج {count}"
+    one: "غير مدمج {count}"
+    two: "غير مدمج {count}"
+    few: "غير مدمج {count}"
+    many: "غير مدمج {count}"
+    other: "غير مدمج {count}"
+  cs:
+    one: "Nesloučeno {count}"
+    few: "Nesloučeno {count}"
+    many: "Nesloučeno {count}"
+    other: "Nesloučeno {count}"
+  de:
+    one: "{count} nicht zusammengeführt"
+    other: "{count} nicht zusammengeführt"
+  el:
+    one: "Χωρίς συγχώνευση {count}"
+    other: "Χωρίς συγχώνευση {count}"
+  en:
+    one: "{count} unmerged"
+    other: "{count} unmerged"
+  es:
+    one: "{count} sin fusionar"
+    other: "{count} sin fusionar"
+  es-419:
+    one: "{count} sin fusionar"
+    other: "{count} sin fusionar"
+  es-MX:
+    one: "{count} sin fusionar"
+    other: "{count} sin fusionar"
+  fa:
+    one: "ادغام‌نشده {count}"
+    other: "ادغام‌نشده {count}"
+  fr:
+    one: "{count} sans fusion"
+    other: "{count} sans fusion"
+  he:
+    one: "ללא מיזוג {count}"
+    two: "ללא מיזוג {count}"
+    many: "ללא מיזוג {count}"
+    other: "ללא מיזוג {count}"
+  hi:
+    one: "मर्ज बाकी {count}"
+    other: "मर्ज बाकी {count}"
+  id:
+    other: "{count} belum digabung"
+  it:
+    one: "{count} da unire"
+    other: "{count} da unire"
+  ja:
+    other: "未マージ{count}件"
+  ko:
+    other: "미병합 {count}개"
+  nl:
+    one: "{count} niet samengevoegd"
+    other: "{count} niet samengevoegd"
+  pl:
+    one: "Niescalone {count}"
+    few: "Niescalone {count}"
+    many: "Niescalone {count}"
+    other: "Niescalone {count}"
+  pt:
+    one: "{count} sem mesclar"
+    other: "{count} sem mesclar"
+  pt-BR:
+    one: "{count} sem mesclar"
+    other: "{count} sem mesclar"
+  pt-PT:
+    one: "{count} por intercalar"
+    other: "{count} por intercalar"
+  ru:
+    one: "Без слияния {count}"
+    few: "Без слияния {count}"
+    many: "Без слияния {count}"
+    other: "Без слияния {count}"
+  sv:
+    one: "{count} ej sammanslagen"
+    other: "{count} ej sammanslagna"
+  sw:
+    one: "Bila kuunganisha {count}"
+    other: "Bila kuunganisha {count}"
+  th:
+    other: "ยังไม่ผสาน {count} รายการ"
+  tr:
+    one: "Birleştirilmemiş {count}"
+    other: "Birleştirilmemiş {count}"
+  uk:
+    one: "Без злиття {count}"
+    few: "Без злиття {count}"
+    many: "Без злиття {count}"
+    other: "Без злиття {count}"
+  vi:
+    other: "{count} chưa hợp nhất"
+  zh:
+    other: "{count} 项未合并"
+  zh-HK:
+    other: "{count} 項未合併"

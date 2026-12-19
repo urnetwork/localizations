@@ -1,0 +1,107 @@
+description: "Bot thread review (T35 through T37). Number of distinct open items, including questions and reported problems."
+source: "{count} open"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "مفتوحة: {count}"
+    one: "مفتوحة: {count}"
+    two: "مفتوحة: {count}"
+    few: "مفتوحة: {count}"
+    many: "مفتوحة: {count}"
+    other: "مفتوحة: {count}"
+  cs:
+    one: "{count} otevřený"
+    few: "{count} otevřené"
+    many: "{count} otevřených"
+    other: "{count} otevřených"
+  de:
+    one: "{count} offen"
+    other: "{count} offen"
+  el:
+    one: "{count} ανοιχτό"
+    other: "{count} ανοιχτά"
+  en:
+    one: "{count} open"
+    other: "{count} open"
+  es:
+    one: "{count} abierto"
+    other: "{count} abiertos"
+  es-419:
+    one: "{count} abierto"
+    other: "{count} abiertos"
+  es-MX:
+    one: "{count} abierto"
+    other: "{count} abiertos"
+  fa:
+    one: "{count} باز"
+    other: "{count} باز"
+  fr:
+    one: "{count} ouvert"
+    other: "{count} ouverts"
+  he:
+    one: "{count} פתוח"
+    two: "{count} פתוחים"
+    many: "{count} פתוחים"
+    other: "{count} פתוחים"
+  hi:
+    one: "{count} खुला"
+    other: "{count} खुले"
+  id:
+    other: "{count} terbuka"
+  it:
+    one: "{count} aperto"
+    other: "{count} aperti"
+  ja:
+    other: "未完了 {count}"
+  ko:
+    other: "열림 {count}개"
+  nl:
+    one: "{count} open"
+    other: "{count} open"
+  pl:
+    one: "{count} otwarty"
+    few: "{count} otwarte"
+    many: "{count} otwartych"
+    other: "{count} otwartego"
+  pt:
+    one: "{count} em aberto"
+    other: "{count} em aberto"
+  pt-BR:
+    one: "{count} em aberto"
+    other: "{count} em aberto"
+  pt-PT:
+    one: "{count} em aberto"
+    other: "{count} em aberto"
+  ru:
+    one: "открыто: {count}"
+    few: "открыто: {count}"
+    many: "открыто: {count}"
+    other: "открыто: {count}"
+  sv:
+    one: "{count} öppen"
+    other: "{count} öppna"
+  sw:
+    one: "{count} wazi"
+    other: "{count} wazi"
+  th:
+    other: "เปิดอยู่ {count}"
+  tr:
+    one: "{count} açık"
+    other: "{count} açık"
+  uk:
+    one: "відкрито: {count}"
+    few: "відкрито: {count}"
+    many: "відкрито: {count}"
+    other: "відкрито: {count}"
+  vi:
+    other: "{count} đang mở"
+  zh:
+    other: "{count} 项未完成"
+  zh-HK:
+    other: "{count} 項未完成"
