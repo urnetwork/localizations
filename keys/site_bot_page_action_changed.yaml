@@ -1,0 +1,9 @@
+description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The record illustration: an action. {file} is a file's path, shown as code, followed by the lines added and removed."
+source: "Changed {file}"
+platforms:
+  - site
+placeholders:
+  - name: file
+    type: string
+localizations:
+  en: "Changed {file}"
