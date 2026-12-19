@@ -1,0 +1,38 @@
+description: "Android Account and Team deletion, A3. Deleting {team} removes its data and ends access for every member. Everyone keeps their own account."
+source: "Deleting {team} removes its data and ends access for every member. Everyone keeps their own account."
+platforms:
+  - android
+placeholders:
+  - name: team
+    type: string
+localizations:
+  ar: "يؤدي حذف {team} إلى إزالة بياناته وإنهاء وصول جميع الأعضاء. يحتفظ الجميع بحساباتهم."
+  cs: "Smazání týmu {team} odstraní jeho data a ukončí přístup všech členů. Osobní účty zůstanou zachovány."
+  de: "Wenn du {team} löschst, gehen die Daten des Teams verloren und alle Mitglieder verlieren den Zugriff. Alle behalten ihr eigenes Konto."
+  el: "Η διαγραφή της ομάδας {team} αφαιρεί τα δεδομένα της και την πρόσβαση όλων των μελών. Καθένας διατηρεί τον λογαριασμό του."
+  en: "Deleting {team} removes its data and ends access for every member. Everyone keeps their own account."
+  es: "Al eliminar {team}, se borrarán sus datos y todos los miembros perderán el acceso. Cada uno conservará su cuenta."
+  es-419: "Al eliminar {team}, se borrarán sus datos y todos los miembros perderán el acceso. Cada uno conservará su cuenta."
+  es-MX: "Al eliminar {team}, se borrarán sus datos y todos los miembros perderán el acceso. Cada uno conservará su cuenta."
+  fa: "حذف {team} داده‌های تیم و دسترسی همهٔ اعضا را از بین می‌برد. حساب هر نفر باقی می‌ماند."
+  fr: "La suppression de {team} efface ses données et met fin à l’accès de tous les membres. Chacun conserve son compte."
+  he: "מחיקת {team} תסיר את הנתונים שלו ואת הגישה של כל החברים. החשבונות האישיים יישמרו."
+  hi: "{team} मिटाने पर उसका डेटा हट जाएगा और सभी सदस्यों की पहुँच खत्म हो जाएगी। सबके अपने खाते बने रहेंगे।"
+  id: "Menghapus {team} akan menghapus datanya dan mengakhiri akses semua anggota. Akun masing-masing tetap ada."
+  it: "Eliminando {team} rimuovi i suoi dati e l’accesso di tutti i membri. Ognuno conserva il proprio account."
+  ja: "{team} を削除するとデータが消え、全員がアクセスできなくなります。各メンバーのアカウントは残ります。"
+  ko: "{team}을 삭제하면 팀 데이터가 사라지고 모든 멤버의 접근 권한이 종료됩니다. 각자의 계정은 유지됩니다."
+  nl: "Als je {team} verwijdert, verdwijnen alle teamgegevens en verliezen alle leden hun toegang. Iedereen houdt het eigen account."
+  pl: "Usunięcie zespołu {team} usuwa jego dane i odbiera dostęp wszystkim członkom. Każdy zachowuje własne konto."
+  pt: "Excluir {team} remove seus dados e encerra o acesso de todos os membros. Cada um conserva a própria conta."
+  pt-BR: "Excluir {team} remove seus dados e encerra o acesso de todos os membros. Cada um conserva a própria conta."
+  pt-PT: "Apagar {team} remove os dados da equipa e o acesso de todos os membros. Cada membro mantém a sua conta."
+  ru: "Удаление команды {team} сотрёт её данные и закроет доступ всем участникам. Личные аккаунты останутся."
+  sv: "När du tar bort {team} försvinner teamets data och alla medlemmars åtkomst. Alla behåller sina egna konton."
+  sw: "Kufuta {team} huondoa data yake na ufikiaji wa wanachama wote. Kila mtu atabaki na akaunti yake."
+  th: "การลบ {team} จะลบข้อมูลและยุติสิทธิ์เข้าถึงของสมาชิกทุกคน ทุกคนยังมีบัญชีของตนเอง"
+  tr: "{team} silindiğinde verileri kaldırılır ve tüm üyelerin erişimi sona erer. Herkes kendi hesabını korur."
+  uk: "Видалення {team} зітре дані команди й закриє доступ усім учасникам. Особисті облікові записи залишаться."
+  vi: "Xóa {team} sẽ xóa dữ liệu nhóm và chấm dứt quyền truy cập của mọi thành viên. Mỗi người vẫn giữ tài khoản riêng."
+  zh: "删除 {team} 会移除团队数据和所有成员的访问权限。每个人的账户都会保留。"
+  zh-HK: "刪除 {team} 會移除團隊資料及所有成員的存取權限。每個人的帳戶都會保留。"
