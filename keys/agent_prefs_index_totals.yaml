@@ -1,0 +1,40 @@
+description: "T34 Agents settings after a completed scan. {files} and {repositories} are exact, already formatted nonnegative counts. Either can be zero."
+source: "Files {files} · Repositories {repositories}"
+platforms:
+  - android
+placeholders:
+  - name: files
+    type: string
+  - name: repositories
+    type: string
+localizations:
+  ar: "الملفات {files} · المستودعات {repositories}"
+  cs: "Soubory {files} · Repozitáře {repositories}"
+  de: "Dateien {files} · Repositorys {repositories}"
+  el: "Αρχεία {files} · Αποθετήρια {repositories}"
+  en: "Files {files} · Repositories {repositories}"
+  es: "Archivos {files} · Repositorios {repositories}"
+  es-419: "Archivos {files} · Repositorios {repositories}"
+  es-MX: "Archivos {files} · Repositorios {repositories}"
+  fa: "فایل‌ها {files} · مخزن‌ها {repositories}"
+  fr: "Fichiers {files} · Dépôts {repositories}"
+  he: "קבצים {files} · מאגרים {repositories}"
+  hi: "फ़ाइलें {files} · रिपॉज़िटरी {repositories}"
+  id: "File {files} · Repositori {repositories}"
+  it: "File {files} · Repository {repositories}"
+  ja: "ファイル {files} 件 · リポジトリ {repositories} 件"
+  ko: "파일 {files}개 · 저장소 {repositories}개"
+  nl: "Bestanden {files} · Opslagplaatsen {repositories}"
+  pl: "Pliki {files} · Repozytoria {repositories}"
+  pt: "Arquivos {files} · Repositórios {repositories}"
+  pt-BR: "Arquivos {files} · Repositórios {repositories}"
+  pt-PT: "Ficheiros {files} · Repositórios {repositories}"
+  ru: "Файлов {files} · Репозиториев {repositories}"
+  sv: "Filer {files} · Kodförråd {repositories}"
+  sw: "Faili {files} · Hazina {repositories}"
+  th: "ไฟล์ {files} รายการ · ที่เก็บ {repositories} แห่ง"
+  tr: "Dosyalar {files} · Depolar {repositories}"
+  uk: "Файлів {files} · Репозиторіїв {repositories}"
+  vi: "Tệp {files} · Kho lưu trữ {repositories}"
+  zh: "文件 {files} 个 · 仓库 {repositories} 个"
+  zh-HK: "檔案 {files} 個 · 儲存庫 {repositories} 個"
