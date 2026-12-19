@@ -1,0 +1,44 @@
+description: "Android Model providers and the charge summary on Compute balance. {provider} charged {amount}. {over} over budget · {budget} {provider} is a direct model provider name. {amount} is a USD amount already formatted. {over} is the excess in USD. {budget} is a budget description."
+source: "{provider} charged {amount}. {over} over budget · {budget}"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+  - name: amount
+    type: string
+  - name: over
+    type: string
+  - name: budget
+    type: string
+localizations:
+  ar: "رسوم {provider} بلغت {amount}. التجاوز {over} · {budget}"
+  cs: "{provider} účtoval {amount}. Navíc {over} · {budget}"
+  de: "{provider} berechnete {amount}. {over} über Budget · {budget}"
+  el: "Χρέωση {provider} {amount}. Υπέρβαση {over} · {budget}"
+  en: "{provider} charged {amount}. {over} over budget · {budget}"
+  es: "{provider} cobró {amount}. Exceso de {over} · {budget}"
+  es-419: "{provider} cobró {amount}. Exceso de {over} · {budget}"
+  es-MX: "{provider} cobró {amount}. Exceso de {over} · {budget}"
+  fa: "هزینهٔ {provider} برابر {amount}. اضافه {over} · {budget}"
+  fr: "{provider} a facturé {amount}. Dépassement de {over} · {budget}"
+  he: "{provider} חייב {amount}. חריגה של {over} · {budget}"
+  hi: "{provider} ने {amount} लिए। {over} अतिरिक्त · {budget}"
+  id: "{provider} menagih {amount}. Kelebihan {over} · {budget}"
+  it: "{provider} ha addebitato {amount}. Eccesso di {over} · {budget}"
+  ja: "{provider} の請求額は {amount}。超過 {over} · {budget}"
+  ko: "{provider} 청구액 {amount}. 초과 {over} · {budget}"
+  nl: "{provider} rekende {amount}. {over} boven budget · {budget}"
+  pl: "{provider} naliczył {amount}. Przekroczenie {over} · {budget}"
+  pt: "{provider} cobrou {amount}. Excesso de {over} · {budget}"
+  pt-BR: "{provider} cobrou {amount}. Excesso de {over} · {budget}"
+  pt-PT: "{provider} cobrou {amount}. Excesso de {over} · {budget}"
+  ru: "Счёт {provider} на {amount}. Превышение {over} · {budget}"
+  sv: "{provider} tog {amount}. {over} över budget · {budget}"
+  sw: "{provider} ametoza {amount}. Ziada {over} · {budget}"
+  th: "{provider} คิดเงิน {amount} เกิน {over} · {budget}"
+  tr: "{provider} için {amount} alındı. Aşım {over} · {budget}"
+  uk: "Рахунок {provider} на {amount}. Перевищення {over} · {budget}"
+  vi: "{provider} tính phí {amount}. Vượt {over} · {budget}"
+  zh: "{provider} 收费 {amount}。超支 {over} · {budget}"
+  zh-HK: "{provider} 收費 {amount}。超支 {over} · {budget}"

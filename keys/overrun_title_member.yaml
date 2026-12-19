@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. {provider} charged past your budget {provider} is a direct model provider name."
+source: "{provider} charged past your budget"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "تجاوزت رسوم {provider} ميزانيتك"
+  cs: "{provider} překročil váš rozpočet"
+  de: "{provider} hat dein Budget überschritten"
+  el: "Ο πάροχος {provider} υπερέβη τον προϋπολογισμό σας"
+  en: "{provider} charged past your budget"
+  es: "{provider} superó tu presupuesto"
+  es-419: "{provider} superó tu presupuesto"
+  es-MX: "{provider} superó tu presupuesto"
+  fa: "هزینهٔ {provider} از بودجهٔ شما گذشت"
+  fr: "{provider} a dépassé votre budget"
+  he: "החיוב של {provider} חרג מהתקציב שלך"
+  hi: "{provider} ने आपका बजट पार किया"
+  id: "Tagihan {provider} melampaui anggaran Anda"
+  it: "{provider} ha superato il tuo budget"
+  ja: "{provider} の請求があなたの予算を超えました"
+  ko: "{provider} 청구액이 내 예산을 초과했습니다"
+  nl: "{provider} ging over je budget"
+  pl: "{provider} przekroczył Twój budżet"
+  pt: "{provider} ultrapassou o seu orçamento"
+  pt-BR: "{provider} ultrapassou o seu orçamento"
+  pt-PT: "{provider} ultrapassou o seu orçamento"
+  ru: "Счёт {provider} превысил ваш бюджет"
+  sv: "{provider} överskred din budget"
+  sw: "{provider} amezidi bajeti yako"
+  th: "{provider} คิดเงินเกินงบของคุณ"
+  tr: "{provider} bütçenizi aştı"
+  uk: "Рахунок {provider} перевищив ваш бюджет"
+  vi: "{provider} tính phí vượt ngân sách của bạn"
+  zh: "{provider} 的收费超出你的预算"
+  zh-HK: "{provider} 的收費超出你的預算"

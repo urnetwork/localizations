@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. {provider} is paused for your network {provider} is a direct model provider name."
+source: "{provider} is paused for your network"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "تم إيقاف {provider} مؤقتًا لشبكتك"
+  cs: "{provider} je ve vaší síti pozastaven"
+  de: "{provider} ist für dein Netzwerk pausiert"
+  el: "Παύση του {provider} στο δίκτυο"
+  en: "{provider} is paused for your network"
+  es: "{provider} está en pausa para tu red"
+  es-419: "{provider} está en pausa para tu red"
+  es-MX: "{provider} está en pausa para tu red"
+  fa: "{provider} برای شبکهٔ شما متوقف شده"
+  fr: "{provider} est en pause sur votre réseau"
+  he: "{provider} מושהה ברשת שלך"
+  hi: "नेटवर्क के लिए {provider} रुका हुआ है"
+  id: "{provider} dijeda di jaringan Anda"
+  it: "{provider} è in pausa per la rete"
+  ja: "ネットワークで {provider} を一時停止中"
+  ko: "네트워크에서 {provider} 일시 중지됨"
+  nl: "{provider} is gepauzeerd voor je netwerk"
+  pl: "{provider} wstrzymany w Twojej sieci"
+  pt: "{provider} está em pausa na sua rede"
+  pt-BR: "{provider} está em pausa na sua rede"
+  pt-PT: "{provider} está em pausa na sua rede"
+  ru: "{provider} приостановлен для вашей сети"
+  sv: "{provider} är pausad för ditt nätverk"
+  sw: "{provider} amesitishwa kwenye mtandao wako"
+  th: "หยุด {provider} ชั่วคราวในเครือข่ายของคุณ"
+  tr: "{provider} ağınızda duraklatıldı"
+  uk: "{provider} призупинено для вашої мережі"
+  vi: "{provider} tạm dừng trên mạng của bạn"
+  zh: "你的网络已暂停使用 {provider}"
+  zh-HK: "你的網絡已暫停使用 {provider}"

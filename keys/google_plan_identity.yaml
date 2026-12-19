@@ -1,0 +1,38 @@
+description: "Android account plans and the Google AI connection screen. Signed in as {account} {account} is the connected account name."
+source: "Signed in as {account}"
+platforms:
+  - android
+placeholders:
+  - name: account
+    type: string
+localizations:
+  ar: "تم الدخول باسم {account}"
+  cs: "Přihlášeno jako {account}"
+  de: "Angemeldet als {account}"
+  el: "Συνδεδεμένος ως {account}"
+  en: "Signed in as {account}"
+  es: "Sesión iniciada como {account}"
+  es-419: "Sesión iniciada como {account}"
+  es-MX: "Sesión iniciada como {account}"
+  fa: "ورود با {account}"
+  fr: "Connecté en tant que {account}"
+  he: "מחובר בתור {account}"
+  hi: "{account} से साइन इन किया है"
+  id: "Masuk sebagai {account}"
+  it: "Accesso come {account}"
+  ja: "{account} でログイン中"
+  ko: "{account} 계정으로 로그인"
+  nl: "Aangemeld als {account}"
+  pl: "Zalogowano jako {account}"
+  pt: "Sessão como {account}"
+  pt-BR: "Sessão como {account}"
+  pt-PT: "Sessão como {account}"
+  ru: "Вход выполнен как {account}"
+  sv: "Inloggad som {account}"
+  sw: "Umeingia kama {account}"
+  th: "ลงชื่อเข้าใช้เป็น {account}"
+  tr: "{account} olarak oturum açıldı"
+  uk: "Ви ввійшли як {account}"
+  vi: "Đã đăng nhập bằng {account}"
+  zh: "已登录为 {account}"
+  zh-HK: "已登入為 {account}"

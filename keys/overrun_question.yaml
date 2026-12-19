@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. Keep using {provider}? {provider} is a direct model provider name."
+source: "Keep using {provider}?"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "متابعة استخدام {provider}؟"
+  cs: "Používat dál {provider}?"
+  de: "{provider} weiter nutzen?"
+  el: "Συνέχιση χρήσης του {provider};"
+  en: "Keep using {provider}?"
+  es: "¿Seguir usando {provider}?"
+  es-419: "¿Seguir usando {provider}?"
+  es-MX: "¿Seguir usando {provider}?"
+  fa: "استفاده از {provider} ادامه یابد؟"
+  fr: "Continuer à utiliser {provider} ?"
+  he: "להמשיך להשתמש ב־{provider}?"
+  hi: "{provider} का उपयोग जारी रखें?"
+  id: "Terus gunakan {provider}?"
+  it: "Continuare a usare {provider}?"
+  ja: "{provider} を使い続けますか？"
+  ko: "{provider}을 계속 사용할까요?"
+  nl: "{provider} blijven gebruiken?"
+  pl: "Nadal używać {provider}?"
+  pt: "Continuar a usar {provider}?"
+  pt-BR: "Continuar a usar {provider}?"
+  pt-PT: "Continuar a usar {provider}?"
+  ru: "Продолжить использовать {provider}?"
+  sv: "Fortsätta använda {provider}?"
+  sw: "Endelea kutumia {provider}?"
+  th: "ใช้ {provider} ต่อไหม"
+  tr: "{provider} kullanılmaya devam edilsin mi?"
+  uk: "Далі використовувати {provider}?"
+  vi: "Tiếp tục dùng {provider}?"
+  zh: "继续使用 {provider} 吗？"
+  zh-HK: "繼續使用 {provider} 嗎？"

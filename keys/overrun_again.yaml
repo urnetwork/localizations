@@ -1,0 +1,38 @@
+description: "Android Model providers and the charge summary on Compute balance. {provider} charged past a budget again {provider} is a direct model provider name."
+source: "{provider} charged past a budget again"
+platforms:
+  - android
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "تجاوزت رسوم {provider} الميزانية مجددًا"
+  cs: "{provider} opět překročil rozpočet"
+  de: "{provider} hat erneut ein Budget überschritten"
+  el: "Ο πάροχος {provider} υπερέβη ξανά προϋπολογισμό"
+  en: "{provider} charged past a budget again"
+  es: "{provider} volvió a superar un presupuesto"
+  es-419: "{provider} volvió a superar un presupuesto"
+  es-MX: "{provider} volvió a superar un presupuesto"
+  fa: "هزینهٔ {provider} باز هم از بودجه گذشت"
+  fr: "{provider} a de nouveau dépassé un budget"
+  he: "החיוב של {provider} שוב חרג מהתקציב"
+  hi: "{provider} ने फिर बजट पार किया"
+  id: "Tagihan {provider} kembali melampaui anggaran"
+  it: "{provider} ha di nuovo superato un budget"
+  ja: "{provider} の請求が再び予算を超えました"
+  ko: "{provider} 청구액이 다시 예산을 초과했습니다"
+  nl: "{provider} ging weer over een budget"
+  pl: "{provider} ponownie przekroczył budżet"
+  pt: "{provider} voltou a ultrapassar um orçamento"
+  pt-BR: "{provider} voltou a ultrapassar um orçamento"
+  pt-PT: "{provider} voltou a ultrapassar um orçamento"
+  ru: "Счёт {provider} снова превысил бюджет"
+  sv: "{provider} överskred en budget igen"
+  sw: "{provider} amezidi bajeti tena"
+  th: "{provider} คิดเงินเกินงบอีกครั้ง"
+  tr: "{provider} tekrar bütçeyi aştı"
+  uk: "Рахунок {provider} знову перевищив бюджет"
+  vi: "{provider} lại tính phí vượt ngân sách"
+  zh: "{provider} 的收费再次超出预算"
+  zh-HK: "{provider} 的收費再次超出預算"

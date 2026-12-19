@@ -1,0 +1,40 @@
+description: "Android Model providers and the charge summary on Compute balance. {model} moves to {target} {model} is a served model. {target} is a replacement provider."
+source: "{model} moves to {target}"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+  - name: target
+    type: string
+localizations:
+  ar: "ينتقل {model} إلى {target}"
+  cs: "{model} přechází na {target}"
+  de: "{model} wechselt zu {target}"
+  el: "Το {model} μεταφέρεται σε {target}"
+  en: "{model} moves to {target}"
+  es: "{model} pasa a {target}"
+  es-419: "{model} pasa a {target}"
+  es-MX: "{model} pasa a {target}"
+  fa: "{model} به {target} می‌رود"
+  fr: "{model} passe à {target}"
+  he: "{model} עובר אל {target}"
+  hi: "{model} अब {target} पर जाएगा"
+  id: "{model} beralih ke {target}"
+  it: "{model} passa a {target}"
+  ja: "{model} は {target} に移ります"
+  ko: "{model}이 {target}으로 이동"
+  nl: "{model} verhuist naar {target}"
+  pl: "{model} przechodzi do {target}"
+  pt: "{model} passa para {target}"
+  pt-BR: "{model} passa para {target}"
+  pt-PT: "{model} passa para {target}"
+  ru: "{model} переходит к {target}"
+  sv: "{model} flyttas till {target}"
+  sw: "{model} inahamia {target}"
+  th: "ย้าย {model} ไปยัง {target}"
+  tr: "{model} artık {target} üzerinden çalışır"
+  uk: "{model} переходить до {target}"
+  vi: "{model} chuyển sang {target}"
+  zh: "{model} 转到 {target}"
+  zh-HK: "{model} 轉至 {target}"

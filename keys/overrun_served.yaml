@@ -1,0 +1,40 @@
+description: "Android Model providers and the charge summary on Compute balance. Served {model} · Declared {declared} {model} is a served model. {declared} is the declared model."
+source: "Served {model} · Declared {declared}"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+  - name: declared
+    type: string
+localizations:
+  ar: "المستخدم {model} · المعلن {declared}"
+  cs: "Použitý {model} · Ohlášený {declared}"
+  de: "Genutzt {model} · Angegeben {declared}"
+  el: "Χρησιμοποιήθηκε {model} · Δηλώθηκε {declared}"
+  en: "Served {model} · Declared {declared}"
+  es: "Usado {model} · Declarado {declared}"
+  es-419: "Usado {model} · Declarado {declared}"
+  es-MX: "Usado {model} · Declarado {declared}"
+  fa: "اجرا {model} · اعلام {declared}"
+  fr: "Utilisé {model} · Déclaré {declared}"
+  he: "בפועל {model} · הוצהר {declared}"
+  hi: "इस्तेमाल {model} · घोषित {declared}"
+  id: "Digunakan {model} · Dinyatakan {declared}"
+  it: "Usato {model} · Dichiarato {declared}"
+  ja: "使用 {model} · 申告 {declared}"
+  ko: "사용 {model} · 선언 {declared}"
+  nl: "Gebruikt {model} · Opgegeven {declared}"
+  pl: "Użyty {model} · Zadeklarowany {declared}"
+  pt: "Usado {model} · Declarado {declared}"
+  pt-BR: "Usado {model} · Declarado {declared}"
+  pt-PT: "Usado {model} · Declarado {declared}"
+  ru: "Использована модель {model} · Заявлена {declared}"
+  sv: "Använd {model} · Angiven {declared}"
+  sw: "Imetumika {model} · Iliyotajwa {declared}"
+  th: "ใช้ {model} · ระบุ {declared}"
+  tr: "Kullanılan {model} · Bildirilen {declared}"
+  uk: "Використано {model} · Заявлено {declared}"
+  vi: "Đã dùng {model} · Đã khai báo {declared}"
+  zh: "实际使用 {model} · 声明 {declared}"
+  zh-HK: "實際使用 {model} · 聲明 {declared}"

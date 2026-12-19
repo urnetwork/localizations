@@ -1,0 +1,40 @@
+description: "Android account plans and the Google AI connection screen. {share} left · Resets {reset} {share} is a formatted percentage. {reset} is the local reset time."
+source: "{share} left · Resets {reset}"
+platforms:
+  - android
+placeholders:
+  - name: share
+    type: string
+  - name: reset
+    type: string
+localizations:
+  ar: "المتبقي {share} · التجديد {reset}"
+  cs: "Zbývá {share} · Obnova {reset}"
+  de: "{share} übrig · Zurücksetzung {reset}"
+  el: "Απομένει {share} · Ανανέωση {reset}"
+  en: "{share} left · Resets {reset}"
+  es: "Queda {share} · Se restablece el {reset}"
+  es-419: "Queda {share} · Se restablece el {reset}"
+  es-MX: "Queda {share} · Se restablece el {reset}"
+  fa: "مانده {share} · بازنشانی {reset}"
+  fr: "{share} restant · Réinitialisation le {reset}"
+  he: "נותרו {share} · איפוס {reset}"
+  hi: "{share} शेष · रीसेट {reset}"
+  id: "Tersisa {share} · Direset {reset}"
+  it: "Resta {share} · Ripristino {reset}"
+  ja: "残り {share} · リセット {reset}"
+  ko: "{share} 남음 · 초기화 {reset}"
+  nl: "{share} over · Herstel {reset}"
+  pl: "Pozostało {share} · Reset {reset}"
+  pt: "Restam {share} · Reposição {reset}"
+  pt-BR: "Restam {share} · Reposição {reset}"
+  pt-PT: "Restam {share} · Reposição {reset}"
+  ru: "Осталось {share} · Сброс {reset}"
+  sv: "{share} kvar · Återställs {reset}"
+  sw: "Imebaki {share} · Huanzia upya {reset}"
+  th: "เหลือ {share} · รีเซ็ต {reset}"
+  tr: "Kalan {share} · Sıfırlama {reset}"
+  uk: "Залишилось {share} · Скидання {reset}"
+  vi: "Còn {share} · Đặt lại {reset}"
+  zh: "剩余 {share} · {reset} 重置"
+  zh-HK: "剩餘 {share} · {reset} 重設"

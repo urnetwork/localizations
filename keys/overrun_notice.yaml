@@ -1,0 +1,42 @@
+description: "Android Model providers and the charge summary on Compute balance. {amount} for a call · {budget} had {left} left. {amount} is a USD amount already formatted. {budget} is a budget description. {left} is the reserved USD amount."
+source: "{amount} for a call · {budget} had {left} left."
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+  - name: budget
+    type: string
+  - name: left
+    type: string
+localizations:
+  ar: "طلب بمبلغ {amount} · المتبقي من {budget} هو {left}."
+  cs: "Volání za {amount} · {budget} měl ještě {left}."
+  de: "{amount} für einen Aufruf · {budget} hatte noch {left}."
+  el: "Κλήση {amount} · {budget} με υπόλοιπο {left}."
+  en: "{amount} for a call · {budget} had {left} left."
+  es: "{amount} por una llamada · En {budget} quedaban {left}."
+  es-419: "{amount} por una llamada · En {budget} quedaban {left}."
+  es-MX: "{amount} por una llamada · En {budget} quedaban {left}."
+  fa: "درخواست {amount} · ماندهٔ {budget} برابر {left} بود."
+  fr: "{amount} pour un appel · {budget} avait encore {left}."
+  he: "קריאה בסך {amount} · נותרו ב־{budget} רק {left}."
+  hi: "कॉल के {amount} · {budget} में {left} बचे थे।"
+  id: "{amount} untuk panggilan · sisa {budget} adalah {left}."
+  it: "{amount} per una chiamata · {budget} aveva ancora {left}."
+  ja: "呼び出しに {amount} · {budget} の残額は {left}。"
+  ko: "호출 {amount} · {budget} 잔액은 {left}였습니다."
+  nl: "{amount} voor een oproep · {budget} had nog {left}."
+  pl: "{amount} za wywołanie · {budget} miał jeszcze {left}."
+  pt: "{amount} por uma chamada · {budget} tinha {left} disponíveis."
+  pt-BR: "{amount} por uma chamada · {budget} tinha {left} disponíveis."
+  pt-PT: "{amount} por uma chamada · {budget} tinha {left} disponíveis."
+  ru: "За запрос {amount} · в статье «{budget}» оставалось {left}."
+  sv: "{amount} för ett anrop · {budget} hade {left} kvar."
+  sw: "Ombi la {amount} · {budget} ilikuwa imebaki {left}."
+  th: "คำขอ {amount} · {budget} เหลือ {left}"
+  tr: "Çağrı ücreti {amount} · {budget} için kalan {left}."
+  uk: "За виклик {amount} · у статті «{budget}» залишалося {left}."
+  vi: "Lệnh gọi {amount} · {budget} còn {left}."
+  zh: "调用收费 {amount} · {budget} 当时剩余 {left}。"
+  zh-HK: "呼叫收費 {amount} · {budget} 當時剩餘 {left}。"

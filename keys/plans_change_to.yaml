@@ -1,0 +1,38 @@
+description: "Android account plans replacement confirmation. New account · {account} {account} is the displayed account name."
+source: "New account · {account}"
+platforms:
+  - android
+placeholders:
+  - name: account
+    type: string
+localizations:
+  ar: "الحساب الجديد · {account}"
+  cs: "Nový účet · {account}"
+  de: "Neues Konto · {account}"
+  el: "Νέος λογαριασμός · {account}"
+  en: "New account · {account}"
+  es: "Cuenta nueva · {account}"
+  es-419: "Cuenta nueva · {account}"
+  es-MX: "Cuenta nueva · {account}"
+  fa: "حساب جدید · {account}"
+  fr: "Nouveau compte · {account}"
+  he: "החשבון החדש · {account}"
+  hi: "नया खाता · {account}"
+  id: "Akun baru · {account}"
+  it: "Nuovo account · {account}"
+  ja: "新しいアカウント · {account}"
+  ko: "새 계정 · {account}"
+  nl: "Nieuw account · {account}"
+  pl: "Nowe konto · {account}"
+  pt: "Nova conta · {account}"
+  pt-BR: "Nova conta · {account}"
+  pt-PT: "Nova conta · {account}"
+  ru: "Новый аккаунт · {account}"
+  sv: "Nytt konto · {account}"
+  sw: "Akaunti mpya · {account}"
+  th: "บัญชีใหม่ · {account}"
+  tr: "Yeni hesap · {account}"
+  uk: "Новий обліковий запис · {account}"
+  vi: "Tài khoản mới · {account}"
+  zh: "新账号 · {account}"
+  zh-HK: "新帳戶 · {account}"
