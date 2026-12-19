@@ -1,0 +1,38 @@
+description: "Bot amplifier controls and checked run results. Attempt."
+source: "Attempt {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "المحاولة {count}"
+  cs: "Pokus {count}"
+  de: "Versuch {count}"
+  el: "Προσπάθεια {count}"
+  en: "Attempt {count}"
+  es: "Intento {count}"
+  es-419: "Intento {count}"
+  es-MX: "Intento {count}"
+  fa: "تلاش {count}"
+  fr: "Essai {count}"
+  he: "ניסיון {count}"
+  hi: "प्रयास {count}"
+  id: "Percobaan {count}"
+  it: "Tentativo {count}"
+  ja: "試行 {count}"
+  ko: "시도 {count}"
+  nl: "Poging {count}"
+  pl: "Próba {count}"
+  pt: "Tentativa {count}"
+  pt-BR: "Tentativa {count}"
+  pt-PT: "Tentativa {count}"
+  ru: "Попытка {count}"
+  sv: "Försök {count}"
+  sw: "Jaribio la {count}"
+  th: "ครั้งที่ {count}"
+  tr: "Deneme {count}"
+  uk: "Спроба {count}"
+  vi: "Lần thử {count}"
+  zh: "第 {count} 次尝试"
+  zh-HK: "第 {count} 次嘗試"

@@ -1,0 +1,38 @@
+description: "The Bot terminal displays cumulative mentor consultations on the usage meter. Mentor count."
+source: "Mentor × {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "مرشد × {count}"
+  cs: "Mentor × {count}"
+  de: "Mentor × {count}"
+  el: "Μέντορας × {count}"
+  en: "Mentor × {count}"
+  es: "Mentor × {count}"
+  es-419: "Mentor × {count}"
+  es-MX: "Mentor × {count}"
+  fa: "راهنما × {count}"
+  fr: "Mentor × {count}"
+  he: "חונך × {count}"
+  hi: "मार्गदर्शक × {count}"
+  id: "Mentor × {count}"
+  it: "Mentore × {count}"
+  ja: "メンター × {count}"
+  ko: "멘토 × {count}"
+  nl: "Mentor × {count}"
+  pl: "Mentor × {count}"
+  pt: "Mentor × {count}"
+  pt-BR: "Mentor × {count}"
+  pt-PT: "Mentor × {count}"
+  ru: "Наставник × {count}"
+  sv: "Mentor × {count}"
+  sw: "Mshauri × {count}"
+  th: "ที่ปรึกษา × {count}"
+  tr: "Mentor × {count}"
+  uk: "Наставник × {count}"
+  vi: "Cố vấn × {count}"
+  zh: "导师 × {count}"
+  zh-HK: "導師 × {count}"
