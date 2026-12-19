@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). Reserve this month · the first value for 30 days"
+source: "Reserve this month · {amount} for 30 days"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "احجز هذا الشهر · {amount} مقابل 30 يومًا"
+  cs: "Rezervovat tento měsíc · {amount} na 30 dní"
+  de: "Diesen Monat reservieren · {amount} für 30 Tage"
+  el: "Δέσμευση για τον μήνα · {amount} για 30 ημέρες"
+  en: "Reserve this month · {amount} for 30 days"
+  es: "Reservar este mes · {amount} por 30 días"
+  es-419: "Reservar este mes · {amount} por 30 días"
+  es-MX: "Reservar este mes · {amount} por 30 días"
+  fa: "رزرو این ماه · {amount} برای ۳۰ روز"
+  fr: "Réserver ce mois · {amount} pour 30 jours"
+  he: "שמירת סכום לחודש · {amount} ל־30 יום"
+  hi: "इस महीने के लिए आरक्षित करें · 30 दिन के लिए {amount}"
+  id: "Cadangkan bulan ini · {amount} untuk 30 hari"
+  it: "Prenota questo mese · {amount} per 30 giorni"
+  ja: "今月分を確保 · 30 日間で {amount}"
+  ko: "이번 달 예약 · 30일에 {amount}"
+  nl: "Reserveer deze maand · {amount} voor 30 dagen"
+  pl: "Zarezerwuj ten miesiąc · {amount} za 30 dni"
+  pt: "Reservar este mês · {amount} por 30 dias"
+  pt-BR: "Reservar este mês · {amount} por 30 dias"
+  pt-PT: "Reservar este mês · {amount} por 30 dias"
+  ru: "Зарезервировать месяц · {amount} за 30 дней"
+  sv: "Reservera denna månad · {amount} för 30 dagar"
+  sw: "Hifadhi kwa mwezi huu · {amount} kwa siku 30"
+  th: "สำรองเดือนนี้ · {amount} สำหรับ 30 วัน"
+  tr: "Bu ayı ayır · 30 gün için {amount}"
+  uk: "Зарезервувати місяць · {amount} за 30 днів"
+  vi: "Dành trước tháng này · {amount} cho 30 ngày"
+  zh: "预留本月费用 · 30 天 {amount}"
+  zh-HK: "預留本月費用 · 30 日 {amount}"

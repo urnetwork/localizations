@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). the first value credits"
+source: "{amount} credits"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} وحدة رصيد"
+  cs: "Kredity · {amount}"
+  de: "{amount} Guthabenpunkte"
+  el: "{amount} μονάδες"
+  en: "{amount} credits"
+  es: "{amount} créditos"
+  es-419: "{amount} créditos"
+  es-MX: "{amount} créditos"
+  fa: "{amount} اعتبار"
+  fr: "{amount} crédits"
+  he: "{amount} נקודות"
+  hi: "{amount} क्रेडिट"
+  id: "{amount} kredit"
+  it: "{amount} crediti"
+  ja: "{amount} クレジット"
+  ko: "크레딧 {amount}개"
+  nl: "{amount} credits"
+  pl: "Liczba kredytów · {amount}"
+  pt: "{amount} créditos"
+  pt-BR: "{amount} créditos"
+  pt-PT: "{amount} créditos"
+  ru: "Кредитов · {amount}"
+  sv: "{amount} krediter"
+  sw: "Salio la vitengo {amount}"
+  th: "{amount} เครดิต"
+  tr: "{amount} kredi"
+  uk: "Кредитів · {amount}"
+  vi: "{amount} tín dụng"
+  zh: "{amount} 点"
+  zh-HK: "{amount} 點"

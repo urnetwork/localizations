@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). Reserved for storage retention · the first value credits"
+source: "Reserved for storage retention · {amount} credits"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "محجوز للاحتفاظ بالملفات · {amount} وحدة رصيد"
+  cs: "Kredity na uchování dat · {amount}"
+  de: "Für die Speicherung reserviert · {amount} Guthabenpunkte"
+  el: "Δέσμευση για αποθήκευση · {amount} μονάδες"
+  en: "Reserved for storage retention · {amount} credits"
+  es: "Reserva de almacenamiento · {amount} créditos"
+  es-419: "Reserva de almacenamiento · {amount} créditos"
+  es-MX: "Reserva de almacenamiento · {amount} créditos"
+  fa: "رزرو برای نگهداری فایل · {amount} اعتبار"
+  fr: "Réserve de conservation · {amount} crédits"
+  he: "שמירה לצורך אחסון · {amount} נקודות"
+  hi: "स्टोरेज के लिए आरक्षित · {amount} क्रेडिट"
+  id: "Cadangan penyimpanan · {amount} kredit"
+  it: "Riserva di archiviazione · {amount} crediti"
+  ja: "保存用に確保 · {amount} クレジット"
+  ko: "저장 공간 유지 예약 · 크레딧 {amount}개"
+  nl: "Gereserveerd voor opslag · {amount} credits"
+  pl: "Rezerwa na przechowywanie · {amount} kredytów"
+  pt: "Reserva de armazenamento · {amount} créditos"
+  pt-BR: "Reserva de armazenamento · {amount} créditos"
+  pt-PT: "Reserva de armazenamento · {amount} créditos"
+  ru: "Резерв на хранение · {amount} кредитов"
+  sv: "Reserverat för lagring · {amount} krediter"
+  sw: "Akiba ya kuhifadhi faili · vitengo {amount}"
+  th: "สำรองเพื่อเก็บไฟล์ · {amount} เครดิต"
+  tr: "Depolama için ayrılan · {amount} kredi"
+  uk: "Резерв на зберігання · {amount} кредитів"
+  vi: "Dành trước để lưu trữ · {amount} tín dụng"
+  zh: "为保留文件预留 · {amount} 点"
+  zh-HK: "為保留檔案預留 · {amount} 點"

@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). the first value more per month, prorated"
+source: "{amount} more per month, prorated"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "زيادة {amount} شهريًا بالتناسب"
+  cs: "O {amount} měsíčně více, poměrná část"
+  de: "{amount} mehr pro Monat, anteilig"
+  el: "{amount} επιπλέον τον μήνα, αναλογικά"
+  en: "{amount} more per month, prorated"
+  es: "{amount} más al mes, prorrateado"
+  es-419: "{amount} más al mes, prorrateado"
+  es-MX: "{amount} más al mes, prorrateado"
+  fa: "ماهانه {amount} بیشتر، به نسبت مدت"
+  fr: "{amount} de plus par mois, au prorata"
+  he: "תוספת של {amount} בחודש בחישוב יחסי"
+  hi: "हर महीने {amount} ज़्यादा, अवधि के अनुपात में"
+  id: "Tambahan {amount} per bulan, dihitung prorata"
+  it: "{amount} in più al mese, in proporzione"
+  ja: "月額 {amount} 増、日割り計算"
+  ko: "월 {amount} 추가, 일할 계산"
+  nl: "{amount} per maand extra, naar rato"
+  pl: "O {amount} miesięcznie więcej, proporcjonalnie"
+  pt: "Mais {amount} por mês, proporcionalmente"
+  pt-BR: "Mais {amount} por mês, proporcionalmente"
+  pt-PT: "Mais {amount} por mês, proporcionalmente"
+  ru: "На {amount} в месяц больше, пропорционально сроку"
+  sv: "{amount} mer per månad, proportionellt"
+  sw: "Ongezeko la {amount} kwa mwezi kwa uwiano"
+  th: "เพิ่มเดือนละ {amount} คิดตามสัดส่วน"
+  tr: "Ayda {amount} daha fazla, süreye oranlı"
+  uk: "На {amount} на місяць більше, пропорційно строку"
+  vi: "Thêm {amount} mỗi tháng, tính theo thời gian"
+  zh: "每月多 {amount}，按比例计费"
+  zh-HK: "每月多 {amount}，按比例收費"

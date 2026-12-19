@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). the first value a month more than the cheapest"
+source: "{amount} a month more than the cheapest"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "أغلى من الخيار الأرخص بمقدار {amount} شهريًا"
+  cs: "O {amount} měsíčně více než nejlevnější nabídka"
+  de: "{amount} pro Monat mehr als das günstigste Angebot"
+  el: "{amount} επιπλέον τον μήνα από τη φθηνότερη επιλογή"
+  en: "{amount} a month more than the cheapest"
+  es: "{amount} más al mes que la opción más barata"
+  es-419: "{amount} más al mes que la opción más barata"
+  es-MX: "{amount} más al mes que la opción más barata"
+  fa: "ماهانه {amount} بیشتر از ارزان‌ترین گزینه"
+  fr: "{amount} de plus par mois que l’offre la moins chère"
+  he: "תוספת של {amount} בחודש לעומת האפשרות הזולה ביותר"
+  hi: "सबसे सस्ते विकल्प से हर महीने {amount} ज़्यादा"
+  id: "{amount} lebih mahal per bulan dari opsi termurah"
+  it: "{amount} in più al mese rispetto al prezzo minimo"
+  ja: "最安料金より月額 {amount} 高くなります"
+  ko: "최저가보다 매월 {amount} 추가"
+  nl: "{amount} per maand meer dan de goedkoopste optie"
+  pl: "O {amount} miesięcznie więcej niż najtańsza oferta"
+  pt: "Mais {amount} por mês do que a opção mais barata"
+  pt-BR: "Mais {amount} por mês do que a opção mais barata"
+  pt-PT: "Mais {amount} por mês do que a opção mais barata"
+  ru: "На {amount} в месяц дороже самого дешёвого варианта"
+  sv: "{amount} mer per månad än billigaste alternativet"
+  sw: "Zaidi ya chaguo la bei nafuu kwa {amount} kwa mwezi"
+  th: "แพงกว่าตัวเลือกที่ถูกที่สุดเดือนละ {amount}"
+  tr: "En ucuz seçenekten ayda {amount} daha fazla"
+  uk: "На {amount} на місяць дорожче за найдешевший варіант"
+  vi: "Cao hơn lựa chọn rẻ nhất {amount} mỗi tháng"
+  zh: "每月比最低价多 {amount}"
+  zh-HK: "每月比最低價多 {amount}"

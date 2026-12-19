@@ -1,0 +1,38 @@
+description: "Compute plans, balance and storage (T7 and T63–T68). Renews the first value"
+source: "Renews {date}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يتجدد في {date}"
+  cs: "Obnovení {date}"
+  de: "Verlängerung am {date}"
+  el: "Ανανέωση στις {date}"
+  en: "Renews {date}"
+  es: "Se renueva el {date}"
+  es-419: "Se renueva el {date}"
+  es-MX: "Se renueva el {date}"
+  fa: "تمدید در {date}"
+  fr: "Renouvellement le {date}"
+  he: "חידוש ב־{date}"
+  hi: "नवीनीकरण {date}"
+  id: "Diperpanjang {date}"
+  it: "Rinnovo il {date}"
+  ja: "更新日 {date}"
+  ko: "갱신일 {date}"
+  nl: "Verlenging op {date}"
+  pl: "Odnowienie {date}"
+  pt: "Renova a {date}"
+  pt-BR: "Renova a {date}"
+  pt-PT: "Renova a {date}"
+  ru: "Продление {date}"
+  sv: "Förnyas {date}"
+  sw: "Husasishwa {date}"
+  th: "ต่ออายุ {date}"
+  tr: "Yenileme {date}"
+  uk: "Поновлення {date}"
+  vi: "Gia hạn vào {date}"
+  zh: "续订日期 {date}"
+  zh-HK: "續訂日期 {date}"
