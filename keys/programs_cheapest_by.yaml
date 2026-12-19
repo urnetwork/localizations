@@ -1,0 +1,40 @@
+description: "Android T18. Wait within the approved deadline. The interval starts at actual run start. Amount is the estimated saving in USD."
+source: "Cheapest by the deadline · {duration} from start · about {amount} less per run"
+platforms:
+  - android
+placeholders:
+  - name: duration
+    type: string
+  - name: amount
+    type: string
+localizations:
+  ar: "الأرخص قبل الموعد النهائي · {duration} من البدء · توفير نحو {amount} لكل تشغيل"
+  cs: "Nejlevněji do termínu · {duration} od spuštění · úspora asi {amount} na běh"
+  de: "Am günstigsten bis zur Frist · {duration} ab Start · etwa {amount} weniger pro Lauf"
+  el: "Φθηνότερα μέχρι τη λήξη · {duration} από την έναρξη · περίπου {amount} λιγότερα ανά εκτέλεση"
+  en: "Cheapest by the deadline · {duration} from start · about {amount} less per run"
+  es: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
+  es-419: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
+  es-MX: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
+  fa: "ارزان‌ترین تا مهلت مقرر · {duration} از شروع · حدود {amount} کمتر در هر اجرا"
+  fr: "Le moins cher avant l’échéance · {duration} après le début · environ {amount} de moins par exécution"
+  he: "הזול ביותר עד המועד האחרון · {duration} מההתחלה · כ־{amount} פחות לכל הפעלה"
+  hi: "समय सीमा तक सबसे सस्ता · शुरू होने से {duration} · हर बार लगभग {amount} कम"
+  id: "Termurah sebelum tenggat · {duration} sejak mulai · hemat sekitar {amount} per eksekusi"
+  it: "Il più economico entro la scadenza · {duration} dall’avvio · circa {amount} in meno a esecuzione"
+  ja: "期限までに最安で実行 · 開始から {duration} · 1 回あたり約 {amount} 節約"
+  ko: "기한 내 최저가 · 시작 후 {duration} · 실행당 약 {amount} 절약"
+  nl: "Goedkoopst vóór de deadline · {duration} vanaf de start · ongeveer {amount} minder per uitvoering"
+  pl: "Najtaniej przed terminem · {duration} od rozpoczęcia · około {amount} mniej za uruchomienie"
+  pt: "Mais barato até ao prazo · {duration} após o início · cerca de {amount} a menos por execução"
+  pt-BR: "Mais barato até o prazo · {duration} após o início · cerca de {amount} a menos por execução"
+  pt-PT: "Mais barato até ao prazo · {duration} após o início · cerca de {amount} a menos por execução"
+  ru: "Дешевле до срока · {duration} с начала · примерно на {amount} меньше за запуск"
+  sv: "Billigast före tidsgränsen · {duration} från start · cirka {amount} mindre per körning"
+  sw: "Bei nafuu zaidi kabla ya kikomo · {duration} tangu kuanza · takriban {amount} pungufu kwa kila uendeshaji"
+  th: "ถูกที่สุดภายในกำหนด · {duration} นับจากเริ่ม · ประหยัดประมาณ {amount} ต่อครั้ง"
+  tr: "Son tarihe kadar en ucuzu · başlangıçtan itibaren {duration} · çalıştırma başına yaklaşık {amount} daha az"
+  uk: "Найдешевше до кінцевого терміну · {duration} від початку · приблизно на {amount} менше за запуск"
+  vi: "Rẻ nhất trước hạn · {duration} từ khi bắt đầu · giảm khoảng {amount} mỗi lần chạy"
+  zh: "截止前最低价 · 从开始计 {duration} · 每次运行约省 {amount}"
+  zh-HK: "限期前最低價 · 從開始計 {duration} · 每次執行約省 {amount}"
