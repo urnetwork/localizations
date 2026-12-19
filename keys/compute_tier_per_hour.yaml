@@ -1,0 +1,38 @@
+description: "Hourly cost in the enclave comparison and order review. Keep the currency and precision of the given amount."
+source: "{amount}/h"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount}/س"
+  cs: "{amount}/h"
+  de: "{amount}/Std."
+  el: "{amount}/ώρα"
+  en: "{amount}/h"
+  es: "{amount}/h"
+  es-419: "{amount}/h"
+  es-MX: "{amount}/h"
+  fa: "{amount}/ساعت"
+  fr: "{amount}/h"
+  he: "{amount}/שעה"
+  hi: "{amount}/घंटा"
+  id: "{amount}/jam"
+  it: "{amount}/h"
+  ja: "{amount}/時間"
+  ko: "{amount}/시간"
+  nl: "{amount}/uur"
+  pl: "{amount}/godz."
+  pt: "{amount}/h"
+  pt-BR: "{amount}/h"
+  pt-PT: "{amount}/h"
+  ru: "{amount}/ч"
+  sv: "{amount}/h"
+  sw: "{amount}/saa"
+  th: "{amount}/ชม."
+  tr: "{amount}/sa."
+  uk: "{amount}/год"
+  vi: "{amount}/giờ"
+  zh: "{amount}/小时"
+  zh-HK: "{amount}/小時"

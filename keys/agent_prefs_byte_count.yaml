@@ -1,0 +1,40 @@
+description: "Used and allowed UTF-8 bytes for personal instructions. Both counts are bytes, independent of the number of characters."
+source: "{used} / {limit} B"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: int
+  - name: limit
+    type: int
+localizations:
+  ar: "{used} / {limit} بايت"
+  cs: "{used} / {limit} B"
+  de: "{used} / {limit} B"
+  el: "{used} / {limit} B"
+  en: "{used} / {limit} B"
+  es: "{used} / {limit} B"
+  es-419: "{used} / {limit} B"
+  es-MX: "{used} / {limit} B"
+  fa: "{used} / {limit} بایت"
+  fr: "{used} / {limit} o"
+  he: "{used} / {limit} B"
+  hi: "{used} / {limit} बाइट"
+  id: "{used} / {limit} B"
+  it: "{used} / {limit} B"
+  ja: "{used} / {limit} B"
+  ko: "{used} / {limit} B"
+  nl: "{used} / {limit} B"
+  pl: "{used} / {limit} B"
+  pt: "{used} / {limit} B"
+  pt-BR: "{used} / {limit} B"
+  pt-PT: "{used} / {limit} B"
+  ru: "{used} / {limit} Б"
+  sv: "{used} / {limit} B"
+  sw: "{used} / {limit} B"
+  th: "{used} / {limit} ไบต์"
+  tr: "{used} / {limit} B"
+  uk: "{used} / {limit} Б"
+  vi: "{used} / {limit} B"
+  zh: "{used} / {limit} B"
+  zh-HK: "{used} / {limit} B"

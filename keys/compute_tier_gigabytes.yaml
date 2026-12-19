@@ -1,0 +1,38 @@
+description: "The estimated stored data in decimal gigabytes. The amount is already formatted for the current locale."
+source: "{amount} GB"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} غ.ب"
+  cs: "{amount} GB"
+  de: "{amount} GB"
+  el: "{amount} GB"
+  en: "{amount} GB"
+  es: "{amount} GB"
+  es-419: "{amount} GB"
+  es-MX: "{amount} GB"
+  fa: "{amount} گیگابایت"
+  fr: "{amount} Go"
+  he: "{amount} GB"
+  hi: "{amount} GB"
+  id: "{amount} GB"
+  it: "{amount} GB"
+  ja: "{amount} GB"
+  ko: "{amount} GB"
+  nl: "{amount} GB"
+  pl: "{amount} GB"
+  pt: "{amount} GB"
+  pt-BR: "{amount} GB"
+  pt-PT: "{amount} GB"
+  ru: "{amount} ГБ"
+  sv: "{amount} GB"
+  sw: "{amount} GB"
+  th: "{amount} GB"
+  tr: "{amount} GB"
+  uk: "{amount} ГБ"
+  vi: "{amount} GB"
+  zh: "{amount} GB"
+  zh-HK: "{amount} GB"

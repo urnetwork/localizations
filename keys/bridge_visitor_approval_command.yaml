@@ -1,0 +1,10 @@
+description: "The exact CLI command and the pending visitor approval identifier. Keep the command spelling and opaque identifier unchanged."
+source: "ur approve · {id}"
+translatable: false
+platforms:
+  - android
+placeholders:
+  - name: id
+    type: string
+localizations:
+  en: "ur approve · {id}"

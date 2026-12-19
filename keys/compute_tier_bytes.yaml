@@ -1,0 +1,38 @@
+description: "Exact reserved storage size in bytes. The count already includes localized digit grouping."
+source: "{amount} B"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} بايت"
+  cs: "{amount} B"
+  de: "{amount} B"
+  el: "{amount} B"
+  en: "{amount} B"
+  es: "{amount} B"
+  es-419: "{amount} B"
+  es-MX: "{amount} B"
+  fa: "{amount} بایت"
+  fr: "{amount} o"
+  he: "{amount} B"
+  hi: "{amount} बाइट"
+  id: "{amount} B"
+  it: "{amount} B"
+  ja: "{amount} B"
+  ko: "{amount} B"
+  nl: "{amount} B"
+  pl: "{amount} B"
+  pt: "{amount} B"
+  pt-BR: "{amount} B"
+  pt-PT: "{amount} B"
+  ru: "{amount} Б"
+  sv: "{amount} B"
+  sw: "{amount} B"
+  th: "{amount} ไบต์"
+  tr: "{amount} B"
+  uk: "{amount} Б"
+  vi: "{amount} B"
+  zh: "{amount} B"
+  zh-HK: "{amount} B"
