@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. The person is signing in to a verified website."
+source: "Choose a passkey for {site}"
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "اختيار مفتاح مرور لموقع {site}"
+  cs: "Vybrat přístupový klíč pro {site}"
+  de: "Passkey für {site} auswählen"
+  el: "Επιλογή κλειδιού πρόσβασης για το {site}"
+  en: "Choose a passkey for {site}"
+  es: "Elegir una clave de acceso para {site}"
+  es-419: "Elegir una clave de acceso para {site}"
+  es-MX: "Elegir una clave de acceso para {site}"
+  fa: "انتخاب کلید عبور برای {site}"
+  fr: "Choisir une clé d’accès pour {site}"
+  he: "בחירת מפתח גישה עבור {site}"
+  hi: "{site} के लिए पासकी चुनें"
+  id: "Pilih kunci sandi untuk {site}"
+  it: "Scegli una passkey per {site}"
+  ja: "{site} のパスキーを選択"
+  ko: "{site}용 패스키 선택"
+  nl: "Een toegangssleutel voor {site} kiezen"
+  pl: "Wybierz klucz dostępu dla {site}"
+  pt: "Escolher uma chave de acesso para {site}"
+  pt-BR: "Escolher uma chave de acesso para {site}"
+  pt-PT: "Escolher uma chave de acesso para {site}"
+  ru: "Выбрать ключ доступа для {site}"
+  sv: "Välj en nyckel för {site}"
+  sw: "Chagua ufunguo wa siri wa {site}"
+  th: "เลือกพาสคีย์สำหรับ {site}"
+  tr: "{site} için geçiş anahtarı seç"
+  uk: "Вибрати ключ доступу для {site}"
+  vi: "Chọn khoá truy cập cho {site}"
+  zh: "为 {site} 选择通行密钥"
+  zh-HK: "為 {site} 選擇通行密鑰"

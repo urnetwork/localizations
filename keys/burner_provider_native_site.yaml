@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. The requesting native app is identified by its package name."
+source: "Enter the website for {app}. Burner will check that the site trusts this app."
+platforms:
+  - android
+placeholders:
+  - name: app
+    type: string
+localizations:
+  ar: "أدخل موقع الويب لتطبيق {app}. سيتحقق Burner من أن الموقع يثق بهذا التطبيق."
+  cs: "Zadejte web aplikace {app}. Burner ověří, zda web této aplikaci důvěřuje."
+  de: "Gib die Website für {app} ein. Burner prüft, ob die Website dieser App vertraut."
+  el: "Εισαγάγετε τον ιστότοπο της εφαρμογής {app}. Το Burner θα ελέγξει αν ο ιστότοπος εμπιστεύεται την εφαρμογή."
+  en: "Enter the website for {app}. Burner will check that the site trusts this app."
+  es: "Introduce el sitio web de {app}. Burner comprobará si el sitio confía en esta aplicación."
+  es-419: "Introduce el sitio web de {app}. Burner comprobará si el sitio confía en esta aplicación."
+  es-MX: "Introduce el sitio web de {app}. Burner comprobará si el sitio confía en esta aplicación."
+  fa: "وب‌سایت {app} را وارد کنید. Burner بررسی می‌کند که آیا سایت به این برنامه اعتماد دارد."
+  fr: "Saisissez le site de {app}. Burner vérifiera que le site fait confiance à cette application."
+  he: "יש להזין את האתר של {app}. Burner יבדוק אם האתר נותן אמון באפליקציה."
+  hi: "{app} की वेबसाइट डालें। Burner जाँचेगा कि वेबसाइट इस ऐप पर भरोसा करती है या नहीं।"
+  id: "Masukkan situs web untuk {app}. Burner akan memeriksa apakah situs memercayai aplikasi ini."
+  it: "Inserisci il sito di {app}. Burner verificherà che il sito consideri attendibile questa app."
+  ja: "{app} のウェブサイトを入力してください。サイトがこのアプリを信頼しているか Burner が確認します。"
+  ko: "{app}의 웹사이트를 입력하세요. Burner에서 이 사이트가 앱을 신뢰하는지 확인합니다."
+  nl: "Voer de website voor {app} in. Burner controleert of de website deze app vertrouwt."
+  pl: "Podaj witrynę aplikacji {app}. Burner sprawdzi, czy witryna ufa tej aplikacji."
+  pt: "Introduza o site de {app}. O Burner verificará se o site confia nesta aplicação."
+  pt-BR: "Digite o site de {app}. O Burner vai verificar se o site confia neste app."
+  pt-PT: "Introduza o site de {app}. O Burner verificará se o site confia nesta aplicação."
+  ru: "Введите сайт приложения {app}. Burner проверит, доверяет ли сайт этому приложению."
+  sv: "Ange webbplatsen för {app}. Burner kontrollerar att webbplatsen litar på appen."
+  sw: "Weka tovuti ya {app}. Burner itaangalia kama tovuti inaamini programu hii."
+  th: "ป้อนเว็บไซต์ของ {app} แล้ว Burner จะตรวจสอบว่าเว็บไซต์เชื่อถือแอปนี้หรือไม่"
+  tr: "{app} için web sitesini girin. Burner, sitenin bu uygulamaya güvenip güvenmediğini kontrol edecek."
+  uk: "Введіть сайт програми {app}. Burner перевірить, чи довіряє сайт цій програмі."
+  vi: "Nhập trang web của {app}. Burner sẽ kiểm tra xem trang web có tin cậy ứng dụng này không."
+  zh: "请输入 {app} 的网站。Burner 将检查该网站是否信任此应用。"
+  zh-HK: "請輸入 {app} 的網站。Burner 會檢查該網站是否信任此應用程式。"

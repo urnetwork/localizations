@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. A verified website starts a sign-up."
+source: "Choose an address for {site}. Burner will generate and save a strong password."
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "اختر عنوانًا لموقع {site}. سينشئ Burner كلمة مرور قوية ويحفظها."
+  cs: "Vyberte adresu pro {site}. Burner vygeneruje a uloží silné heslo."
+  de: "Wähle eine Adresse für {site}. Burner erstellt und speichert ein starkes Passwort."
+  el: "Επιλέξτε διεύθυνση για το {site}. Το Burner θα δημιουργήσει και θα αποθηκεύσει έναν ισχυρό κωδικό."
+  en: "Choose an address for {site}. Burner will generate and save a strong password."
+  es: "Elige una dirección para {site}. Burner generará y guardará una contraseña segura."
+  es-419: "Elige una dirección para {site}. Burner generará y guardará una contraseña segura."
+  es-MX: "Elige una dirección para {site}. Burner generará y guardará una contraseña segura."
+  fa: "نشانی موردنظر برای {site} را انتخاب کنید. Burner یک گذرواژه قوی می‌سازد و ذخیره می‌کند."
+  fr: "Choisissez une adresse pour {site}. Burner générera et enregistrera un mot de passe fort."
+  he: "יש לבחור כתובת עבור {site}. Burner ייצור סיסמה חזקה וישמור אותה."
+  hi: "{site} के लिए पता चुनें। Burner एक मज़बूत पासवर्ड बनाकर सहेजेगा।"
+  id: "Pilih alamat untuk {site}. Burner akan membuat dan menyimpan kata sandi yang kuat."
+  it: "Scegli un indirizzo per {site}. Burner genererà e salverà una password sicura."
+  ja: "{site} 用のアドレスを選んでください。Burner が強力なパスワードを生成して保存します。"
+  ko: "{site}에서 쓸 주소를 선택하세요. Burner에서 강력한 비밀번호를 생성하고 저장합니다."
+  nl: "Kies een adres voor {site}. Burner maakt een sterk wachtwoord en slaat het op."
+  pl: "Wybierz adres dla {site}. Burner wygeneruje i zapisze silne hasło."
+  pt: "Escolha um endereço para {site}. O Burner irá gerar e guardar uma palavra-passe forte."
+  pt-BR: "Escolha um endereço para {site}. O Burner vai gerar e salvar uma senha forte."
+  pt-PT: "Escolha um endereço para {site}. O Burner irá gerar e guardar uma palavra-passe forte."
+  ru: "Выберите адрес для {site}. Burner создаст и сохранит надёжный пароль."
+  sv: "Välj en adress för {site}. Burner skapar och sparar ett starkt lösenord."
+  sw: "Chagua anwani ya {site}. Burner itatengeneza na kuhifadhi nenosiri thabiti."
+  th: "เลือกที่อยู่สำหรับ {site} แล้ว Burner จะสร้างและบันทึกรหัสผ่านที่รัดกุม"
+  tr: "{site} için bir adres seçin. Burner güçlü bir parola oluşturup kaydedecek."
+  uk: "Виберіть адресу для {site}. Burner створить і збереже надійний пароль."
+  vi: "Chọn địa chỉ cho {site}. Burner sẽ tạo và lưu một mật khẩu mạnh."
+  zh: "请选择用于 {site} 的地址。Burner 会生成并保存一个强密码。"
+  zh-HK: "請選擇用於 {site} 的地址。Burner 會產生並儲存一個強式密碼。"

@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. The person is registering a passkey with a verified website."
+source: "Create a passkey for {site}"
+platforms:
+  - android
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "إنشاء مفتاح مرور لموقع {site}"
+  cs: "Vytvořit přístupový klíč pro {site}"
+  de: "Passkey für {site} erstellen"
+  el: "Δημιουργία κλειδιού πρόσβασης για το {site}"
+  en: "Create a passkey for {site}"
+  es: "Crear una clave de acceso para {site}"
+  es-419: "Crear una clave de acceso para {site}"
+  es-MX: "Crear una clave de acceso para {site}"
+  fa: "ساخت کلید عبور برای {site}"
+  fr: "Créer une clé d’accès pour {site}"
+  he: "יצירת מפתח גישה עבור {site}"
+  hi: "{site} के लिए पासकी बनाएँ"
+  id: "Buat kunci sandi untuk {site}"
+  it: "Crea una passkey per {site}"
+  ja: "{site} のパスキーを作成"
+  ko: "{site}용 패스키 만들기"
+  nl: "Een toegangssleutel voor {site} maken"
+  pl: "Utwórz klucz dostępu dla {site}"
+  pt: "Criar uma chave de acesso para {site}"
+  pt-BR: "Criar uma chave de acesso para {site}"
+  pt-PT: "Criar uma chave de acesso para {site}"
+  ru: "Создать ключ доступа для {site}"
+  sv: "Skapa en nyckel för {site}"
+  sw: "Unda ufunguo wa siri wa {site}"
+  th: "สร้างพาสคีย์สำหรับ {site}"
+  tr: "{site} için geçiş anahtarı oluştur"
+  uk: "Створити ключ доступу для {site}"
+  vi: "Tạo khoá truy cập cho {site}"
+  zh: "为 {site} 创建通行密钥"
+  zh-HK: "為 {site} 建立通行密鑰"

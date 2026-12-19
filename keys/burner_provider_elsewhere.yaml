@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. The name identifies the current device that receives email."
+source: "Mail is on {receiver}."
+platforms:
+  - android
+placeholders:
+  - name: receiver
+    type: string
+localizations:
+  ar: "البريد على {receiver}."
+  cs: "Pošta je na zařízení {receiver}."
+  de: "Deine E-Mails sind auf {receiver}."
+  el: "Η αλληλογραφία βρίσκεται σε {receiver}."
+  en: "Mail is on {receiver}."
+  es: "El correo está en {receiver}."
+  es-419: "El correo está en {receiver}."
+  es-MX: "El correo está en {receiver}."
+  fa: "ایمیل‌ها روی {receiver} هستند."
+  fr: "Votre courrier se trouve sur {receiver}."
+  he: "הדואר נמצא במכשיר {receiver}."
+  hi: "मेल {receiver} पर है।"
+  id: "Email ada di {receiver}."
+  it: "La posta è su {receiver}."
+  ja: "メールは {receiver} にあります。"
+  ko: "메일이 {receiver}에 있습니다."
+  nl: "Je e-mail staat op {receiver}."
+  pl: "Poczta znajduje się na urządzeniu {receiver}."
+  pt: "O correio está em {receiver}."
+  pt-BR: "O e-mail está em {receiver}."
+  pt-PT: "O correio está em {receiver}."
+  ru: "Ваша почта на устройстве {receiver}."
+  sv: "Din e-post finns på {receiver}."
+  sw: "Barua ziko kwenye {receiver}."
+  th: "อีเมลอยู่ใน {receiver}"
+  tr: "Postanız {receiver} cihazında."
+  uk: "Пошта на пристрої {receiver}."
+  vi: "Thư nằm trên {receiver}."
+  zh: "邮件保存在 {receiver} 上。"
+  zh-HK: "郵件儲存在 {receiver} 上。"

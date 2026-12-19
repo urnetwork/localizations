@@ -1,0 +1,38 @@
+description: "Draft for Android Burner password and passkey provider. A human-readable amount of free disk space, including the unit."
+source: "{space} available"
+platforms:
+  - android
+placeholders:
+  - name: space
+    type: string
+localizations:
+  ar: "المساحة المتاحة {space}"
+  cs: "K dispozici je {space}"
+  de: "{space} verfügbar"
+  el: "Διαθέσιμος χώρος {space}"
+  en: "{space} available"
+  es: "{space} disponibles"
+  es-419: "{space} disponibles"
+  es-MX: "{space} disponibles"
+  fa: "{space} در دسترس است"
+  fr: "{space} disponibles"
+  he: "{space} פנויים"
+  hi: "{space} उपलब्ध है"
+  id: "Tersedia {space}"
+  it: "{space} disponibili"
+  ja: "空き容量 {space}"
+  ko: "{space} 사용 가능"
+  nl: "{space} beschikbaar"
+  pl: "Dostępne miejsce to {space}"
+  pt: "{space} disponíveis"
+  pt-BR: "{space} disponíveis"
+  pt-PT: "{space} disponíveis"
+  ru: "Доступно {space}"
+  sv: "{space} tillgängligt"
+  sw: "{space} zinapatikana"
+  th: "ว่าง {space}"
+  tr: "{space} kullanılabilir"
+  uk: "Доступно {space}"
+  vi: "Còn trống {space}"
+  zh: "可用空间为 {space}"
+  zh-HK: "可用空間為 {space}"
