@@ -180,6 +180,17 @@ two intents to choose from. `gen/app-shortcuts.test.mjs` holds the store to
 that, and the apple app's `AppShortcutsCatalogTests` holds the generated
 tables to `Shortcuts.swift`.
 
+### Drafts
+
+Growth copy is approved by the owner in English before anyone translates it
+(G13 in `mmm/GROWTH-GUARDRAILS.md`). Until then the key is a draft: its
+`description` opens with `DRAFT (G13, owner approval pending)` (`DRAFT_MARK` in
+`gen/store.mjs`), and it carries `en` alone. The coverage test asks a draft for
+`en` only, and `gen/beta-strings.test.mjs` fails on a draft that carries any
+other locale. Every app would show a draft's English in every language, so no
+release carries a draft until it is approved. Approving it is one change: drop
+the mark from the description and add every locale the key needs.
+
 ## Locales
 
 30: `en ar cs de el es es-419 es-MX fa fr he hi id it ja ko nl pl pt pt-BR pt-PT
@@ -215,7 +226,8 @@ That holds because every live key carries all 30, whatever its platforms emit
 today; a key that only the ur.io site uses carries the site's six (`en de es ru
 zh ar`). A missing locale fails no build, it just shows that one string in
 English, so `gen/locale-coverage.test.mjs` checks it (`requiredLocales` in
-`gen/store.mjs`). Translate a new key into every locale it needs.
+`gen/store.mjs`). Translate a new key into every locale it needs, unless its
+English is a draft (see [Drafts](#drafts)).
 
 The developer and diagnostics pages follow the same rule as every other screen:
 their labels, values and help text are translated, so a page never mixes the

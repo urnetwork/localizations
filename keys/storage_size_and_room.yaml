@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the size of the network's store ({size}, such as 1.2 GB) and the free room left ({free}) on the disk of the device that holds it."
 source: "{size} stored · {free} free on its disk"
 platforms:
+  - linux
   - android
 placeholders:
   - name: size

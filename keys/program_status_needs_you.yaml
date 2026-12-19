@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Passive notice with the number of outstanding human requests. {count} is a localized number."
 source: "Needs you ({count})"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

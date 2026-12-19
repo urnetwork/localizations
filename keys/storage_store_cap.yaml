@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): this device holds the network's store, {size}, under a cap of {cap} (sizes such as 1.2 GB and 50 GB) the person set."
 source: "This device holds {size}, capped at {cap}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: size

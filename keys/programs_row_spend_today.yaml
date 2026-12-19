@@ -1,6 +1,7 @@
 description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On a program's row, what its agents cost today. {amount} is a localized amount of money."
 source: "{amount} today"
 platforms:
+  - linux
   - android
 placeholders:
   - name: amount

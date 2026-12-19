@@ -1,6 +1,7 @@
 description: "The Support tab's notice of who reads what is sent to support (S3 in DESIGN-UI.md), shown whole before the first message and whenever its facts change. The notice's own text comes from a signed policy, not from here. The sheet's button: the person read the notice and takes it."
 source: "I understand"
 platforms:
+  - linux
   - android
 localizations:
   ar: "فهمت"

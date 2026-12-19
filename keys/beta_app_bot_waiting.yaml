@@ -1,0 +1,13 @@
+description: "DRAFT (G13, owner approval pending). The Burner and Bot beta (mmm/SIDECAR-BETA.md): a signed-in account asks to join, waits on one waitlist, and a daily job lets people in; Burner and Bot are product names, never translated. ur.io/app with Bot selected, and a beta build's Bot tab, for an account not in the beta, while the account waits: the explainer. {position} is this account's place in line and {waiting} the number of people waiting, both live counts from the server, already formatted by the app with the reader's digit grouping. The middle sentence is the owner-set short form of the place in line (the beta handoff's section 5)."
+source: "You're on the waitlist. Your place: %@ of %@. We add people every day, and Bot turns on here when you're in."
+platforms:
+  - android
+  - apple
+  - site
+placeholders:
+  - name: position
+    type: string
+  - name: waiting
+    type: string
+localizations:
+  en: "You're on the waitlist. Your place: {position} of {waiting}. We add people every day, and Bot turns on here when you're in."

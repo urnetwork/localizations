@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). A reported time estimate remaining. {duration} is a localized quantity with its time unit."
 source: "about {duration} left"
 platforms:
+  - linux
   - android
 placeholders:
   - name: duration
