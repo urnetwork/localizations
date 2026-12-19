@@ -1,0 +1,38 @@
+description: "The Bot model picker, T4, T47 to T49. Apply this combination to the selected task type. {task} is the localized type."
+source: "Use for {task}"
+platforms:
+  - android
+placeholders:
+  - name: task
+    type: string
+localizations:
+  ar: "استخدام في {task}"
+  cs: "Použít pro {task}"
+  de: "Für {task} verwenden"
+  el: "Χρήση για {task}"
+  en: "Use for {task}"
+  es: "Usar para {task}"
+  es-419: "Usar para {task}"
+  es-MX: "Usar para {task}"
+  fa: "استفاده برای {task}"
+  fr: "Utiliser pour {task}"
+  he: "שימוש עבור {task}"
+  hi: "{task} के लिए इस्तेमाल करें"
+  id: "Gunakan untuk {task}"
+  it: "Usa per {task}"
+  ja: "{task}に使用"
+  ko: "{task}에 사용"
+  nl: "Gebruiken voor {task}"
+  pl: "Użyj dla {task}"
+  pt: "Usar para {task}"
+  pt-BR: "Usar para {task}"
+  pt-PT: "Usar para {task}"
+  ru: "Использовать для «{task}»"
+  sv: "Använd för {task}"
+  sw: "Tumia kwa {task}"
+  th: "ใช้สำหรับ {task}"
+  tr: "{task} için kullan"
+  uk: "Використати для «{task}»"
+  vi: "Dùng cho {task}"
+  zh: "用于{task}"
+  zh-HK: "用於{task}"
