@@ -1,0 +1,38 @@
+description: "Android privacy settings and secure prompts. The used at text."
+source: "Last used {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر استخدام في {time}"
+  cs: "Naposledy použito {time}"
+  de: "Zuletzt verwendet am {time}"
+  el: "Τελευταία χρήση στις {time}"
+  en: "Last used {time}"
+  es: "Último uso el {time}"
+  es-419: "Último uso el {time}"
+  es-MX: "Último uso el {time}"
+  fa: "آخرین استفاده در {time}"
+  fr: "Dernière utilisation le {time}"
+  he: "שימוש אחרון בתאריך {time}"
+  hi: "पिछली बार {time} को इस्तेमाल हुआ"
+  id: "Terakhir digunakan {time}"
+  it: "Ultimo utilizzo il {time}"
+  ja: "最終使用日時 {time}"
+  ko: "마지막 사용 {time}"
+  nl: "Laatst gebruikt op {time}"
+  pl: "Ostatnio użyto {time}"
+  pt: "Última utilização em {time}"
+  pt-BR: "Último uso em {time}"
+  pt-PT: "Última utilização em {time}"
+  ru: "Последнее использование {time}"
+  sv: "Senast använd {time}"
+  sw: "Ilitumika mwisho {time}"
+  th: "ใช้ล่าสุดเมื่อ {time}"
+  tr: "Son kullanım {time}"
+  uk: "Востаннє використано {time}"
+  vi: "Dùng lần cuối lúc {time}"
+  zh: "上次使用于 {time}"
+  zh-HK: "上次使用於 {time}"
