@@ -1,0 +1,38 @@
+description: "Android T18. Confirmed discount for this schedule on this device during the current UTC month. The amount is already formatted as USD."
+source: "Saved {amount} by waiting on this device this month (UTC)"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "وفّر الانتظار على هذا الجهاز {amount} هذا الشهر (UTC)"
+  cs: "Úspora čekáním na tomto zařízení tento měsíc (UTC) je {amount}"
+  de: "Diesen Monat (UTC) durch Warten auf diesem Gerät {amount} gespart"
+  el: "Εξοικονόμηση {amount} με αναμονή σε αυτή τη συσκευή αυτόν τον μήνα (UTC)"
+  en: "Saved {amount} by waiting on this device this month (UTC)"
+  es: "Ahorraste {amount} por esperar en este dispositivo este mes (UTC)"
+  es-419: "Ahorraste {amount} por esperar en este dispositivo este mes (UTC)"
+  es-MX: "Ahorraste {amount} por esperar en este dispositivo este mes (UTC)"
+  fa: "این ماه (UTC) با انتظار در این دستگاه {amount} صرفه‌جویی شد"
+  fr: "Économie de {amount} en attendant sur cet appareil ce mois-ci (UTC)"
+  he: "ההמתנה במכשיר הזה חסכה {amount} החודש (UTC)"
+  hi: "इस महीने (UTC) इस डिवाइस पर इंतज़ार करके {amount} बचाए"
+  id: "Menghemat {amount} dengan menunggu di perangkat ini bulan ini (UTC)"
+  it: "Risparmio di {amount} grazie all’attesa su questo dispositivo questo mese (UTC)"
+  ja: "今月（UTC）このデバイスで待機して {amount} を節約しました"
+  ko: "이번 달(UTC)에 이 기기에서 기다려 {amount}을 절약했습니다"
+  nl: "Deze maand (UTC) {amount} bespaard door te wachten op dit apparaat"
+  pl: "Oszczędność dzięki czekaniu na tym urządzeniu w tym miesiącu (UTC) wynosi {amount}"
+  pt: "Poupou {amount} por esperar neste dispositivo este mês (UTC)"
+  pt-BR: "Você economizou {amount} por esperar neste dispositivo este mês (UTC)"
+  pt-PT: "Poupou {amount} por esperar neste dispositivo este mês (UTC)"
+  ru: "В этом месяце (UTC) ожидание на этом устройстве сэкономило {amount}"
+  sv: "Sparade {amount} genom att vänta på den här enheten den här månaden (UTC)"
+  sw: "Umeokoa {amount} kwa kusubiri kwenye kifaa hiki mwezi huu (UTC)"
+  th: "ประหยัด {amount} จากการรอบนอุปกรณ์นี้ในเดือนนี้ (UTC)"
+  tr: "Bu ay (UTC) bu cihazda bekleyerek {amount} tasarruf ettiniz"
+  uk: "Цього місяця (UTC) очікування на цьому пристрої заощадило {amount}"
+  vi: "Đã tiết kiệm {amount} nhờ chờ trên thiết bị này trong tháng này (UTC)"
+  zh: "本月（UTC）在此设备上等待节省了 {amount}"
+  zh-HK: "本月（UTC）在此裝置上等候節省了 {amount}"
