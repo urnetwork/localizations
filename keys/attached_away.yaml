@@ -1,0 +1,38 @@
+description: "A task sent from Bot to an attached session on a device. Away."
+source: "{device} is away"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "الجهاز {device} غائب"
+  cs: "Zařízení {device} je pryč"
+  de: "{device} ist abwesend"
+  el: "Η συσκευή {device} απουσιάζει"
+  en: "{device} is away"
+  es: "{device} está ausente"
+  es-419: "{device} está ausente"
+  es-MX: "{device} está ausente"
+  fa: "{device} در دسترس نیست"
+  fr: "{device} est absent"
+  he: "המכשיר {device} לא זמין"
+  hi: "{device} उपलब्ध नहीं है"
+  id: "{device} sedang tidak aktif"
+  it: "{device} è assente"
+  ja: "{device} は離席中です"
+  ko: "{device} 자리 비움"
+  nl: "{device} is afwezig"
+  pl: "Urządzenie {device} jest niedostępne"
+  pt: "{device} está ausente"
+  pt-BR: "{device} está ausente"
+  pt-PT: "{device} está ausente"
+  ru: "Устройство {device} не отвечает"
+  sv: "{device} är borta"
+  sw: "{device} haipo"
+  th: "{device} ไม่อยู่"
+  tr: "{device} uzakta"
+  uk: "Пристрій {device} не відповідає"
+  vi: "{device} đang vắng mặt"
+  zh: "{device} 暂时离开"
+  zh-HK: "{device} 暫時離開"
