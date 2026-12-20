@@ -1,0 +1,43 @@
+description: "The device list (Manage devices): the second paragraph of the notice under hosted_proxy_smtp_warning_title, after hosted_proxy_smtp_warning_message. {start} is 24 hours after the warning and {end} is 30 days after it, when the warning lapses, both written by the platform's own date formatter in the UI language. Use the app's word for hosted proxies."
+source: "If a hosted proxy on this network tries again between %@ and %@, the network will be suspended."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: start
+    type: string
+  - name: end
+    type: string
+localizations:
+  ar: "إذا حاول وكيل مستضاف على هذه الشبكة مرة أخرى بين {start} و{end}، فسيتم تعليق الشبكة."
+  cs: "Pokud se hostovaná proxy v této síti pokusí znovu mezi {start} a {end}, síť bude pozastavena."
+  de: "Versucht es ein gehosteter Proxy in diesem Netzwerk zwischen dem {start} und dem {end} erneut, wird das Netzwerk gesperrt."
+  el: "Αν ένας φιλοξενούμενος διακομιστής μεσολάβησης σε αυτό το δίκτυο προσπαθήσει ξανά μεταξύ {start} και {end}, το δίκτυο θα ανασταλεί."
+  en: "If a hosted proxy on this network tries again between {start} and {end}, the network will be suspended."
+  es: "Si un proxy alojado de esta red lo intenta de nuevo entre el {start} y el {end}, la red será suspendida."
+  es-419: "Si un proxy alojado de esta red lo intenta de nuevo entre el {start} y el {end}, la red será suspendida."
+  es-MX: "Si un proxy alojado de esta red lo intenta de nuevo entre el {start} y el {end}, la red será suspendida."
+  fa: "اگر یک پروکسی میزبانی‌شده در این شبکه بین {start} و {end} دوباره تلاش کند، شبکه تعلیق خواهد شد."
+  fr: "Si un proxy hébergé sur ce réseau réessaie entre le {start} et le {end}, le réseau sera suspendu."
+  he: "אם שרת פרוקסי מתארח ברשת הזו ינסה שוב בין {start} ל-{end}, הרשת תושעה."
+  hi: "अगर इस नेटवर्क की कोई होस्ट की गई प्रॉक्सी {start} और {end} के बीच फिर से कोशिश करती है, तो नेटवर्क निलंबित कर दिया जाएगा।"
+  id: "Jika proxy terhosting di jaringan ini mencoba lagi antara {start} dan {end}, jaringan akan ditangguhkan."
+  it: "Se un proxy ospitato su questa rete ci riprova tra il {start} e il {end}, la rete verrà sospesa."
+  ja: "{start}から{end}までの間に、このネットワークのホスト型プロキシが再び試みた場合、ネットワークは停止されます。"
+  ko: "{start}부터 {end} 사이에 이 네트워크의 호스팅 프록시가 다시 시도하면 네트워크가 정지됩니다."
+  nl: "Als een gehoste proxy in dit netwerk het tussen {start} en {end} opnieuw probeert, wordt het netwerk opgeschort."
+  pl: "Jeśli hostowany serwer proxy w tej sieci spróbuje ponownie między {start} a {end}, sieć zostanie zawieszona."
+  pt: "Se um proxy alojado nesta rede voltar a tentar entre {start} e {end}, a rede será suspensa."
+  pt-BR: "Se um proxy hospedado nesta rede tentar de novo entre {start} e {end}, a rede será suspensa."
+  pt-PT: "Se um proxy alojado nesta rede voltar a tentar entre {start} e {end}, a rede será suspensa."
+  ru: "Если размещённый прокси в этой сети попробует снова в период с {start} по {end}, сеть будет приостановлена."
+  sv: "Om en värdbaserad proxyserver i det här nätverket försöker igen mellan {start} och {end} stängs nätverket av."
+  sw: "Ikiwa proksi iliyopangishwa kwenye mtandao huu itajaribu tena kati ya {start} na {end}, mtandao utasimamishwa."
+  th: "หากพร็อกซีที่โฮสต์ไว้ในเครือข่ายนี้พยายามอีกครั้งระหว่าง {start} ถึง {end} เครือข่ายจะถูกระงับ"
+  tr: "Bu ağdaki barındırılan bir proxy {start} ile {end} arasında yeniden denerse ağ askıya alınır."
+  uk: "Якщо розміщений проксі в цій мережі спробує знову в період з {start} по {end}, мережу буде призупинено."
+  vi: "Nếu một proxy được lưu trữ trong mạng này thử lại trong khoảng từ {start} đến {end}, mạng sẽ bị tạm ngưng."
+  zh: "如果此网络上的托管代理在 {start} 至 {end} 之间再次尝试，该网络将被停用。"
+  zh-HK: "如果此網絡上的託管代理在 {start} 至 {end} 之間再次嘗試，該網絡將被停用。"
