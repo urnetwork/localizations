@@ -1,0 +1,43 @@
+description: "The device list (Manage devices): the first paragraph of the notice under hosted_proxy_smtp_warning_title. {warn} is the date and time the warning was recorded, and {start} is 24 hours later, both written by the platform's own date formatter in the UI language: from {start}, another attempt suspends the network (hosted_proxy_smtp_warning_repeat). Keep SMTP and 25 as they are. Use the app's word for hosted proxies."
+source: "On %@, a hosted proxy on this network tried to send email over SMTP port 25. It was blocked, and your network is not suspended. Sending email through hosted proxies isn't allowed. Find the app or tool that did it and stop it before %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: warn
+    type: string
+  - name: start
+    type: string
+localizations:
+  ar: "في {warn}، حاول وكيل مستضاف على هذه الشبكة إرسال بريد إلكتروني عبر منفذ SMTP رقم 25. تم حظر المحاولة، ولم يتم تعليق شبكتك. لا يُسمح بإرسال البريد الإلكتروني عبر الوكلاء المستضافين. ابحث عن التطبيق أو الأداة التي قامت بذلك وأوقفها قبل {start}."
+  cs: "Dne {warn} se hostovaná proxy v této síti pokusila odeslat e-mail přes port SMTP 25. Pokus byl zablokován a vaše síť není pozastavena. Odesílat e-maily přes hostované proxy není dovoleno. Najděte aplikaci nebo nástroj, který to udělal, a zastavte ho do {start}."
+  de: "Am {warn} hat ein gehosteter Proxy in diesem Netzwerk versucht, E-Mails über SMTP-Port 25 zu senden. Das wurde blockiert, und dein Netzwerk ist nicht gesperrt. E-Mails über gehostete Proxys zu senden ist nicht erlaubt. Finde die App oder das Tool, das es getan hat, und stoppe es vor dem {start}."
+  el: "Στις {warn}, ένας φιλοξενούμενος διακομιστής μεσολάβησης σε αυτό το δίκτυο προσπάθησε να στείλει email μέσω της θύρας SMTP 25. Η προσπάθεια αποκλείστηκε και το δίκτυό σας δεν έχει ανασταλεί. Δεν επιτρέπεται η αποστολή email μέσω φιλοξενούμενων διακομιστών μεσολάβησης. Βρείτε την εφαρμογή ή το εργαλείο που το έκανε και σταματήστε το πριν από τις {start}."
+  en: "On {warn}, a hosted proxy on this network tried to send email over SMTP port 25. It was blocked, and your network is not suspended. Sending email through hosted proxies isn't allowed. Find the app or tool that did it and stop it before {start}."
+  es: "El {warn}, un proxy alojado de esta red intentó enviar correo por el puerto SMTP 25. Se bloqueó, y tu red no está suspendida. No se permite enviar correo a través de proxies alojados. Busca la app o herramienta que lo hizo y detenla antes del {start}."
+  es-419: "El {warn}, un proxy alojado de esta red intentó enviar correo por el puerto SMTP 25. Se bloqueó, y tu red no está suspendida. No se permite enviar correo a través de proxies alojados. Busca la app o herramienta que lo hizo y detenla antes del {start}."
+  es-MX: "El {warn}, un proxy alojado de esta red intentó enviar correo por el puerto SMTP 25. Se bloqueó, y tu red no está suspendida. No se permite enviar correo a través de proxies alojados. Busca la app o herramienta que lo hizo y detenla antes del {start}."
+  fa: "در {warn}، یک پروکسی میزبانی‌شده در این شبکه تلاش کرد از طریق درگاه SMTP شماره 25 ایمیل بفرستد. این کار مسدود شد و شبکهٔ شما تعلیق نشده است. ارسال ایمیل از طریق پروکسی‌های میزبانی‌شده مجاز نیست. برنامه یا ابزاری را که این کار را کرده پیدا کنید و آن را پیش از {start} متوقف کنید."
+  fr: "Le {warn}, un proxy hébergé sur ce réseau a tenté d’envoyer des e-mails via le port SMTP 25. La tentative a été bloquée et votre réseau n’est pas suspendu. L’envoi d’e-mails via des proxys hébergés n’est pas autorisé. Trouvez l’application ou l’outil à l’origine de cette tentative et arrêtez-le avant le {start}."
+  he: "ב-{warn}, שרת פרוקסי מתארח ברשת הזו ניסה לשלוח דוא״ל דרך פורט SMTP 25. הניסיון נחסם, והרשת שלך לא הושעתה. אסור לשלוח דוא״ל דרך שרתי פרוקסי מתארחים. מצא את האפליקציה או הכלי שעשו זאת ועצור אותם לפני {start}."
+  hi: "{warn} को, इस नेटवर्क की एक होस्ट की गई प्रॉक्सी ने SMTP पोर्ट 25 से ईमेल भेजने की कोशिश की। इसे ब्लॉक कर दिया गया, और आपका नेटवर्क निलंबित नहीं है। होस्ट की गई प्रॉक्सी से ईमेल भेजने की अनुमति नहीं है। जिस ऐप या टूल ने ऐसा किया, उसे ढूँढें और {start} से पहले बंद करें।"
+  id: "Pada {warn}, proxy terhosting di jaringan ini mencoba mengirim email melalui port SMTP 25. Upaya itu diblokir, dan jaringan Anda tidak ditangguhkan. Mengirim email melalui proxy terhosting tidak diizinkan. Temukan aplikasi atau alat yang melakukannya dan hentikan sebelum {start}."
+  it: "Il {warn}, un proxy ospitato su questa rete ha tentato di inviare email tramite la porta SMTP 25. Il tentativo è stato bloccato e la tua rete non è sospesa. Non è consentito inviare email tramite proxy ospitati. Trova l’app o lo strumento che l’ha fatto e fermalo prima del {start}."
+  ja: "{warn}に、このネットワークのホスト型プロキシが SMTP ポート 25 でメールを送信しようとしました。この通信はブロックされ、ネットワークは停止されていません。ホスト型プロキシを通じたメール送信は許可されていません。{start}より前に、これを行ったアプリまたはツールを見つけて止めてください。"
+  ko: "{warn}에 이 네트워크의 호스팅 프록시가 SMTP 포트 25로 이메일을 보내려고 했습니다. 이 시도는 차단되었으며 네트워크는 정지되지 않았습니다. 호스팅 프록시를 통한 이메일 전송은 허용되지 않습니다. {start} 전에 이를 실행한 앱이나 도구를 찾아 중지하세요."
+  nl: "Op {warn} probeerde een gehoste proxy in dit netwerk e-mail te versturen via SMTP-poort 25. Dat is geblokkeerd en je netwerk is niet opgeschort. E-mail versturen via gehoste proxy's is niet toegestaan. Zoek de app of tool die dit deed en stop die vóór {start}."
+  pl: "Dnia {warn} hostowany serwer proxy w tej sieci próbował wysłać e-mail przez port SMTP 25. Próba została zablokowana, a Twoja sieć nie jest zawieszona. Wysyłanie e-maili przez hostowane serwery proxy jest niedozwolone. Znajdź aplikację lub narzędzie, które to zrobiło, i zatrzymaj je przed {start}."
+  pt: "Em {warn}, um proxy alojado nesta rede tentou enviar e-mail pela porta SMTP 25. A tentativa foi bloqueada e a sua rede não está suspensa. Não é permitido enviar e-mail através de proxies alojados. Encontre e pare a aplicação ou ferramenta que o fez antes de {start}."
+  pt-BR: "Em {warn}, um proxy hospedado nesta rede tentou enviar e-mail pela porta SMTP 25. A tentativa foi bloqueada e sua rede não está suspensa. Não é permitido enviar e-mail por proxies hospedados. Encontre e pare o app ou a ferramenta que fez isso antes de {start}."
+  pt-PT: "Em {warn}, um proxy alojado nesta rede tentou enviar e-mail pela porta SMTP 25. A tentativa foi bloqueada e a sua rede não está suspensa. Não é permitido enviar e-mail através de proxies alojados. Encontre e pare a aplicação ou ferramenta que o fez antes de {start}."
+  ru: "{warn} размещённый прокси в этой сети пытался отправить почту через SMTP-порт 25. Попытка заблокирована, ваша сеть не приостановлена. Отправлять почту через размещённые прокси запрещено. Найдите приложение или инструмент, который это сделал, и остановите его до {start}."
+  sv: "Den {warn} försökte en värdbaserad proxyserver i det här nätverket skicka e-post via SMTP-port 25. Det blockerades, och ditt nätverk är inte avstängt. Det är inte tillåtet att skicka e-post via värdbaserade proxyservrar. Hitta appen eller verktyget som gjorde det och stoppa det före {start}."
+  sw: "Tarehe {warn}, proksi iliyopangishwa kwenye mtandao huu ilijaribu kutuma barua pepe kupitia mlango wa SMTP 25. Jaribio hilo lilizuiwa, na mtandao wako haujasimamishwa. Kutuma barua pepe kupitia proksi zilizopangishwa hakuruhusiwi. Tafuta programu au zana iliyofanya hivyo na uisimamishe kabla ya {start}."
+  th: "เมื่อ {warn} พร็อกซีที่โฮสต์ไว้ในเครือข่ายนี้พยายามส่งอีเมลผ่านพอร์ต SMTP 25 การพยายามนี้ถูกบล็อกแล้ว และเครือข่ายของคุณไม่ได้ถูกระงับ ไม่อนุญาตให้ส่งอีเมลผ่านพร็อกซีที่โฮสต์ไว้ โปรดค้นหาแอปหรือเครื่องมือที่ทำเช่นนี้และหยุดก่อน {start}"
+  tr: "{warn} tarihinde bu ağdaki barındırılan bir proxy, SMTP 25 numaralı bağlantı noktası üzerinden e-posta göndermeye çalıştı. Bu engellendi ve ağınız askıya alınmadı. Barındırılan proxy'ler üzerinden e-posta göndermeye izin verilmez. Bunu yapan uygulamayı veya aracı bulun ve {start} tarihinden önce durdurun."
+  uk: "{warn} розміщений проксі в цій мережі намагався надіслати пошту через SMTP-порт 25. Спробу заблоковано, вашу мережу не призупинено. Надсилати пошту через розміщені проксі заборонено. Знайдіть застосунок або інструмент, який це зробив, і зупиніть його до {start}."
+  vi: "Vào {warn}, một proxy được lưu trữ trong mạng này đã cố gửi email qua cổng SMTP 25. Việc này đã bị chặn và mạng của bạn không bị tạm ngưng. Không được phép gửi email qua proxy được lưu trữ. Hãy tìm ứng dụng hoặc công cụ đã làm việc này và dừng nó trước {start}."
+  zh: "{warn}，此网络上的一个托管代理尝试通过 SMTP 端口 25 发送邮件。该连接已被阻止，您的网络没有被停用。不允许通过托管代理发送邮件。请在 {start} 之前找到并停止这样做的应用或工具。"
+  zh-HK: "{warn}，此網絡上的一個託管代理嘗試透過 SMTP 連接埠 25 傳送電郵。該連線已被封鎖，你的網絡沒有被停用。不允許透過託管代理傳送電郵。請在 {start} 之前找出並停止這樣做的應用程式或工具。"
