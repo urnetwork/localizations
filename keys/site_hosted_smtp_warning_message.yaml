@@ -1,0 +1,18 @@
+description: "Proxies list: the body under site_hosted_smtp_warning_title. warn is the formatted date and time of the warning; start is 24 hours after it, when another attempt starts to suspend the network; end is 30 days after the warning, when the warning lapses. Keep SMTP and 25 as they are."
+source: "On {warn}, a hosted proxy on this network tried to send email over SMTP port 25. It was blocked, and your network is not suspended. Sending email through hosted proxies isn't allowed. Find the app or tool that did it and stop it before {start}. If a hosted proxy on this network tries again between {start} and {end}, the network will be suspended."
+platforms:
+  - site
+placeholders:
+  - name: warn
+    type: string
+  - name: start
+    type: string
+  - name: end
+    type: string
+localizations:
+  ar: "في {warn}، حاول وكيل مستضاف على هذه الشبكة إرسال بريد إلكتروني عبر منفذ SMTP رقم 25. تم حظر المحاولة، ولم يتم تعليق شبكتك. لا يُسمح بإرسال البريد الإلكتروني عبر الوكلاء المستضافين. ابحث عن التطبيق أو الأداة التي قامت بذلك وأوقفها قبل {start}. إذا حاول وكيل مستضاف على هذه الشبكة مرة أخرى بين {start} و{end}، فسيتم تعليق الشبكة."
+  de: "Am {warn} hat ein gehosteter Proxy in diesem Netzwerk versucht, E-Mails über SMTP-Port 25 zu senden. Das wurde blockiert, und dein Netzwerk ist nicht gesperrt. E-Mails über gehostete Proxys zu senden ist nicht erlaubt. Finde die App oder das Tool, das es getan hat, und stoppe es vor dem {start}. Versucht es ein gehosteter Proxy in diesem Netzwerk zwischen dem {start} und dem {end} erneut, wird das Netzwerk gesperrt."
+  en: "On {warn}, a hosted proxy on this network tried to send email over SMTP port 25. It was blocked, and your network is not suspended. Sending email through hosted proxies isn't allowed. Find the app or tool that did it and stop it before {start}. If a hosted proxy on this network tries again between {start} and {end}, the network will be suspended."
+  es: "El {warn}, un proxy alojado de esta red intentó enviar correo por el puerto SMTP 25. Se bloqueó, y tu red no está suspendida. No se permite enviar correo a través de proxies alojados. Busca la app o herramienta que lo hizo y detenla antes del {start}. Si un proxy alojado de esta red lo intenta de nuevo entre el {start} y el {end}, la red será suspendida."
+  ru: "{warn} размещённый прокси в этой сети пытался отправить почту через SMTP-порт 25. Попытка заблокирована, ваша сеть не приостановлена. Отправлять почту через размещённые прокси запрещено. Найдите приложение или инструмент, который это сделал, и остановите его до {start}. Если размещённый прокси в этой сети попробует снова в период с {start} по {end}, сеть будет приостановлена."
+  zh: "{warn}，此网络上的一个托管代理尝试通过 SMTP 端口 25 发送邮件。该连接已被阻止，您的网络没有被停用。不允许通过托管代理发送邮件。请在 {start} 之前找到并停止这样做的应用或工具。如果此网络上的托管代理在 {start} 至 {end} 之间再次尝试，该网络将被停用。"
