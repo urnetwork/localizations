@@ -3,6 +3,7 @@ source: "%@ billed today, then every year. Cancel anytime."
 platforms:
   - android
   - apple
+  - linux
 placeholders:
   - name: yearly_price
     type: string
