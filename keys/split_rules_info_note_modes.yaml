@@ -1,5 +1,7 @@
 description: "Split rules screen: note that a rule matches every host in the same network cluster (related hosts of one site or service), whatever the rule's mode."
 source: "Rules apply to the whole co-associated network cluster, so related traffic is caught together."
+deprecated:
+  - apple
 platforms:
   - apple
 localizations:

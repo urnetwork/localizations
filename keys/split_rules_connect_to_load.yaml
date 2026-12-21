@@ -1,5 +1,7 @@
 description: "Split rules screen: note under the disabled Add a rule button before the app has connected once and loaded the saved rules."
 source: "Connect once to load the rules you already have."
+deprecated:
+  - apple
 platforms:
   - apple
 localizations:
