@@ -3,6 +3,7 @@ source: "Already covered by %@ in this rule."
 platforms:
   - android
   - apple
+  - linux
 placeholders:
   - name: rule
     type: string

@@ -2,6 +2,7 @@ description: "Split rules screen: note that a block rule covers every host in th
 source: "A block covers the whole co-associated network cluster, so related traffic is caught together. Other rules apply only to the hosts and addresses they name."
 platforms:
   - apple
+  - linux
 localizations:
   ar: "يشمل الحظر مجموعة الشبكة المرتبطة بالكامل، لذا تُحظر حركة المرور ذات الصلة معًا. أما القواعد الأخرى فتنطبق فقط على المضيفين والعناوين المذكورة فيها."
   cs: "Blokování platí pro celý propojený síťový cluster, takže související provoz je zachycen společně. Ostatní pravidla platí jen pro hostitele a adresy, které uvádějí."

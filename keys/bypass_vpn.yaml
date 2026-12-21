@@ -2,6 +2,7 @@ description: "App split rules: rule choice sending the app around the VPN (local
 source: "Bypass VPN"
 platforms:
   - windows
+  - linux
 localizations:
   ar: "تجاوز VPN"
   cs: "Obejít VPN"
