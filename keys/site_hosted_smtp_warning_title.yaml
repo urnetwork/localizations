@@ -1,11 +1,11 @@
-description: "Proxies list (ur.io/app/proxies and the account panel): the title of the notice shown for 30 days after a hosted proxy of the network tried to send email over SMTP port 25. The connection was blocked and the network was warned, not suspended. Keep SMTP and 25 as they are."
-source: "A hosted proxy tried to send email"
+description: "Proxies list (ur.io/app/proxies and the account panel): the title of the notice shown for 30 days after a hosted proxy of the network hit the port 25 block. The connection was blocked and the network was warned, not suspended. Keep 25 as it is. Word it as the port rule hosted proxies enforce, never as if the network's traffic were watched (owner 2026-12-21)."
+source: "Port 25 is blocked on hosted proxies"
 platforms:
   - site
 localizations:
-  ar: "حاول وكيل مستضاف إرسال بريد إلكتروني"
-  de: "Ein gehosteter Proxy hat versucht, E-Mails zu senden"
-  en: "A hosted proxy tried to send email"
-  es: "Un proxy alojado intentó enviar correo"
-  ru: "Размещённый прокси пытался отправить почту"
-  zh: "托管代理尝试发送邮件"
+  ar: "المنفذ 25 محظور على الوكلاء المستضافين"
+  de: "Port 25 ist auf gehosteten Proxys blockiert"
+  en: "Port 25 is blocked on hosted proxies"
+  es: "El puerto 25 está bloqueado en los proxies alojados"
+  ru: "Порт 25 заблокирован на размещённых прокси"
+  zh: "托管代理上的端口 25 被阻止"
