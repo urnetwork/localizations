@@ -1,0 +1,108 @@
+description: "Body under client_limit_reached at the device-limit gate, in the app and in the local notification, for an account on the free plan: it already has as many devices connected at once as the free plan allows, so this device cannot connect. Also shown when a sign-in on a new device is refused for the same limit. Replaces client_limit_upgrade_message there (English approved by the owner 2026-12-21). {count} is the free plan's connected-device limit (pro.yml concurrent_clients, today 2). UR Pro allows more; Get Pro is the button beside it. Keep UR Pro and URnetwork as they are."
+source: "Your free plan connects %lld devices at once. Upgrade to UR Pro to connect more, or disconnect URnetwork on another device."
+platforms:
+  - android
+  - apple
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Your free plan connects {count} device at once. Upgrade to UR Pro to connect more, or disconnect URnetwork on another device."
+    other: "Your free plan connects {count} devices at once. Upgrade to UR Pro to connect more, or disconnect URnetwork on another device."
+  ar:
+    zero: "تتيح خطتك المجانية توصيل {count} جهاز في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+    one: "تتيح خطتك المجانية توصيل جهاز واحد في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+    two: "تتيح خطتك المجانية توصيل جهازين في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+    few: "تتيح خطتك المجانية توصيل {count} أجهزة في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+    many: "تتيح خطتك المجانية توصيل {count} جهازًا في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+    other: "تتيح خطتك المجانية توصيل {count} جهاز في الوقت نفسه. قم بالترقية إلى UR Pro لتوصيل المزيد، أو افصل URnetwork على جهاز آخر."
+  cs:
+    one: "Váš bezplatný tarif umožňuje připojit najednou {count} zařízení. Přejděte na UR Pro a připojte jich víc, nebo odpojte URnetwork na jiném zařízení."
+    few: "Váš bezplatný tarif umožňuje připojit najednou {count} zařízení. Přejděte na UR Pro a připojte jich víc, nebo odpojte URnetwork na jiném zařízení."
+    many: "Váš bezplatný tarif umožňuje připojit najednou {count} zařízení. Přejděte na UR Pro a připojte jich víc, nebo odpojte URnetwork na jiném zařízení."
+    other: "Váš bezplatný tarif umožňuje připojit najednou {count} zařízení. Přejděte na UR Pro a připojte jich víc, nebo odpojte URnetwork na jiném zařízení."
+  de:
+    one: "Dein kostenloser Tarif verbindet {count} Gerät gleichzeitig. Upgrade auf UR Pro, um mehr zu verbinden, oder trenne URnetwork auf einem anderen Gerät."
+    other: "Dein kostenloser Tarif verbindet {count} Geräte gleichzeitig. Upgrade auf UR Pro, um mehr zu verbinden, oder trenne URnetwork auf einem anderen Gerät."
+  el:
+    one: "Το δωρεάν πρόγραμμά σας συνδέει {count} συσκευή ταυτόχρονα. Αναβαθμίστε σε UR Pro για να συνδέσετε περισσότερες ή αποσυνδέστε το URnetwork σε άλλη συσκευή."
+    other: "Το δωρεάν πρόγραμμά σας συνδέει {count} συσκευές ταυτόχρονα. Αναβαθμίστε σε UR Pro για να συνδέσετε περισσότερες ή αποσυνδέστε το URnetwork σε άλλη συσκευή."
+  es:
+    one: "Tu plan gratuito conecta {count} dispositivo a la vez. Pásate a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+    other: "Tu plan gratuito conecta {count} dispositivos a la vez. Pásate a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+  es-419:
+    one: "Tu plan gratuito conecta {count} dispositivo a la vez. Mejora a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+    other: "Tu plan gratuito conecta {count} dispositivos a la vez. Mejora a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+  es-MX:
+    one: "Tu plan gratuito conecta {count} dispositivo a la vez. Mejora a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+    other: "Tu plan gratuito conecta {count} dispositivos a la vez. Mejora a UR Pro para conectar más o desconecta URnetwork en otro dispositivo."
+  fa:
+    one: "طرح رایگان شما {count} دستگاه را به‌طور هم‌زمان متصل می‌کند. برای اتصال دستگاه‌های بیشتر به UR Pro ارتقا دهید، یا اتصال URnetwork را در دستگاه دیگری قطع کنید."
+    other: "طرح رایگان شما {count} دستگاه را به‌طور هم‌زمان متصل می‌کند. برای اتصال دستگاه‌های بیشتر به UR Pro ارتقا دهید، یا اتصال URnetwork را در دستگاه دیگری قطع کنید."
+  fr:
+    one: "Votre offre gratuite connecte {count} appareil à la fois. Passez à UR Pro pour en connecter davantage, ou déconnectez URnetwork sur un autre appareil."
+    other: "Votre offre gratuite connecte {count} appareils à la fois. Passez à UR Pro pour en connecter davantage, ou déconnectez URnetwork sur un autre appareil."
+  he:
+    one: "התוכנית החינמית שלך מחברת מכשיר אחד בו־זמנית. שדרג ל-UR Pro כדי לחבר עוד, או נתק את URnetwork במכשיר אחר."
+    two: "התוכנית החינמית שלך מחברת שני מכשירים בו־זמנית. שדרג ל-UR Pro כדי לחבר עוד, או נתק את URnetwork במכשיר אחר."
+    many: "התוכנית החינמית שלך מחברת {count} מכשירים בו־זמנית. שדרג ל-UR Pro כדי לחבר עוד, או נתק את URnetwork במכשיר אחר."
+    other: "התוכנית החינמית שלך מחברת {count} מכשירים בו־זמנית. שדרג ל-UR Pro כדי לחבר עוד, או נתק את URnetwork במכשיר אחר."
+  hi:
+    one: "आपका मुफ़्त प्लान एक साथ {count} डिवाइस कनेक्ट करता है। और डिवाइस कनेक्ट करने के लिए UR Pro में अपग्रेड करें, या किसी दूसरे डिवाइस पर URnetwork डिस्कनेक्ट करें।"
+    other: "आपका मुफ़्त प्लान एक साथ {count} डिवाइस कनेक्ट करता है। और डिवाइस कनेक्ट करने के लिए UR Pro में अपग्रेड करें, या किसी दूसरे डिवाइस पर URnetwork डिस्कनेक्ट करें।"
+  id:
+    other: "Paket gratis Anda menghubungkan {count} perangkat sekaligus. Tingkatkan ke UR Pro untuk menghubungkan lebih banyak, atau putuskan URnetwork di perangkat lain."
+  it:
+    one: "Il tuo piano gratuito collega {count} dispositivo alla volta. Passa a UR Pro per collegarne di più, oppure disconnetti URnetwork su un altro dispositivo."
+    other: "Il tuo piano gratuito collega {count} dispositivi alla volta. Passa a UR Pro per collegarne di più, oppure disconnetti URnetwork su un altro dispositivo."
+  ja:
+    other: "無料プランで同時に接続できるデバイスは {count} 台です。さらに接続するには UR Pro にアップグレードするか、別のデバイスで URnetwork を切断してください。"
+  ko:
+    other: "무료 요금제는 기기 {count}대를 동시에 연결합니다. 더 많이 연결하려면 UR Pro로 업그레이드하거나 다른 기기에서 URnetwork 연결을 해제하세요."
+  nl:
+    one: "Je gratis abonnement verbindt {count} apparaat tegelijk. Upgrade naar UR Pro om er meer te verbinden, of verbreek URnetwork op een ander apparaat."
+    other: "Je gratis abonnement verbindt {count} apparaten tegelijk. Upgrade naar UR Pro om er meer te verbinden, of verbreek URnetwork op een ander apparaat."
+  pl:
+    one: "Twój darmowy plan łączy jednocześnie {count} urządzenie. Przejdź na UR Pro, aby połączyć więcej, albo rozłącz URnetwork na innym urządzeniu."
+    few: "Twój darmowy plan łączy jednocześnie {count} urządzenia. Przejdź na UR Pro, aby połączyć więcej, albo rozłącz URnetwork na innym urządzeniu."
+    many: "Twój darmowy plan łączy jednocześnie {count} urządzeń. Przejdź na UR Pro, aby połączyć więcej, albo rozłącz URnetwork na innym urządzeniu."
+    other: "Twój darmowy plan łączy jednocześnie {count} urządzeń. Przejdź na UR Pro, aby połączyć więcej, albo rozłącz URnetwork na innym urządzeniu."
+  pt:
+    one: "Seu plano gratuito conecta {count} dispositivo ao mesmo tempo. Faça upgrade para o UR Pro para conectar mais ou desconecte o URnetwork em outro dispositivo."
+    other: "Seu plano gratuito conecta {count} dispositivos ao mesmo tempo. Faça upgrade para o UR Pro para conectar mais ou desconecte o URnetwork em outro dispositivo."
+  pt-BR:
+    one: "Seu plano gratuito conecta {count} dispositivo ao mesmo tempo. Faça upgrade para o UR Pro para conectar mais ou desconecte o URnetwork em outro dispositivo."
+    other: "Seu plano gratuito conecta {count} dispositivos ao mesmo tempo. Faça upgrade para o UR Pro para conectar mais ou desconecte o URnetwork em outro dispositivo."
+  pt-PT:
+    one: "O seu plano gratuito liga {count} dispositivo ao mesmo tempo. Faça upgrade para o UR Pro para ligar mais, ou desligue o URnetwork noutro dispositivo."
+    other: "O seu plano gratuito liga {count} dispositivos ao mesmo tempo. Faça upgrade para o UR Pro para ligar mais, ou desligue o URnetwork noutro dispositivo."
+  ru:
+    one: "Бесплатный тариф позволяет подключать одновременно {count} устройство. Перейдите на UR Pro, чтобы подключить больше, или отключите URnetwork на другом устройстве."
+    few: "Бесплатный тариф позволяет подключать одновременно {count} устройства. Перейдите на UR Pro, чтобы подключить больше, или отключите URnetwork на другом устройстве."
+    many: "Бесплатный тариф позволяет подключать одновременно {count} устройств. Перейдите на UR Pro, чтобы подключить больше, или отключите URnetwork на другом устройстве."
+    other: "Бесплатный тариф позволяет подключать одновременно {count} устройств. Перейдите на UR Pro, чтобы подключить больше, или отключите URnetwork на другом устройстве."
+  sv:
+    one: "Din kostnadsfria plan ansluter {count} enhet samtidigt. Uppgradera till UR Pro för att ansluta fler, eller koppla från URnetwork på en annan enhet."
+    other: "Din kostnadsfria plan ansluter {count} enheter samtidigt. Uppgradera till UR Pro för att ansluta fler, eller koppla från URnetwork på en annan enhet."
+  sw:
+    one: "Mpango wako wa bure huunganisha kifaa {count} kwa wakati mmoja. Pandisha hadi UR Pro ili kuunganisha zaidi, au tenganisha URnetwork kwenye kifaa kingine."
+    other: "Mpango wako wa bure huunganisha vifaa {count} kwa wakati mmoja. Pandisha hadi UR Pro ili kuunganisha zaidi, au tenganisha URnetwork kwenye kifaa kingine."
+  th:
+    other: "แพ็กเกจฟรีของคุณเชื่อมต่ออุปกรณ์พร้อมกันได้ {count} เครื่อง อัปเกรดเป็น UR Pro เพื่อเชื่อมต่อเพิ่ม หรือยกเลิกการเชื่อมต่อ URnetwork บนอุปกรณ์เครื่องอื่น"
+  tr:
+    one: "Ücretsiz planınızla aynı anda {count} cihaz bağlanabilir. Daha fazlasını bağlamak için UR Pro'ya yükseltin veya başka bir cihazda URnetwork bağlantısını kesin."
+    other: "Ücretsiz planınızla aynı anda {count} cihaz bağlanabilir. Daha fazlasını bağlamak için UR Pro'ya yükseltin veya başka bir cihazda URnetwork bağlantısını kesin."
+  uk:
+    one: "Безкоштовний тариф дозволяє підключати одночасно {count} пристрій. Перейдіть на UR Pro, щоб підключити більше, або від’єднайте URnetwork на іншому пристрої."
+    few: "Безкоштовний тариф дозволяє підключати одночасно {count} пристрої. Перейдіть на UR Pro, щоб підключити більше, або від’єднайте URnetwork на іншому пристрої."
+    many: "Безкоштовний тариф дозволяє підключати одночасно {count} пристроїв. Перейдіть на UR Pro, щоб підключити більше, або від’єднайте URnetwork на іншому пристрої."
+    other: "Безкоштовний тариф дозволяє підключати одночасно {count} пристроїв. Перейдіть на UR Pro, щоб підключити більше, або від’єднайте URnetwork на іншому пристрої."
+  vi:
+    other: "Gói miễn phí của bạn kết nối {count} thiết bị cùng lúc. Nâng cấp lên UR Pro để kết nối thêm, hoặc ngắt kết nối URnetwork trên một thiết bị khác."
+  zh:
+    other: "免费套餐可同时连接 {count} 台设备。升级到 UR Pro 以连接更多设备，或在另一台设备上断开 URnetwork。"
+  zh-HK:
+    other: "免費計劃可同時連接 {count} 部裝置。升級至 UR Pro 以連接更多裝置，或在另一部裝置上中斷 URnetwork。"
