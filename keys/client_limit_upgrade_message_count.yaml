@@ -3,6 +3,7 @@ source: "Your free plan connects %lld devices at once. Upgrade to UR Pro to conn
 platforms:
   - android
   - apple
+  - windows
 placeholders:
   - name: count
     type: int
