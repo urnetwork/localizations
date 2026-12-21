@@ -3,6 +3,7 @@ source: "Included apps take precedence: when any app is included, only included 
 platforms:
   - android
   - windows
+  - linux
 localizations:
   ar: "التطبيقات المشمولة لها الأولوية: عند تضمين أي تطبيق، تستخدم التطبيقات المشمولة فقط VPN ولا يكون للاستثناءات أي تأثير."
   cs: "Zahrnuté aplikace mají přednost: pokud je zahrnutá jakákoli aplikace, VPN používají jen zahrnuté aplikace a vyloučení nemá žádný účinek."
