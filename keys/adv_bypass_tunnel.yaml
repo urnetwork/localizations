@@ -1,6 +1,7 @@
 description: "Connect page, Advanced Mode, the connection inspector and an Activity row's menu: the button that sends the connection's host directly from this device, outside the VPN. It adds a split rule, or removes the rule keeping the host in the tunnel while one is in force."
 source: "Bypass the tunnel"
 platforms:
+  - android
   - linux
   - windows
 localizations:

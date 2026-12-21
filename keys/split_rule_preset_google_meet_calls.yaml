@@ -1,6 +1,7 @@
 description: "Split rules preset: Google Meet call media, from the address ranges Google publishes for routing it outside a VPN. Keep the product name Google Meet unchanged."
 source: "Google Meet calls"
 platforms:
+  - android
   - apple
 localizations:
   ar: "مكالمات Google Meet"

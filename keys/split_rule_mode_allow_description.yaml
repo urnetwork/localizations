@@ -1,6 +1,7 @@
 description: "Split rule editor: description of the Allow mode, which a rule made from a blocked connection has; an allow overrides blocks, a safety rule included."
 source: "Selected hosts are never blocked, even by a safety rule."
 platforms:
+  - android
   - apple
 localizations:
   ar: "لا تُحظر المضيفات المحددة أبدًا، حتى بواسطة قاعدة أمان."

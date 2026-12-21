@@ -1,6 +1,7 @@
 description: "Split rules screen: note that a block rule covers every host in the same network cluster (related hosts of one site or service), while every other rule applies only to the values it lists."
 source: "A block covers the whole co-associated network cluster, so related traffic is caught together. Other rules apply only to the hosts and addresses they name."
 platforms:
+  - android
   - apple
 localizations:
   ar: "يشمل الحظر مجموعة الشبكة المرتبطة بالكامل، لذا تُحظر حركة المرور ذات الصلة معًا. أما القواعد الأخرى فتنطبق فقط على المضيفين والعناوين المذكورة فيها."
