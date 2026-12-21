@@ -1,6 +1,7 @@
 description: "Connect page, Advanced Mode, the connection inspector and an Activity row's menu: the button that blocks the connection's host. It adds a blocking rule, or removes the rule allowing the host while one is in force, so the label always names what the press leaves behind."
 source: "Block this host"
 platforms:
+  - android
   - linux
   - windows
 localizations:
