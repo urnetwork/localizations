@@ -1,5 +1,7 @@
 description: "Account panel: concurrent-client-limit upgrade prompt"
 source: "Your plan is at its concurrent client limit — Pro raises it to 1,000."
+deprecated:
+  - site
 platforms:
   - site
 localizations:
