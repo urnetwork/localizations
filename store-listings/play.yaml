@@ -1,331 +1,896 @@
-# DRAFT for review: Google Play store listing text for the release-notes
-# locales that have no Play listing yet. Keyed by Play language code.
-# Source: the en-US listing (com.bringyour.network), read 2026-11-27 through a
-# Play edit that was deleted, never committed; de-DE was read for style.
-# Limits: title <= 30, shortDescription <= 80, fullDescription <= 4000
-# (checked by check_test.py). The title keeps the product name unchanged.
+# DRAFT for review: Google Play store listing text (com.bringyour.network),
+# keyed by Play language code (Play Console > Store presence > Manage
+# translations; the codes checked against Google Play's supported-language
+# list on 2026-12-21).
+#
+# Source: urnetwork/build metadata/en-US (the title, short_description.txt
+# and full_description.txt) with the 2026-12-21 fixes: the community
+# providers bullet no longer says "Anonymous access", UR Pro names OpenVPN
+# profiles beside WireGuard, and the wallet line says providers who choose
+# to earn link an external Bittensor wallet under Earnings, paid as SN25
+# stake, instead of "URnetwork links an external Solana wallet". Every
+# listing below is translated from this source; none is patched from the
+# old text (the en-US listing read 2026-11-27, "Goodbye VPN!").
+#
+# `listings` holds two groups, each opened by a marker comment;
+# check_test.py names the same two sets and checks the file against them:
+#   new listings            languages Play has no listing in yet. The
+#                           release (factury release, storelistings.go)
+#                           creates each one from this text in the run that
+#                           sends its notes.
+#   live text replacements  languages whose Play listing is live with the
+#                           old text. A release never changes an existing
+#                           listing (it only notes that it differs), so this
+#                           text replaces the live text by hand in Play
+#                           Console. pt-PT, drafted here first, is live now.
+# Both groups stay in the one `listings` map because factury reads this
+# file strictly (top level `source` and `listings` only; title,
+# shortDescription and fullDescription only in a listing): a second map or
+# a marker field would fail the release's Play step before any write.
+# ru-RU and es-US also take factury's own listing-text.yaml (ru, es) when
+# `go run . listings` runs; their text here matches that file's sentences.
+#
+# Limits: title <= 30, shortDescription <= 80, fullDescription <= 4000.
+# The title keeps the product name unchanged. Owner copy rules, checked by
+# check_test.py where a test can catch them: no word for anonymous or
+# anonymity, no "state of the art", no "100%", nothing "reproducible", no
+# "Goodbye VPN", never "truly", no counts or earnings figures; the logs
+# sentences as the source says them; Cure53 only as the source states it;
+# URnetwork, UR Pro, SN25, Bittensor, Cure53, VpnService, WireGuard,
+# OpenVPN, SOCKS and the URLs untranslated. The short description opens
+# with the full description's heading ("The Privacy Network").
 # The en-US listing also has a promo video (unchanged, not translated text).
 source:
   language: en-US
   title: "URnetwork"
-  shortDescription: "Goodbye VPN!"
+  shortDescription: "The Privacy Network: whole-internet encryption, powered by people"
   fullDescription: |-
-    Privacy-First Decentralized Network
+    The Privacy Network
 
-    All of the privacy and all of the fun. Join a decentralized VPN that advances the state of the art of privacy, availability, security, and performance.
+    Whole-internet encryption, powered by people, available on all major platforms.
+
+    Your traffic is encrypted on your device and routed through a mesh of community nodes. No single node sees the full path. We keep no logs.
+
+    A traditional VPN asks you to trust it with your traffic. URnetwork splits that trust between two relay parties. By default, the community-run exit never sees your IP. URnetwork's server knows your account, but with the seal on, it can't read your traffic.
 
     With URnetwork you get:
 
-    - Multiple IPs at once. When you connect, every dot represents a unique IP. The IPs continually change and traffic is distributed amongst IPs for best performance.
+    - Access through community providers in a large selection of countries.
 
-    - No more insecure protocols. Older insecure protocols are disabled and seamlessly upgraded to modern encrypted protocols.
+    - Post-Quantum Encryption between you and decentralized providers.
 
-    - Built-in anonymity. Hard guarantees of anonymity using a large decentralized multi-hop network.
+    - Split tunneling and custom DNS.
 
-    - Anti-censorship availability. The network learns and adapts to issues with local ISPs and DPI firewalls no matter where you are in the world.
+    - Blocking of ads, trackers, and known malware and botnet addresses.
 
-    - 100% open source and reproducible. See the exact code on the client and server. No logs, no spies.
+    - No ads. No logs. App and server source on GitHub.
 
-    URnetwork uses VPNService to route your device traffic to provider devices. Traffic is encrypted using an open-source, web-standards protocol. Additionally traffic is anonymized using the URnetwork protocol.
+    - Independently audited. Cure53 audited the connect protocol, data plane, session encryption and peer identity in November 2026, and all findings were fixed and verified by Cure53: https://ur.io/audit
 
-    URnetwork links an external Solana wallet. We do not have custody of your wallet or facilitate swaps within the app.
+    URnetwork is free with a daily data allowance. UR Pro adds more data, hosted proxies, WireGuard and OpenVPN profiles, and a SOCKS proxy.
+
+    URnetwork uses VpnService to route your device traffic through the network. Sharing your own connection as a provider is optional and stays off unless you turn it on.
+
+    Providers who choose to earn link an external Bittensor wallet under Earnings, where earnings are paid as SN25 stake. We do not have custody of your wallet or facilitate swaps within the app.
+
+    Terms of Use: https://ur.io/terms
+    Privacy Policy: https://ur.io/privacy
 listings:
+  # -- new listings: no Play listing in these languages yet; a release creates them
   cs-CZ:
     title: "URnetwork"
-    shortDescription: "Sbohem, VPN!"
+    shortDescription: "Síť pro soukromí: šifrování celého internetu, poháněné lidmi"
     fullDescription: |-
-      Decentralizovaná síť s důrazem na soukromí
+      Síť pro soukromí
 
-      Všechno soukromí a všechna zábava. Připojte se k decentralizované VPN, která posouvá hranice soukromí, dostupnosti, zabezpečení a výkonu.
+      Šifrování celého internetu, poháněné lidmi, dostupné na všech hlavních platformách.
+
+      Váš provoz se šifruje ve vašem zařízení a směruje se přes síť komunitních uzlů. Žádný jednotlivý uzel nevidí celou cestu. Neuchováváme žádné logy.
+
+      Tradiční VPN po vás chce, abyste mu svěřili svůj provoz. URnetwork tuto důvěru rozděluje mezi dvě předávající strany. Ve výchozím nastavení výstupní uzel provozovaný komunitou nikdy nevidí vaši IP adresu. Server URnetwork zná váš účet, ale se zapnutým zapečetěním nemůže číst váš provoz.
 
       S URnetwork získáte:
 
-      - Více IP adres najednou. Po připojení představuje každá tečka jedinečnou IP adresu. IP adresy se neustále mění a provoz se mezi ně rozděluje pro nejlepší výkon.
+      - Přístup přes komunitní poskytovatele ve velkém výběru zemí.
 
-      - Konec nezabezpečených protokolů. Starší nezabezpečené protokoly jsou vypnuty a plynule nahrazeny moderními šifrovanými protokoly.
+      - Postkvantové šifrování mezi vámi a decentralizovanými poskytovateli.
 
-      - Vestavěná anonymita. Pevné záruky anonymity díky velké decentralizované vícenásobné (multi-hop) síti.
+      - Rozdělené tunelování (split tunneling) a vlastní DNS.
 
-      - Dostupnost odolná vůči cenzuře. Síť se učí a přizpůsobuje problémům s místními poskytovateli internetu a firewally DPI, ať jste kdekoli na světě.
+      - Blokování reklam, trackerů a známých adres malwaru a botnetů.
 
-      - 100% open source a reprodukovatelné. Prohlédněte si přesný kód klienta i serveru. Žádné logy, žádní špioni.
+      - Žádné reklamy. Žádné logy. Zdrojový kód aplikace a serveru na GitHubu.
 
-      URnetwork používá VPNService ke směrování provozu vašeho zařízení na zařízení poskytovatelů. Provoz je šifrován pomocí open-source protokolu založeného na webových standardech. Navíc je provoz anonymizován pomocí protokolu URnetwork.
+      - Nezávisle auditováno. Cure53 v listopadu 2026 auditovala protokol connect, datovou rovinu, šifrování relací a identitu protějšků a všechna zjištění byla opravena a ověřena společností Cure53: https://ur.io/audit
 
-      URnetwork propojuje externí peněženku Solana. Vaši peněženku nespravujeme a v aplikaci neprovádíme ani nezprostředkováváme směny.
+      URnetwork je zdarma s denním objemem dat. UR Pro přidává více dat, hostované proxy, profily WireGuard a OpenVPN a také proxy SOCKS.
+
+      URnetwork používá VpnService ke směrování provozu vašeho zařízení přes síť. Sdílení vlastního připojení v roli poskytovatele je volitelné a zůstává vypnuté, dokud ho nezapnete.
+
+      Poskytovatelé, kteří se rozhodnou vydělávat, propojí externí peněženku Bittensor v sekci Výdělky, kde se výdělky vyplácejí jako stake v SN25. Vaši peněženku nespravujeme a v aplikaci neprovádíme ani nezprostředkováváme směny.
+
+      Podmínky použití: https://ur.io/terms
+      Zásady ochrany osobních údajů: https://ur.io/privacy
   el-GR:
     title: "URnetwork"
-    shortDescription: "Αντίο, VPN!"
+    shortDescription: "Το δίκτυο απορρήτου: κρυπτογράφηση όλου του διαδικτύου με τη δύναμη ανθρώπων"
     fullDescription: |-
-      Αποκεντρωμένο δίκτυο με προτεραιότητα στο απόρρητο
+      Το δίκτυο απορρήτου
 
-      Όλο το απόρρητο και όλη η διασκέδαση. Γίνετε μέλος ενός αποκεντρωμένου VPN που πηγαίνει ένα βήμα παραπέρα το απόρρητο, τη διαθεσιμότητα, την ασφάλεια και την απόδοση.
+      Κρυπτογράφηση όλου του διαδικτύου, με τη δύναμη των ανθρώπων, διαθέσιμη σε όλες τις κύριες πλατφόρμες.
+
+      Η κίνησή σας κρυπτογραφείται στη συσκευή σας και δρομολογείται μέσα από ένα πλέγμα κόμβων της κοινότητας. Κανένας μεμονωμένος κόμβος δεν βλέπει ολόκληρη τη διαδρομή. Δεν τηρούμε αρχεία καταγραφής.
+
+      Ένα παραδοσιακό VPN σάς ζητά να του εμπιστευτείτε την κίνησή σας. Το URnetwork μοιράζει αυτή την εμπιστοσύνη σε δύο μέρη αναμετάδοσης. Από προεπιλογή, η έξοδος που λειτουργεί η κοινότητα δεν βλέπει ποτέ την IP σας. Ο διακομιστής του URnetwork γνωρίζει τον λογαριασμό σας, αλλά με τη σφράγιση ενεργή δεν μπορεί να διαβάσει την κίνησή σας.
 
       Με το URnetwork έχετε:
 
-      - Πολλές IP ταυτόχρονα. Όταν συνδέεστε, κάθε κουκκίδα αντιστοιχεί σε μια μοναδική IP. Οι IP αλλάζουν συνεχώς και η κίνηση κατανέμεται μεταξύ τους για την καλύτερη απόδοση.
+      - Πρόσβαση μέσω παρόχων της κοινότητας σε μεγάλη επιλογή χωρών.
 
-      - Τέλος στα μη ασφαλή πρωτόκολλα. Τα παλαιότερα μη ασφαλή πρωτόκολλα απενεργοποιούνται και αναβαθμίζονται απρόσκοπτα σε σύγχρονα κρυπτογραφημένα πρωτόκολλα.
+      - Μετακβαντική κρυπτογράφηση ανάμεσα σε εσάς και τους αποκεντρωμένους παρόχους.
 
-      - Ενσωματωμένη ανωνυμία. Ισχυρές εγγυήσεις ανωνυμίας μέσω ενός μεγάλου αποκεντρωμένου δικτύου πολλαπλών αλμάτων (multi-hop).
+      - Διαχωρισμό κίνησης (split tunneling) και προσαρμοσμένο DNS.
 
-      - Διαθεσιμότητα κόντρα στη λογοκρισία. Το δίκτυο μαθαίνει και προσαρμόζεται σε προβλήματα με τοπικούς παρόχους internet και τείχη προστασίας DPI, όπου κι αν βρίσκεστε στον κόσμο.
+      - Αποκλεισμό διαφημίσεων, ιχνηλατών και γνωστών διευθύνσεων κακόβουλου λογισμικού και botnet.
 
-      - 100% ανοιχτός κώδικας και αναπαραγώγιμο. Δείτε τον ακριβή κώδικα του προγράμματος-πελάτη και του διακομιστή. Χωρίς αρχεία καταγραφής, χωρίς κατασκόπους.
+      - Χωρίς διαφημίσεις. Χωρίς αρχεία καταγραφής. Πηγαίος κώδικας εφαρμογής και διακομιστή στο GitHub.
 
-      Το URnetwork χρησιμοποιεί το VPNService για να δρομολογεί την κίνηση της συσκευής σας σε συσκευές παρόχων. Η κίνηση κρυπτογραφείται με ένα πρωτόκολλο ανοιχτού κώδικα βασισμένο σε πρότυπα του web. Επιπλέον, η κίνηση ανωνυμοποιείται με το πρωτόκολλο URnetwork.
+      - Ανεξάρτητα ελεγμένο. Η Cure53 έλεγξε το πρωτόκολλο connect, το επίπεδο δεδομένων, την κρυπτογράφηση συνεδριών και την ταυτότητα ομοτίμων τον Νοέμβριο του 2026, και όλα τα ευρήματα διορθώθηκαν και επαληθεύτηκαν από την Cure53: https://ur.io/audit
 
-      Το URnetwork συνδέει ένα εξωτερικό πορτοφόλι Solana. Δεν έχουμε την επιμέλεια του πορτοφολιού σας ούτε διευκολύνουμε ανταλλαγές μέσα στην εφαρμογή.
+      Το URnetwork είναι δωρεάν με ημερήσιο όριο δεδομένων. Το UR Pro προσθέτει περισσότερα δεδομένα, φιλοξενούμενους διακομιστές μεσολάβησης, προφίλ WireGuard και OpenVPN και έναν διακομιστή μεσολάβησης SOCKS.
+
+      Το URnetwork χρησιμοποιεί το VpnService για να δρομολογεί την κίνηση της συσκευής σας μέσα από το δίκτυο. Η κοινή χρήση της δικής σας σύνδεσης ως πάροχος είναι προαιρετική και μένει απενεργοποιημένη, εκτός αν την ενεργοποιήσετε.
+
+      Οι πάροχοι που επιλέγουν να κερδίζουν συνδέουν ένα εξωτερικό πορτοφόλι Bittensor στην ενότητα «Κέρδη», όπου τα κέρδη καταβάλλονται ως stake στο SN25. Δεν φυλάσσουμε το πορτοφόλι σας ούτε διευκολύνουμε ανταλλαγές μέσα στην εφαρμογή.
+
+      Όροι χρήσης: https://ur.io/terms
+      Πολιτική απορρήτου: https://ur.io/privacy
   es-US:
     title: "URnetwork"
-    shortDescription: "¡Adiós, VPN!"
+    shortDescription: "La red de privacidad: cifrado de todo tu internet, impulsado por las personas"
     fullDescription: |-
-      Red descentralizada con la privacidad primero
+      La red de privacidad
 
-      Toda la privacidad y toda la diversión. Únete a una VPN descentralizada que lleva más lejos la privacidad, la disponibilidad, la seguridad y el rendimiento.
+      Cifrado de todo tu internet, impulsado por las personas, disponible en todas las plataformas principales.
+
+      Tu tráfico se cifra en tu dispositivo y se enruta a través de una malla de nodos comunitarios. Ningún nodo ve la ruta completa. No guardamos registros.
+
+      Una VPN tradicional te pide que le confíes tu tráfico. URnetwork reparte esa confianza entre dos partes de retransmisión. De forma predeterminada, la salida gestionada por la comunidad nunca ve tu IP. El servidor de URnetwork conoce tu cuenta, pero, con el sellado activado, no puede leer tu tráfico.
 
       Con URnetwork obtienes:
 
-      - Varias IP a la vez. Cuando te conectas, cada punto representa una IP única. Las IP cambian continuamente y el tráfico se distribuye entre ellas para el mejor rendimiento.
+      - Acceso a través de proveedores de la comunidad en una amplia selección de países.
 
-      - Adiós a los protocolos inseguros. Los protocolos antiguos e inseguros se desactivan y se actualizan sin interrupciones a protocolos cifrados modernos.
+      - Cifrado poscuántico entre tú y los proveedores descentralizados.
 
-      - Anonimato integrado. Garantías sólidas de anonimato mediante una gran red descentralizada de múltiples saltos.
+      - Túnel dividido y DNS personalizado.
 
-      - Disponibilidad contra la censura. La red aprende y se adapta a los problemas con los proveedores de internet locales y los firewalls DPI, sin importar en qué parte del mundo estés.
+      - Bloqueo de anuncios, rastreadores y direcciones conocidas de malware y botnets.
 
-      - 100% de código abierto y reproducible. Ve el código exacto del cliente y del servidor. Sin registros, sin espías.
+      - Sin anuncios. Sin registros. Código de las apps y del servidor en GitHub.
 
-      URnetwork usa VPNService para enrutar el tráfico de tu dispositivo a dispositivos de proveedores. El tráfico se cifra con un protocolo de código abierto basado en estándares web. Además, el tráfico se anonimiza con el protocolo URnetwork.
+      - Auditado de forma independiente. Cure53 auditó el protocolo connect, el plano de datos, el cifrado de sesiones y la identidad de los pares en noviembre de 2026, y todos los hallazgos fueron corregidos y verificados por Cure53: https://ur.io/audit
 
-      URnetwork vincula una billetera Solana externa. No tenemos la custodia de tu billetera ni facilitamos intercambios dentro de la app.
+      URnetwork es gratis con una asignación diaria de datos. UR Pro añade más datos, proxies alojados, perfiles de WireGuard y OpenVPN, y un proxy SOCKS.
+
+      URnetwork usa VpnService para enrutar el tráfico de tu dispositivo a través de la red. Compartir tu propia conexión como proveedor es opcional y permanece desactivado a menos que lo actives.
+
+      Los proveedores que optan por ganar vinculan una billetera externa de Bittensor en Ganancias, donde lo que ganan se paga como stake en SN25. No tenemos la custodia de tu billetera ni facilitamos intercambios dentro de la app.
+
+      Términos de servicio: https://ur.io/terms
+      Política de privacidad: https://ur.io/privacy
   fa:
     title: "URnetwork"
-    shortDescription: "خداحافظ VPN!"
+    shortDescription: "شبکهٔ حریم خصوصی: رمزنگاری کل اینترنت به نیروی مردم"
     fullDescription: |-
-      شبکهٔ غیرمتمرکز با اولویت حریم خصوصی
+      شبکهٔ حریم خصوصی
 
-      همهٔ حریم خصوصی و همهٔ لذت. به یک VPN غیرمتمرکز بپیوندید که مرزهای حریم خصوصی، دسترس‌پذیری، امنیت و کارایی را جلو می‌برد.
+      رمزنگاری کل اینترنت به نیروی مردم، در دسترس روی همهٔ پلتفرم‌های اصلی.
 
-      با URnetwork این‌ها را به دست می‌آورید:
+      ترافیک شما روی دستگاه خودتان رمزنگاری می‌شود و از میان شبکه‌ای از گره‌های جامعه عبور می‌کند. هیچ گرهٔ منفردی کل مسیر را نمی‌بیند. ما لاگ نگه نمی‌داریم.
 
-      - چند IP به‌طور هم‌زمان. وقتی متصل می‌شوید، هر نقطه نمایانگر یک IP منحصربه‌فرد است. IPها پیوسته تغییر می‌کنند و ترافیک برای بهترین کارایی میان آن‌ها تقسیم می‌شود.
+      یک VPN سنتی از شما می‌خواهد ترافیکتان را به آن بسپارید. URnetwork این اعتماد را میان دو طرف رله تقسیم می‌کند. به‌طور پیش‌فرض، خروجی‌ای که جامعه اداره می‌کند هرگز IP شما را نمی‌بیند. سرور URnetwork حساب شما را می‌شناسد، اما وقتی مهروموم روشن باشد، نمی‌تواند ترافیک شما را بخواند.
 
-      - پایان پروتکل‌های ناامن. پروتکل‌های قدیمی و ناامن غیرفعال می‌شوند و بی‌دردسر به پروتکل‌های رمزنگاری‌شدهٔ مدرن ارتقا می‌یابند.
+      با URnetwork این‌ها را دارید:
 
-      - ناشناس‌بودن داخلی. تضمین‌های محکم ناشناس‌بودن با یک شبکهٔ بزرگ، غیرمتمرکز و چندجهشی (multi-hop).
+      - دسترسی از طریق ارائه‌دهندگان جامعه در مجموعهٔ بزرگی از کشورها.
 
-      - دسترس‌پذیری ضدسانسور. شبکه هر جای دنیا که باشید، مشکلات ارائه‌دهندگان اینترنت محلی و فایروال‌های DPI را یاد می‌گیرد و خود را با آن‌ها سازگار می‌کند.
+      - رمزنگاری پساکوانتومی بین شما و ارائه‌دهندگان غیرمتمرکز.
 
-      - ۱۰۰٪ متن‌باز و بازتولیدپذیر. کد دقیق کلاینت و سرور را ببینید. بدون لاگ، بدون جاسوس.
+      - تونل‌زنی تفکیکی (split tunneling) و DNS سفارشی.
 
-      URnetwork از VPNService برای هدایت ترافیک دستگاه شما به دستگاه‌های ارائه‌دهنده استفاده می‌کند. ترافیک با یک پروتکل متن‌باز و مبتنی بر استانداردهای وب رمزنگاری می‌شود. افزون بر این، ترافیک با پروتکل URnetwork ناشناس می‌شود.
+      - مسدودسازی تبلیغات، ردیاب‌ها و نشانی‌های شناخته‌شدهٔ بدافزار و بات‌نت.
 
-      URnetwork به یک کیف پول خارجی Solana متصل می‌شود. ما کیف پول شما را در اختیار نداریم و در برنامه هیچ مبادله‌ای انجام نمی‌دهیم یا تسهیل نمی‌کنیم.
+      - بدون تبلیغات. بدون لاگ. کد منبع برنامه و سرور در GitHub.
+
+      - به‌طور مستقل ممیزی شده است. Cure53 در نوامبر ۲۰۲۶ پروتکل connect، صفحهٔ داده، رمزنگاری نشست و هویت همتایان را ممیزی کرد و همهٔ یافته‌ها برطرف شد و Cure53 آن‌ها را تأیید کرد: https://ur.io/audit
+
+      URnetwork رایگان است و سهمیهٔ دادهٔ روزانه دارد. UR Pro دادهٔ بیشتر، پروکسی‌های میزبانی‌شده، پروفایل‌های WireGuard و OpenVPN و یک پروکسی SOCKS اضافه می‌کند.
+
+      URnetwork از VpnService برای هدایت ترافیک دستگاه شما از میان شبکه استفاده می‌کند. اشتراک‌گذاری اتصال خودتان به‌عنوان ارائه‌دهنده اختیاری است و تا وقتی خودتان روشنش نکنید خاموش می‌ماند.
+
+      ارائه‌دهندگانی که کسب درآمد را انتخاب می‌کنند، یک کیف پول خارجی Bittensor را در بخش «درآمد» متصل می‌کنند و درآمدشان به‌صورت استیک (stake) در SN25 پرداخت می‌شود. ما امانت‌دار کیف پول شما نیستیم و در برنامه هیچ مبادله‌ای انجام نمی‌دهیم یا تسهیل نمی‌کنیم.
+
+      شرایط استفاده: https://ur.io/terms
+      سیاست حریم خصوصی: https://ur.io/privacy
   iw-IL:
     title: "URnetwork"
-    shortDescription: "להתראות, VPN!"
+    shortDescription: "רשת הפרטיות: הצפנה לכל האינטרנט, בכוחם של אנשים"
     fullDescription: |-
-      רשת מבוזרת שמציבה את הפרטיות במקום הראשון
+      רשת הפרטיות
 
-      כל הפרטיות וכל הכיף. הצטרפו ל-VPN מבוזר שמקדם את חזית הפרטיות, הזמינות, האבטחה והביצועים.
+      הצפנה לכל האינטרנט, בכוחם של אנשים, זמינה בכל הפלטפורמות המרכזיות.
+
+      התעבורה שלכם מוצפנת במכשיר שלכם ומנותבת דרך רשת של צמתים קהילתיים. אף צומת לבדו לא רואה את המסלול המלא. אנחנו לא שומרים לוגים.
+
+      VPN רגיל מבקש מכם להפקיד בידיו את התעבורה שלכם. URnetwork מפצלת את האמון הזה בין שני צדדי ממסר. כברירת מחדל, היציאה שמופעלת על ידי הקהילה אף פעם לא רואה את כתובת ה-IP שלכם. השרת של URnetwork מכיר את החשבון שלכם, אבל כשהחותם מופעל, הוא לא יכול לקרוא את התעבורה שלכם.
 
       עם URnetwork תקבלו:
 
-      - כמה כתובות IP בבת אחת. כשאתם מתחברים, כל נקודה מייצגת כתובת IP ייחודית. כתובות ה-IP מתחלפות כל הזמן והתעבורה מחולקת ביניהן לביצועים הטובים ביותר.
+      - גישה דרך ספקים מהקהילה במבחר גדול של מדינות.
 
-      - סוף לפרוטוקולים לא מאובטחים. פרוטוקולים ישנים ולא מאובטחים מושבתים ומשודרגים בצורה חלקה לפרוטוקולים מוצפנים מודרניים.
+      - הצפנה פוסט-קוונטית ביניכם לבין ספקים מבוזרים.
 
-      - אנונימיות מובנית. הבטחות אנונימיות מוצקות באמצעות רשת מבוזרת גדולה מרובת קפיצות (multi-hop).
+      - פיצול מנהרה (split tunneling) ו-DNS מותאם אישית.
 
-      - זמינות נגד צנזורה. הרשת לומדת ומסתגלת לבעיות מול ספקי אינטרנט מקומיים וחומות אש מסוג DPI, לא משנה איפה אתם בעולם.
+      - חסימה של פרסומות, רכיבי מעקב וכתובות ידועות של תוכנות זדוניות ורשתות בוטים.
 
-      - קוד פתוח ב-100% וניתן לשחזור. ראו את הקוד המדויק בצד הלקוח ובשרת. בלי לוגים, בלי מרגלים.
+      - בלי פרסומות. בלי לוגים. קוד המקור של האפליקציה והשרת ב-GitHub.
 
-      URnetwork משתמשת ב-VPNService כדי לנתב את התעבורה של המכשיר שלכם למכשירים של ספקים. התעבורה מוצפנת באמצעות פרוטוקול קוד פתוח המבוסס על תקני אינטרנט. בנוסף, התעבורה עוברת אנונימיזציה באמצעות פרוטוקול URnetwork.
+      - ביקורת בלתי תלויה. בנובמבר 2026 ביצעה Cure53 ביקורת על פרוטוקול connect, מישור הנתונים, הצפנת הסשנים וזהות העמיתים, וכל הממצאים תוקנו ואומתו על ידי Cure53: https://ur.io/audit
 
-      URnetwork מקשרת ארנק Solana חיצוני. איננו מחזיקים בארנק שלכם ואיננו מבצעים או מתווכים בהחלפות בתוך האפליקציה.
+      URnetwork חינמית עם מכסת נתונים יומית. UR Pro מוסיף יותר נתונים, שרתי פרוקסי מתארחים, פרופילי WireGuard ו-OpenVPN ושרת פרוקסי SOCKS.
+
+      URnetwork משתמשת ב-VpnService כדי לנתב את התעבורה של המכשיר שלכם דרך הרשת. שיתוף החיבור שלכם כספק הוא אופציונלי ונשאר כבוי אלא אם תפעילו אותו.
+
+      ספקים שבוחרים להרוויח מקשרים ארנק Bittensor חיצוני במסך ״רווחים״, ושם הרווחים משולמים כ-stake ב-SN25. איננו מחזיקים בארנק שלכם ואיננו מבצעים או מתווכים בהחלפות בתוך האפליקציה.
+
+      תנאי שימוש: https://ur.io/terms
+      מדיניות פרטיות: https://ur.io/privacy
   nl-NL:
     title: "URnetwork"
-    shortDescription: "Vaarwel VPN!"
+    shortDescription: "Het privacynetwerk: versleuteling voor het hele internet, gedragen door mensen"
     fullDescription: |-
-      Gedecentraliseerd netwerk met privacy voorop
+      Het privacynetwerk
 
-      Alle privacy en al het plezier. Sluit je aan bij een gedecentraliseerde VPN die privacy, beschikbaarheid, beveiliging en prestaties naar een hoger niveau tilt.
+      Versleuteling voor het hele internet, gedragen door mensen, beschikbaar op alle grote platforms.
+
+      Je verkeer wordt op je apparaat versleuteld en via een mesh van communityknooppunten gerouteerd. Geen enkel knooppunt ziet het volledige pad. We bewaren geen logs.
+
+      Een traditionele VPN vraagt je om hem je verkeer toe te vertrouwen. URnetwork verdeelt dat vertrouwen over twee relaypartijen. Standaard ziet de exit die door de community wordt beheerd nooit je IP-adres. De server van URnetwork kent je account, maar kan met de verzegeling aan je verkeer niet lezen.
 
       Met URnetwork krijg je:
 
-      - Meerdere IP's tegelijk. Als je verbinding maakt, staat elke stip voor een uniek IP-adres. De IP's veranderen voortdurend en het verkeer wordt voor de beste prestaties over de IP's verdeeld.
+      - Toegang via communityproviders in een grote selectie landen.
 
-      - Geen onveilige protocollen meer. Oudere onveilige protocollen worden uitgeschakeld en naadloos geüpgraded naar moderne versleutelde protocollen.
+      - Post-quantumversleuteling tussen jou en gedecentraliseerde providers.
 
-      - Ingebouwde anonimiteit. Harde garanties voor anonimiteit dankzij een groot gedecentraliseerd multi-hop-netwerk.
+      - Split tunneling en aangepaste DNS.
 
-      - Beschikbaarheid tegen censuur. Het netwerk leert van en past zich aan problemen met lokale internetproviders en DPI-firewalls aan, waar ter wereld je ook bent.
+      - Blokkering van advertenties, trackers en bekende malware- en botnetadressen.
 
-      - 100% open source en reproduceerbaar. Bekijk de exacte code van de client en de server. Geen logs, geen spionnen.
+      - Geen advertenties. Geen logs. Broncode van de app en de server op GitHub.
 
-      URnetwork gebruikt VPNService om het verkeer van je apparaat naar apparaten van providers te routeren. Het verkeer wordt versleuteld met een open-source protocol op basis van webstandaarden. Daarnaast wordt het verkeer geanonimiseerd met het URnetwork-protocol.
+      - Onafhankelijk geaudit. Cure53 heeft in november 2026 het connect-protocol, het datavlak, de sessieversleuteling en de peeridentiteit geaudit, en alle bevindingen zijn verholpen en door Cure53 geverifieerd: https://ur.io/audit
 
-      URnetwork koppelt een externe Solana-wallet. Wij beheren je wallet niet en faciliteren geen swaps in de app.
-  pt-PT:
-    title: "URnetwork"
-    shortDescription: "Adeus, VPN!"
-    fullDescription: |-
-      Rede descentralizada com a privacidade em primeiro lugar
+      URnetwork is gratis met een dagelijkse databundel. UR Pro voegt meer data, gehoste proxy's, WireGuard- en OpenVPN-profielen en een SOCKS-proxy toe.
 
-      Toda a privacidade e toda a diversão. Junte-se a uma VPN descentralizada que leva mais longe a privacidade, a disponibilidade, a segurança e o desempenho.
+      URnetwork gebruikt VpnService om het verkeer van je apparaat via het netwerk te routeren. Je eigen verbinding delen als provider is optioneel en blijft uit, tenzij je het aanzet.
 
-      Com a URnetwork tem:
+      Providers die ervoor kiezen om te verdienen, koppelen een externe Bittensor-wallet onder Opbrengsten, waar de opbrengsten worden uitbetaald als stake in SN25. Wij beheren je wallet niet en faciliteren geen swaps in de app.
 
-      - Vários IP em simultâneo. Quando se liga, cada ponto representa um IP único. Os IP mudam continuamente e o tráfego é distribuído entre eles para o melhor desempenho.
-
-      - Acabaram-se os protocolos inseguros. Os protocolos antigos e inseguros são desativados e atualizados de forma transparente para protocolos cifrados modernos.
-
-      - Anonimato integrado. Garantias sólidas de anonimato através de uma grande rede descentralizada de múltiplos saltos.
-
-      - Disponibilidade contra a censura. A rede aprende e adapta-se a problemas com os fornecedores de internet locais e as firewalls DPI, esteja onde estiver no mundo.
-
-      - 100% código aberto e reproduzível. Veja o código exato do cliente e do servidor. Sem registos, sem espiões.
-
-      A URnetwork utiliza o VPNService para encaminhar o tráfego do seu dispositivo para dispositivos de fornecedores. O tráfego é cifrado com um protocolo de código aberto baseado em normas web. Além disso, o tráfego é anonimizado com o protocolo URnetwork.
-
-      A URnetwork associa uma carteira Solana externa. Não temos a custódia da sua carteira nem facilitamos trocas dentro da aplicação.
+      Gebruiksvoorwaarden: https://ur.io/terms
+      Privacybeleid: https://ur.io/privacy
   ru-RU:
     title: "URnetwork"
-    shortDescription: "Прощай, VPN!"
+    shortDescription: "Сеть приватности: шифрование всего интернета, созданное людьми"
     fullDescription: |-
-      Децентрализованная сеть, где приватность на первом месте
+      Сеть приватности
 
-      Вся приватность и всё удовольствие. Присоединяйтесь к децентрализованной VPN, которая выводит приватность, доступность, безопасность и производительность на новый уровень.
+      Шифрование всего интернета, созданное людьми, на всех основных платформах.
+
+      Ваш трафик шифруется на вашем устройстве и проходит через сеть узлов сообщества. Ни один узел не видит весь маршрут. Мы не храним логи.
+
+      Обычный VPN просит доверить ему ваш трафик. URnetwork разделяет это доверие между двумя ретранслирующими сторонами. По умолчанию точка выхода, которую запускает сообщество, никогда не видит ваш IP. Сервер URnetwork знает ваш аккаунт, но, когда запечатывание сеанса включено, он не может прочитать ваш трафик.
 
       С URnetwork вы получаете:
 
-      - Несколько IP-адресов одновременно. При подключении каждая точка обозначает уникальный IP-адрес. IP-адреса постоянно меняются, а трафик распределяется между ними для наилучшей производительности.
+      - Доступ через провайдеров сообщества в большом выборе стран.
 
-      - Больше никаких небезопасных протоколов. Старые небезопасные протоколы отключаются и незаметно заменяются современными зашифрованными протоколами.
+      - Постквантовое шифрование между вами и децентрализованными провайдерами.
 
-      - Встроенная анонимность. Надёжные гарантии анонимности благодаря большой децентрализованной многоузловой (multi-hop) сети.
+      - Раздельное туннелирование и пользовательский DNS.
 
-      - Доступность вопреки цензуре. Сеть учится и адаптируется к проблемам с местными провайдерами и DPI-файрволами, где бы в мире вы ни находились.
+      - Блокировка рекламы, трекеров и известных адресов вредоносного ПО и ботнетов.
 
-      - 100% открытый исходный код и воспроизводимость. Смотрите точный код клиента и сервера. Никаких логов, никаких шпионов.
+      - Без рекламы. Без логов. Исходный код приложений и сервера на GitHub.
 
-      URnetwork использует VPNService, чтобы направлять трафик вашего устройства на устройства провайдеров. Трафик шифруется с помощью открытого протокола на основе веб-стандартов. Кроме того, трафик анонимизируется с помощью протокола URnetwork.
+      - Независимый аудит пройден. В ноябре 2026 года Cure53 провела аудит протокола connect, плоскости данных, шифрования сеансов и идентификации узлов; все выявленные проблемы исправлены, и Cure53 это подтвердила: https://ur.io/audit
 
-      URnetwork подключает внешний кошелёк Solana. Мы не храним ваш кошелёк и не проводим обмены в приложении.
+      URnetwork бесплатна с ежедневным объёмом данных. UR Pro добавляет больше данных, размещённые прокси, профили WireGuard и OpenVPN, а также SOCKS-прокси.
+
+      URnetwork использует VpnService, чтобы направлять трафик вашего устройства через сеть. Делиться собственным подключением в роли провайдера необязательно: эта функция остаётся выключенной, пока вы её не включите.
+
+      Провайдеры, которые решили зарабатывать, привязывают внешний кошелёк Bittensor в разделе «Заработок», где заработок выплачивается в виде стейка в SN25. Мы не храним ваш кошелёк и не проводим обмены в приложении.
+
+      Условия обслуживания: https://ur.io/terms
+      Политика конфиденциальности: https://ur.io/privacy
   sv-SE:
     title: "URnetwork"
-    shortDescription: "Hejdå VPN!"
+    shortDescription: "Integritetsnätverket: kryptering för hela internet, driven av människor"
     fullDescription: |-
-      Decentraliserat nätverk med integriteten först
+      Integritetsnätverket
 
-      All integritet och allt det roliga. Gå med i ett decentraliserat VPN som flyttar fram gränserna för integritet, tillgänglighet, säkerhet och prestanda.
+      Kryptering för hela internet, driven av människor, tillgänglig på alla stora plattformar.
+
+      Din trafik krypteras på din enhet och dirigeras genom ett nät av gemenskapsnoder. Ingen enskild nod ser hela vägen. Vi sparar inga loggar.
+
+      Ett traditionellt VPN ber dig att anförtro det din trafik. URnetwork delar upp det förtroendet mellan två reläparter. Som standard ser den gemenskapsdrivna utgången aldrig din IP-adress. URnetworks server känner till ditt konto, men med förseglingen på kan den inte läsa din trafik.
 
       Med URnetwork får du:
 
-      - Flera IP-adresser samtidigt. När du ansluter representerar varje prick en unik IP-adress. IP-adresserna byts hela tiden och trafiken fördelas mellan dem för bästa prestanda.
+      - Åtkomst via leverantörer i gemenskapen i ett stort urval av länder.
 
-      - Inga fler osäkra protokoll. Äldre osäkra protokoll inaktiveras och uppgraderas sömlöst till moderna krypterade protokoll.
+      - Postkvantkryptering mellan dig och decentraliserade leverantörer.
 
-      - Inbyggd anonymitet. Starka garantier för anonymitet genom ett stort decentraliserat nätverk med flera hopp (multi-hop).
+      - Delad tunnel (split tunneling) och anpassad DNS.
 
-      - Tillgänglighet mot censur. Nätverket lär sig och anpassar sig till problem med lokala internetleverantörer och DPI-brandväggar, var i världen du än befinner dig.
+      - Blockering av annonser, spårare och kända adresser för skadlig kod och botnät.
 
-      - 100 % öppen källkod och reproducerbart. Se exakt den kod som körs i klienten och på servern. Inga loggar, inga spioner.
+      - Inga annonser. Inga loggar. Källkoden för appen och servern på GitHub.
 
-      URnetwork använder VPNService för att dirigera enhetens trafik till leverantörers enheter. Trafiken krypteras med ett protokoll med öppen källkod baserat på webbstandarder. Dessutom anonymiseras trafiken med URnetwork-protokollet.
+      - Oberoende granskad. Cure53 granskade connect-protokollet, dataplanet, sessionskrypteringen och peer-identiteten i november 2026, och alla fynd har åtgärdats och verifierats av Cure53: https://ur.io/audit
 
-      URnetwork länkar en extern Solana-plånbok. Vi förvaltar inte din plånbok och förmedlar inga byten i appen.
+      URnetwork är gratis med en daglig datamängd. UR Pro ger mer data, värdbaserade proxyservrar, WireGuard- och OpenVPN-profiler och en SOCKS-proxy.
+
+      URnetwork använder VpnService för att dirigera enhetens trafik genom nätverket. Att dela din egen anslutning som leverantör är valfritt och förblir avstängt om du inte slår på det.
+
+      Leverantörer som väljer att tjäna pengar länkar en extern Bittensor-plånbok under Intäkter, där intäkterna betalas ut som stake i SN25. Vi förvaltar inte din plånbok och förmedlar inga byten i appen.
+
+      Användarvillkor: https://ur.io/terms
+      Integritetspolicy: https://ur.io/privacy
   sw:
     title: "URnetwork"
-    shortDescription: "Kwaheri VPN!"
+    shortDescription: "Mtandao wa Faragha: usimbaji fiche wa intaneti nzima, unaoendeshwa na watu"
     fullDescription: |-
-      Mtandao Uliogatuliwa Unaotanguliza Faragha
+      Mtandao wa Faragha
 
-      Faragha yote na furaha yote. Jiunge na VPN iliyogatuliwa inayoendeleza viwango vya juu vya faragha, upatikanaji, usalama na utendaji.
+      Usimbaji fiche wa intaneti nzima, unaoendeshwa na watu, unapatikana kwenye mifumo yote mikuu.
+
+      Trafiki yako husimbwa kwenye kifaa chako na kupitishwa kupitia mtandao wa nodi za jumuiya. Hakuna nodi moja inayoona njia nzima. Hatuhifadhi kumbukumbu.
+
+      VPN ya kawaida inakuomba uiamini kwa trafiki yako. URnetwork hugawa imani hiyo kati ya pande mbili za upitishaji. Kwa chaguo-msingi, njia ya kutokea inayoendeshwa na jumuiya haioni kamwe IP yako. Seva ya URnetwork inaijua akaunti yako, lakini muhuri ukiwa umewashwa, haiwezi kusoma trafiki yako.
 
       Ukiwa na URnetwork unapata:
 
-      - IP nyingi kwa wakati mmoja. Unapounganishwa, kila nukta inawakilisha IP ya kipekee. IP hubadilika mfululizo na trafiki husambazwa kati ya IP kwa utendaji bora.
+      - Ufikiaji kupitia watoa huduma wa jumuiya katika uteuzi mkubwa wa nchi.
 
-      - Hakuna tena itifaki zisizo salama. Itifaki za zamani zisizo salama huzimwa na kuboreshwa bila usumbufu kuwa itifaki za kisasa zilizosimbwa.
+      - Usimbaji fiche wa baada ya kwantamu kati yako na watoa huduma waliogatuliwa.
 
-      - Kutokujulikana kumejengwa ndani. Dhamana thabiti za kutokujulikana kupitia mtandao mkubwa uliogatuliwa wenye hatua nyingi (multi-hop).
+      - Kugawanya handaki (split tunneling) na DNS maalum.
 
-      - Upatikanaji dhidi ya udhibiti. Mtandao hujifunza na kujirekebisha kulingana na matatizo ya watoa huduma wa intaneti wa ndani na ngome za DPI, popote ulipo duniani.
+      - Kuzuia matangazo, vifuatiliaji, na anwani zinazojulikana za programu hasidi na botnet.
 
-      - Chanzo huria kwa 100% na kinachoweza kuzalishwa upya. Tazama msimbo halisi kwenye programu ya mteja na seva. Hakuna kumbukumbu, hakuna wapelelezi.
+      - Hakuna matangazo. Hakuna kumbukumbu. Msimbo chanzo wa programu na seva uko kwenye GitHub.
 
-      URnetwork hutumia VPNService kuelekeza trafiki ya kifaa chako kwenye vifaa vya watoa huduma. Trafiki husimbwa kwa itifaki ya chanzo huria inayofuata viwango vya wavuti. Zaidi ya hayo, trafiki hufichwa utambulisho kwa kutumia itifaki ya URnetwork.
+      - Imekaguliwa kwa kujitegemea. Mnamo Novemba 2026, Cure53 ilikagua itifaki ya connect, safu ya data (data plane), usimbaji fiche wa vikao na utambulisho wa wenzao, na matokeo yote yalirekebishwa na kuthibitishwa na Cure53: https://ur.io/audit
 
-      URnetwork huunganisha pochi ya nje ya Solana. Hatushikilii pochi yako wala kuwezesha ubadilishanaji ndani ya programu.
+      URnetwork ni bure ikiwa na kiasi cha data cha kila siku. UR Pro huongeza data zaidi, proksi zilizopangishwa, wasifu wa WireGuard na OpenVPN, na proksi ya SOCKS.
+
+      URnetwork hutumia VpnService kuelekeza trafiki ya kifaa chako kupitia mtandao. Kushiriki muunganisho wako mwenyewe kama mtoa huduma ni hiari, na kipengele hiki hubaki kimezimwa hadi utakapokiwasha.
+
+      Watoa huduma wanaochagua kupata mapato huunganisha pochi ya nje ya Bittensor katika sehemu ya Mapato, ambapo mapato hulipwa kama stake ya SN25. Hatushikilii pochi yako wala kuwezesha ubadilishanaji ndani ya programu.
+
+      Masharti ya Matumizi: https://ur.io/terms
+      Sera ya Faragha: https://ur.io/privacy
   uk:
     title: "URnetwork"
-    shortDescription: "Прощавай, VPN!"
+    shortDescription: "Мережа приватності: шифрування всього інтернету, що працює завдяки людям"
     fullDescription: |-
-      Децентралізована мережа, де приватність понад усе
+      Мережа приватності
 
-      Уся приватність і все задоволення. Приєднуйтеся до децентралізованої VPN, яка виводить приватність, доступність, безпеку та продуктивність на новий рівень.
+      Шифрування всього інтернету, що працює завдяки людям, доступне на всіх основних платформах.
+
+      Ваш трафік шифрується на вашому пристрої та проходить через мережу вузлів спільноти. Жоден окремий вузол не бачить увесь маршрут. Ми не зберігаємо логи.
+
+      Звичайний VPN просить довірити йому ваш трафік. URnetwork розподіляє цю довіру між двома сторонами-ретрансляторами. За замовчуванням точка виходу, яку запускає спільнота, ніколи не бачить ваш IP. Сервер URnetwork знає ваш обліковий запис, але коли запечатування увімкнене, він не може прочитати ваш трафік.
 
       З URnetwork ви отримуєте:
 
-      - Кілька IP-адрес одночасно. Під час підключення кожна точка позначає унікальну IP-адресу. IP-адреси постійно змінюються, а трафік розподіляється між ними для найкращої продуктивності.
+      - Доступ через провайдерів спільноти в широкому виборі країн.
 
-      - Більше жодних небезпечних протоколів. Старі небезпечні протоколи вимикаються та непомітно замінюються сучасними зашифрованими протоколами.
+      - Постквантове шифрування між вами та децентралізованими провайдерами.
 
-      - Вбудована анонімність. Надійні гарантії анонімності завдяки великій децентралізованій багатовузловій (multi-hop) мережі.
+      - Роздільне тунелювання та власний DNS.
 
-      - Доступність усупереч цензурі. Мережа навчається та адаптується до проблем із місцевими провайдерами й DPI-брандмауерами, де б у світі ви не були.
+      - Блокування реклами, трекерів і відомих адрес шкідливого ПЗ та ботнетів.
 
-      - 100% відкритий код і відтворюваність. Переглядайте точний код клієнта та сервера. Жодних логів, жодних шпигунів.
+      - Без реклами. Без логів. Вихідний код застосунку та сервера на GitHub.
 
-      URnetwork використовує VPNService, щоб спрямовувати трафік вашого пристрою на пристрої провайдерів. Трафік шифрується за допомогою відкритого протоколу на основі вебстандартів. Крім того, трафік анонімізується за допомогою протоколу URnetwork.
+      - Незалежний аудит пройдено. У листопаді 2026 року Cure53 провела аудит протоколу connect, площини даних, шифрування сеансів та ідентифікації вузлів; усі виявлені проблеми виправлено, і Cure53 це перевірила: https://ur.io/audit
 
-      URnetwork під'єднує зовнішній гаманець Solana. Ми не зберігаємо ваш гаманець і не проводимо обміни в застосунку.
+      URnetwork безкоштовна з щоденним обсягом даних. UR Pro додає більше даних, розміщені проксі, профілі WireGuard і OpenVPN, а також SOCKS-проксі.
+
+      URnetwork використовує VpnService, щоб спрямовувати трафік вашого пристрою через мережу. Ділитися власним підключенням як провайдер необов'язково: ця функція залишається вимкненою, доки ви її не ввімкнете.
+
+      Провайдери, які вирішили заробляти, прив'язують зовнішній гаманець Bittensor у розділі «Заробіток», де заробіток виплачується у вигляді стейку в SN25. Ми не є зберігачем вашого гаманця й не проводимо обміни в застосунку.
+
+      Умови використання: https://ur.io/terms
+      Політика конфіденційності: https://ur.io/privacy
   zh-HK:
     title: "URnetwork"
-    shortDescription: "再見，VPN！"
+    shortDescription: "私隱網絡：全網加密，由人們共同推動"
     fullDescription: |-
-      私隱優先的去中心化網絡
+      私隱網絡
 
-      全面私隱，樂趣十足。加入一個去中心化 VPN，推動私隱、可用性、安全性和效能的最新發展。
+      全網加密，由人們共同推動，支援所有主流平台。
+
+      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網絡傳送。沒有任何單一節點能看到完整路徑。我們不保留日誌。
+
+      傳統 VPN 要求你把流量託付給它。URnetwork 把這份信任分給兩個中繼方。預設情況下，由社群營運的出口永遠看不到你的 IP。URnetwork 的伺服器知道你的帳戶，但開啟密封後，它無法讀取你的流量。
 
       使用 URnetwork，你可以獲得：
 
-      - 同時使用多個 IP。連線後，每一個點都代表一個獨特的 IP。IP 會不斷變換，流量會分散到不同 IP 以取得最佳效能。
+      - 經由眾多國家的社群提供者連線。
 
-      - 告別不安全的協定。舊式不安全的協定會被停用，並無縫升級為現代加密協定。
+      - 你與去中心化提供者之間的後量子加密。
 
-      - 內置匿名性。透過大型去中心化多跳網絡，提供可靠的匿名保證。
+      - 分割通道及自訂 DNS。
 
-      - 抗審查的可用性。無論你身處世界何地，網絡都會學習並適應本地 ISP 和 DPI 防火牆的問題。
+      - 攔截廣告、追蹤器，以及已知的惡意軟件和殭屍網絡地址。
 
-      - 100% 開源且可重現。查看用戶端和伺服器上的確切程式碼。沒有日誌，沒有間諜。
+      - 無廣告。無日誌。應用程式及伺服器的原始碼在 GitHub 上。
 
-      URnetwork 使用 VPNService 將你裝置的流量路由到供應者的裝置。流量會使用基於網絡標準的開源協定加密。此外，流量亦會透過 URnetwork 協定匿名化。
+      - 經獨立審計。Cure53 於 2026 年 11 月審計了 connect 協定、數據平面、會話加密及對等節點身份，所有發現的問題均已修正並經 Cure53 驗證：https://ur.io/audit
 
-      URnetwork 會連結外部 Solana 錢包。我們不託管你的錢包，亦不會在應用程式內促成兌換。
+      URnetwork 免費提供每日數據額度。UR Pro 增加更多數據、託管代理、WireGuard 及 OpenVPN 設定檔，以及 SOCKS 代理。
+
+      URnetwork 使用 VpnService 將你裝置的流量經由網絡傳送。以提供者身份分享你自己的連線是可選的，除非你主動開啟，否則會一直保持關閉。
+
+      選擇賺取收益的提供者會在「收益」中連結外部 Bittensor 錢包，收益會以 SN25 質押（stake）的形式支付。我們不託管你的錢包，亦不會在應用程式內促成兌換。
+
+      使用條款：https://ur.io/terms
+      私隱政策：https://ur.io/privacy
   zh-TW:
     title: "URnetwork"
-    shortDescription: "再見了，VPN！"
+    shortDescription: "隱私網路：全網加密，由人們共同推動"
     fullDescription: |-
-      隱私優先的去中心化網路
+      隱私網路
 
-      完整的隱私，滿滿的樂趣。加入去中心化 VPN，推進隱私、可用性、安全性與效能的最新發展。
+      全網加密，由人們共同推動，支援所有主要平台。
+
+      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網路傳送。沒有任何單一節點能看到完整路徑。我們不保留日誌。
+
+      傳統 VPN 要求你把流量託付給它。URnetwork 則把這份信任分給兩個中繼方。預設情況下，由社群營運的出口節點永遠看不到你的 IP。URnetwork 的伺服器知道你的帳號，但開啟密封後，就無法讀取你的流量。
 
       使用 URnetwork，你可以獲得：
 
-      - 同時使用多個 IP。連線後，每個點都代表一個獨特的 IP。IP 會持續變換，流量也會分散到各個 IP，以獲得最佳效能。
+      - 透過眾多國家的社群提供者連線。
 
-      - 告別不安全的通訊協定。較舊的不安全通訊協定會被停用，並無縫升級為現代的加密通訊協定。
+      - 你與去中心化提供者之間的後量子加密。
 
-      - 內建匿名性。透過大型去中心化多跳網路，提供確實的匿名保證。
+      - 分割通道與自訂 DNS。
 
-      - 抗審查的可用性。無論你身在世界何處，網路都會學習並適應當地 ISP 與 DPI 防火牆的問題。
+      - 封鎖廣告、追蹤器，以及已知的惡意軟體和殭屍網路位址。
 
-      - 100% 開源且可重現。查看用戶端與伺服器上的確切程式碼。沒有日誌，沒有間諜。
+      - 無廣告。無日誌。應用程式與伺服器的原始碼都在 GitHub 上。
 
-      URnetwork 使用 VPNService 將裝置的流量路由至供應者的裝置。流量會以基於網頁標準的開源通訊協定加密。此外，流量也會透過 URnetwork 通訊協定匿名化。
+      - 經獨立稽核。Cure53 於 2026 年 11 月稽核了 connect 通訊協定、資料平面、工作階段加密與對等節點身分，所有發現的問題皆已修正並經 Cure53 驗證：https://ur.io/audit
 
-      URnetwork 會連結外部 Solana 錢包。我們不保管你的錢包，也不在應用程式內促成兌換。
+      URnetwork 免費提供每日資料額度。UR Pro 增加更多資料、託管代理伺服器、WireGuard 與 OpenVPN 設定檔，以及 SOCKS 代理伺服器。
+
+      URnetwork 使用 VpnService 將裝置的流量經由網路傳送。以提供者身分分享你自己的連線是選用功能，除非你主動開啟，否則會一直保持關閉。
+
+      選擇賺取收益的提供者會在「收益」中連結外部 Bittensor 錢包，收益會以 SN25 質押（stake）的形式支付。我們不保管你的錢包，也不在應用程式內促成兌換。
+
+      使用條款：https://ur.io/terms
+      隱私權政策：https://ur.io/privacy
+  # -- live text replacements: Play shows the old text in these; paste this text over it by hand
+  fr-FR:
+    title: "URnetwork"
+    shortDescription: "Le réseau de la confidentialité : tout Internet chiffré, porté par les gens"
+    fullDescription: |-
+      Le réseau de la confidentialité
+
+      Chiffrement de tout Internet, porté par les gens, disponible sur toutes les grandes plateformes.
+
+      Votre trafic est chiffré sur votre appareil et acheminé à travers un maillage de nœuds communautaires. Aucun nœud ne voit à lui seul le chemin complet. Nous ne conservons pas de journaux.
+
+      Un VPN traditionnel vous demande de lui confier votre trafic. URnetwork répartit cette confiance entre deux parties relais. Par défaut, la sortie gérée par la communauté ne voit jamais votre IP. Le serveur d'URnetwork connaît votre compte, mais, avec le scellement activé, il ne peut pas lire votre trafic.
+
+      Avec URnetwork, vous avez :
+
+      - Un accès via des fournisseurs de la communauté dans un large choix de pays.
+
+      - Le chiffrement post-quantique entre vous et les fournisseurs décentralisés.
+
+      - Le split tunneling et un DNS personnalisé.
+
+      - Le blocage des publicités, des traqueurs et des adresses connues de logiciels malveillants et de botnets.
+
+      - Pas de publicités. Pas de journaux. Le code source de l'application et du serveur sur GitHub.
+
+      - Un audit indépendant. Cure53 a audité le protocole connect, le plan de données, le chiffrement des sessions et l'identité des pairs en novembre 2026, et tous les points relevés ont été corrigés et vérifiés par Cure53 : https://ur.io/audit
+
+      URnetwork est gratuit avec un quota quotidien de données. UR Pro ajoute plus de données, des proxys hébergés, des profils WireGuard et OpenVPN, et un proxy SOCKS.
+
+      URnetwork utilise VpnService pour acheminer le trafic de votre appareil à travers le réseau. Partager votre propre connexion en tant que fournisseur est facultatif et reste désactivé tant que vous ne l'activez pas.
+
+      Les fournisseurs qui choisissent d'être rémunérés associent un portefeuille Bittensor externe dans la section Gains, où leurs gains sont versés sous forme de stake sur SN25. Nous n'avons pas la garde de votre portefeuille et ne facilitons aucun échange dans l'application.
+
+      Conditions d'utilisation : https://ur.io/terms
+      Politique de confidentialité : https://ur.io/privacy
+  hi-IN:
+    title: "URnetwork"
+    shortDescription: "प्राइवेसी नेटवर्क: पूरे इंटरनेट का एन्क्रिप्शन, लोगों की ताक़त से"
+    fullDescription: |-
+      प्राइवेसी नेटवर्क
+
+      पूरे इंटरनेट का एन्क्रिप्शन, लोगों की ताक़त से, सभी प्रमुख प्लेटफ़ॉर्म पर उपलब्ध।
+
+      आपका ट्रैफ़िक आपके डिवाइस पर एन्क्रिप्ट होता है और कम्युनिटी नोड्स के एक मेश से होकर भेजा जाता है। कोई भी अकेला नोड पूरा रास्ता नहीं देखता। हम लॉग नहीं रखते।
+
+      पारंपरिक VPN आपसे कहता है कि आप अपना ट्रैफ़िक भरोसा करके उसे सौंप दें। URnetwork उस भरोसे को दो रिले पक्षों में बाँट देता है। डिफ़ॉल्ट रूप से, कम्युनिटी द्वारा चलाया जाने वाला एग्ज़िट आपका IP कभी नहीं देखता। URnetwork का सर्वर आपके अकाउंट को जानता है, लेकिन सील चालू होने पर वह आपका ट्रैफ़िक नहीं पढ़ सकता।
+
+      URnetwork के साथ आपको मिलता है:
+
+      - देशों के बड़े चयन में कम्युनिटी प्रदाताओं के ज़रिए एक्सेस।
+
+      - आपके और विकेंद्रीकृत प्रदाताओं के बीच पोस्ट-क्वांटम एन्क्रिप्शन।
+
+      - स्प्लिट टनलिंग और कस्टम DNS।
+
+      - विज्ञापनों, ट्रैकर्स और ज्ञात मैलवेयर व बॉटनेट पतों को ब्लॉक करना।
+
+      - कोई विज्ञापन नहीं। कोई लॉग नहीं। ऐप और सर्वर का सोर्स कोड GitHub पर।
+
+      - स्वतंत्र रूप से ऑडिट किया गया। Cure53 ने नवंबर 2026 में connect प्रोटोकॉल, डेटा प्लेन, सेशन एन्क्रिप्शन और पीयर पहचान का ऑडिट किया, और सभी निष्कर्ष ठीक किए गए और Cure53 ने उनकी पुष्टि की: https://ur.io/audit
+
+      URnetwork रोज़ाना डेटा सीमा के साथ मुफ़्त है। UR Pro में ज़्यादा डेटा, होस्ट की गई प्रॉक्सी, WireGuard और OpenVPN प्रोफ़ाइल, और एक SOCKS प्रॉक्सी जुड़ जाते हैं।
+
+      URnetwork आपके डिवाइस का ट्रैफ़िक नेटवर्क के ज़रिए भेजने के लिए VpnService का इस्तेमाल करता है। प्रदाता के रूप में अपना कनेक्शन शेयर करना वैकल्पिक है और जब तक आप इसे चालू नहीं करते, यह बंद रहता है।
+
+      जो प्रदाता कमाई करना चुनते हैं, वे “आय” में एक बाहरी Bittensor वॉलेट लिंक करते हैं, जहाँ कमाई SN25 स्टेक के रूप में दी जाती है। हम आपके वॉलेट की कस्टडी नहीं रखते और ऐप के भीतर स्वैप की सुविधा नहीं देते।
+
+      उपयोग की शर्तें: https://ur.io/terms
+      गोपनीयता नीति: https://ur.io/privacy
+  id:
+    title: "URnetwork"
+    shortDescription: "Jaringan Privasi: enkripsi untuk seluruh internet, digerakkan oleh orang-orang"
+    fullDescription: |-
+      Jaringan Privasi
+
+      Enkripsi untuk seluruh internet, digerakkan oleh orang-orang, tersedia di semua platform utama.
+
+      Lalu lintas Anda dienkripsi di perangkat Anda dan dirutekan melalui jaringan mesh node komunitas. Tidak ada satu node pun yang melihat jalur lengkapnya. Kami tidak menyimpan log.
+
+      VPN tradisional meminta Anda memercayakan lalu lintas Anda kepadanya. URnetwork membagi kepercayaan itu di antara dua pihak relai. Secara default, exit yang dijalankan komunitas tidak pernah melihat IP Anda. Server URnetwork mengetahui akun Anda, tetapi dengan segel aktif, server tidak dapat membaca lalu lintas Anda.
+
+      Dengan URnetwork Anda mendapatkan:
+
+      - Akses melalui penyedia komunitas di banyak pilihan negara.
+
+      - Enkripsi pasca-kuantum antara Anda dan penyedia terdesentralisasi.
+
+      - Split tunneling dan DNS khusus.
+
+      - Pemblokiran iklan, pelacak, serta alamat malware dan botnet yang dikenal.
+
+      - Tanpa iklan. Tanpa log. Kode sumber aplikasi dan server ada di GitHub.
+
+      - Diaudit secara independen. Cure53 mengaudit protokol connect, data plane, enkripsi sesi, dan identitas peer pada November 2026, dan semua temuan telah diperbaiki serta diverifikasi oleh Cure53: https://ur.io/audit
+
+      URnetwork gratis dengan jatah data harian. UR Pro menambahkan lebih banyak data, proxy terhosting, profil WireGuard dan OpenVPN, serta proxy SOCKS.
+
+      URnetwork menggunakan VpnService untuk merutekan lalu lintas perangkat Anda melalui jaringan. Berbagi koneksi Anda sendiri sebagai penyedia bersifat opsional dan tetap nonaktif kecuali Anda mengaktifkannya.
+
+      Penyedia yang memilih untuk menghasilkan pendapatan menautkan dompet Bittensor eksternal di Pendapatan, tempat pendapatan dibayarkan sebagai stake SN25. Kami tidak menjadi kustodian dompet Anda dan tidak memfasilitasi swap di dalam aplikasi.
+
+      Ketentuan Penggunaan: https://ur.io/terms
+      Kebijakan Privasi: https://ur.io/privacy
+  it-IT:
+    title: "URnetwork"
+    shortDescription: "La rete della privacy: crittografia per tutto Internet, alimentata dalle persone"
+    fullDescription: |-
+      La rete della privacy
+
+      Crittografia per tutto Internet, alimentata dalle persone, disponibile su tutte le principali piattaforme.
+
+      Il tuo traffico viene crittografato sul tuo dispositivo e instradato attraverso una rete mesh di nodi della community. Nessun singolo nodo vede l'intero percorso. Non conserviamo log.
+
+      Una VPN tradizionale ti chiede di affidarle il tuo traffico. URnetwork divide questa fiducia tra due parti di inoltro. Per impostazione predefinita, l'uscita gestita dalla community non vede mai il tuo IP. Il server di URnetwork conosce il tuo account, ma con il sigillo attivo non può leggere il tuo traffico.
+
+      Con URnetwork ottieni:
+
+      - Accesso tramite provider della community in un'ampia selezione di paesi.
+
+      - Crittografia post-quantistica tra te e i provider decentralizzati.
+
+      - Split tunneling e DNS personalizzato.
+
+      - Blocco di pubblicità, tracker e indirizzi noti di malware e botnet.
+
+      - Niente pubblicità. Niente log. Codice sorgente dell'app e del server su GitHub.
+
+      - Sottoposto ad audit indipendente. A novembre 2026 Cure53 ha sottoposto ad audit il protocollo connect, il piano dati, la crittografia delle sessioni e l'identità dei peer, e tutti i rilievi sono stati corretti e verificati da Cure53: https://ur.io/audit
+
+      URnetwork è gratuito con una quota giornaliera di dati. UR Pro aggiunge più dati, proxy ospitati, profili WireGuard e OpenVPN e un proxy SOCKS.
+
+      URnetwork usa VpnService per instradare il traffico del tuo dispositivo attraverso la rete. Condividere la tua connessione come provider è facoltativo e resta disattivato finché non lo attivi.
+
+      I provider che scelgono di guadagnare collegano un portafoglio Bittensor esterno in Guadagni, dove i guadagni vengono pagati come stake su SN25. Non abbiamo la custodia del tuo portafoglio e non facilitiamo scambi all'interno dell'app.
+
+      Termini di utilizzo: https://ur.io/terms
+      Informativa sulla privacy: https://ur.io/privacy
+  ja-JP:
+    title: "URnetwork"
+    shortDescription: "プライバシーネットワーク：インターネット全体を暗号化、人々の力で"
+    fullDescription: |-
+      プライバシーネットワーク
+
+      インターネット全体を暗号化。人々の力で動き、主要なすべてのプラットフォームで使えます。
+
+      通信はお使いのデバイス上で暗号化され、コミュニティのノードによるメッシュを経由して転送されます。経路全体を把握できる単独のノードはありません。ログは保存しません。
+
+      従来の VPN では、通信をその VPN に任せて信頼する必要があります。URnetwork はその信頼を中継役の二者に分けます。初期設定では、コミュニティが運営する出口からお使いの IP が見えることはありません。URnetwork のサーバーはお使いのアカウントを把握していますが、密封をオンにしていれば通信を読み取ることはできません。
+
+      URnetwork でできること：
+
+      - 幅広い国々のコミュニティのプロバイダーを通じたアクセス。
+
+      - お使いのデバイスと分散型プロバイダーとの間のポスト量子暗号。
+
+      - スプリットトンネリングとカスタム DNS。
+
+      - 広告、トラッカー、既知のマルウェアやボットネットのアドレスのブロック。
+
+      - 広告なし。ログなし。アプリとサーバーのソースコードは GitHub で公開。
+
+      - 独立監査済み。Cure53 が 2026 年 11 月に connect プロトコル、データプレーン、セッション暗号化、ピアの識別を監査し、指摘事項はすべて修正され、Cure53 によって検証されました：https://ur.io/audit
+
+      URnetwork は毎日のデータ枠つきで無料です。UR Pro では、より多くのデータ、ホスト型プロキシ、WireGuard と OpenVPN のプロファイル、SOCKS プロキシが加わります。
+
+      URnetwork は VpnService を使って、デバイスの通信をネットワーク経由で転送します。プロバイダーとして自分の接続を共有するかどうかは任意で、オンにしない限りオフのままです。
+
+      収益を得ることを選んだプロバイダーは「収益」で外部の Bittensor ウォレットを連携し、収益は SN25 のステーク（stake）として支払われます。私たちはウォレットを預かることはなく、アプリ内でスワップを仲介することもありません。
+
+      利用規約：https://ur.io/terms
+      プライバシーポリシー：https://ur.io/privacy
+  ko-KR:
+    title: "URnetwork"
+    shortDescription: "프라이버시 네트워크: 사람들의 힘으로 움직이는 인터넷 전체 암호화"
+    fullDescription: |-
+      프라이버시 네트워크
+
+      사람들의 힘으로 움직이는 인터넷 전체 암호화를 모든 주요 플랫폼에서 사용할 수 있습니다.
+
+      트래픽은 기기에서 암호화된 뒤 커뮤니티 노드로 이루어진 메시를 거쳐 전달됩니다. 전체 경로를 볼 수 있는 단일 노드는 없습니다. 저희는 로그를 보관하지 않습니다.
+
+      기존 VPN은 트래픽을 믿고 맡기라고 요구합니다. URnetwork는 그 신뢰를 두 중계 당사자에게 나눕니다. 기본적으로 커뮤니티가 운영하는 출구가 사용자의 IP를 보는 일은 없습니다. URnetwork 서버는 사용자의 계정을 알지만, 봉인을 켜면 트래픽을 읽을 수 없습니다.
+
+      URnetwork로 누릴 수 있는 것:
+
+      - 폭넓은 국가의 커뮤니티 제공자를 통한 접속.
+
+      - 사용자와 탈중앙화 제공자 사이의 포스트 양자 암호화.
+
+      - 스플릿 터널링과 사용자 지정 DNS.
+
+      - 광고, 트래커, 알려진 멀웨어 및 봇넷 주소 차단.
+
+      - 광고 없음. 로그 없음. 앱과 서버 소스 코드는 GitHub에 공개.
+
+      - 독립 감사 완료. Cure53이 2026년 11월에 connect 프로토콜, 데이터 플레인, 세션 암호화, 피어 신원을 감사했으며, 모든 발견 사항은 수정되었고 Cure53이 검증했습니다: https://ur.io/audit
+
+      URnetwork는 매일 제공되는 데이터 한도 안에서 무료입니다. UR Pro는 더 많은 데이터, 호스팅 프록시, WireGuard 및 OpenVPN 프로필, SOCKS 프록시를 추가합니다.
+
+      URnetwork는 VpnService를 사용해 기기 트래픽을 네트워크를 통해 전달합니다. 제공자로서 내 연결을 공유하는 기능은 선택 사항이며, 직접 켜지 않는 한 꺼진 상태로 유지됩니다.
+
+      수익 창출을 선택한 제공자는 '수익'에서 외부 Bittensor 지갑을 연결하며, 수익은 SN25 스테이크(stake)로 지급됩니다. 저희는 지갑을 보관하지 않으며 앱 내에서 스왑을 중개하지 않습니다.
+
+      이용약관: https://ur.io/terms
+      개인정보처리방침: https://ur.io/privacy
+  pl-PL:
+    title: "URnetwork"
+    shortDescription: "Sieć prywatności: szyfrowanie całego internetu, napędzane przez ludzi"
+    fullDescription: |-
+      Sieć prywatności
+
+      Szyfrowanie całego internetu, napędzane przez ludzi, dostępne na wszystkich głównych platformach.
+
+      Twój ruch jest szyfrowany na twoim urządzeniu i kierowany przez sieć węzłów społeczności. Żaden pojedynczy węzeł nie widzi całej trasy. Nie przechowujemy logów.
+
+      Tradycyjny VPN prosi cię o powierzenie mu swojego ruchu. URnetwork dzieli to zaufanie między dwie strony przekazujące. Domyślnie węzeł wyjściowy prowadzony przez społeczność nigdy nie widzi twojego IP. Serwer URnetwork zna twoje konto, ale przy włączonym zapieczętowaniu nie może odczytać twojego ruchu.
+
+      Z URnetwork zyskujesz:
+
+      - Dostęp przez dostawców ze społeczności w szerokim wyborze krajów.
+
+      - Szyfrowanie postkwantowe między tobą a zdecentralizowanymi dostawcami.
+
+      - Tunelowanie dzielone (split tunneling) i własny DNS.
+
+      - Blokowanie reklam, trackerów oraz znanych adresów złośliwego oprogramowania i botnetów.
+
+      - Bez reklam. Bez logów. Kod źródłowy aplikacji i serwera na GitHubie.
+
+      - Niezależnie audytowany. W listopadzie 2026 roku Cure53 przeprowadziła audyt protokołu connect, płaszczyzny danych, szyfrowania sesji i tożsamości węzłów równorzędnych, a wszystkie ustalenia zostały naprawione i zweryfikowane przez Cure53: https://ur.io/audit
+
+      URnetwork jest bezpłatny z dziennym limitem danych. UR Pro dodaje więcej danych, hostowane serwery proxy, profile WireGuard i OpenVPN oraz proxy SOCKS.
+
+      URnetwork używa VpnService do kierowania ruchu z twojego urządzenia przez sieć. Udostępnianie własnego połączenia jako dostawca jest opcjonalne i pozostaje wyłączone, dopóki go nie włączysz.
+
+      Dostawcy, którzy zdecydują się zarabiać, łączą zewnętrzny portfel Bittensor w sekcji Zarobki, gdzie zarobki są wypłacane jako stake w SN25. Nie jesteśmy powiernikiem twojego portfela i nie pośredniczymy w wymianach w aplikacji.
+
+      Warunki korzystania: https://ur.io/terms
+      Polityka prywatności: https://ur.io/privacy
+  pt-BR:
+    title: "URnetwork"
+    shortDescription: "A rede da privacidade: criptografia de toda a internet, impulsionada por pessoas"
+    fullDescription: |-
+      A rede da privacidade
+
+      Criptografia de toda a internet, impulsionada por pessoas, disponível em todas as principais plataformas.
+
+      Seu tráfego é criptografado no seu dispositivo e roteado por uma malha de nós da comunidade. Nenhum nó, sozinho, vê o caminho completo. Não guardamos registros.
+
+      Uma VPN tradicional pede que você confie seu tráfego a ela. A URnetwork divide essa confiança entre duas partes de retransmissão. Por padrão, a saída operada pela comunidade nunca vê seu IP. O servidor da URnetwork conhece sua conta, mas, com a selagem ativada, não consegue ler seu tráfego.
+
+      Com a URnetwork você tem:
+
+      - Acesso por meio de provedores da comunidade em uma grande seleção de países.
+
+      - Criptografia pós-quântica entre você e provedores descentralizados.
+
+      - Tunelamento dividido e DNS personalizado.
+
+      - Bloqueio de anúncios, rastreadores e endereços conhecidos de malware e botnets.
+
+      - Sem anúncios. Sem registros. Código-fonte do app e do servidor no GitHub.
+
+      - Auditada de forma independente. A Cure53 auditou o protocolo connect, o plano de dados, a criptografia de sessão e a identidade dos pares em novembro de 2026, e todas as descobertas foram corrigidas e verificadas pela Cure53: https://ur.io/audit
+
+      A URnetwork é gratuita com uma cota diária de dados. O UR Pro adiciona mais dados, proxies hospedados, perfis WireGuard e OpenVPN e um proxy SOCKS.
+
+      A URnetwork usa o VpnService para rotear o tráfego do seu dispositivo pela rede. Compartilhar sua própria conexão como provedor é opcional e fica desativado a menos que você o ative.
+
+      Os provedores que optam por ganhar vinculam uma carteira Bittensor externa em Ganhos, onde os ganhos são pagos como stake em SN25. Não temos a custódia da sua carteira nem facilitamos trocas dentro do app.
+
+      Termos de Uso: https://ur.io/terms
+      Política de Privacidade: https://ur.io/privacy
+  pt-PT:
+    title: "URnetwork"
+    shortDescription: "A rede da privacidade: encriptação de toda a internet, impulsionada por pessoas"
+    fullDescription: |-
+      A rede da privacidade
+
+      Encriptação de toda a internet, impulsionada por pessoas, disponível em todas as principais plataformas.
+
+      O seu tráfego é encriptado no seu dispositivo e encaminhado através de uma malha de nós da comunidade. Nenhum nó, por si só, vê o caminho completo. Não guardamos registos.
+
+      Uma VPN tradicional pede que lhe confie o seu tráfego. A URnetwork divide essa confiança entre duas partes de retransmissão. Por predefinição, a saída gerida pela comunidade nunca vê o seu IP. O servidor da URnetwork conhece a sua conta, mas, com a selagem ativada, não consegue ler o seu tráfego.
+
+      Com a URnetwork tem:
+
+      - Acesso através de fornecedores da comunidade numa grande seleção de países.
+
+      - Encriptação pós-quântica entre si e os fornecedores descentralizados.
+
+      - Túnel dividido e DNS personalizado.
+
+      - Bloqueio de anúncios, rastreadores e endereços conhecidos de malware e botnets.
+
+      - Sem anúncios. Sem registos. Código-fonte da aplicação e do servidor no GitHub.
+
+      - Auditada de forma independente. A Cure53 auditou o protocolo connect, o plano de dados, a encriptação de sessões e a identidade dos pares em novembro de 2026, e todas as conclusões foram corrigidas e verificadas pela Cure53: https://ur.io/audit
+
+      A URnetwork é gratuita com uma quota diária de dados. O UR Pro acrescenta mais dados, proxies alojados, perfis WireGuard e OpenVPN e um proxy SOCKS.
+
+      A URnetwork utiliza o VpnService para encaminhar o tráfego do seu dispositivo através da rede. Partilhar a sua própria ligação como fornecedor é opcional e fica desligado a não ser que o ative.
+
+      Os fornecedores que optam por ganhar associam uma carteira Bittensor externa em Ganhos, onde os ganhos são pagos como stake em SN25. Não temos a custódia da sua carteira nem facilitamos trocas dentro da aplicação.
+
+      Termos de Utilização: https://ur.io/terms
+      Política de Privacidade: https://ur.io/privacy
+  th:
+    title: "URnetwork"
+    shortDescription: "เครือข่ายความเป็นส่วนตัว: เข้ารหัสทั้งอินเทอร์เน็ต ขับเคลื่อนโดยผู้คน"
+    fullDescription: |-
+      เครือข่ายความเป็นส่วนตัว
+
+      การเข้ารหัสทั้งอินเทอร์เน็ต ขับเคลื่อนโดยผู้คน ใช้งานได้บนแพลตฟอร์มหลักทุกแพลตฟอร์ม
+
+      ทราฟฟิกของคุณถูกเข้ารหัสบนอุปกรณ์ของคุณ และส่งผ่านเครือข่ายแบบเมชของโหนดจากชุมชน ไม่มีโหนดใดเพียงโหนดเดียวที่เห็นเส้นทางทั้งหมด เราไม่เก็บล็อก
+
+      VPN แบบดั้งเดิมขอให้คุณไว้ใจและมอบทราฟฟิกของคุณให้ URnetwork แบ่งความไว้วางใจนั้นออกเป็นสองฝ่ายที่ทำหน้าที่รีเลย์ โดยค่าเริ่มต้น ทางออกที่ชุมชนเป็นผู้ดูแลจะไม่มีวันเห็น IP ของคุณ เซิร์ฟเวอร์ของ URnetwork รู้จักบัญชีของคุณ แต่เมื่อเปิดการปิดผนึกไว้ เซิร์ฟเวอร์จะอ่านทราฟฟิกของคุณไม่ได้
+
+      สิ่งที่คุณได้รับจาก URnetwork:
+
+      - การเข้าถึงผ่านผู้ให้บริการจากชุมชนในประเทศต่าง ๆ ให้เลือกมากมาย
+
+      - การเข้ารหัสแบบโพสต์ควอนตัมระหว่างคุณกับผู้ให้บริการแบบกระจายศูนย์
+
+      - Split tunneling และ DNS ที่กำหนดเอง
+
+      - การบล็อกโฆษณา ตัวติดตาม และที่อยู่ของมัลแวร์และบอตเน็ตที่รู้จัก
+
+      - ไม่มีโฆษณา ไม่มีล็อก ซอร์สโค้ดของแอปและเซิร์ฟเวอร์อยู่บน GitHub
+
+      - ผ่านการตรวจสอบโดยอิสระ Cure53 ได้ตรวจสอบโปรโตคอล connect ระนาบข้อมูล (data plane) การเข้ารหัสเซสชัน และตัวตนของเพียร์ เมื่อเดือนพฤศจิกายน 2026 และข้อค้นพบทั้งหมดได้รับการแก้ไขและยืนยันโดย Cure53 แล้ว: https://ur.io/audit
+
+      URnetwork ใช้งานได้ฟรีพร้อมโควตาข้อมูลรายวัน UR Pro เพิ่มข้อมูลมากขึ้น พร็อกซีที่โฮสต์ไว้ โปรไฟล์ WireGuard และ OpenVPN และพร็อกซี SOCKS
+
+      URnetwork ใช้ VpnService เพื่อกำหนดเส้นทางทราฟฟิกของอุปกรณ์ผ่านเครือข่าย การแชร์การเชื่อมต่อของคุณเองในฐานะผู้ให้บริการเป็นตัวเลือก และจะปิดอยู่จนกว่าคุณจะเปิดเอง
+
+      ผู้ให้บริการที่เลือกสร้างรายได้จะเชื่อมโยงกระเป๋าเงิน Bittensor ภายนอกในส่วน “การสร้างรายได้” ซึ่งรายได้จะจ่ายในรูปแบบ stake บน SN25 เราไม่ได้เป็นผู้รับฝากกระเป๋าเงินของคุณ และไม่ได้อำนวยความสะดวกในการแลกเปลี่ยนเหรียญภายในแอป
+
+      ข้อกำหนดการใช้งาน: https://ur.io/terms
+      นโยบายความเป็นส่วนตัว: https://ur.io/privacy
+  tr-TR:
+    title: "URnetwork"
+    shortDescription: "Gizlilik Ağı: insanların gücüyle tüm internet için şifreleme"
+    fullDescription: |-
+      Gizlilik Ağı
+
+      İnsanların gücüyle tüm internet için şifreleme, tüm büyük platformlarda kullanılabilir.
+
+      Trafiğiniz cihazınızda şifrelenir ve topluluk düğümlerinden oluşan bir ağ üzerinden yönlendirilir. Hiçbir düğüm tek başına yolun tamamını görmez. Kayıt tutmuyoruz.
+
+      Geleneksel bir VPN, trafiğinizi ona emanet etmenizi ister. URnetwork bu güveni iki aktarıcı taraf arasında böler. Varsayılan olarak, topluluğun işlettiği çıkış noktası IP adresinizi hiçbir zaman görmez. URnetwork sunucusu hesabınızı bilir, ancak mühür açıkken trafiğinizi okuyamaz.
+
+      URnetwork ile şunlara sahip olursunuz:
+
+      - Geniş bir ülke seçkisinde topluluk sağlayıcıları üzerinden erişim.
+
+      - Sizinle merkeziyetsiz sağlayıcılar arasında kuantum sonrası şifreleme.
+
+      - Bölünmüş tünel (split tunneling) ve özel DNS.
+
+      - Reklamların, izleyicilerin ve bilinen kötü amaçlı yazılım ve botnet adreslerinin engellenmesi.
+
+      - Reklam yok. Kayıt yok. Uygulama ve sunucu kaynak kodu GitHub'da.
+
+      - Bağımsız olarak denetlendi. Cure53, Kasım 2026'da connect protokolünü, veri düzlemini, oturum şifrelemesini ve eş kimliğini denetledi; tüm bulgular düzeltildi ve Cure53 tarafından doğrulandı: https://ur.io/audit
+
+      URnetwork, günlük veri hakkıyla ücretsizdir. UR Pro; daha fazla veri, barındırılan proxy'ler, WireGuard ve OpenVPN profilleri ve bir SOCKS proxy'si ekler.
+
+      URnetwork, cihazınızın trafiğini ağ üzerinden yönlendirmek için VpnService'i kullanır. Kendi bağlantınızı sağlayıcı olarak paylaşmak isteğe bağlıdır ve siz açmadıkça kapalı kalır.
+
+      Kazanç elde etmeyi seçen sağlayıcılar, Kazançlar bölümünde harici bir Bittensor cüzdanı bağlar; kazançlar SN25'te stake olarak ödenir. Cüzdanınız bizim emanetimizde değildir ve uygulama içinde takas işlemlerine aracılık etmiyoruz.
+
+      Kullanım Koşulları: https://ur.io/terms
+      Gizlilik Politikası: https://ur.io/privacy
+  vi:
+    title: "URnetwork"
+    shortDescription: "Mạng lưới quyền riêng tư: mã hóa toàn bộ internet, vận hành nhờ con người"
+    fullDescription: |-
+      Mạng lưới quyền riêng tư
+
+      Mã hóa toàn bộ internet, vận hành nhờ con người, có trên mọi nền tảng phổ biến.
+
+      Lưu lượng của bạn được mã hóa trên thiết bị và định tuyến qua một mạng lưới các nút cộng đồng. Không một nút đơn lẻ nào thấy toàn bộ đường đi. Chúng tôi không lưu nhật ký.
+
+      VPN truyền thống đòi hỏi bạn tin tưởng giao phó lưu lượng của mình cho nó. URnetwork chia sự tin tưởng đó cho hai bên chuyển tiếp. Theo mặc định, điểm thoát do cộng đồng vận hành không bao giờ thấy IP của bạn. Máy chủ của URnetwork biết tài khoản của bạn, nhưng khi bật niêm phong, máy chủ không thể đọc lưu lượng của bạn.
+
+      Với URnetwork, bạn có:
+
+      - Truy cập qua các nhà cung cấp cộng đồng tại nhiều quốc gia để lựa chọn.
+
+      - Mã hóa hậu lượng tử giữa bạn và các nhà cung cấp phi tập trung.
+
+      - Chia tách đường hầm (split tunneling) và DNS tùy chỉnh.
+
+      - Chặn quảng cáo, trình theo dõi và các địa chỉ phần mềm độc hại và botnet đã biết.
+
+      - Không quảng cáo. Không nhật ký. Mã nguồn ứng dụng và máy chủ trên GitHub.
+
+      - Được kiểm toán độc lập. Vào tháng 11 năm 2026, Cure53 đã kiểm toán giao thức connect, mặt phẳng dữ liệu, mã hóa phiên và định danh ngang hàng, và mọi phát hiện đều đã được khắc phục và được Cure53 xác minh: https://ur.io/audit
+
+      URnetwork miễn phí với hạn mức dữ liệu hằng ngày. UR Pro bổ sung thêm dữ liệu, proxy được lưu trữ, hồ sơ WireGuard và OpenVPN, và một proxy SOCKS.
+
+      URnetwork sử dụng VpnService để định tuyến lưu lượng thiết bị của bạn qua mạng. Việc chia sẻ kết nối của chính bạn với tư cách nhà cung cấp là tùy chọn và sẽ giữ ở trạng thái tắt trừ khi bạn bật lên.
+
+      Những nhà cung cấp chọn kiếm thu nhập sẽ liên kết một ví Bittensor bên ngoài trong mục Thu nhập, nơi thu nhập được trả dưới dạng stake SN25. Chúng tôi không lưu ký ví của bạn và không hỗ trợ hoán đổi trong ứng dụng.
+
+      Điều khoản sử dụng: https://ur.io/terms
+      Chính sách quyền riêng tư: https://ur.io/privacy
