@@ -2,10 +2,10 @@ description: "Plan picker: the terms line under the button for the yearly plan w
 source: "%lld days free, then %@/year. Cancel anytime."
 deprecated:
   - linux
-  - windows
 platforms:
   - android
   - apple
+  - windows
   - site
 placeholders:
   - name: days
