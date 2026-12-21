@@ -224,7 +224,7 @@ class PlayTest(unittest.TestCase):
         for loc, l in self.d["listings"].items():
             full = l["fullDescription"]
             self.assertEqual(shape(full), src, loc)
-            # "The Privacy Network": the heading opens the short description.
+            # "Privacy rebuilt": the heading opens the short description.
             heading = full.split("\n", 1)[0]
             self.assertTrue(l["shortDescription"].startswith(heading), loc)
 
