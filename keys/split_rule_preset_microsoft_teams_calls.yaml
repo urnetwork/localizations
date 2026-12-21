@@ -1,6 +1,7 @@
 description: "Split rules preset: Microsoft Teams call media, from the address ranges Microsoft publishes for routing it outside a VPN. Keep the product name Microsoft Teams unchanged."
 source: "Microsoft Teams calls"
 platforms:
+  - android
   - apple
   - linux
 localizations:

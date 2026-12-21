@@ -1,6 +1,7 @@
 description: "Split rule editor: description of the Route through VPN mode (the default). A pin is the Keep on one provider mode."
 source: "The default: selected hosts use the tunnel with no pin."
 platforms:
+  - android
   - apple
 localizations:
   ar: "الافتراضي: يستخدم المضيفون المحددون النفق دون تثبيت."

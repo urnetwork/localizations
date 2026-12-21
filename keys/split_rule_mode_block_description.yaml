@@ -1,6 +1,7 @@
 description: "Split rule editor: description of the Block mode; a block covers the network cluster the hosts belong to."
 source: "Selected hosts are blocked, with the whole network cluster they belong to."
 platforms:
+  - android
   - apple
 localizations:
   ar: "تُحظر المضيفات المحددة مع مجموعة الشبكة التي تنتمي إليها بالكامل."
