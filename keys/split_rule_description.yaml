@@ -3,9 +3,9 @@ description_auto: true
 source: "Selected hosts are routed locally and bypass the tunnel."
 deprecated:
   - apple
+  - linux
 platforms:
   - apple
-  - linux
   - windows
 localizations:
   ar: "يتم توجيه المضيفين المحددين محليًا لتجاوز النفق."
