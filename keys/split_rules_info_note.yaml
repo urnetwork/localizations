@@ -2,9 +2,9 @@ description: "transfer stats and split rules"
 source: "Exclusions apply to the whole co-associated network cluster, so related traffic is caught together."
 deprecated:
   - apple
+  - linux
 platforms:
   - apple
-  - linux
   - windows
 localizations:
   ar: "تنطبق الاستثناءات على مجموعة الشبكة المرتبطة بالكامل، لذا يتم استثناء حركة المرور ذات الصلة معًا."
