@@ -1,7 +1,8 @@
 description: "Shown in the payment-problem dialog when the Stripe payment sheet reports a failure. The sheet's own error detail is appended by the caller."
 source: "Your payment could not be completed."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تعذّر إتمام دفعتك."
   cs: "Platbu se nepodařilo dokončit."
