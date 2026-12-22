@@ -1,5 +1,5 @@
 description: "The first line of the screen Change to yearly (title: buy_pro_change_to_yearly). {amount} is what the card is charged today, with its currency (for example $36.67)."
-source: "To pay today: {amount}"
+source: "To pay today: %@"
 platforms:
   - android
   - apple

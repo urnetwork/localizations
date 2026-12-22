@@ -1,5 +1,5 @@
 description: "The button of the screen Change to yearly. {amount} is what the card is charged today, with its currency (for example $36.67), the same as in plan_change_to_pay_today."
-source: "Pay {amount}"
+source: "Pay %@"
 platforms:
   - android
   - apple

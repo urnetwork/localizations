@@ -1,5 +1,5 @@
 description: "The second line of the screen Change to yearly: how much less is paid today, because the month already paid for has days left. {amount} is that reduction, with its currency (for example $3.33). Your month = the current month of the monthly plan."
-source: "We took off {amount} for the unused days of your month."
+source: "We took off %@ for the unused days of your month."
 platforms:
   - android
   - apple

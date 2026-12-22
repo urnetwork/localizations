@@ -1,5 +1,5 @@
 description: "The third line of the screen Change to yearly. {date} is the day the year being bought ends (for example Dec 22, 2027), and {price} the yearly price charged then, with its currency. Your year = the year of Pro being bought."
-source: "Your year ends on {date}, then renews at {price} a year."
+source: "Your year ends on %@, then renews at %@ a year."
 platforms:
   - android
   - apple
