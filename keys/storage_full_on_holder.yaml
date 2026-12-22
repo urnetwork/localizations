@@ -2,6 +2,7 @@ description: "Storage's notice (ST2 in DESIGN-UI.md): the device {holder} that h
 source: "Storage full on {holder}"
 platforms:
   - android
+  - site
 placeholders:
   - name: holder
     type: string

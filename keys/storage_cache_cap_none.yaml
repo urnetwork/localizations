@@ -2,6 +2,7 @@ description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): another device hol
 source: "This device's cache: {size}, with no cap"
 platforms:
   - android
+  - site
 placeholders:
   - name: size
     type: string
