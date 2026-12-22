@@ -12,7 +12,7 @@ const flow = loadStore().filter((k) => /^(top200_claim|bittensor_convert)_/.test
 const forms = (v) => (typeof v === "string" ? [v] : Object.values(v));
 
 test("every text is tagged for the four apps and written in every locale", () => {
-	assert.ok(flow.length >= 98, `${flow.length} keys`);
+	assert.ok(flow.length >= 105, `${flow.length} keys`);
 	for (const k of flow) {
 		assert.deepEqual([...k.platforms].sort(), [...APPS].sort(), k.id);
 		assert.deepEqual(Object.keys(k.localizations).sort(), [...LOCALES].sort(), k.id);
@@ -37,4 +37,10 @@ test("no text names one platform's key store or device", () => {
 	for (const k of flow)
 		for (const [l, v] of Object.entries(k.localizations))
 			for (const s of forms(v)) assert.doesNotMatch(s, /keychain|keystore|credential locker|secret service|iphone/i, `${k.id}[${l}]`);
+});
+
+test("the bound spot's line says in every locale that a binding ends after 12 epochs", () => {
+	const line = loadStore().find((k) => k.id === "top200_bound_detail");
+	assert.deepEqual(Object.keys(line.localizations).sort(), [...LOCALES].sort());
+	for (const [l, v] of Object.entries(line.localizations)) assert.match(v, /12/, l);
 });
