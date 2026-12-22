@@ -1,6 +1,10 @@
 description: "Banner in the plan card after a payment with crypto was credited, for someone who already paid for Pro another way. The other plan is paid with Gamma, a Bittensor payment feature, and still renews; the button below is other_plan_cancel. 'It' is the other plan. Keep Gamma and Pro as they are."
 source: "You have two active payments for Pro. Your crypto payment arrived, but your Gamma plan still renews. Cancel it so you aren't charged again."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
 localizations:
   ar: "لديك دفعتان نشطتان لـ Pro. وصلت دفعتك بالعملات المشفّرة، لكن خطتك المدفوعة عبر Gamma ما زالت تتجدد. ألغِها كي لا يتم تحصيل رسوم منك مرة أخرى."
