@@ -23,3 +23,14 @@ for (const [picker, [run, english]] of Object.entries(SAME)) {
 		}
 	});
 }
+
+// The strengths' former names, which HSTR-2 keeps out of every shipped string. The one other use of either word is the
+// guided review of a DMARC policy.
+const FORMER = /\b(guided|lean)\b/i;
+
+test("no string names a harness strength by a former name", () => {
+	const named = [...byId.values()]
+		.filter((k) => FORMER.test(JSON.stringify(k.localizations.en)) && !/policy|DMARC/.test(JSON.stringify(k.localizations.en)))
+		.map((k) => k.id);
+	assert.deepEqual(named, []);
+});
