@@ -179,6 +179,27 @@ test("the extension has the apps' words for the trial, its price and a payment o
 	}
 });
 
+// The welcome offer in that step, as in the apps: what it takes off the first
+// year, and until when.
+test("the extension has the apps' words for the welcome offer", () => {
+	const web = loadAllKeys();
+	const EN = {
+		welcome_offer_eyebrow: "Welcome offer",
+		offer_percent_off_first_year: "{percent}% off your first year",
+		offer_available_until: "Available until {date}",
+		offer_cta_start_trial_percent_off: "Start free trial with {percent}% off your first year",
+	};
+	for (const [id, en] of Object.entries(EN)) {
+		assert.ok(web[id], `${id} reaches the extension`);
+		assert.equal(web[id].localizations.en, en, id);
+		for (const locale of LOCALES) {
+			const value = web[id].localizations[locale];
+			assert.ok(value?.trim(), `${id}[${locale}]`);
+			for (const token of en.match(/\{\w+\}/g) ?? []) assert.ok(value.includes(token), `${id}[${locale}] keeps ${token}: ${value}`);
+		}
+	}
+});
+
 // Its sign-in screen shows them too; an untagged key is an empty line there.
 test("the extension's sign-in screen has its words", () => {
 	const web = loadAllKeys();
