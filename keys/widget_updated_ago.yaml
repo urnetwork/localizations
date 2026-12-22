@@ -3,6 +3,7 @@ source: "Updated %@"
 platforms:
   - apple
   - android
+  - linux
 placeholders:
   - name: time
     type: string
