@@ -1,0 +1,43 @@
+description: "Convert SN25α to TAO screen, under bittensor_convert_done_title. Both amounts come with their unit, like 5 SN25α and 0.0208 TAO."
+source: "%@ became %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: sold
+    type: string
+  - name: received
+    type: string
+localizations:
+  ar: "أصبح {sold} الآن {received}."
+  cs: "Převedeno: {sold} na {received}."
+  de: "Aus {sold} wurden {received}."
+  el: "{sold} έγιναν {received}."
+  en: "{sold} became {received}."
+  es: "{sold} se convirtieron en {received}."
+  es-419: "{sold} se convirtieron en {received}."
+  es-MX: "{sold} se convirtieron en {received}."
+  fa: "{sold} به {received} تبدیل شد."
+  fr: "{sold} sont devenus {received}."
+  he: "{sold} הפכו ל-{received}."
+  hi: "{sold} बदलकर {received} हो गया।"
+  id: "{sold} menjadi {received}."
+  it: "{sold} sono diventati {received}."
+  ja: "{sold} が {received} になりました。"
+  ko: "{sold}가 {received}로 전환되었습니다."
+  nl: "{sold} is {received} geworden."
+  pl: "Zamieniono {sold} na {received}."
+  pt: "{sold} foram convertidos em {received}."
+  pt-BR: "{sold} foram convertidos em {received}."
+  pt-PT: "{sold} foram convertidos em {received}."
+  ru: "{sold} конвертировано в {received}."
+  sv: "{sold} blev {received}."
+  sw: "{sold} zimekuwa {received}."
+  th: "{sold} กลายเป็น {received}"
+  tr: "{sold}, {received} oldu."
+  uk: "{sold} конвертовано в {received}."
+  vi: "{sold} đã thành {received}."
+  zh: "{sold} 已变为 {received}。"
+  zh-HK: "{sold} 已變為 {received}。"
