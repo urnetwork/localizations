@@ -179,6 +179,20 @@ test("the extension has the apps' words for the trial, its price and a payment o
 	}
 });
 
+// Its sign-in screen shows them too; an untagged key is an empty line there.
+test("the extension's sign-in screen has its words", () => {
+	const web = loadAllKeys();
+	for (const [id, en] of Object.entries({
+		stay_completely_private_and_anonymous: "Stay completely private and anonymous",
+		with_urnetwork: "with URnetwork",
+		or: "or",
+	})) {
+		assert.ok(web[id], `${id} reaches the extension`);
+		assert.equal(web[id].localizations.en, en, id);
+		for (const locale of LOCALES) assert.ok(web[id].localizations[locale]?.trim(), `${id}[${locale}]`);
+	}
+});
+
 // No string of the change promises a date, a price or a trial length: digits
 // appear only in Pro's data, in the names of what it adds, and in the hint that
 // WireGuard takes up to 30 minutes to come back.
