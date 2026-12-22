@@ -2,6 +2,8 @@ description: "Account Settings, pending approvals for the enrolled device. Pendi
 source: "Pending approvals"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "الموافقات المعلقة"
   cs: "Čekající schválení"

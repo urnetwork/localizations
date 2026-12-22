@@ -179,8 +179,9 @@ npm run gen:apple
 
 which refuses a key Apple already has: that one is looked up by its English.
 
-`AppShortcuts` holds the phrases Siri matches to run an App Shortcut (`Shortcuts.swift`'s `AppShortcutsProvider`), which Apple
-reads only from a table of that name. It is generated as one
+`AppShortcuts` holds the phrases Siri matches to run an App Shortcut
+(`Shortcuts.swift`'s `AppShortcutsProvider`), which Apple reads only from a
+table of that name. It is generated as one
 `AppShortcuts.strings` per language (`<locale>.lproj/`, next to
 `Localizable.xcstrings`): its String Catalog form, `AppShortcuts.xcstrings`,
 needs an iOS 17 deployment target, and the app deploys to iOS 16.
