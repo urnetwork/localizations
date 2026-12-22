@@ -1,0 +1,42 @@
+description: "Asking before a choice about a company that sells answers of AI models (T60 in DESIGN-UI.md): the title of the question before the network uses a stopped one again; {provider} is its name."
+source: "Use {provider} again?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "هل تريد استخدام {provider} مجددًا؟"
+  cs: "Znovu používat {provider}?"
+  de: "{provider} wieder verwenden?"
+  el: "Χρήση του {provider} ξανά;"
+  en: "Use {provider} again?"
+  es: "¿Volver a usar {provider}?"
+  es-419: "¿Volver a usar {provider}?"
+  es-MX: "¿Volver a usar {provider}?"
+  fa: "دوباره از {provider} استفاده شود؟"
+  fr: "Utiliser à nouveau {provider} ?"
+  he: "להשתמש שוב ב-{provider}?"
+  hi: "{provider} का फिर से उपयोग करें?"
+  id: "Gunakan {provider} lagi?"
+  it: "Usare di nuovo {provider}?"
+  ja: "{provider}を再び使用しますか？"
+  ko: "{provider}을(를) 다시 사용할까요?"
+  nl: "{provider} weer gebruiken?"
+  pl: "Znów używać {provider}?"
+  pt: "Usar {provider} novamente?"
+  pt-BR: "Usar {provider} novamente?"
+  pt-PT: "Voltar a usar {provider}?"
+  ru: "Снова использовать {provider}?"
+  sv: "Använda {provider} igen?"
+  sw: "Utumie {provider} tena?"
+  th: "ใช้ {provider} อีกครั้งไหม"
+  tr: "{provider} yeniden kullanılsın mı?"
+  uk: "Знову використовувати {provider}?"
+  vi: "Dùng lại {provider}?"
+  zh: "再次使用 {provider}？"
+  zh-HK: "再次使用 {provider}？"
