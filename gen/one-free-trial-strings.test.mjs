@@ -40,3 +40,9 @@ test("every app has the free trial's sentences, and Swift finds them", () => {
 		assert.deepEqual(appleConversions(key), (key.placeholders ?? []).map(() => "@"), `${id}: ${key.source}`);
 	}
 });
+
+test("the browser extension has the lines of its Pro step", () => {
+	for (const id of ["plan_terms_first_year_billed_today", "trial_rule_note", "trial_used_account_note"]) {
+		assert.ok(byId.get(id).platforms.includes("web"), id);
+	}
+});
