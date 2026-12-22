@@ -3,6 +3,7 @@ source: "{count} repos, {size} on {source} aren't on {destination} yet"
 platforms:
   - android
   - linux
+  - windows
 placeholders:
   - name: count
     type: int

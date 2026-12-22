@@ -3,6 +3,7 @@ source: "Moving to {destination}: {moved} of {total}"
 platforms:
   - android
   - linux
+  - windows
 placeholders:
   - name: destination
     type: string

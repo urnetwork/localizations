@@ -3,6 +3,7 @@ source: "{repo} is still only on {source}"
 platforms:
   - android
   - linux
+  - windows
 placeholders:
   - name: repo
     type: string
