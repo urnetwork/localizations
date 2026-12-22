@@ -245,7 +245,9 @@ test("the Pro emails do not count the free plan's hosted proxies", () => {
 		assert.equal(all[id].source, all[id].localizations.en, id);
 		for (const locale of LOCALES) {
 			const value = all[id].localizations[locale];
-			assert.doesNotMatch(value.replace("10 TiB", "").replace("20", ""), /\p{Nd}/u, `${id}[${locale}]: ${value}`);
+			// Japanese writes "a day" with a 1
+			const counts = value.replace("10 TiB", "").replace("20", "").replace("1日", "");
+			assert.doesNotMatch(counts, /\p{Nd}/u, `${id}[${locale}]: ${value}`);
 		}
 	}
 });
