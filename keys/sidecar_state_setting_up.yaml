@@ -2,8 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Setting up this device…"
 platforms:
   - android
-  - linux
+  - apple
   - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "جارٍ إعداد هذا الجهاز…"
   cs: "Nastavování tohoto zařízení…"

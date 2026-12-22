@@ -2,8 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Couldn't start on this device"
 platforms:
   - android
-  - linux
+  - apple
   - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "تعذّر البدء على هذا الجهاز"
   cs: "Na tomto zařízení se nepodařilo spustit"

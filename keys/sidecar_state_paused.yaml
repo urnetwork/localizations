@@ -2,8 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Paused while the app is in the background"
 platforms:
   - android
-  - linux
+  - apple
   - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "متوقف مؤقتًا أثناء عمل التطبيق في الخلفية"
   cs: "Pozastaveno, dokud je aplikace na pozadí"

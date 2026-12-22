@@ -2,8 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Off"
 platforms:
   - android
-  - linux
+  - apple
   - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "متوقف"
   cs: "Vypnuto"

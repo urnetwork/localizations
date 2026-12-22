@@ -2,8 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Signing this device in again…"
 platforms:
   - android
-  - linux
+  - apple
   - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "جارٍ تسجيل دخول هذا الجهاز من جديد…"
   cs: "Opětovné přihlašování tohoto zařízení…"
