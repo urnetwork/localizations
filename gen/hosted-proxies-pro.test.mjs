@@ -49,6 +49,11 @@ const KEYS = {
 		platforms: ["web", "site"],
 		kept: ["Pro", "{date}"],
 	},
+	extension_traffic_direct_now: {
+		en: "This browser's traffic now goes out directly, without URnetwork.",
+		platforms: ["web"],
+		kept: ["URnetwork"],
+	},
 	site_connect_free_app_title: { en: "Connect with the free app", platforms: ["site"], locales: SITE_LOCALES },
 	site_connect_free_app_body: {
 		en: "The URnetwork app is free, and it covers this whole device. Install it and sign in to this account to connect.",
