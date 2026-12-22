@@ -1,0 +1,41 @@
+description: "Top 200 screen of the one-tap claim, the confirmation before this device leaves the spot. It is this device. The date has a time too."
+source: "When the next epoch starts, on %@, it's out of the spot and in the pool. Your other devices stay in the spot."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "عندما تبدأ الفترة التالية ({date})، سيكون خارج المكان وفي المجمّع. وتبقى أجهزتك الأخرى في المكان."
+  cs: "Až začne další epocha ({date}), bude mimo místo a v poolu. Vaše ostatní zařízení v místě zůstanou."
+  de: "Wenn die nächste Epoche beginnt ({date}), ist es nicht mehr im Platz, sondern im Pool. Deine anderen Geräte bleiben im Platz."
+  el: "Όταν ξεκινήσει η επόμενη εποχή ({date}), θα είναι εκτός θέσης και στο pool. Οι άλλες συσκευές σας μένουν στη θέση."
+  en: "When the next epoch starts, on {date}, it's out of the spot and in the pool. Your other devices stay in the spot."
+  es: "Cuando empiece la próxima época ({date}), estará fuera del puesto y en el pool. Tus otros dispositivos siguen en el puesto."
+  es-419: "Cuando empiece la próxima época ({date}), estará fuera del lugar y en el pool. Tus otros dispositivos siguen en el lugar."
+  es-MX: "Cuando empiece la próxima época ({date}), estará fuera del lugar y en el pool. Tus otros dispositivos siguen en el lugar."
+  fa: "وقتی دورهٔ بعدی آغاز شود ({date})، این دستگاه از جایگاه خارج و در استخر خواهد بود. دستگاه‌های دیگر شما در جایگاه می‌مانند."
+  fr: "Au début de la prochaine époque ({date}), il aura quitté la place et sera dans le pool. Vos autres appareils restent dans la place."
+  he: "כשהתקופה הבאה תתחיל ({date}), הוא יהיה מחוץ למקום ובמאגר. שאר המכשירים שלכם נשארים במקום."
+  hi: "अगला एपोक शुरू होने पर ({date}) यह जगह से बाहर और पूल में होगा। आपके बाकी डिवाइस जगह में रहेंगे।"
+  id: "Saat epoch berikutnya dimulai ({date}), perangkat ini keluar dari tempat dan masuk ke pool. Perangkat Anda yang lain tetap di tempat."
+  it: "All’inizio della prossima epoca ({date}) sarà fuori dal posto e nel pool. Gli altri tuoi dispositivi restano nel posto."
+  ja: "次のエポックが始まると（{date}）、このデバイスは枠を離れてプールに入ります。ほかのデバイスは枠に残ります。"
+  ko: "다음 에포크가 시작되면({date}) 이 기기는 자리에서 나와 풀에 있게 됩니다. 다른 기기는 자리에 남습니다."
+  nl: "Als de volgende epoch begint ({date}), is het uit de plek en in de pool. Je andere apparaten blijven in de plek."
+  pl: "Gdy zacznie się następna epoka ({date}), będzie poza miejscem i w puli. Twoje pozostałe urządzenia zostają w miejscu."
+  pt: "Quando a próxima época começar ({date}), estará fora do lugar e no pool. Os seus outros dispositivos ficam no lugar."
+  pt-BR: "Quando a próxima época começar ({date}), ele estará fora da vaga e no pool. Seus outros dispositivos continuam na vaga."
+  pt-PT: "Quando a próxima época começar ({date}), estará fora do lugar e no pool. Os seus outros dispositivos ficam no lugar."
+  ru: "Когда начнётся следующая эпоха ({date}), оно выйдет из места и будет в пуле. Другие ваши устройства останутся в месте."
+  sv: "När nästa epok börjar ({date}) är den ute ur platsen och i poolen. Dina andra enheter är kvar i platsen."
+  sw: "Kipindi kijacho kitakapoanza ({date}), kitakuwa nje ya nafasi na ndani ya kundi. Vifaa vyako vingine vitabaki kwenye nafasi."
+  th: "เมื่ออีพอคถัดไปเริ่มต้น ({date}) อุปกรณ์นี้จะออกจากที่และอยู่ในพูล อุปกรณ์อื่นของคุณยังอยู่ในที่"
+  tr: "Bir sonraki dönem başladığında ({date}) yerin dışında ve havuzda olur. Diğer cihazlarınız yerde kalır."
+  uk: "Коли почнеться наступна епоха ({date}), він вийде з місця й буде в пулі. Інші ваші пристрої залишаться в місці."
+  vi: "Khi epoch tiếp theo bắt đầu ({date}), thiết bị sẽ ra khỏi chỗ và ở trong pool. Các thiết bị khác của bạn vẫn ở trong chỗ."
+  zh: "下一个周期开始时（{date}），它将离开席位并进入池中。您的其他设备会留在席位中。"
+  zh-HK: "下一個週期開始時（{date}），它將離開席位並進入池中。你的其他裝置會留在席位中。"
