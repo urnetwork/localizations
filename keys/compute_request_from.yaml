@@ -1,0 +1,44 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: in an admin's list of requests. {name} is a member's name, {plan} a plan's name, such as Compute Mini."
+source: "{name} asks for {plan}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: name
+    type: string
+  - name: plan
+    type: string
+localizations:
+  ar: "يطلب {name} خطة {plan}"
+  cs: "{name} žádá o {plan}"
+  de: "{name} bittet um {plan}"
+  el: "Ο χρήστης {name} ζητά {plan}"
+  en: "{name} asks for {plan}"
+  es: "{name} pide {plan}"
+  es-419: "{name} pide {plan}"
+  es-MX: "{name} pide {plan}"
+  fa: "{name} درخواست {plan} دارد"
+  fr: "{name} demande {plan}"
+  he: "{name} מבקש/ת {plan}"
+  hi: "{name} ने {plan} माँगा है"
+  id: "{name} meminta {plan}"
+  it: "{name} chiede {plan}"
+  ja: "{name} さんが {plan} を希望しています"
+  ko: "{name}님이 {plan} 요청"
+  nl: "{name} vraagt om {plan}"
+  pl: "{name} prosi o {plan}"
+  pt: "{name} pede {plan}"
+  pt-BR: "{name} pede {plan}"
+  pt-PT: "{name} pede {plan}"
+  ru: "{name} просит {plan}"
+  sv: "{name} ber om {plan}"
+  sw: "{name} anaomba {plan}"
+  th: "{name} ขอ {plan}"
+  tr: "{name}, {plan} istiyor"
+  uk: "{name} просить {plan}"
+  vi: "{name} đề nghị {plan}"
+  zh: "{name} 请求 {plan}"
+  zh-HK: "{name} 請求 {plan}"
