@@ -1,0 +1,42 @@
+description: "The second line of the screen Change to yearly: how much less is paid today, because the month already paid for has days left. {amount} is that reduction, with its currency (for example $3.33). Your month = the current month of the monthly plan."
+source: "We took off {amount} for the unused days of your month."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "خصمنا {amount} مقابل الأيام غير المستخدمة من شهرك."
+  cs: "Odečetli jsme {amount} za nevyužité dny vašeho měsíce."
+  de: "Wir haben {amount} für die ungenutzten Tage deines Monats abgezogen."
+  el: "Αφαιρέσαμε {amount} για τις μέρες του μήνα σας που δεν χρησιμοποιήσατε."
+  en: "We took off {amount} for the unused days of your month."
+  es: "Hemos descontado {amount} por los días no utilizados de tu mes."
+  es-419: "Descontamos {amount} por los días no utilizados de tu mes."
+  es-MX: "Descontamos {amount} por los días no utilizados de tu mes."
+  fa: "{amount} بابت روزهای استفاده‌نشدهٔ ماه شما کم کردیم."
+  fr: "Nous avons déduit {amount} pour les jours non utilisés de votre mois."
+  he: "הפחתנו {amount} עבור הימים שלא נוצלו בחודש שלכם."
+  hi: "हमने आपके महीने के बचे हुए दिनों के लिए {amount} घटा दिए हैं।"
+  id: "Kami mengurangi {amount} untuk hari yang belum terpakai di bulan Anda."
+  it: "Abbiamo scalato {amount} per i giorni non utilizzati del tuo mese."
+  ja: "今月分の未使用日数に対して {amount} を差し引きました。"
+  ko: "이번 달의 사용하지 않은 일수에 대해 {amount}을(를) 뺐습니다."
+  nl: "We hebben {amount} afgetrokken voor de ongebruikte dagen van je maand."
+  pl: "Odjęliśmy {amount} za niewykorzystane dni Twojego miesiąca."
+  pt: "Descontámos {amount} pelos dias não utilizados do seu mês."
+  pt-BR: "Descontamos {amount} pelos dias não usados do seu mês."
+  pt-PT: "Descontámos {amount} pelos dias não utilizados do seu mês."
+  ru: "Мы вычли {amount} за неиспользованные дни вашего месяца."
+  sv: "Vi har dragit av {amount} för de oanvända dagarna i din månad."
+  sw: "Tumepunguza {amount} kwa siku ambazo hazijatumika za mwezi wako."
+  th: "เราหัก {amount} สำหรับวันที่ยังไม่ได้ใช้ในเดือนของคุณ"
+  tr: "Ayınızın kullanılmayan günleri için {amount} düştük."
+  uk: "Ми відняли {amount} за невикористані дні вашого місяця."
+  vi: "Chúng tôi đã trừ {amount} cho những ngày chưa dùng trong tháng của bạn."
+  zh: "我们已扣减 {amount}，抵扣您当月未使用的天数。"
+  zh-HK: "我們已扣減 {amount}，抵銷你當月未使用的日數。"

@@ -1,0 +1,44 @@
+description: "The third line of the screen Change to yearly. {date} is the day the year being bought ends (for example Dec 22, 2027), and {price} the yearly price charged then, with its currency. Your year = the year of Pro being bought."
+source: "Your year ends on {date}, then renews at {price} a year."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: date
+    type: string
+  - name: price
+    type: string
+localizations:
+  ar: "تنتهي سنتك في {date}، ثم تتجدد بسعر {price} سنويًا."
+  cs: "Váš rok končí {date}, poté se obnoví za {price} ročně."
+  de: "Dein Jahr endet am {date} und verlängert sich dann für {price} pro Jahr."
+  el: "Το έτος σας λήγει στις {date} και στη συνέχεια ανανεώνεται με {price} τον χρόνο."
+  en: "Your year ends on {date}, then renews at {price} a year."
+  es: "Tu año termina el {date} y después se renueva por {price} al año."
+  es-419: "Tu año termina el {date} y después se renueva por {price} al año."
+  es-MX: "Tu año termina el {date} y después se renueva por {price} al año."
+  fa: "سال شما در {date} به پایان می‌رسد و سپس با قیمت سالانه {price} تمدید می‌شود."
+  fr: "Votre année se termine le {date}, puis se renouvelle à {price} par an."
+  he: "השנה שלכם מסתיימת ב-{date}, ואז מתחדשת במחיר {price} לשנה."
+  hi: "आपका साल {date} को खत्म होगा, फिर हर साल {price} पर नवीनीकृत होगा।"
+  id: "Tahun Anda berakhir pada {date}, lalu diperpanjang seharga {price} per tahun."
+  it: "Il tuo anno termina il {date}, poi si rinnova a {price} all’anno."
+  ja: "1 年の期間は {date} に終了し、その後は年額 {price} で更新されます。"
+  ko: "1년 기간은 {date}에 끝나며, 이후 연 {price}에 갱신됩니다."
+  nl: "Je jaar eindigt op {date} en wordt daarna verlengd voor {price} per jaar."
+  pl: "Twój rok kończy się {date}, a potem odnowi się w cenie {price} rocznie."
+  pt: "O seu ano termina em {date} e depois é renovado pelo preço de {price} por ano."
+  pt-BR: "Seu ano termina em {date} e depois é renovado por {price} ao ano."
+  pt-PT: "O seu ano termina em {date} e depois é renovado pelo preço de {price} por ano."
+  ru: "Ваш год закончится {date}, затем он будет продлён по цене {price} в год."
+  sv: "Ditt år slutar {date} och förnyas sedan för {price} per år."
+  sw: "Mwaka wako unaisha tarehe {date}, kisha unasasishwa kwa {price} kwa mwaka."
+  th: "ปีของคุณสิ้นสุดในวันที่ {date} จากนั้นจะต่ออายุในราคา {price} ต่อปี"
+  tr: "Yılınız {date} tarihinde sona erer, ardından yıllık {price} ücretle yenilenir."
+  uk: "Ваш рік закінчиться {date}, потім його буде продовжено за ціною {price} на рік."
+  vi: "Năm của bạn kết thúc vào {date}, sau đó gia hạn với giá {price} mỗi năm."
+  zh: "您的一年将于 {date} 到期，之后以每年 {price} 的价格续订。"
+  zh-HK: "你的一年將於 {date} 屆滿，之後以每年 {price} 的價格續訂。"
