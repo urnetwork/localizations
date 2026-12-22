@@ -8,7 +8,11 @@
 # providers bullet no longer says "Anonymous access", UR Pro names OpenVPN
 # profiles beside WireGuard, and the wallet line says providers who choose
 # to earn link an external Bittensor wallet under Earnings, paid as SN25
-# stake, instead of "URnetwork links an external Solana wallet". Every
+# stake, instead of "URnetwork links an external Solana wallet". The logs
+# sentences are the no-traffic-logs wording (build 05f5354; wording A and its
+# short form, mmm dop-plan/no-logs-switch-plan.md section 1; owner
+# 2026-12-16, and "all approved", counsel included, 2026-12-22) in the source
+# and in every listing. Every
 # listing below is translated from this source; none is patched from the
 # old text (the en-US listing read 2026-11-27, "Goodbye VPN!").
 #
@@ -35,7 +39,9 @@
 # check_test.py where a test can catch them: no word for anonymous or
 # anonymity, no "state of the art", no "100%", nothing "reproducible", no
 # "Goodbye VPN", never "truly", no counts or earnings figures; the logs
-# sentences as the source says them; Cure53 only as the source states it;
+# sentences as the source says them: "No traffic logs", never "no logs"
+# without the traffic, and keyed hashes, never salted, encrypted or
+# anonymous ones; Cure53 only as the source states it, never about logs;
 # URnetwork, UR Pro, SN25, Bittensor, Cure53, VpnService, WireGuard,
 # OpenVPN, SOCKS and the URLs untranslated. The short description opens
 # with the full description's heading ("Privacy rebuilt").
@@ -49,7 +55,7 @@ source:
 
     Whole-internet encryption, powered by people, available on all major platforms.
 
-    Your traffic is encrypted on your device and routed through a mesh of community nodes. No single node sees the full path. We keep no logs.
+    Your traffic is encrypted on your device and routed through a mesh of community nodes. No single node sees the full path. No traffic logs. We never record the sites you visit, what you send or your DNS queries; our service logs, kept 7 days to run the service and fix problems, drop IP addresses and replace account and device IDs with keyed hashes.
 
     A traditional VPN asks you to trust it with your traffic. URnetwork splits that trust between two relay parties. By default, the community-run exit never sees your IP. URnetwork's server knows your account, but with the seal on, it can't read your traffic.
 
@@ -63,7 +69,7 @@ source:
 
     - Blocking of ads, trackers, and known malware and botnet addresses.
 
-    - No ads. No logs. App and server source on GitHub.
+    - No ads. No traffic logs. App and server source on GitHub.
 
     - Independently audited. Cure53 audited the connect protocol, data plane, session encryption and peer identity in November 2026, and all findings were fixed and verified by Cure53: https://ur.io/audit
 
@@ -85,7 +91,7 @@ listings:
 
       Šifrování celého internetu, poháněné lidmi, dostupné na všech hlavních platformách.
 
-      Váš provoz se šifruje ve vašem zařízení a směruje se přes síť komunitních uzlů. Žádný jednotlivý uzel nevidí celou cestu. Neuchováváme žádné logy.
+      Váš provoz se šifruje ve vašem zařízení a směruje se přes síť komunitních uzlů. Žádný jednotlivý uzel nevidí celou cestu. Žádné logy síťového provozu. Nikdy nezaznamenáváme weby, které navštěvujete, to, co odesíláte, ani vaše dotazy DNS; z logů našich služeb, které uchováváme 7 dní kvůli chodu služby a řešení problémů, odstraňujeme IP adresy a ID účtů a zařízení v nich nahrazujeme hashi vytvořenými s tajným klíčem.
 
       Tradiční VPN po vás chce, abyste mu svěřili svůj provoz. URnetwork tuto důvěru rozděluje mezi dvě předávající strany. Ve výchozím nastavení výstupní uzel provozovaný komunitou nikdy nevidí vaši IP adresu. Server URnetwork zná váš účet, ale se zapnutým zapečetěním nemůže číst váš provoz.
 
@@ -99,7 +105,7 @@ listings:
 
       - Blokování reklam, trackerů a známých adres malwaru a botnetů.
 
-      - Žádné reklamy. Žádné logy. Zdrojový kód aplikace a serveru na GitHubu.
+      - Žádné reklamy. Žádné logy síťového provozu. Zdrojový kód aplikace a serveru na GitHubu.
 
       - Nezávisle auditováno. Cure53 v listopadu 2026 auditovala protokol connect, datovou rovinu, šifrování relací a identitu protějšků a všechna zjištění byla opravena a ověřena společností Cure53: https://ur.io/audit
 
@@ -119,7 +125,7 @@ listings:
 
       Κρυπτογράφηση όλου του διαδικτύου, με τη δύναμη των ανθρώπων, διαθέσιμη σε όλες τις κύριες πλατφόρμες.
 
-      Η κίνησή σας κρυπτογραφείται στη συσκευή σας και δρομολογείται μέσα από ένα πλέγμα κόμβων της κοινότητας. Κανένας μεμονωμένος κόμβος δεν βλέπει ολόκληρη τη διαδρομή. Δεν τηρούμε αρχεία καταγραφής.
+      Η κίνησή σας κρυπτογραφείται στη συσκευή σας και δρομολογείται μέσα από ένα πλέγμα κόμβων της κοινότητας. Κανένας μεμονωμένος κόμβος δεν βλέπει ολόκληρη τη διαδρομή. Χωρίς αρχεία καταγραφής κίνησης. Δεν καταγράφουμε ποτέ τους ιστότοπους που επισκέπτεστε, όσα στέλνετε ή τα ερωτήματα DNS σας· από τα αρχεία καταγραφής των υπηρεσιών μας, που διατηρούνται 7 ημέρες για τη λειτουργία της υπηρεσίας και την επίλυση προβλημάτων, αφαιρούνται οι διευθύνσεις IP, και τα αναγνωριστικά λογαριασμού και συσκευής αντικαθίστανται με hash που δημιουργούνται με μυστικό κλειδί.
 
       Ένα παραδοσιακό VPN σάς ζητά να του εμπιστευτείτε την κίνησή σας. Το URnetwork μοιράζει αυτή την εμπιστοσύνη σε δύο μέρη αναμετάδοσης. Από προεπιλογή, η έξοδος που λειτουργεί η κοινότητα δεν βλέπει ποτέ την IP σας. Ο διακομιστής του URnetwork γνωρίζει τον λογαριασμό σας, αλλά με τη σφράγιση ενεργή δεν μπορεί να διαβάσει την κίνησή σας.
 
@@ -133,7 +139,7 @@ listings:
 
       - Αποκλεισμό διαφημίσεων, ιχνηλατών και γνωστών διευθύνσεων κακόβουλου λογισμικού και botnet.
 
-      - Χωρίς διαφημίσεις. Χωρίς αρχεία καταγραφής. Πηγαίος κώδικας εφαρμογής και διακομιστή στο GitHub.
+      - Χωρίς διαφημίσεις. Χωρίς αρχεία καταγραφής κίνησης. Πηγαίος κώδικας εφαρμογής και διακομιστή στο GitHub.
 
       - Ανεξάρτητα ελεγμένο. Η Cure53 έλεγξε το πρωτόκολλο connect, το επίπεδο δεδομένων, την κρυπτογράφηση συνεδριών και την ταυτότητα ομοτίμων τον Νοέμβριο του 2026, και όλα τα ευρήματα διορθώθηκαν και επαληθεύτηκαν από την Cure53: https://ur.io/audit
 
@@ -153,7 +159,7 @@ listings:
 
       Cifrado de todo tu internet, impulsado por las personas, disponible en todas las plataformas principales.
 
-      Tu tráfico se cifra en tu dispositivo y se enruta a través de una malla de nodos comunitarios. Ningún nodo ve la ruta completa. No guardamos registros.
+      Tu tráfico se cifra en tu dispositivo y se enruta a través de una malla de nodos comunitarios. Ningún nodo ve la ruta completa. Sin registros de tráfico. Nunca registramos los sitios que visitas, lo que envías ni tus consultas DNS; nuestros logs de servicio, que se conservan 7 días para operar el servicio y resolver problemas, eliminan las direcciones IP y sustituyen los ids de cuenta y de dispositivo por hashes con clave.
 
       Una VPN tradicional te pide que le confíes tu tráfico. URnetwork reparte esa confianza entre dos partes de retransmisión. De forma predeterminada, la salida gestionada por la comunidad nunca ve tu IP. El servidor de URnetwork conoce tu cuenta, pero, con el sellado activado, no puede leer tu tráfico.
 
@@ -167,7 +173,7 @@ listings:
 
       - Bloqueo de anuncios, rastreadores y direcciones conocidas de malware y botnets.
 
-      - Sin anuncios. Sin registros. Código de las apps y del servidor en GitHub.
+      - Sin anuncios. Sin registros de tráfico. Código de las apps y del servidor en GitHub.
 
       - Auditado de forma independiente. Cure53 auditó el protocolo connect, el plano de datos, el cifrado de sesiones y la identidad de los pares en noviembre de 2026, y todos los hallazgos fueron corregidos y verificados por Cure53: https://ur.io/audit
 
@@ -187,7 +193,7 @@ listings:
 
       رمزنگاری کل اینترنت به نیروی مردم، در دسترس روی همهٔ پلتفرم‌های اصلی.
 
-      ترافیک شما روی دستگاه خودتان رمزنگاری می‌شود و از میان شبکه‌ای از گره‌های جامعه عبور می‌کند. هیچ گرهٔ منفردی کل مسیر را نمی‌بیند. ما لاگ نگه نمی‌داریم.
+      ترافیک شما روی دستگاه خودتان رمزنگاری می‌شود و از میان شبکه‌ای از گره‌های جامعه عبور می‌کند. هیچ گرهٔ منفردی کل مسیر را نمی‌بیند. بدون لاگ ترافیک. ما هرگز سایت‌هایی را که بازدید می‌کنید، آنچه را می‌فرستید یا پرس‌وجوهای DNS شما را ثبت نمی‌کنیم؛ لاگ‌های سرویس ما، که ۷ روز برای اجرای سرویس و رفع مشکلات نگه داشته می‌شوند، آدرس‌های IP را حذف می‌کنند و به‌جای شناسه‌های حساب و دستگاه، هش‌های ساخته‌شده با کلید محرمانه می‌گذارند.
 
       یک VPN سنتی از شما می‌خواهد ترافیکتان را به آن بسپارید. URnetwork این اعتماد را میان دو طرف رله تقسیم می‌کند. به‌طور پیش‌فرض، خروجی‌ای که جامعه اداره می‌کند هرگز IP شما را نمی‌بیند. سرور URnetwork حساب شما را می‌شناسد، اما وقتی مهروموم روشن باشد، نمی‌تواند ترافیک شما را بخواند.
 
@@ -201,7 +207,7 @@ listings:
 
       - مسدودسازی تبلیغات، ردیاب‌ها و نشانی‌های شناخته‌شدهٔ بدافزار و بات‌نت.
 
-      - بدون تبلیغات. بدون لاگ. کد منبع برنامه و سرور در GitHub.
+      - بدون تبلیغات. بدون لاگ ترافیک. کد منبع برنامه و سرور در GitHub.
 
       - به‌طور مستقل ممیزی شده است. Cure53 در نوامبر ۲۰۲۶ پروتکل connect، صفحهٔ داده، رمزنگاری نشست و هویت همتایان را ممیزی کرد و همهٔ یافته‌ها برطرف شد و Cure53 آن‌ها را تأیید کرد: https://ur.io/audit
 
@@ -221,7 +227,7 @@ listings:
 
       הצפנה לכל האינטרנט, בכוחם של אנשים, זמינה בכל הפלטפורמות המרכזיות.
 
-      התעבורה שלכם מוצפנת במכשיר שלכם ומנותבת דרך רשת של צמתים קהילתיים. אף צומת לבדו לא רואה את המסלול המלא. אנחנו לא שומרים לוגים.
+      התעבורה שלכם מוצפנת במכשיר שלכם ומנותבת דרך רשת של צמתים קהילתיים. אף צומת לבדו לא רואה את המסלול המלא. בלי לוגים של תעבורה. אנחנו אף פעם לא מתעדים את האתרים שאתם מבקרים בהם, את מה שאתם שולחים או את שאילתות ה-DNS שלכם; מלוגי השירות שלנו, שנשמרים 7 ימים כדי להפעיל את השירות ולפתור תקלות, מוסרות כתובות ה-IP, ומזהי החשבון והמכשיר מוחלפים בגיבובים (hash) שנוצרים עם מפתח סודי.
 
       VPN רגיל מבקש מכם להפקיד בידיו את התעבורה שלכם. URnetwork מפצלת את האמון הזה בין שני צדדי ממסר. כברירת מחדל, היציאה שמופעלת על ידי הקהילה אף פעם לא רואה את כתובת ה-IP שלכם. השרת של URnetwork מכיר את החשבון שלכם, אבל כשהחותם מופעל, הוא לא יכול לקרוא את התעבורה שלכם.
 
@@ -235,7 +241,7 @@ listings:
 
       - חסימה של פרסומות, רכיבי מעקב וכתובות ידועות של תוכנות זדוניות ורשתות בוטים.
 
-      - בלי פרסומות. בלי לוגים. קוד המקור של האפליקציה והשרת ב-GitHub.
+      - בלי פרסומות. בלי לוגים של תעבורה. קוד המקור של האפליקציה והשרת ב-GitHub.
 
       - ביקורת בלתי תלויה. בנובמבר 2026 ביצעה Cure53 ביקורת על פרוטוקול connect, מישור הנתונים, הצפנת הסשנים וזהות העמיתים, וכל הממצאים תוקנו ואומתו על ידי Cure53: https://ur.io/audit
 
@@ -255,7 +261,7 @@ listings:
 
       Versleuteling voor het hele internet, gedragen door mensen, beschikbaar op alle grote platforms.
 
-      Je verkeer wordt op je apparaat versleuteld en via een mesh van communityknooppunten gerouteerd. Geen enkel knooppunt ziet het volledige pad. We bewaren geen logs.
+      Je verkeer wordt op je apparaat versleuteld en via een mesh van communityknooppunten gerouteerd. Geen enkel knooppunt ziet het volledige pad. Geen verkeerslogs. We leggen nooit vast welke sites je bezoekt, wat je verstuurt of welke DNS-verzoeken je doet; onze servicelogs, die we 7 dagen bewaren om de dienst te laten draaien en problemen op te lossen, laten IP-adressen weg en vervangen account- en apparaat-ID's door hashes die met een geheime sleutel zijn gemaakt.
 
       Een traditionele VPN vraagt je om hem je verkeer toe te vertrouwen. URnetwork verdeelt dat vertrouwen over twee relaypartijen. Standaard ziet de exit die door de community wordt beheerd nooit je IP-adres. De server van URnetwork kent je account, maar kan met de verzegeling aan je verkeer niet lezen.
 
@@ -269,7 +275,7 @@ listings:
 
       - Blokkering van advertenties, trackers en bekende malware- en botnetadressen.
 
-      - Geen advertenties. Geen logs. Broncode van de app en de server op GitHub.
+      - Geen advertenties. Geen verkeerslogs. Broncode van de app en de server op GitHub.
 
       - Onafhankelijk geaudit. Cure53 heeft in november 2026 het connect-protocol, het datavlak, de sessieversleuteling en de peeridentiteit geaudit, en alle bevindingen zijn verholpen en door Cure53 geverifieerd: https://ur.io/audit
 
@@ -289,7 +295,7 @@ listings:
 
       Шифрование всего интернета, созданное людьми, на всех основных платформах.
 
-      Ваш трафик шифруется на вашем устройстве и проходит через сеть узлов сообщества. Ни один узел не видит весь маршрут. Мы не храним логи.
+      Ваш трафик шифруется на вашем устройстве и проходит через сеть узлов сообщества. Ни один узел не видит весь маршрут. Без логов трафика. Мы никогда не записываем ни сайты, которые вы посещаете, ни то, что вы отправляете, ни ваши DNS-запросы; из логов наших сервисов, которые хранятся 7 дней, чтобы обеспечивать работу сервиса и устранять неполадки, удаляются IP-адреса, а идентификаторы аккаунтов и устройств заменяются хешами с ключом.
 
       Обычный VPN просит доверить ему ваш трафик. URnetwork разделяет это доверие между двумя ретранслирующими сторонами. По умолчанию точка выхода, которую запускает сообщество, никогда не видит ваш IP. Сервер URnetwork знает ваш аккаунт, но, когда запечатывание сеанса включено, он не может прочитать ваш трафик.
 
@@ -303,7 +309,7 @@ listings:
 
       - Блокировка рекламы, трекеров и известных адресов вредоносного ПО и ботнетов.
 
-      - Без рекламы. Без логов. Исходный код приложений и сервера на GitHub.
+      - Без рекламы. Без логов трафика. Исходный код приложений и сервера на GitHub.
 
       - Независимый аудит пройден. В ноябре 2026 года Cure53 провела аудит протокола connect, плоскости данных, шифрования сеансов и идентификации узлов; все выявленные проблемы исправлены, и Cure53 это подтвердила: https://ur.io/audit
 
@@ -323,7 +329,7 @@ listings:
 
       Kryptering för hela internet, driven av människor, tillgänglig på alla stora plattformar.
 
-      Din trafik krypteras på din enhet och dirigeras genom ett nät av gemenskapsnoder. Ingen enskild nod ser hela vägen. Vi sparar inga loggar.
+      Din trafik krypteras på din enhet och dirigeras genom ett nät av gemenskapsnoder. Ingen enskild nod ser hela vägen. Inga trafikloggar. Vi registrerar aldrig vilka webbplatser du besöker, vad du skickar eller dina DNS-frågor; våra tjänsteloggar, som sparas i 7 dagar för att driva tjänsten och åtgärda problem, utelämnar IP-adresser och ersätter konto- och enhets-ID:n med hashvärden som skapats med en hemlig nyckel.
 
       Ett traditionellt VPN ber dig att anförtro det din trafik. URnetwork delar upp det förtroendet mellan två reläparter. Som standard ser den gemenskapsdrivna utgången aldrig din IP-adress. URnetworks server känner till ditt konto, men med förseglingen på kan den inte läsa din trafik.
 
@@ -337,7 +343,7 @@ listings:
 
       - Blockering av annonser, spårare och kända adresser för skadlig kod och botnät.
 
-      - Inga annonser. Inga loggar. Källkoden för appen och servern på GitHub.
+      - Inga annonser. Inga trafikloggar. Källkoden för appen och servern på GitHub.
 
       - Oberoende granskad. Cure53 granskade connect-protokollet, dataplanet, sessionskrypteringen och peer-identiteten i november 2026, och alla fynd har åtgärdats och verifierats av Cure53: https://ur.io/audit
 
@@ -357,7 +363,7 @@ listings:
 
       Usimbaji fiche wa intaneti nzima, unaoendeshwa na watu, unapatikana kwenye mifumo yote mikuu.
 
-      Trafiki yako husimbwa kwenye kifaa chako na kupitishwa kupitia mtandao wa nodi za jumuiya. Hakuna nodi moja inayoona njia nzima. Hatuhifadhi kumbukumbu.
+      Trafiki yako husimbwa kwenye kifaa chako na kupitishwa kupitia mtandao wa nodi za jumuiya. Hakuna nodi moja inayoona njia nzima. Hakuna kumbukumbu za trafiki. Haturekodi kamwe tovuti unazotembelea, unachotuma wala hoja zako za DNS; kumbukumbu za huduma zetu, zinazohifadhiwa kwa siku 7 ili kuendesha huduma na kutatua matatizo, huondoa anwani za IP na huweka heshi zilizotengenezwa kwa ufunguo wa siri badala ya vitambulisho vya akaunti na vya vifaa.
 
       VPN ya kawaida inakuomba uiamini kwa trafiki yako. URnetwork hugawa imani hiyo kati ya pande mbili za upitishaji. Kwa chaguo-msingi, njia ya kutokea inayoendeshwa na jumuiya haioni kamwe IP yako. Seva ya URnetwork inaijua akaunti yako, lakini muhuri ukiwa umewashwa, haiwezi kusoma trafiki yako.
 
@@ -371,7 +377,7 @@ listings:
 
       - Kuzuia matangazo, vifuatiliaji, na anwani zinazojulikana za programu hasidi na botnet.
 
-      - Hakuna matangazo. Hakuna kumbukumbu. Msimbo chanzo wa programu na seva uko kwenye GitHub.
+      - Hakuna matangazo. Hakuna kumbukumbu za trafiki. Msimbo chanzo wa programu na seva uko kwenye GitHub.
 
       - Imekaguliwa kwa kujitegemea. Mnamo Novemba 2026, Cure53 ilikagua itifaki ya connect, safu ya data (data plane), usimbaji fiche wa vikao na utambulisho wa wenzao, na matokeo yote yalirekebishwa na kuthibitishwa na Cure53: https://ur.io/audit
 
@@ -391,7 +397,7 @@ listings:
 
       Шифрування всього інтернету, що працює завдяки людям, доступне на всіх основних платформах.
 
-      Ваш трафік шифрується на вашому пристрої та проходить через мережу вузлів спільноти. Жоден окремий вузол не бачить увесь маршрут. Ми не зберігаємо логи.
+      Ваш трафік шифрується на вашому пристрої та проходить через мережу вузлів спільноти. Жоден окремий вузол не бачить увесь маршрут. Без логів трафіку. Ми ніколи не записуємо, які сайти ви відвідуєте, що надсилаєте та які DNS-запити робите; з логів наших сервісів, які зберігаються 7 днів для роботи сервісу й усунення проблем, вилучаються IP-адреси, а ідентифікатори облікових записів і пристроїв замінюються хешами, створеними за допомогою секретного ключа.
 
       Звичайний VPN просить довірити йому ваш трафік. URnetwork розподіляє цю довіру між двома сторонами-ретрансляторами. За замовчуванням точка виходу, яку запускає спільнота, ніколи не бачить ваш IP. Сервер URnetwork знає ваш обліковий запис, але коли запечатування увімкнене, він не може прочитати ваш трафік.
 
@@ -405,7 +411,7 @@ listings:
 
       - Блокування реклами, трекерів і відомих адрес шкідливого ПЗ та ботнетів.
 
-      - Без реклами. Без логів. Вихідний код застосунку та сервера на GitHub.
+      - Без реклами. Без логів трафіку. Вихідний код застосунку та сервера на GitHub.
 
       - Незалежний аудит пройдено. У листопаді 2026 року Cure53 провела аудит протоколу connect, площини даних, шифрування сеансів та ідентифікації вузлів; усі виявлені проблеми виправлено, і Cure53 це перевірила: https://ur.io/audit
 
@@ -425,7 +431,7 @@ listings:
 
       全網加密，由人們共同推動，支援所有主流平台。
 
-      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網絡傳送。沒有任何單一節點能看到完整路徑。我們不保留日誌。
+      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網絡傳送。沒有任何單一節點能看到完整路徑。不保留流量日誌。我們從不記錄你瀏覽的網站、你傳送的內容或你的 DNS 查詢；我們的服務日誌會為營運服務和修復問題而保留 7 天，其中的 IP 位址會被移除，帳戶 ID 和裝置 ID 會被替換為帶密鑰的雜湊值。
 
       傳統 VPN 要求你把流量託付給它。URnetwork 把這份信任分給兩個中繼方。預設情況下，由社群營運的出口永遠看不到你的 IP。URnetwork 的伺服器知道你的帳戶，但開啟密封後，它無法讀取你的流量。
 
@@ -439,7 +445,7 @@ listings:
 
       - 攔截廣告、追蹤器，以及已知的惡意軟件和殭屍網絡地址。
 
-      - 無廣告。無日誌。應用程式及伺服器的原始碼在 GitHub 上。
+      - 無廣告。不保留流量日誌。應用程式及伺服器的原始碼在 GitHub 上。
 
       - 經獨立審計。Cure53 於 2026 年 11 月審計了 connect 協定、數據平面、會話加密及對等節點身份，所有發現的問題均已修正並經 Cure53 驗證：https://ur.io/audit
 
@@ -459,7 +465,7 @@ listings:
 
       全網加密，由人們共同推動，支援所有主要平台。
 
-      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網路傳送。沒有任何單一節點能看到完整路徑。我們不保留日誌。
+      你的流量會在你的裝置上加密，再經由社群節點組成的網狀網路傳送。沒有任何單一節點能看到完整路徑。不保留流量日誌。我們從不記錄你造訪的網站、你傳送的內容或你的 DNS 查詢；我們的服務日誌會為了維持服務運作和修復問題而保留 7 天，其中的 IP 位址會被移除，帳號 ID 和裝置 ID 會被替換為帶金鑰的雜湊值。
 
       傳統 VPN 要求你把流量託付給它。URnetwork 則把這份信任分給兩個中繼方。預設情況下，由社群營運的出口節點永遠看不到你的 IP。URnetwork 的伺服器知道你的帳號，但開啟密封後，就無法讀取你的流量。
 
@@ -473,7 +479,7 @@ listings:
 
       - 封鎖廣告、追蹤器，以及已知的惡意軟體和殭屍網路位址。
 
-      - 無廣告。無日誌。應用程式與伺服器的原始碼都在 GitHub 上。
+      - 無廣告。不保留流量日誌。應用程式與伺服器的原始碼都在 GitHub 上。
 
       - 經獨立稽核。Cure53 於 2026 年 11 月稽核了 connect 通訊協定、資料平面、工作階段加密與對等節點身分，所有發現的問題皆已修正並經 Cure53 驗證：https://ur.io/audit
 
@@ -494,7 +500,7 @@ listings:
 
       Chiffrement de tout Internet, porté par les gens, disponible sur toutes les grandes plateformes.
 
-      Votre trafic est chiffré sur votre appareil et acheminé à travers un maillage de nœuds communautaires. Aucun nœud ne voit à lui seul le chemin complet. Nous ne conservons pas de journaux.
+      Votre trafic est chiffré sur votre appareil et acheminé à travers un maillage de nœuds communautaires. Aucun nœud ne voit à lui seul le chemin complet. Pas de journaux de trafic. Nous n'enregistrons jamais les sites que vous visitez, ce que vous envoyez ni vos requêtes DNS ; nos journaux de service, conservés 7 jours pour faire fonctionner le service et résoudre les problèmes, suppriment les adresses IP et remplacent les ID de compte et d'appareil par des hachages calculés avec une clé secrète.
 
       Un VPN traditionnel vous demande de lui confier votre trafic. URnetwork répartit cette confiance entre deux parties relais. Par défaut, la sortie gérée par la communauté ne voit jamais votre IP. Le serveur d'URnetwork connaît votre compte, mais, avec le scellement activé, il ne peut pas lire votre trafic.
 
@@ -508,7 +514,7 @@ listings:
 
       - Le blocage des publicités, des traqueurs et des adresses connues de logiciels malveillants et de botnets.
 
-      - Pas de publicités. Pas de journaux. Le code source de l'application et du serveur sur GitHub.
+      - Pas de publicités. Pas de journaux de trafic. Le code source de l'application et du serveur sur GitHub.
 
       - Un audit indépendant. Cure53 a audité le protocole connect, le plan de données, le chiffrement des sessions et l'identité des pairs en novembre 2026, et tous les points relevés ont été corrigés et vérifiés par Cure53 : https://ur.io/audit
 
@@ -528,7 +534,7 @@ listings:
 
       पूरे इंटरनेट का एन्क्रिप्शन, लोगों की ताक़त से, सभी प्रमुख प्लेटफ़ॉर्म पर उपलब्ध।
 
-      आपका ट्रैफ़िक आपके डिवाइस पर एन्क्रिप्ट होता है और कम्युनिटी नोड्स के एक मेश से होकर भेजा जाता है। कोई भी अकेला नोड पूरा रास्ता नहीं देखता। हम लॉग नहीं रखते।
+      आपका ट्रैफ़िक आपके डिवाइस पर एन्क्रिप्ट होता है और कम्युनिटी नोड्स के एक मेश से होकर भेजा जाता है। कोई भी अकेला नोड पूरा रास्ता नहीं देखता। कोई ट्रैफ़िक लॉग नहीं। आप कौन-सी साइटें देखते हैं, क्या भेजते हैं और आपकी DNS क्वेरी क्या हैं, यह हम कभी रिकॉर्ड नहीं करते; हमारे सर्विस लॉग, जो सर्विस चलाने और समस्याएँ ठीक करने के लिए 7 दिन रखे जाते हैं, IP पते हटा देते हैं और अकाउंट व डिवाइस ID की जगह गुप्त कुंजी से बने हैश रखते हैं।
 
       पारंपरिक VPN आपसे कहता है कि आप अपना ट्रैफ़िक भरोसा करके उसे सौंप दें। URnetwork उस भरोसे को दो रिले पक्षों में बाँट देता है। डिफ़ॉल्ट रूप से, कम्युनिटी द्वारा चलाया जाने वाला एग्ज़िट आपका IP कभी नहीं देखता। URnetwork का सर्वर आपके अकाउंट को जानता है, लेकिन सील चालू होने पर वह आपका ट्रैफ़िक नहीं पढ़ सकता।
 
@@ -542,7 +548,7 @@ listings:
 
       - विज्ञापनों, ट्रैकर्स और ज्ञात मैलवेयर व बॉटनेट पतों को ब्लॉक करना।
 
-      - कोई विज्ञापन नहीं। कोई लॉग नहीं। ऐप और सर्वर का सोर्स कोड GitHub पर।
+      - कोई विज्ञापन नहीं। कोई ट्रैफ़िक लॉग नहीं। ऐप और सर्वर का सोर्स कोड GitHub पर।
 
       - स्वतंत्र रूप से ऑडिट किया गया। Cure53 ने नवंबर 2026 में connect प्रोटोकॉल, डेटा प्लेन, सेशन एन्क्रिप्शन और पीयर पहचान का ऑडिट किया, और सभी निष्कर्ष ठीक किए गए और Cure53 ने उनकी पुष्टि की: https://ur.io/audit
 
@@ -562,7 +568,7 @@ listings:
 
       Enkripsi untuk seluruh internet, digerakkan oleh orang-orang, tersedia di semua platform utama.
 
-      Lalu lintas Anda dienkripsi di perangkat Anda dan dirutekan melalui jaringan mesh node komunitas. Tidak ada satu node pun yang melihat jalur lengkapnya. Kami tidak menyimpan log.
+      Lalu lintas Anda dienkripsi di perangkat Anda dan dirutekan melalui jaringan mesh node komunitas. Tidak ada satu node pun yang melihat jalur lengkapnya. Tanpa log lalu lintas. Kami tidak pernah mencatat situs yang Anda kunjungi, apa yang Anda kirim, atau kueri DNS Anda; log layanan kami, yang disimpan 7 hari untuk menjalankan layanan dan memperbaiki masalah, menghapus alamat IP dan mengganti ID akun dan perangkat dengan hash yang dibuat dengan kunci rahasia.
 
       VPN tradisional meminta Anda memercayakan lalu lintas Anda kepadanya. URnetwork membagi kepercayaan itu di antara dua pihak relai. Secara default, exit yang dijalankan komunitas tidak pernah melihat IP Anda. Server URnetwork mengetahui akun Anda, tetapi dengan segel aktif, server tidak dapat membaca lalu lintas Anda.
 
@@ -576,7 +582,7 @@ listings:
 
       - Pemblokiran iklan, pelacak, serta alamat malware dan botnet yang dikenal.
 
-      - Tanpa iklan. Tanpa log. Kode sumber aplikasi dan server ada di GitHub.
+      - Tanpa iklan. Tanpa log lalu lintas. Kode sumber aplikasi dan server ada di GitHub.
 
       - Diaudit secara independen. Cure53 mengaudit protokol connect, data plane, enkripsi sesi, dan identitas peer pada November 2026, dan semua temuan telah diperbaiki serta diverifikasi oleh Cure53: https://ur.io/audit
 
@@ -596,7 +602,7 @@ listings:
 
       Crittografia per tutto Internet, alimentata dalle persone, disponibile su tutte le principali piattaforme.
 
-      Il tuo traffico viene crittografato sul tuo dispositivo e instradato attraverso una rete mesh di nodi della community. Nessun singolo nodo vede l'intero percorso. Non conserviamo log.
+      Il tuo traffico viene crittografato sul tuo dispositivo e instradato attraverso una rete mesh di nodi della community. Nessun singolo nodo vede l'intero percorso. Niente log del traffico. Non registriamo mai i siti che visiti, ciò che invii né le tue query DNS; i nostri log di servizio, conservati 7 giorni per far funzionare il servizio e risolvere i problemi, eliminano gli indirizzi IP e sostituiscono gli ID di account e dispositivo con hash creati con una chiave segreta.
 
       Una VPN tradizionale ti chiede di affidarle il tuo traffico. URnetwork divide questa fiducia tra due parti di inoltro. Per impostazione predefinita, l'uscita gestita dalla community non vede mai il tuo IP. Il server di URnetwork conosce il tuo account, ma con il sigillo attivo non può leggere il tuo traffico.
 
@@ -610,7 +616,7 @@ listings:
 
       - Blocco di pubblicità, tracker e indirizzi noti di malware e botnet.
 
-      - Niente pubblicità. Niente log. Codice sorgente dell'app e del server su GitHub.
+      - Niente pubblicità. Niente log del traffico. Codice sorgente dell'app e del server su GitHub.
 
       - Sottoposto ad audit indipendente. A novembre 2026 Cure53 ha sottoposto ad audit il protocollo connect, il piano dati, la crittografia delle sessioni e l'identità dei peer, e tutti i rilievi sono stati corretti e verificati da Cure53: https://ur.io/audit
 
@@ -630,7 +636,7 @@ listings:
 
       インターネット全体を暗号化。人々の力で動き、主要なすべてのプラットフォームで使えます。
 
-      通信はお使いのデバイス上で暗号化され、コミュニティのノードによるメッシュを経由して転送されます。経路全体を把握できる単独のノードはありません。ログは保存しません。
+      通信はお使いのデバイス上で暗号化され、コミュニティのノードによるメッシュを経由して転送されます。経路全体を把握できる単独のノードはありません。トラフィックログなし。閲覧したサイト、送信した内容、DNS クエリを私たちが記録することは決してありません。サービスログは、サービスの運用と問題の解決のために 7 日間保存しますが、IP アドレスは取り除き、アカウント ID とデバイス ID は鍵付きハッシュに置き換えます。
 
       従来の VPN では、通信をその VPN に任せて信頼する必要があります。URnetwork はその信頼を中継役の二者に分けます。初期設定では、コミュニティが運営する出口からお使いの IP が見えることはありません。URnetwork のサーバーはお使いのアカウントを把握していますが、密封をオンにしていれば通信を読み取ることはできません。
 
@@ -644,7 +650,7 @@ listings:
 
       - 広告、トラッカー、既知のマルウェアやボットネットのアドレスのブロック。
 
-      - 広告なし。ログなし。アプリとサーバーのソースコードは GitHub で公開。
+      - 広告なし。トラフィックログなし。アプリとサーバーのソースコードは GitHub で公開。
 
       - 独立監査済み。Cure53 が 2026 年 11 月に connect プロトコル、データプレーン、セッション暗号化、ピアの識別を監査し、指摘事項はすべて修正され、Cure53 によって検証されました：https://ur.io/audit
 
@@ -664,7 +670,7 @@ listings:
 
       사람들의 힘으로 움직이는 인터넷 전체 암호화를 모든 주요 플랫폼에서 사용할 수 있습니다.
 
-      트래픽은 기기에서 암호화된 뒤 커뮤니티 노드로 이루어진 메시를 거쳐 전달됩니다. 전체 경로를 볼 수 있는 단일 노드는 없습니다. 저희는 로그를 보관하지 않습니다.
+      트래픽은 기기에서 암호화된 뒤 커뮤니티 노드로 이루어진 메시를 거쳐 전달됩니다. 전체 경로를 볼 수 있는 단일 노드는 없습니다. 트래픽 로그 없음. 저희는 방문한 사이트, 전송한 내용, DNS 쿼리를 절대 기록하지 않습니다. 서비스 운영과 문제 해결을 위해 7일 동안 보관하는 서비스 로그에서는 IP 주소를 제거하고 계정 ID와 기기 ID를 비밀 키로 만든 해시로 대체합니다.
 
       기존 VPN은 트래픽을 믿고 맡기라고 요구합니다. URnetwork는 그 신뢰를 두 중계 당사자에게 나눕니다. 기본적으로 커뮤니티가 운영하는 출구가 사용자의 IP를 보는 일은 없습니다. URnetwork 서버는 사용자의 계정을 알지만, 봉인을 켜면 트래픽을 읽을 수 없습니다.
 
@@ -678,7 +684,7 @@ listings:
 
       - 광고, 트래커, 알려진 멀웨어 및 봇넷 주소 차단.
 
-      - 광고 없음. 로그 없음. 앱과 서버 소스 코드는 GitHub에 공개.
+      - 광고 없음. 트래픽 로그 없음. 앱과 서버 소스 코드는 GitHub에 공개.
 
       - 독립 감사 완료. Cure53이 2026년 11월에 connect 프로토콜, 데이터 플레인, 세션 암호화, 피어 신원을 감사했으며, 모든 발견 사항은 수정되었고 Cure53이 검증했습니다: https://ur.io/audit
 
@@ -698,7 +704,7 @@ listings:
 
       Szyfrowanie całego internetu, napędzane przez ludzi, dostępne na wszystkich głównych platformach.
 
-      Twój ruch jest szyfrowany na twoim urządzeniu i kierowany przez sieć węzłów społeczności. Żaden pojedynczy węzeł nie widzi całej trasy. Nie przechowujemy logów.
+      Twój ruch jest szyfrowany na twoim urządzeniu i kierowany przez sieć węzłów społeczności. Żaden pojedynczy węzeł nie widzi całej trasy. Bez logów ruchu sieciowego. Nigdy nie rejestrujemy stron, które odwiedzasz, tego, co wysyłasz, ani twoich zapytań DNS; z logów naszych usług, przechowywanych przez 7 dni na potrzeby działania usługi i rozwiązywania problemów, usuwamy adresy IP, a identyfikatory kont i urządzeń zastępujemy w nich hashami utworzonymi z użyciem tajnego klucza.
 
       Tradycyjny VPN prosi cię o powierzenie mu swojego ruchu. URnetwork dzieli to zaufanie między dwie strony przekazujące. Domyślnie węzeł wyjściowy prowadzony przez społeczność nigdy nie widzi twojego IP. Serwer URnetwork zna twoje konto, ale przy włączonym zapieczętowaniu nie może odczytać twojego ruchu.
 
@@ -712,7 +718,7 @@ listings:
 
       - Blokowanie reklam, trackerów oraz znanych adresów złośliwego oprogramowania i botnetów.
 
-      - Bez reklam. Bez logów. Kod źródłowy aplikacji i serwera na GitHubie.
+      - Bez reklam. Bez logów ruchu sieciowego. Kod źródłowy aplikacji i serwera na GitHubie.
 
       - Niezależnie audytowany. W listopadzie 2026 roku Cure53 przeprowadziła audyt protokołu connect, płaszczyzny danych, szyfrowania sesji i tożsamości węzłów równorzędnych, a wszystkie ustalenia zostały naprawione i zweryfikowane przez Cure53: https://ur.io/audit
 
@@ -732,7 +738,7 @@ listings:
 
       Criptografia de toda a internet, impulsionada por pessoas, disponível em todas as principais plataformas.
 
-      Seu tráfego é criptografado no seu dispositivo e roteado por uma malha de nós da comunidade. Nenhum nó, sozinho, vê o caminho completo. Não guardamos registros.
+      Seu tráfego é criptografado no seu dispositivo e roteado por uma malha de nós da comunidade. Nenhum nó, sozinho, vê o caminho completo. Sem registros de tráfego. Nunca registramos os sites que você visita, o que você envia nem suas consultas DNS; nossos registros de serviço, mantidos por 7 dias para operar o serviço e corrigir problemas, removem os endereços IP e substituem os IDs de conta e de dispositivo por hashes criados com uma chave secreta.
 
       Uma VPN tradicional pede que você confie seu tráfego a ela. A URnetwork divide essa confiança entre duas partes de retransmissão. Por padrão, a saída operada pela comunidade nunca vê seu IP. O servidor da URnetwork conhece sua conta, mas, com a selagem ativada, não consegue ler seu tráfego.
 
@@ -746,7 +752,7 @@ listings:
 
       - Bloqueio de anúncios, rastreadores e endereços conhecidos de malware e botnets.
 
-      - Sem anúncios. Sem registros. Código-fonte do app e do servidor no GitHub.
+      - Sem anúncios. Sem registros de tráfego. Código-fonte do app e do servidor no GitHub.
 
       - Auditada de forma independente. A Cure53 auditou o protocolo connect, o plano de dados, a criptografia de sessão e a identidade dos pares em novembro de 2026, e todas as descobertas foram corrigidas e verificadas pela Cure53: https://ur.io/audit
 
@@ -766,7 +772,7 @@ listings:
 
       Encriptação de toda a internet, impulsionada por pessoas, disponível em todas as principais plataformas.
 
-      O seu tráfego é encriptado no seu dispositivo e encaminhado através de uma malha de nós da comunidade. Nenhum nó, por si só, vê o caminho completo. Não guardamos registos.
+      O seu tráfego é encriptado no seu dispositivo e encaminhado através de uma malha de nós da comunidade. Nenhum nó, por si só, vê o caminho completo. Sem registos de tráfego. Nunca registamos os sites que visita, o que envia nem as suas consultas DNS; os nossos registos de serviço, conservados durante 7 dias para operar o serviço e corrigir problemas, removem os endereços IP e substituem os ID de conta e de dispositivo por hashes criados com uma chave secreta.
 
       Uma VPN tradicional pede que lhe confie o seu tráfego. A URnetwork divide essa confiança entre duas partes de retransmissão. Por predefinição, a saída gerida pela comunidade nunca vê o seu IP. O servidor da URnetwork conhece a sua conta, mas, com a selagem ativada, não consegue ler o seu tráfego.
 
@@ -780,7 +786,7 @@ listings:
 
       - Bloqueio de anúncios, rastreadores e endereços conhecidos de malware e botnets.
 
-      - Sem anúncios. Sem registos. Código-fonte da aplicação e do servidor no GitHub.
+      - Sem anúncios. Sem registos de tráfego. Código-fonte da aplicação e do servidor no GitHub.
 
       - Auditada de forma independente. A Cure53 auditou o protocolo connect, o plano de dados, a encriptação de sessões e a identidade dos pares em novembro de 2026, e todas as conclusões foram corrigidas e verificadas pela Cure53: https://ur.io/audit
 
@@ -800,7 +806,7 @@ listings:
 
       การเข้ารหัสทั้งอินเทอร์เน็ต ขับเคลื่อนโดยผู้คน ใช้งานได้บนแพลตฟอร์มหลักทุกแพลตฟอร์ม
 
-      ทราฟฟิกของคุณถูกเข้ารหัสบนอุปกรณ์ของคุณ และส่งผ่านเครือข่ายแบบเมชของโหนดจากชุมชน ไม่มีโหนดใดเพียงโหนดเดียวที่เห็นเส้นทางทั้งหมด เราไม่เก็บล็อก
+      ทราฟฟิกของคุณถูกเข้ารหัสบนอุปกรณ์ของคุณ และส่งผ่านเครือข่ายแบบเมชของโหนดจากชุมชน ไม่มีโหนดใดเพียงโหนดเดียวที่เห็นเส้นทางทั้งหมด ไม่มีล็อกทราฟฟิก เราไม่บันทึกเว็บไซต์ที่คุณเข้าชม สิ่งที่คุณส่ง หรือการค้นหา DNS ของคุณเลย ส่วนล็อกบริการของเรา ซึ่งเก็บไว้ 7 วันเพื่อให้บริการทำงานและเพื่อแก้ไขปัญหา จะตัดที่อยู่ IP ออก และแทนที่ ID บัญชีและ ID อุปกรณ์ด้วยแฮชที่สร้างด้วยคีย์ลับ
 
       VPN แบบดั้งเดิมขอให้คุณไว้ใจและมอบทราฟฟิกของคุณให้ URnetwork แบ่งความไว้วางใจนั้นออกเป็นสองฝ่ายที่ทำหน้าที่รีเลย์ โดยค่าเริ่มต้น ทางออกที่ชุมชนเป็นผู้ดูแลจะไม่มีวันเห็น IP ของคุณ เซิร์ฟเวอร์ของ URnetwork รู้จักบัญชีของคุณ แต่เมื่อเปิดการปิดผนึกไว้ เซิร์ฟเวอร์จะอ่านทราฟฟิกของคุณไม่ได้
 
@@ -814,7 +820,7 @@ listings:
 
       - การบล็อกโฆษณา ตัวติดตาม และที่อยู่ของมัลแวร์และบอตเน็ตที่รู้จัก
 
-      - ไม่มีโฆษณา ไม่มีล็อก ซอร์สโค้ดของแอปและเซิร์ฟเวอร์อยู่บน GitHub
+      - ไม่มีโฆษณา ไม่มีล็อกทราฟฟิก ซอร์สโค้ดของแอปและเซิร์ฟเวอร์อยู่บน GitHub
 
       - ผ่านการตรวจสอบโดยอิสระ Cure53 ได้ตรวจสอบโปรโตคอล connect ระนาบข้อมูล (data plane) การเข้ารหัสเซสชัน และตัวตนของเพียร์ เมื่อเดือนพฤศจิกายน 2026 และข้อค้นพบทั้งหมดได้รับการแก้ไขและยืนยันโดย Cure53 แล้ว: https://ur.io/audit
 
@@ -834,7 +840,7 @@ listings:
 
       İnsanların gücüyle tüm internet için şifreleme, tüm büyük platformlarda kullanılabilir.
 
-      Trafiğiniz cihazınızda şifrelenir ve topluluk düğümlerinden oluşan bir ağ üzerinden yönlendirilir. Hiçbir düğüm tek başına yolun tamamını görmez. Kayıt tutmuyoruz.
+      Trafiğiniz cihazınızda şifrelenir ve topluluk düğümlerinden oluşan bir ağ üzerinden yönlendirilir. Hiçbir düğüm tek başına yolun tamamını görmez. Trafik günlüğü yok. Ziyaret ettiğiniz siteleri, gönderdiklerinizi veya DNS sorgularınızı asla kaydetmeyiz; hizmeti çalıştırmak ve sorunları gidermek için 7 gün saklanan hizmet günlüklerimiz IP adreslerini çıkarır, hesap ve cihaz kimliklerinin yerine de gizli bir anahtarla oluşturulan hash değerlerini koyar.
 
       Geleneksel bir VPN, trafiğinizi ona emanet etmenizi ister. URnetwork bu güveni iki aktarıcı taraf arasında böler. Varsayılan olarak, topluluğun işlettiği çıkış noktası IP adresinizi hiçbir zaman görmez. URnetwork sunucusu hesabınızı bilir, ancak mühür açıkken trafiğinizi okuyamaz.
 
@@ -848,7 +854,7 @@ listings:
 
       - Reklamların, izleyicilerin ve bilinen kötü amaçlı yazılım ve botnet adreslerinin engellenmesi.
 
-      - Reklam yok. Kayıt yok. Uygulama ve sunucu kaynak kodu GitHub'da.
+      - Reklam yok. Trafik günlüğü yok. Uygulama ve sunucu kaynak kodu GitHub'da.
 
       - Bağımsız olarak denetlendi. Cure53, Kasım 2026'da connect protokolünü, veri düzlemini, oturum şifrelemesini ve eş kimliğini denetledi; tüm bulgular düzeltildi ve Cure53 tarafından doğrulandı: https://ur.io/audit
 
@@ -868,7 +874,7 @@ listings:
 
       Mã hóa toàn bộ internet, vận hành nhờ con người, có trên mọi nền tảng phổ biến.
 
-      Lưu lượng của bạn được mã hóa trên thiết bị và định tuyến qua một mạng lưới các nút cộng đồng. Không một nút đơn lẻ nào thấy toàn bộ đường đi. Chúng tôi không lưu nhật ký.
+      Lưu lượng của bạn được mã hóa trên thiết bị và định tuyến qua một mạng lưới các nút cộng đồng. Không một nút đơn lẻ nào thấy toàn bộ đường đi. Không nhật ký lưu lượng. Chúng tôi không bao giờ ghi lại các trang web bạn truy cập, nội dung bạn gửi hay các truy vấn DNS của bạn; nhật ký dịch vụ của chúng tôi, được lưu 7 ngày để vận hành dịch vụ và khắc phục sự cố, loại bỏ địa chỉ IP và thay ID tài khoản và ID thiết bị bằng các giá trị băm được tạo bằng khóa bí mật.
 
       VPN truyền thống đòi hỏi bạn tin tưởng giao phó lưu lượng của mình cho nó. URnetwork chia sự tin tưởng đó cho hai bên chuyển tiếp. Theo mặc định, điểm thoát do cộng đồng vận hành không bao giờ thấy IP của bạn. Máy chủ của URnetwork biết tài khoản của bạn, nhưng khi bật niêm phong, máy chủ không thể đọc lưu lượng của bạn.
 
@@ -882,7 +888,7 @@ listings:
 
       - Chặn quảng cáo, trình theo dõi và các địa chỉ phần mềm độc hại và botnet đã biết.
 
-      - Không quảng cáo. Không nhật ký. Mã nguồn ứng dụng và máy chủ trên GitHub.
+      - Không quảng cáo. Không nhật ký lưu lượng. Mã nguồn ứng dụng và máy chủ trên GitHub.
 
       - Được kiểm toán độc lập. Vào tháng 11 năm 2026, Cure53 đã kiểm toán giao thức connect, mặt phẳng dữ liệu, mã hóa phiên và định danh ngang hàng, và mọi phát hiện đều đã được khắc phục và được Cure53 xác minh: https://ur.io/audit
 

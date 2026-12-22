@@ -105,11 +105,87 @@ BANNED = {
         r"सचमुच", r"वास्तव में", r"सच में", r"อย่างแท้จริง", r"แท้จริง", r"จริงๆ",
     ],
 }
+# The logs wording (mmm dop-plan/no-logs-switch-plan.md section 1): "No traffic
+# logs", never "no logs". The source's two passages are urnetwork/build
+# metadata/en-US/full_description.txt's, word for word.
+LOGS_SOURCE = (
+    "No traffic logs. We never record the sites you visit, what you send or your DNS "
+    "queries; our service logs, kept 7 days to run the service and fix problems, drop IP "
+    "addresses and replace account and device IDs with keyed hashes.")
+LOGS_SOURCE_BULLET = "- No ads. No traffic logs. App and server source on GitHub."
+# "No traffic logs" as each listing says it: it opens the logs sentences and
+# stands in the "No ads" bullet. LOGS_HASH is how it says "hash".
+LOGS_SHORT = {
+    "source": "No traffic logs.",
+    "cs-CZ": "Žádné logy síťového provozu.",
+    "el-GR": "Χωρίς αρχεία καταγραφής κίνησης.",
+    "es-US": "Sin registros de tráfico.",
+    "fa": "بدون لاگ ترافیک.",
+    "iw-IL": "בלי לוגים של תעבורה.",
+    "nl-NL": "Geen verkeerslogs.",
+    "ru-RU": "Без логов трафика.",
+    "sv-SE": "Inga trafikloggar.",
+    "sw": "Hakuna kumbukumbu za trafiki.",
+    "uk": "Без логів трафіку.",
+    "zh-HK": "不保留流量日誌。",
+    "zh-TW": "不保留流量日誌。",
+    "fr-FR": "Pas de journaux de trafic.",
+    "hi-IN": "कोई ट्रैफ़िक लॉग नहीं।",
+    "id": "Tanpa log lalu lintas.",
+    "it-IT": "Niente log del traffico.",
+    "ja-JP": "トラフィックログなし。",
+    "ko-KR": "트래픽 로그 없음.",
+    "pl-PL": "Bez logów ruchu sieciowego.",
+    "pt-BR": "Sem registros de tráfego.",
+    "pt-PT": "Sem registos de tráfego.",
+    "th": "ไม่มีล็อกทราฟฟิก",
+    "tr-TR": "Trafik günlüğü yok.",
+    "vi": "Không nhật ký lưu lượng.",
+}
+LOGS_HASH = re.compile(r"hash|hach|heshi|хеш|雜湊|ハッシュ|해시|हैश|แฮช|giá trị băm|هش")
+# The wording it replaced: "no logs" without the traffic.
+LOGS_OLD = {
+    "source": ("We keep no logs.", "No logs."),
+    "cs-CZ": ("Neuchováváme žádné logy.", "Žádné logy."),
+    "el-GR": ("Δεν τηρούμε αρχεία καταγραφής.", "Χωρίς αρχεία καταγραφής."),
+    "es-US": ("No guardamos registros.", "Sin registros."),
+    "fa": ("ما لاگ نگه نمی‌داریم.", "بدون لاگ."),
+    "iw-IL": ("אנחנו לא שומרים לוגים.", "בלי לוגים."),
+    "nl-NL": ("We bewaren geen logs.", "Geen logs."),
+    "ru-RU": ("Мы не храним логи.", "Без логов."),
+    "sv-SE": ("Vi sparar inga loggar.", "Inga loggar."),
+    "sw": ("Hatuhifadhi kumbukumbu.", "Hakuna kumbukumbu."),
+    "uk": ("Ми не зберігаємо логи.", "Без логів."),
+    "zh-HK": ("我們不保留日誌。", "無日誌。"),
+    "zh-TW": ("我們不保留日誌。", "無日誌。"),
+    "fr-FR": ("Nous ne conservons pas de journaux.", "Pas de journaux."),
+    "hi-IN": ("हम लॉग नहीं रखते।", "कोई लॉग नहीं।"),
+    "id": ("Kami tidak menyimpan log.", "Tanpa log."),
+    "it-IT": ("Non conserviamo log.", "Niente log."),
+    "ja-JP": ("ログは保存しません。", "。ログなし。"),
+    "ko-KR": ("저희는 로그를 보관하지 않습니다.", "없음. 로그 없음."),
+    "pl-PL": ("Nie przechowujemy logów.", "Bez logów."),
+    "pt-BR": ("Não guardamos registros.", "Sem registros."),
+    "pt-PT": ("Não guardamos registos.", "Sem registos."),
+    "th": ("เราไม่เก็บล็อก", "ไม่มีล็อก "),
+    "tr-TR": ("Kayıt tutmuyoruz.", "Kayıt yok."),
+    "vi": ("Chúng tôi không lưu nhật ký.", "Không nhật ký."),
+}
+# Never of our logs or hashes (anonymous is in BANNED): salted or encrypted.
+LOGS_NEVER = re.compile(
+    r"\bsalt|\bsolen|\bgesalzen|\bgezouten|соль|солён|солен|сіллю|加鹽|加盐|ソルト|솔트|"
+    r"encrypt|šifrov|κρυπτογραφ|cifrad|رمزنگاری|מוצפנ|versleuteld|шифр|krypter|"
+    r"husimbwa|加密|chiffr|एन्क्रिप्ट|enkripsi|crittograf|暗号|암호|szyfr|criptograf|encript|"
+    r"เข้ารหัส|şifre|mã hóa")
+
 BANNED_RE = {rule: [re.compile(p) for p in ps] for rule, ps in BANNED.items()}
 
-# The only number store text states is the audit's year (and its month, where
-# the language writes months as digits). No counts, no earnings figures.
-ALLOWED_NUMBERS = {2026}
+# The only numbers store text states are the audit's year (and its month, where
+# the language writes months as digits) and the 7 days service logs are kept,
+# which test_logs_wording holds to the logs sentences. No counts, no earnings
+# figures.
+LOG_DAYS = 7
+ALLOWED_NUMBERS = {2026, LOG_DAYS}
 MONTH_DIGITS = re.compile(r"11\s*(?:月|월)|tháng\s*11")
 
 
@@ -132,6 +208,12 @@ def stray_numbers(text):
     t = t.replace("Cure53", " ").replace("SN25", " ")
     t = MONTH_DIGITS.sub(" ", t)
     return [n for n in re.findall(r"\d+", t) if int(n) not in ALLOWED_NUMBERS]
+
+
+def stray_digits(text):
+    """Every number in the text but the names' and the audit month's."""
+    t = text.replace("Cure53", " ").replace("SN25", " ")
+    return [str(int(n)) for n in re.findall(r"\d+", MONTH_DIGITS.sub(" ", t))]
 
 
 def shape(full):
@@ -218,6 +300,35 @@ class PlayTest(unittest.TestCase):
         for loc, l in self.entries.items():
             for k in PLAY_FIELDS:
                 self.assertEqual(stray_numbers(l[k]), [], (loc, k))
+
+    def test_logs_wording(self):
+        src = self.d["source"]["fullDescription"].split("\n\n")
+        self.assertTrue(src[2].endswith(" " + LOGS_SOURCE), src[2])
+        self.assertIn(LOGS_SOURCE_BULLET, src)
+        at = src.index(LOGS_SOURCE_BULLET)
+        self.assertEqual(set(LOGS_SHORT), set(self.entries))
+        self.assertEqual(set(LOGS_OLD), set(self.entries))
+        for loc, l in self.entries.items():
+            full, short = l["fullDescription"], LOGS_SHORT[loc]
+            blocks = full.split("\n\n")
+            self.assertEqual(full.count(short), 2, loc)
+            self.assertIn(short, blocks[at], loc)
+            # The logs sentences end the traffic paragraph.
+            logs = blocks[2].partition(short)[2]
+            for term in ("DNS", "IP"):
+                self.assertIn(term, logs, (loc, term))
+            self.assertRegex(norm(logs), LOGS_HASH, loc)
+            self.assertNotRegex(norm(logs), LOGS_NEVER, loc)
+            self.assertNotIn("Cure53", logs, loc)
+            # The 7 days are there, and nowhere else in the listing.
+            self.assertEqual([int(n) for n in re.findall(r"\d+", logs)], [LOG_DAYS], loc)
+            self.assertNotIn(str(LOG_DAYS), stray_digits(full.replace(logs, "")), loc)
+
+    def test_no_logs_without_traffic(self):
+        for loc, l in self.entries.items():
+            for old in LOGS_OLD[loc]:
+                for k in PLAY_FIELDS:
+                    self.assertNotIn(norm(old), norm(l[k]), (loc, k, old))
 
     def test_follows_the_source(self):
         src = shape(self.d["source"]["fullDescription"])
