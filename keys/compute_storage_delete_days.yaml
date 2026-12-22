@@ -2,6 +2,7 @@ description: "The compute balance shows billing contacts how many days remain be
 source: "Hosted files will be deleted in {count} days."
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int
