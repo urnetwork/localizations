@@ -1,0 +1,38 @@
+description: "Burner, a product name, is the app's private email and password manager. A category is one email address with the logins of the sites that use it. Under an old address of it that was replaced: mail still arrives there until the date."
+source: "Receives until {date}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يستقبل حتى {date}"
+  cs: "Přijímá do {date}"
+  de: "Empfängt bis {date}"
+  el: "Λαμβάνει έως {date}"
+  en: "Receives until {date}"
+  es: "Recibe hasta el {date}"
+  es-419: "Recibe hasta el {date}"
+  es-MX: "Recibe hasta el {date}"
+  fa: "تا {date} دریافت می‌کند"
+  fr: "Reçoit jusqu’au {date}"
+  he: "מקבלת עד {date}"
+  hi: "{date} तक मेल पाएगा"
+  id: "Menerima hingga {date}"
+  it: "Riceve fino al {date}"
+  ja: "{date}まで受信"
+  ko: "{date}까지 수신"
+  nl: "Ontvangt tot {date}"
+  pl: "Odbiera do {date}"
+  pt: "Recebe até {date}"
+  pt-BR: "Recebe até {date}"
+  pt-PT: "Recebe até {date}"
+  ru: "Принимает до {date}"
+  sv: "Tar emot till {date}"
+  sw: "Inapokea hadi {date}"
+  th: "รับถึง {date}"
+  tr: "{date} tarihine kadar alır"
+  uk: "Приймає до {date}"
+  vi: "Nhận đến {date}"
+  zh: "接收至 {date}"
+  zh-HK: "接收至 {date}"

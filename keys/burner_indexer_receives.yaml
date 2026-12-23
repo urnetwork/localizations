@@ -1,0 +1,38 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is the computer or rented machine that receives and searches the network's mail. On its page: the domains it receives mail for, separated by commas."
+source: "Receives mail for {domains}"
+platforms:
+  - android
+placeholders:
+  - name: domains
+    type: string
+localizations:
+  ar: "يستقبل البريد لـ {domains}"
+  cs: "Přijímá poštu pro {domains}"
+  de: "Empfängt E-Mails für {domains}"
+  el: "Λαμβάνει μηνύματα για {domains}"
+  en: "Receives mail for {domains}"
+  es: "Recibe correo para {domains}"
+  es-419: "Recibe correo para {domains}"
+  es-MX: "Recibe correo para {domains}"
+  fa: "ایمیل {domains} را دریافت می‌کند"
+  fr: "Reçoit les e-mails de {domains}"
+  he: "מקבל דואר עבור {domains}"
+  hi: "{domains} की मेल पाता है"
+  id: "Menerima email untuk {domains}"
+  it: "Riceve la posta per {domains}"
+  ja: "{domains}宛のメールを受信"
+  ko: "{domains} 메일 수신"
+  nl: "Ontvangt mail voor {domains}"
+  pl: "Odbiera pocztę dla {domains}"
+  pt: "Recebe correio para {domains}"
+  pt-BR: "Recebe e-mails de {domains}"
+  pt-PT: "Recebe correio para {domains}"
+  ru: "Принимает почту для {domains}"
+  sv: "Tar emot e-post för {domains}"
+  sw: "Hupokea barua pepe za {domains}"
+  th: "รับอีเมลสำหรับ {domains}"
+  tr: "{domains} için e-posta alır"
+  uk: "Приймає пошту для {domains}"
+  vi: "Nhận thư cho {domains}"
+  zh: "接收 {domains} 的邮件"
+  zh-HK: "接收 {domains} 的郵件"
