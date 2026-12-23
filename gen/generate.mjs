@@ -3,6 +3,7 @@
 //   node gen/generate.mjs            write every target
 //   node gen/generate.mjs --check    regenerate into a temp dir and fail on drift
 //   node gen/generate.mjs android    one target only
+//   node gen/generate.mjs --help     how it is called; a word it does not know is refused
 //
 // Every emitted file is a build artifact: edit keys/*.yaml, never the output.
 import fs from "fs";
@@ -323,17 +324,33 @@ export function build(names = Object.keys(TARGETS)) {
 	return files;
 }
 
+export const USAGE = `usage: node gen/generate.mjs [--check] [${Object.keys(TARGETS).join("|")} ...]
+  With no target, every target. Without --check the files are written into the app repos beside this one.`;
+
+// What the command line asks for: { help }, { error } or { check, targets }.
+// A word that is not known is an error, never ignored: with nothing else on
+// the line the run would write every app's files.
+export function readArgs(args) {
+	const targets = [];
+	let check = false, help = false;
+	for (const arg of args) {
+		if (arg === "--help" || arg === "-h") help = true;
+		else if (arg === "--check") check = true;
+		else if (Object.hasOwn(TARGETS, arg)) targets.push(arg);
+		else return { error: arg.startsWith("-") ? `unknown option: ${arg}` : `unknown target: ${arg}` };
+	}
+	if (help) return { help };
+	return { check, targets: targets.length ? targets : Object.keys(TARGETS) };
+}
+
 // importable (verify-lossless.mjs reads the generated content straight out of
 // build()); only act as a CLI when run directly.
 const isMain = process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname);
 if (!isMain) { /* imported */ } else {
 
-const args = process.argv.slice(2);
-const check = args.includes("--check");
-const names = args.filter((a) => !a.startsWith("--"));
-const targets = names.length ? names : Object.keys(TARGETS);
-for (const t of targets)
-	if (!TARGETS[t]) { console.error(`unknown target: ${t}`); process.exit(2); }
+const { help, error, check, targets } = readArgs(process.argv.slice(2));
+if (help) { console.log(USAGE); process.exit(0); }
+if (error) { console.error(`${error}\n${USAGE}`); process.exit(2); }
 
 const files = build(targets);
 
