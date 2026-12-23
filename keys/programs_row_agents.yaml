@@ -3,6 +3,7 @@ source: "{running} of {total} agents running"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: running
     type: int
