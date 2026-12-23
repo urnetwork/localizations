@@ -2,6 +2,7 @@ description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab
 source: "Replies go out from {address}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: address
     type: string

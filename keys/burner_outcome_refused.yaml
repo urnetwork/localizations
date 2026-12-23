@@ -2,6 +2,7 @@ description: "What became of an email the person sent from the Burner tab, in th
 source: "{domain} refused it ({code})."
 platforms:
   - android
+  - windows
 placeholders:
   - name: domain
     type: string
