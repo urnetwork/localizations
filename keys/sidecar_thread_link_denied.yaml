@@ -1,0 +1,39 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where this device has no permission to attach to agents there. {device} is the name of that device or enclave."
+source: "This device may not open sessions on {device}."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لا يُسمح لهذا الجهاز بفتح الجلسات على {device}."
+  cs: "Toto zařízení nesmí otevírat relace na zařízení {device}."
+  de: "Dieses Gerät darf keine Sitzungen auf {device} öffnen."
+  el: "Αυτή η συσκευή δεν επιτρέπεται να ανοίγει συνεδρίες στη συσκευή {device}."
+  en: "This device may not open sessions on {device}."
+  es: "Este dispositivo no puede abrir sesiones en {device}."
+  es-419: "Este dispositivo no puede abrir sesiones en {device}."
+  es-MX: "Este dispositivo no puede abrir sesiones en {device}."
+  fa: "این دستگاه اجازهٔ باز کردن نشست‌ها در {device} را ندارد."
+  fr: "Cet appareil n’est pas autorisé à ouvrir des sessions sur {device}."
+  he: "המכשיר הזה אינו מורשה לפתוח סשנים במכשיר {device}."
+  hi: "इस डिवाइस को {device} पर सत्र खोलने की अनुमति नहीं है।"
+  id: "Perangkat ini tidak diizinkan membuka sesi di {device}."
+  it: "Questo dispositivo non può aprire sessioni su {device}."
+  ja: "このデバイスには {device} のセッションを開く権限がありません。"
+  ko: "이 기기는 {device}의 세션을 열 수 없습니다."
+  nl: "Dit apparaat mag geen sessies openen op {device}."
+  pl: "To urządzenie nie może otwierać sesji na urządzeniu {device}."
+  pt: "Este dispositivo não pode abrir sessões em {device}."
+  pt-BR: "Este dispositivo não pode abrir sessões em {device}."
+  pt-PT: "Este dispositivo não pode abrir sessões em {device}."
+  ru: "Этому устройству не разрешено открывать сеансы на устройстве {device}."
+  sv: "Den här enheten får inte öppna sessioner på {device}."
+  sw: "Kifaa hiki hakiruhusiwi kufungua vipindi kwenye {device}."
+  th: "อุปกรณ์นี้ไม่ได้รับอนุญาตให้เปิดเซสชันบน {device}"
+  tr: "Bu cihazın {device} cihazında oturum açmasına izin verilmiyor."
+  uk: "Цьому пристрою не дозволено відкривати сеанси на пристрої {device}."
+  vi: "Thiết bị này không được phép mở phiên trên {device}."
+  zh: "此设备无权打开 {device} 上的会话。"
+  zh-HK: "此裝置無權開啟 {device} 上的工作階段。"
