@@ -1,0 +1,38 @@
+description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. Beside a new price or value: what it was before, for example \"was $5\"."
+source: "was {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "كان {amount}"
+  cs: "dříve {amount}"
+  de: "vorher {amount}"
+  el: "ήταν {amount}"
+  en: "was {amount}"
+  es: "antes {amount}"
+  es-419: "antes {amount}"
+  es-MX: "antes {amount}"
+  fa: "قبلاً {amount}"
+  fr: "avant : {amount}"
+  he: "היה {amount}"
+  hi: "पहले {amount}"
+  id: "sebelumnya {amount}"
+  it: "prima {amount}"
+  ja: "変更前 {amount}"
+  ko: "이전 {amount}"
+  nl: "was {amount}"
+  pl: "wcześniej {amount}"
+  pt: "antes {amount}"
+  pt-BR: "antes {amount}"
+  pt-PT: "antes {amount}"
+  ru: "было {amount}"
+  sv: "var {amount}"
+  sw: "ilikuwa {amount}"
+  th: "เดิม {amount}"
+  tr: "önceki {amount}"
+  uk: "було {amount}"
+  vi: "trước đây {amount}"
+  zh: "原为 {amount}"
+  zh-HK: "原為 {amount}"

@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. After a program's file was saved, or a change was stored: when."
+source: "Saved, {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "تم الحفظ، {time}"
+  cs: "Uloženo, {time}"
+  de: "Gespeichert, {time}"
+  el: "Αποθηκεύτηκε, {time}"
+  en: "Saved, {time}"
+  es: "Guardado, {time}"
+  es-419: "Guardado, {time}"
+  es-MX: "Guardado, {time}"
+  fa: "ذخیره شد، {time}"
+  fr: "Enregistré, {time}"
+  he: "נשמר, {time}"
+  hi: "सेव हुआ, {time}"
+  id: "Disimpan, {time}"
+  it: "Salvato, {time}"
+  ja: "保存済み、{time}"
+  ko: "저장됨, {time}"
+  nl: "Opgeslagen, {time}"
+  pl: "Zapisano, {time}"
+  pt: "Salvo, {time}"
+  pt-BR: "Salvo, {time}"
+  pt-PT: "Guardado, {time}"
+  ru: "Сохранено, {time}"
+  sv: "Sparat, {time}"
+  sw: "Imehifadhiwa, {time}"
+  th: "บันทึกแล้ว {time}"
+  tr: "Kaydedildi, {time}"
+  uk: "Збережено, {time}"
+  vi: "Đã lưu, {time}"
+  zh: "已保存，{time}"
+  zh-HK: "已儲存，{time}"

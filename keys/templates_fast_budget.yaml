@@ -1,0 +1,38 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. Beside the time the fast tests of a program take: the most time they may take."
+source: "Allowed {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "المسموح {amount}"
+  cs: "Povoleno: {amount}"
+  de: "Erlaubt: {amount}"
+  el: "Επιτρέπεται: {amount}"
+  en: "Allowed {amount}"
+  es: "Permitido: {amount}"
+  es-419: "Permitido: {amount}"
+  es-MX: "Permitido: {amount}"
+  fa: "مجاز: {amount}"
+  fr: "Autorisé : {amount}"
+  he: "מותר {amount}"
+  hi: "अनुमत सीमा {amount}"
+  id: "Diizinkan {amount}"
+  it: "Consentito: {amount}"
+  ja: "上限 {amount}"
+  ko: "허용 {amount}"
+  nl: "Toegestaan: {amount}"
+  pl: "Dozwolone: {amount}"
+  pt: "Permitido: {amount}"
+  pt-BR: "Permitido: {amount}"
+  pt-PT: "Permitido: {amount}"
+  ru: "Допустимо: {amount}"
+  sv: "Tillåtet: {amount}"
+  sw: "Inaruhusiwa {amount}"
+  th: "อนุญาต {amount}"
+  tr: "İzin verilen: {amount}"
+  uk: "Дозволено: {amount}"
+  vi: "Cho phép {amount}"
+  zh: "上限 {amount}"
+  zh-HK: "上限 {amount}"

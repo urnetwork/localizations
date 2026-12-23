@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Why a program can't start yet: what is still missing, for example \"Still needed: GitHub, a repository\"."
+source: "Still needed: {text}"
+platforms:
+  - android
+placeholders:
+  - name: text
+    type: string
+localizations:
+  ar: "ما زال مطلوبًا: {text}"
+  cs: "Ještě chybí: {text}"
+  de: "Noch nötig: {text}"
+  el: "Χρειάζεται ακόμη: {text}"
+  en: "Still needed: {text}"
+  es: "Aún falta: {text}"
+  es-419: "Aún falta: {text}"
+  es-MX: "Aún falta: {text}"
+  fa: "هنوز لازم است: {text}"
+  fr: "Il manque encore : {text}"
+  he: "עדיין חסר: {text}"
+  hi: "अभी भी चाहिए: {text}"
+  id: "Masih diperlukan: {text}"
+  it: "Manca ancora: {text}"
+  ja: "まだ必要: {text}"
+  ko: "아직 필요함: {text}"
+  nl: "Nog nodig: {text}"
+  pl: "Nadal potrzebne: {text}"
+  pt: "Ainda falta: {text}"
+  pt-BR: "Ainda falta: {text}"
+  pt-PT: "Ainda falta: {text}"
+  ru: "Ещё нужно: {text}"
+  sv: "Behövs fortfarande: {text}"
+  sw: "Bado inahitajika: {text}"
+  th: "ยังต้องการ: {text}"
+  tr: "Hâlâ gerekli: {text}"
+  uk: "Ще потрібно: {text}"
+  vi: "Vẫn cần: {text}"
+  zh: "仍然需要：{text}"
+  zh-HK: "仍然需要：{text}"
