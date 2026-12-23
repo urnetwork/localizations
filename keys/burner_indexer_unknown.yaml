@@ -3,6 +3,8 @@ source: "Couldn’t check for an indexer"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر التحقق من وجود مُفهرِس"
   cs: "Nepodařilo se ověřit, jestli je k dispozici indexer"

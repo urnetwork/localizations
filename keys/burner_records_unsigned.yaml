@@ -3,6 +3,8 @@ source: "{count} unsigned emails from {prefix} in the last 30 days"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

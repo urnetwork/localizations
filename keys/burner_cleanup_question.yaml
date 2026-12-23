@@ -3,6 +3,8 @@ source: "Block {sender}?"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: sender
     type: string

@@ -3,6 +3,8 @@ source: "To {address}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: address
     type: string

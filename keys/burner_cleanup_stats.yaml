@@ -3,6 +3,8 @@ source: "{count} emails in 60 days · {opened} opened"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

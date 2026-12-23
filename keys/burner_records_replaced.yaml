@@ -3,6 +3,8 @@ source: "The DMARC alias changed or was removed"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيّر الاسم المستعار لـ DMARC أو أُزيل"
   cs: "Alias DMARC byl změněn nebo odstraněn"

@@ -3,6 +3,8 @@ source: "DNS has a different key. Replacing it restores this device’s key."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يوجد مفتاح مختلف في DNS. يؤدي استبداله إلى استعادة مفتاح هذا الجهاز."
   cs: "V DNS je jiný klíč. Nahrazením obnovíte klíč tohoto zařízení."

@@ -3,6 +3,7 @@ source: "Hosted files will be deleted in {count} days."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: count
     type: int

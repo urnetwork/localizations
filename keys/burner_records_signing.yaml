@@ -3,6 +3,8 @@ source: "DKIM · verifies the sender’s signature"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "DKIM · يتحقق من توقيع المرسل"
   cs: "DKIM · ověřuje podpis odesílatele"

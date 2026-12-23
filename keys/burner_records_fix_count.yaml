@@ -3,6 +3,8 @@ source: "Mail records to fix · {count}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

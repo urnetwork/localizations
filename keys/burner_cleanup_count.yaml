@@ -3,6 +3,8 @@ source: "Block Wizard · {count} senders to review"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

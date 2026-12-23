@@ -51,6 +51,12 @@ test("no translation invents a placeholder or a printf conversion", () => {
 	assert.deepEqual(wrong, []);
 });
 
+test("no key lists a placeholder twice", () => {
+	// the second one takes a number of its own, so those after it ask the app for an argument it never passes
+	const names = (k) => k.placeholders.map((p) => p.name);
+	assert.deepEqual(keys.filter((k) => new Set(names(k)).size !== k.placeholders.length).map((k) => k.id), []);
+});
+
 test("a translation keeps VPN wherever the English says VPN", () => {
 	// every language the store carries writes the term as is, so anything else
 	// is a typo (the Dutch disconnect title said "URnetwork VPM")

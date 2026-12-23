@@ -3,6 +3,8 @@ source: "DNSSEC validation failed"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "فشل التحقق باستخدام DNSSEC"
   cs: "Ověření DNSSEC se nezdařilo"

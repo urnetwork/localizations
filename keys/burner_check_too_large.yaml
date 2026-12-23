@@ -3,6 +3,8 @@ source: "{domain} accepts messages only up to {cap} from your devices, and this 
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: domain
     type: string

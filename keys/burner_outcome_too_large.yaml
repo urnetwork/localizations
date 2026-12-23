@@ -3,6 +3,8 @@ source: "Too large for {domain}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: domain
     type: string

@@ -3,6 +3,8 @@ source: "DNS was unreachable"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر الوصول إلى DNS"
   cs: "DNS nebylo dostupné"

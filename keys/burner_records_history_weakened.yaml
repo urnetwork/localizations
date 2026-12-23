@@ -3,6 +3,8 @@ source: "Weaker DMARC policy detected"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "اكتُشفت سياسة DMARC أضعف"
   cs: "Zjištěna slabší zásada DMARC"

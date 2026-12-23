@@ -1,0 +1,46 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: one line above the Continue button, when the network's current plan is billed by card on ur.io and the person buys another plan in a store. {plan} is the current plan's name and {date} the last day it is paid for, already formatted."
+source: "{plan}, billed by card on ur.io, won't renew, and its days until {date} are added to this plan."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "لن يتجدد {plan} المدفوع بالبطاقة على ur.io، وتُضاف أيامه حتى {date} إلى هذه الخطة."
+  cs: "{plan} placený kartou na ur.io se neobnoví a jeho dny do {date} se přičtou k tomuto tarifu."
+  de: "{plan}, per Karte auf ur.io bezahlt, verlängert sich nicht, und seine Tage bis {date} werden diesem Tarif gutgeschrieben."
+  el: "Το {plan}, με χρέωση κάρτας στο ur.io, δεν θα ανανεωθεί και οι ημέρες του έως {date} προστίθενται σε αυτό το πρόγραμμα."
+  en: "{plan}, billed by card on ur.io, won't renew, and its days until {date} are added to this plan."
+  es: "{plan}, cobrado con tarjeta en ur.io, no se renovará y sus días hasta el {date} se añaden a este plan."
+  es-419: "{plan}, cobrado con tarjeta en ur.io, no se renovará y sus días hasta el {date} se agregan a este plan."
+  es-MX: "{plan}, cobrado con tarjeta en ur.io, no se renovará y sus días hasta el {date} se agregan a este plan."
+  fa: "{plan} که با کارت در ur.io پرداخت می‌شود تمدید نمی‌شود و روزهای آن تا {date} به این طرح اضافه می‌شود."
+  fr: "{plan}, facturé par carte sur ur.io, ne sera pas renouvelé, et ses jours jusqu’au {date} s’ajoutent à ce forfait."
+  he: "{plan}, שמחויב בכרטיס ב-ur.io, לא יתחדש, והימים שלו עד {date} מתווספים לתוכנית הזו."
+  hi: "ur.io पर कार्ड से बिल होने वाले {plan} का नवीनीकरण नहीं होगा और {date} तक के उसके दिन इस प्लान में जुड़ जाएँगे।"
+  id: "{plan}, yang ditagih dengan kartu di ur.io, tidak akan diperpanjang, dan harinya hingga {date} ditambahkan ke paket ini."
+  it: "{plan}, addebitato con carta su ur.io, non si rinnoverà e i suoi giorni fino al {date} si aggiungono a questo piano."
+  ja: "ur.io でカード払いの {plan} は更新されず、{date} までの日数がこのプランに加算されます。"
+  ko: "ur.io에서 카드로 결제되는 {plan}은(는) 갱신되지 않으며 {date}까지의 남은 날이 이 요금제에 추가됩니다."
+  nl: "{plan}, met kaart betaald op ur.io, wordt niet verlengd en de dagen tot {date} komen bij dit abonnement."
+  pl: "{plan} opłacany kartą na ur.io nie odnowi się, a jego dni do {date} zostaną dodane do tego planu."
+  pt: "{plan}, cobrado no cartão em ur.io, não será renovado, e seus dias até {date} são adicionados a este plano."
+  pt-BR: "{plan}, cobrado no cartão em ur.io, não será renovado, e seus dias até {date} são adicionados a este plano."
+  pt-PT: "O {plan}, cobrado por cartão em ur.io, não será renovado e os seus dias até {date} são adicionados a este plano."
+  ru: "{plan} с оплатой картой на ur.io не продлится, а его дни до {date} добавятся к этому тарифу."
+  sv: "{plan}, som betalas med kort på ur.io, förnyas inte, och dagarna till {date} läggs till i den här planen."
+  sw: "{plan}, inayolipiwa kwa kadi kwenye ur.io, haitajisasisha, na siku zake hadi {date} zinaongezwa kwenye mpango huu."
+  th: "{plan} ที่เรียกเก็บผ่านบัตรบน ur.io จะไม่ต่ออายุ และวันที่เหลือถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้"
+  tr: "ur.io'da kartla ödenen {plan} yenilenmeyecek ve {date} tarihine kadar olan günleri bu plana eklenecek."
+  uk: "{plan} з оплатою карткою на ur.io не поновиться, а його дні до {date} додадуться до цього тарифу."
+  vi: "{plan}, thanh toán bằng thẻ trên ur.io, sẽ không gia hạn, và số ngày đến {date} được cộng vào gói này."
+  zh: "在 ur.io 用银行卡付费的 {plan} 不会续订，截至 {date} 的剩余天数会加到此方案中。"
+  zh-HK: "在 ur.io 以信用卡付費的 {plan} 不會續訂，截至 {date} 的剩餘日數會加到此計劃中。"

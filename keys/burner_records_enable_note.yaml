@@ -3,6 +3,8 @@ source: "This creates the mailbox and publishes the network’s mail records."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يؤدي هذا إلى إنشاء صندوق البريد ونشر سجلات بريد الشبكة."
   cs: "Vytvoří schránku a zveřejní poštovní záznamy sítě."

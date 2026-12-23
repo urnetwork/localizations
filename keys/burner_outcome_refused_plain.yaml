@@ -3,6 +3,8 @@ source: "{domain} refused it."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: domain
     type: string

@@ -3,6 +3,8 @@ source: "Unsubscribing from {count} in the background"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

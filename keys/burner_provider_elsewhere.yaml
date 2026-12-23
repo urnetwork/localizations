@@ -3,6 +3,8 @@ source: "Mail is on {receiver}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: receiver
     type: string

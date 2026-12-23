@@ -1,0 +1,44 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after an amount of credit was refused because the network bought the most it may in a day; {time} is a date and time, already formatted."
+source: "You can add more credit from {time}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكنك إضافة المزيد من الرصيد اعتبارًا من {time}."
+  cs: "Další kredit můžete přidat od {time}."
+  de: "Ab {time} kannst du weiteres Guthaben hinzufügen."
+  el: "Μπορείτε να προσθέσετε κι άλλη πίστωση από {time}."
+  en: "You can add more credit from {time}."
+  es: "Podrás añadir más crédito a partir de {time}."
+  es-419: "Podrás agregar más crédito a partir de {time}."
+  es-MX: "Podrás agregar más crédito a partir de {time}."
+  fa: "از {time} می‌توانید اعتبار بیشتری اضافه کنید."
+  fr: "Vous pourrez ajouter du crédit à partir de {time}."
+  he: "אפשר יהיה להוסיף עוד קרדיט החל מ-{time}."
+  hi: "आप {time} से और क्रेडिट जोड़ सकते हैं।"
+  id: "Anda dapat menambah kredit lagi mulai {time}."
+  it: "Potrai aggiungere altro credito da {time}."
+  ja: "{time} からさらにクレジットを追加できます。"
+  ko: "{time}부터 크레딧을 더 추가할 수 있습니다."
+  nl: "Je kunt vanaf {time} meer tegoed toevoegen."
+  pl: "Więcej środków możesz dodać od {time}."
+  pt: "Você poderá adicionar mais crédito a partir de {time}."
+  pt-BR: "Você poderá adicionar mais crédito a partir de {time}."
+  pt-PT: "Poderá adicionar mais crédito a partir de {time}."
+  ru: "Пополнить ещё можно будет с {time}."
+  sv: "Du kan lägga till mer kredit från {time}."
+  sw: "Unaweza kuongeza salio zaidi kuanzia {time}."
+  th: "คุณเพิ่มเครดิตได้อีกตั้งแต่ {time}"
+  tr: "{time} itibarıyla daha fazla kredi ekleyebilirsiniz."
+  uk: "Поповнити ще можна буде з {time}."
+  vi: "Bạn có thể nạp thêm từ {time}."
+  zh: "从 {time} 起可以继续充值。"
+  zh-HK: "由 {time} 起可以再增值。"

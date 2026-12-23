@@ -3,6 +3,8 @@ source: "Sending again at {time}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -3,6 +3,8 @@ source: "Matches shown: {count}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int
