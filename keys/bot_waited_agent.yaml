@@ -1,0 +1,43 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for another AI agent. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for another agent"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر وكيلًا آخر {time}"
+  cs: "Čekání na jiného agenta: {time}"
+  de: "{time} auf einen anderen Agenten gewartet"
+  el: "Αναμονή {time} για άλλον πράκτορα"
+  en: "Waited {time} for another agent"
+  es: "Esperó {time} por otro agente"
+  es-419: "Esperó {time} por otro agente"
+  es-MX: "Esperó {time} por otro agente"
+  fa: "{time} منتظر عامل دیگری ماند"
+  fr: "A attendu {time} un autre agent"
+  he: "המתין {time} לסוכן אחר"
+  hi: "{time} दूसरे एजेंट का इंतज़ार किया"
+  id: "Menunggu agen lain selama {time}"
+  it: "Ha atteso un altro agente per {time}"
+  ja: "別のエージェントを{time}待機"
+  ko: "다른 에이전트를 {time} 동안 기다림"
+  nl: "{time} op een andere agent gewacht"
+  pl: "Czekanie na innego agenta: {time}"
+  pt: "Aguardou {time} por outro agente"
+  pt-BR: "Aguardou {time} por outro agente"
+  pt-PT: "Aguardou {time} por outro agente"
+  ru: "Ожидание другого агента: {time}"
+  sv: "Väntade {time} på en annan agent"
+  sw: "Ilisubiri wakala mwingine kwa {time}"
+  th: "รอเอเจนต์อื่นเป็นเวลา {time}"
+  tr: "Başka bir aracıyı {time} bekledi"
+  uk: "Очікування іншого агента: {time}"
+  vi: "Đã chờ một tác nhân khác trong {time}"
+  zh: "等待其他智能体用了{time}"
+  zh-HK: "等候其他代理程式用了{time}"
