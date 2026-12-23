@@ -1,0 +1,45 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: above the Continue button, when the network's current plan in another store doesn't renew any more. {plan} is the current plan's name and {date} the last day it is paid for, already formatted."
+source: "{plan}'s days until {date} are added to this plan."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+placeholders:
+  - name: plan
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "تُضاف أيام {plan} حتى {date} إلى هذه الخطة."
+  cs: "Dny tarifu {plan} do {date} se přičtou k tomuto tarifu."
+  de: "Die Tage von {plan} bis {date} werden diesem Tarif gutgeschrieben."
+  el: "Οι ημέρες του {plan} έως {date} προστίθενται σε αυτό το πρόγραμμα."
+  en: "{plan}'s days until {date} are added to this plan."
+  es: "Los días de {plan} hasta el {date} se añaden a este plan."
+  es-419: "Los días de {plan} hasta el {date} se agregan a este plan."
+  es-MX: "Los días de {plan} hasta el {date} se agregan a este plan."
+  fa: "روزهای {plan} تا {date} به این طرح اضافه می‌شود."
+  fr: "Les jours de {plan} jusqu’au {date} s’ajoutent à ce forfait."
+  he: "הימים של {plan} עד {date} מתווספים לתוכנית הזו."
+  hi: "{date} तक के {plan} के दिन इस प्लान में जुड़ जाएँगे।"
+  id: "Hari {plan} hingga {date} ditambahkan ke paket ini."
+  it: "I giorni di {plan} fino al {date} si aggiungono a questo piano."
+  ja: "{plan} の {date} までの日数がこのプランに加算されます。"
+  ko: "{plan}의 {date}까지 남은 날이 이 요금제에 추가됩니다."
+  nl: "De dagen van {plan} tot {date} komen bij dit abonnement."
+  pl: "Dni planu {plan} do {date} zostaną dodane do tego planu."
+  pt: "Os dias de {plan} até {date} são adicionados a este plano."
+  pt-BR: "Os dias de {plan} até {date} são adicionados a este plano."
+  pt-PT: "Os dias do {plan} até {date} são adicionados a este plano."
+  ru: "Дни {plan} до {date} добавятся к этому тарифу."
+  sv: "Dagarna i {plan} till {date} läggs till i den här planen."
+  sw: "Siku za {plan} hadi {date} zinaongezwa kwenye mpango huu."
+  th: "วันที่เหลือของ {plan} ถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้"
+  tr: "{plan} planının {date} tarihine kadar olan günleri bu plana eklenecek."
+  uk: "Дні {plan} до {date} додадуться до цього тарифу."
+  vi: "Số ngày của {plan} đến {date} được cộng vào gói này."
+  zh: "{plan} 截至 {date} 的剩余天数会加到此方案中。"
+  zh-HK: "{plan} 截至 {date} 的剩餘日數會加到此計劃中。"

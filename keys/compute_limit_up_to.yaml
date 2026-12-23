@@ -1,0 +1,43 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after an amount of credit that is over a limit was refused; {amount}, such as $40, is the most that works now and is already filled in."
+source: "That's over this network's limit. You can add up to {amount} now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "هذا المبلغ يتجاوز حد هذه الشبكة. يمكنك إضافة ما يصل إلى {amount} الآن."
+  cs: "To překračuje limit této sítě. Teď můžete přidat nejvýše {amount}."
+  de: "Das liegt über dem Limit dieses Netzwerks. Du kannst jetzt bis zu {amount} hinzufügen."
+  el: "Αυτό ξεπερνά το όριο αυτού του δικτύου. Μπορείτε να προσθέσετε έως {amount} τώρα."
+  en: "That's over this network's limit. You can add up to {amount} now."
+  es: "Eso supera el límite de esta red. Ahora puedes añadir hasta {amount}."
+  es-419: "Eso supera el límite de esta red. Ahora puedes agregar hasta {amount}."
+  es-MX: "Eso supera el límite de esta red. Ahora puedes agregar hasta {amount}."
+  fa: "این مبلغ از سقف این شبکه بیشتر است. اکنون می‌توانید تا {amount} اضافه کنید."
+  fr: "Cela dépasse la limite de ce réseau. Vous pouvez ajouter jusqu’à {amount} maintenant."
+  he: "זה מעל המגבלה של הרשת הזו. אפשר להוסיף עכשיו עד {amount}."
+  hi: "यह इस नेटवर्क की सीमा से ज़्यादा है। अभी आप {amount} तक जोड़ सकते हैं।"
+  id: "Itu melebihi batas jaringan ini. Anda dapat menambahkan hingga {amount} sekarang."
+  it: "Supera il limite di questa rete. Ora puoi aggiungere fino a {amount}."
+  ja: "このネットワークの上限を超えています。今は {amount} まで追加できます。"
+  ko: "이 네트워크의 한도를 넘습니다. 지금은 최대 {amount}까지 추가할 수 있습니다."
+  nl: "Dat is meer dan de limiet van dit netwerk. Je kunt nu tot {amount} toevoegen."
+  pl: "To przekracza limit tej sieci. Teraz możesz dodać maksymalnie {amount}."
+  pt: "Isso passa do limite desta rede. Você pode adicionar até {amount} agora."
+  pt-BR: "Isso passa do limite desta rede. Você pode adicionar até {amount} agora."
+  pt-PT: "Isso ultrapassa o limite desta rede. Pode adicionar até {amount} agora."
+  ru: "Это больше лимита этой сети. Сейчас можно добавить до {amount}."
+  sv: "Det är över det här nätverkets gräns. Du kan lägga till upp till {amount} nu."
+  sw: "Hiyo imepita kikomo cha mtandao huu. Unaweza kuongeza hadi {amount} sasa."
+  th: "เกินขีดจำกัดของเครือข่ายนี้ ตอนนี้คุณเพิ่มได้สูงสุด {amount}"
+  tr: "Bu, bu ağın sınırını aşıyor. Şu anda en fazla {amount} ekleyebilirsiniz."
+  uk: "Це більше за ліміт цієї мережі. Зараз можна додати до {amount}."
+  vi: "Số tiền này vượt giới hạn của mạng này. Bây giờ bạn có thể nạp tối đa {amount}."
+  zh: "这超出了此网络的限额。现在最多可以充值 {amount}。"
+  zh-HK: "這超出了此網絡的上限。現在最多可以增值 {amount}。"
