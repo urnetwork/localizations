@@ -1,7 +1,8 @@
 description: "Android Settings L18 other-device revocation review. No presence check. Registered keys stay in place."
 source: "No presence check. Registered keys stay in place."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا يلزم إثبات الحضور. تبقى المفاتيح المسجلة سارية."
   cs: "Přítomnost se neověřuje. Registrované klíče zůstanou platné."

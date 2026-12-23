@@ -1,0 +1,38 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "The archive takes {size}."
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يشغل الأرشيف {size}."
+  cs: "Archiv zabere {size}."
+  de: "Das Archiv belegt {size}."
+  el: "Το αρχείο καταλαμβάνει {size}."
+  en: "The archive takes {size}."
+  es: "El archivo ocupa {size}."
+  es-419: "El archivo ocupa {size}."
+  es-MX: "El archivo ocupa {size}."
+  fa: "بایگانی {size} جا می‌گیرد."
+  fr: "L’archive occupe {size}."
+  he: "הארכיון תופס {size}."
+  hi: "संग्रह {size} जगह लेता है।"
+  id: "Arsip memakai {size}."
+  it: "L’archivio occupa {size}."
+  ja: "アーカイブのサイズは {size} です。"
+  ko: "보관 용량은 {size}입니다."
+  nl: "Het archief is {size} groot."
+  pl: "Archiwum zajmuje {size}."
+  pt: "O arquivo ocupa {size}."
+  pt-BR: "O arquivo ocupa {size}."
+  pt-PT: "O arquivo ocupa {size}."
+  ru: "Архив занимает {size}."
+  sv: "Arkivet tar {size}."
+  sw: "Hifadhi inachukua {size}."
+  th: "ไฟล์เก็บถาวรใช้พื้นที่ {size}"
+  tr: "Arşiv {size} yer kaplar."
+  uk: "Архів займає {size}."
+  vi: "Bản lưu trữ chiếm {size}."
+  zh: "存档占用 {size}。"
+  zh-HK: "封存檔佔用 {size}。"

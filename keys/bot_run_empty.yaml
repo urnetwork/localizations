@@ -1,7 +1,8 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Shown in the empty run before the person's first message."
 source: "Ask for something to be done on this device. The agent’s work shows here as it happens."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "اطلب إنجاز شيء على هذا الجهاز. يظهر عمل الوكيل هنا أثناء حدوثه."
   cs: "Požádejte o něco, co se má na tomto zařízení udělat. Práce agenta se tu zobrazuje průběžně."
