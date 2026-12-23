@@ -2,6 +2,8 @@ description: "Draft for Android Burner password and passkey provider. The name i
 source: "Mail is on {receiver}."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: receiver
     type: string
