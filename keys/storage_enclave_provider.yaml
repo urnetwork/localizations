@@ -3,6 +3,8 @@ source: "Your data lives on your indexer enclave, on its disk at {provider}. It'
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

@@ -2,6 +2,8 @@ description: "Account > Storage, Export: it is done; {size} is how much was writ
 source: "Exported · {size}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string

@@ -2,6 +2,8 @@ description: "Account > Storage, under \"Storage full on nas\": what still works
 source: "New files, mail and history aren’t saved there until there’s room. Reading and deleting still work, and incoming mail waits with its senders."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تُحفظ هناك الملفات والرسائل والسجل الجديد حتى يتوفر مكان. تبقى القراءة والحذف ممكنين، وينتظر البريد الوارد لدى مرسليه."
   cs: "Nové soubory, pošta a historie se tam neuloží, dokud nebude místo. Číst a mazat jde dál a příchozí pošta čeká u odesílatelů."

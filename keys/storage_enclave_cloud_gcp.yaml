@@ -3,6 +3,8 @@ source: "Your data lives on your confidential VM in Google Cloud project {accoun
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

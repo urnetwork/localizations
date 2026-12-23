@@ -2,6 +2,8 @@ description: "Paired devices: asks a device to pair, or accepts that it asked"
 source: "Pair"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إقران"
   cs: "Spárovat"

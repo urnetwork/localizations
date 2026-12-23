@@ -3,6 +3,8 @@ source: "On {holder}, your VM in Google Cloud project {account}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string

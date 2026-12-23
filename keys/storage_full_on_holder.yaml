@@ -3,6 +3,8 @@ source: "Storage full on {holder}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string
