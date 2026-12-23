@@ -2,6 +2,8 @@ description: "Android Settings screen for automatic approvals on this device."
 source: "Automatic approvals"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "الموافقات التلقائية"
   cs: "Automatická schválení"

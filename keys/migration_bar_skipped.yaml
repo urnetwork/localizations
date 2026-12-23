@@ -3,6 +3,8 @@ source: "{repo} is still only on {source}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: repo
     type: string

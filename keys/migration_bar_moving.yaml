@@ -3,6 +3,8 @@ source: "Moving to {destination}: {moved} of {total}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: destination
     type: string
