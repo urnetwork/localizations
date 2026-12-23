@@ -1,6 +1,7 @@
 description: "Account Connected apps (A5) cannot use a sign-in for a different URnetwork network."
 source: "The sign-in is for another network"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تسجيل الدخول يخص شبكة أخرى"
