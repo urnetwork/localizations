@@ -2,7 +2,11 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "in a TEE"
 platforms:
   - android
+  - apple
+  - linux
+  - site
   - windows
+table: Sidecar
 localizations:
   ar: "داخل TEE"
   cs: "v TEE"
