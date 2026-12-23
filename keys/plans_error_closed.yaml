@@ -1,0 +1,42 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after a sign-in whose page was closed before it was done. {company} is the company's name, such as OpenAI."
+source: "The {company} page was closed before the sign-in finished."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "أُغلقت صفحة {company} قبل اكتمال تسجيل الدخول."
+  cs: "Stránka {company} se zavřela dřív, než přihlášení skončilo."
+  de: "Die Seite von {company} wurde geschlossen, bevor die Anmeldung fertig war."
+  el: "Η σελίδα της {company} έκλεισε πριν ολοκληρωθεί η σύνδεση."
+  en: "The {company} page was closed before the sign-in finished."
+  es: "La página de {company} se cerró antes de terminar el inicio de sesión."
+  es-419: "La página de {company} se cerró antes de terminar el inicio de sesión."
+  es-MX: "La página de {company} se cerró antes de terminar el inicio de sesión."
+  fa: "صفحهٔ {company} پیش از پایان ورود بسته شد."
+  fr: "La page de {company} a été fermée avant la fin de la connexion."
+  he: "הדף של {company} נסגר לפני שההתחברות הסתיימה."
+  hi: "साइन इन पूरा होने से पहले {company} का पेज बंद हो गया।"
+  id: "Halaman {company} ditutup sebelum proses masuk selesai."
+  it: "La pagina di {company} è stata chiusa prima della fine dell’accesso."
+  ja: "サインインが終わる前に {company} のページが閉じられました。"
+  ko: "로그인이 끝나기 전에 {company} 페이지가 닫혔습니다."
+  nl: "De pagina van {company} is gesloten voordat de aanmelding klaar was."
+  pl: "Strona {company} została zamknięta przed końcem logowania."
+  pt: "A página da {company} foi fechada antes de terminar o início de sessão."
+  pt-BR: "A página da {company} foi fechada antes de terminar o login."
+  pt-PT: "A página da {company} foi fechada antes de terminar o início de sessão."
+  ru: "Страница {company} была закрыта до завершения входа."
+  sv: "Sidan hos {company} stängdes innan inloggningen var klar."
+  sw: "Ukurasa wa {company} ulifungwa kabla ya kuingia kukamilika."
+  th: "หน้าของ {company} ถูกปิดก่อนลงชื่อเข้าใช้เสร็จ"
+  tr: "{company} sayfası oturum açma tamamlanmadan kapandı."
+  uk: "Сторінку {company} закрили до завершення входу."
+  vi: "Trang của {company} đã đóng trước khi đăng nhập xong."
+  zh: "登录完成前，{company} 的页面已关闭。"
+  zh-HK: "登入完成前，{company} 的頁面已關閉。"
