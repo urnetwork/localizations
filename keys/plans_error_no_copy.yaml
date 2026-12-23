@@ -1,0 +1,40 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after Disconnect on a device that never had the login itself, so it can't tell the company to end it."
+source: "Only a device that holds this login can end it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+table: Sidecar
+localizations:
+  ar: "لا ينهي تسجيل الدخول هذا إلا جهاز يحتفظ به."
+  cs: "Toto přihlášení může ukončit jen zařízení, které ho má."
+  de: "Nur ein Gerät, das diese Anmeldung besitzt, kann sie beenden."
+  el: "Μόνο συσκευή που έχει αυτή τη σύνδεση μπορεί να την τερματίσει."
+  en: "Only a device that holds this login can end it."
+  es: "Solo un dispositivo que tenga este inicio de sesión puede cerrarlo."
+  es-419: "Solo un dispositivo que tenga este inicio de sesión puede cerrarlo."
+  es-MX: "Solo un dispositivo que tenga este inicio de sesión puede cerrarlo."
+  fa: "فقط دستگاهی که این ورود را دارد می‌تواند آن را پایان دهد."
+  fr: "Seul un appareil qui détient cette connexion peut y mettre fin."
+  he: "רק מכשיר שמחזיק בהתחברות הזו יכול לסיים אותה."
+  hi: "इस लॉगिन को वही डिवाइस खत्म कर सकता है जिसके पास यह है।"
+  id: "Hanya perangkat yang memegang login ini yang bisa mengakhirinya."
+  it: "Solo un dispositivo che ha questo accesso può terminarlo."
+  ja: "このログインを終了できるのは、それを持つデバイスだけです。"
+  ko: "이 로그인을 가진 기기에서만 종료할 수 있습니다."
+  nl: "Alleen een apparaat met deze aanmelding kan die beëindigen."
+  pl: "Tylko urządzenie, które ma to logowanie, może je zakończyć."
+  pt: "Só um dispositivo que tenha este início de sessão o pode terminar."
+  pt-BR: "Só um dispositivo que tenha este login pode encerrá-lo."
+  pt-PT: "Só um dispositivo que tenha este início de sessão o pode terminar."
+  ru: "Завершить этот вход может только устройство, на котором он есть."
+  sv: "Bara en enhet som har inloggningen kan avsluta den."
+  sw: "Ni kifaa chenye kuingia huku pekee kinachoweza kukikomesha."
+  th: "เฉพาะอุปกรณ์ที่มีการเข้าสู่ระบบนี้เท่านั้นที่ยุติได้"
+  tr: "Bu oturumu yalnızca ona sahip bir cihaz sonlandırabilir."
+  uk: "Завершити цей вхід може лише пристрій, на якому він є."
+  vi: "Chỉ thiết bị đang giữ phiên đăng nhập này mới kết thúc được."
+  zh: "只有持有此登录的设备才能结束它。"
+  zh-HK: "只有持有此登入的裝置才能結束它。"

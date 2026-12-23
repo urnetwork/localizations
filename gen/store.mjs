@@ -80,6 +80,13 @@ export const appleTable = (k) => k.table ?? "Localizable";
 // whether apple's catalog names the key by its id, not by its English
 export const isAppleKeyedById = (k) => appleTable(k) === "Sidecar";
 
+// Whether a key's description says that a screen of the five-tab app shows it:
+// DESIGN-UI.md, or one of its screens in brackets, "(T7)" or "(A1, UI-86)". On
+// apple such a key is in the Sidecar table. In Localizable it would be one more
+// English text of the shipped app, "{amount}" and all, that nothing looks up.
+export const isSidecarKey = (k) =>
+	/DESIGN-UI\.md|five-tab app|\((?:A|B|BR|CL|CN|S|ST|T|TM)\d{1,2}(?:[),]| to | and )/.test(k.description ?? "");
+
 // The store locales Siri speaks, which App Shortcuts phrases are translated
 // into: the store's languages among Apple's Siri languages. es-419 serves
 // Siri's Spanish (Chile, United States), zh Mandarin (China mainland), zh-HK
@@ -205,6 +212,8 @@ export function validate(keys) {
 			// App Shortcuts phrases are Siri's alone
 			if (k.table === "AppShortcuts" && k.platforms.join() !== "apple") errs.push(`${k.id}: a key of the ${k.table} table is tagged apple only`);
 		}
+		if (k.platforms.includes("apple") && isSidecarKey(k) && !isAppleKeyedById(k))
+			errs.push(`${k.id}: a key of the five-tab app names its apple table, table: Sidecar`);
 		if (k.table === "AppShortcuts") {
 			const count = (t) => t.split(APPLICATION_NAME).length - 1;
 			if (count(k.source) !== 1) errs.push(`${k.id}: an App Shortcuts phrase carries ${APPLICATION_NAME} once`);
