@@ -2,6 +2,7 @@ description: "The Bot run's card when the person's ChatGPT or Grok plan reached 
 source: "It resets at {time}"
 platforms:
   - android
+  - site
 placeholders:
   - name: time
     type: string

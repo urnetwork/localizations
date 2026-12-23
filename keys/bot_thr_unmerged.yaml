@@ -3,6 +3,7 @@ source: "{count} unmerged"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int

@@ -2,6 +2,7 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Switching w
 source: "Switching writes {tokens} tokens for {write}. Reading the current cache costs {read}. Cached so far · {share}"
 platforms:
   - android
+  - site
 placeholders:
   - name: tokens
     type: string

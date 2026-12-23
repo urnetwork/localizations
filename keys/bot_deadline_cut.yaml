@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's deadline. A step moved out of the firs
 source: "Cut {step} → later"
 platforms:
   - android
+  - site
 placeholders:
   - name: step
     type: string

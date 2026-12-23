@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's deadline. Used and total storage on a 
 source: "Storage {used} / {total}"
 platforms:
   - android
+  - site
 placeholders:
   - name: used
     type: string

@@ -3,6 +3,7 @@ source: "{count} questions"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int

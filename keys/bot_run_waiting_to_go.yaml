@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Waiting to go: {text}"
 platforms:
   - android
+  - site
 placeholders:
   - name: text
     type: string

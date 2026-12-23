@@ -3,6 +3,7 @@ source: "{count} problems"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int

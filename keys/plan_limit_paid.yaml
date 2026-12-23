@@ -2,6 +2,7 @@ description: "The Bot run's card when the person's ChatGPT or Grok plan reached 
 source: "Carry on with {model}: {input} in, {output} out per million tokens"
 platforms:
   - android
+  - site
 placeholders:
   - name: model
     type: string

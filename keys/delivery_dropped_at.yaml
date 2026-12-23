@@ -2,6 +2,7 @@ description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or
 source: "Dropped if you don't answer by {time}"
 platforms:
   - android
+  - site
 placeholders:
   - name: time
     type: string

@@ -2,6 +2,7 @@ description: "Bot amplifier controls and checked run results. Attempt."
 source: "Attempt {count}"
 platforms:
   - android
+  - site
 placeholders:
   - name: count
     type: int

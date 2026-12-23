@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Reply to {name}"
 platforms:
   - android
+  - site
 placeholders:
   - name: name
     type: string

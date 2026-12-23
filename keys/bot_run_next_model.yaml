@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "The next session starts on {model}"
 platforms:
   - android
+  - site
 placeholders:
   - name: model
     type: string
