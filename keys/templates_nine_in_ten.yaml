@@ -2,6 +2,7 @@ description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): read
 source: "9 in 10 runs take up to {time}"
 platforms:
   - android
+  - site
 placeholders:
   - name: time
     type: string

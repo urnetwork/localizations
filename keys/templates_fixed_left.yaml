@@ -2,6 +2,7 @@ description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): read
 source: "{count} fixed, {count2} left"
 platforms:
   - android
+  - site
 placeholders:
   - name: count
     type: string
