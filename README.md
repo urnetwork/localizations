@@ -178,6 +178,8 @@ npm run gen:apple
 ```
 
 which refuses a key Apple already has: that one is looked up by its English.
+A key whose description names DESIGN-UI.md, or one of its screens as in
+"(T7)", and that lists `apple` without `table: Sidecar`, fails the build.
 
 `AppShortcuts` holds the phrases Siri matches to run an App Shortcut (`Shortcuts.swift`'s `AppShortcutsProvider`), which Apple
 reads only from a table of that name. It is generated as one
