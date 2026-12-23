@@ -2,6 +2,7 @@ description: "The Support tab's conversation with URnetwork's support team (S1 i
 source: "Actions for #{entry}"
 platforms:
   - android
+  - site
 placeholders:
   - name: entry
     type: string

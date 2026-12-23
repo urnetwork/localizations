@@ -2,6 +2,7 @@ description: "The Support tab's notice of who reads what is sent to support (S3 
 source: "{id}, version {version}"
 platforms:
   - android
+  - site
 placeholders:
   - name: id
     type: string

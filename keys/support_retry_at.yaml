@@ -2,6 +2,7 @@ description: "The Support tab (S1), under \"You’ve sent a lot of messages. Try
 source: "You can send again at {time}."
 platforms:
   - android
+  - site
 placeholders:
   - name: time
     type: string
