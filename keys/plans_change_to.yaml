@@ -7,7 +7,7 @@ placeholders:
   - name: account
     type: string
 localizations:
-  ar: "الحساب الجديد · {account}"
+  ar: "الحساب الجديد: {account}"
   cs: "Nový účet · {account}"
   de: "Neues Konto · {account}"
   el: "Νέος λογαριασμός · {account}"
@@ -15,7 +15,7 @@ localizations:
   es: "Cuenta nueva · {account}"
   es-419: "Cuenta nueva · {account}"
   es-MX: "Cuenta nueva · {account}"
-  fa: "حساب جدید · {account}"
+  fa: "حساب جدید: {account}"
   fr: "Nouveau compte · {account}"
   he: "החשבון החדש · {account}"
   hi: "नया खाता · {account}"

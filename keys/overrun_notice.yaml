@@ -11,7 +11,7 @@ placeholders:
   - name: left
     type: string
 localizations:
-  ar: "طلب بمبلغ {amount} · المتبقي من {budget} هو {left}."
+  ar: "طلب بمبلغ {amount}، المتبقي من {budget} هو {left}."
   cs: "Volání za {amount} · {budget} měl ještě {left}."
   de: "{amount} für einen Aufruf · {budget} hatte noch {left}."
   el: "Κλήση {amount} · {budget} με υπόλοιπο {left}."
@@ -19,7 +19,7 @@ localizations:
   es: "{amount} por una llamada · En {budget} quedaban {left}."
   es-419: "{amount} por una llamada · En {budget} quedaban {left}."
   es-MX: "{amount} por una llamada · En {budget} quedaban {left}."
-  fa: "درخواست {amount} · ماندهٔ {budget} برابر {left} بود."
+  fa: "درخواست {amount}، ماندهٔ {budget} برابر {left} بود."
   fr: "{amount} pour un appel · {budget} avait encore {left}."
   he: "קריאה בסך {amount} · נותרו ב־{budget} רק {left}."
   hi: "कॉल के {amount} · {budget} में {left} बचे थे।"

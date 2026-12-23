@@ -7,7 +7,7 @@ placeholders:
   - name: account
     type: string
 localizations:
-  ar: "الحساب الحالي · {account}"
+  ar: "الحساب الحالي: {account}"
   cs: "Stávající účet · {account}"
   de: "Aktuelles Konto · {account}"
   el: "Τρέχων λογαριασμός · {account}"
@@ -15,7 +15,7 @@ localizations:
   es: "Cuenta actual · {account}"
   es-419: "Cuenta actual · {account}"
   es-MX: "Cuenta actual · {account}"
-  fa: "حساب فعلی · {account}"
+  fa: "حساب فعلی: {account}"
   fr: "Compte actuel · {account}"
   he: "החשבון הנוכחי · {account}"
   hi: "मौजूदा खाता · {account}"
