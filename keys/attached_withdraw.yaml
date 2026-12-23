@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. Withdraw."
 source: "Withdraw"
 platforms:
+  - linux
   - android
 localizations:
   ar: "سحب"

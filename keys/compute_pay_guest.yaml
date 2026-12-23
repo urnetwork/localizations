@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: to a guest, a network made without an account, beside the button that buys: pressing it asks for a way to sign in first, and the same payment then goes on by itself."
 source: "Add a sign-in so you can get back to what you buy."
 platforms:
+  - linux
   - android
   - apple
   - windows

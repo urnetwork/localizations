@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when the agent's work ended on an error; the system's reason shows on the next line."
 source: "The run ended on an error"
 platforms:
+  - linux
   - android
 localizations:
   ar: "انتهى التشغيل بخطأ"

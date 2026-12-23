@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. The local date and time in the displayed time zone."
 source: "Date and time ({zone})"
 platforms:
+  - linux
   - android
 placeholders:
   - name: zone

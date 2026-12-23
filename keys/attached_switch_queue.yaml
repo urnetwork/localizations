@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. Switch queue."
 source: "Queue instead"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الإضافة إلى الطابور بدلًا من ذلك"

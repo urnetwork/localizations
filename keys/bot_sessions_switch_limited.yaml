@@ -1,6 +1,7 @@
 description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. What carries over: the session holds data under limited use (data a provider lets agents use only in limited ways), so it keeps that mark."
 source: "It holds data under limited use, so it goes on marked limited use."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تحتوي على بيانات خاضعة للاستخدام المحدود، لذا تستمر موسومة بالاستخدام المحدود."

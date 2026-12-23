@@ -1,6 +1,7 @@
 description: "Label for the reported state of the selected agent."
 source: "Status"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الحالة"

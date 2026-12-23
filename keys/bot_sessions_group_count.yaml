@@ -1,6 +1,7 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). A session results group heading. {group} is the recency group or local date. {count} is the number of returned matches in that group."
 source: "{group} ({count})"
 platforms:
+  - linux
   - android
 placeholders:
   - name: group

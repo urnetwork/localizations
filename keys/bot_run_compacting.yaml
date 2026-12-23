@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run while the session's earlier conversation is summarized to free room in the AI model's context window."
 source: "Compacting the context…"
 platforms:
+  - linux
   - android
 localizations:
   ar: "جارٍ ضغط السياق…"

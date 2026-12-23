@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line above the message field when the person named a model after /model that the list does not have. {name} is what they typed."
 source: "No model is named {name}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: name

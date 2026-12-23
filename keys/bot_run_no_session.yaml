@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line above the message field when the person typed /compact before any session started."
 source: "Start a session first"
 platforms:
+  - linux
   - android
 localizations:
   ar: "ابدأ جلسة أولًا"

@@ -1,6 +1,7 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). The local session history search failed and can be retried."
 source: "Could not search session history."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّر البحث في سجل الجلسات."

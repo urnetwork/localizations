@@ -1,6 +1,7 @@
 description: "Shown when the agent service returns an empty list of readable summaries."
 source: "No summaries available"
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا تتوفر ملخصات"

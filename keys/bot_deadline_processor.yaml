@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. Processor use on one authorized host."
 source: "CPU {load}%"
 platforms:
+  - linux
   - android
 placeholders:
   - name: load

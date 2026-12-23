@@ -1,6 +1,7 @@
 description: "Label for the software environment that runs the selected agent, such as Codex."
 source: "Harness"
 platforms:
+  - linux
   - android
 localizations:
   ar: "بيئة التشغيل"

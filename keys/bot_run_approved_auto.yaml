@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On an approval card once decided: this device's own safety check let it through, not a person."
 source: "Approved automatically by this device’s check"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تمت الموافقة تلقائيًا بواسطة فحص هذا الجهاز"

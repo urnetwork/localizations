@@ -1,6 +1,7 @@
 description: "Shown when the agent service explicitly withholds the most recent summary."
 source: "Summary withheld"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الملخص محجوب"

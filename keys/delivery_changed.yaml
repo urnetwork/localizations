@@ -1,6 +1,7 @@
 description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or a pull request an AI agent wrote, which waits for the member's approval. A message or pull request the member was approving changed before the answer arrived, so nothing was sent. The new text is shown."
 source: "It changed before your answer reached it. Read it again."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تغيّر المحتوى قبل وصول ردك. اقرأه مجددًا."

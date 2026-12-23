@@ -1,6 +1,7 @@
 description: "Agent status when an impediment prevents it from continuing its task."
 source: "Blocked"
 platforms:
+  - linux
   - android
 localizations:
   ar: "يتعذّر المتابعة"

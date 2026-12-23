@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. How long the clock has overrun."
 source: "Overdue {time}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: time

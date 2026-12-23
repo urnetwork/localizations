@@ -1,6 +1,7 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md), opened from the session pill of the Bot's run screen: every session newest first, each naming its agent and where it last ran, with Switch, Compact on the current one and New session. Shown when the person has no sessions yet; the New session button is below."
 source: "No sessions yet. Start a new one on this device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا توجد جلسات بعد. ابدأ جلسة جديدة على هذا الجهاز."

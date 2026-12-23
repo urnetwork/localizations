@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A red line above the message field: the session's AI model could not be changed; the system's reason shows below it."
 source: "The model didn’t change"
 platforms:
+  - linux
   - android
 localizations:
   ar: "لم يتغيّر النموذج"

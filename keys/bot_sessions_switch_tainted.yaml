@@ -1,6 +1,7 @@
 description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. What carries over: the session read content from outside, so the core marks it tainted and asks the person before it sends anything out."
 source: "It read outside content, so it goes on marked tainted: what it sends out asks you first."
 platforms:
+  - linux
   - android
 localizations:
   ar: "قرأت محتوى من الخارج، لذا تستمر موسومة بأنها ملوّثة: كل ما ترسله إلى الخارج يطلب موافقتك أولًا."

@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when a call to the AI model failed and is being tried again. {attempt} is this try's number and {max} how many tries there are in all."
 source: "Trying again: {attempt} of {max}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: attempt

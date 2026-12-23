@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. Turn."
 source: "Goes in after this turn"
 platforms:
+  - linux
   - android
 localizations:
   ar: "يُرسل بعد هذا الدور"

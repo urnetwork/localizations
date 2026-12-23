@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Beside the session's name, by a small meter: how much of the AI model's context window the session uses. {percent} is a whole number from 0 to 100."
 source: "{percent}%"
 platforms:
+  - linux
   - android
 placeholders:
   - name: percent

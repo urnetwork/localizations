@@ -1,6 +1,7 @@
 description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or a pull request an AI agent wrote, which waits for the member's approval. A row that opens the full text of the request an agent sent out for approval."
 source: "The whole request"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الطلب كاملًا"

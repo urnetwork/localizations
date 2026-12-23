@@ -1,6 +1,7 @@
 description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or a pull request an AI agent wrote, which waits for the member's approval. On a message or pull request that waits for the member's answer: when it is thrown away without being sent."
 source: "Dropped if you don't answer by {time}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: time

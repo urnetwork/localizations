@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. No session."
 source: "No session is open for this model."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا توجد جلسة مفتوحة لهذا النموذج."

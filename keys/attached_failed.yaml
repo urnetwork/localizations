@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. Failed."
 source: "The request couldn’t be confirmed. Check the session before trying again."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذر تأكيد الطلب. تحقق من الجلسة قبل المحاولة مجددًا."

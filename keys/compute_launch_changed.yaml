@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: starting an enclave (a private server) was stopped because the seller's terms are not those shown before."
 source: "The seller's terms changed. Check them, then continue."
 platforms:
+  - linux
   - android
   - apple
   - windows

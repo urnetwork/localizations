@@ -1,6 +1,7 @@
 description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
 source: "Pull request from {branch} to {target}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: branch

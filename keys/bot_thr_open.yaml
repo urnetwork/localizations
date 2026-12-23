@@ -1,6 +1,7 @@
 description: "Bot thread review (T35 through T37). Number of distinct open items, including questions and reported problems."
 source: "{count} open"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

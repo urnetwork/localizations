@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On a card in the run: before going on, the agent's work needs the person to read a privacy notice (what may be exposed and what stays private) and agree."
 source: "The run needs you to read a notice before it goes on"
 platforms:
+  - linux
   - android
 localizations:
   ar: "يحتاج التشغيل إلى أن تقرأ إشعارًا قبل المتابعة"

@@ -1,6 +1,7 @@
 description: "Deny one delivery held after a failed independent review."
 source: "Don't send"
 platforms:
+  - linux
   - android
 localizations:
   ar: "عدم الإرسال"

@@ -1,6 +1,7 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). First line and accessible identifier for a session result. {id} is its stable run identifier."
 source: "Session {id}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: id

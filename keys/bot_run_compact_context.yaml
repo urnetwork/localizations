@@ -1,12 +1,13 @@
-description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the compact sheet: how many tokens (the units an AI model reads) the session's context holds, of how many the model can hold. {used} and {window} are numbers."
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the compact sheet: how many tokens (the units an AI model reads) the session's context holds, of how many the model can hold. {used} and {window} are numbers as the language writes them, such as 119,000."
 source: "Context in use: {used} of {window} tokens"
 platforms:
+  - linux
   - android
 placeholders:
   - name: used
-    type: int
+    type: string
   - name: window
-    type: int
+    type: string
 localizations:
   ar: "السياق المستخدم: {used} من {window} رمز"
   cs: "Využitý kontext: {used} z {window} tokenů"

@@ -1,6 +1,7 @@
 description: "Cloud region costs and local compute savings on the device. AP is the platform assurance label."
 source: "AP · AWS. AWS and whoever controls this AWS account could change what the machine boots without your devices detecting it."
 platforms:
+  - linux
   - android
 localizations:
   ar: "AP · AWS. يمكن لـ AWS ولمن يتحكم في حساب AWS هذا تغيير ما يقلعه الجهاز من دون أن تكتشف أجهزتك ذلك."

@@ -1,6 +1,7 @@
 description: "Reason an attached session cannot receive a task. TEE means trusted execution environment."
 source: "TEE only is on"
 platforms:
+  - linux
   - android
 localizations:
   ar: "وضع TEE فقط مفعّل"

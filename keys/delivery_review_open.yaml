@@ -1,6 +1,7 @@
 description: "Button on a held delivery request to open the corresponding run. This does not authorize sending."
 source: "Open run"
 platforms:
+  - linux
   - android
 localizations:
   ar: "فتح التشغيل"

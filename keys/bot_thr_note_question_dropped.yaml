@@ -1,6 +1,7 @@
 description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
 source: "The question is dropped and its run doesn’t go on. You can restore it for {days} days."
 platforms:
+  - linux
   - android
 placeholders:
   - name: days

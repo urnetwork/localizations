@@ -1,6 +1,7 @@
 description: "Used and allowed UTF-8 bytes for personal instructions. Both counts are bytes, independent of the number of characters."
 source: "{used} / {limit} B"
 platforms:
+  - linux
   - android
 placeholders:
   - name: used

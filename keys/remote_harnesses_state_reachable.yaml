@@ -1,6 +1,7 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Under another device's name: it answered, so this device can reach it."
 source: "Reachable"
 platforms:
+  - linux
   - android
 localizations:
   ar: "يمكن الوصول إليه"

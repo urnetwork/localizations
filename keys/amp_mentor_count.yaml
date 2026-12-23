@@ -1,6 +1,7 @@
 description: "The Bot terminal displays cumulative mentor consultations on the usage meter. Mentor count."
 source: "Mentor × {count}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

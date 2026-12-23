@@ -1,6 +1,7 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Shown with Retry when the list of the person's other devices couldn't be read."
 source: "Couldn't load your other devices."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّر تحميل أجهزتك الأخرى."

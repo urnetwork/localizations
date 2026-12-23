@@ -1,6 +1,7 @@
 description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. Under the reset time: nothing happens until the person picks."
 source: "Nothing runs and nothing is charged until you choose."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لن يُشغَّل شيء ولن تُفرض أي رسوم حتى تختار."

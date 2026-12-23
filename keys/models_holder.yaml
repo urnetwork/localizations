@@ -1,6 +1,7 @@
 description: "Settings for the model picker and where computing is permitted. TEE means trusted execution environment. Holder means the organization in physical possession of a machine."
 source: "anonymous holder"
 platforms:
+  - linux
   - android
 localizations:
   ar: "حائز مجهول"

@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. No stop."
 source: "Can’t be stopped from here"
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا يمكن إيقافه من هنا"
