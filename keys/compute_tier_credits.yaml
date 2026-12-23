@@ -2,6 +2,7 @@ description: "Compute plans, balance and storage (T7 and T63–T68). the first v
 source: "{amount} credits"
 platforms:
   - android
+  - site
 placeholders:
   - name: amount
     type: string
