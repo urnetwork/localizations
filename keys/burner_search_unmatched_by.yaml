@@ -3,6 +3,8 @@ source: "No match found by {device}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

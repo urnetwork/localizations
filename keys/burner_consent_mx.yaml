@@ -3,6 +3,8 @@ source: "Include the MX record for incoming mail"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تضمين سجل MX للبريد الوارد"
   cs: "Zahrnout záznam MX pro příchozí poštu"

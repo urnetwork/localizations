@@ -3,6 +3,8 @@ source: "{blocked} blocked · {kept} kept · {later} later"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: blocked
     type: string

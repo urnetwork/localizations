@@ -3,6 +3,8 @@ source: "Checked {time}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -3,6 +3,8 @@ source: "{count} burned categories"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

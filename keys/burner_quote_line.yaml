@@ -3,6 +3,8 @@ source: "On {date}, {sender} wrote:"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

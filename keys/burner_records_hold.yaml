@@ -3,6 +3,8 @@ source: "Policy held at {stage}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: stage
     type: string

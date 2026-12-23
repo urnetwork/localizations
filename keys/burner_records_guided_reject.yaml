@@ -3,6 +3,8 @@ source: "Move from quarantine to rejection? Receiving servers may refuse message
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد الانتقال من العزل إلى الرفض؟ قد ترفض خوادم الاستقبال الرسائل التي لا تجتاز فحص DMARC."
   cs: "Přejít z karantény na odmítání? Přijímající servery mohou odmítnout zprávy, které neprojdou kontrolou DMARC."

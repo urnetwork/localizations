@@ -3,6 +3,8 @@ source: "An always-on device of yours that restarts this indexer if its machine 
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جهاز من أجهزتك يعمل دائمًا ويعيد تشغيل هذا المُفهرِس إذا فُقد جهازه."
   cs: "Vaše stále zapnuté zařízení, které tento indexer znovu spustí, když přijde o svůj stroj."

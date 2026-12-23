@@ -3,6 +3,8 @@ source: "Open sidecar on {device} to restore its key. Your mail still arrives."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

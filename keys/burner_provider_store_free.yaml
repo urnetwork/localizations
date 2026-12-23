@@ -3,6 +3,8 @@ source: "{space} available"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: space
     type: string

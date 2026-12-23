@@ -3,6 +3,8 @@ source: "{count} attachments"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

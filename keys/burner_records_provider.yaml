@@ -3,6 +3,8 @@ source: "Set up with {host}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: host
     type: string
