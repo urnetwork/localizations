@@ -3,6 +3,8 @@ source: "No such agent: {names}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: names
     type: string

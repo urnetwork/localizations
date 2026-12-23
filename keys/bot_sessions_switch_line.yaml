@@ -3,6 +3,8 @@ source: "This device picks it up from its last message, and its history stays as
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يتابعها هذا الجهاز من آخر رسالة فيها، ويبقى سجلها كما كان."
   cs: "Toto zařízení v ní pokračuje od poslední zprávy a její historie zůstane, jak byla."

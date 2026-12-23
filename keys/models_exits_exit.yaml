@@ -3,6 +3,8 @@ source: "{name}, an exit of your network"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

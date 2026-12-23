@@ -3,6 +3,8 @@ source: "Only this enclave can use the reserve. If it stops early, you get the r
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تستخدم هذه البيئة وحدها الرصيد المحجوز. يُردّ الباقي إذا توقفت مبكرًا."
   cs: "Rezervu využívá jen tato enkláva. Při dřívějším ukončení se zbytek vrátí."

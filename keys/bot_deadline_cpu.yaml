@@ -3,6 +3,8 @@ source: "CPU {load}% on {count} hosts"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: load
     type: int

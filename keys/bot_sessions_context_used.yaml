@@ -3,6 +3,8 @@ source: "{share} of its context used"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: share
     type: string

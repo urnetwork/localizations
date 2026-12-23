@@ -3,6 +3,8 @@ source: "Context compacted from {before} to about {after} tokens"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: before
     type: int

@@ -3,6 +3,8 @@ source: "The run goes on with: {answer}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: answer
     type: string
