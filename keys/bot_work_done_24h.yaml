@@ -10,12 +10,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "أُنجز {count} خلال 24 ساعة"
-    one: "أُنجز {count} خلال 24 ساعة"
-    two: "أُنجز {count} خلال 24 ساعة"
-    few: "أُنجز {count} خلال 24 ساعة"
-    many: "أُنجز {count} خلال 24 ساعة"
-    other: "أُنجز {count} خلال 24 ساعة"
+    zero: "أُنجز {count} في آخر يوم"
+    one: "أُنجز {count} في آخر يوم"
+    two: "أُنجز {count} في آخر يوم"
+    few: "أُنجز {count} في آخر يوم"
+    many: "أُنجز {count} في آخر يوم"
+    other: "أُنجز {count} في آخر يوم"
   cs:
     one: "{count} hotový za 24 h"
     few: "{count} hotové za 24 h"
@@ -40,8 +40,8 @@ localizations:
     one: "{count} hecho en 24 h"
     other: "{count} hechos en 24 h"
   fa:
-    one: "{count} انجام‌شده در 24 ساعت"
-    other: "{count} انجام‌شده در 24 ساعت"
+    one: "{count} انجام‌شده در شبانه‌روز گذشته"
+    other: "{count} انجام‌شده در شبانه‌روز گذشته"
   fr:
     one: "{count} terminé en 24 h"
     other: "{count} terminés en 24 h"
