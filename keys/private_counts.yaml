@@ -2,6 +2,8 @@ description: "Android privacy settings and secure prompts. The counts text."
 source: "{places} matches · {runs} runs · {exports} exports"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: places
     type: int

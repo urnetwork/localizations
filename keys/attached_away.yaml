@@ -2,6 +2,8 @@ description: "A task sent from Bot to an attached session on a device. Away."
 source: "{device} is away"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

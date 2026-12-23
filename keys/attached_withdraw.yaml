@@ -2,6 +2,8 @@ description: "A task sent from Bot to an attached session on a device. Withdraw.
 source: "Withdraw"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "سحب"
   cs: "Stáhnout"

@@ -2,6 +2,8 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from 
 source: "{way} is away. Calls never leave another way: choose one."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: way
     type: string
