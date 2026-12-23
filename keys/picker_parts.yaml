@@ -2,6 +2,7 @@ description: "The Bot model picker, T4, T47 to T49. What went into a measured sc
 source: "{price} per finished task · {success} success · {time} min"
 platforms:
   - android
+  - windows
 placeholders:
   - name: price
     type: string
