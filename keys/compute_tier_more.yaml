@@ -3,6 +3,8 @@ source: "{amount} a month more than the cheapest"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

@@ -1,8 +1,11 @@
 description: "Android Settings L18 other-device revocation review. Stays in effect"
 source: "Stays in effect"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى ساريًا"
   cs: "Zůstane v platnosti"

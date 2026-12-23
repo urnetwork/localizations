@@ -1,10 +1,9 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the month's compute credits are used up. {now} is their number, {plan} is the next larger plan's name, such as Compute Pro, and {next} is how many credits it has."
-source: "You've used this month's {now} compute credits. {plan} has {next} each month."
+source: "You’ve used this month’s {now} compute credits. {plan} has {next} each month."
 platforms:
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 placeholders:
@@ -19,7 +18,7 @@ localizations:
   cs: "Výpočetní kredity na tento měsíc jste vyčerpali · {now}. {plan} jich má každý měsíc · {next}."
   de: "Du hast die {now} Rechenpunkte dieses Monats verbraucht. {plan} hat jeden Monat {next}."
   el: "Χρησιμοποιήσατε τις {now} μονάδες υπολογισμού αυτού του μήνα. Το {plan} έχει {next} κάθε μήνα."
-  en: "You've used this month's {now} compute credits. {plan} has {next} each month."
+  en: "You’ve used this month’s {now} compute credits. {plan} has {next} each month."
   es: "Has usado los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."
   es-419: "Usaste los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."
   es-MX: "Usaste los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."

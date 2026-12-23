@@ -3,6 +3,8 @@ source: "Storage {used} / {total}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: string

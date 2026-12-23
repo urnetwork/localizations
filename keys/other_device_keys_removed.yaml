@@ -1,8 +1,11 @@
 description: "Settings > Other devices, the plan: the title over the security keys that go with the device. Each has a switch"
 source: "Keys removed with it"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مفاتيح تُزال معه"
   cs: "Klíče odebrané spolu s ním"

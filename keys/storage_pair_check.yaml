@@ -1,8 +1,11 @@
 description: "Account › Storage › Paired devices (ST18). Check that {device} shows the same number."
 source: "Check that {device} shows the same number."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

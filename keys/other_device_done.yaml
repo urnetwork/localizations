@@ -1,8 +1,11 @@
 description: "Settings > Other devices: the device was revoked. {name} is the device"
 source: "{name} no longer has access."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

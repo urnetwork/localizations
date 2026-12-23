@@ -3,6 +3,8 @@ source: "Pull request from {branch} to {target}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: branch
     type: string

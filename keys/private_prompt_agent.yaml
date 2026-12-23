@@ -2,6 +2,8 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "Your agent {agent} asks for: {fields}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: agent
     type: string

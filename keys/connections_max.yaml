@@ -1,8 +1,11 @@
 description: "Settings > Connected services: the person has as many connections as they may"
 source: "You have the most services you can connect. Disconnect one first."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لديك الحد الأقصى من الخدمات المتصلة. افصل واحدة أولًا."
   cs: "Máte maximum připojených služeb. Nejprve jednu odpojte."

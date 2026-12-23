@@ -3,6 +3,8 @@ source: "Active agents: {count}. One is waiting for you."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

@@ -2,6 +2,8 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "The check on this device didn’t pass. Your agent can ask again."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم ينجح التحقق على هذا الجهاز. يمكن لوكيلك أن يطلب مرة أخرى."
   cs: "Ověření na tomto zařízení neprošlo. Agent může požádat znovu."

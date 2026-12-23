@@ -1,8 +1,11 @@
 description: "Android Connected apps A5. Couldn’t confirm the change"
 source: "Couldn’t confirm the change"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر تأكيد التغيير"
   cs: "Změnu se nepodařilo potvrdit"

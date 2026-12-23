@@ -1,8 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the message did not go, and stays there to send again. The network's Owners or Admins turned messages to support off."
 source: "Your network has turned off messages to support."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أوقفت شبكتك الرسائل إلى الدعم."
   cs: "Vaše síť vypnula zprávy podpoře."

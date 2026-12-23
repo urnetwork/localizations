@@ -3,6 +3,8 @@ source: "URnetwork in {country}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: country
     type: string

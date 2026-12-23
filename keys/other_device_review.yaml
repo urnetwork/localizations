@@ -1,8 +1,11 @@
 description: "Android Settings L18 other-device revocation review. Review"
 source: "Review"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مراجعة"
   cs: "Zkontrolovat"

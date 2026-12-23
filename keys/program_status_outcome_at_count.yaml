@@ -3,6 +3,8 @@ source: "{outcome} at {progress}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: outcome
     type: string

@@ -3,6 +3,8 @@ source: "{command} isn’t a command here"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: command
     type: string

@@ -3,6 +3,8 @@ source: "SHA-256 fingerprint"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "بصمة SHA-256"
   cs: "Otisk SHA-256"

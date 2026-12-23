@@ -1,8 +1,11 @@
 description: "Pending approvals: the network refused the decision and gave no words for it"
 source: "The network didn’t record the decision."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم تسجل الشبكة القرار."
   cs: "Síť rozhodnutí nezaznamenala."

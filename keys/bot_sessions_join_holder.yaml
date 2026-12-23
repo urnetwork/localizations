@@ -3,6 +3,8 @@ source: "In use on {holder}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string
