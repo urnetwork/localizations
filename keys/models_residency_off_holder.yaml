@@ -1,0 +1,42 @@
+description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: under a rule for where models may run: whose models it turns off, because no company is named as holding the machines. {providers} is one or more company names."
+source: "Turns off models from {providers}: no company is named as holding their machines."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: providers
+    type: string
+localizations:
+  ar: "يوقف نماذج {providers}: لا تُذكر شركة تحتفظ بأجهزتها."
+  cs: "Vypne modely od {providers}: není uvedeno, která společnost jejich stroje drží."
+  de: "Schaltet Modelle von {providers} aus: Es ist kein Unternehmen genannt, das ihre Maschinen besitzt."
+  el: "Απενεργοποιεί μοντέλα από {providers}: δεν κατονομάζεται εταιρεία που κατέχει τα μηχανήματά τους."
+  en: "Turns off models from {providers}: no company is named as holding their machines."
+  es: "Desactiva los modelos de {providers}: no se nombra ninguna empresa que tenga sus máquinas."
+  es-419: "Desactiva los modelos de {providers}: no se nombra ninguna empresa que tenga sus máquinas."
+  es-MX: "Desactiva los modelos de {providers}: no se nombra ninguna empresa que tenga sus máquinas."
+  fa: "مدل‌های {providers} را خاموش می‌کند: شرکتی به‌عنوان دارندهٔ دستگاه‌هایشان معرفی نشده است."
+  fr: "Désactive les modèles de {providers} : aucune entreprise n’est nommée comme détentrice de leurs machines."
+  he: "מכבה מודלים של {providers}: לא צוינה חברה שמחזיקה במכונות שלהם."
+  hi: "{providers} के मॉडल बंद करता है: उनकी मशीनें किस कंपनी के पास हैं, यह नहीं बताया गया है।"
+  id: "Mematikan model dari {providers}: tidak ada perusahaan yang disebut sebagai pemegang mesinnya."
+  it: "Disattiva i modelli di {providers}: nessuna azienda è indicata come detentrice delle loro macchine."
+  ja: "{providers} のモデルをオフにします。マシンを保有する会社名が示されていません。"
+  ko: "{providers}의 모델을 끕니다. 기기를 보유한 회사가 밝혀지지 않았습니다."
+  nl: "Zet modellen van {providers} uit: er is geen bedrijf genoemd dat hun machines beheert."
+  pl: "Wyłącza modele od {providers}: nie wskazano firmy, która ma ich maszyny."
+  pt: "Desativa os modelos de {providers}: não é indicada nenhuma empresa que detenha as máquinas."
+  pt-BR: "Desativa os modelos de {providers}: nenhuma empresa é indicada como detentora das máquinas."
+  pt-PT: "Desativa os modelos de {providers}: não é indicada nenhuma empresa que detenha as máquinas."
+  ru: "Отключает модели от {providers}: не названа компания, которой принадлежат их машины."
+  sv: "Stänger av modeller från {providers}: inget företag anges som innehavare av maskinerna."
+  sw: "Huzima modeli za {providers}: hakuna kampuni iliyotajwa kuwa inashikilia mashine zao."
+  th: "ปิดโมเดลของ {providers} เพราะไม่ได้ระบุบริษัทที่ถือครองเครื่อง"
+  tr: "{providers} modellerini kapatır: makinelerini elinde tutan bir şirket belirtilmemiş."
+  uk: "Вимикає моделі від {providers}: не названо компанію, якій належать їхні машини."
+  vi: "Tắt các mô hình của {providers}: không nêu công ty nào nắm giữ máy của họ."
+  zh: "关闭 {providers} 的模型：没有指明哪家公司持有其机器。"
+  zh-HK: "關閉 {providers} 的模型：沒有指明哪間公司持有其機器。"
