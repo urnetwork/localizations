@@ -3,6 +3,7 @@ source: "{count} done in {hours} h"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: count
     type: string

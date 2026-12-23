@@ -3,6 +3,7 @@ source: "{count} {unit}"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: count
     type: string

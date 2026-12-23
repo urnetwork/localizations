@@ -3,6 +3,7 @@ source: "{count} agents running"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: count
     type: int

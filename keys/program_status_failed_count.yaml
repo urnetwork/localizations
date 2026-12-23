@@ -3,6 +3,7 @@ source: "{count} failed"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: count
     type: string

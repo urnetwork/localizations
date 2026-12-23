@@ -3,6 +3,7 @@ source: "about {duration} left"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: duration
     type: string

@@ -2,6 +2,7 @@ description: "Android Programs (T13 in DESIGN-UI.md). The confirmed final outcom
 source: "{outcome} at {progress}"
 platforms:
   - android
+  - site
 placeholders:
   - name: outcome
     type: string
