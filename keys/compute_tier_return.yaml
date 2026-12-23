@@ -2,6 +2,7 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Only this e
 source: "Only this enclave can use the reserve. If it stops early, you get the rest back."
 platforms:
   - android
+  - windows
 localizations:
   ar: "تستخدم هذه البيئة وحدها الرصيد المحجوز. يُردّ الباقي إذا توقفت مبكرًا."
   cs: "Rezervu využívá jen tato enkláva. Při dřívějším ukončení se zbytek vrátí."

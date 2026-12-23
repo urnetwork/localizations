@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Active agents: {count}. One is waiting for you."
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int

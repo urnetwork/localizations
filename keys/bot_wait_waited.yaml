@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's waits on the terminal and plan screens
 source: "Waited {time} on {what}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

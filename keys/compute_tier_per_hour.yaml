@@ -2,6 +2,7 @@ description: "Hourly cost in the enclave comparison and order review. Keep the c
 source: "{amount}/h"
 platforms:
   - android
+  - windows
 placeholders:
   - name: amount
     type: string

@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Trying again: {attempt} of {max}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: attempt
     type: int

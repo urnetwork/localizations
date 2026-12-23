@@ -2,6 +2,7 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). First line and accessib
 source: "Session {id}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: id
     type: string
