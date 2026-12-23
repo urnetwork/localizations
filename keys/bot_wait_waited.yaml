@@ -1,7 +1,6 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A wait lasted at least two minutes. The target includes the call identifier."
 source: "Waited {time} on {what}"
 platforms:
-  - linux
   - android
 placeholders:
   - name: time
