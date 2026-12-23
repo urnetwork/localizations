@@ -1,9 +1,10 @@
-description: "Hotspot proxy screen: the button on a row of Blocked devices that lifts the block, so the device can connect again. Not tagged apple: there the same source text is the direct_update_allow key."
+description: "Hotspot proxy screen: the button on a row of Blocked devices that lifts the block, so the device can connect again. ur.io: the button on the card that asks to allow a mail host its weak mode. Not tagged apple: there the same source text is the direct_update_allow key."
 source: "Allow"
 platforms:
   - android
   - windows
   - linux
+  - site
 localizations:
   ar: "سماح"
   cs: "Povolit"

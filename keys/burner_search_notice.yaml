@@ -2,6 +2,7 @@ description: "Burner search (B5 in DESIGN-UI.md). Before asking another memberâ€
 source: "Search more asks {device} ({member}) to search {group} for you. The device sees only the words you search for in that shared inbox."
 platforms:
   - android
+  - site
   - apple
 table: Sidecar
 placeholders:
