@@ -3,6 +3,7 @@ source: "{count} unread messages"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int
