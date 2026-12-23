@@ -1,0 +1,38 @@
+description: "The Bot tab’s sheet before a session that ran on another device goes on here (T10 in DESIGN-UI.md): Switch is off, because the session’s AI agent is at work now on that device. {device} is its name, as the person gave it. Idle means that the agent has finished what it does."
+source: "Working on {device}. You can switch once it’s idle."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يعمل الآن على {device}. يمكنك التبديل بعد أن يتوقف عن العمل."
+  cs: "Pracuje na zařízení {device}. Přepnout můžete, až bude nečinná."
+  de: "Arbeitet auf {device}. Du kannst wechseln, sobald sie ruht."
+  el: "Εργάζεται στη συσκευή {device}. Μπορείτε να μεταβείτε όταν μείνει αδρανής."
+  en: "Working on {device}. You can switch once it’s idle."
+  es: "Está trabajando en {device}. Podrás cambiar cuando esté inactiva."
+  es-419: "Está trabajando en {device}. Podrás cambiar cuando esté inactiva."
+  es-MX: "Está trabajando en {device}. Podrás cambiar cuando esté inactiva."
+  fa: "روی {device} در حال کار است. وقتی بیکار شد می‌توانید جابه‌جا شوید."
+  fr: "En cours sur {device}. Vous pourrez basculer dès qu’elle sera inactive."
+  he: "בעבודה במכשיר {device}. אפשר יהיה לעבור כשההפעלה תהיה לא פעילה."
+  hi: "{device} पर काम चल रहा है। इसके खाली होते ही आप स्विच कर सकते हैं।"
+  id: "Sedang bekerja di {device}. Anda bisa beralih setelah sesi ini menganggur."
+  it: "È al lavoro su {device}. Potrai passarci quando sarà inattiva."
+  ja: "{device} で作業中です。待機中になったら切り替えられます。"
+  ko: "{device}에서 작업 중입니다. 유휴 상태가 되면 전환할 수 있습니다."
+  nl: "Bezig op {device}. Je kunt overschakelen zodra de sessie niets meer doet."
+  pl: "Pracuje na urządzeniu {device}. Przełączysz się, gdy będzie bezczynna."
+  pt: "A trabalhar em {device}. Pode mudar quando ficar inativa."
+  pt-BR: "Trabalhando em {device}. Você pode mudar quando ela ficar ociosa."
+  pt-PT: "A trabalhar em {device}. Pode mudar quando ficar inativa."
+  ru: "Работает на устройстве {device}. Переключиться можно будет, когда сеанс освободится."
+  sv: "Arbetar på {device}. Du kan byta när den är ledig."
+  sw: "Inafanya kazi kwenye {device}. Unaweza kubadilisha ikiisha kazi."
+  th: "กำลังทำงานอยู่บน {device} คุณสลับได้เมื่อเซสชันว่าง"
+  tr: "{device} cihazında çalışıyor. Boşta kaldığında geçebilirsiniz."
+  uk: "Працює на пристрої {device}. Перемкнутися можна буде, коли сеанс звільниться."
+  vi: "Đang làm việc trên {device}. Bạn có thể chuyển khi phiên này rảnh."
+  zh: "正在 {device} 上工作。空闲后即可切换。"
+  zh-HK: "正在 {device} 上工作。閒置後即可切換。"
