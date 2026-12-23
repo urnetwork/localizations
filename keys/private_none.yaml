@@ -1,7 +1,11 @@
 description: "Settings > Privacy (T40): the list of secrets found in runs and what was decided on each is empty"
 source: "No saved decisions."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا توجد قرارات محفوظة."
   cs: "Žádná uložená rozhodnutí."

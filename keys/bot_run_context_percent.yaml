@@ -3,6 +3,9 @@ source: "{percent}%"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: percent
     type: int

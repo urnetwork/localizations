@@ -3,6 +3,9 @@ source: "This message is too long to send."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "هذه الرسالة أطول من أن تُرسل."
   cs: "Tato zpráva je na odeslání příliš dlouhá."

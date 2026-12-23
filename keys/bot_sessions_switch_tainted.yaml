@@ -3,6 +3,9 @@ source: "It read outside content, so it goes on marked tainted: what it sends ou
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قرأت محتوى من الخارج، لذا تستمر موسومة بأنها ملوّثة: كل ما ترسله إلى الخارج يطلب موافقتك أولًا."
   cs: "Četla obsah zvenčí, a proto pokračuje s označením kontaminovaná: vše, co odesílá ven, nejdřív vyžaduje váš souhlas."

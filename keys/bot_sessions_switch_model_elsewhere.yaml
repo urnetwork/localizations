@@ -3,6 +3,9 @@ source: "It used {model}, which this device can’t run. Choose a model this dev
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

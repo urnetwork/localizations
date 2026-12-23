@@ -3,6 +3,9 @@ source: "Message the agent"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "راسل الوكيل"
   cs: "Napište agentovi"

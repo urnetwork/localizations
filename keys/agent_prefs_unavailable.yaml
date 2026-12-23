@@ -3,6 +3,9 @@ source: "These settings couldn’t be verified. Reload them before making change
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر التحقق من هذه الإعدادات. أعد تحميلها قبل التغيير."
   cs: "Nastavení se nepodařilo ověřit. Před změnou je znovu načtěte."

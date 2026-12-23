@@ -3,6 +3,9 @@ source: "Deny"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رفض"
   cs: "Zamítnout"

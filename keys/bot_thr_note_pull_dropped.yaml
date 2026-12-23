@@ -3,6 +3,9 @@ source: "Drops only this entry, no branch or file. You can restore it for {days}
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: days
     type: int

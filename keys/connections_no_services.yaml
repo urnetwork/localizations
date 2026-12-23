@@ -1,7 +1,11 @@
 description: "Settings > Connected services: the network's policy lists no service"
 source: "Your network offers no services to connect."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تتيح شبكتك أي خدمات للربط."
   cs: "Vaše síť nenabízí žádné služby k připojení."

@@ -1,7 +1,11 @@
 description: "Moving storage: pauses it, to go on later"
 source: "Pause"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إيقاف مؤقت"
   cs: "Pozastavit"

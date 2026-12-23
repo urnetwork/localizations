@@ -3,6 +3,9 @@ source: "Finished: {title}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: title
     type: string

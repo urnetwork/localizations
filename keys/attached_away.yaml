@@ -3,6 +3,9 @@ source: "{device} is away"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

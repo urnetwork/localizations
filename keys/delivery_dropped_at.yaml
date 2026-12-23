@@ -1,8 +1,11 @@
 description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or a pull request an AI agent wrote, which waits for the member's approval. On a message or pull request that waits for the member's answer: when it is thrown away without being sent."
-source: "Dropped if you don't answer by {time}"
+source: "Dropped if you don’t answer by {time}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string
@@ -11,7 +14,7 @@ localizations:
   cs: "Zahodí se, pokud neodpovíte do {time}"
   de: "Verfällt, wenn du nicht bis {time} antwortest"
   el: "Απορρίπτεται αν δεν απαντήσετε έως {time}"
-  en: "Dropped if you don't answer by {time}"
+  en: "Dropped if you don’t answer by {time}"
   es: "Se descarta si no respondes antes de {time}"
   es-419: "Se descarta si no respondes antes de {time}"
   es-MX: "Se descarta si no respondes antes de {time}"

@@ -1,7 +1,11 @@
 description: "Account Settings, native calendar write approval card. Time zone"
 source: "Time zone"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المنطقة الزمنية"
   cs: "Časové pásmo"

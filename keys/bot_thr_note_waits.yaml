@@ -3,6 +3,9 @@ source: "{device} does this, and asks there first."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

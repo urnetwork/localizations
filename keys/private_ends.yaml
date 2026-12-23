@@ -3,6 +3,9 @@ source: "ends {tail}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: tail
     type: string

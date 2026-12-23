@@ -3,6 +3,9 @@ source: "Review SSH key"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مراجعة مفتاح SSH"
   cs: "Zkontrolovat klíč SSH"

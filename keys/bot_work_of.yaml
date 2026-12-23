@@ -3,6 +3,9 @@ source: "{done} of {total}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: done
     type: int

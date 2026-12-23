@@ -1,7 +1,11 @@
 description: "Paired devices: asks before unpairing {device}"
 source: "Unpair {device}?"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

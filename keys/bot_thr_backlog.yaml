@@ -3,6 +3,9 @@ source: "Older work in {repository}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: repository
     type: string

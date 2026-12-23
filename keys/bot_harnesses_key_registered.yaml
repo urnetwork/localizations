@@ -3,6 +3,9 @@ source: "SSH key registered"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تم تسجيل مفتاح SSH"
   cs: "Klíč SSH je zaregistrován"

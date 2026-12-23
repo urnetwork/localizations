@@ -1,7 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The button beside the notice's one line above the message field: opens the notice's whole text."
 source: "Read more"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قراءة المزيد"
   cs: "Číst dál"

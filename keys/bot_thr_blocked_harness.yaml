@@ -3,6 +3,9 @@ source: "No harness with sidecar is open on {device}."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

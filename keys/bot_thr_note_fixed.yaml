@@ -3,6 +3,9 @@ source: "Marks it fixed. Runs that reported it: {count}."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

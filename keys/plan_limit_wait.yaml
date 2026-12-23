@@ -3,6 +3,9 @@ source: "Wait until it resets"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتظر حتى إعادة الضبط"
   cs: "Počkat na obnovení"

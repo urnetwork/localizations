@@ -3,6 +3,9 @@ source: "What this does changed, so it asks again."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيّر ما سيفعله هذا، لذلك يُطلب الإذن مرة أخرى."
   cs: "Změnilo se, co se má provést, proto se ptá znovu."

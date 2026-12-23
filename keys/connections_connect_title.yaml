@@ -1,7 +1,11 @@
 description: "Settings > Connected services: the title over the services that can be connected"
 source: "Connect a service"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ربط خدمة"
   cs: "Připojit službu"

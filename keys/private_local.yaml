@@ -3,6 +3,9 @@ source: "Only on this device"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "على هذا الجهاز فقط"
   cs: "Pouze na tomto zařízení"

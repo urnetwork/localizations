@@ -3,6 +3,9 @@ source: "Message all agents, or @mention one"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "راسل كل الوكلاء، أو اذكر أحدهم بـ @"
   cs: "Napište všem agentům, nebo jednoho označte přes @"

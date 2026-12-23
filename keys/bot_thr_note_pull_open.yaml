@@ -3,6 +3,9 @@ source: "The pull request stays open. Close it on its host."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى طلب السحب مفتوحًا. أغلقه على مضيفه."
   cs: "Pull request zůstane otevřený. Zavřete ho na jeho serveru."

@@ -1,7 +1,11 @@
 description: "Settings > Other devices: no answer came to the revocation, so it may stand"
 source: "No answer came. Check the list before you try again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يصل رد. تحقق من القائمة قبل المحاولة مجددًا."
   cs: "Nepřišla odpověď. Před dalším pokusem zkontrolujte seznam."

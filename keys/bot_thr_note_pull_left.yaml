@@ -3,6 +3,9 @@ source: "Pull request {pull} stays open."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: pull
     type: string

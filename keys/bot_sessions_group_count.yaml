@@ -3,6 +3,9 @@ source: "{group} ({count})"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: group
     type: string

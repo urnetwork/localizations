@@ -3,6 +3,9 @@ source: "Check failed"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "فشل الفحص"
   cs: "Kontrola selhala"

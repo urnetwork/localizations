@@ -3,6 +3,9 @@ source: "Review new secrets ({count})"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

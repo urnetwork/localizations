@@ -3,6 +3,9 @@ source: "{name} finished"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

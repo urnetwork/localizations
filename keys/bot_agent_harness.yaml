@@ -3,6 +3,9 @@ source: "Harness"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "بيئة التشغيل"
   cs: "Běhové prostředí"

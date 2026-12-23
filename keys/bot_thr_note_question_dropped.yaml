@@ -3,6 +3,9 @@ source: "The question is dropped and its run doesn’t go on. You can restore it
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: days
     type: int

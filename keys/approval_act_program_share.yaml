@@ -1,7 +1,11 @@
 description: "What an agent asks to do: share a program with others"
 source: "Share a program"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مشاركة برنامج"
   cs: "Sdílet program"

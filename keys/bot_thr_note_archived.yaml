@@ -3,6 +3,9 @@ source: "Archived for {days} days, except ignored files. Only {device} can resto
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: days
     type: int

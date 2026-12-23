@@ -1,14 +1,17 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. A way saved by a newer version that this app cannot name."
-source: "A way this app can't show yet"
+source: "A way this app can’t show yet"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "طريقة لا يستطيع هذا التطبيق عرضها بعد"
   cs: "Cesta, kterou tato aplikace zatím neumí zobrazit"
   de: "Ein Weg, den diese App noch nicht anzeigen kann"
   el: "Μια διαδρομή που η εφαρμογή δεν μπορεί ακόμη να εμφανίσει"
-  en: "A way this app can't show yet"
+  en: "A way this app can’t show yet"
   es: "Una vía que esta app aún no puede mostrar"
   es-419: "Una vía que esta app aún no puede mostrar"
   es-MX: "Una vía que esta app aún no puede mostrar"

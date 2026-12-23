@@ -1,18 +1,17 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: starting an enclave (a private server) didn't go through, and it isn't certain that nothing started."
-source: "That didn't go through. Check your enclaves, then try again."
+source: "That didn’t go through. Check your enclaves, then try again."
 platforms:
   - linux
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 localizations:
   ar: "لم تكتمل العملية. راجع بيئاتك المعزولة ثم حاول مرة أخرى."
   cs: "Nepodařilo se to. Zkontrolujte své enklávy a zkuste to znovu."
   de: "Das hat nicht geklappt. Sieh bei deinen Enklaven nach und versuche es dann erneut."
   el: "Δεν ολοκληρώθηκε. Ελέγξτε τους θύλακές σας και δοκιμάστε ξανά."
-  en: "That didn't go through. Check your enclaves, then try again."
+  en: "That didn’t go through. Check your enclaves, then try again."
   es: "No se ha completado. Revisa tus enclaves e inténtalo de nuevo."
   es-419: "No se completó. Revisa tus enclaves e inténtalo de nuevo."
   es-MX: "No se completó. Revisa tus enclaves e inténtalo de nuevo."

@@ -3,6 +3,9 @@ source: "Started by {name} {time}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

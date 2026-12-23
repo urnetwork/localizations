@@ -3,6 +3,9 @@ source: "Reserve this month · {amount} for 30 days"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

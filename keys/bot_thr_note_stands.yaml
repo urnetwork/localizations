@@ -3,6 +3,9 @@ source: "Already going on with: {answer}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: answer
     type: string

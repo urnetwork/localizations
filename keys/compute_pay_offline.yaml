@@ -1,11 +1,10 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: why nothing was charged: the device has no connection."
-source: "You're offline. Connect, then try again."
+source: "You’re offline. Connect, then try again."
 platforms:
   - linux
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 localizations:
@@ -13,7 +12,7 @@ localizations:
   cs: "Jste offline. Připojte se a zkuste to znovu."
   de: "Du bist offline. Stelle eine Verbindung her und versuche es dann erneut."
   el: "Είστε εκτός σύνδεσης. Συνδεθείτε και δοκιμάστε ξανά."
-  en: "You're offline. Connect, then try again."
+  en: "You’re offline. Connect, then try again."
   es: "No tienes conexión. Conéctate e inténtalo de nuevo."
   es-419: "No tienes conexión. Conéctate e inténtalo de nuevo."
   es-MX: "No tienes conexión. Conéctate e inténtalo de nuevo."

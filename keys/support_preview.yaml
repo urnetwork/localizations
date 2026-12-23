@@ -1,7 +1,11 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The button that shows the support bundle whole, and what a screen reader says for a chosen screenshot, which opens whole."
 source: "Preview"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "معاينة"
   cs: "Náhled"

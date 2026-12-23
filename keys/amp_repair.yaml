@@ -1,7 +1,11 @@
 description: "Bot amplifier controls and checked run results. Repair."
 source: "What went wrong and how it was fixed"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ما الخطأ وكيف أُصلح"
   cs: "Co se pokazilo a jak se to opravilo"

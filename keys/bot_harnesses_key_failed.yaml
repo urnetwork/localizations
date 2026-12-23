@@ -3,6 +3,9 @@ source: "The SSH key wasn’t registered. Try again."
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُسجَّل مفتاح SSH. حاول مرة أخرى."
   cs: "Klíč SSH se nezaregistroval. Zkuste to znovu."

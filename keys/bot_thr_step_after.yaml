@@ -3,6 +3,9 @@ source: "After {branch} is merged"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: branch
     type: string

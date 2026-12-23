@@ -3,6 +3,11 @@ source: "provider trusted"
 platforms:
   - linux
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "مزوّد موثوق"
   cs: "důvěryhodný poskytovatel"

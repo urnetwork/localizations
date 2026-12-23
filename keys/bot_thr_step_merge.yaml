@@ -3,6 +3,9 @@ source: "Merge {branch} into {target}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: branch
     type: string

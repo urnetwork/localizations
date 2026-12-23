@@ -3,6 +3,9 @@ source: "Retry with another model"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المحاولة بنموذج آخر"
   cs: "Zkusit jiný model"

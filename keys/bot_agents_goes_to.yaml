@@ -3,6 +3,9 @@ source: "To: {recipients}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: recipients
     type: string

@@ -1,8 +1,10 @@
 description: "Android Settings screen for automatic approvals on this device."
 source: "Automatic approvals"
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "الموافقات التلقائية"

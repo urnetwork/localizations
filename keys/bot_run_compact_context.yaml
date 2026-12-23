@@ -3,6 +3,9 @@ source: "Context in use: {used} of {window} tokens"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: string

@@ -3,6 +3,9 @@ source: "Fallback model"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "النموذج الاحتياطي"
   cs: "Záložní model"

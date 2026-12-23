@@ -3,6 +3,9 @@ source: "Switching writes {tokens} tokens for {write}. Reading the current cache
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: tokens
     type: string

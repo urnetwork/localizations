@@ -3,6 +3,9 @@ source: "Carry on with {model}: {input} in, {output} out per million tokens"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

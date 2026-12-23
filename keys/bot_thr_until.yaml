@@ -3,6 +3,9 @@ source: "Until {date}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

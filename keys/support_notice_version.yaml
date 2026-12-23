@@ -3,6 +3,9 @@ source: "{id}, version {version}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: id
     type: string

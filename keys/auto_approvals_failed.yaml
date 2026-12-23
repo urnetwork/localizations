@@ -1,7 +1,11 @@
 description: "Settings > Automatic approvals: the setting could not be read"
 source: "Couldn’t load automatic approvals."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر تحميل الموافقات التلقائية."
   cs: "Automatická schválení se nepodařilo načíst."

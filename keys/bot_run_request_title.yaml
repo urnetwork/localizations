@@ -3,6 +3,9 @@ source: "The agent asks"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الوكيل يسأل"
   cs: "Agent se ptá"

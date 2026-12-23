@@ -3,6 +3,11 @@ source: "in a TEE"
 platforms:
   - linux
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "داخل TEE"
   cs: "v TEE"

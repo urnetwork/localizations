@@ -3,6 +3,9 @@ source: "Whether its agent is still at work couldn’t be read, so it can’t be
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت معرفة ما إذا كان وكيلها ما زال يعمل، لذا لا يمكن التبديل إليها الآن."
   cs: "Nepodařilo se zjistit, zda její agent ještě pracuje, takže na ni teď nelze přepnout."

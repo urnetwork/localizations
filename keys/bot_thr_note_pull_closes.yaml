@@ -3,6 +3,9 @@ source: "After this you’re asked to close pull request {pull}. Restore can’t
 platforms:
   - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: pull
     type: string
