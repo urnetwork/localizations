@@ -1,0 +1,38 @@
+description: "The body of the confirm before a cloud machine is stopped. cloud is the cloud's name."
+source: "It stops serving your network until you start it again. {cloud} still bills for its disk."
+platforms:
+  - android
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "يتوقف عن خدمة شبكتك حتى تشغّله من جديد. يستمر {cloud} في احتساب تكلفة قرصه."
+  cs: "Dokud ho znovu nespustíte, neslouží vaší síti. {cloud} dál účtuje jeho disk."
+  de: "Sie arbeitet nicht mehr für dein Netzwerk, bis du sie wieder startest. {cloud} berechnet ihren Datenträger weiterhin."
+  el: "Παύει να εξυπηρετεί το δίκτυό σου μέχρι να το ξεκινήσεις ξανά. Το {cloud} συνεχίζει να χρεώνει τον δίσκο του."
+  en: "It stops serving your network until you start it again. {cloud} still bills for its disk."
+  es: "Deja de dar servicio a tu red hasta que vuelvas a iniciarla. {cloud} sigue cobrando su disco."
+  es-419: "Deja de dar servicio a tu red hasta que vuelvas a iniciarla. {cloud} sigue cobrando su disco."
+  es-MX: "Deja de dar servicio a tu red hasta que vuelvas a iniciarla. {cloud} sigue cobrando su disco."
+  fa: "تا وقتی دوباره آن را شروع نکنید به شبکه شما خدمت نمی‌دهد. {cloud} همچنان هزینه دیسک آن را می‌گیرد."
+  fr: "Elle ne sert plus votre réseau tant que vous ne la redémarrez pas. {cloud} continue de facturer son disque."
+  he: "היא מפסיקה לשרת את הרשת שלך עד שתופעל שוב. {cloud} ממשיך לחייב על הדיסק שלה."
+  hi: "दोबारा शुरू करने तक यह आपके नेटवर्क के लिए काम नहीं करेगी। {cloud} इसकी डिस्क का शुल्क लेता रहेगा।"
+  id: "Mesin berhenti melayani jaringan Anda sampai Anda memulainya lagi. {cloud} tetap menagih disknya."
+  it: "Smette di servire la tua rete finché non la riavvii. {cloud} continua ad addebitare il disco."
+  ja: "もう一度起動するまで、ネットワークでは使えません。ディスクの料金は引き続き{cloud}から請求されます。"
+  ko: "다시 시작할 때까지 네트워크에서 작동하지 않습니다. {cloud}는 디스크 요금을 계속 청구합니다."
+  nl: "De machine werkt niet meer voor je netwerk tot je haar weer start. {cloud} blijft de schijf in rekening brengen."
+  pl: "Przestanie obsługiwać Twoją sieć, dopóki jej znowu nie uruchomisz. {cloud} nadal nalicza opłaty za dysk."
+  pt: "Ela deixa de atender a sua rede até você iniciá-la de novo. {cloud} continua cobrando pelo disco."
+  pt-BR: "Ela deixa de atender a sua rede até você iniciá-la de novo. {cloud} continua cobrando pelo disco."
+  pt-PT: "Deixa de servir a sua rede até a iniciar novamente. {cloud} continua a cobrar pelo disco."
+  ru: "Она перестанет обслуживать вашу сеть, пока вы не запустите её снова. {cloud} по-прежнему берёт плату за диск."
+  sv: "Den slutar betjäna ditt nätverk tills du startar den igen. {cloud} fortsätter att ta betalt för disken."
+  sw: "Itaacha kuhudumia mtandao wako hadi uianzishe tena. {cloud} bado hutoza diski yake."
+  th: "เครื่องจะหยุดให้บริการเครือข่ายของคุณจนกว่าจะเริ่มใหม่ {cloud} ยังคิดค่าดิสก์อยู่"
+  tr: "Yeniden başlatana kadar ağınıza hizmet vermez. {cloud} disk için ücret almaya devam eder."
+  uk: "Вона не обслуговуватиме вашу мережу, доки ви не запустите її знову. {cloud} і далі стягує плату за диск."
+  vi: "Máy ngừng phục vụ mạng của bạn cho đến khi bạn khởi động lại. {cloud} vẫn tính phí ổ đĩa."
+  zh: "在您重新启动之前，它不再为您的网络服务。{cloud} 仍会对其磁盘收费。"
+  zh-HK: "在您重新啟動之前，它不再為您的網路服務。{cloud} 仍會對其磁碟收費。"

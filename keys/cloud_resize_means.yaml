@@ -1,0 +1,40 @@
+description: "The body of the confirm before a cloud machine is resized. price is the new monthly estimate, cloud the cloud's name."
+source: "The machine restarts. It will cost about {price} a month, billed by {cloud}."
+platforms:
+  - android
+placeholders:
+  - name: price
+    type: string
+  - name: cloud
+    type: string
+localizations:
+  ar: "يُعاد تشغيل الجهاز. ستصبح تكلفته حوالي {price} شهريًا، تُدفع إلى {cloud}."
+  cs: "Stroj se restartuje. Bude stát asi {price} měsíčně, účtuje {cloud}."
+  de: "Die Maschine startet neu. Danach kostet sie etwa {price} pro Monat, abgerechnet von {cloud}."
+  el: "Το μηχάνημα επανεκκινείται. Θα κοστίζει περίπου {price} τον μήνα, με χρέωση από το {cloud}."
+  en: "The machine restarts. It will cost about {price} a month, billed by {cloud}."
+  es: "La máquina se reinicia. Costará unos {price} al mes, facturados por {cloud}."
+  es-419: "La máquina se reinicia. Costará unos {price} al mes, facturados por {cloud}."
+  es-MX: "La máquina se reinicia. Costará unos {price} al mes, facturados por {cloud}."
+  fa: "ماشین دوباره راه‌اندازی می‌شود. هزینه آن حدود {price} در ماه خواهد بود، صورت‌حساب از {cloud}."
+  fr: "La machine redémarre. Elle coûtera environ {price} par mois, facturés par {cloud}."
+  he: "המכונה תופעל מחדש. היא תעלה כ-{price} לחודש, בחיוב של {cloud}."
+  hi: "मशीन फिर से शुरू होगी। इसकी लागत लगभग {price} प्रति माह होगी, बिल {cloud} करता है।"
+  id: "Mesin akan dimulai ulang. Biayanya sekitar {price} per bulan, ditagih oleh {cloud}."
+  it: "La macchina si riavvia. Costerà circa {price} al mese, fatturati da {cloud}."
+  ja: "マシンが再起動します。料金は月額 約{price}になり、{cloud}から請求されます。"
+  ko: "머신이 다시 시작됩니다. 비용은 월 약 {price}이며 {cloud}에서 청구합니다."
+  nl: "De machine start opnieuw op. Ze kost dan ongeveer {price} per maand, gefactureerd door {cloud}."
+  pl: "Maszyna uruchomi się ponownie. Będzie kosztować około {price} miesięcznie, rozlicza {cloud}."
+  pt: "A máquina reinicia. Vai custar cerca de {price} por mês, cobrados por {cloud}."
+  pt-BR: "A máquina reinicia. Vai custar cerca de {price} por mês, cobrados por {cloud}."
+  pt-PT: "A máquina reinicia. Vai custar cerca de {price} por mês, cobrados por {cloud}."
+  ru: "Машина перезапустится. Она будет стоить около {price} в месяц, счёт выставляет {cloud}."
+  sv: "Maskinen startas om. Den kommer att kosta cirka {price} i månaden, faktureras av {cloud}."
+  sw: "Mashine itawashwa upya. Itagharimu takriban {price} kwa mwezi, hutozwa na {cloud}."
+  th: "เครื่องจะรีสตาร์ต ค่าใช้จ่ายจะเป็นประมาณ {price} ต่อเดือน เรียกเก็บโดย {cloud}"
+  tr: "Makine yeniden başlar. Maliyeti ayda yaklaşık {price} olur, faturayı {cloud} keser."
+  uk: "Машина перезапуститься. Вона коштуватиме близько {price} на місяць, рахунок виставляє {cloud}."
+  vi: "Máy sẽ khởi động lại. Chi phí khoảng {price} mỗi tháng, do {cloud} tính phí."
+  zh: "机器将重新启动。费用约为每月 {price}，由 {cloud} 收取。"
+  zh-HK: "機器將重新啟動。費用約為每月 {price}，由 {cloud} 收取。"

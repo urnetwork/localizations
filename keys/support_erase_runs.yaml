@@ -1,0 +1,38 @@
+description: "The Support tab (S1). The person's own record of a deleted item is being erased from their devices. {entry} is the item's number."
+source: "Erasing your record of #{entry}…"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "جارٍ مسح سجلك لـ #{entry}…"
+  cs: "Maže se váš záznam #{entry}…"
+  de: "Dein Eintrag zu #{entry} wird gelöscht…"
+  el: "Διαγραφή της εγγραφής σας για το #{entry}…"
+  en: "Erasing your record of #{entry}…"
+  es: "Borrando tu registro de #{entry}…"
+  es-419: "Borrando tu registro de #{entry}…"
+  es-MX: "Borrando tu registro de #{entry}…"
+  fa: "در حال پاک کردن سابقه شما از #{entry}…"
+  fr: "Effacement de votre trace de #{entry}…"
+  he: "הרישום שלך על #{entry} נמחק…"
+  hi: "#{entry} का आपका रिकॉर्ड मिटाया जा रहा है…"
+  id: "Menghapus catatan Anda tentang #{entry}…"
+  it: "Cancellazione della tua registrazione di #{entry}…"
+  ja: "#{entry} の自分の記録を消去しています…"
+  ko: "#{entry}에 대한 내 기록을 지우는 중…"
+  nl: "Je vermelding van #{entry} wordt gewist…"
+  pl: "Usuwanie Twojego wpisu o #{entry}…"
+  pt: "A apagar o seu registo de #{entry}…"
+  pt-BR: "A apagar o seu registo de #{entry}…"
+  pt-PT: "A apagar o seu registo de #{entry}…"
+  ru: "Стирается ваша запись о #{entry}…"
+  sv: "Raderar din post om #{entry}…"
+  sw: "Inafuta rekodi yako ya #{entry}…"
+  th: "กำลังลบบันทึก #{entry} ของคุณ…"
+  tr: "#{entry} kaydınız siliniyor…"
+  uk: "Стирається ваш запис про #{entry}…"
+  vi: "Đang xóa bản ghi #{entry} của bạn…"
+  zh: "正在抹掉您的 #{entry} 记录…"
+  zh-HK: "正在清除你的 #{entry} 記錄…"
