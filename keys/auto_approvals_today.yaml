@@ -2,6 +2,8 @@ description: "Settings > Automatic approvals: how many the check approved today.
 source: "Today: {count}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

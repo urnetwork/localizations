@@ -2,6 +2,8 @@ description: "Signed disclosure locale and exact revision printed alongside its 
 source: "{locale}, revision {revision}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: locale
     type: string

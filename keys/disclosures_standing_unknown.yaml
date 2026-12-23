@@ -2,6 +2,8 @@ description: "Settings > Disclosures: this device could not read whether it is a
 source: "Couldn’t check"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر التحقق"
   cs: "Nepodařilo se ověřit"

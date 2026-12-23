@@ -2,6 +2,8 @@ description: "Pending approvals: a device was added by account recovery while th
 source: "Device added by recovery"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "أُضيف جهاز عبر الاسترداد"
   cs: "Zařízení přidáno při obnově"

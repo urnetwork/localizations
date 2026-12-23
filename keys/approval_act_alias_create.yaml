@@ -2,6 +2,8 @@ description: "What an agent asks to do: create an email address"
 source: "Create an email address"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إنشاء عنوان بريد"
   cs: "Vytvořit e-mailovou adresu"

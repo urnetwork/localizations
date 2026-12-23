@@ -2,6 +2,8 @@ description: "Android notification channel for the connection reminders, which t
 source: "Reminders"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   en: "Reminders"
   ar: "التذكيرات"
