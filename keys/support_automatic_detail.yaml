@@ -1,0 +1,38 @@
+description: "The Support tab's settings for the person's AI agents. Under the switch the support_automatic key names: what an automatic report holds and how long the switch stays on, a number of days."
+source: "When the app or an agent fails, support gets the failure's code, how often it happened, and the app's version, with no text, names, or files. Stops after {days} days."
+platforms:
+  - android
+placeholders:
+  - name: days
+    type: int
+localizations:
+  ar: "عند تعطل التطبيق أو أحد الوكلاء، يتلقى فريق الدعم رمز العطل وعدد مرات حدوثه وإصدار التطبيق، دون نص أو أسماء أو ملفات. يتوقف بعد {days} يومًا."
+  cs: "Když selže aplikace nebo agent, podpora dostane kód selhání, jeho četnost a verzi aplikace, bez textu, jmen a souborů. Vypne se po {days} dnech."
+  de: "Wenn die App oder ein Agent versagt, erhält der Support den Fehlercode, wie oft er auftrat und die App-Version, ohne Text, Namen oder Dateien. Endet nach {days} Tagen."
+  el: "Όταν αποτυγχάνει η εφαρμογή ή ένας πράκτορας, η υποστήριξη λαμβάνει τον κωδικό της αποτυχίας, πόσες φορές συνέβη και την έκδοση της εφαρμογής, χωρίς κείμενο, ονόματα ή αρχεία. Σταματά μετά από {days} ημέρες."
+  en: "When the app or an agent fails, support gets the failure's code, how often it happened, and the app's version, with no text, names, or files. Stops after {days} days."
+  es: "Cuando falla la app o un agente, soporte recibe el código del fallo, cuántas veces ocurrió y la versión de la app, sin texto, nombres ni archivos. Termina a los {days} días."
+  es-419: "Cuando falla la app o un agente, soporte recibe el código de la falla, cuántas veces ocurrió y la versión de la app, sin texto, nombres ni archivos. Termina a los {days} días."
+  es-MX: "Cuando falla la app o un agente, soporte recibe el código de la falla, cuántas veces ocurrió y la versión de la app, sin texto, nombres ni archivos. Termina a los {days} días."
+  fa: "وقتی برنامه یا یک عامل از کار می‌افتد، پشتیبانی کد خرابی، تعداد دفعات آن و نسخهٔ برنامه را دریافت می‌کند، بدون متن، نام یا فایل. پس از {days} روز متوقف می‌شود."
+  fr: "Quand l’app ou un agent échoue, l’assistance reçoit le code de l’échec, sa fréquence et la version de l’app, sans texte, nom ni fichier. S’arrête après {days} jours."
+  he: "כשהאפליקציה או סוכן נכשלים, התמיכה מקבלת את קוד התקלה, כמה פעמים קרתה ואת גרסת האפליקציה, ללא טקסט, שמות או קבצים. נפסק אחרי {days} ימים."
+  hi: "जब ऐप या कोई एजेंट विफल होता है, तो सहायता टीम को विफलता का कोड, वह कितनी बार हुई और ऐप का संस्करण मिलता है, बिना टेक्स्ट, नाम या फ़ाइल के। {days} दिन बाद बंद हो जाता है।"
+  id: "Saat aplikasi atau agen gagal, dukungan menerima kode kegagalan, seberapa sering terjadi, dan versi aplikasi, tanpa teks, nama, atau file. Berhenti setelah {days} hari."
+  it: "Quando l’app o un agente non funziona, l’assistenza riceve il codice dell’errore, quante volte si è verificato e la versione dell’app, senza testo, nomi o file. Termina dopo {days} giorni."
+  ja: "アプリまたはエージェントに障害が起きると、障害コード、発生回数、アプリのバージョンがサポートに送られます。テキスト、名前、ファイルは含まれません。{days}日後に停止します。"
+  ko: "앱이나 에이전트에 오류가 발생하면 오류 코드, 발생 횟수, 앱 버전이 지원팀에 전송됩니다. 텍스트, 이름, 파일은 포함되지 않습니다. {days}일 후 중지됩니다."
+  nl: "Als de app of een agent faalt, krijgt support de foutcode, hoe vaak het gebeurde en de appversie, zonder tekst, namen of bestanden. Stopt na {days} dagen."
+  pl: "Gdy aplikacja lub agent zawiedzie, pomoc techniczna otrzymuje kod awarii, liczbę wystąpień i wersję aplikacji, bez tekstu, nazw i plików. Wyłącza się po {days} dniach."
+  pt: "Quando a app ou um agente falha, o suporte recebe o código da falha, quantas vezes ocorreu e a versão da app, sem texto, nomes ou ficheiros. Termina após {days} dias."
+  pt-BR: "Quando o app ou um agente falha, o suporte recebe o código da falha, quantas vezes ocorreu e a versão do app, sem texto, nomes ou arquivos. Termina após {days} dias."
+  pt-PT: "Quando a app ou um agente falha, o suporte recebe o código da falha, quantas vezes ocorreu e a versão da app, sem texto, nomes ou ficheiros. Termina após {days} dias."
+  ru: "Когда в приложении или у агента происходит сбой, поддержка получает код сбоя, число повторений и версию приложения, без текста, имён и файлов. Отключается через {days} дней."
+  sv: "När appen eller en agent misslyckas får supporten felkoden, hur ofta det hände och appens version, utan text, namn eller filer. Upphör efter {days} dagar."
+  sw: "Programu au wakala anaposhindwa, usaidizi hupokea msimbo wa hitilafu, mara ngapi ilitokea na toleo la programu, bila maandishi, majina au faili. Husimama baada ya siku {days}."
+  th: "เมื่อแอปหรือเอเจนต์ทำงานล้มเหลว ฝ่ายสนับสนุนจะได้รับรหัสข้อผิดพลาด จำนวนครั้งที่เกิด และเวอร์ชันของแอป โดยไม่มีข้อความ ชื่อ หรือไฟล์ หยุดหลังจาก {days} วัน"
+  tr: "Uygulama veya bir ajan başarısız olduğunda destek ekibi hata kodunu, kaç kez olduğunu ve uygulama sürümünü alır; metin, ad veya dosya içermez. {days} gün sonra durur."
+  uk: "Коли в застосунку або в агента стається збій, підтримка отримує код збою, кількість повторень і версію застосунку, без тексту, імен і файлів. Вимикається через {days} днів."
+  vi: "Khi ứng dụng hoặc tác nhân gặp lỗi, bộ phận hỗ trợ nhận mã lỗi, số lần xảy ra và phiên bản ứng dụng, không có văn bản, tên hay tệp. Dừng sau {days} ngày."
+  zh: "当应用或代理出现故障时，支持团队会收到故障代码、发生次数和应用版本，不含文字、名称或文件。{days} 天后停止。"
+  zh-HK: "當應用程式或代理發生故障時，支援團隊會收到故障代碼、發生次數和應用程式版本，不含文字、名稱或檔案。{days} 天後停止。"
