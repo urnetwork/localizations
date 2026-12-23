@@ -2,6 +2,8 @@ description: "Settings > Other devices: the revocation is signed and on its way 
 source: "Signed. The revocation of {name} is still being sent."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

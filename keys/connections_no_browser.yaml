@@ -2,6 +2,8 @@ description: "Settings > Connected services: this app cannot open the sign-in of
 source: "This app can’t open a service’s sign-in. Connect it from another device."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يمكن لهذا التطبيق فتح تسجيل الدخول إلى خدمة. اربطها من جهاز آخر."
   cs: "Tato aplikace nemůže otevřít přihlášení ke službě. Připojte ji z jiného zařízení."
