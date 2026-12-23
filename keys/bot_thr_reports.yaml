@@ -3,6 +3,8 @@ source: "Runs reporting this problem · {count}"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

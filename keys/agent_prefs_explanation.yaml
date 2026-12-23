@@ -2,6 +2,8 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Your instructions start every run. They and your preferences go to the model named for that run. The agent also reads the repository’s AGENTS.md and trusts it only if it came from your own devices or clean runs."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تبدأ كل عملية بتعليماتك. تُرسل مع تفضيلاتك إلى النموذج المسمى للعملية. يقرأ الوكيل أيضًا AGENTS.md في المستودع ولا يثق به إلا إذا جاء من أجهزتك أو عمليات سليمة."
   cs: "Vaše pokyny zahajují každý běh. Spolu s předvolbami je dostane model uvedený pro běh. Agent čte i AGENTS.md repozitáře a důvěřuje mu pouze z vašich zařízení nebo čistých běhů."
