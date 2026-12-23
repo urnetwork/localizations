@@ -2,6 +2,8 @@ description: "Burner search (B5 in DESIGN-UI.md). The named indexer checked a po
 source: "No match found by {device}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

@@ -2,6 +2,8 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Mail records"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "سجلات البريد"
   cs: "Poštovní záznamy"
