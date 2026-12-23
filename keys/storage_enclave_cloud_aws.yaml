@@ -3,6 +3,7 @@ source: "Your data lives on your confidential VM in AWS account {account}. It's 
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: account
     type: string

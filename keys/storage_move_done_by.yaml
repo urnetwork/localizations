@@ -2,6 +2,7 @@ description: "Moving storage: {device} is another device of the person's that do
 source: "{device} does the moving. You can close this."
 platforms:
   - android
+  - windows
 placeholders:
   - name: device
     type: string

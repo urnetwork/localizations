@@ -2,6 +2,7 @@ description: "Moving storage, under \"Keep both\": {name} is the name the moved 
 source: "It comes over as {name}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: name
     type: string
