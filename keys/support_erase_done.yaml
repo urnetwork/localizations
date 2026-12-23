@@ -1,0 +1,38 @@
+description: "The Support tab (S1). The person's own record of a deleted item is gone. {entry} is the item's number."
+source: "Your record of #{entry} is erased."
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "تم مسح سجلك لـ #{entry}."
+  cs: "Váš záznam #{entry} je vymazán."
+  de: "Dein Eintrag zu #{entry} ist gelöscht."
+  el: "Η εγγραφή σας για το #{entry} διαγράφηκε."
+  en: "Your record of #{entry} is erased."
+  es: "Tu registro de #{entry} está borrado."
+  es-419: "Tu registro de #{entry} está borrado."
+  es-MX: "Tu registro de #{entry} está borrado."
+  fa: "سابقه شما از #{entry} پاک شد."
+  fr: "Votre trace de #{entry} est effacée."
+  he: "הרישום שלך על #{entry} נמחק."
+  hi: "#{entry} का आपका रिकॉर्ड मिट गया।"
+  id: "Catatan Anda tentang #{entry} sudah dihapus."
+  it: "La tua registrazione di #{entry} è stata cancellata."
+  ja: "#{entry} の自分の記録を消去しました。"
+  ko: "#{entry}에 대한 내 기록을 지웠습니다."
+  nl: "Je vermelding van #{entry} is gewist."
+  pl: "Twój wpis o #{entry} został usunięty."
+  pt: "O seu registo de #{entry} foi apagado."
+  pt-BR: "O seu registo de #{entry} foi apagado."
+  pt-PT: "O seu registo de #{entry} foi apagado."
+  ru: "Ваша запись о #{entry} стёрта."
+  sv: "Din post om #{entry} är raderad."
+  sw: "Rekodi yako ya #{entry} imefutwa."
+  th: "ลบบันทึก #{entry} ของคุณแล้ว"
+  tr: "#{entry} kaydınız silindi."
+  uk: "Ваш запис про #{entry} стерто."
+  vi: "Đã xóa bản ghi #{entry} của bạn."
+  zh: "已抹掉您的 #{entry} 记录。"
+  zh-HK: "已清除你的 #{entry} 記錄。"

@@ -1,0 +1,38 @@
+description: "Moving storage, under \"Keep both\": {name} is the name the moved repo gets"
+source: "It comes over as {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يُنقل باسم {name}"
+  cs: "Přesune se pod názvem {name}"
+  de: "Kommt als {name} dazu"
+  el: "Μετακινείται ως {name}"
+  en: "It comes over as {name}"
+  es: "Pasa con el nombre {name}"
+  es-419: "Pasa con el nombre {name}"
+  es-MX: "Pasa con el nombre {name}"
+  fa: "با نام {name} منتقل می‌شود"
+  fr: "Il arrive sous le nom {name}"
+  he: "יעבור בשם {name}"
+  hi: "यह {name} नाम से आएगा"
+  id: "Dipindahkan dengan nama {name}"
+  it: "Arriva con il nome {name}"
+  ja: "{name} という名前で移動します"
+  ko: "{name}(이)라는 이름으로 옮겨집니다"
+  nl: "Komt over als {name}"
+  pl: "Przejdzie pod nazwą {name}"
+  pt: "Vai com o nome {name}"
+  pt-BR: "Vai com o nome {name}"
+  pt-PT: "Passa com o nome {name}"
+  ru: "Будет перенесено под именем {name}"
+  sv: "Flyttas som {name}"
+  sw: "Itahamishwa kwa jina {name}"
+  th: "จะย้ายมาในชื่อ {name}"
+  tr: "{name} adıyla taşınır"
+  uk: "Буде перенесено під назвою {name}"
+  vi: "Chuyển sang với tên {name}"
+  zh: "以 {name} 的名称移入"
+  zh-HK: "以 {name} 的名稱移入"

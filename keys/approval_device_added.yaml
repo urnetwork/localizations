@@ -1,0 +1,38 @@
+description: "Pending approvals, an old device: when it was added. {time} is a localized time"
+source: "Added {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "أُضيف: {time}"
+  cs: "Přidáno: {time}"
+  de: "Hinzugefügt: {time}"
+  el: "Προστέθηκε: {time}"
+  en: "Added {time}"
+  es: "Se añadió: {time}"
+  es-419: "Se añadió: {time}"
+  es-MX: "Se añadió: {time}"
+  fa: "افزوده‌شده: {time}"
+  fr: "Ajouté : {time}"
+  he: "נוסף: {time}"
+  hi: "जोड़ा गया: {time}"
+  id: "Ditambahkan: {time}"
+  it: "Aggiunto: {time}"
+  ja: "追加: {time}"
+  ko: "추가: {time}"
+  nl: "Toegevoegd: {time}"
+  pl: "Dodano: {time}"
+  pt: "Adicionado: {time}"
+  pt-BR: "Adicionado: {time}"
+  pt-PT: "Adicionado: {time}"
+  ru: "Добавлено: {time}"
+  sv: "Tillagd: {time}"
+  sw: "Kimeongezwa: {time}"
+  th: "เพิ่มเมื่อ {time}"
+  tr: "Eklendi: {time}"
+  uk: "Додано: {time}"
+  vi: "Đã thêm: {time}"
+  zh: "添加时间：{time}"
+  zh-HK: "新增時間：{time}"

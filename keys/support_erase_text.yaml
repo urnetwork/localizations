@@ -1,0 +1,38 @@
+description: "The Support tab (S1). Under \"Erase your record too?\". {entry} is the item's number, such as 100171."
+source: "Support deleted its copy of #{entry}. Your vault still holds your own record of it. Erasing can’t be undone."
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "حذف الدعم نسخته من #{entry}. ما زالت خزنتك تحتفظ بسجلك الخاص لها. لا يمكن التراجع عن المسح."
+  cs: "Podpora smazala svou kopii #{entry}. Ve vašem trezoru je stále váš vlastní záznam. Vymazání nelze vrátit."
+  de: "Der Support hat seine Kopie von #{entry} gelöscht. Dein Tresor enthält noch deinen eigenen Eintrag. Das Löschen lässt sich nicht rückgängig machen."
+  el: "Η υποστήριξη διέγραψε το αντίγραφό της για το #{entry}. Το θησαυροφυλάκιό σας κρατά ακόμη τη δική σας εγγραφή. Η διαγραφή δεν αναιρείται."
+  en: "Support deleted its copy of #{entry}. Your vault still holds your own record of it. Erasing can’t be undone."
+  es: "Soporte eliminó su copia de #{entry}. Tu bóveda aún guarda tu propio registro. Borrarlo no se puede deshacer."
+  es-419: "Soporte eliminó su copia de #{entry}. Tu bóveda aún guarda tu propio registro. Borrarlo no se puede deshacer."
+  es-MX: "Soporte eliminó su copia de #{entry}. Tu bóveda aún guarda tu propio registro. Borrarlo no se puede deshacer."
+  fa: "پشتیبانی نسخه خود از #{entry} را حذف کرد. گاوصندوق شما هنوز سابقه خودتان را دارد. پاک کردن قابل بازگشت نیست."
+  fr: "L’assistance a supprimé sa copie de #{entry}. Votre coffre en garde encore votre propre trace. L’effacement est définitif."
+  he: "התמיכה מחקה את העותק שלה של #{entry}. בכספת שלך עדיין יש רישום משלך. לא ניתן לבטל את המחיקה."
+  hi: "सहायता ने #{entry} की अपनी कॉपी हटा दी। आपकी तिजोरी में आपका अपना रिकॉर्ड अब भी है। मिटाना वापस नहीं हो सकता।"
+  id: "Dukungan menghapus salinannya atas #{entry}. Brankas Anda masih menyimpan catatan Anda sendiri. Penghapusan tidak dapat dibatalkan."
+  it: "L’assistenza ha eliminato la sua copia di #{entry}. La tua cassaforte contiene ancora la tua registrazione. La cancellazione non si può annullare."
+  ja: "サポートは #{entry} のコピーを削除しました。あなたの保管庫には自分の記録がまだ残っています。消去は取り消せません。"
+  ko: "고객 지원이 #{entry} 사본을 삭제했습니다. 내 보관함에는 내 기록이 아직 있습니다. 지우면 되돌릴 수 없습니다."
+  nl: "Support heeft zijn kopie van #{entry} verwijderd. Je kluis bevat nog je eigen vermelding. Wissen kan niet ongedaan worden gemaakt."
+  pl: "Pomoc techniczna usunęła swoją kopię #{entry}. W Twoim sejfie nadal jest Twój własny wpis. Usunięcia nie można cofnąć."
+  pt: "O suporte eliminou a sua cópia de #{entry}. O seu cofre ainda guarda o seu próprio registo. Apagar não pode ser anulado."
+  pt-BR: "O suporte eliminou a sua cópia de #{entry}. O seu cofre ainda guarda o seu próprio registo. Apagar não pode ser anulado."
+  pt-PT: "O suporte eliminou a sua cópia de #{entry}. O seu cofre ainda guarda o seu próprio registo. Apagar não pode ser anulado."
+  ru: "Поддержка удалила свою копию #{entry}. В вашем хранилище ещё есть ваша собственная запись. Стирание необратимо."
+  sv: "Supporten har tagit bort sin kopia av #{entry}. Ditt valv har fortfarande din egen post. Raderingen kan inte ångras."
+  sw: "Usaidizi umefuta nakala yake ya #{entry}. Hazina yako bado ina rekodi yako mwenyewe. Kufuta hakuwezi kutenduliwa."
+  th: "ฝ่ายสนับสนุนลบสำเนา #{entry} ของตนแล้ว ห้องนิรภัยของคุณยังมีบันทึกของคุณเองอยู่ การลบย้อนกลับไม่ได้"
+  tr: "Destek, #{entry} kopyasını sildi. Kasanızda kendi kaydınız hâlâ duruyor. Silme geri alınamaz."
+  uk: "Підтримка видалила свою копію #{entry}. У вашому сховищі ще є ваш власний запис. Стирання не можна скасувати."
+  vi: "Bộ phận hỗ trợ đã xóa bản sao #{entry} của họ. Két của bạn vẫn giữ bản ghi riêng của bạn. Không thể hoàn tác việc xóa."
+  zh: "客户支持已删除其 #{entry} 的副本。您的保险库仍保留您自己的记录。抹掉后无法撤销。"
+  zh-HK: "支援團隊已刪除其 #{entry} 的副本。你的保險庫仍保留你自己的記錄。清除後無法復原。"
