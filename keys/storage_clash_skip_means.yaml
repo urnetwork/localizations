@@ -2,6 +2,7 @@ description: "Moving storage, under \"Skip\": {place} is the device or storage i
 source: "It stays only on {place} until you move or delete it there"
 platforms:
   - android
+  - windows
 placeholders:
   - name: place
     type: string

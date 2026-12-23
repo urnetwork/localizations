@@ -3,6 +3,8 @@ source: "New mail to {address} will be refused. The mail you already have stays.
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: address
     type: string

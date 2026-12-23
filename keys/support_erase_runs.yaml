@@ -2,6 +2,7 @@ description: "The Support tab (S1). The person's own record of a deleted item is
 source: "Erasing your record of #{entry}…"
 platforms:
   - android
+  - windows
 placeholders:
   - name: entry
     type: string
