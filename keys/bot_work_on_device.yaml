@@ -1,0 +1,43 @@
+description: "The Bot tab, a session that an AI agent runs on another of the person’s devices and that they joined from here (T9 and T26 in DESIGN-UI.md): one quiet line where the plan’s progress would stand. A plan here is the agent’s list of steps toward a goal, not a paid plan. The plan is only on that device, and this app can’t know whether there is one, so it says “any”. {device} is that device’s name, as the person gave it."
+source: "Any plan for this session is on {device}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "إن كانت لهذه الجلسة خطة، فهي على {device}."
+  cs: "Pokud má tato relace plán, je na zařízení {device}."
+  de: "Falls es für diese Sitzung einen Plan gibt, liegt er auf {device}."
+  el: "Αν υπάρχει πλάνο για αυτή τη συνεδρία, βρίσκεται στη συσκευή {device}."
+  en: "Any plan for this session is on {device}."
+  es: "Si esta sesión tiene un plan, está en {device}."
+  es-419: "Si esta sesión tiene un plan, está en {device}."
+  es-MX: "Si esta sesión tiene un plan, está en {device}."
+  fa: "اگر این نشست طرحی داشته باشد، روی {device} است."
+  fr: "Si cette session a un plan, il se trouve sur {device}."
+  he: "אם יש תוכנית להפעלה הזאת, היא נמצאת במכשיר {device}."
+  hi: "अगर इस सत्र की कोई योजना है, तो वह {device} पर है।"
+  id: "Jika sesi ini punya rencana, rencananya ada di {device}."
+  it: "Se questa sessione ha un piano, si trova su {device}."
+  ja: "このセッションの計画がある場合は、{device} にあります。"
+  ko: "이 세션에 계획이 있다면 {device}에 있습니다."
+  nl: "Als deze sessie een plan heeft, staat het op {device}."
+  pl: "Jeśli ta sesja ma plan, jest on na urządzeniu {device}."
+  pt: "Se esta sessão tiver um plano, está em {device}."
+  pt-BR: "Se esta sessão tiver um plano, ele está em {device}."
+  pt-PT: "Se esta sessão tiver um plano, está em {device}."
+  ru: "Если у этого сеанса есть план, он находится на устройстве {device}."
+  sv: "Om den här sessionen har en plan finns den på {device}."
+  sw: "Kama kipindi hiki kina mpango, uko kwenye {device}."
+  th: "หากเซสชันนี้มีแผน แผนจะอยู่ใน {device}"
+  tr: "Bu oturumun bir planı varsa {device} cihazındadır."
+  uk: "Якщо цей сеанс має план, він на пристрої {device}."
+  vi: "Nếu phiên này có kế hoạch thì kế hoạch đó nằm trên {device}."
+  zh: "如果此会话有计划，计划在 {device} 上。"
+  zh-HK: "如果此工作階段有計劃，計劃在 {device} 上。"
