@@ -1,6 +1,7 @@
 description: "Moving storage: {name} was checked at its destination and is now being removed from the device the app runs on; storage_move_freeing is the same with a name"
 source: "Freeing {name} on this device"
 platforms:
+  - linux
   - android
   - windows
 placeholders:
