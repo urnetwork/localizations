@@ -2,6 +2,7 @@ description: "Android mail settings. The administrator can approve copying a sug
 source: "Move from quarantine to rejection? Receiving servers may refuse messages that fail DMARC."
 platforms:
   - android
+  - site
   - apple
 table: Sidecar
 localizations:
