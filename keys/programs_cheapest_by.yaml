@@ -2,6 +2,8 @@ description: "Android T18. Wait within the approved deadline. The interval start
 source: "Cheapest by the deadline · {duration} from start · about {amount} less per run"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: duration
     type: string

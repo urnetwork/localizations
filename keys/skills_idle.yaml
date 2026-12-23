@@ -2,6 +2,8 @@ description: "Android personal skill review, idle."
 source: "Stop after idle minutes"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إيقاف بعد دقائق من الخمول"
   cs: "Zastavit po minutách nečinnosti"

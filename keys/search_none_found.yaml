@@ -2,6 +2,8 @@ description: "A search in one of the app's lists found nothing: the member's fil
 source: "Nothing matches “{query}”."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: query
     type: string

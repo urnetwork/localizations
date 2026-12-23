@@ -2,6 +2,8 @@ description: "The Bot shows how these amplifiers affect a run. Guardrails."
 source: "Catches wrong tool calls and loops before they cost you."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يكتشف استدعاءات الأدوات الخاطئة والحلقات قبل أن تكلفك."
   cs: "Odhalí špatná volání nástrojů a smyčky, než vás začnou něco stát."
