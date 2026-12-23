@@ -1,8 +1,11 @@
 description: "Account > Storage: {holder} is the device that holds the network's storage"
 source: "{holder} is offline"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string

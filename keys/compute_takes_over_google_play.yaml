@@ -1,10 +1,9 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: one line above the Continue button, when the network's current plan is billed through Google Play and the person buys another plan here. {plan} is the current plan's name, such as Compute Mini, and {date} the last day it is paid for, already formatted."
-source: "{plan} in Google Play won't renew, and its days until {date} are added to this plan."
+source: "{plan} in Google Play won’t renew, and its days until {date} are added to this plan."
 platforms:
   - android
   - apple
   - windows
-  - linux
   - web
   - site
 table: Sidecar
@@ -18,7 +17,7 @@ localizations:
   cs: "{plan} v Google Play se neobnoví a jeho dny do {date} se přičtou k tomuto tarifu."
   de: "{plan} in Google Play verlängert sich nicht, und seine Tage bis {date} werden diesem Tarif gutgeschrieben."
   el: "Το {plan} στο Google Play δεν θα ανανεωθεί και οι ημέρες του έως {date} προστίθενται σε αυτό το πρόγραμμα."
-  en: "{plan} in Google Play won't renew, and its days until {date} are added to this plan."
+  en: "{plan} in Google Play won’t renew, and its days until {date} are added to this plan."
   es: "{plan} en Google Play no se renovará y sus días hasta el {date} se añaden a este plan."
   es-419: "{plan} en Google Play no se renovará y sus días hasta el {date} se agregan a este plan."
   es-MX: "{plan} en Google Play no se renovará y sus días hasta el {date} se agregan a este plan."
@@ -39,7 +38,7 @@ localizations:
   sv: "{plan} i Google Play förnyas inte, och dagarna till {date} läggs till i den här planen."
   sw: "{plan} katika Google Play haitajisasisha, na siku zake hadi {date} zinaongezwa kwenye mpango huu."
   th: "{plan} ใน Google Play จะไม่ต่ออายุ และวันที่เหลือถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้"
-  tr: "Google Play'deki {plan} yenilenmeyecek ve {date} tarihine kadar olan günleri bu plana eklenecek."
+  tr: "Google Play’deki {plan} yenilenmeyecek ve {date} tarihine kadar olan günleri bu plana eklenecek."
   uk: "{plan} у Google Play не поновиться, а його дні до {date} додадуться до цього тарифу."
   vi: "{plan} trong Google Play sẽ không gia hạn, và số ngày đến {date} được cộng vào gói này."
   zh: "Google Play 中的 {plan} 不会续订，截至 {date} 的剩余天数会加到此方案中。"

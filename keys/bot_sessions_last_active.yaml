@@ -1,8 +1,11 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). Last activity detail for a session result. {time} is a localized date and time."
 source: "Last active {time}"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

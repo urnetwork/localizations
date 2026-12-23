@@ -1,8 +1,11 @@
 description: "Account > Storage: the row for the storage this device holds"
 source: "Stored on this device"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "التخزين على هذا الجهاز"
   cs: "Úložiště na tomto zařízení"

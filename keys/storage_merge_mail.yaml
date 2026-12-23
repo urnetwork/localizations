@@ -1,8 +1,11 @@
 description: "Moving storage, under \"Merge\" for a mailbox"
 source: "Every message and saved login from both, once."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "كل رسالة وكل تسجيل دخول محفوظ من الاثنين، مرة واحدة."
   cs: "Každá zpráva a uložené přihlášení z obou, jednou."

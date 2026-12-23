@@ -1,8 +1,11 @@
 description: "What an agent asks to do: raise the limit on what compute may cost"
 source: "Raise a compute budget"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رفع ميزانية الحوسبة"
   cs: "Zvýšit výpočetní rozpočet"

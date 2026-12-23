@@ -1,8 +1,11 @@
 description: "Moving storage, under \"Skip\", when it stays on the device the app runs on; storage_clash_skip_means is the same with a name"
 source: "It stays only on this device until you move or delete it here"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى على هذا الجهاز فقط حتى تنقله أو تحذفه هنا"
   cs: "Zůstane jen na tomto zařízení, dokud ho tu nepřesunete nebo nesmažete"

@@ -1,8 +1,11 @@
 description: "Settings > Pending approvals: the list could not be read"
 source: "Couldn’t load approvals."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر تحميل الموافقات."
   cs: "Schválení se nepodařilo načíst."

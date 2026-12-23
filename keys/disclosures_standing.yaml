@@ -1,8 +1,11 @@
 description: "Settings > Disclosures, one of them: the label before whether it is acknowledged"
 source: "Status"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الحالة"
   cs: "Stav"

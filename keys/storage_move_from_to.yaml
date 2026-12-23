@@ -1,8 +1,11 @@
 description: "Moving storage: one of several moves; {from} and {to} are devices or storages"
 source: "{from} to {to}"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: from
     type: string

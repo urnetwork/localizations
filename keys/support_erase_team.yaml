@@ -1,8 +1,11 @@
 description: "The Support tab (S1). A note under the erasure of a person's own record: their team's record keeps one line that the item existed, until an admin of the team erases it."
 source: "Your team’s record keeps a line about it until an admin erases it."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يحتفظ سجل فريقك بسطر عنها إلى أن يمسحه أحد المشرفين."
   cs: "Záznam vašeho týmu si ponechá řádek o něm, dokud ho správce nevymaže."

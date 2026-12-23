@@ -2,6 +2,8 @@ description: "Account › Storage (ST3 in DESIGN-UI.md): a switch, on by default
 source: "Include in this phone’s backup"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تضمين في النسخة الاحتياطية لهذا الهاتف"
   cs: "Zahrnout do zálohy tohoto telefonu"

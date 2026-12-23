@@ -1,8 +1,11 @@
 description: "Account > Storage: the cap this device's storage has, as \"Cap 120 GB\""
 source: "Cap {size}"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string
