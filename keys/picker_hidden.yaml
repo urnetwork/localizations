@@ -1,0 +1,111 @@
+description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: the row at the end of the list that shows the rest of the models. {count} is how many."
+source: "%1$d more models"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} نموذج آخر"
+    one: "نموذج واحد آخر"
+    two: "نموذجان آخران"
+    few: "{count} نماذج أخرى"
+    many: "{count} نموذجًا آخر"
+    other: "{count} نموذج آخر"
+  cs:
+    one: "{count} další model"
+    few: "{count} další modely"
+    many: "{count} dalšího modelu"
+    other: "{count} dalších modelů"
+  de:
+    one: "{count} weiteres Modell"
+    other: "{count} weitere Modelle"
+  el:
+    one: "{count} ακόμη μοντέλο"
+    other: "{count} ακόμη μοντέλα"
+  en:
+    one: "{count} more model"
+    other: "{count} more models"
+  es:
+    one: "{count} modelo más"
+    other: "{count} modelos más"
+  es-419:
+    one: "{count} modelo más"
+    other: "{count} modelos más"
+  es-MX:
+    one: "{count} modelo más"
+    other: "{count} modelos más"
+  fa:
+    one: "{count} مدل دیگر"
+    other: "{count} مدل دیگر"
+  fr:
+    one: "{count} autre modèle"
+    other: "{count} autres modèles"
+  he:
+    one: "עוד מודל אחד"
+    two: "עוד {count} מודלים"
+    many: "עוד {count} מודלים"
+    other: "עוד {count} מודלים"
+  hi:
+    one: "{count} और मॉडल"
+    other: "{count} और मॉडल"
+  id:
+    other: "{count} model lainnya"
+  it:
+    one: "{count} altro modello"
+    other: "Altri {count} modelli"
+  ja:
+    other: "ほか {count} 件のモデル"
+  ko:
+    other: "모델 {count}개 더"
+  nl:
+    one: "Nog {count} model"
+    other: "Nog {count} modellen"
+  pl:
+    one: "Jeszcze {count} model"
+    few: "Jeszcze {count} modele"
+    many: "Jeszcze {count} modeli"
+    other: "Jeszcze {count} modelu"
+  pt:
+    one: "Mais {count} modelo"
+    other: "Mais {count} modelos"
+  pt-BR:
+    one: "Mais {count} modelo"
+    other: "Mais {count} modelos"
+  pt-PT:
+    one: "Mais {count} modelo"
+    other: "Mais {count} modelos"
+  ru:
+    one: "Ещё {count} модель"
+    few: "Ещё {count} модели"
+    many: "Ещё {count} моделей"
+    other: "Ещё {count} модели"
+  sv:
+    one: "{count} modell till"
+    other: "{count} modeller till"
+  sw:
+    one: "Modeli {count} zaidi"
+    other: "Modeli {count} zaidi"
+  th:
+    other: "อีก {count} โมเดล"
+  tr:
+    one: "{count} model daha"
+    other: "{count} model daha"
+  uk:
+    one: "Ще {count} модель"
+    few: "Ще {count} моделі"
+    many: "Ще {count} моделей"
+    other: "Ще {count} моделі"
+  vi:
+    other: "{count} mô hình khác"
+  zh:
+    other: "另有 {count} 个模型"
+  zh-HK:
+    other: "另有 {count} 個模型"

@@ -1,0 +1,42 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: an enclave was started. {name} is its name."
+source: "{name} is starting."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يجري بدء تشغيل {name}."
+  cs: "{name} se spouští."
+  de: "{name} startet."
+  el: "Το {name} ξεκινά."
+  en: "{name} is starting."
+  es: "{name} se está iniciando."
+  es-419: "{name} se está iniciando."
+  es-MX: "{name} se está iniciando."
+  fa: "{name} در حال شروع است."
+  fr: "{name} démarre."
+  he: "{name} בתהליך הפעלה."
+  hi: "{name} शुरू हो रहा है।"
+  id: "{name} sedang dimulai."
+  it: "{name} si sta avviando."
+  ja: "{name} を起動しています。"
+  ko: "{name} 시작 중입니다."
+  nl: "{name} start."
+  pl: "{name} się uruchamia."
+  pt: "{name} está a iniciar."
+  pt-BR: "{name} está iniciando."
+  pt-PT: "{name} está a iniciar."
+  ru: "{name} запускается."
+  sv: "{name} startar."
+  sw: "{name} inaanza."
+  th: "กำลังเริ่ม {name}"
+  tr: "{name} başlatılıyor."
+  uk: "{name} запускається."
+  vi: "{name} đang khởi động."
+  zh: "{name} 正在启动。"
+  zh-HK: "{name} 正在啟動。"

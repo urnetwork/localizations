@@ -2,6 +2,10 @@ description: "The migration bar (ST1 in DESIGN-UI.md) in quieter words, for a re
 source: "{repo} is still only on {source}"
 platforms:
   - android
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: repo
     type: string

@@ -2,6 +2,8 @@ description: "Account > Compute balance (T7) before it is built: one line, under
 source: "Your compute balance, and where it was spent in the last 30 days and all time."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "رصيد الحوسبة لديك، وأين أُنفق خلال آخر 30 يومًا ومنذ البداية."
   cs: "Váš výpočetní zůstatek a na co byl utracen za posledních 30 dní i celkově."

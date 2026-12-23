@@ -2,6 +2,11 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Sign in to use this"
 platforms:
   - android
+  - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "سجّل الدخول لاستخدام هذه الميزة"
   cs: "Pro použití se přihlaste"

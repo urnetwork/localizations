@@ -69,10 +69,16 @@ export const APPLE_LOCALE = {
 // translations needs its own table (advanced_speed_slow's "Slow", a slow
 // provider, beside the Dynamic Island's slow_internet_short). The app looks it
 // up with tableName: "Advanced"; the other platforms read the key as any other.
-export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced"];
+// Sidecar is a third catalog, Sidecar.xcstrings, for the five-tab app's words:
+// about two thousand, which Android looks up by key id and which repeat each
+// other's English with different meanings. Its entries are keyed by the id, so
+// none can collide, and the app looks one up by its id (SidecarWords).
+export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced", "Sidecar"];
 // the tables generated as a string catalog, <table>.xcstrings
-export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced"];
+export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced", "Sidecar"];
 export const appleTable = (k) => k.table ?? "Localizable";
+// whether apple's catalog names the key by its id, not by its English
+export const isAppleKeyedById = (k) => appleTable(k) === "Sidecar";
 
 // The store locales Siri speaks, which App Shortcuts phrases are translated
 // into: the store's languages among Apple's Siri languages. es-419 serves
@@ -185,8 +191,8 @@ export function validate(keys) {
 		for (const a of k.aliases) if (ids.has(a)) errs.push(`${k.id}: alias ${a} collides with a key`);
 		for (const l of Object.keys(k.localizations || {}))
 			if (!LOCALES.includes(l)) errs.push(`${k.id}: unknown locale ${l}`);
-		// one xcstrings key per source text, in each table
-		if (k.platforms.includes("apple")) {
+		// one xcstrings key per source text, in each table keyed by it
+		if (k.platforms.includes("apple") && !isAppleKeyedById(k)) {
 			const tableSource = `${appleTable(k)}\n${k.source}`;
 			if (bySource.has(tableSource))
 				errs.push(`${k.id}: source collides with ${bySource.get(tableSource)} on apple: ${JSON.stringify(k.source)}`);
@@ -312,7 +318,8 @@ export const isTaggedFor = (k, platform) =>
 
 // A key only an apple table reads: an App Shortcuts phrase, which means
 // nothing outside Siri, so the Windows and Linux outputs, which otherwise carry
-// every live key, leave it out. A key of the Advanced table is any platform's.
+// every live key, leave it out. A key of the Advanced or the Sidecar table is
+// any platform's.
 export const isAppleTableOnly = (k) => appleTable(k) === "AppShortcuts";
 
 // -------------------------------------------------------------- ICU lowering
@@ -362,7 +369,8 @@ export function lowerAndroid(text, k) {
 
 export function lowerApple(text, k) {
 	const names = k.placeholders.map((p) => p.name);
-	const convs = appleConversions(k);
+	// a key looked up by id is formatted by its placeholders' types alone
+	const convs = isAppleKeyedById(k) ? [] : appleConversions(k);
 	const positional = names.length > 1;   // xcode positionalises multi-arg values
 	return substitute(text, names, (i) => {
 		const conv = convs[i] || { string: "@", int: "lld", float: "lf" }[k.placeholders[i].type];

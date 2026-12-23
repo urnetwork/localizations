@@ -1,0 +1,42 @@
+description: "The compute balance page (T7 in DESIGN-UI.md): beside a charge for a model's answer, where another model answered than the one that was asked. {model} is the asked model's name."
+source: "{model} was asked for"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "النموذج المطلوب {model}"
+  cs: "Požadován byl {model}"
+  de: "Angefragt war {model}"
+  el: "Ζητήθηκε το {model}"
+  en: "{model} was asked for"
+  es: "Se pidió {model}"
+  es-419: "Se pidió {model}"
+  es-MX: "Se pidió {model}"
+  fa: "مدل درخواستی {model} بود"
+  fr: "{model} était demandé"
+  he: "התבקש {model}"
+  hi: "{model} मांगा गया था"
+  id: "Yang diminta {model}"
+  it: "Era richiesto {model}"
+  ja: "リクエストしたモデルは {model}"
+  ko: "요청한 모델: {model}"
+  nl: "Gevraagd was {model}"
+  pl: "Żądano {model}"
+  pt: "O modelo pedido foi {model}"
+  pt-BR: "O modelo pedido foi {model}"
+  pt-PT: "O modelo pedido foi {model}"
+  ru: "Запрошена модель {model}"
+  sv: "{model} efterfrågades"
+  sw: "Iliyoombwa ni {model}"
+  th: "โมเดลที่ขอคือ {model}"
+  tr: "İstenen model {model}"
+  uk: "Запитано модель {model}"
+  vi: "Mô hình được yêu cầu là {model}"
+  zh: "请求的模型是 {model}"
+  zh-HK: "要求的模型是 {model}"

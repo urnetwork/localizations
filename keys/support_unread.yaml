@@ -2,6 +2,7 @@ description: "The Support tab's conversation with URnetwork's support team (S1 i
 source: "{count} unread replies from support"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int

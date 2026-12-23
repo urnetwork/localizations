@@ -1,0 +1,42 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the plan that was bought is in force. {plan} is its name, such as Compute Pro."
+source: "{plan} is on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: plan
+    type: string
+localizations:
+  ar: "{plan} مفعّلة."
+  cs: "{plan} je aktivní."
+  de: "{plan} ist aktiv."
+  el: "Το {plan} είναι ενεργό."
+  en: "{plan} is on."
+  es: "{plan} está activo."
+  es-419: "{plan} está activo."
+  es-MX: "{plan} está activo."
+  fa: "{plan} فعال است."
+  fr: "{plan} est actif."
+  he: "{plan} פעילה."
+  hi: "{plan} चालू है।"
+  id: "{plan} aktif."
+  it: "{plan} è attivo."
+  ja: "{plan} が有効です。"
+  ko: "{plan} 사용 중입니다."
+  nl: "{plan} is actief."
+  pl: "{plan} jest aktywny."
+  pt: "{plan} está ativo."
+  pt-BR: "{plan} está ativo."
+  pt-PT: "{plan} está ativo."
+  ru: "{plan} действует."
+  sv: "{plan} är aktiv."
+  sw: "{plan} inatumika."
+  th: "{plan} เปิดใช้งานแล้ว"
+  tr: "{plan} etkin."
+  uk: "{plan} діє."
+  vi: "{plan} đang hoạt động."
+  zh: "{plan} 已生效。"
+  zh-HK: "{plan} 已生效。"

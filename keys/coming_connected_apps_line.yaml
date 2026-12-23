@@ -2,6 +2,8 @@ description: "Account > Connected apps (A5) before it is built: one line, under 
 source: "The sites you signed in to with URnetwork, with a way to revoke each one."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "المواقع التي سجّلت الدخول إليها باستخدام URnetwork، مع إمكانية إلغاء وصول كل منها."
   cs: "Weby, ke kterým jste se přihlásili pomocí URnetwork, s možností každému z nich přístup odebrat."

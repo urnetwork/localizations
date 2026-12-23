@@ -1,0 +1,38 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is the computer or rented machine that receives and searches the network's mail. This indexer runs on a machine that the network rents. The month that was set aside for it from the network's balance ends on this date."
+source: "Reserved until {date}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "محجوز حتى {date}"
+  cs: "Rezervováno do {date}"
+  de: "Reserviert bis {date}"
+  el: "Δεσμευμένο έως {date}"
+  en: "Reserved until {date}"
+  es: "Reservado hasta el {date}"
+  es-419: "Reservado hasta el {date}"
+  es-MX: "Reservado hasta el {date}"
+  fa: "رزرو تا {date}"
+  fr: "Réservé jusqu’au {date}"
+  he: "שמור עד {date}"
+  hi: "{date} तक आरक्षित"
+  id: "Dicadangkan hingga {date}"
+  it: "Riservato fino al {date}"
+  ja: "{date}まで確保済み"
+  ko: "{date}까지 예약됨"
+  nl: "Gereserveerd tot {date}"
+  pl: "Zarezerwowane do {date}"
+  pt: "Reservado até {date}"
+  pt-BR: "Reservado até {date}"
+  pt-PT: "Reservado até {date}"
+  ru: "Зарезервировано до {date}"
+  sv: "Reserverat till {date}"
+  sw: "Imetengwa hadi {date}"
+  th: "สำรองไว้ถึง {date}"
+  tr: "{date} tarihine kadar ayrıldı"
+  uk: "Зарезервовано до {date}"
+  vi: "Đã dự trữ đến {date}"
+  zh: "已预留至 {date}"
+  zh-HK: "已預留至 {date}"

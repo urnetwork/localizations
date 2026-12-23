@@ -1,0 +1,40 @@
+description: "Team, auth keys. How many devices a key has added, of how many it may."
+source: "Used {uses} of {max}"
+platforms:
+  - android
+placeholders:
+  - name: uses
+    type: int
+  - name: max
+    type: int
+localizations:
+  ar: "استُخدم {uses} من {max}"
+  cs: "Použito {uses} z {max}"
+  de: "{uses} von {max} verwendet"
+  el: "Χρήσεις: {uses} από {max}"
+  en: "Used {uses} of {max}"
+  es: "Usada {uses} de {max}"
+  es-419: "Usada {uses} de {max}"
+  es-MX: "Usada {uses} de {max}"
+  fa: "{uses} از {max} استفاده"
+  fr: "Utilisée {uses} sur {max}"
+  he: "נוצל {uses} מתוך {max}"
+  hi: "{max} में से {uses} बार इस्तेमाल"
+  id: "Dipakai {uses} dari {max}"
+  it: "Usata {uses} su {max}"
+  ja: "使用回数: {uses}/{max}"
+  ko: "{max}회 중 {uses}회 사용"
+  nl: "{uses} van {max} gebruikt"
+  pl: "Użyto {uses} z {max}"
+  pt: "Usada {uses} de {max}"
+  pt-BR: "Usada {uses} de {max}"
+  pt-PT: "Usada {uses} de {max}"
+  ru: "Использовано: {uses} из {max}"
+  sv: "Använd {uses} av {max}"
+  sw: "Umetumika {uses} kati ya {max}"
+  th: "ใช้ไปแล้ว {uses} จาก {max}"
+  tr: "{uses}/{max} kullanıldı"
+  uk: "Використано: {uses} із {max}"
+  vi: "Đã dùng {uses}/{max}"
+  zh: "已使用 {uses}/{max} 次"
+  zh-HK: "已使用 {uses}/{max} 次"

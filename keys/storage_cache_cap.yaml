@@ -3,6 +3,7 @@ source: "This device's cache: {size} of {cap}"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: size
     type: string

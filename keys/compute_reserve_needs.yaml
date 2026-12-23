@@ -1,0 +1,42 @@
+description: "The compute balance page (T7 in DESIGN-UI.md): under an enclave (a private server) whose next 30 days can't be set aside. {amount} is the money missing from the balance, such as $4.32."
+source: "{amount} more is needed for the next 30 days."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يلزم {amount} إضافية للأيام الثلاثين القادمة."
+  cs: "Na dalších 30 dní chybí {amount}."
+  de: "Für die nächsten 30 Tage fehlen {amount}."
+  el: "Χρειάζονται ακόμη {amount} για τις επόμενες 30 ημέρες."
+  en: "{amount} more is needed for the next 30 days."
+  es: "Faltan {amount} para los próximos 30 días."
+  es-419: "Faltan {amount} para los próximos 30 días."
+  es-MX: "Faltan {amount} para los próximos 30 días."
+  fa: "برای ۳۰ روز آینده {amount} دیگر لازم است."
+  fr: "Il manque {amount} pour les 30 prochains jours."
+  he: "חסרים {amount} ל-30 הימים הבאים."
+  hi: "अगले 30 दिनों के लिए {amount} और चाहिए।"
+  id: "Perlu {amount} lagi untuk 30 hari ke depan."
+  it: "Mancano {amount} per i prossimi 30 giorni."
+  ja: "次の30日間にあと {amount} 必要です。"
+  ko: "다음 30일에 {amount}이(가) 더 필요합니다."
+  nl: "Er is nog {amount} nodig voor de komende 30 dagen."
+  pl: "Na kolejne 30 dni brakuje {amount}."
+  pt: "Faltam {amount} para os próximos 30 dias."
+  pt-BR: "Faltam {amount} para os próximos 30 dias."
+  pt-PT: "Faltam {amount} para os próximos 30 dias."
+  ru: "На следующие 30 дней не хватает {amount}."
+  sv: "Det saknas {amount} för de kommande 30 dagarna."
+  sw: "Zinahitajika {amount} zaidi kwa siku 30 zijazo."
+  th: "ต้องใช้อีก {amount} สำหรับ 30 วันข้างหน้า"
+  tr: "Sonraki 30 gün için {amount} daha gerekiyor."
+  uk: "На наступні 30 днів бракує {amount}."
+  vi: "Cần thêm {amount} cho 30 ngày tới."
+  zh: "未来 30 天还需要 {amount}。"
+  zh-HK: "未來 30 天還需要 {amount}。"
