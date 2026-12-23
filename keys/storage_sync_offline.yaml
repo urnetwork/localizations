@@ -2,6 +2,7 @@ description: "Account > Storage: {holder} is the device that holds the network's
 source: "{holder} is offline"
 platforms:
   - android
+  - windows
 placeholders:
   - name: holder
     type: string

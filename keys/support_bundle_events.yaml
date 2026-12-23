@@ -3,6 +3,7 @@ source: "{count} events"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: count
     type: int

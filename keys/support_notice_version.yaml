@@ -3,6 +3,7 @@ source: "{id}, version {version}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: id
     type: string

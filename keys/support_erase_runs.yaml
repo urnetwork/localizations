@@ -3,6 +3,7 @@ source: "Erasing your record of #{entry}…"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: entry
     type: string

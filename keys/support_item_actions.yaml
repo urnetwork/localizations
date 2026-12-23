@@ -3,6 +3,7 @@ source: "Actions for #{entry}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: entry
     type: string

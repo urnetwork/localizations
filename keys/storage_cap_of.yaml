@@ -2,6 +2,7 @@ description: "Account > Storage: the cap this device's storage has, as \"Cap 120
 source: "Cap {size}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: size
     type: string

@@ -2,6 +2,7 @@ description: "Settings > Connected services: asks before a connection is ended. 
 source: "Disconnect {name}?"
 platforms:
   - android
+  - windows
 placeholders:
   - name: name
     type: string

@@ -3,6 +3,7 @@ source: "Fixed in {version}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: version
     type: string

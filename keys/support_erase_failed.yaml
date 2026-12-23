@@ -3,6 +3,7 @@ source: "Your record of #{entry} couldn’t be erased."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: entry
     type: string

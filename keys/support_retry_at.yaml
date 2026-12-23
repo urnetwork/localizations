@@ -3,6 +3,7 @@ source: "You can send again at {time}."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: time
     type: string

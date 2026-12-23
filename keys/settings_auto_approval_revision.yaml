@@ -3,6 +3,7 @@ source: "{locale}, revision {revision}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: locale
     type: string
