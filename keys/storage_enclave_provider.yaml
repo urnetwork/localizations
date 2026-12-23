@@ -2,6 +2,7 @@ description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data live
 source: "Your data lives on your indexer enclave, on its disk at {provider}. It's sealed: {provider} sees its sizes and timing, never what's in it."
 platforms:
   - android
+  - site
 placeholders:
   - name: provider
     type: string
