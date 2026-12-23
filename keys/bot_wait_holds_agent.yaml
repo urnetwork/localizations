@@ -1,7 +1,8 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A wait holds this agent."
 source: "Agent"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "وكيل"
   cs: "Agent"
