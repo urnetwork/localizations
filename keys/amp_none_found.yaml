@@ -1,6 +1,7 @@
 description: "Settings > Memory (T30 in DESIGN-UI.md): what the member's AI agents remember from checked runs, as a searchable list. The search found nothing. The words that were searched."
 source: "Nothing remembered matches \"{query}\"."
 platforms:
+  - android
   - apple
   - windows
 table: Sidecar
@@ -24,7 +25,7 @@ localizations:
   it: "Nulla di memorizzato corrisponde a «{query}»."
   ja: "「{query}」に一致する記憶はありません。"
   ko: "‘{query}’에 해당하는 기억이 없습니다."
-  nl: "Niets wat onthouden is, komt overeen met \"{query}\"."
+  nl: "Niets wat onthouden is, komt overeen met “{query}”."
   pl: "Nic z zapamiętanych rzeczy nie pasuje do „{query}”."
   pt: "Nada do que foi lembrado corresponde a “{query}”."
   pt-BR: "Nada do que foi lembrado corresponde a “{query}”."

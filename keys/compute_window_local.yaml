@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. The same 7 UTC days' start and end in the phone's time zone: {start} and {end} are a date with a time."
 source: "{start} to {end} your time"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: start
     type: string

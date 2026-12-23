@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's deadline. Combined processor usage acr
 source: "CPU {load}% on {count} hosts"
 platforms:
   - android
+  - windows
 placeholders:
   - name: load
     type: int

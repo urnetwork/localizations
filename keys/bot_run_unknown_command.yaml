@@ -2,6 +2,7 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "{command} isn’t a command here"
 platforms:
   - android
+  - windows
 placeholders:
   - name: command
     type: string

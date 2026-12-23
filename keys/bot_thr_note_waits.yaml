@@ -1,0 +1,39 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "{device} does this, and asks there first."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "ينفّذ {device} ذلك ويسأل هناك أولًا."
+  cs: "Provede to {device} a nejdřív se tam zeptá."
+  de: "{device} erledigt das und fragt dort zuerst."
+  el: "Το κάνει το {device} και ρωτά πρώτα εκεί."
+  en: "{device} does this, and asks there first."
+  es: "{device} lo hace y pregunta allí primero."
+  es-419: "{device} lo hace y pregunta allí primero."
+  es-MX: "{device} lo hace y pregunta allí primero."
+  fa: "{device} این کار را می‌کند و نخست آنجا می‌پرسد."
+  fr: "{device} s’en charge et demande d’abord là-bas."
+  he: "{device} עושה את זה, ושואל שם קודם."
+  hi: "{device} यह करता है और पहले वहीं पूछता है।"
+  id: "{device} melakukannya, dan bertanya di sana dulu."
+  it: "{device} lo fa e lì chiede prima."
+  ja: "{device} が行い、先にそこで確認します。"
+  ko: "{device}에서 처리하며 먼저 그곳에서 묻습니다."
+  nl: "{device} doet dit en vraagt het daar eerst."
+  pl: "Robi to {device} i najpierw pyta tam."
+  pt: "{device} faz isto e pergunta lá primeiro."
+  pt-BR: "{device} faz isto e pergunta lá primeiro."
+  pt-PT: "{device} faz isto e pergunta lá primeiro."
+  ru: "Это сделает {device} и сначала спросит там."
+  sv: "{device} gör detta och frågar där först."
+  sw: "{device} inafanya hili, na inauliza huko kwanza."
+  th: "{device} เป็นผู้ทำ และจะถามที่นั่นก่อน"
+  tr: "Bunu {device} yapar ve önce orada sorar."
+  uk: "{device} зробить це, спершу запитавши там."
+  vi: "{device} thực hiện việc này và hỏi ở đó trước."
+  zh: "由 {device} 执行，并先在那里询问。"
+  zh-HK: "{device} 會執行，並先在那裏詢問。"

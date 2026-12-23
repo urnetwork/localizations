@@ -1,0 +1,39 @@
+description: "The Bot tab's Sessions list (T9 in DESIGN-UI.md): the row of the session that is open now, among short facts between middle dots, after \"Current\". How full the session's context is, as the share of what its model can hold. Shown only once it is nearly full. {share} is a percentage as the language writes it, such as 90%."
+source: "{share} of its context used"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: share
+    type: string
+localizations:
+  ar: "استُخدم {share} من سياقها"
+  cs: "Využito {share} kontextu"
+  de: "{share} des Kontexts belegt"
+  el: "Σε χρήση το {share} του περιβάλλοντος"
+  en: "{share} of its context used"
+  es: "{share} de su contexto en uso"
+  es-419: "{share} de su contexto en uso"
+  es-MX: "{share} de su contexto en uso"
+  fa: "{share} از زمینه‌اش استفاده شده"
+  fr: "{share} de son contexte utilisé"
+  he: "{share} מההקשר בשימוש"
+  hi: "इसके संदर्भ का {share} उपयोग में"
+  id: "{share} konteksnya terpakai"
+  it: "{share} del suo contesto in uso"
+  ja: "コンテキストの {share} を使用中"
+  ko: "컨텍스트의 {share} 사용 중"
+  nl: "{share} van de context in gebruik"
+  pl: "Użyto {share} kontekstu"
+  pt: "{share} do contexto em uso"
+  pt-BR: "{share} do contexto em uso"
+  pt-PT: "{share} do contexto em uso"
+  ru: "Использовано {share} контекста"
+  sv: "{share} av kontexten används"
+  sw: "{share} ya muktadha wake inatumika"
+  th: "ใช้บริบทไปแล้ว {share}"
+  tr: "Bağlamının {share} kadarı kullanılıyor"
+  uk: "Використано {share} контексту"
+  vi: "Đã dùng {share} ngữ cảnh"
+  zh: "已用 {share} 的上下文"
+  zh-HK: "已用 {share} 的上下文"

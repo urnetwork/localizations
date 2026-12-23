@@ -1,7 +1,8 @@
 description: "Account Bridge endpoint and device controls. Replace both settings"
 source: "Replace both settings"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "استبدال الإعدادين"
   cs: "Nahradit obě nastavení"
