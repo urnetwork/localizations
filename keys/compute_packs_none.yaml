@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. On the Add credit sheet when nothing is offered."
 source: "Nothing is on sale right now."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا شيء معروض للبيع الآن."
   cs: "Teď se nic neprodává."

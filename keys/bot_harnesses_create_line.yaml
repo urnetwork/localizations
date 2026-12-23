@@ -1,7 +1,8 @@
 description: "Android Bot Create remote harness (T3 in DESIGN-UI.md), coming: one line on what it will make. A harness is where agents run; keep it as in models_harnesses. An enclave is a secure, attested machine; keep it as in coming_bot_line."
 source: "A harness in an enclave, on the machine and provider you choose, priced by the hour."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "أداة تشغيل داخل جيب آمن، على الجهاز والمزوّد اللذين تختارهما، بسعر بالساعة."
   cs: "Harness v enklávě, na stroji a u poskytovatele podle vašeho výběru, s hodinovou cenou."

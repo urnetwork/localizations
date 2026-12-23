@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the auto-renew switch: it turned itself off because a top-up failed."
 source: "Auto-renew stopped: the last top-up failed."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "توقف التجديد التلقائي: فشلت آخر عملية شحن."
   cs: "Automatické dobíjení se zastavilo: poslední dobití selhalo."

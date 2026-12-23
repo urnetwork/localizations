@@ -1,7 +1,8 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. Under a Coming soon label in the sheet, with nothing to press yet: the app cannot list the ways the person's network allows, so it offers none to pick."
 source: "Choosing a way comes once this app can list the ways your network allows."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "سيتاح اختيار طريقة عندما يتمكن هذا التطبيق من عرض الطرق التي تسمح بها شبكتك."
   cs: "Výběr cesty bude možný, až tato aplikace zvládne vypsat cesty, které vaše síť povoluje."

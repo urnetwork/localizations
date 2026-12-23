@@ -1,0 +1,38 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Marks it fixed. Runs that reported it: {count}."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "يُعلَّم كمُصلَح. عمليات التشغيل التي أبلغت عنه: {count}."
+  cs: "Označí to jako opravené. Běhy, které to nahlásily: {count}."
+  de: "Wird als behoben markiert. Läufe, die es gemeldet haben: {count}."
+  el: "Το σημειώνει ως διορθωμένο. Εκτελέσεις που το ανέφεραν: {count}."
+  en: "Marks it fixed. Runs that reported it: {count}."
+  es: "Lo marca como resuelto. Ejecuciones que lo comunicaron: {count}."
+  es-419: "Lo marca como resuelto. Ejecuciones que lo comunicaron: {count}."
+  es-MX: "Lo marca como resuelto. Ejecuciones que lo comunicaron: {count}."
+  fa: "به‌عنوان رفع‌شده علامت می‌خورد. اجراهایی که گزارش دادند: {count}."
+  fr: "Marqué comme corrigé. Exécutions qui l’ont signalé : {count}."
+  he: "מסמן כתוקן. הרצות שדיווחו על כך: {count}."
+  hi: "इसे ठीक हुआ मानता है। जिन रन ने बताया था: {count}।"
+  id: "Menandainya sudah diperbaiki. Proses yang melaporkannya: {count}."
+  it: "Lo segna come risolto. Esecuzioni che lo hanno segnalato: {count}."
+  ja: "修正済みにします。報告した実行: {count}。"
+  ko: "해결됨으로 표시합니다. 보고한 실행: {count}."
+  nl: "Markeert het als opgelost. Runs die het meldden: {count}."
+  pl: "Oznacza jako naprawione. Przebiegi, które to zgłosiły: {count}."
+  pt: "Marca como corrigido. Execuções que o comunicaram: {count}."
+  pt-BR: "Marca como corrigido. Execuções que relataram: {count}."
+  pt-PT: "Marca como corrigido. Execuções que o comunicaram: {count}."
+  ru: "Отмечает как исправленное. Запусков, сообщивших об этом: {count}."
+  sv: "Markerar det som åtgärdat. Körningar som rapporterade det: {count}."
+  sw: "Inaweka alama kuwa limerekebishwa. Uendeshaji uliolipoti: {count}."
+  th: "ทำเครื่องหมายว่าแก้แล้ว จำนวนการทำงานที่รายงาน: {count}"
+  tr: "Düzeltildi olarak işaretler. Bildiren çalışmalar: {count}."
+  uk: "Позначає як виправлене. Запусків, що про це повідомили: {count}."
+  vi: "Đánh dấu là đã sửa. Số lượt chạy đã báo cáo: {count}."
+  zh: "标记为已修复。报告过它的运行：{count}。"
+  zh-HK: "標示為已修正。回報此問題的執行：{count} 次。"
