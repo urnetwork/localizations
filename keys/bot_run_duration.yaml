@@ -3,6 +3,7 @@ source: "{seconds} s"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: seconds
     type: string

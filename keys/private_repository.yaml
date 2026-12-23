@@ -1,7 +1,8 @@
 description: "A redaction also affects a file name. The repository URL is safe to show. Omit the file name."
-source: "Also in a file's name in {repo}. The name will stay the same."
+source: "Also in a file’s name in {repo}. The name will stay the same."
 platforms:
   - android
+  - windows
 placeholders:
   - name: repo
     type: string
@@ -10,7 +11,7 @@ localizations:
   cs: "Je také v názvu souboru v úložišti {repo}. Název zůstane stejný."
   de: "Auch in einem Dateinamen in {repo} enthalten. Der Name bleibt unverändert."
   el: "Εμφανίζεται επίσης στο όνομα ενός αρχείου στο {repo}. Το όνομα θα παραμείνει ίδιο."
-  en: "Also in a file's name in {repo}. The name will stay the same."
+  en: "Also in a file’s name in {repo}. The name will stay the same."
   es: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."
   es-419: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."
   es-MX: "También aparece en el nombre de un archivo en {repo}. El nombre seguirá igual."

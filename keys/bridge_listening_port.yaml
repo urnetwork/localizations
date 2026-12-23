@@ -1,7 +1,8 @@
 description: "Heading and filter for a published TCP or UDP listener on a device."
 source: "Listening port"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "منفذ استماع"
   cs: "Naslouchající port"

@@ -1,7 +1,8 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Accessible label giving the number of outstanding human requests."
 source: "Needs you, {count} requests"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: count
     type: int

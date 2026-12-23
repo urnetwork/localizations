@@ -2,6 +2,7 @@ description: "Android Programs (T13 in DESIGN-UI.md). Number of additional runni
 source: "+{count} runs"
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int

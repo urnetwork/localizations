@@ -1,0 +1,39 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Pull request {pull} stays open."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: pull
+    type: string
+localizations:
+  ar: "يبقى طلب السحب {pull} مفتوحًا."
+  cs: "Pull request {pull} zůstane otevřený."
+  de: "Pull Request {pull} bleibt offen."
+  el: "Το pull request {pull} μένει ανοιχτό."
+  en: "Pull request {pull} stays open."
+  es: "El pull request {pull} sigue abierto."
+  es-419: "El pull request {pull} sigue abierto."
+  es-MX: "El pull request {pull} sigue abierto."
+  fa: "درخواست ادغام {pull} باز می‌ماند."
+  fr: "La pull request {pull} reste ouverte."
+  he: "בקשת המשיכה {pull} נשארת פתוחה."
+  hi: "पुल रिक्वेस्ट {pull} खुला रहता है।"
+  id: "Pull request {pull} tetap terbuka."
+  it: "La pull request {pull} resta aperta."
+  ja: "プルリクエスト {pull} は開いたままです。"
+  ko: "풀 리퀘스트 {pull}은(는) 열린 채로 남습니다."
+  nl: "Pull request {pull} blijft open."
+  pl: "Pull request {pull} pozostaje otwarty."
+  pt: "O pull request {pull} continua aberto."
+  pt-BR: "O pull request {pull} continua aberto."
+  pt-PT: "O pull request {pull} continua aberto."
+  ru: "Pull request {pull} остаётся открытым."
+  sv: "Pull request {pull} förblir öppen."
+  sw: "Pull request {pull} inabaki wazi."
+  th: "Pull request {pull} ยังเปิดอยู่"
+  tr: "Pull request {pull} açık kalır."
+  uk: "Запит на злиття {pull} залишається відкритим."
+  vi: "Pull request {pull} vẫn mở."
+  zh: "拉取请求 {pull} 保持打开。"
+  zh-HK: "提取要求 {pull} 會維持開啟。"

@@ -1,0 +1,39 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Until {date}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "حتى {date}"
+  cs: "Do {date}"
+  de: "Bis {date}"
+  el: "Έως {date}"
+  en: "Until {date}"
+  es: "Hasta el {date}"
+  es-419: "Hasta el {date}"
+  es-MX: "Hasta el {date}"
+  fa: "تا {date}"
+  fr: "Jusqu’au {date}"
+  he: "עד {date}"
+  hi: "{date} तक"
+  id: "Hingga {date}"
+  it: "Fino al {date}"
+  ja: "{date} まで"
+  ko: "{date}까지"
+  nl: "Tot {date}"
+  pl: "Do {date}"
+  pt: "Até {date}"
+  pt-BR: "Até {date}"
+  pt-PT: "Até {date}"
+  ru: "До {date}"
+  sv: "Till {date}"
+  sw: "Hadi {date}"
+  th: "ถึง {date}"
+  tr: "{date} tarihine kadar"
+  uk: "До {date}"
+  vi: "Đến {date}"
+  zh: "截至 {date}"
+  zh-HK: "直到 {date}"

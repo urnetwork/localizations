@@ -1,0 +1,40 @@
+description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. {first} and {second} are the names of the two devices that can; either is enough."
+source: "Answer on {first} or {second}"
+platforms:
+  - android
+placeholders:
+  - name: first
+    type: string
+  - name: second
+    type: string
+localizations:
+  ar: "أجب على {first} أو {second}"
+  cs: "Odpovězte na zařízení {first} nebo {second}"
+  de: "Auf {first} oder {second} antworten"
+  el: "Απαντήστε στη συσκευή {first} ή {second}"
+  en: "Answer on {first} or {second}"
+  es: "Responde en {first} o en {second}"
+  es-419: "Responde en {first} o en {second}"
+  es-MX: "Responde en {first} o en {second}"
+  fa: "در {first} یا {second} پاسخ دهید"
+  fr: "Répondez sur {first} ou {second}"
+  he: "ענו במכשיר {first} או {second}"
+  hi: "{first} या {second} पर जवाब दें"
+  id: "Jawab di {first} atau {second}"
+  it: "Rispondi su {first} o su {second}"
+  ja: "{first} または {second} で回答してください"
+  ko: "{first} 또는 {second}에서 답하세요"
+  nl: "Antwoord op {first} of {second}"
+  pl: "Odpowiedz na urządzeniu {first} lub {second}"
+  pt: "Responda em {first} ou {second}"
+  pt-BR: "Responda em {first} ou {second}"
+  pt-PT: "Responda em {first} ou {second}"
+  ru: "Ответьте на устройстве {first} или {second}"
+  sv: "Svara på {first} eller {second}"
+  sw: "Jibu kwenye {first} au {second}"
+  th: "ตอบบน {first} หรือ {second}"
+  tr: "{first} veya {second} cihazında yanıtlayın"
+  uk: "Дайте відповідь на пристрої {first} або {second}"
+  vi: "Trả lời trên {first} hoặc {second}"
+  zh: "请在 {first} 或 {second} 上回答"
+  zh-HK: "請在 {first} 或 {second} 上回答"

@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's deadline. When the first pass became a
 source: "Delivered at {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

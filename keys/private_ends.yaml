@@ -1,0 +1,39 @@
+description: "Secrets found in a run and private input for an agent (T38 to T42): after a token’s kind: its last characters."
+source: "ends {tail}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: tail
+    type: string
+localizations:
+  ar: "ينتهي بـ {tail}"
+  cs: "končí na {tail}"
+  de: "endet auf {tail}"
+  el: "τελειώνει σε {tail}"
+  en: "ends {tail}"
+  es: "termina en {tail}"
+  es-419: "termina en {tail}"
+  es-MX: "termina en {tail}"
+  fa: "پایان با {tail}"
+  fr: "se termine par {tail}"
+  he: "מסתיים ב-{tail}"
+  hi: "{tail} पर समाप्त"
+  id: "berakhiran {tail}"
+  it: "termina con {tail}"
+  ja: "末尾 {tail}"
+  ko: "끝자리 {tail}"
+  nl: "eindigt op {tail}"
+  pl: "kończy się na {tail}"
+  pt: "termina em {tail}"
+  pt-BR: "termina em {tail}"
+  pt-PT: "termina em {tail}"
+  ru: "оканчивается на {tail}"
+  sv: "slutar på {tail}"
+  sw: "inaishia {tail}"
+  th: "ลงท้ายด้วย {tail}"
+  tr: "sonu {tail}"
+  uk: "закінчується на {tail}"
+  vi: "kết thúc bằng {tail}"
+  zh: "结尾为 {tail}"
+  zh-HK: "結尾為 {tail}"

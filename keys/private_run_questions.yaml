@@ -1,0 +1,110 @@
+description: "Secrets found in a run and private input for an agent (T38 to T42): one line in the run, which opens to a question for each."
+source: "{count} new secrets in run {run}: redact them from history?"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: count
+    type: int
+  - name: run
+    type: string
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أسرار جديدة في التشغيل {run}: هل تريد حجبها من السجل؟ ({count})"
+    one: "سر جديد واحد ({count}) في التشغيل {run}: هل تريد حجبه من السجل؟"
+    two: "سران جديدان ({count}) في التشغيل {run}: هل تريد حجبهما من السجل؟"
+    few: "{count} أسرار جديدة في التشغيل {run}: هل تريد حجبها من السجل؟"
+    many: "{count} سرًا جديدًا في التشغيل {run}: هل تريد حجبها من السجل؟"
+    other: "{count} سر جديد في التشغيل {run}: هل تريد حجبها من السجل؟"
+  cs:
+    one: "{count} nový tajný údaj ve spuštění {run}: skrýt ho v historii?"
+    few: "{count} nové tajné údaje ve spuštění {run}: skrýt je v historii?"
+    many: "{count} nového tajného údaje ve spuštění {run}: skrýt je v historii?"
+    other: "{count} nových tajných údajů ve spuštění {run}: skrýt je v historii?"
+  de:
+    one: "{count} neues Geheimnis im Lauf {run}: im Verlauf schwärzen?"
+    other: "{count} neue Geheimnisse im Lauf {run}: im Verlauf schwärzen?"
+  el:
+    one: "{count} νέο μυστικό στην εκτέλεση {run}: να αποκρυφτεί από το ιστορικό;"
+    other: "{count} νέα μυστικά στην εκτέλεση {run}: να αποκρυφτούν από το ιστορικό;"
+  en:
+    one: "{count} new secret in run {run}: redact it from history?"
+    other: "{count} new secrets in run {run}: redact them from history?"
+  es:
+    one: "{count} secreto nuevo en la ejecución {run}: ¿ocultarlo del historial?"
+    other: "{count} secretos nuevos en la ejecución {run}: ¿ocultarlos del historial?"
+  es-419:
+    one: "{count} secreto nuevo en la ejecución {run}: ¿ocultarlo del historial?"
+    other: "{count} secretos nuevos en la ejecución {run}: ¿ocultarlos del historial?"
+  es-MX:
+    one: "{count} secreto nuevo en la ejecución {run}: ¿ocultarlo del historial?"
+    other: "{count} secretos nuevos en la ejecución {run}: ¿ocultarlos del historial?"
+  fa:
+    one: "{count} راز تازه در اجرای {run}: از تاریخچه پنهان شود؟"
+    other: "{count} راز تازه در اجرای {run}: از تاریخچه پنهان شوند؟"
+  fr:
+    one: "{count} nouveau secret dans l’exécution {run} : le masquer dans l’historique ?"
+    other: "{count} nouveaux secrets dans l’exécution {run} : les masquer dans l’historique ?"
+  he:
+    one: "סוד חדש אחד בהרצה {run}: להסתיר אותו מההיסטוריה?"
+    two: "{count} סודות חדשים בהרצה {run}: להסתיר אותם מההיסטוריה?"
+    many: "{count} סודות חדשים בהרצה {run}: להסתיר אותם מההיסטוריה?"
+    other: "{count} סודות חדשים בהרצה {run}: להסתיר אותם מההיסטוריה?"
+  hi:
+    one: "रन {run} में {count} नया गोपनीय डेटा: इतिहास से छिपाएँ?"
+    other: "रन {run} में {count} नए गोपनीय डेटा: इतिहास से छिपाएँ?"
+  id:
+    other: "{count} rahasia baru di proses {run}: samarkan dari riwayat?"
+  it:
+    one: "{count} nuovo segreto nell’esecuzione {run}: oscurarlo dalla cronologia?"
+    other: "{count} nuovi segreti nell’esecuzione {run}: oscurarli dalla cronologia?"
+  ja:
+    other: "実行 {run} で新しい秘密情報が {count} 件見つかりました。履歴でマスクしますか？"
+  ko:
+    other: "실행 {run}에서 새 비밀 정보 {count}개 발견: 기록에서 가릴까요?"
+  nl:
+    one: "{count} nieuw geheim in uitvoering {run}: in de geschiedenis afschermen?"
+    other: "{count} nieuwe geheimen in uitvoering {run}: in de geschiedenis afschermen?"
+  pl:
+    one: "{count} nowy sekret w uruchomieniu {run}: ukryć go w historii?"
+    few: "{count} nowe sekrety w uruchomieniu {run}: ukryć je w historii?"
+    many: "{count} nowych sekretów w uruchomieniu {run}: ukryć je w historii?"
+    other: "{count} nowego sekretu w uruchomieniu {run}: ukryć je w historii?"
+  pt:
+    one: "{count} segredo novo na execução {run}: ocultá-lo do histórico?"
+    other: "{count} segredos novos na execução {run}: ocultá-los do histórico?"
+  pt-BR:
+    one: "{count} segredo novo na execução {run}: ocultá-lo do histórico?"
+    other: "{count} segredos novos na execução {run}: ocultá-los do histórico?"
+  pt-PT:
+    one: "{count} segredo novo na execução {run}: ocultá-lo do histórico?"
+    other: "{count} segredos novos na execução {run}: ocultá-los do histórico?"
+  ru:
+    one: "{count} новый секрет в запуске {run}: скрыть его из истории?"
+    few: "{count} новых секрета в запуске {run}: скрыть их из истории?"
+    many: "{count} новых секретов в запуске {run}: скрыть их из истории?"
+    other: "{count} нового секрета в запуске {run}: скрыть их из истории?"
+  sv:
+    one: "{count} ny hemlighet i körningen {run}: maskera den i historiken?"
+    other: "{count} nya hemligheter i körningen {run}: maskera dem i historiken?"
+  sw:
+    one: "Siri mpya {count} kwenye utekelezaji {run}: ifichwe kwenye historia?"
+    other: "Siri mpya {count} kwenye utekelezaji {run}: zifichwe kwenye historia?"
+  th:
+    other: "ข้อมูลลับใหม่ {count} รายการในการทำงาน {run}: ปิดบังในประวัติไหม"
+  tr:
+    one: "{run} çalıştırmasında {count} yeni gizli bilgi: geçmişten gizlensin mi?"
+    other: "{run} çalıştırmasında {count} yeni gizli bilgi: geçmişten gizlensin mi?"
+  uk:
+    one: "{count} новий секрет у запуску {run}: приховати його з історії?"
+    few: "{count} нові секрети в запуску {run}: приховати їх з історії?"
+    many: "{count} нових секретів у запуску {run}: приховати їх з історії?"
+    other: "{count} нового секрету в запуску {run}: приховати їх з історії?"
+  vi:
+    other: "{count} thông tin bí mật mới trong lượt chạy {run}: che khỏi lịch sử?"
+  zh:
+    other: "运行 {run} 中有 {count} 条新的机密信息：要在历史记录中遮盖吗？"
+  zh-HK:
+    other: "執行 {run} 中有 {count} 項新的機密資料：要從記錄中遮蓋嗎？"

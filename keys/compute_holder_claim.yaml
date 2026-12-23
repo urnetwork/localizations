@@ -2,6 +2,7 @@ description: "The enclave selector. The holder is whoever physically controls a 
 source: "The seller says it’s in {region}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: region
     type: string

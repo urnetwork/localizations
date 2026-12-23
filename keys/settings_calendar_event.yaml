@@ -1,7 +1,8 @@
 description: "Account Settings, native calendar write approval card. Event {index} · {operation} · {title}"
 source: "Event {index} · {operation} · {title}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: index
     type: string
