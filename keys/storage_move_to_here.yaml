@@ -1,0 +1,41 @@
+description: "Moving storage: one of several moves, to the device the app runs on; {from} is a device or storage; storage_move_from_to is the same with two names"
+source: "{from} to this device"
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: from
+    type: string
+localizations:
+  ar: "من {from} إلى هذا الجهاز"
+  cs: "Z {from} na toto zařízení"
+  de: "Von {from} auf dieses Gerät"
+  el: "Από {from} σε αυτή τη συσκευή"
+  en: "{from} to this device"
+  es: "De {from} a este dispositivo"
+  es-419: "De {from} a este dispositivo"
+  es-MX: "De {from} a este dispositivo"
+  fa: "از {from} به این دستگاه"
+  fr: "De {from} vers cet appareil"
+  he: "מ-{from} אל המכשיר הזה"
+  hi: "{from} से इस डिवाइस पर"
+  id: "{from} ke perangkat ini"
+  it: "Da {from} a questo dispositivo"
+  ja: "{from} からこのデバイス"
+  ko: "{from}에서 이 기기로"
+  nl: "{from} naar dit apparaat"
+  pl: "Z {from} na to urządzenie"
+  pt: "De {from} para este dispositivo"
+  pt-BR: "De {from} para este dispositivo"
+  pt-PT: "De {from} para este dispositivo"
+  ru: "С {from} на это устройство"
+  sv: "{from} till den här enheten"
+  sw: "Kutoka {from} hadi kifaa hiki"
+  th: "จาก {from} ไปยังอุปกรณ์นี้"
+  tr: "{from} konumundan bu cihaza"
+  uk: "З {from} на цей пристрій"
+  vi: "Từ {from} đến thiết bị này"
+  zh: "从 {from} 到这台设备"
+  zh-HK: "從 {from} 到這部裝置"

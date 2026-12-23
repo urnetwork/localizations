@@ -1,0 +1,41 @@
+description: "Moving storage, done: {size} is how much moved to the device the app runs on; storage_move_done is the same with a name"
+source: "Moved {size} to this device"
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "نُقل {size} إلى هذا الجهاز"
+  cs: "Přesunuto {size} na toto zařízení"
+  de: "{size} auf dieses Gerät verschoben"
+  el: "Μετακινήθηκαν {size} σε αυτή τη συσκευή"
+  en: "Moved {size} to this device"
+  es: "Se movieron {size} a este dispositivo"
+  es-419: "Se movieron {size} a este dispositivo"
+  es-MX: "Se movieron {size} a este dispositivo"
+  fa: "{size} به این دستگاه منتقل شد"
+  fr: "{size} déplacés vers cet appareil"
+  he: "{size} הועברו אל המכשיר הזה"
+  hi: "{size} को इस डिवाइस पर ले जाया गया"
+  id: "{size} dipindahkan ke perangkat ini"
+  it: "{size} spostati su questo dispositivo"
+  ja: "{size} をこのデバイスに移動しました"
+  ko: "{size}을(를) 이 기기로 옮겼습니다"
+  nl: "{size} verplaatst naar dit apparaat"
+  pl: "Przeniesiono {size} na to urządzenie"
+  pt: "{size} movidos para este dispositivo"
+  pt-BR: "{size} movidos para este dispositivo"
+  pt-PT: "{size} movidos para este dispositivo"
+  ru: "Перенесено {size} на это устройство"
+  sv: "Flyttade {size} till den här enheten"
+  sw: "Imehamisha {size} hadi kifaa hiki"
+  th: "ย้าย {size} ไปยังอุปกรณ์นี้แล้ว"
+  tr: "{size} bu cihaza taşındı"
+  uk: "Перенесено {size} на цей пристрій"
+  vi: "Đã chuyển {size} sang thiết bị này"
+  zh: "已将 {size} 移至这台设备"
+  zh-HK: "已將 {size} 移至這部裝置"
