@@ -2,6 +2,7 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "The balance ran out: new model calls and searches are refused, and running enclaves wind down."
 platforms:
   - android
+  - site
 localizations:
   ar: "نفد الرصيد: تُرفض الطلبات الجديدة للنماذج وعمليات البحث، وتتوقف الإنكليفات العاملة تدريجيًا."
   cs: "Zůstatek došel: nová volání modelů a vyhledávání se odmítají a běžící enklávy se postupně zastavují."
