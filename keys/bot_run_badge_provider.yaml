@@ -3,6 +3,9 @@ source: "provider trusted"
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "مزوّد موثوق"

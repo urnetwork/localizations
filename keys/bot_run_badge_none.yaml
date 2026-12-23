@@ -3,6 +3,9 @@ source: "not in a TEE: the provider can read this"
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "ليس داخل TEE: يمكن للمزوّد قراءة هذا"
