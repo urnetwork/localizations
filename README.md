@@ -39,7 +39,7 @@ deprecated:                     # optional: platforms that no longer reference t
 platforms:                      # which platforms reference the key today
   - android
   - apple
-table: AppShortcuts             # optional, apple only: its string table (default Localizable)
+table: AppShortcuts             # optional, for apple: its string table (default Localizable)
 aliases:                        # optional: legacy ids that must keep resolving
   - host_count_old
 placeholders:                   # optional, ordered
@@ -162,8 +162,24 @@ are left out of the Windows and Linux catalogs as well.
 ### `table`
 
 Apple reads a string from a named table, `Localizable` unless the key says
-otherwise. The one other table is `AppShortcuts`: the phrases Siri matches to
-run an App Shortcut (`Shortcuts.swift`'s `AppShortcutsProvider`), which Apple
+otherwise.
+
+`Advanced` is a second catalog, `Advanced.xcstrings`, for a source that already
+means something else in `Localizable`.
+
+`Sidecar` is a third, `Sidecar.xcstrings`, for the five-tab app's words. Its
+entries are keyed by the key id and not by the English, so two keys that read
+alike stay two; the app looks a word up by its id (`SidecarWords`). Android's
+sidecar keys come to it with
+
+```sh
+node gen/tag-apple-sidecar.mjs <id>...   # adds `- apple` and `table: Sidecar`
+npm run gen:apple
+```
+
+which refuses a key Apple already has: that one is looked up by its English.
+
+`AppShortcuts` holds the phrases Siri matches to run an App Shortcut (`Shortcuts.swift`'s `AppShortcutsProvider`), which Apple
 reads only from a table of that name. It is generated as one
 `AppShortcuts.strings` per language (`<locale>.lproj/`, next to
 `Localizable.xcstrings`): its String Catalog form, `AppShortcuts.xcstrings`,

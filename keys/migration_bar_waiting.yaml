@@ -2,6 +2,7 @@ description: "The migration bar (ST1 in DESIGN-UI.md), one line above every tab 
 source: "{count} repos, {size} on {source} aren't on {destination} yet"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int

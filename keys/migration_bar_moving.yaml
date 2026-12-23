@@ -2,6 +2,7 @@ description: "The migration bar (ST1 in DESIGN-UI.md) while content moves to the
 source: "Moving to {destination}: {moved} of {total}"
 platforms:
   - android
+  - linux
 placeholders:
   - name: destination
     type: string

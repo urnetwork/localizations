@@ -3,6 +3,7 @@ source: "{size} isn't in your network's current store yet"
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: size
     type: string
