@@ -1,0 +1,40 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Merge {branch} into {target}"
+platforms:
+  - android
+placeholders:
+  - name: branch
+    type: string
+  - name: target
+    type: string
+localizations:
+  ar: "دمج {branch} في {target}"
+  cs: "Sloučit {branch} do {target}"
+  de: "{branch} in {target} mergen"
+  el: "Συγχώνευση {branch} στο {target}"
+  en: "Merge {branch} into {target}"
+  es: "Fusionar {branch} en {target}"
+  es-419: "Fusionar {branch} en {target}"
+  es-MX: "Fusionar {branch} en {target}"
+  fa: "ادغام {branch} در {target}"
+  fr: "Fusionner {branch} dans {target}"
+  he: "מיזוג {branch} אל {target}"
+  hi: "{branch} को {target} में मर्ज करें"
+  id: "Gabungkan {branch} ke {target}"
+  it: "Unisci {branch} in {target}"
+  ja: "{branch} を {target} にマージ"
+  ko: "{branch}을(를) {target}에 병합"
+  nl: "{branch} mergen in {target}"
+  pl: "Scal {branch} z {target}"
+  pt: "Fundir {branch} em {target}"
+  pt-BR: "Fazer merge de {branch} em {target}"
+  pt-PT: "Fundir {branch} em {target}"
+  ru: "Слить {branch} в {target}"
+  sv: "Slå samman {branch} i {target}"
+  sw: "Unganisha {branch} ndani ya {target}"
+  th: "ผสาน {branch} เข้ากับ {target}"
+  tr: "{branch} dalını {target} ile birleştir"
+  uk: "Злити {branch} у {target}"
+  vi: "Hợp nhất {branch} vào {target}"
+  zh: "将 {branch} 合并到 {target}"
+  zh-HK: "將 {branch} 合併到 {target}"

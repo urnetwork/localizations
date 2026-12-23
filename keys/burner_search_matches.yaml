@@ -2,6 +2,8 @@ description: "Burner search (B5 in DESIGN-UI.md). A current number of displayed 
 source: "Matches shown: {count}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

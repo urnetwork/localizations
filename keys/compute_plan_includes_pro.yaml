@@ -1,0 +1,44 @@
+description: "Compute balance (T7 and T63 in DESIGN-UI.md), after a compute plan is paid for while an older subscription still renews in another store: under a line that says which store still renews the older Pro subscription and when. {plan} is the compute plan's name, such as Compute Mini. Tapping opens that store's page."
+source: "{plan} includes Pro, so you can cancel it there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+localizations:
+  ar: "تتضمن {plan} ميزات Pro، لذا يمكنك إلغاؤه هناك."
+  cs: "{plan} zahrnuje Pro, takže ho tam můžete zrušit."
+  de: "{plan} enthält Pro, du kannst es dort also kündigen."
+  el: "Το {plan} περιλαμβάνει το Pro, οπότε μπορείτε να το ακυρώσετε εκεί."
+  en: "{plan} includes Pro, so you can cancel it there."
+  es: "{plan} incluye Pro, así que puedes cancelarlo allí."
+  es-419: "{plan} incluye Pro, así que puedes cancelarlo allí."
+  es-MX: "{plan} incluye Pro, así que puedes cancelarlo allí."
+  fa: "{plan} شامل Pro است، پس می‌توانید آن را همان‌جا لغو کنید."
+  fr: "{plan} inclut Pro, vous pouvez donc le résilier là-bas."
+  he: "{plan} כוללת את Pro, ולכן אפשר לבטל אותו שם."
+  hi: "{plan} में Pro शामिल है, इसलिए आप उसे वहाँ रद्द कर सकते हैं।"
+  id: "{plan} sudah mencakup Pro, jadi Anda bisa membatalkannya di sana."
+  it: "{plan} include Pro, quindi puoi annullarlo lì."
+  ja: "{plan} には Pro が含まれているため、そちらで解約できます。"
+  ko: "{plan}에 Pro가 포함되어 있으므로 해당 스토어에서 취소할 수 있습니다."
+  nl: "{plan} bevat Pro, dus je kunt het daar opzeggen."
+  pl: "{plan} obejmuje Pro, więc możesz je tam anulować."
+  pt: "O {plan} inclui o Pro, por isso pode cancelá-lo lá."
+  pt-BR: "O {plan} inclui o Pro, então você pode cancelá-lo lá."
+  pt-PT: "O {plan} inclui o Pro, por isso pode cancelá-lo lá."
+  ru: "{plan} включает Pro, поэтому его можно отменить там."
+  sv: "{plan} innehåller Pro, så du kan säga upp det där."
+  sw: "{plan} inajumuisha Pro, kwa hivyo unaweza kuighairi huko."
+  th: "{plan} รวม Pro ไว้แล้ว คุณจึงยกเลิกที่นั่นได้"
+  tr: "{plan} Pro'yu içerir, bu yüzden onu oradan iptal edebilirsiniz."
+  uk: "{plan} включає Pro, тож його можна скасувати там."
+  vi: "{plan} đã bao gồm Pro, nên bạn có thể hủy gói đó ở đấy."
+  zh: "{plan} 已包含 Pro，你可以在那里取消它。"
+  zh-HK: "{plan} 已包含 Pro，你可以在那裏取消它。"

@@ -1,0 +1,38 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "After this you’re asked to close pull request {pull}. Restore can’t reopen it."
+platforms:
+  - android
+placeholders:
+  - name: pull
+    type: string
+localizations:
+  ar: "بعد ذلك تُسأل عن إغلاق طلب السحب {pull}. لا يمكن للاستعادة إعادة فتحه."
+  cs: "Potom se vás zeptáme, zda zavřít pull request {pull}. Obnovení ho znovu neotevře."
+  de: "Danach wirst du gefragt, ob Pull Request {pull} geschlossen wird. Wiederherstellen kann ihn nicht wieder öffnen."
+  el: "Μετά ερωτάστε αν θα κλείσει το pull request {pull}. Η επαναφορά δεν μπορεί να το ανοίξει ξανά."
+  en: "After this you’re asked to close pull request {pull}. Restore can’t reopen it."
+  es: "Después se te pregunta si cerrar el pull request {pull}. Restaurar no puede reabrirlo."
+  es-419: "Después se te pregunta si cerrar el pull request {pull}. Restaurar no puede reabrirlo."
+  es-MX: "Después se te pregunta si cerrar el pull request {pull}. Restaurar no puede reabrirlo."
+  fa: "سپس پرسیده می‌شود که درخواست ادغام {pull} بسته شود یا نه. بازیابی نمی‌تواند آن را دوباره باز کند."
+  fr: "Ensuite, on vous demande s’il faut fermer la pull request {pull}. Restaurer ne peut pas la rouvrir."
+  he: "אחרי זה יהיה עליך לאשר את סגירת בקשת המשיכה {pull}. השחזור לא יכול לפתוח אותה מחדש."
+  hi: "इसके बाद पूछा जाएगा कि पुल रिक्वेस्ट {pull} बंद करना है या नहीं। वापस लाने से वह फिर नहीं खुलता।"
+  id: "Setelah ini Anda diminta menutup pull request {pull}. Pulihkan tidak dapat membukanya lagi."
+  it: "Dopo ti verrà chiesto di chiudere la pull request {pull}. Il ripristino non può riaprirla."
+  ja: "このあと、プルリクエスト {pull} を閉じるか確認します。復元しても再び開くことはできません。"
+  ko: "그다음 풀 리퀘스트 {pull}을(를) 닫을지 묻습니다. 복원해도 다시 열 수 없습니다."
+  nl: "Hierna wordt gevraagd of pull request {pull} dicht moet. Herstellen kan hem niet heropenen."
+  pl: "Potem zapytamy, czy zamknąć pull request {pull}. Przywrócenie go nie otworzy."
+  pt: "Depois é-lhe perguntado se quer fechar o pull request {pull}. Restaurar não o pode reabrir."
+  pt-BR: "Depois você decide se fecha o pull request {pull}. Restaurar não pode reabri-lo."
+  pt-PT: "Depois é-lhe perguntado se quer fechar o pull request {pull}. Restaurar não o pode reabrir."
+  ru: "После этого спросим, закрыть ли pull request {pull}. Восстановление не откроет его снова."
+  sv: "Efteråt får du frågan om att stänga pull request {pull}. Återställ kan inte öppna den igen."
+  sw: "Baada ya hapo utaulizwa kama pull request {pull} ifungwe. Kurejesha hakuwezi kuifungua tena."
+  th: "หลังจากนี้ระบบจะถามว่าจะปิด pull request {pull} หรือไม่ การกู้คืนเปิดรายการนั้นอีกไม่ได้"
+  tr: "Ardından pull request {pull} kapatılsın mı diye sorulur. Geri yükleme onu yeniden açamaz."
+  uk: "Після цього вас попросять закрити запит на злиття {pull}. Відновлення не може відкрити його знову."
+  vi: "Sau đó bạn được hỏi có đóng pull request {pull} không. Khôi phục không thể mở lại nó."
+  zh: "之后会询问是否关闭拉取请求 {pull}。恢复无法重新打开它。"
+  zh-HK: "之後會請你關閉提取要求 {pull}。還原無法重新開啟它。"

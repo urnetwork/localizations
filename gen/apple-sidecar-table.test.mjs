@@ -6,7 +6,7 @@ import test from "node:test";
 
 import { build } from "./generate.mjs";
 import {
-	APPLE_CATALOG_TABLES, APPLE_TABLES, isAppleKeyedById, isAppleTableOnly, loadStore, lowerApple,
+	APPLE_CATALOG_TABLES, APPLE_TABLES, isAppleKeyedById, isAppleTableOnly, isSidecarKey, loadStore, lowerApple,
 } from "./store.mjs";
 import { tagAppleSidecar } from "./tag-apple-sidecar.mjs";
 
@@ -43,6 +43,22 @@ test("a key looked up by id formats by its placeholders' types", () => {
 		placeholders: [{ name: "name", type: "string" }, { name: "total", type: "int" }],
 	};
 	assert.equal(lowerApple("{total} for {name}, 100%", key), "%2$lld for %1$@, 100%%");
+});
+
+test("a key of a five-tab screen is apple's by id, never one more English text of the shipped app", () => {
+	for (const description of [
+		"The compute balance page (T7 in DESIGN-UI.md): the charges.", "Account (A1): the row.", "Settings (S1, UI-87): a row.",
+		"Support (ST15 to ST18): a title.", "The Burner tab, in the five-tab app.",
+	]) assert.ok(isSidecarKey({ id: "k", description }), description);
+	for (const description of ["A title (T-shirt).", "A price (USD).", "The Bot tab's beta page.", undefined]) {
+		assert.equal(isSidecarKey({ id: "k", description }), false, description);
+	}
+	// loadStore refuses one without the table; its words must not reach Localizable either
+	const localizable = JSON.parse(build(["apple"])["apple/app/network/Shared/Resources/Localizable.xcstrings"]).strings;
+	const keys = loadStore().filter((k) => k.platforms.includes("apple") && isSidecarKey(k));
+	assert.ok(keys.length > 0);
+	const others = new Set(loadStore().filter((k) => k.platforms.includes("apple") && !isSidecarKey(k)).map((k) => k.source));
+	assert.deepEqual(keys.filter((k) => k.source in localizable && !others.has(k.source)).map((k) => k.id), []);
 });
 
 test("tagging adds apple and the table and changes nothing else", () => {

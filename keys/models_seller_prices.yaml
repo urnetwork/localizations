@@ -1,0 +1,115 @@
+description: "The model page (T48 in DESIGN-UI.md), under the switch \"Any verified seller\": {input} for the text the model reads and {output} for the text it writes, each a dollar amount such as \"$0.03\", is what the seller with the lowest price asks for a million tokens. {count} is how many verified sellers offer the model now, never fewer than 2."
+source: "From {input} in / {output} out per M at {count} verified sellers"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+table: Sidecar
+placeholders:
+  - name: input
+    type: string
+  - name: output
+    type: string
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى {count} بائع تم التحقق منه"
+    one: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى بائع واحد تم التحقق منه"
+    two: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى بائعين تم التحقق منهما"
+    few: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى {count} بائعين تم التحقق منهم"
+    many: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى {count} بائعًا تم التحقق منهم"
+    other: "من {input} للإدخال / {output} للإخراج لكل مليون رمز لدى {count} بائع تم التحقق منه"
+  cs:
+    one: "Od {input} za vstup / {output} za výstup za milion tokenů u {count} ověřeného prodejce"
+    few: "Od {input} za vstup / {output} za výstup za milion tokenů u {count} ověřených prodejců"
+    many: "Od {input} za vstup / {output} za výstup za milion tokenů u {count} ověřeného prodejce"
+    other: "Od {input} za vstup / {output} za výstup za milion tokenů u {count} ověřených prodejců"
+  de:
+    one: "Ab {input} Eingabe / {output} Ausgabe pro Million Tokens bei {count} verifizierten Verkäufer"
+    other: "Ab {input} Eingabe / {output} Ausgabe pro Million Tokens bei {count} verifizierten Verkäufern"
+  el:
+    one: "Από {input} είσοδος / {output} έξοδος ανά εκατομμύριο tokens σε {count} επαληθευμένο πωλητή"
+    other: "Από {input} είσοδος / {output} έξοδος ανά εκατομμύριο tokens σε {count} επαληθευμένους πωλητές"
+  en:
+    one: "From {input} in / {output} out per M at {count} verified seller"
+    other: "From {input} in / {output} out per M at {count} verified sellers"
+  es:
+    one: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedor verificado"
+    other: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedores verificados"
+  es-419:
+    one: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedor verificado"
+    other: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedores verificados"
+  es-MX:
+    one: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedor verificado"
+    other: "Desde {input} de entrada / {output} de salida por millón de tokens en {count} vendedores verificados"
+  fa:
+    one: "از {input} ورودی / {output} خروجی برای هر میلیون توکن نزد {count} فروشنده تأییدشده"
+    other: "از {input} ورودی / {output} خروجی برای هر میلیون توکن نزد {count} فروشنده تأییدشده"
+  fr:
+    one: "Dès {input} en entrée / {output} en sortie par million de jetons chez {count} vendeur vérifié"
+    other: "Dès {input} en entrée / {output} en sortie par million de jetons chez {count} vendeurs vérifiés"
+  he:
+    one: "החל מ-{input} קלט / {output} פלט למיליון טוקנים אצל מוכר מאומת אחד"
+    two: "החל מ-{input} קלט / {output} פלט למיליון טוקנים אצל {count} מוכרים מאומתים"
+    many: "החל מ-{input} קלט / {output} פלט למיליון טוקנים אצל {count} מוכרים מאומתים"
+    other: "החל מ-{input} קלט / {output} פלט למיליון טוקנים אצל {count} מוכרים מאומתים"
+  hi:
+    one: "{count} सत्यापित विक्रेता के पास प्रति दस लाख टोकन {input} इनपुट / {output} आउटपुट से"
+    other: "{count} सत्यापित विक्रेताओं के पास प्रति दस लाख टोकन {input} इनपुट / {output} आउटपुट से"
+  id:
+    other: "Mulai {input} masuk / {output} keluar per sejuta token di {count} penjual terverifikasi"
+  it:
+    one: "Da {input} in input / {output} in output per milione di token presso {count} venditore verificato"
+    other: "Da {input} in input / {output} in output per milione di token presso {count} venditori verificati"
+  ja:
+    other: "認証済みの販売者 {count} 社で、100 万トークンあたり入力 {input} / 出力 {output} から"
+  ko:
+    other: "검증된 판매자 {count}곳에서 100만 토큰당 입력 {input} / 출력 {output}부터"
+  nl:
+    one: "Vanaf {input} in / {output} uit per miljoen tokens bij {count} geverifieerde verkoper"
+    other: "Vanaf {input} in / {output} uit per miljoen tokens bij {count} geverifieerde verkopers"
+  pl:
+    one: "Od {input} za wejście / {output} za wyjście za milion tokenów u {count} zweryfikowanego sprzedawcy"
+    few: "Od {input} za wejście / {output} za wyjście za milion tokenów u {count} zweryfikowanych sprzedawców"
+    many: "Od {input} za wejście / {output} za wyjście za milion tokenów u {count} zweryfikowanych sprzedawców"
+    other: "Od {input} za wejście / {output} za wyjście za milion tokenów u {count} zweryfikowanego sprzedawcy"
+  pt:
+    one: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedor verificado"
+    other: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedores verificados"
+  pt-BR:
+    one: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedor verificado"
+    other: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedores verificados"
+  pt-PT:
+    one: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedor verificado"
+    other: "A partir de {input} de entrada / {output} de saída por milhão de tokens em {count} vendedores verificados"
+  ru:
+    one: "От {input} за ввод / {output} за вывод за миллион токенов у {count} проверенного продавца"
+    few: "От {input} за ввод / {output} за вывод за миллион токенов у {count} проверенных продавцов"
+    many: "От {input} за ввод / {output} за вывод за миллион токенов у {count} проверенных продавцов"
+    other: "От {input} за ввод / {output} за вывод за миллион токенов у {count} проверенного продавца"
+  sv:
+    one: "Från {input} in / {output} ut per miljon token hos {count} verifierad säljare"
+    other: "Från {input} in / {output} ut per miljon token hos {count} verifierade säljare"
+  sw:
+    one: "Kuanzia {input} ingizo / {output} tokeo kwa tokeni milioni moja kwa muuzaji {count} aliyethibitishwa"
+    other: "Kuanzia {input} ingizo / {output} tokeo kwa tokeni milioni moja kwa wauzaji {count} waliothibitishwa"
+  th:
+    other: "เริ่มต้นที่ขาเข้า {input} / ขาออก {output} ต่อล้านโทเค็น จากผู้ขายที่ตรวจสอบแล้ว {count} ราย"
+  tr:
+    one: "Doğrulanmış {count} satıcıda milyon token başına {input} girdi / {output} çıktı fiyatından başlayarak"
+    other: "Doğrulanmış {count} satıcıda milyon token başına {input} girdi / {output} çıktı fiyatından başlayarak"
+  uk:
+    one: "Від {input} за вхід / {output} за вихід за мільйон токенів у {count} перевіреного продавця"
+    few: "Від {input} за вхід / {output} за вихід за мільйон токенів у {count} перевірених продавців"
+    many: "Від {input} за вхід / {output} за вихід за мільйон токенів у {count} перевірених продавців"
+    other: "Від {input} за вхід / {output} за вихід за мільйон токенів у {count} перевіреного продавця"
+  vi:
+    other: "Từ {input} vào / {output} ra mỗi triệu token tại {count} người bán đã xác minh"
+  zh:
+    other: "{count} 家已验证的卖家，每百万 token 输入 {input} / 输出 {output} 起"
+  zh-HK:
+    other: "{count} 家已驗證的賣家，每百萬 token 輸入 {input} / 輸出 {output} 起"

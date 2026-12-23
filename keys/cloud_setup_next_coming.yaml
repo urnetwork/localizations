@@ -1,7 +1,8 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. Under the cloud cards: the wizard's next steps are not in the app yet."
 source: "Signing in and making the machine from this app are coming soon."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تسجيل الدخول وإنشاء الجهاز من هذا التطبيق قادمان قريبًا."
   cs: "Přihlášení a vytvoření stroje z této aplikace připravujeme."

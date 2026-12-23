@@ -2,6 +2,8 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Current value · {value}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: value
     type: string
