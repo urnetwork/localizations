@@ -1,7 +1,9 @@
 description: "Settings > Pending approvals: the list could not be read"
 source: "Couldn’t load approvals."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

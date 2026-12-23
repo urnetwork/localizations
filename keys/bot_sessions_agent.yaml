@@ -1,7 +1,8 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). Agent detail for a session result. {agent} is the reported agent name or its identifier."
 source: "Agent {agent}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: agent
     type: string

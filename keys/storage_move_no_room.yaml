@@ -1,7 +1,9 @@
 description: "Moving storage: the destination has less room than what moves"
 source: "There isn’t enough room where it goes"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

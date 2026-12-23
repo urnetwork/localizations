@@ -1,7 +1,9 @@
 description: "Settings > Other devices: what revoking a device means"
 source: "This can’t be undone. To use the device again, it has to be added anew."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

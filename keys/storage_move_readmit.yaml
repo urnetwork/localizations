@@ -1,7 +1,9 @@
 description: "Moving storage, done: agents and servers that only the old storage let in"
 source: "Agents and servers that only the old storage let in need to be admitted again."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

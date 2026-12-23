@@ -1,7 +1,9 @@
 description: "Android privacy settings and secure prompts. The saved text."
 source: "Saved secrets"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

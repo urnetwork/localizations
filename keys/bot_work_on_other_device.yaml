@@ -1,0 +1,40 @@
+description: "The Bot tab, a session that an AI agent runs on another of the person’s devices and that they joined from here (T9 and T26 in DESIGN-UI.md): one quiet line where the plan’s progress would stand. A plan here is the agent’s list of steps toward a goal, not a paid plan. The plan is only on that device, and this app can’t know whether there is one, so it says “any”. Shown where that device’s name is not known."
+source: "Any plan for this session is on another device."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "إن كانت لهذه الجلسة خطة، فهي على جهاز آخر."
+  cs: "Pokud má tato relace plán, je na jiném zařízení."
+  de: "Falls es für diese Sitzung einen Plan gibt, liegt er auf einem anderen Gerät."
+  el: "Αν υπάρχει πλάνο για αυτή τη συνεδρία, βρίσκεται σε άλλη συσκευή."
+  en: "Any plan for this session is on another device."
+  es: "Si esta sesión tiene un plan, está en otro dispositivo."
+  es-419: "Si esta sesión tiene un plan, está en otro dispositivo."
+  es-MX: "Si esta sesión tiene un plan, está en otro dispositivo."
+  fa: "اگر این نشست طرحی داشته باشد، روی دستگاه دیگری است."
+  fr: "Si cette session a un plan, il se trouve sur un autre appareil."
+  he: "אם יש תוכנית להפעלה הזאת, היא נמצאת במכשיר אחר."
+  hi: "अगर इस सत्र की कोई योजना है, तो वह दूसरे डिवाइस पर है।"
+  id: "Jika sesi ini punya rencana, rencananya ada di perangkat lain."
+  it: "Se questa sessione ha un piano, si trova su un altro dispositivo."
+  ja: "このセッションの計画がある場合は、別のデバイスにあります。"
+  ko: "이 세션에 계획이 있다면 다른 기기에 있습니다."
+  nl: "Als deze sessie een plan heeft, staat het op een ander apparaat."
+  pl: "Jeśli ta sesja ma plan, jest on na innym urządzeniu."
+  pt: "Se esta sessão tiver um plano, está noutro dispositivo."
+  pt-BR: "Se esta sessão tiver um plano, ele está em outro dispositivo."
+  pt-PT: "Se esta sessão tiver um plano, está noutro dispositivo."
+  ru: "Если у этого сеанса есть план, он находится на другом устройстве."
+  sv: "Om den här sessionen har en plan finns den på en annan enhet."
+  sw: "Kama kipindi hiki kina mpango, uko kwenye kifaa kingine."
+  th: "หากเซสชันนี้มีแผน แผนจะอยู่ในอุปกรณ์อื่น"
+  tr: "Bu oturumun bir planı varsa başka bir cihazdadır."
+  uk: "Якщо цей сеанс має план, він на іншому пристрої."
+  vi: "Nếu phiên này có kế hoạch thì kế hoạch đó nằm trên thiết bị khác."
+  zh: "如果此会话有计划，计划在另一台设备上。"
+  zh-HK: "如果此工作階段有計劃，計劃在另一部裝置上。"

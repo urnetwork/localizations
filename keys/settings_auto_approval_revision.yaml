@@ -1,7 +1,9 @@
 description: "Signed disclosure locale and exact revision printed alongside its version."
 source: "{locale}, revision {revision}"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

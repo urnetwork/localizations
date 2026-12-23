@@ -2,6 +2,9 @@ description: "Bot amplifier controls and checked run results. Parallel."
 source: "Parallel attempts"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "محاولات متوازية"
   cs: "Souběžné pokusy"

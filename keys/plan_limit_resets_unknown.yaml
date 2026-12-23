@@ -1,13 +1,16 @@
 description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. In place of the reset time, when ChatGPT or Grok gave none."
-source: "The company didn't say when it resets"
+source: "The company didn’t say when it resets"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم تذكر الشركة موعد إعادة الضبط"
   cs: "Společnost neuvedla, kdy se obnoví"
   de: "Das Unternehmen hat nicht angegeben, wann es zurückgesetzt wird"
   el: "Η εταιρεία δεν ανέφερε πότε επαναφέρεται"
-  en: "The company didn't say when it resets"
+  en: "The company didn’t say when it resets"
   es: "La empresa no indicó cuándo se restablece"
   es-419: "La empresa no indicó cuándo se restablece"
   es-MX: "La empresa no indicó cuándo se restablece"

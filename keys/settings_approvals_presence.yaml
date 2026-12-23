@@ -1,7 +1,9 @@
 description: "Account Settings, pending approvals for the enrolled device. This request needs a device with a presence key."
 source: "This request needs a device with a presence key."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

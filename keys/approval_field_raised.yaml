@@ -1,7 +1,9 @@
 description: "Pending approvals, one item: when it was asked for"
 source: "Requested"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

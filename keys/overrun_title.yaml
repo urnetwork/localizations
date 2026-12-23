@@ -1,8 +1,10 @@
 description: "Android Model providers and the charge summary on Compute balance. Model providers"
 source: "Model providers"
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "موفرو النماذج"

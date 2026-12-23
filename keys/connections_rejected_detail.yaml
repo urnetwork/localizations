@@ -1,7 +1,9 @@
 description: "Settings > Connected services, one connection: the service ended it"
 source: "The service ended this connection. Reconnect so your agents can use it again."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

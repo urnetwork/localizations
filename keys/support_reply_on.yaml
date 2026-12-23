@@ -1,7 +1,9 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A menu entry on an item, and the label above the message field once it is chosen: the next message continues this item. {entry} is the item's number, such as 100171."
 source: "Reply on #{entry}"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

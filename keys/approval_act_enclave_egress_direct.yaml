@@ -1,7 +1,9 @@
 description: "What an agent asks to do: let an enclave reach the internet directly, not through URnetwork"
 source: "Direct internet for an enclave"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

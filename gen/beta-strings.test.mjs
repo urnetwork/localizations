@@ -123,7 +123,7 @@ test("the beta's copy keeps the owner's copy rules", () => {
 	const rules = [
 		[/\bexclusive\b|\blimited (spots?|places?|seats?)\b|\bjoin thousands\b/i, "no exclusivity or crowd claims"],
 		[/\bcount ?down\b|\bhurry\b|\blast chance\b|\bending soon\b|\bonly \d+ left\b/i, "no countdowns or fake urgency"],
-		[/\b(best|fastest|safest|most secure|most private|ultimate|unbeatable|world's)\b/i, "no superlatives"],
+		[/\b(best|fastest|safest|most secure|most private|ultimate|unbeatable|world['’]s)\b/i, "no superlatives"],
 		[/\d+\+?\s+(countries|cities|regions)\b/i, "no fixed country or city counts"],
 		[/\bsidecar\b/i, "\"sidecar\" stays an internal name (Q2)"],
 		[/testflight\.apple\.com\/join|play\.google\.com\/apps\/testing/i, "no beta link in the store, which is public"],
@@ -135,7 +135,7 @@ test("the beta's copy keeps the owner's copy rules", () => {
 	assert.deepEqual(broken, []);
 	// Cure53 is named only by what its audit covered
 	for (const k of beta.filter((k) => english(k).some((s) => /Cure53/.test(s))))
-		for (const s of english(k)) assert.match(s, /Cure53's [A-Z][a-z]+ \d{4} audit covered /, k.id);
+		for (const s of english(k)) assert.match(s, /Cure53’s [A-Z][a-z]+ \d{4} audit covered /, k.id);
 });
 
 test("the store never carries a beta link, in any language", () => {

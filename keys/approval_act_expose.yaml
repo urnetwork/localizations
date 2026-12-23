@@ -1,7 +1,9 @@
 description: "What an agent asks to do: let others reach a service that runs on a device"
 source: "Expose a service"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

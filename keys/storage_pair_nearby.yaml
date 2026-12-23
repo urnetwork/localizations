@@ -1,7 +1,9 @@
 description: "Paired devices: the title over devices that can be paired with now"
 source: "Ready to pair"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

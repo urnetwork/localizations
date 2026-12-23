@@ -1,7 +1,9 @@
 description: "Account > Storage, Export: opens the system's folder picker, and starts the export into it"
 source: "Choose a folder"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

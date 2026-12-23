@@ -1,7 +1,9 @@
 description: "What an agent asks to do: change how something may reach the internet"
 source: "Change internet access"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

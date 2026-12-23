@@ -1,7 +1,8 @@
 description: "Account Team (A4): disabled upgrade button until a store-backed Team purchase is available."
 source: "Upgrade to Team"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "الترقية إلى Team"
   cs: "Upgradovat na Team"

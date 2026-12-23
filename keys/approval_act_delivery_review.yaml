@@ -1,7 +1,9 @@
 description: "What an agent asks to do: deliver its work although the automatic review did not pass it"
 source: "Send after a failed review"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

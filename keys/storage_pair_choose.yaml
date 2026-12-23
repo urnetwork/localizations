@@ -1,7 +1,9 @@
 description: "Account › Storage › Paired devices (ST18). Choose a store indexer"
 source: "Choose a store indexer"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "اختيار مفهرس التخزين"
   cs: "Vybrat indexátor úložiště"

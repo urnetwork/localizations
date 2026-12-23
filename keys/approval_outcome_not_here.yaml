@@ -1,7 +1,9 @@
 description: "Pending approvals: this device cannot record the decision, another can"
 source: "This device can’t record the decision. Use another device."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

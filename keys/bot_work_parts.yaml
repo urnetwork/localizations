@@ -1,8 +1,9 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md), where the person watches an AI agent on this device work, and the plan screen it opens (T25). The agent reports a plan: a goal and its steps, each to do, doing, done, failed, skipped or blocked. Under the session's name, a thin progress bar with a small busy dot shows how far along the plan is; in the run, a card shows each time the agent changes its plan. Joins two parts of the bar or a card: 12 of 20 · 1 failed."
 source: "{first} · {rest}"
 translatable: false
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: first
     type: string

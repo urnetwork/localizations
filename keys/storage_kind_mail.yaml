@@ -1,7 +1,9 @@
 description: "Moving storage: a repo that holds a mailbox"
 source: "Mail"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

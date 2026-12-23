@@ -1,7 +1,9 @@
 description: "The Bot shows how these amplifiers affect a run. Memory line."
 source: "Remembers what worked in your checked runs, so the next one starts ahead."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

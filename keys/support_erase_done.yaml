@@ -1,7 +1,9 @@
 description: "The Support tab (S1). The person's own record of a deleted item is gone. {entry} is the item's number."
 source: "Your record of #{entry} is erased."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

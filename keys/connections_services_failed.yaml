@@ -1,7 +1,9 @@
 description: "Settings > Connected services: what can be connected could not be read"
 source: "Couldn’t load the available services."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

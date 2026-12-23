@@ -1,7 +1,9 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md), under the line naming the person's AWS VM that holds their data: what AWS can and cannot see. AWS is a product name."
-source: "AWS can read that VM's memory, as any rented server's, while what it stores stays sealed."
+source: "AWS can read that VM’s memory, as any rented server’s, while what it stores stays sealed."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:
@@ -9,12 +11,12 @@ localizations:
   cs: "AWS může číst paměť tohoto virtuálního počítače jako u každého pronajatého serveru, ale co ukládá, zůstává zapečetěné."
   de: "AWS kann den Arbeitsspeicher dieser VM lesen, wie bei jedem gemieteten Server, während das, was sie speichert, versiegelt bleibt."
   el: "Το AWS μπορεί να διαβάσει τη μνήμη αυτού του VM, όπως κάθε μισθωμένου διακομιστή, ενώ όσα αποθηκεύει παραμένουν σφραγισμένα."
-  en: "AWS can read that VM's memory, as any rented server's, while what it stores stays sealed."
+  en: "AWS can read that VM’s memory, as any rented server’s, while what it stores stays sealed."
   es: "AWS puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   es-419: "AWS puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   es-MX: "AWS puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   fa: "AWS می‌تواند حافظهٔ آن ماشین مجازی را بخواند، مثل هر سرور اجاره‌ای، اما آنچه ذخیره می‌کند مهروموم می‌ماند."
-  fr: "AWS peut lire la mémoire de cette VM, comme celle de tout serveur loué, tandis que ce qu'elle stocke reste scellé."
+  fr: "AWS peut lire la mémoire de cette VM, comme celle de tout serveur loué, tandis que ce qu’elle stocke reste scellé."
   he: "AWS יכולה לקרוא את הזיכרון של המכונה הזו, כמו של כל שרת שכור, בעוד מה שהיא מאחסנת נשאר חתום."
   hi: "AWS उस VM की मेमोरी पढ़ सकता है, किसी भी किराए के सर्वर की तरह, जबकि उसमें स्टोर किया गया डेटा सील रहता है।"
   id: "AWS dapat membaca memori VM itu, seperti server sewaan mana pun, sementara yang disimpannya tetap tersegel."
@@ -30,8 +32,8 @@ localizations:
   sv: "AWS kan läsa den VM:ns minne, som för alla hyrda servrar, medan det den lagrar förblir förseglat."
   sw: "AWS inaweza kusoma kumbukumbu ya VM hiyo, kama ya seva yoyote ya kukodi, huku inachohifadhi kikibaki kimefungwa."
   th: "AWS อ่านหน่วยความจำของ VM นั้นได้ เช่นเดียวกับเซิร์ฟเวอร์เช่าทั่วไป แต่สิ่งที่จัดเก็บไว้ยังคงถูกปิดผนึก"
-  tr: "AWS, kiralık her sunucuda olduğu gibi o VM'nin belleğini okuyabilir; ancak depoladıkları mühürlü kalır."
-  uk: "AWS може читати пам'ять цієї ВМ, як будь-якого орендованого сервера, але те, що вона зберігає, лишається запечатаним."
+  tr: "AWS, kiralık her sunucuda olduğu gibi o VM’nin belleğini okuyabilir; ancak depoladıkları mühürlü kalır."
+  uk: "AWS може читати пам’ять цієї ВМ, як будь-якого орендованого сервера, але те, що вона зберігає, лишається запечатаним."
   vi: "AWS có thể đọc bộ nhớ của VM đó, như mọi máy chủ thuê, còn dữ liệu nó lưu vẫn được niêm phong."
   zh: "与任何租用的服务器一样，AWS 可以读取该虚拟机的内存，而它存储的内容仍保持密封。"
   zh-HK: "與任何租用的伺服器一樣，AWS 可以讀取該虛擬機的記憶體，而它儲存的內容仍保持密封。"

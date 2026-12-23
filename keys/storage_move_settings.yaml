@@ -1,7 +1,9 @@
 description: "Moving storage: the network's settings wait for someone who may change them"
 source: "The network’s settings wait for someone who may change them. The rest moves without them."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

@@ -1,7 +1,9 @@
 description: "Team waiting for approval (TM3): checkbox before approving the specific device."
 source: "I compared the safety number with the other device."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

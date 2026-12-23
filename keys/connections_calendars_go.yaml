@@ -1,7 +1,9 @@
 description: "Settings > Connected services: ending a connection also removes these calendars. {names} is a list"
 source: "These calendars go with it: {names}."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

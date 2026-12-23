@@ -1,7 +1,9 @@
 description: "Android Settings L18 other-device revocation review. May hold a readable backup. Review this device too."
 source: "May hold a readable backup. Review this device too."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

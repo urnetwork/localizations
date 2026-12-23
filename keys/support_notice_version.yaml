@@ -1,7 +1,9 @@
 description: "The Support tab's notice of who reads what is sent to support (S3 in DESIGN-UI.md), shown whole before the first message and whenever its facts change. The notice's own text comes from a signed policy, not from here. The notice's own name and its version, at its foot. {id} is the name, support:urnetwork, and {version} a number."
 source: "{id}, version {version}"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

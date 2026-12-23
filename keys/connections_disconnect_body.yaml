@@ -1,7 +1,9 @@
 description: "Settings > Connected services: what ending a connection does"
 source: "Your agents can’t use it on any device after this. Your account at the service stays as it is."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

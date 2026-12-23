@@ -1,7 +1,9 @@
 description: "Account › Storage › Paired devices (ST18). A store indexer replaces pairing with shared storage for all your devices."
 source: "A store indexer replaces pairing with shared storage for all your devices."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

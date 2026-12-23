@@ -1,7 +1,9 @@
 description: "Moving storage: this device may not run the move"
 source: "This move can’t be run from this device"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

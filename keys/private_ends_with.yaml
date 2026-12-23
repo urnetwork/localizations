@@ -1,7 +1,9 @@
 description: "Settings > Privacy, one secret: the label before its last characters"
 source: "Ends with"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

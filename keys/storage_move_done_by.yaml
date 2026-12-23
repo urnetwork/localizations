@@ -1,7 +1,9 @@
 description: "Moving storage: {device} is another device of the person's that does the moving"
 source: "{device} does the moving. You can close this."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

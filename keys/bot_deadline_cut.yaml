@@ -1,22 +1,25 @@
 description: "The Bot tab shows the run's deadline. A step moved out of the first pass because it did not fit."
-source: "Cut {step} → later"
+source: "{step} moved to later"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: step
     type: string
 localizations:
-  ar: "تأجيل {step} إلى لاحقًا"
-  cs: "Odložit {step} na později"
+  ar: "تم تأجيل {step} إلى وقت لاحق"
+  cs: "{step} odloženo na později"
   de: "{step} auf später verschoben"
   el: "Το {step} μετατέθηκε για αργότερα"
-  en: "Cut {step} → later"
+  en: "{step} moved to later"
   es: "{step} se deja para después"
   es-419: "{step} se deja para después"
   es-MX: "{step} se deja para después"
-  fa: "انتقال {step} به بعد"
+  fa: "{step} به بعد موکول شد"
   fr: "{step} reporté à plus tard"
-  he: "העברת {step} להמשך"
+  he: "{step} הועבר להמשך"
   hi: "{step} बाद के लिए टाला"
   id: "{step} ditunda"
   it: "{step} rinviato"
@@ -33,6 +36,6 @@ localizations:
   th: "เลื่อน {step} ไปภายหลัง"
   tr: "{step} sonraya bırakıldı"
   uk: "{step} відкладено"
-  vi: "Chuyển {step} sang sau"
+  vi: "Đã chuyển {step} sang sau"
   zh: "{step} 已移至稍后"
   zh-HK: "{step} 已移至稍後"

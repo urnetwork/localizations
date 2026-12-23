@@ -1,7 +1,9 @@
 description: "Pending approvals and Other devices: the label before the check of the person's presence that is needed"
 source: "Confirmation"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

@@ -1,7 +1,9 @@
 description: "Team waiting for approval (TM3): the 60-digit safety number on the device admission."
 source: "Safety number"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

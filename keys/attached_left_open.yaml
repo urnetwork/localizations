@@ -1,7 +1,8 @@
 description: "A task sent from Bot to an attached session on a device. Left open."
 source: "Left open"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "ما زال مفتوحًا"
   cs: "Zůstalo otevřeno"
