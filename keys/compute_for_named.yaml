@@ -1,0 +1,43 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: what the plan that a member asks an admin for is needed for, under the plan's name: the enclave by the name the person gave it, such as mail-indexer."
+source: "For {name}"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "من أجل {name}"
+  cs: "Pro {name}"
+  de: "Für {name}"
+  el: "Για το {name}"
+  en: "For {name}"
+  es: "Para {name}"
+  es-419: "Para {name}"
+  es-MX: "Para {name}"
+  fa: "برای {name}"
+  fr: "Pour {name}"
+  he: "עבור {name}"
+  hi: "{name} के लिए"
+  id: "Untuk {name}"
+  it: "Per {name}"
+  ja: "{name} 用"
+  ko: "{name}용"
+  nl: "Voor {name}"
+  pl: "Na {name}"
+  pt: "Para {name}"
+  pt-BR: "Para {name}"
+  pt-PT: "Para {name}"
+  ru: "Для {name}"
+  sv: "För {name}"
+  sw: "Kwa {name}"
+  th: "สำหรับ {name}"
+  tr: "{name} için"
+  uk: "Для {name}"
+  vi: "Cho {name}"
+  zh: "用于 {name}"
+  zh-HK: "用於 {name}"

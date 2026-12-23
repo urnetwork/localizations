@@ -1,0 +1,43 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the button that starts the enclave with the terms shown and sets this amount of the balance aside for it, once. Verbs."
+source: "Start and set aside {amount}"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "تشغيل وحجز {amount}"
+  cs: "Spustit a odložit {amount}"
+  de: "Starten und {amount} zurücklegen"
+  el: "Εκκίνηση και δέσμευση {amount}"
+  en: "Start and set aside {amount}"
+  es: "Iniciar y apartar {amount}"
+  es-419: "Iniciar y apartar {amount}"
+  es-MX: "Iniciar y apartar {amount}"
+  fa: "شروع و کنار گذاشتن {amount}"
+  fr: "Démarrer et réserver {amount}"
+  he: "הפעלה והפרשת {amount}"
+  hi: "शुरू करें और {amount} अलग रखें"
+  id: "Mulai dan sisihkan {amount}"
+  it: "Avvia e metti da parte {amount}"
+  ja: "開始して {amount} を確保"
+  ko: "시작하고 {amount} 따로 두기"
+  nl: "Starten en {amount} opzijzetten"
+  pl: "Uruchom i odłóż {amount}"
+  pt: "Iniciar e reservar {amount}"
+  pt-BR: "Iniciar e reservar {amount}"
+  pt-PT: "Iniciar e reservar {amount}"
+  ru: "Запустить и отложить {amount}"
+  sv: "Starta och lägg undan {amount}"
+  sw: "Anzisha na utenge {amount}"
+  th: "เริ่มและกันไว้ {amount}"
+  tr: "Başlat ve {amount} ayır"
+  uk: "Запустити й відкласти {amount}"
+  vi: "Khởi động và để riêng {amount}"
+  zh: "启动并预留 {amount}"
+  zh-HK: "啟動並預留 {amount}"
