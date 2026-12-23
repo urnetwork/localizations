@@ -1,8 +1,12 @@
-description: "Bot thread review (T35 through T37). Number of distinct open items, including questions and reported problems."
-source: "{count} open"
+description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): the last pill over an AI agent’s run, a count of all that is left for the person to look at: questions, work that isn’t merged and problems the agent reported. It stands where the parts by name (“1 question · 3 unmerged · 1 problem”) don’t fit on one line, so keep it short. {count} is a whole number, never zero."
+source: "{count} to check"
 platforms:
-  - linux
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 placeholders:
   - name: count
     type: int
@@ -10,99 +14,99 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "مفتوحة: {count}"
-    one: "مفتوحة: {count}"
-    two: "مفتوحة: {count}"
-    few: "مفتوحة: {count}"
-    many: "مفتوحة: {count}"
-    other: "مفتوحة: {count}"
+    zero: "للمراجعة: {count}"
+    one: "للمراجعة: {count}"
+    two: "للمراجعة: {count}"
+    few: "للمراجعة: {count}"
+    many: "للمراجعة: {count}"
+    other: "للمراجعة: {count}"
   cs:
-    one: "{count} otevřený"
-    few: "{count} otevřené"
-    many: "{count} otevřených"
-    other: "{count} otevřených"
+    one: "Ke kontrole: {count}"
+    few: "Ke kontrole: {count}"
+    many: "Ke kontrole: {count}"
+    other: "Ke kontrole: {count}"
   de:
-    one: "{count} offen"
-    other: "{count} offen"
+    one: "{count} zu prüfen"
+    other: "{count} zu prüfen"
   el:
-    one: "{count} ανοιχτό"
-    other: "{count} ανοιχτά"
+    one: "Για έλεγχο: {count}"
+    other: "Για έλεγχο: {count}"
   en:
-    one: "{count} open"
-    other: "{count} open"
+    one: "{count} to check"
+    other: "{count} to check"
   es:
-    one: "{count} abierto"
-    other: "{count} abiertos"
+    one: "{count} por revisar"
+    other: "{count} por revisar"
   es-419:
-    one: "{count} abierto"
-    other: "{count} abiertos"
+    one: "{count} por revisar"
+    other: "{count} por revisar"
   es-MX:
-    one: "{count} abierto"
-    other: "{count} abiertos"
+    one: "{count} por revisar"
+    other: "{count} por revisar"
   fa:
-    one: "{count} باز"
-    other: "{count} باز"
+    one: "{count} مورد برای بررسی"
+    other: "{count} مورد برای بررسی"
   fr:
-    one: "{count} ouvert"
-    other: "{count} ouverts"
+    one: "{count} à vérifier"
+    other: "{count} à vérifier"
   he:
-    one: "{count} פתוח"
-    two: "{count} פתוחים"
-    many: "{count} פתוחים"
-    other: "{count} פתוחים"
+    one: "{count} לבדיקה"
+    two: "{count} לבדיקה"
+    many: "{count} לבדיקה"
+    other: "{count} לבדיקה"
   hi:
-    one: "{count} खुला"
-    other: "{count} खुले"
+    one: "जाँचने के लिए {count}"
+    other: "जाँचने के लिए {count}"
   id:
-    other: "{count} terbuka"
+    other: "{count} perlu dicek"
   it:
-    one: "{count} aperto"
-    other: "{count} aperti"
+    one: "{count} da controllare"
+    other: "{count} da controllare"
   ja:
-    other: "未完了 {count}"
+    other: "要確認 {count} 件"
   ko:
-    other: "열림 {count}개"
+    other: "확인할 항목 {count}개"
   nl:
-    one: "{count} open"
-    other: "{count} open"
+    one: "{count} te bekijken"
+    other: "{count} te bekijken"
   pl:
-    one: "{count} otwarty"
-    few: "{count} otwarte"
-    many: "{count} otwartych"
-    other: "{count} otwartego"
+    one: "Do sprawdzenia: {count}"
+    few: "Do sprawdzenia: {count}"
+    many: "Do sprawdzenia: {count}"
+    other: "Do sprawdzenia: {count}"
   pt:
-    one: "{count} em aberto"
-    other: "{count} em aberto"
+    one: "{count} por verificar"
+    other: "{count} por verificar"
   pt-BR:
-    one: "{count} em aberto"
-    other: "{count} em aberto"
+    one: "{count} para conferir"
+    other: "{count} para conferir"
   pt-PT:
-    one: "{count} em aberto"
-    other: "{count} em aberto"
+    one: "{count} por verificar"
+    other: "{count} por verificar"
   ru:
-    one: "открыто: {count}"
-    few: "открыто: {count}"
-    many: "открыто: {count}"
-    other: "открыто: {count}"
+    one: "Проверить: {count}"
+    few: "Проверить: {count}"
+    many: "Проверить: {count}"
+    other: "Проверить: {count}"
   sv:
-    one: "{count} öppen"
-    other: "{count} öppna"
+    one: "{count} att granska"
+    other: "{count} att granska"
   sw:
-    one: "{count} wazi"
-    other: "{count} wazi"
+    one: "{count} za kukagua"
+    other: "{count} za kukagua"
   th:
-    other: "เปิดอยู่ {count}"
+    other: "รอตรวจดู {count} รายการ"
   tr:
-    one: "{count} açık"
-    other: "{count} açık"
+    one: "Bakılacak: {count}"
+    other: "Bakılacak: {count}"
   uk:
-    one: "відкрито: {count}"
-    few: "відкрито: {count}"
-    many: "відкрито: {count}"
-    other: "відкрито: {count}"
+    one: "Перевірити: {count}"
+    few: "Перевірити: {count}"
+    many: "Перевірити: {count}"
+    other: "Перевірити: {count}"
   vi:
-    other: "{count} đang mở"
+    other: "{count} mục cần xem"
   zh:
-    other: "{count} 项未完成"
+    other: "{count} 项待查看"
   zh-HK:
-    other: "{count} 項未完成"
+    other: "{count} 項待查看"
