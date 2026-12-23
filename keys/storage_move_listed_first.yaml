@@ -1,6 +1,7 @@
 description: "Moving storage, before anything is listed: Move starts it, and it asks again only when something needs a look"
 source: "What moves is listed first. If something needs a look, you’re asked before anything moves."
 platforms:
+  - linux
   - android
   - windows
 localizations:

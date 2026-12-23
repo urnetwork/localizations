@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on {holder}, a virtual machine the person runs in their own Google Cloud project {account}. Google Cloud is a product name."
 source: "On {holder}, your VM in Google Cloud project {account}"
 platforms:
+  - linux
   - android
   - site
   - windows

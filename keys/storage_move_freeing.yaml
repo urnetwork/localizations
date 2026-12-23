@@ -1,6 +1,7 @@
 description: "Moving storage: {name} was checked at its destination and is now being removed from {place}"
 source: "Freeing {name} on {place}"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

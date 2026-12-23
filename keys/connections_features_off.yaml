@@ -1,6 +1,7 @@
 description: "Settings > Connected services: connected, but the service did not allow every feature the person chose. {name} is its label"
 source: "{name} is connected, but the service didn’t allow everything you chose."
 platforms:
+  - linux
   - android
   - windows
 placeholders:

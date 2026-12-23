@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): part of what the screen shows (such as the migrations or the paired devices) could not be read; the reason follows in the app's own words."
 source: "Part of your storage couldn’t be read."
 platforms:
+  - linux
   - android
   - windows
 localizations:

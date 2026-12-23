@@ -1,6 +1,7 @@
 description: "Settings > Other devices: the revocation asks for a check of presence, and this device has no key for it"
 source: "This needs a presence check, and this device has no key for it. Use another device."
 platforms:
+  - linux
   - android
   - windows
 localizations:

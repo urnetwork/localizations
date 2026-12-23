@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on an indexer enclave, a sealed confidential machine, rented from the compute provider {provider} (a company name, such as Hippius)."
 source: "Your data lives on your indexer enclave, on its disk at {provider}. It’s sealed: {provider} sees its sizes and timing, never what’s in it."
 platforms:
+  - linux
   - android
   - site
   - windows

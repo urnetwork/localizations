@@ -1,6 +1,7 @@
 description: "The Support tab (S1 in DESIGN-UI.md). The dialog that asks before a message that was never sent is taken off this device. Its title is \"Discard this message?\"."
 source: "It wasn’t sent. Its text and files are removed from this device."
 platforms:
+  - linux
   - android
   - windows
 localizations:

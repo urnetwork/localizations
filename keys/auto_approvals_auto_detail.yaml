@@ -1,6 +1,7 @@
 description: "Settings > Automatic approvals: under \"Auto\". A check by a model on this device answers requests for the person"
 source: "A check on this device approves routine requests for you."
 platforms:
+  - linux
   - android
   - windows
 localizations:

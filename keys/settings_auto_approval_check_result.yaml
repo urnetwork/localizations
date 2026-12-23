@@ -1,6 +1,7 @@
 description: "A save returned an error and may have committed. The person must check the preference; Android never automatically retries it."
 source: "Check the current preference to see whether the change was saved."
 platforms:
+  - linux
   - android
   - windows
 localizations:

@@ -1,6 +1,7 @@
 description: "Settings > Other devices: asks before a device is revoked. {name} is the device"
 source: "Revoke {name}?"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

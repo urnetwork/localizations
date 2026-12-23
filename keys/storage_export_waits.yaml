@@ -1,6 +1,7 @@
 description: "Account > Storage: {device} holds the network's storage and is offline, so an export or a move waits for it"
 source: "Waiting for {device}"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

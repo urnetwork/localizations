@@ -1,6 +1,7 @@
 description: "Settings > Connected services: the agents no longer use the connection, but the service did not confirm that it ended its token. The person can still delete what is kept here"
 source: "It is off, but the service didn’t confirm that its access ended. You can still remove it here, then remove the access at the service."
 platforms:
+  - linux
   - android
   - windows
 localizations:

@@ -1,6 +1,7 @@
 description: "The Support tab (S1). Under \"Erase your record too?\". {entry} is the item's number, such as 100171."
 source: "Support deleted its copy of #{entry}. Your vault still holds your own record of it. Erasing can’t be undone."
 platforms:
+  - linux
   - android
   - windows
 placeholders:

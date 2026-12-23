@@ -1,6 +1,7 @@
 description: "Account > Storage, storage cap of a device that only keeps copies: what the cap does"
 source: "Copies used longest ago leave first. What waits to sync or is kept offline never does."
 platforms:
+  - linux
   - android
   - windows
 localizations:

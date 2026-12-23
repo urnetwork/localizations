@@ -1,6 +1,7 @@
 description: "The Support tab's settings for the person's AI agents, which may write to support under their own names. A switch: whether the agents may send messages to support."
 source: "Can write to support"
 platforms:
+  - linux
   - android
   - windows
 localizations:

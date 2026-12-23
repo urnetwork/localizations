@@ -1,6 +1,7 @@
 description: "What an agent asks to do: delete a DNS record"
 source: "Delete a DNS record"
 platforms:
+  - linux
   - android
   - windows
 localizations:

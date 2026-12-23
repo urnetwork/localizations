@@ -1,6 +1,7 @@
 description: "Account > Storage, storage cap of the device that holds the storage: what the cap does"
 source: "At the cap, new files, mail and history aren’t saved until there’s room. Reading and deleting still work."
 platforms:
+  - linux
   - android
   - windows
 localizations:

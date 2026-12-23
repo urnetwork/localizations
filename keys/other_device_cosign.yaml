@@ -1,6 +1,7 @@
 description: "Settings > Other devices: the revocation is signed here and another admin must sign it. {name} is the device"
 source: "Signed. {name} is paused until another admin signs."
 platforms:
+  - linux
   - android
   - windows
 placeholders:

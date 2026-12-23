@@ -1,6 +1,7 @@
 description: "The Support tab (S1). A sheet after an item was deleted at support: it asks whether to erase the person's own record of it too. The record is the copy their own devices keep in their vault."
 source: "Erase your record too?"
 platforms:
+  - linux
   - android
   - windows
 localizations:

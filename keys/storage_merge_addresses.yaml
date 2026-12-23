@@ -1,6 +1,7 @@
 description: "Moving storage, under \"Merge\" for the network's mail addresses"
 source: "Addresses from both. One that’s on both keeps the destination’s settings."
 platforms:
+  - linux
   - android
   - windows
 localizations:

@@ -1,6 +1,7 @@
 description: "Paired devices: asks before unpairing {device}"
 source: "Unpair {device}?"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

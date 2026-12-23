@@ -1,6 +1,7 @@
 description: "Settings > Connected services: a connection was ended. {name} is its label"
 source: "{name} is disconnected."
 platforms:
+  - linux
   - android
   - windows
 placeholders:

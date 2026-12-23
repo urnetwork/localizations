@@ -1,6 +1,7 @@
 description: "What an agent asks to do: listen on a network port"
 source: "Open a port"
 platforms:
+  - linux
   - android
   - windows
 localizations:

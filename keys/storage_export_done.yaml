@@ -1,6 +1,7 @@
 description: "Account > Storage, Export: it is done; {size} is how much was written"
 source: "Exported · {size}"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

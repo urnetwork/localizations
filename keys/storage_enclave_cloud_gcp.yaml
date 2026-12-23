@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on a confidential VM (a sealed machine) in the person's own Google Cloud project {account}. Google Cloud and Google are product and company names."
 source: "Your data lives on your confidential VM in Google Cloud project {account}. It’s sealed: Google sees its sizes and timing, never what’s in it."
 platforms:
+  - linux
   - android
   - site
   - windows

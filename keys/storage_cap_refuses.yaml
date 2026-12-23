@@ -1,6 +1,7 @@
 description: "Account > Storage, storage cap of the device that holds the storage: the chosen cap is below what is used"
 source: "That’s less than is used now. New files, mail and history aren’t saved until there’s room. Nothing is deleted."
 platforms:
+  - linux
   - android
   - windows
 localizations:

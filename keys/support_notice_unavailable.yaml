@@ -1,6 +1,7 @@
 description: "The Support tab's notice of who reads what is sent to support (S3 in DESIGN-UI.md), shown whole before the first message and whenever its facts change. The notice's own text comes from a signed policy, not from here. In place of the message field: the notice could not be read, and nothing may be sent without it."
 source: "Support’s notice can’t be read right now, so nothing can be sent."
 platforms:
+  - linux
   - android
   - windows
 localizations:

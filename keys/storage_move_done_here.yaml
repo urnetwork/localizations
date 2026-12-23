@@ -1,6 +1,7 @@
 description: "Moving storage, done: {size} is how much moved to the device the app runs on; storage_move_done is the same with a name"
 source: "Moved {size} to this device"
 platforms:
+  - linux
   - android
   - windows
 placeholders:
