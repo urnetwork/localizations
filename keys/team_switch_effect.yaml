@@ -1,0 +1,39 @@
+description: "Team (A3): what going to another of the person’s networks does here. {network} is the name of the one that is open now."
+source: "This signs you out of {network} on this device. You can switch back."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: network
+    type: string
+localizations:
+  ar: "سيؤدي هذا إلى تسجيل خروجك من {network} على هذا الجهاز. يمكنك العودة لاحقًا."
+  cs: "Tím se na tomto zařízení odhlásíte ze sítě {network}. Můžete se přepnout zpět."
+  de: "Damit wirst du auf diesem Gerät von {network} abgemeldet. Du kannst zurückwechseln."
+  el: "Έτσι αποσυνδέεστε από το {network} σε αυτή τη συσκευή. Μπορείτε να επιστρέψετε."
+  en: "This signs you out of {network} on this device. You can switch back."
+  es: "Esto cierra tu sesión en {network} en este dispositivo. Puedes volver a cambiar."
+  es-419: "Esto cierra tu sesión en {network} en este dispositivo. Puedes volver a cambiar."
+  es-MX: "Esto cierra tu sesión en {network} en este dispositivo. Puedes volver a cambiar."
+  fa: "با این کار در این دستگاه از {network} خارج می‌شوید. می‌توانید برگردید."
+  fr: "Cela vous déconnecte de {network} sur cet appareil. Vous pourrez y revenir."
+  he: "הפעולה תנתק אתכם מ־{network} במכשיר הזה. אפשר לעבור חזרה."
+  hi: "इससे आप इस डिवाइस पर {network} से साइन आउट हो जाएँगे। आप वापस बदल सकते हैं।"
+  id: "Ini mengeluarkan Anda dari {network} di perangkat ini. Anda bisa beralih kembali."
+  it: "Verrai disconnesso da {network} su questo dispositivo. Potrai tornare indietro."
+  ja: "このデバイスで {network} からサインアウトします。後で切り替えて戻せます。"
+  ko: "이 기기에서 {network}에서 로그아웃됩니다. 다시 전환할 수 있습니다."
+  nl: "Hiermee word je op dit apparaat afgemeld bij {network}. Je kunt terugwisselen."
+  pl: "Spowoduje to wylogowanie z sieci {network} na tym urządzeniu. Możesz przełączyć się z powrotem."
+  pt: "Isto termina a sua sessão em {network} neste dispositivo. Pode voltar a mudar."
+  pt-BR: "Isso encerra sua sessão em {network} neste dispositivo. Você pode voltar depois."
+  pt-PT: "Isto termina a sua sessão em {network} neste dispositivo. Pode voltar a mudar."
+  ru: "Вы выйдете из {network} на этом устройстве. Можно переключиться обратно."
+  sv: "Det här loggar ut dig från {network} på den här enheten. Du kan byta tillbaka."
+  sw: "Hii itakuondoa kwenye {network} kwenye kifaa hiki. Unaweza kurudi."
+  th: "การดำเนินการนี้จะลงชื่อคุณออกจาก {network} บนอุปกรณ์นี้ คุณสลับกลับได้"
+  tr: "Bu işlem, bu cihazda {network} oturumunuzu kapatır. Geri geçebilirsiniz."
+  uk: "Це завершить ваш сеанс у {network} на цьому пристрої. Можна перемкнутися назад."
+  vi: "Thao tác này sẽ đăng xuất bạn khỏi {network} trên thiết bị này. Bạn có thể chuyển lại."
+  zh: "这会在此设备上退出 {network}。你可以再切换回来。"
+  zh-HK: "這會在此裝置上登出 {network}。你可以再切換回來。"
