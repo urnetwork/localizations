@@ -1,8 +1,11 @@
 description: "Pending approvals and Other devices: why it is asked for, or why a device is taken away"
 source: "Reason"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "السبب"
   cs: "Důvod"

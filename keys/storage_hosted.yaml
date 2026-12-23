@@ -1,8 +1,11 @@
 description: "Account > Storage: the storage a compute plan or Team keeps for the network"
 source: "Hosted storage"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تخزين مستضاف"
   cs: "Hostované úložiště"

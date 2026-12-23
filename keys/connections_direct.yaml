@@ -1,8 +1,11 @@
 description: "Settings > Connected services, one connection: the service sees the person's own network address, since this traffic does not go through URnetwork"
 source: "Direct, from your own IP address"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مباشر، بعنوان IP الخاص بك"
   cs: "Přímé, z vaší IP adresy"

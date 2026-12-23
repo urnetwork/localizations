@@ -1,8 +1,11 @@
 description: "Label for the computer or service hosting the selected agent."
 source: "Host"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المضيف"
   cs: "Hostitel"

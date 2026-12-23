@@ -1,8 +1,11 @@
 description: "Account Settings, native calendar write approval card. Calendar link"
 source: "Calendar link"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رابط التقويم"
   cs: "Propojení kalendáře"

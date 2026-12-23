@@ -1,8 +1,11 @@
 description: "Android Settings L18 other-device revocation review. Active"
 source: "Active"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "نشط"
   cs: "Aktivní"

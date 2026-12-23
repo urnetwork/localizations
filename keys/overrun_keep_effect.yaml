@@ -1,10 +1,9 @@
 description: "Asking before a choice about a company that sells answers of AI models (T60 in DESIGN-UI.md): what happens after the network's admin chose to keep using it, or to use it again; {provider} is its name."
-source: "Your network's calls can go to {provider}. If one charges past a budget again, you're told."
+source: "Your network’s calls can go to {provider}. If one charges past a budget again, you’re told."
 platforms:
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 placeholders:
   - name: provider
@@ -14,7 +13,7 @@ localizations:
   cs: "Volání vaší sítě mohou jít k {provider}. Pokud některé znovu překročí rozpočet, dozvíte se to."
   de: "Aufrufe Ihres Netzwerks können an {provider} gehen. Überschreitet einer erneut ein Budget, werden Sie informiert."
   el: "Οι κλήσεις του δικτύου σας μπορούν να πηγαίνουν στον {provider}. Αν κάποια ξεπεράσει ξανά έναν προϋπολογισμό, θα ενημερωθείτε."
-  en: "Your network's calls can go to {provider}. If one charges past a budget again, you're told."
+  en: "Your network’s calls can go to {provider}. If one charges past a budget again, you’re told."
   es: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."
   es-419: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."
   es-MX: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."

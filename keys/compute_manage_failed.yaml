@@ -1,10 +1,9 @@
 description: "Compute balance (T7 and T63 in DESIGN-UI.md), after a compute plan is paid for while an older subscription still renews in another store: when the store's page of subscriptions could not be opened."
-source: "That page didn't open. Try again."
+source: "That page didn’t open. Try again."
 platforms:
   - android
   - apple
   - windows
-  - linux
   - web
   - site
 table: Sidecar
@@ -13,7 +12,7 @@ localizations:
   cs: "Stránka se neotevřela. Zkuste to znovu."
   de: "Die Seite wurde nicht geöffnet. Versuche es erneut."
   el: "Η σελίδα δεν άνοιξε. Δοκιμάστε ξανά."
-  en: "That page didn't open. Try again."
+  en: "That page didn’t open. Try again."
   es: "La página no se ha abierto. Inténtalo de nuevo."
   es-419: "La página no se abrió. Inténtalo de nuevo."
   es-MX: "La página no se abrió. Inténtalo de nuevo."

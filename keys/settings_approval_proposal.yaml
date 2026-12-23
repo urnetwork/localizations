@@ -1,8 +1,11 @@
 description: "Account Settings, pending approvals for the enrolled device. Proposal ID"
 source: "Proposal ID"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "معرّف الاقتراح"
   cs: "ID návrhu"

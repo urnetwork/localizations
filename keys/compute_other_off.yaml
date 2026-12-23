@@ -1,10 +1,9 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after a new plan was paid for, a line for the older plan of another store. {plan} is the older plan's name and {current} the new one's."
-source: "{plan} won't renew. Its paid days are added to {current}."
+source: "{plan} won’t renew. Its paid days are added to {current}."
 platforms:
   - android
   - apple
   - windows
-  - linux
   - web
   - site
 table: Sidecar
@@ -18,7 +17,7 @@ localizations:
   cs: "{plan} se neobnoví. Jeho zaplacené dny se přičtou k tarifu {current}."
   de: "{plan} verlängert sich nicht. Die bezahlten Tage werden {current} gutgeschrieben."
   el: "Το {plan} δεν θα ανανεωθεί. Οι πληρωμένες ημέρες του προστίθενται στο {current}."
-  en: "{plan} won't renew. Its paid days are added to {current}."
+  en: "{plan} won’t renew. Its paid days are added to {current}."
   es: "{plan} no se renovará. Sus días pagados se añaden a {current}."
   es-419: "{plan} no se renovará. Sus días pagados se agregan a {current}."
   es-MX: "{plan} no se renovará. Sus días pagados se agregan a {current}."

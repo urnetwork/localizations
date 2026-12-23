@@ -1,8 +1,11 @@
 description: "The Bot tab's models page and Settings > Memory (T28 to T31 in DESIGN-UI.md): a stronger mentor model for hard steps, and the notes the bot keeps about the member. Under a memory note's field: the text can't be saved because it is over the size limit or has nothing in it."
 source: "Too long, or empty."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "طويل جدًا أو فارغ."
   cs: "Příliš dlouhé nebo prázdné."
