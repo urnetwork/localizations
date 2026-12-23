@@ -1,6 +1,7 @@
-description: "Restore-purchases outcome: the App Store sync failed (e.g. the user cancelled the credentials prompt or the store was unreachable) and no entitlement was found locally (Shared/ViewModels/AppStoreSubscriptionManager.swift)."
+description: "Restore-purchases outcome: the store could not be read (e.g. on apple the user cancelled the credentials prompt) and no purchase was found locally, or on android the server gave no answer yet (Shared/ViewModels/AppStoreSubscriptionManager.swift)."
 source: "Couldn't restore purchases. Please try again."
 platforms:
+  - android
   - apple
 localizations:
   ar: "تعذّرت استعادة المشتريات. يرجى المحاولة مرة أخرى."
