@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A wait holds this entire run."
 source: "Run"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تشغيل"

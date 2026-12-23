@@ -1,6 +1,7 @@
 description: "An export or a move that this phone runs itself: it goes on only while the app is open"
 source: "It runs while the app is open, and goes on when you open it again."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يستمر ما دام التطبيق مفتوحًا، ويُستأنف حين تفتحه مجددًا."

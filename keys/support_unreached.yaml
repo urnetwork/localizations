@@ -1,6 +1,7 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the conversation: the service did not answer, and a message sent now waits on the device until it does."
 source: "Couldn’t reach support. What you send now waits on this device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّر الوصول إلى الدعم. ما ترسله الآن ينتظر على هذا الجهاز."

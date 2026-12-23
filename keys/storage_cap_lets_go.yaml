@@ -1,6 +1,7 @@
 description: "Account > Storage, storage cap of a device that only keeps copies: the chosen cap is below what is used"
 source: "That’s less than is used now, so copies used longest ago leave this device. What waits to sync or is kept offline stays."
 platforms:
+  - linux
   - android
 localizations:
   ar: "هذا أقل من المستخدم الآن، لذا ستُزال النسخ الأقدم استخدامًا من هذا الجهاز. لا يُزال أبدًا ما ينتظر المزامنة أو ما أبقيته متاحًا دون اتصال."

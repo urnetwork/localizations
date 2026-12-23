@@ -1,6 +1,7 @@
 description: "An older detector requires a scan of already held entries."
 source: "Checking older history on this device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "جارٍ التحقق من السجل السابق على هذا الجهاز."

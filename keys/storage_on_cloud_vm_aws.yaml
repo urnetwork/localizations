@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on {holder}, a virtual machine the person runs in their own AWS account {account}. AWS is a product name."
 source: "On {holder}, your VM in AWS account {account}"
 platforms:
+  - linux
   - android
   - site
 placeholders:

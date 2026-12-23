@@ -1,6 +1,7 @@
 description: "Settings > Automatic approvals: the network's admins let the check decide nothing, whatever this person chose"
 source: "Your network doesn’t allow automatic approvals. You are always asked."
 platforms:
+  - linux
   - android
 localizations:
   ar: "شبكتك لا تسمح بالموافقات التلقائية، لذا يصلك كل طلب."

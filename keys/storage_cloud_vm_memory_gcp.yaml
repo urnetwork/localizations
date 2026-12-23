@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md), under the line naming the person's Google Cloud VM that holds their data: what Google Cloud can and cannot see. Google Cloud is a product name."
 source: "Google Cloud can read that VM's memory, as any rented server's, while what it stores stays sealed."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يمكن لـ Google Cloud قراءة ذاكرة ذلك الجهاز الافتراضي، كأي خادم مستأجر، بينما يبقى ما يخزّنه مختومًا."

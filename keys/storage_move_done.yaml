@@ -1,6 +1,7 @@
 description: "Moving storage, done: {size} is how much moved, {place} is where it is now"
 source: "Moved {size} to {place}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: size

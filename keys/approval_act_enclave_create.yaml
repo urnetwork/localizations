@@ -1,6 +1,7 @@
 description: "What an agent asks to do: create an enclave, a protected computer that runs work"
 source: "Create an enclave"
 platforms:
+  - linux
   - android
 localizations:
   ar: "إنشاء بيئة معزولة"

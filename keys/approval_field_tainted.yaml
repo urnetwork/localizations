@@ -1,6 +1,7 @@
 description: "Pending approvals, one item: whether the agent read content from outside, which may have misled it. The value is Yes or No"
 source: "Read outside content"
 platforms:
+  - linux
   - android
 localizations:
   ar: "قرأ محتوى خارجيًا"

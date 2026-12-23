@@ -1,6 +1,7 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A small label above a message on the person's side, beside the name of what sent it: one of the person's AI agents wrote it, and the person approved sending it."
 source: "sent by agent · approved by you"
 platforms:
+  - linux
   - android
 localizations:
   ar: "أرسله وكيل · وافقت عليه"

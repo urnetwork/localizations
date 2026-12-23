@@ -1,6 +1,7 @@
 description: "Moving storage, under \"Merge\" for files"
 source: "Everything from both. Where both changed the same thing, both versions are kept."
 platforms:
+  - linux
   - android
 localizations:
   ar: "كل ما في الاثنين. حيث غيّر كلاهما الشيء نفسه، تبقى النسختان."

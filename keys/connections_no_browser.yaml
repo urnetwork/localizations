@@ -1,6 +1,7 @@
 description: "Settings > Connected services: this app cannot open the sign-in of a service"
 source: "This app can’t open a service’s sign-in. Connect it from another device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا يمكن لهذا التطبيق فتح تسجيل الدخول إلى خدمة. اربطها من جهاز آخر."

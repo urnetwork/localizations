@@ -1,6 +1,7 @@
 description: "Android notification channel for the connection reminders, which the user can mute on its own in the system settings."
 source: "Reminders"
 platforms:
+  - linux
   - android
 localizations:
   en: "Reminders"

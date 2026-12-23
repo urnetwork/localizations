@@ -1,6 +1,7 @@
 description: "Account > Storage: when a provider deletes the storage, or a plan's hosted storage ends, unless it was moved before; {date} is a date"
 source: "This storage ends on {date} unless you move it"
 platforms:
+  - linux
   - android
 placeholders:
   - name: date

@@ -1,6 +1,7 @@
 description: "Account > Storage, where the data lives when no backup holds it: each device keeps its own"
 source: "Your data lives on your devices."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعيش بياناتك على أجهزتك."

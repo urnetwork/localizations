@@ -1,6 +1,7 @@
 description: "Account Settings, pending approvals for the enrolled device. This request needs a device with a presence key."
 source: "This request needs a device with a presence key."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يتطلب هذا الطلب جهازًا بمفتاح للتحقق من الحضور."

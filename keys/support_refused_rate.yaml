@@ -1,6 +1,7 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the message did not go, and stays there to send again. The person reached the hourly or daily limit on messages."
 source: "You’ve sent a lot of messages. Try again later."
 platforms:
+  - linux
   - android
 localizations:
   ar: "أرسلت رسائل كثيرة. حاول مرة أخرى لاحقًا."

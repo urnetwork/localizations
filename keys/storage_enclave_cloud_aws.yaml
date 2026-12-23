@@ -1,6 +1,7 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on a confidential VM (a sealed machine) in the person's own AWS account {account}. AWS and Amazon are product and company names."
 source: "Your data lives on your confidential VM in AWS account {account}. It's sealed: Amazon sees its sizes and timing, never what's in it."
 platforms:
+  - linux
   - android
   - site
 placeholders:

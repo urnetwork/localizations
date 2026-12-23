@@ -1,6 +1,7 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The sheet's button: adds what the person checked to the message. {count} is the number."
 source: "Add {count} items"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

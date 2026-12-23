@@ -1,6 +1,7 @@
 description: "What an agent asks to do: send mail to a server whose identity could not be verified"
 source: "Send mail to an unverified server"
 platforms:
+  - linux
   - android
 localizations:
   ar: "إرسال بريد إلى خادم لم يتم التحقق منه"

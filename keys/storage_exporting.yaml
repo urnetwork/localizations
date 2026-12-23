@@ -1,6 +1,7 @@
 description: "Account > Storage, the Export row while it runs; {size} is how much was written so far"
 source: "Copying · {size}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: size

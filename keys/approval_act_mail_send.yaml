@@ -1,6 +1,7 @@
 description: "What an agent asks to do: send an email"
 source: "Send an email"
 platforms:
+  - linux
   - android
 localizations:
   ar: "إرسال رسالة بريد"

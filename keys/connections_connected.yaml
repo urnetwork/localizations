@@ -1,6 +1,7 @@
 description: "Settings > Connected services: a service was connected. {name} is its label"
 source: "{name} is connected."
 platforms:
+  - linux
   - android
 placeholders:
   - name: name
