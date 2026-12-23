@@ -3,6 +3,7 @@ source: "{count} unread replies from support"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int

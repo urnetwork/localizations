@@ -3,6 +3,7 @@ source: "Admin. Mail to {postmaster} and {abuse} lands here."
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: postmaster
