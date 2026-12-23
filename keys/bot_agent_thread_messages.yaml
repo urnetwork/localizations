@@ -3,6 +3,8 @@ source: "{count} messages"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

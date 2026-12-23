@@ -2,6 +2,8 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "Nothing was sent"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُرسل شيء"
   cs: "Nic nebylo odesláno"

@@ -3,6 +3,8 @@ source: "The seller says it’s in {region}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: region
     type: string

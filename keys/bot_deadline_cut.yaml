@@ -3,6 +3,8 @@ source: "{step} moved to later"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: step
     type: string

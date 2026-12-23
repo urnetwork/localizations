@@ -3,6 +3,8 @@ source: "{name}, your enclave"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

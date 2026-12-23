@@ -3,6 +3,8 @@ source: "{count} new secrets in run {run}: redact them from history?"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

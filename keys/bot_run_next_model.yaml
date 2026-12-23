@@ -3,6 +3,8 @@ source: "The next session starts on {model}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

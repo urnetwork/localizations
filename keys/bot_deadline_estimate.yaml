@@ -3,6 +3,8 @@ source: "First pass in about {time}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

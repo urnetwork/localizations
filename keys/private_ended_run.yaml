@@ -2,6 +2,8 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "The run ended, or it changed what it asked for."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "انتهى التشغيل، أو تغيّر ما يطلبه."
   cs: "Spuštění skončilo nebo se změnilo, o co žádá."

@@ -3,6 +3,8 @@ source: "The archive takes {size}."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string

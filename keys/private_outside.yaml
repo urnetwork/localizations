@@ -3,6 +3,8 @@ source: "This run read outside content. Check the destination."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قرأت عملية التشغيل هذه محتوى خارجيًا. تحقق من الوجهة."
   cs: "Při tomto spuštění se četl externí obsah. Zkontrolujte cíl."
