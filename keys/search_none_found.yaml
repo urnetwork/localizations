@@ -1,5 +1,5 @@
 description: "A search in one of the app's lists found nothing: the member's files, the skills an AI agent can use, or the items of a step of its plan. The words that were searched."
-source: "Nothing matches \"{query}\"."
+source: "Nothing matches “{query}”."
 platforms:
   - android
 placeholders:
@@ -10,7 +10,7 @@ localizations:
   cs: "Výrazu „{query}“ nic neodpovídá."
   de: "Nichts passt zu „{query}“."
   el: "Τίποτα δεν ταιριάζει με «{query}»."
-  en: "Nothing matches \"{query}\"."
+  en: "Nothing matches “{query}”."
   es: "Nada coincide con «{query}»."
   es-419: "Nada coincide con «{query}»."
   es-MX: "Nada coincide con «{query}»."
@@ -22,7 +22,7 @@ localizations:
   it: "Nulla corrisponde a «{query}»."
   ja: "「{query}」に一致するものはありません。"
   ko: "‘{query}’에 해당하는 항목이 없습니다."
-  nl: "Niets komt overeen met \"{query}\"."
+  nl: "Niets komt overeen met “{query}”."
   pl: "Nic nie pasuje do „{query}”."
   pt: "Nada corresponde a “{query}”."
   pt-BR: "Nada corresponde a “{query}”."
