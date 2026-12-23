@@ -1,0 +1,42 @@
+description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: in a model file's line: how much memory the device needs to run it. {size} is a size, such as 6 GB."
+source: "Needs {size} of memory"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يحتاج إلى {size} من الذاكرة"
+  cs: "Potřebuje {size} paměti"
+  de: "Braucht {size} Arbeitsspeicher"
+  el: "Χρειάζεται {size} μνήμης"
+  en: "Needs {size} of memory"
+  es: "Necesita {size} de memoria"
+  es-419: "Necesita {size} de memoria"
+  es-MX: "Necesita {size} de memoria"
+  fa: "به {size} حافظه نیاز دارد"
+  fr: "Nécessite {size} de mémoire"
+  he: "דורש {size} זיכרון"
+  hi: "{size} मेमोरी चाहिए"
+  id: "Perlu memori {size}"
+  it: "Richiede {size} di memoria"
+  ja: "メモリ {size} が必要"
+  ko: "메모리 {size} 필요"
+  nl: "Heeft {size} geheugen nodig"
+  pl: "Wymaga {size} pamięci"
+  pt: "Precisa de {size} de memória"
+  pt-BR: "Precisa de {size} de memória"
+  pt-PT: "Precisa de {size} de memória"
+  ru: "Нужно {size} памяти"
+  sv: "Behöver {size} minne"
+  sw: "Inahitaji kumbukumbu ya {size}"
+  th: "ต้องใช้หน่วยความจำ {size}"
+  tr: "{size} bellek gerekir"
+  uk: "Потрібно {size} пам’яті"
+  vi: "Cần {size} bộ nhớ"
+  zh: "需要 {size} 内存"
+  zh-HK: "需要 {size} 記憶體"
