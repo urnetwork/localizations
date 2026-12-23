@@ -2,6 +2,8 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Context in use: {used} of {window} tokens"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: string

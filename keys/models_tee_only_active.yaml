@@ -2,6 +2,8 @@ description: "Reason an attached session cannot receive a task. TEE means truste
 source: "TEE only is on"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "وضع TEE فقط مفعّل"
   cs: "Je zapnutý režim Pouze TEE"

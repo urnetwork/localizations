@@ -3,6 +3,8 @@ source: "{count} open"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

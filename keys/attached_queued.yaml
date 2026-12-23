@@ -2,6 +2,8 @@ description: "A task sent from Bot to an attached session on a device. Queued."
 source: "Queued"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "في الانتظار"
   cs: "Ve frontě"

@@ -2,6 +2,8 @@ description: "The Bot terminal displays cumulative mentor consultations on the u
 source: "Mentor × {count}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

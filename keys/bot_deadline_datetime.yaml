@@ -2,6 +2,8 @@ description: "The Bot tab shows the run's deadline. The local date and time in t
 source: "Date and time ({zone})"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: zone
     type: string

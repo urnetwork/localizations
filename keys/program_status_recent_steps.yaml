@@ -3,6 +3,8 @@ source: "{count} done in {hours} h"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

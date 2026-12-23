@@ -2,6 +2,8 @@ description: "Bot thread review (T35 through T37). Number of distinct open items
 source: "{count} open"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

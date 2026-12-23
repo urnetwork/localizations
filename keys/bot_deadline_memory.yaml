@@ -2,6 +2,8 @@ description: "The Bot tab shows the run's deadline. Used and total memory on one
 source: "RAM {used} / {total}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: string

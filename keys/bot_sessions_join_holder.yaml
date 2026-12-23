@@ -2,6 +2,8 @@ description: "Android Bot T9 and T2. Identify the active session owner. {holder}
 source: "In use on {holder}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string

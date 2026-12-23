@@ -2,6 +2,8 @@ description: "The Bot tab shows the run's deadline. The local date and time the 
 source: "Due {time}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

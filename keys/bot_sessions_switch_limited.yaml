@@ -2,6 +2,8 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "It holds data under limited use, so it goes on marked limited use."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تحتوي على بيانات خاضعة للاستخدام المحدود، لذا تستمر موسومة بالاستخدام المحدود."
   cs: "Obsahuje data s omezeným použitím, a proto pokračuje s označením omezené použití."

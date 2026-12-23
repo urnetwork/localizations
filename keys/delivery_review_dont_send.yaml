@@ -2,6 +2,8 @@ description: "Deny one delivery held after a failed independent review."
 source: "Don’t send"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "عدم الإرسال"
   cs: "Neodesílat"

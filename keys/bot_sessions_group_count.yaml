@@ -2,6 +2,8 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). A session results group
 source: "{group} ({count})"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: group
     type: string

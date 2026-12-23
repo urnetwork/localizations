@@ -2,6 +2,8 @@ description: "The Bot tab shows the run's deadline. How long the clock has overr
 source: "Overdue {time}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string
