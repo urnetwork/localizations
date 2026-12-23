@@ -1,0 +1,38 @@
+description: "Settings > Connected services: a connection was ended. {name} is its label"
+source: "{name} is disconnected."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم فصل {name}."
+  cs: "{name} odpojeno."
+  de: "{name} ist getrennt."
+  el: "Αποσυνδέθηκε: {name}."
+  en: "{name} is disconnected."
+  es: "{name} se desconectó."
+  es-419: "{name} se desconectó."
+  es-MX: "{name} se desconectó."
+  fa: "اتصال {name} قطع شد."
+  fr: "{name} est déconnecté."
+  he: "{name} נותק."
+  hi: "{name} डिसकनेक्ट हो गया।"
+  id: "{name} terputus."
+  it: "{name} è scollegato."
+  ja: "{name}の連携を解除しました。"
+  ko: "{name} 연결이 해제되었습니다."
+  nl: "{name} is ontkoppeld."
+  pl: "Odłączono: {name}."
+  pt: "{name} foi desligado."
+  pt-BR: "{name} foi desligado."
+  pt-PT: "{name} foi desligado."
+  ru: "{name}: отключено."
+  sv: "{name} är frånkopplad."
+  sw: "{name} imetenganishwa."
+  th: "ยกเลิกการเชื่อมต่อ {name} แล้ว"
+  tr: "{name} bağlantısı kesildi."
+  uk: "{name}: від’єднано."
+  vi: "Đã ngắt kết nối {name}."
+  zh: "{name} 已断开。"
+  zh-HK: "{name} 已中斷連接。"

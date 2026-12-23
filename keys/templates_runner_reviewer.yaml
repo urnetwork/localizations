@@ -1,0 +1,38 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The heading of one of several AI reviewers, by number."
+source: "Reviewer {number}"
+platforms:
+  - android
+placeholders:
+  - name: number
+    type: string
+localizations:
+  ar: "المراجع {number}"
+  cs: "Kontrolor {number}"
+  de: "Prüfer {number}"
+  el: "Ελεγκτής {number}"
+  en: "Reviewer {number}"
+  es: "Revisor {number}"
+  es-419: "Revisor {number}"
+  es-MX: "Revisor {number}"
+  fa: "بازبین {number}"
+  fr: "Vérificateur {number}"
+  he: "בודק {number}"
+  hi: "समीक्षक {number}"
+  id: "Peninjau {number}"
+  it: "Revisore {number}"
+  ja: "レビュアー {number}"
+  ko: "검토자 {number}"
+  nl: "Beoordelaar {number}"
+  pl: "Recenzent {number}"
+  pt: "Revisor {number}"
+  pt-BR: "Revisor {number}"
+  pt-PT: "Revisor {number}"
+  ru: "Проверяющий {number}"
+  sv: "Granskare {number}"
+  sw: "Mkaguzi {number}"
+  th: "ผู้ตรวจสอบ {number}"
+  tr: "İnceleyen {number}"
+  uk: "Перевіряльник {number}"
+  vi: "Người đánh giá {number}"
+  zh: "审核者 {number}"
+  zh-HK: "審核者 {number}"

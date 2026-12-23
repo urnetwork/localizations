@@ -1,0 +1,38 @@
+description: "The Bot tab's models page and Settings > Memory (T28 to T31 in DESIGN-UI.md): a stronger mentor model for hard steps, and the notes the bot keeps about the member. A price or a count that is an estimate for the whole month, for example \"$12.40, projected\"."
+source: "{amount}, projected"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount}، تقدير متوقع"
+  cs: "{amount}, odhad"
+  de: "{amount}, geschätzt"
+  el: "{amount}, εκτίμηση"
+  en: "{amount}, projected"
+  es: "{amount}, estimado"
+  es-419: "{amount}, estimado"
+  es-MX: "{amount}, estimado"
+  fa: "{amount}، پیش‌بینی‌شده"
+  fr: "{amount}, estimation"
+  he: "{amount}, תחזית"
+  hi: "{amount}, अनुमानित"
+  id: "{amount}, perkiraan"
+  it: "{amount}, stima"
+  ja: "{amount}（見込み）"
+  ko: "{amount}, 예상"
+  nl: "{amount}, geschat"
+  pl: "{amount}, prognoza"
+  pt: "{amount}, estimativa"
+  pt-BR: "{amount}, estimativa"
+  pt-PT: "{amount}, estimativa"
+  ru: "{amount}, прогноз"
+  sv: "{amount}, uppskattat"
+  sw: "{amount}, makadirio"
+  th: "{amount} (คาดการณ์)"
+  tr: "{amount}, tahmini"
+  uk: "{amount}, прогноз"
+  vi: "{amount}, dự kiến"
+  zh: "{amount}（预计）"
+  zh-HK: "{amount}（預計）"

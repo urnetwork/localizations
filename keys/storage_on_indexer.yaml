@@ -3,6 +3,7 @@ source: "On {holder}, your store indexer"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: holder
     type: string

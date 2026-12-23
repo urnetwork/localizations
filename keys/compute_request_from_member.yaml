@@ -1,0 +1,43 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: in an admin's list of requests, from a member whose name isn't known. {plan} is a plan's name, such as Compute Mini."
+source: "A member asks for {plan}"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+localizations:
+  ar: "يطلب أحد الأعضاء خطة {plan}"
+  cs: "Člen žádá o {plan}"
+  de: "Ein Mitglied bittet um {plan}"
+  el: "Ένα μέλος ζητά {plan}"
+  en: "A member asks for {plan}"
+  es: "Un miembro pide {plan}"
+  es-419: "Un miembro pide {plan}"
+  es-MX: "Un miembro pide {plan}"
+  fa: "یک عضو درخواست {plan} دارد"
+  fr: "Un membre demande {plan}"
+  he: "חבר ברשת מבקש {plan}"
+  hi: "एक सदस्य ने {plan} माँगा है"
+  id: "Seorang anggota meminta {plan}"
+  it: "Un membro chiede {plan}"
+  ja: "メンバーが {plan} を希望しています"
+  ko: "구성원이 {plan} 요청"
+  nl: "Een lid vraagt om {plan}"
+  pl: "Członek prosi o {plan}"
+  pt: "Um membro pede {plan}"
+  pt-BR: "Um membro pede {plan}"
+  pt-PT: "Um membro pede {plan}"
+  ru: "Участник просит {plan}"
+  sv: "En medlem ber om {plan}"
+  sw: "Mwanachama anaomba {plan}"
+  th: "สมาชิกคนหนึ่งขอ {plan}"
+  tr: "Bir üye {plan} istiyor"
+  uk: "Учасник просить {plan}"
+  vi: "Một thành viên đề nghị {plan}"
+  zh: "一位成员请求 {plan}"
+  zh-HK: "一位成員請求 {plan}"

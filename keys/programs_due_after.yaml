@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A schedule's time limit in a line, for example \"Due 2 hours after it starts\"."
+source: "Due {time} after it starts"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "الموعد النهائي بعد {time} من البدء"
+  cs: "Termín: {time} po spuštění"
+  de: "Fällig {time} nach dem Start"
+  el: "Προθεσμία: {time} μετά την έναρξη"
+  en: "Due {time} after it starts"
+  es: "Plazo: {time} después de empezar"
+  es-419: "Plazo: {time} después de empezar"
+  es-MX: "Plazo: {time} después de empezar"
+  fa: "مهلت: {time} پس از شروع"
+  fr: "Échéance : {time} après le début"
+  he: "מועד סיום: {time} אחרי ההתחלה"
+  hi: "समय सीमा: शुरू होने के {time} बाद"
+  id: "Tenggat {time} setelah mulai"
+  it: "Scadenza: {time} dopo l’avvio"
+  ja: "開始から {time} 後が期限"
+  ko: "시작하고 {time} 후 마감"
+  nl: "Klaar {time} na de start"
+  pl: "Termin: {time} po rozpoczęciu"
+  pt: "Prazo: {time} após o início"
+  pt-BR: "Prazo: {time} após o início"
+  pt-PT: "Prazo: {time} após o início"
+  ru: "Срок после запуска: {time}"
+  sv: "Ska vara klart {time} efter start"
+  sw: "Kikomo ni {time} baada ya kuanza"
+  th: "กำหนดส่ง {time} หลังจากเริ่ม"
+  tr: "Başladıktan sonra {time} içinde bitmeli"
+  uk: "Термін після запуску: {time}"
+  vi: "Thời hạn: {time} sau khi bắt đầu"
+  zh: "启动后 {time} 截止"
+  zh-HK: "啟動後 {time} 截止"

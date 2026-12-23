@@ -1,0 +1,38 @@
+description: "Team, audit log (TM7). Nothing could be delivered to this webhook since {time}."
+source: "Failing since {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يفشل منذ {time}"
+  cs: "Selhává od: {time}"
+  de: "Fehlerhaft seit: {time}"
+  el: "Αποτυγχάνει από: {time}"
+  en: "Failing since {time}"
+  es: "Falla desde: {time}"
+  es-419: "Falla desde: {time}"
+  es-MX: "Falla desde: {time}"
+  fa: "ناموفق از: {time}"
+  fr: "En échec depuis : {time}"
+  he: "נכשל מאז: {time}"
+  hi: "{time} से विफल"
+  id: "Gagal sejak: {time}"
+  it: "Non riesce da: {time}"
+  ja: "失敗が続いています（{time} から）"
+  ko: "{time}부터 실패"
+  nl: "Mislukt sinds: {time}"
+  pl: "Nie działa od: {time}"
+  pt: "Com falhas desde: {time}"
+  pt-BR: "Falhando desde: {time}"
+  pt-PT: "Com falhas desde: {time}"
+  ru: "Ошибка с: {time}"
+  sv: "Misslyckas sedan: {time}"
+  sw: "Inashindwa tangu: {time}"
+  th: "ล้มเหลวตั้งแต่: {time}"
+  tr: "Şu zamandan beri başarısız: {time}"
+  uk: "Не вдається з: {time}"
+  vi: "Lỗi từ: {time}"
+  zh: "自 {time} 起失败"
+  zh-HK: "自 {time} 起失敗"

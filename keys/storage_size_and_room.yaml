@@ -3,6 +3,7 @@ source: "{size} stored · {free} free on its disk"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: size
     type: string

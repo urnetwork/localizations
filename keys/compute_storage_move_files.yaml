@@ -2,6 +2,7 @@ description: "The suspended storage notice offers the existing local storage mig
 source: "These files are read-only. To move them to local storage islands, run {command} on your computer."
 platforms:
   - android
+  - site
 placeholders:
   - name: command
     type: string

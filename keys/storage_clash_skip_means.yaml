@@ -1,0 +1,38 @@
+description: "Moving storage, under \"Skip\": {place} is the device or storage it stays on"
+source: "It stays only on {place} until you move or delete it there"
+platforms:
+  - android
+placeholders:
+  - name: place
+    type: string
+localizations:
+  ar: "يبقى على {place} فقط حتى تنقله أو تحذفه هناك"
+  cs: "Zůstane jen na {place}, dokud ho tam nepřesunete nebo nesmažete"
+  de: "Bleibt nur auf {place}, bis du es dort verschiebst oder löschst"
+  el: "Μένει μόνο στο {place} μέχρι να το μετακινήσετε ή να το διαγράψετε εκεί"
+  en: "It stays only on {place} until you move or delete it there"
+  es: "Se queda solo en {place} hasta que lo muevas o lo borres allí"
+  es-419: "Se queda solo en {place} hasta que lo muevas o lo borres allí"
+  es-MX: "Se queda solo en {place} hasta que lo muevas o lo borres allí"
+  fa: "تا وقتی آن را آنجا منتقل یا حذف نکنید فقط روی {place} می‌ماند"
+  fr: "Il reste seulement sur {place} jusqu’à ce que vous l’y déplaciez ou supprimiez"
+  he: "יישאר רק ב-{place} עד שתעבירו או תמחקו אותו שם"
+  hi: "यह सिर्फ़ {place} पर रहेगा, जब तक आप इसे वहाँ से न हटाएँ या मिटाएँ"
+  id: "Tetap hanya di {place} sampai Anda memindahkan atau menghapusnya di sana"
+  it: "Resta solo su {place} finché non lo sposti o elimini lì"
+  ja: "{place} で移動または削除するまで、そこだけに残ります"
+  ko: "거기서 옮기거나 삭제할 때까지 {place}에만 남습니다"
+  nl: "Blijft alleen op {place} tot je het daar verplaatst of verwijdert"
+  pl: "Zostaje tylko na {place}, dopóki go tam nie przeniesiesz lub nie usuniesz"
+  pt: "Fica só em {place} até você mover ou apagar lá"
+  pt-BR: "Fica só em {place} até você mover ou apagar lá"
+  pt-PT: "Fica só em {place} até o mover ou eliminar lá"
+  ru: "Останется только на {place}, пока вы не перенесёте или не удалите его там"
+  sv: "Stannar bara på {place} tills du flyttar eller raderar det där"
+  sw: "Itabaki kwenye {place} pekee hadi uihamishe au uifute huko"
+  th: "จะอยู่ที่ {place} เท่านั้นจนกว่าคุณจะย้ายหรือลบที่นั่น"
+  tr: "Orada taşıyana veya silene kadar yalnızca {place} üzerinde kalır"
+  uk: "Залишиться лише на {place}, доки ви не перенесете або не видалите його там"
+  vi: "Chỉ ở lại trên {place} cho đến khi bạn chuyển hoặc xóa ở đó"
+  zh: "在你移动或删除之前，仅留在 {place} 上"
+  zh-HK: "在您移動或刪除之前，僅留在 {place} 上"

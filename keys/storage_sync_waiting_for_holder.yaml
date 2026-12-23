@@ -3,6 +3,7 @@ source: "{count} changes waiting for {holder}"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: count
     type: int

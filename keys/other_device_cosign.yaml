@@ -1,0 +1,38 @@
+description: "Settings > Other devices: the revocation is signed here and another admin must sign it. {name} is the device"
+source: "Signed. {name} is paused until another admin signs."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم التوقيع. {name} متوقف مؤقتًا إلى أن يوقع مشرف آخر."
+  cs: "Podepsáno. {name} je pozastaveno, dokud nepodepíše další správce."
+  de: "Unterschrieben. {name} ist pausiert, bis ein weiterer Administrator unterschreibt."
+  el: "Υπογράφηκε. Η συσκευή {name} είναι σε παύση μέχρι να υπογράψει άλλος διαχειριστής."
+  en: "Signed. {name} is paused until another admin signs."
+  es: "Firmado. {name} queda en pausa hasta que firme otro administrador."
+  es-419: "Firmado. {name} queda en pausa hasta que firme otro administrador."
+  es-MX: "Firmado. {name} queda en pausa hasta que firme otro administrador."
+  fa: "امضا شد. {name} تا امضای مدیری دیگر متوقف است."
+  fr: "Signé. {name} est en pause jusqu’à la signature d’un autre administrateur."
+  he: "נחתם. {name} מושהה עד לחתימה של מנהל נוסף."
+  hi: "हस्ताक्षर हो गया। दूसरे व्यवस्थापक के हस्ताक्षर तक {name} रुका रहेगा।"
+  id: "Sudah ditandatangani. {name} dijeda sampai admin lain menandatangani."
+  it: "Firmato. {name} è in pausa finché non firma un altro amministratore."
+  ja: "署名しました。他の管理者が署名するまで{name}は一時停止されます。"
+  ko: "서명했습니다. 다른 관리자가 서명할 때까지 {name}은(는) 일시 중지됩니다."
+  nl: "Ondertekend. {name} is gepauzeerd tot een andere beheerder ondertekent."
+  pl: "Podpisano. {name} jest wstrzymane do podpisu innego administratora."
+  pt: "Assinado. {name} fica em pausa até outro administrador assinar."
+  pt-BR: "Assinado. {name} fica em pausa até outro administrador assinar."
+  pt-PT: "Assinado. {name} fica em pausa até outro administrador assinar."
+  ru: "Подписано. {name} приостановлено, пока не подпишет другой администратор."
+  sv: "Signerat. {name} är pausad tills en annan administratör signerar."
+  sw: "Imesainiwa. {name} kimesitishwa hadi msimamizi mwingine asaini."
+  th: "ลงนามแล้ว {name} หยุดชั่วคราวจนกว่าผู้ดูแลระบบอีกคนจะลงนาม"
+  tr: "İmzalandı. Başka bir yönetici imzalayana kadar {name} duraklatıldı."
+  uk: "Підписано. {name} призупинено, доки не підпише інший адміністратор."
+  vi: "Đã ký. {name} bị tạm dừng cho đến khi một quản trị viên khác ký."
+  zh: "已签名。在其他管理员签名之前，{name} 将暂停。"
+  zh-HK: "已簽署。在其他管理員簽署之前，{name} 將會暫停。"

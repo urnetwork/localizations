@@ -3,5 +3,9 @@ source: "Burner"
 translatable: false
 platforms:
   - android
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   en: "Burner"

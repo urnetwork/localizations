@@ -1,0 +1,43 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after a coin was chosen to pay for credit with, and the amount was lowered to the most a coin may pay at once."
+source: "This coin pays for at most {amount} at a time."
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "تدفع هذه العملة {amount} كحد أقصى في المرة الواحدة."
+  cs: "Touto mincí zaplatíte najednou nejvýše {amount}."
+  de: "Mit dieser Coin kannst du höchstens {amount} auf einmal bezahlen."
+  el: "Με αυτό το νόμισμα πληρώνετε έως {amount} κάθε φορά."
+  en: "This coin pays for at most {amount} at a time."
+  es: "Con esta moneda puedes pagar como máximo {amount} cada vez."
+  es-419: "Con esta moneda puedes pagar como máximo {amount} cada vez."
+  es-MX: "Con esta moneda puedes pagar como máximo {amount} cada vez."
+  fa: "این رمزارز هر بار حداکثر {amount} پرداخت می‌کند."
+  fr: "Cette cryptomonnaie paie au plus {amount} à la fois."
+  he: "במטבע הזה אפשר לשלם עד {amount} בכל פעם."
+  hi: "इस कॉइन से एक बार में ज़्यादा से ज़्यादा {amount} चुकाए जा सकते हैं।"
+  id: "Koin ini membayar paling banyak {amount} sekali bayar."
+  it: "Questa moneta paga al massimo {amount} alla volta."
+  ja: "このコインで一度に支払えるのは {amount} までです。"
+  ko: "이 코인으로는 한 번에 최대 {amount}까지 결제할 수 있습니다."
+  nl: "Met deze munt betaal je hoogstens {amount} per keer."
+  pl: "Tą monetą zapłacisz najwyżej {amount} naraz."
+  pt: "Esta moeda paga no máximo {amount} de cada vez."
+  pt-BR: "Esta moeda paga no máximo {amount} por vez."
+  pt-PT: "Esta moeda paga no máximo {amount} de cada vez."
+  ru: "Этой монетой можно оплатить не больше {amount} за раз."
+  sv: "Med det här myntet kan du betala högst {amount} åt gången."
+  sw: "Sarafu hii hulipa hadi {amount} kwa wakati mmoja."
+  th: "เหรียญนี้ชำระได้สูงสุด {amount} ต่อครั้ง"
+  tr: "Bu para birimi tek seferde en fazla {amount} öder."
+  uk: "Цією монетою можна сплатити не більше {amount} за раз."
+  vi: "Mỗi lần đồng tiền này chỉ thanh toán được tối đa {amount}."
+  zh: "使用该币种每次最多可支付 {amount}。"
+  zh-HK: "使用此幣種每次最多可支付 {amount}。"

@@ -1,0 +1,38 @@
+description: "Team, domains (TM9). A verified domain whose DNS records are gone; it is dropped at {time}."
+source: "DNS records missing. Dropped {time}."
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "سجلات DNS مفقودة. يُزال النطاق {time}."
+  cs: "Chybí záznamy DNS. Doména bude odebrána {time}."
+  de: "DNS-Einträge fehlen. Wird entfernt: {time}."
+  el: "Λείπουν εγγραφές DNS. Αφαιρείται: {time}."
+  en: "DNS records missing. Dropped {time}."
+  es: "Faltan registros DNS. Se quitará: {time}."
+  es-419: "Faltan registros DNS. Se quitará: {time}."
+  es-MX: "Faltan registros DNS. Se quitará: {time}."
+  fa: "رکوردهای DNS نیستند. زمان حذف: {time}."
+  fr: "Enregistrements DNS manquants. Retrait : {time}."
+  he: "רשומות DNS חסרות. יוסר: {time}."
+  hi: "DNS रिकॉर्ड नहीं मिले। हटाने का समय: {time}।"
+  id: "Catatan DNS hilang. Dihapus: {time}."
+  it: "Record DNS mancanti. Rimozione: {time}."
+  ja: "DNS レコードがありません。削除予定: {time}"
+  ko: "DNS 레코드가 없습니다. 삭제 예정: {time}"
+  nl: "DNS-records ontbreken. Wordt verwijderd: {time}."
+  pl: "Brak rekordów DNS. Usunięcie: {time}."
+  pt: "Faltam registos DNS. Remoção: {time}."
+  pt-BR: "Faltam registros DNS. Remoção: {time}."
+  pt-PT: "Faltam registos DNS. Remoção: {time}."
+  ru: "Нет DNS-записей. Будет удалён: {time}."
+  sv: "DNS-poster saknas. Tas bort: {time}."
+  sw: "Rekodi za DNS hazipo. Kitaondolewa: {time}."
+  th: "ไม่พบระเบียน DNS จะนำออก: {time}"
+  tr: "DNS kayıtları eksik. Kaldırılma: {time}."
+  uk: "Немає DNS-записів. Буде вилучено: {time}."
+  vi: "Thiếu bản ghi DNS. Sẽ bị gỡ: {time}."
+  zh: "缺少 DNS 记录。移除时间：{time}。"
+  zh-HK: "缺少 DNS 記錄。移除時間：{time}。"

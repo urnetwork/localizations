@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md): beside a charge that came to more than was reserved for it. {amount} is money, such as $0.0021."
+source: "{amount} over the reservation"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} فوق الحجز"
+  cs: "{amount} nad rezervaci"
+  de: "{amount} über der Reservierung"
+  el: "{amount} πάνω από την κράτηση"
+  en: "{amount} over the reservation"
+  es: "{amount} por encima de la reserva"
+  es-419: "{amount} por encima de la reserva"
+  es-MX: "{amount} por encima de la reserva"
+  fa: "{amount} بیش از رزرو"
+  fr: "{amount} de plus que la réservation"
+  he: "{amount} מעל השריון"
+  hi: "आरक्षण से {amount} ज़्यादा"
+  id: "{amount} di atas reservasi"
+  it: "{amount} oltre la prenotazione"
+  ja: "予約額を {amount} 超過"
+  ko: "예약액보다 {amount} 초과"
+  nl: "{amount} boven de reservering"
+  pl: "{amount} ponad rezerwację"
+  pt: "{amount} acima da reserva"
+  pt-BR: "{amount} acima da reserva"
+  pt-PT: "{amount} acima da reserva"
+  ru: "{amount} сверх резерва"
+  sv: "{amount} över reservationen"
+  sw: "{amount} zaidi ya kiasi kilichohifadhiwa"
+  th: "เกินยอดสำรอง {amount}"
+  tr: "Ayrılan tutardan {amount} fazla"
+  uk: "{amount} понад резерв"
+  vi: "Vượt khoản giữ chỗ {amount}"
+  zh: "超出预留金额 {amount}"
+  zh-HK: "超出預留金額 {amount}"

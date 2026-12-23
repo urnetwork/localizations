@@ -1,0 +1,40 @@
+description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. In a file's details: when it was last changed and which agent changed it, for example \"Changed 5 minutes ago by Reviewer\"."
+source: "Changed {time} by {name}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+  - name: name
+    type: string
+localizations:
+  ar: "تغيّر {time} بواسطة {name}"
+  cs: "Změněno {time}, autor: {name}"
+  de: "{time} von {name} geändert"
+  el: "Άλλαξε {time} από {name}"
+  en: "Changed {time} by {name}"
+  es: "Modificado {time} por {name}"
+  es-419: "Modificado {time} por {name}"
+  es-MX: "Modificado {time} por {name}"
+  fa: "{time} توسط {name} تغییر کرد"
+  fr: "Modifié {time} par {name}"
+  he: "שונה {time} על ידי {name}"
+  hi: "{time} {name} ने बदला"
+  id: "Diubah {time} oleh {name}"
+  it: "Modificato {time} da {name}"
+  ja: "{time} に {name} が変更"
+  ko: "{time} {name}이(가) 변경함"
+  nl: "{time} gewijzigd door {name}"
+  pl: "Zmieniono {time}, autor: {name}"
+  pt: "Alterado {time} por {name}"
+  pt-BR: "Alterado {time} por {name}"
+  pt-PT: "Alterado {time} por {name}"
+  ru: "Изменено {time}, автор: {name}"
+  sv: "Ändrad {time} av {name}"
+  sw: "Ilibadilishwa {time} na {name}"
+  th: "{name} เปลี่ยนเมื่อ {time}"
+  tr: "{name} tarafından değiştirildi: {time}"
+  uk: "Змінено {time}, автор: {name}"
+  vi: "{name} thay đổi {time}"
+  zh: "{name} 更改于 {time}"
+  zh-HK: "{name} 更改於 {time}"

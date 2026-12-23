@@ -1,0 +1,38 @@
+description: "Settings > Connected services: asks before a connection is ended. {name} is its label"
+source: "Disconnect {name}?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد فصل {name}؟"
+  cs: "Odpojit {name}?"
+  de: "{name} trennen?"
+  el: "Αποσύνδεση {name};"
+  en: "Disconnect {name}?"
+  es: "¿Desconectar {name}?"
+  es-419: "¿Desconectar {name}?"
+  es-MX: "¿Desconectar {name}?"
+  fa: "اتصال {name} قطع شود؟"
+  fr: "Déconnecter {name} ?"
+  he: "לנתק את {name}?"
+  hi: "{name} को डिसकनेक्ट करें?"
+  id: "Putuskan {name}?"
+  it: "Scollegare {name}?"
+  ja: "{name}の連携を解除しますか？"
+  ko: "{name} 연결을 해제할까요?"
+  nl: "{name} ontkoppelen?"
+  pl: "Odłączyć {name}?"
+  pt: "Desligar {name}?"
+  pt-BR: "Desligar {name}?"
+  pt-PT: "Desligar {name}?"
+  ru: "Отключить {name}?"
+  sv: "Koppla från {name}?"
+  sw: "Tenganisha {name}?"
+  th: "ยกเลิกการเชื่อมต่อ {name} ไหม"
+  tr: "{name} bağlantısı kesilsin mi?"
+  uk: "Від’єднати {name}?"
+  vi: "Ngắt kết nối {name}?"
+  zh: "断开 {name}？"
+  zh-HK: "中斷 {name} 的連接？"

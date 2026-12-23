@@ -1,0 +1,38 @@
+description: "The Support tab (S1), under \"You’ve sent a lot of messages. Try again later.\". {time} is a time of day in the person's own form, such as 3:20 PM."
+source: "You can send again at {time}."
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكنك الإرسال مجددًا عند {time}."
+  cs: "Znovu můžete odesílat v {time}."
+  de: "Ab {time} kannst du wieder senden."
+  el: "Μπορείτε να στείλετε ξανά στις {time}."
+  en: "You can send again at {time}."
+  es: "Puedes volver a enviar a las {time}."
+  es-419: "Puedes volver a enviar a las {time}."
+  es-MX: "Puedes volver a enviar a las {time}."
+  fa: "می‌توانید دوباره در {time} ارسال کنید."
+  fr: "Vous pourrez renvoyer à {time}."
+  he: "אפשר יהיה לשלוח שוב בשעה {time}."
+  hi: "आप {time} बजे फिर भेज सकते हैं।"
+  id: "Anda dapat mengirim lagi pukul {time}."
+  it: "Potrai inviare di nuovo alle {time}."
+  ja: "{time} に再び送信できます。"
+  ko: "{time}에 다시 보낼 수 있습니다."
+  nl: "Je kunt om {time} weer verzenden."
+  pl: "Możesz wysłać ponownie o {time}."
+  pt: "Pode voltar a enviar às {time}."
+  pt-BR: "Pode voltar a enviar às {time}."
+  pt-PT: "Pode voltar a enviar às {time}."
+  ru: "Снова отправить можно в {time}."
+  sv: "Du kan skicka igen kl. {time}."
+  sw: "Unaweza kutuma tena saa {time}."
+  th: "ส่งได้อีกครั้งเวลา {time}"
+  tr: "Saat {time} itibarıyla yeniden gönderebilirsiniz."
+  uk: "Знову надіслати можна о {time}."
+  vi: "Bạn có thể gửi lại lúc {time}."
+  zh: "您可以在 {time} 再次发送。"
+  zh-HK: "你可以在 {time} 再次傳送。"

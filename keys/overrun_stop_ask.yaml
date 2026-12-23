@@ -1,0 +1,42 @@
+description: "Asking before a choice about a company that sells answers of AI models (T60 in DESIGN-UI.md): the title of the question before the network stops using it; {provider} is its name."
+source: "Stop using {provider}?"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "هل تريد إيقاف استخدام {provider}؟"
+  cs: "Přestat používat {provider}?"
+  de: "{provider} nicht mehr verwenden?"
+  el: "Διακοπή χρήσης του {provider};"
+  en: "Stop using {provider}?"
+  es: "¿Dejar de usar {provider}?"
+  es-419: "¿Dejar de usar {provider}?"
+  es-MX: "¿Dejar de usar {provider}?"
+  fa: "استفاده از {provider} متوقف شود؟"
+  fr: "Ne plus utiliser {provider} ?"
+  he: "להפסיק להשתמש ב-{provider}?"
+  hi: "{provider} का उपयोग बंद करें?"
+  id: "Berhenti menggunakan {provider}?"
+  it: "Smettere di usare {provider}?"
+  ja: "{provider}の使用を停止しますか？"
+  ko: "{provider} 사용을 중지할까요?"
+  nl: "{provider} niet meer gebruiken?"
+  pl: "Przestać używać {provider}?"
+  pt: "Parar de usar {provider}?"
+  pt-BR: "Parar de usar {provider}?"
+  pt-PT: "Deixar de usar {provider}?"
+  ru: "Прекратить использовать {provider}?"
+  sv: "Sluta använda {provider}?"
+  sw: "Uache kutumia {provider}?"
+  th: "หยุดใช้ {provider} ไหม"
+  tr: "{provider} kullanımı durdurulsun mu?"
+  uk: "Припинити використовувати {provider}?"
+  vi: "Ngừng dùng {provider}?"
+  zh: "停止使用 {provider}？"
+  zh-HK: "停止使用 {provider}？"

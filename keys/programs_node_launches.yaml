@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A row of a program's plan before it runs: this agent starts another one. The name of the other agent."
+source: "launches {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يشغّل {name}"
+  cs: "spouští {name}"
+  de: "startet {name}"
+  el: "εκκινεί {name}"
+  en: "launches {name}"
+  es: "inicia {name}"
+  es-419: "inicia {name}"
+  es-MX: "inicia {name}"
+  fa: "{name} را اجرا می‌کند"
+  fr: "lance {name}"
+  he: "מפעיל את {name}"
+  hi: "{name} को शुरू करता है"
+  id: "menjalankan {name}"
+  it: "avvia {name}"
+  ja: "{name} を起動"
+  ko: "{name} 실행"
+  nl: "start {name}"
+  pl: "uruchamia {name}"
+  pt: "inicia {name}"
+  pt-BR: "inicia {name}"
+  pt-PT: "inicia {name}"
+  ru: "запускает {name}"
+  sv: "startar {name}"
+  sw: "anaanzisha {name}"
+  th: "เริ่ม {name}"
+  tr: "{name} aracısını başlatır"
+  uk: "запускає {name}"
+  vi: "khởi chạy {name}"
+  zh: "启动 {name}"
+  zh-HK: "啟動 {name}"

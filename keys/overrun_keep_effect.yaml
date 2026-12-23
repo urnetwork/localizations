@@ -1,0 +1,42 @@
+description: "Asking before a choice about a company that sells answers of AI models (T60 in DESIGN-UI.md): what happens after the network's admin chose to keep using it, or to use it again; {provider} is its name."
+source: "Your network's calls can go to {provider}. If one charges past a budget again, you're told."
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "يمكن أن تذهب مكالمات شبكتك إلى {provider}. وإذا تجاوزت إحداها الميزانية مجددًا فسيتم إعلامك."
+  cs: "Volání vaší sítě mohou jít k {provider}. Pokud některé znovu překročí rozpočet, dozvíte se to."
+  de: "Aufrufe Ihres Netzwerks können an {provider} gehen. Überschreitet einer erneut ein Budget, werden Sie informiert."
+  el: "Οι κλήσεις του δικτύου σας μπορούν να πηγαίνουν στον {provider}. Αν κάποια ξεπεράσει ξανά έναν προϋπολογισμό, θα ενημερωθείτε."
+  en: "Your network's calls can go to {provider}. If one charges past a budget again, you're told."
+  es: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."
+  es-419: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."
+  es-MX: "Las llamadas de tu red pueden ir a {provider}. Si alguna vuelve a superar un presupuesto, se te avisa."
+  fa: "فراخوان‌های شبکهٔ شما می‌توانند به {provider} بروند. اگر یکی دوباره از بودجه بگذرد، به شما گفته می‌شود."
+  fr: "Les appels de votre réseau peuvent aller à {provider}. Si l’un dépasse à nouveau un budget, vous en êtes informé."
+  he: "קריאות של הרשת שלך יכולות להגיע אל {provider}. אם אחת מהן תחרוג שוב מתקציב, תקבלו הודעה."
+  hi: "आपके नेटवर्क की कॉल {provider} को जा सकती हैं। अगर कोई फिर से बजट से आगे जाती है, तो आपको बताया जाता है।"
+  id: "Panggilan jaringan Anda dapat dikirim ke {provider}. Jika ada yang melewati anggaran lagi, Anda diberi tahu."
+  it: "Le chiamate della tua rete possono andare a {provider}. Se una supera di nuovo un budget, ricevi un avviso."
+  ja: "ネットワークの呼び出しは{provider}に送られることがあります。再び予算を超えた場合はお知らせします。"
+  ko: "네트워크의 호출이 {provider}(으)로 갈 수 있습니다. 다시 예산을 초과하면 알려 드립니다."
+  nl: "Aanroepen van je netwerk kunnen naar {provider} gaan. Als er weer een over een budget heen gaat, hoor je dat."
+  pl: "Wywołania Twojej sieci mogą trafiać do {provider}. Jeśli któreś znów przekroczy budżet, dostaniesz wiadomość."
+  pt: "As chamadas da sua rede podem ir para {provider}. Se uma passar de um orçamento outra vez, você é avisado."
+  pt-BR: "As chamadas da sua rede podem ir para {provider}. Se uma passar de um orçamento outra vez, você é avisado."
+  pt-PT: "As chamadas da sua rede podem ir para {provider}. Se uma ultrapassar um orçamento outra vez, é avisado."
+  ru: "Вызовы вашей сети могут идти к {provider}. Если какой-то снова превысит бюджет, вы узнаете об этом."
+  sv: "Ditt nätverks anrop kan gå till {provider}. Om ett går över en budget igen får du veta det."
+  sw: "Miito ya mtandao wako inaweza kwenda kwa {provider}. Mmoja ukivuka bajeti tena, utaarifiwa."
+  th: "การเรียกของเครือข่ายคุณไปที่ {provider} ได้ หากมีการเรียกเกินงบอีก คุณจะได้รับแจ้ง"
+  tr: "Ağınızın çağrıları {provider} sağlayıcısına gidebilir. Biri yeniden bütçeyi aşarsa size bildirilir."
+  uk: "Виклики вашої мережі можуть іти до {provider}. Якщо якийсь знову перевищить бюджет, ви дізнаєтеся про це."
+  vi: "Các lượt gọi của mạng bạn có thể đến {provider}. Nếu có lượt lại vượt ngân sách, bạn sẽ được báo."
+  zh: "您网络的调用可以发送到 {provider}。如果再次超出预算，您会收到通知。"
+  zh-HK: "您網絡的呼叫可以傳送到 {provider}。如果再次超出預算，您會收到通知。"

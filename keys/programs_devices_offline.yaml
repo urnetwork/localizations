@@ -1,0 +1,107 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Under a program's name in the list: how many of the devices that can run it are offline now."
+source: "{count} devices offline"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أجهزة غير متصلة"
+    one: "جهاز واحد غير متصل"
+    two: "جهازان غير متصلين"
+    few: "{count} أجهزة غير متصلة"
+    many: "{count} جهازًا غير متصل"
+    other: "{count} جهاز غير متصل"
+  cs:
+    one: "{count} zařízení offline"
+    few: "{count} zařízení offline"
+    many: "{count} zařízení offline"
+    other: "{count} zařízení offline"
+  de:
+    one: "{count} Gerät offline"
+    other: "{count} Geräte offline"
+  el:
+    one: "{count} συσκευή εκτός σύνδεσης"
+    other: "{count} συσκευές εκτός σύνδεσης"
+  en:
+    one: "{count} device offline"
+    other: "{count} devices offline"
+  es:
+    one: "{count} dispositivo sin conexión"
+    other: "{count} dispositivos sin conexión"
+  es-419:
+    one: "{count} dispositivo sin conexión"
+    other: "{count} dispositivos sin conexión"
+  es-MX:
+    one: "{count} dispositivo sin conexión"
+    other: "{count} dispositivos sin conexión"
+  fa:
+    one: "{count} دستگاه آفلاین"
+    other: "{count} دستگاه آفلاین"
+  fr:
+    one: "{count} appareil hors ligne"
+    other: "{count} appareils hors ligne"
+  he:
+    one: "מכשיר אחד לא מחובר"
+    two: "שני מכשירים לא מחוברים"
+    many: "{count} מכשירים לא מחוברים"
+    other: "{count} מכשירים לא מחוברים"
+  hi:
+    one: "{count} डिवाइस ऑफ़लाइन"
+    other: "{count} डिवाइस ऑफ़लाइन"
+  id:
+    other: "{count} perangkat offline"
+  it:
+    one: "{count} dispositivo offline"
+    other: "{count} dispositivi offline"
+  ja:
+    other: "{count} 台のデバイスがオフライン"
+  ko:
+    other: "기기 {count}대 오프라인"
+  nl:
+    one: "{count} apparaat offline"
+    other: "{count} apparaten offline"
+  pl:
+    one: "{count} urządzenie offline"
+    few: "{count} urządzenia offline"
+    many: "{count} urządzeń offline"
+    other: "{count} urządzenia offline"
+  pt:
+    one: "{count} dispositivo offline"
+    other: "{count} dispositivos offline"
+  pt-BR:
+    one: "{count} dispositivo offline"
+    other: "{count} dispositivos offline"
+  pt-PT:
+    one: "{count} dispositivo offline"
+    other: "{count} dispositivos offline"
+  ru:
+    one: "{count} устройство не в сети"
+    few: "{count} устройства не в сети"
+    many: "{count} устройств не в сети"
+    other: "{count} устройства не в сети"
+  sv:
+    one: "{count} enhet offline"
+    other: "{count} enheter offline"
+  sw:
+    one: "Kifaa {count} nje ya mtandao"
+    other: "Vifaa {count} nje ya mtandao"
+  th:
+    other: "อุปกรณ์ออฟไลน์ {count} เครื่อง"
+  tr:
+    one: "{count} cihaz çevrimdışı"
+    other: "{count} cihaz çevrimdışı"
+  uk:
+    one: "{count} пристрій не в мережі"
+    few: "{count} пристрої не в мережі"
+    many: "{count} пристроїв не в мережі"
+    other: "{count} пристрою не в мережі"
+  vi:
+    other: "{count} thiết bị ngoại tuyến"
+  zh:
+    other: "{count} 台设备离线"
+  zh-HK:
+    other: "{count} 部裝置離線"

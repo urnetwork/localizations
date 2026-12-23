@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md): over figures kept from an earlier read, because there is no connection. {time} is the date and time they were read."
+source: "Balance as of {time}"
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "الرصيد حتى {time}"
+  cs: "Zůstatek k {time}"
+  de: "Guthaben, Stand {time}"
+  el: "Υπόλοιπο στις {time}"
+  en: "Balance as of {time}"
+  es: "Saldo a {time}"
+  es-419: "Saldo al {time}"
+  es-MX: "Saldo al {time}"
+  fa: "موجودی تا {time}"
+  fr: "Solde au {time}"
+  he: "היתרה נכון ל-{time}"
+  hi: "{time} तक का बैलेंस"
+  id: "Saldo per {time}"
+  it: "Saldo al {time}"
+  ja: "{time} 時点の残高"
+  ko: "{time} 기준 잔액"
+  nl: "Saldo op {time}"
+  pl: "Saldo na {time}"
+  pt: "Saldo em {time}"
+  pt-BR: "Saldo em {time}"
+  pt-PT: "Saldo em {time}"
+  ru: "Баланс на {time}"
+  sv: "Saldo per {time}"
+  sw: "Salio kufikia {time}"
+  th: "ยอดคงเหลือ ณ {time}"
+  tr: "{time} itibarıyla bakiye"
+  uk: "Баланс на {time}"
+  vi: "Số dư tính đến {time}"
+  zh: "截至 {time} 的余额"
+  zh-HK: "截至 {time} 的餘額"

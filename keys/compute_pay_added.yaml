@@ -1,0 +1,43 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: a payment for credit finished. {amount} is money, such as $25."
+source: "Paid. {amount} of credit was added."
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "تم الدفع. أُضيف رصيد بقيمة {amount}."
+  cs: "Zaplaceno. Přidán kredit {amount}."
+  de: "Bezahlt. {amount} Guthaben wurden hinzugefügt."
+  el: "Πληρώθηκε. Προστέθηκε πίστωση {amount}."
+  en: "Paid. {amount} of credit was added."
+  es: "Pagado. Se han añadido {amount} de crédito."
+  es-419: "Pagado. Se agregaron {amount} de crédito."
+  es-MX: "Pagado. Se agregaron {amount} de crédito."
+  fa: "پرداخت شد. {amount} اعتبار اضافه شد."
+  fr: "Payé. {amount} de crédit ont été ajoutés."
+  he: "שולם. נוסף קרדיט בסך {amount}."
+  hi: "भुगतान हो गया। {amount} का क्रेडिट जुड़ गया।"
+  id: "Dibayar. Kredit {amount} ditambahkan."
+  it: "Pagato. Sono stati aggiunti {amount} di credito."
+  ja: "支払い済みです。クレジットを {amount} 追加しました。"
+  ko: "결제되었습니다. 크레딧 {amount}가 추가되었습니다."
+  nl: "Betaald. Er is {amount} tegoed toegevoegd."
+  pl: "Zapłacono. Dodano {amount} środków."
+  pt: "Pago. Foram adicionados {amount} de crédito."
+  pt-BR: "Pago. {amount} de crédito foram adicionados."
+  pt-PT: "Pago. Foram adicionados {amount} de crédito."
+  ru: "Оплачено. Баланс пополнен на {amount}."
+  sv: "Betalt. {amount} kredit har lagts till."
+  sw: "Imelipwa. Salio la {amount} limeongezwa."
+  th: "ชำระแล้ว เพิ่มเครดิต {amount} แล้ว"
+  tr: "Ödendi. {amount} kredi eklendi."
+  uk: "Сплачено. Баланс поповнено на {amount}."
+  vi: "Đã thanh toán. Đã nạp {amount} tín dụng."
+  zh: "已付款。已充值 {amount}。"
+  zh-HK: "已付款。已增值 {amount}。"

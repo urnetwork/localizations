@@ -1,0 +1,47 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the month's compute credits are used up. {now} is their number, {plan} is the next larger plan's name, such as Compute Pro, and {next} is how many credits it has."
+source: "You've used this month's {now} compute credits. {plan} has {next} each month."
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: now
+    type: string
+  - name: plan
+    type: string
+  - name: next
+    type: string
+localizations:
+  ar: "استخدمت وحدات الحوسبة لهذا الشهر · {now}. يقدّم {plan} كل شهر · {next}."
+  cs: "Výpočetní kredity na tento měsíc jste vyčerpali · {now}. {plan} jich má každý měsíc · {next}."
+  de: "Du hast die {now} Rechenpunkte dieses Monats verbraucht. {plan} hat jeden Monat {next}."
+  el: "Χρησιμοποιήσατε τις {now} μονάδες υπολογισμού αυτού του μήνα. Το {plan} έχει {next} κάθε μήνα."
+  en: "You've used this month's {now} compute credits. {plan} has {next} each month."
+  es: "Has usado los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."
+  es-419: "Usaste los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."
+  es-MX: "Usaste los {now} créditos de cómputo de este mes. {plan} tiene {next} al mes."
+  fa: "از {now} اعتبار پردازش این ماه استفاده کردید. {plan} هر ماه {next} اعتبار دارد."
+  fr: "Vous avez utilisé les {now} crédits de calcul de ce mois. {plan} en a {next} par mois."
+  he: "השתמשת ב-{now} נקודות המחשוב של החודש. ב-{plan} יש {next} בכל חודש."
+  hi: "आपने इस महीने के {now} कंप्यूट क्रेडिट इस्तेमाल कर लिए। {plan} में हर महीने {next} मिलते हैं।"
+  id: "Anda sudah memakai {now} kredit komputasi bulan ini. {plan} punya {next} setiap bulan."
+  it: "Hai usato i {now} crediti di calcolo di questo mese. {plan} ne ha {next} al mese."
+  ja: "今月のコンピューティングクレジット {now} を使い切りました。{plan} は毎月 {next} です。"
+  ko: "이번 달 컴퓨팅 크레딧 {now}개를 모두 사용했습니다. {plan}에는 매월 {next}개가 있습니다."
+  nl: "Je hebt de {now} rekencredits van deze maand gebruikt. {plan} heeft er elke maand {next}."
+  pl: "Kredyty obliczeniowe z tego miesiąca zostały wykorzystane · {now}. {plan} ma co miesiąc · {next}."
+  pt: "Usou os {now} créditos de computação deste mês. {plan} tem {next} por mês."
+  pt-BR: "Você usou os {now} créditos de computação deste mês. {plan} tem {next} por mês."
+  pt-PT: "Usou os {now} créditos de computação deste mês. {plan} tem {next} por mês."
+  ru: "Вы израсходовали вычислительные кредиты этого месяца · {now}. В {plan} каждый месяц · {next}."
+  sv: "Du har använt månadens {now} beräkningskrediter. {plan} har {next} varje månad."
+  sw: "Umetumia vitengo {now} vya ukokotoaji vya mwezi huu. {plan} ina {next} kila mwezi."
+  th: "คุณใช้เครดิตประมวลผล {now} เครดิตของเดือนนี้แล้ว {plan} มี {next} เครดิตทุกเดือน"
+  tr: "Bu ayın {now} işlem kredisini kullandınız. {plan} her ay {next} kredi verir."
+  uk: "Ви використали обчислювальні кредити цього місяця · {now}. У {plan} щомісяця · {next}."
+  vi: "Bạn đã dùng hết {now} tín dụng điện toán của tháng này. {plan} có {next} mỗi tháng."
+  zh: "你已用完本月的 {now} 个计算点数。{plan} 每月有 {next} 个。"
+  zh-HK: "你已用完本月的 {now} 個運算點數。{plan} 每月有 {next} 個。"

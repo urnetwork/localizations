@@ -1,0 +1,40 @@
+description: "Team (TM1). How many of the team's paid seats are taken, beside the role and the plan."
+source: "{used} of {paid} seats used"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: int
+  - name: paid
+    type: int
+localizations:
+  ar: "{used} من {paid} مقاعد مستخدمة"
+  cs: "Využito míst: {used} z {paid}"
+  de: "{used} von {paid} Plätzen belegt"
+  el: "{used} από {paid} θέσεις σε χρήση"
+  en: "{used} of {paid} seats used"
+  es: "{used} de {paid} plazas usadas"
+  es-419: "{used} de {paid} plazas usadas"
+  es-MX: "{used} de {paid} plazas usadas"
+  fa: "{used} از {paid} جایگاه استفاده شده"
+  fr: "{used} places utilisées sur {paid}"
+  he: "{used} מתוך {paid} מקומות בשימוש"
+  hi: "{paid} में से {used} सीटें इस्तेमाल में"
+  id: "{used} dari {paid} kursi terpakai"
+  it: "{used} posti usati su {paid}"
+  ja: "{paid} 席中 {used} 席を使用中"
+  ko: "좌석 {paid}개 중 {used}개 사용 중"
+  nl: "{used} van {paid} plaatsen gebruikt"
+  pl: "Zajęte miejsca: {used} z {paid}"
+  pt: "{used} de {paid} lugares usados"
+  pt-BR: "{used} de {paid} lugares usados"
+  pt-PT: "{used} de {paid} lugares usados"
+  ru: "Занято мест: {used} из {paid}"
+  sv: "{used} av {paid} platser används"
+  sw: "Nafasi {used} kati ya {paid} zimetumika"
+  th: "ใช้ไปแล้ว {used} จาก {paid} ที่นั่ง"
+  tr: "{paid} koltuktan {used} tanesi kullanılıyor"
+  uk: "Зайнято місць: {used} із {paid}"
+  vi: "Đã dùng {used} trên {paid} chỗ"
+  zh: "已使用 {used} 个席位，共 {paid} 个"
+  zh-HK: "已使用 {used} 個席位，共 {paid} 個"

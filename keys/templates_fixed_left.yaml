@@ -1,0 +1,40 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A run's result: how many problems were fixed and how many are left. Two numbers."
+source: "{count} fixed, {count2} left"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: count2
+    type: string
+localizations:
+  ar: "أُصلح {count}، وبقي {count2}"
+  cs: "Opraveno: {count}, zbývá: {count2}"
+  de: "{count} behoben, {count2} übrig"
+  el: "{count} διορθώθηκαν, {count2} απομένουν"
+  en: "{count} fixed, {count2} left"
+  es: "{count} corregidos, {count2} pendientes"
+  es-419: "{count} corregidos, {count2} pendientes"
+  es-MX: "{count} corregidos, {count2} pendientes"
+  fa: "{count} اصلاح شد، {count2} باقی ماند"
+  fr: "{count} corrigés, {count2} restants"
+  he: "תוקנו {count}, נותרו {count2}"
+  hi: "{count} ठीक किए गए, {count2} बाकी"
+  id: "{count} diperbaiki, {count2} tersisa"
+  it: "{count} corretti, {count2} rimanenti"
+  ja: "修正 {count}、残り {count2}"
+  ko: "{count}건 수정됨, {count2}건 남음"
+  nl: "{count} opgelost, {count2} over"
+  pl: "Naprawiono: {count}, pozostało: {count2}"
+  pt: "{count} corrigidos, {count2} restantes"
+  pt-BR: "{count} corrigidos, {count2} restantes"
+  pt-PT: "{count} corrigidos, {count2} restantes"
+  ru: "Исправлено: {count}, осталось: {count2}"
+  sv: "{count} åtgärdade, {count2} kvar"
+  sw: "{count} yamerekebishwa, {count2} yamesalia"
+  th: "แก้ไขแล้ว {count} เหลือ {count2}"
+  tr: "{count} düzeltildi, {count2} kaldı"
+  uk: "Виправлено: {count}, залишилося: {count2}"
+  vi: "Đã sửa {count}, còn lại {count2}"
+  zh: "已修复 {count} 个，剩余 {count2} 个"
+  zh-HK: "已修正 {count} 個，剩餘 {count2} 個"

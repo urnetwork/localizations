@@ -69,10 +69,23 @@ export const APPLE_LOCALE = {
 // translations needs its own table (advanced_speed_slow's "Slow", a slow
 // provider, beside the Dynamic Island's slow_internet_short). The app looks it
 // up with tableName: "Advanced"; the other platforms read the key as any other.
-export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced"];
+// Sidecar is a third catalog, Sidecar.xcstrings, for the five-tab app's words:
+// about two thousand, which Android looks up by key id and which repeat each
+// other's English with different meanings. Its entries are keyed by the id, so
+// none can collide, and the app looks one up by its id (SidecarWords).
+export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced", "Sidecar"];
 // the tables generated as a string catalog, <table>.xcstrings
-export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced"];
+export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced", "Sidecar"];
 export const appleTable = (k) => k.table ?? "Localizable";
+// whether apple's catalog names the key by its id, not by its English
+export const isAppleKeyedById = (k) => appleTable(k) === "Sidecar";
+
+// Whether a key's description says that a screen of the five-tab app shows it:
+// DESIGN-UI.md, or one of its screens in brackets, "(T7)" or "(A1, UI-86)". On
+// apple such a key is in the Sidecar table. In Localizable it would be one more
+// English text of the shipped app, "{amount}" and all, that nothing looks up.
+export const isSidecarKey = (k) =>
+	/DESIGN-UI\.md|five-tab app|\((?:A|B|BR|CL|CN|S|ST|T|TM)\d{1,2}(?:[),]| to | and )/.test(k.description ?? "");
 
 // The store locales Siri speaks, which App Shortcuts phrases are translated
 // into: the store's languages among Apple's Siri languages. es-419 serves
@@ -185,8 +198,8 @@ export function validate(keys) {
 		for (const a of k.aliases) if (ids.has(a)) errs.push(`${k.id}: alias ${a} collides with a key`);
 		for (const l of Object.keys(k.localizations || {}))
 			if (!LOCALES.includes(l)) errs.push(`${k.id}: unknown locale ${l}`);
-		// one xcstrings key per source text, in each table
-		if (k.platforms.includes("apple")) {
+		// one xcstrings key per source text, in each table keyed by it
+		if (k.platforms.includes("apple") && !isAppleKeyedById(k)) {
 			const tableSource = `${appleTable(k)}\n${k.source}`;
 			if (bySource.has(tableSource))
 				errs.push(`${k.id}: source collides with ${bySource.get(tableSource)} on apple: ${JSON.stringify(k.source)}`);
@@ -199,6 +212,8 @@ export function validate(keys) {
 			// App Shortcuts phrases are Siri's alone
 			if (k.table === "AppShortcuts" && k.platforms.join() !== "apple") errs.push(`${k.id}: a key of the ${k.table} table is tagged apple only`);
 		}
+		if (k.platforms.includes("apple") && isSidecarKey(k) && !isAppleKeyedById(k))
+			errs.push(`${k.id}: a key of the five-tab app names its apple table, table: Sidecar`);
 		if (k.table === "AppShortcuts") {
 			const count = (t) => t.split(APPLICATION_NAME).length - 1;
 			if (count(k.source) !== 1) errs.push(`${k.id}: an App Shortcuts phrase carries ${APPLICATION_NAME} once`);
@@ -210,6 +225,8 @@ export function validate(keys) {
 		// categories other than `other` may omit it -- several languages spell the
 		// count out ("مضيف واحد" = "one host") rather than printing the digit.
 		const names = k.placeholders.map((p) => p.name);
+		// a name listed twice would shift the numbers of those after it, past what the app passes
+		if (new Set(names).size !== names.length) errs.push(`${k.id}: a placeholder is listed twice: ${names.join(", ")}`);
 		for (const [loc, v] of Object.entries(k.localizations || {})) {
 			const texts = k.plurals ? [v.other] : [v];
 			for (const t of texts)
@@ -312,7 +329,8 @@ export const isTaggedFor = (k, platform) =>
 
 // A key only an apple table reads: an App Shortcuts phrase, which means
 // nothing outside Siri, so the Windows and Linux outputs, which otherwise carry
-// every live key, leave it out. A key of the Advanced table is any platform's.
+// every live key, leave it out. A key of the Advanced or the Sidecar table is
+// any platform's.
 export const isAppleTableOnly = (k) => appleTable(k) === "AppShortcuts";
 
 // -------------------------------------------------------------- ICU lowering
@@ -362,7 +380,8 @@ export function lowerAndroid(text, k) {
 
 export function lowerApple(text, k) {
 	const names = k.placeholders.map((p) => p.name);
-	const convs = appleConversions(k);
+	// a key looked up by id is formatted by its placeholders' types alone
+	const convs = isAppleKeyedById(k) ? [] : appleConversions(k);
 	const positional = names.length > 1;   // xcode positionalises multi-arg values
 	return substitute(text, names, (i) => {
 		const conv = convs[i] || { string: "@", int: "lld", float: "lf" }[k.placeholders[i].type];

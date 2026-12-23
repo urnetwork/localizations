@@ -1,0 +1,38 @@
+description: "The Support tab (S1). The person's own record of a deleted item could not be erased. {entry} is the item's number."
+source: "Your record of #{entry} couldn’t be erased."
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "تعذّر مسح سجلك لـ #{entry}."
+  cs: "Váš záznam #{entry} se nepodařilo vymazat."
+  de: "Dein Eintrag zu #{entry} konnte nicht gelöscht werden."
+  el: "Δεν ήταν δυνατή η διαγραφή της εγγραφής σας για το #{entry}."
+  en: "Your record of #{entry} couldn’t be erased."
+  es: "No se pudo borrar tu registro de #{entry}."
+  es-419: "No se pudo borrar tu registro de #{entry}."
+  es-MX: "No se pudo borrar tu registro de #{entry}."
+  fa: "سابقه شما از #{entry} پاک نشد."
+  fr: "Votre trace de #{entry} n’a pas pu être effacée."
+  he: "לא ניתן היה למחוק את הרישום שלך על #{entry}."
+  hi: "#{entry} का आपका रिकॉर्ड मिटाया नहीं जा सका।"
+  id: "Catatan Anda tentang #{entry} tidak dapat dihapus."
+  it: "Impossibile cancellare la tua registrazione di #{entry}."
+  ja: "#{entry} の自分の記録を消去できませんでした。"
+  ko: "#{entry}에 대한 내 기록을 지우지 못했습니다."
+  nl: "Je vermelding van #{entry} kon niet worden gewist."
+  pl: "Nie udało się usunąć Twojego wpisu o #{entry}."
+  pt: "Não foi possível apagar o seu registo de #{entry}."
+  pt-BR: "Não foi possível apagar o seu registo de #{entry}."
+  pt-PT: "Não foi possível apagar o seu registo de #{entry}."
+  ru: "Не удалось стереть вашу запись о #{entry}."
+  sv: "Din post om #{entry} kunde inte raderas."
+  sw: "Rekodi yako ya #{entry} haikuweza kufutwa."
+  th: "ลบบันทึก #{entry} ของคุณไม่สำเร็จ"
+  tr: "#{entry} kaydınız silinemedi."
+  uk: "Не вдалося стерти ваш запис про #{entry}."
+  vi: "Không thể xóa bản ghi #{entry} của bạn."
+  zh: "无法抹掉您的 #{entry} 记录。"
+  zh-HK: "無法清除你的 #{entry} 記錄。"

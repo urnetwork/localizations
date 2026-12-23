@@ -2,6 +2,7 @@ description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data live
 source: "Your data lives on your confidential VM in Google Cloud project {account}. It's sealed: Google sees its sizes and timing, never what's in it."
 platforms:
   - android
+  - site
 placeholders:
   - name: account
     type: string
