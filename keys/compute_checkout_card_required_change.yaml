@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. On the Add credit sheet, opened because auto-renew's amounts could not change: only the member whose card it charges may change them."
 source: "Auto-renew charges another member's card. To change it, buy credit with auto-renew on: your card is then saved for it instead."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "يُخصم التجديد التلقائي من بطاقة عضو آخر. لتغييره، اشترِ رصيدًا والتجديد التلقائي مُفعّل: تُحفظ بطاقتك له بدلًا منها."
   cs: "Automatické dobíjení strhává platby z karty jiného člena. Chcete-li ho změnit, kupte kredit se zapnutým dobíjením: místo ní se pro něj uloží vaše karta."

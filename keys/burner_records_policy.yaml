@@ -2,6 +2,8 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "DMARC · protects against forged addresses"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "DMARC · يحمي من انتحال العناوين"
   cs: "DMARC · chrání před podvrženými adresami"

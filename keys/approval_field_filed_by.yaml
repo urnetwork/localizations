@@ -1,7 +1,11 @@
 description: "Pending approvals, one item: who asked"
 source: "Requested by"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "صاحب الطلب"
   cs: "Kdo žádá"

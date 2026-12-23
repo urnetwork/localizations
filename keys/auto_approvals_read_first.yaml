@@ -1,7 +1,11 @@
 description: "Settings > Automatic approvals: before it can be turned on, over the disclosure it needs"
 source: "Read and acknowledge this under Disclosures first."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "اقرأ هذا الإفصاح وأقرّ به في صفحة الإفصاحات أولًا."
   cs: "Nejprve si toto oznámení přečtěte a potvrďte na stránce Oznámení."

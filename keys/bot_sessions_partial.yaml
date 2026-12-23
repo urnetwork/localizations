@@ -2,6 +2,9 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). Search coverage was inc
 source: "Some session history could not be searched."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر البحث في جزء من سجل الجلسات."
   cs: "Část historie relací se nepodařilo prohledat."

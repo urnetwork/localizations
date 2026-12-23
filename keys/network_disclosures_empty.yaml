@@ -1,7 +1,8 @@
 description: "Android Settings, signed network disclosure review. No network disclosures."
 source: "No network disclosures."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا توجد إفصاحات للشبكة."
   cs: "Síť nemá žádné informace ke sdílení dat."

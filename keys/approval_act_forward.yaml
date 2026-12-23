@@ -1,7 +1,11 @@
 description: "What an agent asks to do: forward a network port"
 source: "Forward a port"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إعادة توجيه منفذ"
   cs: "Přesměrovat port"

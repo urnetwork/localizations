@@ -2,6 +2,8 @@ description: "Account > Storage, on a phone restored from its backup without its
 source: "This phone’s storage came back from its backup, but its keys didn’t. Your recovery brings them back; without it, this storage can’t be read."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "عاد تخزين هذا الهاتف من نسخته الاحتياطية، لكن مفاتيحه لم تعد. يعيدها الاسترداد، ومن دونه لا يمكن قراءة هذا التخزين."
   cs: "Úložiště tohoto telefonu se vrátilo ze zálohy, ale jeho klíče ne. Vrátí je obnovení. Bez něj toto úložiště nepůjde přečíst."

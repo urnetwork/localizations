@@ -1,7 +1,11 @@
 description: "What an agent asks to do: open a web address that nobody gave it"
 source: "Open a web address"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "فتح عنوان ويب"
   cs: "Otevřít webovou adresu"

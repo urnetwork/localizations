@@ -1,7 +1,11 @@
 description: "Moving storage, a clash: keeps both repos"
 source: "Keep both"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الاحتفاظ بكليهما"
   cs: "Ponechat obojí"

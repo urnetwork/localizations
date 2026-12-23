@@ -1,0 +1,38 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the other device runs a version that is too old to show the session. {device} is the name of that device or enclave."
+source: "Update URnetwork on {device} to open this session here."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "حدّث URnetwork على {device} لفتح هذه الجلسة هنا."
+  cs: "Chcete-li tuto relaci otevřít zde, aktualizujte URnetwork na zařízení {device}."
+  de: "Aktualisiere URnetwork auf {device}, um diese Sitzung hier zu öffnen."
+  el: "Ενημερώστε το URnetwork στη συσκευή {device} για να ανοίξετε αυτή τη συνεδρία εδώ."
+  en: "Update URnetwork on {device} to open this session here."
+  es: "Actualiza URnetwork en {device} para abrir esta sesión aquí."
+  es-419: "Actualiza URnetwork en {device} para abrir esta sesión aquí."
+  es-MX: "Actualiza URnetwork en {device} para abrir esta sesión aquí."
+  fa: "برای باز کردن این نشست در اینجا، URnetwork را در {device} به‌روزرسانی کنید."
+  fr: "Mettez URnetwork à jour sur {device} pour ouvrir cette session ici."
+  he: "כדי לפתוח את הסשן הזה כאן, עדכנו את URnetwork במכשיר {device}."
+  hi: "यह सत्र यहाँ खोलने के लिए {device} पर URnetwork अपडेट करें।"
+  id: "Perbarui URnetwork di {device} untuk membuka sesi ini di sini."
+  it: "Aggiorna URnetwork su {device} per aprire qui questa sessione."
+  ja: "このセッションをここで開くには、{device} の URnetwork を更新してください。"
+  ko: "이 세션을 여기에서 열려면 {device}에서 URnetwork를 업데이트하세요."
+  nl: "Werk URnetwork op {device} bij om deze sessie hier te openen."
+  pl: "Zaktualizuj URnetwork na urządzeniu {device}, aby otworzyć tę sesję tutaj."
+  pt: "Atualize o URnetwork em {device} para abrir esta sessão aqui."
+  pt-BR: "Atualize o URnetwork em {device} para abrir esta sessão aqui."
+  pt-PT: "Atualize o URnetwork em {device} para abrir esta sessão aqui."
+  ru: "Обновите URnetwork на устройстве {device}, чтобы открыть этот сеанс здесь."
+  sv: "Uppdatera URnetwork på {device} för att öppna den här sessionen här."
+  sw: "Sasisha URnetwork kwenye {device} ili kufungua kipindi hiki hapa."
+  th: "อัปเดต URnetwork บน {device} เพื่อเปิดเซสชันนี้ที่นี่"
+  tr: "Bu oturumu burada açmak için {device} cihazında URnetwork’ü güncelleyin."
+  uk: "Оновіть URnetwork на пристрої {device}, щоб відкрити цей сеанс тут."
+  vi: "Hãy cập nhật URnetwork trên {device} để mở phiên này tại đây."
+  zh: "请更新 {device} 上的 URnetwork，以便在此打开这个会话。"
+  zh-HK: "請更新 {device} 上的 URnetwork，以便在此開啟這個工作階段。"

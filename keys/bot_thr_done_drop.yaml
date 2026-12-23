@@ -1,0 +1,41 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Dropped: {title}"
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: title
+    type: string
+localizations:
+  ar: "تم التخلي: {title}"
+  cs: "Zahozeno: {title}"
+  de: "Verworfen: {title}"
+  el: "Απορρίφθηκε: {title}"
+  en: "Dropped: {title}"
+  es: "Descartado: {title}"
+  es-419: "Descartado: {title}"
+  es-MX: "Descartado: {title}"
+  fa: "کنار گذاشته شد: {title}"
+  fr: "Abandonné : {title}"
+  he: "ויתור: {title}"
+  hi: "छोड़ा गया: {title}"
+  id: "Dibuang: {title}"
+  it: "Scartato: {title}"
+  ja: "破棄: {title}"
+  ko: "버림: {title}"
+  nl: "Verworpen: {title}"
+  pl: "Porzucono: {title}"
+  pt: "Descartado: {title}"
+  pt-BR: "Descartado: {title}"
+  pt-PT: "Descartado: {title}"
+  ru: "Отброшено: {title}"
+  sv: "Kasserat: {title}"
+  sw: "Imeachwa: {title}"
+  th: "ทิ้งแล้ว: {title}"
+  tr: "Bırakıldı: {title}"
+  uk: "Відкинуто: {title}"
+  vi: "Đã bỏ: {title}"
+  zh: "已放弃：{title}"
+  zh-HK: "已捨棄：{title}"

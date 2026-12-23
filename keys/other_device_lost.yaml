@@ -1,7 +1,11 @@
 description: "Android Settings L18 other-device revocation review. It’s lost"
 source: "It’s lost"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "فقدت الجهاز"
   cs: "Zařízení je ztracené"

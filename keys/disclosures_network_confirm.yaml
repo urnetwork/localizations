@@ -1,7 +1,11 @@
 description: "Settings > Disclosures: asks an admin before the acknowledgment for the whole network is signed"
 source: "Acknowledge for the whole network?"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد الإقرار نيابة عن الشبكة بأكملها؟"
   cs: "Potvrdit za celou síť?"

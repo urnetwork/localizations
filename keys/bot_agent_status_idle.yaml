@@ -2,6 +2,9 @@ description: "Agent status while it has no current work."
 source: "Idle"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "خامل"
   cs: "Nečinný"

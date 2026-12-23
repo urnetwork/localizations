@@ -1,7 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the message did not go, and stays there to send again. Support itself paused messages from the person's network."
 source: "Support has paused messages from your network."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أوقف الدعم مؤقتًا الرسائل من شبكتك."
   cs: "Podpora pozastavila zprávy z vaší sítě."

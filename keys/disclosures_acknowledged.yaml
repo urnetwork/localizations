@@ -1,7 +1,11 @@
 description: "Settings > Disclosures: the current text is acknowledged"
 source: "Acknowledged"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تم الإقرار"
   cs: "Potvrzeno"

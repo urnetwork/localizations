@@ -1,7 +1,11 @@
 description: "Account > Storage, Export: it runs"
 source: "Copying"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ النسخ"
   cs: "Kopíruje se"

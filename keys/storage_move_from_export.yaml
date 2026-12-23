@@ -1,7 +1,11 @@
 description: "Moving storage: where it comes from, a folder that Export wrote before"
 source: "An export"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تصدير"
   cs: "Export"

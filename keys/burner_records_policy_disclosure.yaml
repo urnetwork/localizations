@@ -1,13 +1,15 @@
 description: "Android mail setup for a verified domain. Weak mode lets URnetwork authorize its own CA account for this host."
-source: "Weak mode points this host into URnetwork's zone by CNAME. CAA discovery follows the CNAME, so URnetwork could publish a CAA record there admitting its own certificate authority account and obtain certificates for this host."
+source: "Weak mode points this host into URnetwork’s zone by CNAME. CAA discovery follows the CNAME, so URnetwork could publish a CAA record there admitting its own certificate authority account and obtain certificates for this host."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يوجّه الوضع الضعيف هذا المضيف إلى نطاق URnetwork عبر سجل CNAME. يتبع البحث عن CAA سجل CNAME، لذا يمكن أن تنشر URnetwork هناك سجل CAA يسمح بحسابها لدى جهة إصدار الشهادات وتحصل على شهادات لهذا المضيف."
   cs: "Slabý režim nasměruje tohoto hostitele pomocí CNAME do zóny URnetwork. Vyhledávání CAA sleduje CNAME, takže URnetwork by tam mohla zveřejnit záznam CAA povolující její vlastní účet u certifikační autority a získat certifikáty pro tohoto hostitele."
   de: "Im schwachen Modus verweist dieser Host per CNAME auf die Zone von URnetwork. Die CAA-Abfrage folgt dem CNAME. Daher könnte URnetwork dort einen CAA-Eintrag veröffentlichen, der das eigene Konto bei einer Zertifizierungsstelle zulässt, und Zertifikate für diesen Host erhalten."
   el: "Η ασθενής λειτουργία παραπέμπει αυτό το όνομα υπολογιστή στη ζώνη του URnetwork μέσω CNAME. Η αναζήτηση CAA ακολουθεί το CNAME, οπότε το URnetwork θα μπορούσε να δημοσιεύσει εκεί μια εγγραφή CAA που επιτρέπει τον δικό του λογαριασμό σε αρχή πιστοποίησης και να λάβει πιστοποιητικά για αυτό το όνομα."
-  en: "Weak mode points this host into URnetwork's zone by CNAME. CAA discovery follows the CNAME, so URnetwork could publish a CAA record there admitting its own certificate authority account and obtain certificates for this host."
+  en: "Weak mode points this host into URnetwork’s zone by CNAME. CAA discovery follows the CNAME, so URnetwork could publish a CAA record there admitting its own certificate authority account and obtain certificates for this host."
   es: "El modo débil dirige este host a la zona de URnetwork mediante un CNAME. La búsqueda de CAA sigue el CNAME, por lo que URnetwork podría publicar allí un registro CAA que autorice su propia cuenta en una autoridad de certificación y obtener certificados para este host."
   es-419: "El modo débil dirige este host a la zona de URnetwork mediante un CNAME. La búsqueda de CAA sigue el CNAME, por lo que URnetwork podría publicar allí un registro CAA que autorice su propia cuenta en una autoridad de certificación y obtener certificados para este host."
   es-MX: "El modo débil dirige este host a la zona de URnetwork mediante un CNAME. La búsqueda de CAA sigue el CNAME, por lo que URnetwork podría publicar allí un registro CAA que autorice su propia cuenta en una autoridad de certificación y obtener certificados para este host."

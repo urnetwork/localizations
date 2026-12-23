@@ -1,7 +1,11 @@
 description: "Moving storage: this item stays where it is, as the person chose"
 source: "Stays there"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى هناك"
   cs: "Zůstává"

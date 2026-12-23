@@ -1,7 +1,11 @@
 description: "Settings > Connected services: they could not be read"
 source: "Couldn’t load connected services."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر تحميل الخدمات المتصلة."
   cs: "Připojené služby se nepodařilo načíst."

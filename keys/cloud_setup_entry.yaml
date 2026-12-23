@@ -2,6 +2,9 @@ description: "Burner's indexer setup (B10 in DESIGN-UI.md): the row that opens t
 source: "In your own cloud"
 platforms:
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "في سحابتك الخاصة"
   cs: "Ve vlastním cloudu"

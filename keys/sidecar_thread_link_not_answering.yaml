@@ -1,0 +1,38 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar while the other device or the enclave cannot be reached; Try again stands beside it. {device} is the name of that device or enclave."
+source: "{device} isn’t answering."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "{device} لا يستجيب."
+  cs: "{device} neodpovídá."
+  de: "{device} antwortet nicht."
+  el: "Η συσκευή {device} δεν απαντά."
+  en: "{device} isn’t answering."
+  es: "{device} no responde."
+  es-419: "{device} no responde."
+  es-MX: "{device} no responde."
+  fa: "{device} پاسخ نمی‌دهد."
+  fr: "{device} ne répond pas."
+  he: "אין מענה מהמכשיר {device}."
+  hi: "{device} जवाब नहीं दे रहा है।"
+  id: "{device} tidak merespons."
+  it: "{device} non risponde."
+  ja: "{device} が応答していません。"
+  ko: "{device}에서 응답이 없습니다."
+  nl: "{device} reageert niet."
+  pl: "{device} nie odpowiada."
+  pt: "{device} não está a responder."
+  pt-BR: "{device} não está respondendo."
+  pt-PT: "{device} não está a responder."
+  ru: "{device} не отвечает."
+  sv: "{device} svarar inte."
+  sw: "{device} haijibu."
+  th: "{device} ไม่ตอบสนอง"
+  tr: "{device} yanıt vermiyor."
+  uk: "{device} не відповідає."
+  vi: "{device} không phản hồi."
+  zh: "{device} 无响应。"
+  zh-HK: "{device} 沒有回應。"

@@ -1,7 +1,11 @@
 description: "The Support tab (S1), where a conversation has more than 100 messages: the empty search field, and its name to a screen reader. It searches the messages with support."
 source: "Search messages"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البحث في الرسائل"
   cs: "Hledat ve zprávách"

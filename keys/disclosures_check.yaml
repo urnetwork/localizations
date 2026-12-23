@@ -1,7 +1,11 @@
 description: "Settings > Disclosures: the answer to an acknowledgment was lost, so it may have been saved"
 source: "The acknowledgment may have been saved. Check its status before you try again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ربما حُفظ الإقرار. تحقق من الحالة قبل المحاولة مجددًا."
   cs: "Potvrzení se možná uložilo. Před dalším pokusem zkontrolujte stav."

@@ -1,7 +1,11 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. The button at the end of the notice's sheet: the person read it and agrees, so the agent's work goes on."
 source: "I understand"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "فهمت"
   cs: "Rozumím"

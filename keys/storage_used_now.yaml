@@ -1,7 +1,11 @@
 description: "Account > Storage, storage cap: how much this device's storage uses now"
 source: "{size} used now"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string
