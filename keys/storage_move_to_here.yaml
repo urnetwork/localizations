@@ -3,6 +3,8 @@ source: "{from} to this device"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: from
     type: string

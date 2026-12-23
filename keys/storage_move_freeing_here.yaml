@@ -3,6 +3,8 @@ source: "Freeing {name} on this device"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string
