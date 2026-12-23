@@ -2,6 +2,7 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "ends {tail}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: tail
     type: string

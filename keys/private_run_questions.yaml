@@ -2,6 +2,7 @@ description: "Secrets found in a run and private input for an agent (T38 to T42)
 source: "{count} new secrets in run {run}: redact them from history?"
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int
