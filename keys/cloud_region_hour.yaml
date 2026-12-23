@@ -1,0 +1,38 @@
+description: "A cloud region's list price for the machine. price is a formatted amount of money."
+source: "{price} an hour"
+platforms:
+  - android
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "{price} في الساعة"
+  cs: "{price} za hodinu"
+  de: "{price} pro Stunde"
+  el: "{price} την ώρα"
+  en: "{price} an hour"
+  es: "{price} por hora"
+  es-419: "{price} por hora"
+  es-MX: "{price} por hora"
+  fa: "{price} در ساعت"
+  fr: "{price} de l’heure"
+  he: "{price} לשעה"
+  hi: "{price} प्रति घंटा"
+  id: "{price} per jam"
+  it: "{price} all’ora"
+  ja: "1 時間 {price}"
+  ko: "시간당 {price}"
+  nl: "{price} per uur"
+  pl: "{price} za godzinę"
+  pt: "{price} por hora"
+  pt-BR: "{price} por hora"
+  pt-PT: "{price} por hora"
+  ru: "{price} в час"
+  sv: "{price} i timmen"
+  sw: "{price} kwa saa"
+  th: "{price} ต่อชั่วโมง"
+  tr: "Saati {price}"
+  uk: "{price} за годину"
+  vi: "{price} mỗi giờ"
+  zh: "每小时 {price}"
+  zh-HK: "每小時 {price}"

@@ -1,0 +1,38 @@
+description: "Settings > Other devices: the revocation is signed and on its way to the network. {name} is the device"
+source: "Signed. The revocation of {name} is still being sent."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم التوقيع. يجري إرسال إبطال وصول {name}."
+  cs: "Podepsáno. Odebrání přístupu pro {name} se odesílá."
+  de: "Unterschrieben. Der Entzug für {name} wird noch gesendet."
+  el: "Υπογράφηκε. Η ανάκληση για {name} αποστέλλεται."
+  en: "Signed. The revocation of {name} is still being sent."
+  es: "Firmado. La revocación de {name} aún se está enviando."
+  es-419: "Firmado. La revocación de {name} aún se está enviando."
+  es-MX: "Firmado. La revocación de {name} aún se está enviando."
+  fa: "امضا شد. لغو دسترسی {name} در حال ارسال است."
+  fr: "Signé. La révocation de {name} est en cours d’envoi."
+  he: "נחתם. ביטול הגישה של {name} עדיין בשליחה."
+  hi: "हस्ताक्षर हो गया। {name} की पहुँच हटाने का अनुरोध भेजा जा रहा है।"
+  id: "Sudah ditandatangani. Pencabutan {name} masih dikirim."
+  it: "Firmato. La revoca di {name} è ancora in invio."
+  ja: "署名しました。{name}の取り消しを送信中です。"
+  ko: "서명했습니다. {name}의 취소를 보내는 중입니다."
+  nl: "Ondertekend. De intrekking van {name} wordt nog verstuurd."
+  pl: "Podpisano. Odebranie dostępu {name} jest wysyłane."
+  pt: "Assinado. A revogação de {name} ainda está sendo enviada."
+  pt-BR: "Assinado. A revogação de {name} ainda está sendo enviada."
+  pt-PT: "Assinado. A revogação de {name} ainda está a ser enviada."
+  ru: "Подписано. Отзыв доступа {name} ещё отправляется."
+  sv: "Signerat. Återkallelsen av {name} skickas fortfarande."
+  sw: "Imesainiwa. Ubatilishaji wa {name} bado unatumwa."
+  th: "ลงนามแล้ว กำลังส่งการเพิกถอน {name}"
+  tr: "İmzalandı. {name} için iptal hâlâ gönderiliyor."
+  uk: "Підписано. Відкликання {name} ще надсилається."
+  vi: "Đã ký. Việc thu hồi {name} vẫn đang được gửi."
+  zh: "已签名。撤销 {name} 的请求仍在发送。"
+  zh-HK: "已簽署。撤銷 {name} 的要求仍在傳送。"

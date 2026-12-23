@@ -1,0 +1,38 @@
+description: "Account > Storage: {holder} is the device that holds the network's storage"
+source: "{holder} is offline"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+localizations:
+  ar: "{holder} غير متصل"
+  cs: "{holder} je offline"
+  de: "{holder} ist offline"
+  el: "Το {holder} είναι εκτός σύνδεσης"
+  en: "{holder} is offline"
+  es: "{holder} está sin conexión"
+  es-419: "{holder} está sin conexión"
+  es-MX: "{holder} está sin conexión"
+  fa: "{holder} آفلاین است"
+  fr: "{holder} est hors ligne"
+  he: "{holder} לא מקוון"
+  hi: "{holder} ऑफ़लाइन है"
+  id: "{holder} luring"
+  it: "{holder} è offline"
+  ja: "{holder} はオフラインです"
+  ko: "{holder} 오프라인"
+  nl: "{holder} is offline"
+  pl: "{holder} jest offline"
+  pt: "{holder} está offline"
+  pt-BR: "{holder} está offline"
+  pt-PT: "{holder} está offline"
+  ru: "{holder} не в сети"
+  sv: "{holder} är offline"
+  sw: "{holder} haiko mtandaoni"
+  th: "{holder} ออฟไลน์"
+  tr: "{holder} çevrimdışı"
+  uk: "{holder} не в мережі"
+  vi: "{holder} đang ngoại tuyến"
+  zh: "{holder} 离线"
+  zh-HK: "{holder} 離線"

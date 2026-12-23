@@ -1,0 +1,40 @@
+description: "Moving storage: one of several moves; {from} and {to} are devices or storages"
+source: "{from} to {to}"
+platforms:
+  - android
+placeholders:
+  - name: from
+    type: string
+  - name: to
+    type: string
+localizations:
+  ar: "من {from} إلى {to}"
+  cs: "Z {from} na {to}"
+  de: "Von {from} nach {to}"
+  el: "Από {from} σε {to}"
+  en: "{from} to {to}"
+  es: "De {from} a {to}"
+  es-419: "De {from} a {to}"
+  es-MX: "De {from} a {to}"
+  fa: "از {from} به {to}"
+  fr: "De {from} vers {to}"
+  he: "מ-{from} אל {to}"
+  hi: "{from} से {to}"
+  id: "{from} ke {to}"
+  it: "Da {from} a {to}"
+  ja: "{from} から {to}"
+  ko: "{from}에서 {to}(으)로"
+  nl: "{from} naar {to}"
+  pl: "Z {from} na {to}"
+  pt: "De {from} para {to}"
+  pt-BR: "De {from} para {to}"
+  pt-PT: "De {from} para {to}"
+  ru: "С {from} на {to}"
+  sv: "{from} till {to}"
+  sw: "Kutoka {from} hadi {to}"
+  th: "จาก {from} ไปยัง {to}"
+  tr: "{from} konumundan {to} konumuna"
+  uk: "З {from} на {to}"
+  vi: "Từ {from} đến {to}"
+  zh: "从 {from} 到 {to}"
+  zh-HK: "從 {from} 到 {to}"
