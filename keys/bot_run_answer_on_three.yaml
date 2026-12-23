@@ -1,0 +1,43 @@
+description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. {first}, {second} and {third} are the names of the three devices that can; any one is enough."
+source: "Answer on {first}, {second} or {third}"
+platforms:
+  - android
+  - site
+placeholders:
+  - name: first
+    type: string
+  - name: second
+    type: string
+  - name: third
+    type: string
+localizations:
+  ar: "أجب على {first} أو {second} أو {third}"
+  cs: "Odpovězte na zařízení {first}, {second} nebo {third}"
+  de: "Auf {first}, {second} oder {third} antworten"
+  el: "Απαντήστε στη συσκευή {first}, {second} ή {third}"
+  en: "Answer on {first}, {second} or {third}"
+  es: "Responde en {first}, {second} o {third}"
+  es-419: "Responde en {first}, {second} o {third}"
+  es-MX: "Responde en {first}, {second} o {third}"
+  fa: "در {first}، {second} یا {third} پاسخ دهید"
+  fr: "Répondez sur {first}, {second} ou {third}"
+  he: "ענו במכשיר {first}, {second} או {third}"
+  hi: "{first}, {second} या {third} पर जवाब दें"
+  id: "Jawab di {first}, {second}, atau {third}"
+  it: "Rispondi su {first}, {second} o {third}"
+  ja: "{first}、{second}、または {third} で回答してください"
+  ko: "{first}, {second} 또는 {third}에서 답하세요"
+  nl: "Antwoord op {first}, {second} of {third}"
+  pl: "Odpowiedz na urządzeniu {first}, {second} lub {third}"
+  pt: "Responda em {first}, {second} ou {third}"
+  pt-BR: "Responda em {first}, {second} ou {third}"
+  pt-PT: "Responda em {first}, {second} ou {third}"
+  ru: "Ответьте на устройстве {first}, {second} или {third}"
+  sv: "Svara på {first}, {second} eller {third}"
+  sw: "Jibu kwenye {first}, {second} au {third}"
+  th: "ตอบบน {first}, {second} หรือ {third}"
+  tr: "{first}, {second} veya {third} cihazında yanıtlayın"
+  uk: "Дайте відповідь на пристрої {first}, {second} або {third}"
+  vi: "Trả lời trên {first}, {second} hoặc {third}"
+  zh: "请在 {first}、{second} 或 {third} 上回答"
+  zh-HK: "請在 {first}、{second} 或 {third} 上回答"

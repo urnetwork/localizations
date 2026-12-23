@@ -1,0 +1,39 @@
+description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that has not been carried out yet, while the agent goes on with other work: what the step waits for: the person has that file open and is editing it. {path} is the file’s path."
+source: "Waits until you finish editing {path}."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: path
+    type: string
+localizations:
+  ar: "في انتظار انتهائك من تعديل {path}."
+  cs: "Čeká, až dokončíte úpravy souboru {path}."
+  de: "Wartet, bis du mit dem Bearbeiten von {path} fertig bist."
+  el: "Περιμένει να ολοκληρώσετε την επεξεργασία του {path}."
+  en: "Waits until you finish editing {path}."
+  es: "Espera a que termines de editar {path}."
+  es-419: "Espera a que termines de editar {path}."
+  es-MX: "Espera a que termines de editar {path}."
+  fa: "منتظر است ویرایش {path} را تمام کنید."
+  fr: "En attente de la fin de votre modification de {path}."
+  he: "ממתין שתסיימו לערוך את {path}."
+  hi: "{path} का संपादन पूरा होने का इंतज़ार है।"
+  id: "Menunggu Anda selesai mengedit {path}."
+  it: "Attende che tu finisca di modificare {path}."
+  ja: "{path} の編集が終わるのを待っています。"
+  ko: "{path} 편집이 끝나기를 기다리고 있습니다."
+  nl: "Wacht tot je klaar bent met het bewerken van {path}."
+  pl: "Czeka, aż skończysz edytować {path}."
+  pt: "Aguarda que termine de editar {path}."
+  pt-BR: "Aguardando você terminar de editar {path}."
+  pt-PT: "Aguarda que termine de editar {path}."
+  ru: "Ожидает, пока вы закончите редактировать {path}."
+  sv: "Väntar på att du redigerar klart {path}."
+  sw: "Inasubiri umalize kuhariri {path}."
+  th: "กำลังรอให้คุณแก้ไข {path} เสร็จ"
+  tr: "{path} dosyasını düzenlemeyi bitirmenizi bekliyor."
+  uk: "Очікує, поки ви завершите редагувати {path}."
+  vi: "Đang chờ bạn chỉnh sửa xong {path}."
+  zh: "正在等待你完成对 {path} 的编辑。"
+  zh-HK: "正在等待你完成編輯 {path}。"
