@@ -3,6 +3,8 @@ source: "Point DMARC at URnetwork. We’ll tighten the policy as reports confirm
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "وجّه DMARC إلى URnetwork. سنشدد السياسة عندما تؤكد التقارير توقيع البريد. لن نخففها أبدًا. يمكنك التوقف في أي وقت."
   cs: "Nasměrujte DMARC na URnetwork. Po potvrzení podepsané pošty v hlášeních zpřísníme zásady. Nikdy je nezmírníme. Správu můžete kdykoli ukončit."

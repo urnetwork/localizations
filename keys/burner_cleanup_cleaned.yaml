@@ -3,6 +3,8 @@ source: "Cleaned up {count} senders"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

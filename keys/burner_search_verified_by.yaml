@@ -3,6 +3,8 @@ source: "Verified by {device}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

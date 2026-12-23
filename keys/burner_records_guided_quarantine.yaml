@@ -3,6 +3,8 @@ source: "Move from monitoring to quarantine? Messages that fail DMARC may go to 
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد الانتقال من المراقبة إلى العزل؟ قد تصل الرسائل التي لا تجتاز فحص DMARC إلى البريد العشوائي."
   cs: "Přejít ze sledování na karanténu? Zprávy, které neprojdou kontrolou DMARC, mohou skončit ve spamu."

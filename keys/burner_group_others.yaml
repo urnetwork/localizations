@@ -3,6 +3,8 @@ source: "{count} others"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

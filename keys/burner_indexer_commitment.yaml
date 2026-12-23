@@ -3,6 +3,8 @@ source: "{amount} is already set aside for it. This doesn’t change that."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

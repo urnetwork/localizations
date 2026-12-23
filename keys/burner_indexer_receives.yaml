@@ -3,6 +3,8 @@ source: "Receives mail for {domains}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: domains
     type: string
