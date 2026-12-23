@@ -2,6 +2,7 @@ description: "Pending approvals, an old device: when it was added. {time} is a l
 source: "Added {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

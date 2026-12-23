@@ -2,6 +2,7 @@ description: "Account › Storage › Paired devices (ST18). Check that {device}
 source: "Check that {device} shows the same number."
 platforms:
   - android
+  - windows
 placeholders:
   - name: device
     type: string

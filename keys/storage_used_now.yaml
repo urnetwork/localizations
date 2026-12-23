@@ -2,6 +2,7 @@ description: "Account > Storage, storage cap: how much this device's storage use
 source: "{size} used now"
 platforms:
   - android
+  - windows
 placeholders:
   - name: size
     type: string
