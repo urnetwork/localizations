@@ -1,0 +1,39 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the enclave stands still because the network has no compute credit left. {device} is the name of that device or enclave."
+source: "{device} is stopped until credit is added."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تم إيقاف {device} حتى يُضاف رصيد."
+  cs: "Zařízení {device} je zastavené, dokud nepřidáte kredit."
+  de: "{device} ist gestoppt, bis Guthaben aufgeladen wird."
+  el: "Η συσκευή {device} έχει σταματήσει μέχρι να προστεθεί πίστωση."
+  en: "{device} is stopped until credit is added."
+  es: "{device} está en pausa hasta que se añada crédito."
+  es-419: "{device} está en pausa hasta que se agregue crédito."
+  es-MX: "{device} está en pausa hasta que se agregue crédito."
+  fa: "{device} تا افزودن اعتبار متوقف است."
+  fr: "{device} est à l’arrêt jusqu’à l’ajout de crédit."
+  he: "המכשיר {device} עצור עד שיתווסף קרדיט."
+  hi: "क्रेडिट जुड़ने तक {device} रुका रहेगा।"
+  id: "{device} dihentikan sampai kredit ditambahkan."
+  it: "{device} non è in esecuzione finché non si aggiunge credito."
+  ja: "クレジットが追加されるまで、{device} は停止しています。"
+  ko: "크레딧을 추가할 때까지 {device}이(가) 중지됩니다."
+  nl: "{device} is gestopt tot er tegoed bijkomt."
+  pl: "Urządzenie {device} jest zatrzymane do czasu dodania środków."
+  pt: "{device} não está em execução até ser adicionado crédito."
+  pt-BR: "{device} não está em execução até que seja adicionado crédito."
+  pt-PT: "{device} não está em execução até ser adicionado crédito."
+  ru: "Устройство {device} остановлено до пополнения баланса."
+  sv: "{device} är stoppad tills kredit läggs till."
+  sw: "{device} imesimamishwa hadi salio liongezwe."
+  th: "{device} หยุดทำงานจนกว่าจะเพิ่มเครดิต"
+  tr: "Kredi eklenene kadar {device} durduruldu."
+  uk: "Пристрій {device} зупинено до поповнення балансу."
+  vi: "{device} bị dừng cho đến khi nạp thêm tín dụng."
+  zh: "在充值之前，{device} 会保持停止。"
+  zh-HK: "在增值之前，{device} 會維持停止。"
