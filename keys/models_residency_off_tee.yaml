@@ -1,5 +1,5 @@
 description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: under a rule for where models may run: whose models it turns off, because they don't run in a trusted execution environment (TEE). {providers} is one or more company names."
-source: "Turns off models from {providers}: they don't run in a TEE."
+source: "Turns off models from {providers}: they don’t run in a TEE."
 platforms:
   - android
   - apple
@@ -15,7 +15,7 @@ localizations:
   cs: "Vypne modely od {providers}: neběží v TEE."
   de: "Schaltet Modelle von {providers} aus: Sie laufen nicht in einer TEE."
   el: "Απενεργοποιεί μοντέλα από {providers}: δεν εκτελούνται σε TEE."
-  en: "Turns off models from {providers}: they don't run in a TEE."
+  en: "Turns off models from {providers}: they don’t run in a TEE."
   es: "Desactiva los modelos de {providers}: no se ejecutan en un TEE."
   es-419: "Desactiva los modelos de {providers}: no se ejecutan en un TEE."
   es-MX: "Desactiva los modelos de {providers}: no se ejecutan en un TEE."
