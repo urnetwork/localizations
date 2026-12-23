@@ -2,6 +2,7 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Unsubscribing from {count} in the background"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: string

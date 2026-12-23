@@ -2,6 +2,7 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "This creates the mailbox and publishes the network’s mail records."
 platforms:
   - android
+  - linux
 localizations:
   ar: "يؤدي هذا إلى إنشاء صندوق البريد ونشر سجلات بريد الشبكة."
   cs: "Vytvoří schránku a zveřejní poštovní záznamy sítě."

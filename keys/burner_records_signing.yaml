@@ -2,6 +2,7 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "DKIM · verifies the sender’s signature"
 platforms:
   - android
+  - linux
 localizations:
   ar: "DKIM · يتحقق من توقيع المرسل"
   cs: "DKIM · ověřuje podpis odesílatele"

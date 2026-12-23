@@ -2,6 +2,7 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "If you leave, this waits in the Outbox while the app is open."
 platforms:
   - android
+  - linux
 localizations:
   ar: "إذا غادرت، تنتظر هذه الرسالة في صندوق الصادر ما دام التطبيق مفتوحًا."
   cs: "Když odejdete, zpráva počká ve složce K odeslání, dokud je aplikace otevřená."

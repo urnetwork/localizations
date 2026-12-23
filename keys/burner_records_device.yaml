@@ -2,6 +2,7 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Open sidecar on {device} to restore its key. Your mail still arrives."
 platforms:
   - android
+  - linux
 placeholders:
   - name: device
     type: string

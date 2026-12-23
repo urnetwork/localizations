@@ -2,6 +2,7 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Block Wizard · {count} senders to review"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: string
