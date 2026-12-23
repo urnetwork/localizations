@@ -26,6 +26,8 @@ const NAMES_CONTROL = {
 	site_unique_exit_reason_strict_exit_class: "site_unique_exit_rotate",
 	// a recovery phrase Generate whose outcome was unknown: the screen offers Regenerate once a phrase exists
 	seedphrase_generate_outcome_unknown: "regenerate",
+	// a refused restore that can work later: the reader taps the same button again
+	restore_account_used_lately: "restore_purchases",
 };
 
 test("a line that names a control names it in every locale", () => {
