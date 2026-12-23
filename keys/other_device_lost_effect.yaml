@@ -2,6 +2,8 @@ description: "Android Settings L18 other-device revocation review. The device wi
 source: "The device will receive nothing new and cannot act for you. It keeps what it already downloaded."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لن يتلقى الجهاز أي شيء جديد ولن يتمكن من التصرف نيابة عنك. وسيحتفظ بما نزّله سابقًا."
   cs: "Zařízení již nic nového neobdrží a nemůže jednat vaším jménem. Již stažená data mu zůstanou."

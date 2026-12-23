@@ -2,6 +2,8 @@ description: "Pending approvals, one item: whether the agent read content from o
 source: "Read outside content"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "قرأ محتوى خارجيًا"
   cs: "Četl cizí obsah"

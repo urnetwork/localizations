@@ -2,6 +2,8 @@ description: "What an agent asks to do: delete an enclave"
 source: "Delete an enclave"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "حذف بيئة معزولة"
   cs: "Smazat enklávu"

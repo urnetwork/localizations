@@ -2,6 +2,8 @@ description: "Settings > Connected services: connected, but the service did not 
 source: "{name} is connected, but the service didn’t allow everything you chose."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

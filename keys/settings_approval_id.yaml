@@ -2,6 +2,8 @@ description: "Account Settings, pending approvals for the enrolled device. Appro
 source: "Approval ID"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "معرّف الموافقة"
   cs: "ID schválení"

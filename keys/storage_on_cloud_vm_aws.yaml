@@ -3,6 +3,8 @@ source: "On {holder}, your VM in AWS account {account}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string

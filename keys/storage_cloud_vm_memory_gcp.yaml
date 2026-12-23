@@ -2,6 +2,8 @@ description: "Account › Storage (ST3 in DESIGN-UI.md), under the line naming t
 source: "Google Cloud can read that VM's memory, as any rented server's, while what it stores stays sealed."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يمكن لـ Google Cloud قراءة ذاكرة ذلك الجهاز الافتراضي، كأي خادم مستأجر، بينما يبقى ما يخزّنه مختومًا."
   cs: "Google Cloud může číst paměť tohoto virtuálního počítače jako u každého pronajatého serveru, ale co ukládá, zůstává zapečetěné."

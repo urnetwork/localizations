@@ -2,6 +2,8 @@ description: "Moving storage: one of several moves; {from} and {to} are devices 
 source: "{from} to {to}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: from
     type: string

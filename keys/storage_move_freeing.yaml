@@ -2,6 +2,8 @@ description: "Moving storage: {name} was checked at its destination and is now b
 source: "Freeing {name} on {place}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

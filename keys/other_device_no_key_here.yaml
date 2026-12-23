@@ -2,6 +2,8 @@ description: "Settings > Other devices: the revocation asks for a check of prese
 source: "This needs a presence check, and this device has no key for it. Use another device."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يلزم إثبات الحضور، ولا يملك هذا الجهاز مفتاحًا لذلك. استخدم جهازًا آخر."
   cs: "Je třeba ověřit přítomnost, ale toto zařízení k tomu nemá klíč. Použijte jiné."

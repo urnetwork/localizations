@@ -2,6 +2,8 @@ description: "The Support tab's conversation with URnetwork's support team (S1 i
 source: "Couldn’t delete #{entry}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: entry
     type: string
