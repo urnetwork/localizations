@@ -1,8 +1,7 @@
 description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. The heading on an agent's card over the program it belongs to, a group of agents working toward one goal (Coming soon for now)."
 source: "Program"
-deprecated:
+platforms:
   - android
-platforms: []
 localizations:
   ar: "البرنامج"
   cs: "Program"
