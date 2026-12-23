@@ -2,6 +2,8 @@ description: "The Support tab (S1). The person's own record of a deleted item co
 source: "Your record of #{entry} couldn’t be erased."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: entry
     type: string
