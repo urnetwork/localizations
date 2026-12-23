@@ -1,0 +1,39 @@
+description: "The compute balance page and the compute plan sheets (T7 and T63 to T67 in DESIGN-UI.md): under the balance's amounts: how much of the balance shown is free credit from a promotion code, which can't pay for web search. It is a part of the balance, not an amount beside it."
+source: "Includes {amount} of promotional credit, not for web search."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يشمل {amount} من الرصيد الترويجي، ولا يُستخدم للبحث على الويب."
+  cs: "Z toho {amount} je propagační kredit, který neplatí pro vyhledávání na webu."
+  de: "Davon sind {amount} Aktionsguthaben, das nicht für die Websuche gilt."
+  el: "Περιλαμβάνει {amount} προωθητικής πίστωσης, που δεν ισχύει για αναζήτηση στο web."
+  en: "Includes {amount} of promotional credit, not for web search."
+  es: "Incluye {amount} de crédito promocional, que no sirve para la búsqueda web."
+  es-419: "Incluye {amount} de crédito promocional, que no sirve para la búsqueda web."
+  es-MX: "Incluye {amount} de crédito promocional, que no sirve para la búsqueda web."
+  fa: "شامل {amount} اعتبار تبلیغاتی است که برای جست‌وجوی وب به کار نمی‌رود."
+  fr: "Dont {amount} de crédit promotionnel, qui ne sert pas à la recherche web."
+  he: "כולל {amount} של קרדיט קידום, שאינו מיועד לחיפוש באינטרנט."
+  hi: "इसमें {amount} का प्रचार क्रेडिट शामिल है, जो वेब खोज के लिए नहीं है।"
+  id: "Termasuk {amount} kredit promosi, bukan untuk penelusuran web."
+  it: "Include {amount} di credito promozionale, non valido per la ricerca web."
+  ja: "このうち {amount} はプロモーションクレジットで、ウェブ検索には使えません。"
+  ko: "이 중 {amount}는 프로모션 크레딧이며 웹 검색에는 쓸 수 없습니다."
+  nl: "Waarvan {amount} promotietegoed, niet voor zoeken op het web."
+  pl: "W tym {amount} środków promocyjnych, których nie można użyć do wyszukiwania w sieci."
+  pt: "Inclui {amount} de crédito promocional, que não serve para pesquisa na web."
+  pt-BR: "Inclui {amount} de crédito promocional, que não serve para pesquisa na web."
+  pt-PT: "Inclui {amount} de crédito promocional, que não serve para pesquisa na web."
+  ru: "Из них {amount} — промокредит, который не действует для веб-поиска."
+  sv: "Varav {amount} är kampanjkredit, som inte gäller webbsökning."
+  sw: "Inajumuisha {amount} ya salio la promosheni, si kwa utafutaji wa wavuti."
+  th: "รวมเครดิตโปรโมชัน {amount} ซึ่งใช้ค้นหาเว็บไม่ได้"
+  tr: "Bunun {amount} kadarı promosyon kredisidir ve web aramasında kullanılamaz."
+  uk: "З них {amount} — промокредит, який не діє для вебпошуку."
+  vi: "Gồm {amount} tín dụng khuyến mãi, không dùng cho tìm kiếm web."
+  zh: "其中 {amount} 为促销额度，不可用于网页搜索。"
+  zh-HK: "其中 {amount} 為推廣額度，不可用於網頁搜尋。"
