@@ -2,6 +2,7 @@ description: "Moving storage: one of several moves; {from} and {to} are devices 
 source: "{from} to {to}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: from
     type: string

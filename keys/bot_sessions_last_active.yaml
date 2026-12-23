@@ -2,6 +2,7 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). Last activity detail fo
 source: "Last active {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

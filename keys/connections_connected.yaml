@@ -2,6 +2,7 @@ description: "Settings > Connected services: a service was connected. {name} is 
 source: "{name} is connected."
 platforms:
   - android
+  - windows
 placeholders:
   - name: name
     type: string

@@ -2,6 +2,7 @@ description: "Account > Storage, the Export row while it runs; {size} is how muc
 source: "Copying · {size}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: size
     type: string
