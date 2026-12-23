@@ -1,0 +1,38 @@
+description: "Moving storage: {name} is what is being copied now"
+source: "Moving {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "نقل {name}"
+  cs: "Přesouvá se {name}"
+  de: "{name} wird verschoben"
+  el: "Μετακίνηση {name}"
+  en: "Moving {name}"
+  es: "Moviendo {name}"
+  es-419: "Moviendo {name}"
+  es-MX: "Moviendo {name}"
+  fa: "انتقال {name}"
+  fr: "Déplacement de {name}"
+  he: "מעביר את {name}"
+  hi: "{name} ले जाया जा रहा है"
+  id: "Memindahkan {name}"
+  it: "Spostamento di {name}"
+  ja: "{name} を移動中"
+  ko: "{name} 옮기는 중"
+  nl: "{name} verplaatsen"
+  pl: "Przenoszenie {name}"
+  pt: "Movendo {name}"
+  pt-BR: "Movendo {name}"
+  pt-PT: "A mover {name}"
+  ru: "Перенос {name}"
+  sv: "Flyttar {name}"
+  sw: "Inahamisha {name}"
+  th: "กำลังย้าย {name}"
+  tr: "{name} taşınıyor"
+  uk: "Перенесення {name}"
+  vi: "Đang chuyển {name}"
+  zh: "正在移动 {name}"
+  zh-HK: "正在移動 {name}"

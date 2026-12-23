@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A program's time limit that applies to every item it works through, for example \"2 hours for each item\"."
+source: "{time} for each item"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "{time} لكل عنصر"
+  cs: "{time} na každou položku"
+  de: "{time} für jedes Element"
+  el: "{time} για κάθε στοιχείο"
+  en: "{time} for each item"
+  es: "{time} por elemento"
+  es-419: "{time} por elemento"
+  es-MX: "{time} por elemento"
+  fa: "{time} برای هر مورد"
+  fr: "{time} par élément"
+  he: "{time} לכל פריט"
+  hi: "हर आइटम के लिए {time}"
+  id: "{time} untuk setiap item"
+  it: "{time} per ogni elemento"
+  ja: "1 項目につき {time}"
+  ko: "항목당 {time}"
+  nl: "{time} per item"
+  pl: "{time} na każdą pozycję"
+  pt: "{time} para cada item"
+  pt-BR: "{time} para cada item"
+  pt-PT: "{time} para cada item"
+  ru: "{time} на каждый элемент"
+  sv: "{time} för varje objekt"
+  sw: "{time} kwa kila kipengee"
+  th: "{time} ต่อรายการ"
+  tr: "Her öğe için {time}"
+  uk: "{time} на кожен елемент"
+  vi: "{time} cho mỗi mục"
+  zh: "每项 {time}"
+  zh-HK: "每項 {time}"

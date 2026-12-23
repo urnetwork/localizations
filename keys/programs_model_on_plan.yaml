@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A review's warning: this model would use the member's own subscription with an AI provider instead of the network's price. The name of the model."
+source: "{model} would run on a personal plan"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "سيعمل {model} على خطة شخصية"
+  cs: "Model {model} by používal osobní předplatné"
+  de: "{model} würde über einen persönlichen Tarif laufen"
+  el: "Το {model} θα χρησιμοποιούσε προσωπική συνδρομή"
+  en: "{model} would run on a personal plan"
+  es: "{model} usaría un plan personal"
+  es-419: "{model} usaría un plan personal"
+  es-MX: "{model} usaría un plan personal"
+  fa: "{model} با طرح شخصی اجرا خواهد شد"
+  fr: "{model} utiliserait un abonnement personnel"
+  he: "{model} יפעל במסגרת מינוי אישי"
+  hi: "{model} निजी प्लान पर चलेगा"
+  id: "{model} akan berjalan dengan paket pribadi"
+  it: "{model} userebbe un abbonamento personale"
+  ja: "{model} は個人プランで実行されます"
+  ko: "{model}이(가) 개인 요금제로 실행됩니다"
+  nl: "{model} zou op een persoonlijk abonnement draaien"
+  pl: "Model {model} korzystałby z osobistej subskrypcji"
+  pt: "{model} usaria um plano pessoal"
+  pt-BR: "{model} usaria um plano pessoal"
+  pt-PT: "{model} usaria um plano pessoal"
+  ru: "Модель {model} использовала бы личную подписку"
+  sv: "{model} skulle köras på ett personligt abonnemang"
+  sw: "{model} itaendeshwa kwa mpango wa binafsi"
+  th: "{model} จะทำงานด้วยแพ็กเกจส่วนตัว"
+  tr: "{model} kişisel bir abonelikle çalışırdı"
+  uk: "Модель {model} використовувала б особисту підписку"
+  vi: "{model} sẽ chạy bằng gói cá nhân"
+  zh: "{model} 将使用个人套餐运行"
+  zh-HK: "{model} 將使用個人計劃執行"

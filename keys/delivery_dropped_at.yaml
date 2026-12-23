@@ -1,0 +1,38 @@
+description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or a pull request an AI agent wrote, which waits for the member's approval. On a message or pull request that waits for the member's answer: when it is thrown away without being sent."
+source: "Dropped if you don't answer by {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يُسقط إذا لم ترد بحلول {time}"
+  cs: "Zahodí se, pokud neodpovíte do {time}"
+  de: "Verfällt, wenn du nicht bis {time} antwortest"
+  el: "Απορρίπτεται αν δεν απαντήσετε έως {time}"
+  en: "Dropped if you don't answer by {time}"
+  es: "Se descarta si no respondes antes de {time}"
+  es-419: "Se descarta si no respondes antes de {time}"
+  es-MX: "Se descarta si no respondes antes de {time}"
+  fa: "اگر تا {time} پاسخ ندهید، کنار گذاشته می‌شود"
+  fr: "Abandonné si vous ne répondez pas avant {time}"
+  he: "יושלך אם לא תתקבל תשובה שלך עד {time}"
+  hi: "{time} तक जवाब न देने पर छोड़ दिया जाएगा"
+  id: "Dibuang jika Anda tidak menjawab paling lambat {time}"
+  it: "Scartato se non rispondi entro {time}"
+  ja: "{time} までに回答しないと破棄されます"
+  ko: "{time}까지 답하지 않으면 버려집니다"
+  nl: "Vervalt als je niet voor {time} antwoordt"
+  pl: "Zostanie odrzucone, jeśli nie odpowiesz do {time}"
+  pt: "Descartado se você não responder até {time}"
+  pt-BR: "Descartado se você não responder até {time}"
+  pt-PT: "Descartado se não responder até {time}"
+  ru: "Будет удалено, если вы не ответите до {time}"
+  sv: "Förfaller om du inte svarar före {time}"
+  sw: "Itatupwa usipojibu kufikia {time}"
+  th: "จะถูกละทิ้งหากคุณไม่ตอบภายใน {time}"
+  tr: "Şu zamana kadar yanıt vermezseniz silinir: {time}"
+  uk: "Буде видалено, якщо ви не відповісте до {time}"
+  vi: "Sẽ bị bỏ nếu bạn không trả lời trước {time}"
+  zh: "如果你在 {time} 前未答复，将被丢弃"
+  zh-HK: "如你在 {time} 前沒有回覆，便會被捨棄"

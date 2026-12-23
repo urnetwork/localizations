@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. The title of the question before a program's schedule is removed. The name of the program."
+source: "Remove the schedule of {name}?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد إزالة جدول {name}؟"
+  cs: "Odstranit plán programu {name}?"
+  de: "Den Zeitplan von {name} entfernen?"
+  el: "Κατάργηση του προγραμματισμού του {name};"
+  en: "Remove the schedule of {name}?"
+  es: "¿Eliminar la programación de {name}?"
+  es-419: "¿Eliminar la programación de {name}?"
+  es-MX: "¿Eliminar la programación de {name}?"
+  fa: "زمان‌بندی {name} حذف شود؟"
+  fr: "Supprimer la planification de {name} ?"
+  he: "להסיר את התזמון של {name}?"
+  hi: "{name} का शेड्यूल हटाएँ?"
+  id: "Hapus jadwal {name}?"
+  it: "Rimuovere la pianificazione di {name}?"
+  ja: "{name} のスケジュールを削除しますか？"
+  ko: "{name}의 예약을 삭제할까요?"
+  nl: "Het schema van {name} verwijderen?"
+  pl: "Usunąć harmonogram programu {name}?"
+  pt: "Remover o agendamento de {name}?"
+  pt-BR: "Remover o agendamento de {name}?"
+  pt-PT: "Remover o agendamento de {name}?"
+  ru: "Удалить расписание программы {name}?"
+  sv: "Ta bort schemat för {name}?"
+  sw: "Ungependa kuondoa ratiba ya {name}?"
+  th: "ลบกำหนดเวลาของ {name} ไหม"
+  tr: "{name} programının zamanlaması kaldırılsın mı?"
+  uk: "Видалити розклад програми {name}?"
+  vi: "Xóa lịch của {name}?"
+  zh: "要取消 {name} 的定时运行吗？"
+  zh-HK: "要移除 {name} 的排程嗎？"

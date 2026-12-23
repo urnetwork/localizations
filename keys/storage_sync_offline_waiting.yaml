@@ -3,6 +3,7 @@ source: "{holder} is offline · {count} changes waiting"
 platforms:
   - android
   - linux
+  - site
 placeholders:
   - name: holder
     type: string

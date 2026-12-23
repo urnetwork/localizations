@@ -1,0 +1,38 @@
+description: "Cloud setup, what to make: what the cloud can see of a standard machine. A disclosure: keep every part. cloud is the cloud's name."
+source: "A standard VM. Like any server you rent, {cloud} can read its memory, where its keys for your mail and search live. Its disk holds only sealed data."
+platforms:
+  - android
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "جهاز افتراضي عادي. كأي خادم تستأجره، يستطيع {cloud} قراءة ذاكرته، حيث توجد مفاتيح بريدك وبحثك. لا يحتوي قرصه إلا على بيانات مختومة."
+  cs: "Standardní virtuální stroj. Jako u každého pronajatého serveru může {cloud} číst jeho paměť, kde jsou klíče k vaší poště a hledání. Na disku jsou jen zapečetěná data."
+  de: "Eine Standard-VM. Wie bei jedem gemieteten Server kann {cloud} ihren Arbeitsspeicher lesen, in dem die Schlüssel für deine E-Mails und deine Suche liegen. Auf ihrem Datenträger liegen nur versiegelte Daten."
+  el: "Ένα τυπικό VM. Όπως σε κάθε διακομιστή που νοικιάζεις, το {cloud} μπορεί να διαβάσει τη μνήμη του, όπου βρίσκονται τα κλειδιά για την αλληλογραφία και την αναζήτησή σου. Ο δίσκος του έχει μόνο σφραγισμένα δεδομένα."
+  en: "A standard VM. Like any server you rent, {cloud} can read its memory, where its keys for your mail and search live. Its disk holds only sealed data."
+  es: "Una VM estándar. Como en cualquier servidor que alquilas, {cloud} puede leer su memoria, donde están las claves de tu correo y tu búsqueda. Su disco solo contiene datos sellados."
+  es-419: "Una VM estándar. Como en cualquier servidor que alquilas, {cloud} puede leer su memoria, donde están las claves de tu correo y tu búsqueda. Su disco solo contiene datos sellados."
+  es-MX: "Una VM estándar. Como en cualquier servidor que alquilas, {cloud} puede leer su memoria, donde están las claves de tu correo y tu búsqueda. Su disco solo contiene datos sellados."
+  fa: "یک ماشین مجازی معمولی. مانند هر سروری که اجاره می‌کنید، {cloud} می‌تواند حافظه آن را بخواند، جایی که کلیدهای ایمیل و جستجوی شما قرار دارد. دیسک آن فقط داده مهروموم‌شده دارد."
+  fr: "Une VM standard. Comme pour tout serveur loué, {cloud} peut lire sa mémoire, où se trouvent les clés de vos e-mails et de votre recherche. Son disque ne contient que des données scellées."
+  he: "מכונה וירטואלית רגילה. כמו בכל שרת ששוכרים, {cloud} יכול לקרוא את הזיכרון שלה, שבו נמצאים המפתחות לדואר ולחיפוש שלך. בדיסק שלה יש רק נתונים חתומים."
+  hi: "एक सामान्य VM। किराए के किसी भी सर्वर की तरह, {cloud} इसकी मेमोरी पढ़ सकता है, जहाँ आपके मेल और खोज की कुंजियाँ रहती हैं। इसकी डिस्क पर केवल सीलबंद डेटा है।"
+  id: "VM standar. Seperti server sewaan mana pun, {cloud} dapat membaca memorinya, tempat kunci untuk surel dan pencarian Anda berada. Disknya hanya berisi data tersegel."
+  it: "Una VM standard. Come per qualsiasi server a noleggio, {cloud} può leggerne la memoria, dove si trovano le chiavi della tua posta e della ricerca. Il suo disco contiene solo dati sigillati."
+  ja: "標準の VM です。レンタルサーバーと同じく、{cloud}はメモリを読み取れます。メモリにはメールと検索のキーがあります。ディスクには封印されたデータだけが保存されます。"
+  ko: "표준 VM입니다. 임대한 서버와 마찬가지로 {cloud}가 메모리를 읽을 수 있으며, 그 메모리에 메일과 검색용 키가 있습니다. 디스크에는 봉인된 데이터만 있습니다."
+  nl: "Een standaard-VM. Zoals bij elke gehuurde server kan {cloud} het geheugen lezen, waar de sleutels voor je mail en zoekopdrachten staan. De schijf bevat alleen verzegelde gegevens."
+  pl: "Standardowa maszyna wirtualna. Jak przy każdym wynajętym serwerze, {cloud} może odczytać jej pamięć, w której są klucze do Twojej poczty i wyszukiwania. Na dysku są tylko zapieczętowane dane."
+  pt: "Uma VM padrão. Como em qualquer servidor alugado, {cloud} pode ler a memória dela, onde ficam as chaves do seu e-mail e da sua busca. O disco guarda apenas dados selados."
+  pt-BR: "Uma VM padrão. Como em qualquer servidor alugado, {cloud} pode ler a memória dela, onde ficam as chaves do seu e-mail e da sua busca. O disco guarda apenas dados selados."
+  pt-PT: "Uma VM padrão. Como em qualquer servidor alugado, {cloud} pode ler a memória, onde estão as chaves do seu correio e da sua pesquisa. O disco guarda apenas dados selados."
+  ru: "Обычная ВМ. Как и у любого арендованного сервера, {cloud} может читать её память, где находятся ключи к вашей почте и поиску. На диске только запечатанные данные."
+  sv: "En vanlig VM. Precis som för alla servrar du hyr kan {cloud} läsa minnet, där nycklarna till din e-post och sökning finns. Disken innehåller bara förseglade data."
+  sw: "VM ya kawaida. Kama seva yoyote unayokodi, {cloud} inaweza kusoma kumbukumbu yake, ambako funguo za barua na utafutaji wako zipo. Diski yake ina data iliyofungwa tu."
+  th: "VM มาตรฐาน เช่นเดียวกับเซิร์ฟเวอร์เช่าทั่วไป {cloud} อ่านหน่วยความจำของเครื่องได้ ซึ่งเป็นที่อยู่ของคีย์สำหรับเมลและการค้นหาของคุณ ดิสก์มีเฉพาะข้อมูลที่ปิดผนึก"
+  tr: "Standart bir VM. Kiraladığınız her sunucuda olduğu gibi {cloud}, posta ve arama anahtarlarınızın bulunduğu belleğini okuyabilir. Diskinde yalnızca mühürlü veriler bulunur."
+  uk: "Звичайна ВМ. Як і з будь-яким орендованим сервером, {cloud} може читати її пам’ять, де містяться ключі до вашої пошти й пошуку. На диску лише запечатані дані."
+  vi: "Một máy ảo tiêu chuẩn. Giống mọi máy chủ bạn thuê, {cloud} có thể đọc bộ nhớ của máy, nơi chứa khóa cho thư và tìm kiếm của bạn. Ổ đĩa chỉ chứa dữ liệu đã niêm phong."
+  zh: "标准虚拟机。与您租用的任何服务器一样，{cloud} 可以读取其内存，您的邮件和搜索密钥就在其中。磁盘上只有密封的数据。"
+  zh-HK: "標準虛擬機器。與您租用的任何伺服器一樣，{cloud} 可以讀取其記憶體，您的郵件和搜尋金鑰就在其中。磁碟上只有密封的資料。"

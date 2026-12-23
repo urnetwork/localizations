@@ -1,0 +1,44 @@
+description: "Cloud setup, over the Create button: the cloud's list-price estimate and the project it is billed to. price is money, cloud the cloud's name, account the project's name."
+source: "About {price} a month at {cloud}’s list prices, billed by {cloud} to {account}. Traffic comes on top."
+platforms:
+  - android
+placeholders:
+  - name: price
+    type: string
+  - name: cloud
+    type: string
+  - name: cloud
+    type: string
+  - name: account
+    type: string
+localizations:
+  ar: "حوالي {price} شهريًا بأسعار {cloud} المعلنة، تُدفع إلى {cloud} على {account}. تُضاف حركة البيانات فوق ذلك."
+  cs: "Asi {price} měsíčně podle ceníku {cloud}, {cloud} účtuje na {account}. Provoz se platí navíc."
+  de: "Etwa {price} pro Monat zu den Listenpreisen von {cloud}, von {cloud} an {account} abgerechnet. Datenverkehr kommt hinzu."
+  el: "Περίπου {price} τον μήνα με τις τιμές καταλόγου του {cloud}, με χρέωση από το {cloud} στο {account}. Η κίνηση δεδομένων χρεώνεται επιπλέον."
+  en: "About {price} a month at {cloud}’s list prices, billed by {cloud} to {account}. Traffic comes on top."
+  es: "Unos {price} al mes a los precios de lista de {cloud}, facturados por {cloud} a {account}. El tráfico se cobra aparte."
+  es-419: "Unos {price} al mes a los precios de lista de {cloud}, facturados por {cloud} a {account}. El tráfico se cobra aparte."
+  es-MX: "Unos {price} al mes a los precios de lista de {cloud}, facturados por {cloud} a {account}. El tráfico se cobra aparte."
+  fa: "حدود {price} در ماه با قیمت‌های اعلام‌شده {cloud}، صورت‌حساب از {cloud} برای {account}. ترافیک جداگانه حساب می‌شود."
+  fr: "Environ {price} par mois aux tarifs publics de {cloud}, facturés par {cloud} à {account}. Le trafic s’ajoute."
+  he: "כ-{price} לחודש לפי מחירי המחירון של {cloud}, בחיוב של {cloud} אל {account}. התעבורה מחויבת בנוסף."
+  hi: "{cloud} की सूची कीमतों पर लगभग {price} प्रति माह, {cloud} का बिल {account} को। ट्रैफ़िक अलग से।"
+  id: "Sekitar {price} per bulan dengan harga resmi {cloud}, ditagih oleh {cloud} ke {account}. Lalu lintas data dihitung terpisah."
+  it: "Circa {price} al mese ai prezzi di listino di {cloud}, fatturati da {cloud} a {account}. Il traffico si paga a parte."
+  ja: "{cloud}の定価で月額 約{price}。{cloud}が{account}に請求します。通信量は別途かかります。"
+  ko: "{cloud} 정가 기준 월 약 {price}, {cloud}에서 {account}에 청구합니다. 트래픽은 별도입니다."
+  nl: "Ongeveer {price} per maand tegen de lijstprijzen van {cloud}, door {cloud} gefactureerd aan {account}. Verkeer komt daar nog bij."
+  pl: "Około {price} miesięcznie według cennika {cloud}, {cloud} obciąża {account}. Ruch jest liczony osobno."
+  pt: "Cerca de {price} por mês pelos preços de tabela de {cloud}, cobrados por {cloud} de {account}. O tráfego é cobrado à parte."
+  pt-BR: "Cerca de {price} por mês pelos preços de tabela de {cloud}, cobrados por {cloud} de {account}. O tráfego é cobrado à parte."
+  pt-PT: "Cerca de {price} por mês aos preços de tabela de {cloud}, cobrados por {cloud} a {account}. O tráfego é cobrado à parte."
+  ru: "Около {price} в месяц по прейскуранту {cloud}, {cloud} выставляет счёт на {account}. Трафик оплачивается отдельно."
+  sv: "Cirka {price} i månaden enligt {cloud}s listpriser, {cloud} fakturerar {account}. Trafik tillkommer."
+  sw: "Takriban {price} kwa mwezi kwa bei za orodha za {cloud}, {cloud} hutoza {account}. Trafiki hulipiwa zaidi."
+  th: "ประมาณ {price} ต่อเดือนตามราคาประกาศของ {cloud} โดย {cloud} เรียกเก็บจาก {account} ค่าการรับส่งข้อมูลคิดเพิ่มต่างหาก"
+  tr: "{cloud} liste fiyatlarıyla ayda yaklaşık {price}, {cloud} faturayı {account} hesabına keser. Trafik ayrıca ücretlendirilir."
+  uk: "Близько {price} на місяць за прейскурантом {cloud}, {cloud} виставляє рахунок на {account}. Трафік оплачується окремо."
+  vi: "Khoảng {price} mỗi tháng theo giá niêm yết của {cloud}, do {cloud} tính vào {account}. Lưu lượng tính thêm."
+  zh: "按 {cloud} 标价每月约 {price}，由 {cloud} 向 {account} 收费。流量另计。"
+  zh-HK: "按 {cloud} 定價每月約 {price}，由 {cloud} 向 {account} 收費。流量另計。"

@@ -1,0 +1,38 @@
+description: "Burner, a product name, is the app's private email and password manager. The quiet line over the person's mail (B1 in DESIGN-UI.md) when this device reads it now, live, from the computer that receives it. The placeholder is that computer's name."
+source: "Live from {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "مباشرة من {device}"
+  cs: "Živě z {device}"
+  de: "Live von {device}"
+  el: "Ζωντανά από {device}"
+  en: "Live from {device}"
+  es: "En directo desde {device}"
+  es-419: "En vivo desde {device}"
+  es-MX: "En vivo desde {device}"
+  fa: "زنده از {device}"
+  fr: "En direct de {device}"
+  he: "בזמן אמת מ־{device}"
+  hi: "{device} से लाइव"
+  id: "Langsung dari {device}"
+  it: "In diretta da {device}"
+  ja: "{device} からリアルタイムで表示中"
+  ko: "{device}에서 실시간으로 표시 중"
+  nl: "Live vanaf {device}"
+  pl: "Na żywo z {device}"
+  pt: "Em direto de {device}"
+  pt-BR: "Ao vivo de {device}"
+  pt-PT: "Em direto de {device}"
+  ru: "В реальном времени с {device}"
+  sv: "Live från {device}"
+  sw: "Moja kwa moja kutoka {device}"
+  th: "แสดงสดจาก {device}"
+  tr: "{device} üzerinden canlı"
+  uk: "Наживо з {device}"
+  vi: "Trực tiếp từ {device}"
+  zh: "实时来自 {device}"
+  zh-HK: "即時來自 {device}"

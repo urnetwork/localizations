@@ -2,6 +2,10 @@ description: "The migration bar (ST1 in DESIGN-UI.md) when the app knows only ho
 source: "{size} isn't in your network's current store yet"
 platforms:
   - android
+  - site
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string
