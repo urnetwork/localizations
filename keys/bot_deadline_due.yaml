@@ -3,6 +3,8 @@ source: "Due {time}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

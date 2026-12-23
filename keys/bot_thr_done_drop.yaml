@@ -3,6 +3,8 @@ source: "Dropped: {title}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: title
     type: string

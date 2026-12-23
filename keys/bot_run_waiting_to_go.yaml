@@ -3,6 +3,8 @@ source: "Waiting to go: {text}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: text
     type: string

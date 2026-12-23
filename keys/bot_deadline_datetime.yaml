@@ -3,6 +3,8 @@ source: "Date and time ({zone})"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: zone
     type: string

@@ -3,6 +3,8 @@ source: "Comes back on {device}, over no other work."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

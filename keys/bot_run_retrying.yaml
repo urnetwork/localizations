@@ -3,6 +3,8 @@ source: "Trying again: {attempt} of {max}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: attempt
     type: int

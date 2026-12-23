@@ -3,6 +3,8 @@ source: "TEE only is on"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "وضع TEE فقط مفعّل"
   cs: "Je zapnutý režim Pouze TEE"

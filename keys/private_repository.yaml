@@ -3,6 +3,8 @@ source: "Also in a file’s name in {repo}. The name will stay the same."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: repo
     type: string

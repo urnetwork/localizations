@@ -3,6 +3,8 @@ source: "Merge {branch} into {target}, then push to {remote}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: branch
     type: string
