@@ -1,7 +1,6 @@
 description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): another device holds the network's store; this device keeps a cache of it, {size} (such as 400 MB), with no cap."
 source: "This device's cache: {size}, with no cap"
 platforms:
-  - android
   - site
 placeholders:
   - name: size

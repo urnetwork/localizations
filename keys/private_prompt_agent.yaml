@@ -1,0 +1,40 @@
+description: "Secrets found in a run and private input for an agent (T38 to T42)."
+source: "Your agent {agent} asks for: {fields}"
+platforms:
+  - android
+placeholders:
+  - name: agent
+    type: string
+  - name: fields
+    type: string
+localizations:
+  ar: "يطلب وكيلك {agent}: {fields}"
+  cs: "Váš agent {agent} žádá o: {fields}"
+  de: "Dein Agent {agent} fragt nach: {fields}"
+  el: "Ο πράκτοράς σας {agent} ζητά: {fields}"
+  en: "Your agent {agent} asks for: {fields}"
+  es: "Tu agente {agent} pide: {fields}"
+  es-419: "Tu agente {agent} pide: {fields}"
+  es-MX: "Tu agente {agent} pide: {fields}"
+  fa: "عامل شما {agent} این را می‌خواهد: {fields}"
+  fr: "Votre agent {agent} demande : {fields}"
+  he: "הסוכן שלך {agent} מבקש: {fields}"
+  hi: "आपका एजेंट {agent} यह माँग रहा है: {fields}"
+  id: "Agen Anda {agent} meminta: {fields}"
+  it: "Il tuo agente {agent} chiede: {fields}"
+  ja: "エージェント {agent} が求めています: {fields}"
+  ko: "에이전트 {agent} 요청: {fields}"
+  nl: "Je agent {agent} vraagt om: {fields}"
+  pl: "Twój agent {agent} prosi o: {fields}"
+  pt: "O seu agente {agent} pede: {fields}"
+  pt-BR: "Seu agente {agent} pede: {fields}"
+  pt-PT: "O seu agente {agent} pede: {fields}"
+  ru: "Ваш агент {agent} запрашивает: {fields}"
+  sv: "Din agent {agent} ber om: {fields}"
+  sw: "Wakala wako {agent} anaomba: {fields}"
+  th: "เอเจนต์ {agent} ของคุณขอ: {fields}"
+  tr: "{agent} adlı ajanınız şunu istiyor: {fields}"
+  uk: "Ваш агент {agent} запитує: {fields}"
+  vi: "Tác tử {agent} của bạn yêu cầu: {fields}"
+  zh: "你的智能体 {agent} 请求：{fields}"
+  zh-HK: "你的代理程式 {agent} 要求：{fields}"

@@ -1,7 +1,8 @@
 description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Under the rows: each computer keeps its own switch, so this phone shows them and cannot change them."
 source: "Each switch is kept on its own computer. Change it there."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "يُحفظ كل مفتاح على حاسوبه. غيّره هناك."
   cs: "Každý přepínač je uložen na svém počítači. Změňte ho tam."

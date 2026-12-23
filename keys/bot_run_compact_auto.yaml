@@ -1,7 +1,8 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A faint line on the compact sheet: compacting on its own once the context is that full is not available yet. {percent} is a whole number, such as 90."
 source: "Compacting automatically at {percent}% is coming"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: percent
     type: int

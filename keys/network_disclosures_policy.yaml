@@ -1,7 +1,8 @@
 description: "Android Settings, signed network disclosure review. Policy {policy} · Revision {revision} · {locale}"
 source: "Policy {policy} · Revision {revision} · {locale}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: policy
     type: string

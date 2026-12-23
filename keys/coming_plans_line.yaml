@@ -1,7 +1,6 @@
 description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in once on one of their devices, and the plan's models then work in the app's Bot (a product name) on all their devices. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Before the sdk serves the screen: one line, under Coming soon, on what it will do."
 source: "Your own ChatGPT and Grok plans: sign in once, and use their models in the Bot on all your devices."
 platforms:
-  - android
   - apple
 table: Sidecar
 localizations:

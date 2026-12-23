@@ -1,7 +1,8 @@
 description: "Android Settings L18 other-device revocation review. Presence check required. Uncheck any security key you still have."
 source: "Presence check required. Uncheck any security key you still have."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "يلزم إثبات الحضور. أزل تحديد أي مفتاح أمان ما زال بحوزتك."
   cs: "Je třeba ověřit přítomnost. Zrušte výběr bezpečnostních klíčů, které stále máte."
