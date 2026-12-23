@@ -1,7 +1,8 @@
 description: "Account › Storage › Paired devices (ST18). {device} wants to pair with this device."
 source: "{device} wants to pair with this device."
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: device
     type: string

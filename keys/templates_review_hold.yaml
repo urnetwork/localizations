@@ -1,7 +1,8 @@
 description: "Android Programs private checks and evaluation report. Reserved for two checks per run."
 source: "Reserved for two checks per run"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "المبلغ المحجوز لمراجعتين في كل تشغيل"
   cs: "Rezervováno na dvě kontroly při každém spuštění"

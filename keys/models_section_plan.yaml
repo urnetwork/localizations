@@ -1,7 +1,8 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. A section heading over the models of the person's own plan at {name}, ChatGPT or Grok (product names): no price, since the person's plan pays."
 source: "Your {name} plan"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: name
     type: string

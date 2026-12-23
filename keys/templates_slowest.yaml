@@ -1,7 +1,8 @@
 description: "Android Programs private checks and evaluation report. Slowest tests."
 source: "Slowest tests"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "أبطأ الاختبارات"
   cs: "Nejpomalejší testy"

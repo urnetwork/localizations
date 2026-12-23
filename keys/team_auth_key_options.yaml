@@ -1,7 +1,8 @@
 description: "Android Team TM4 unavailable auth key settings"
 source: "Key name, role, address range, uses, expiry, tags and ephemeral devices"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "اسم المفتاح والدور ونطاق العناوين وعدد الاستخدامات وانتهاء الصلاحية والوسوم والأجهزة المؤقتة"
   cs: "Název klíče, role, rozsah adres, počet použití, vypršení platnosti, štítky a dočasná zařízení"
