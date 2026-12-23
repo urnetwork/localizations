@@ -2,6 +2,8 @@ description: "Hourly cost in the enclave comparison and order review. Keep the c
 source: "{amount}/h"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

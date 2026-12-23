@@ -2,6 +2,8 @@ description: "Cloud region costs and local compute savings on the device. AP is 
 source: "AP · AWS. AWS and whoever controls this AWS account could change what the machine boots without your devices detecting it."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "AP · AWS. يمكن لـ AWS ولمن يتحكم في حساب AWS هذا تغيير ما يقلعه الجهاز من دون أن تكتشف أجهزتك ذلك."
   cs: "AP · AWS. AWS i správce tohoto účtu AWS mohou změnit, co počítač spouští, aniž to vaše zařízení zjistí."

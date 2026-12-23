@@ -2,6 +2,8 @@ description: "Android Bot T2. The SDK confirmed the device key is registered."
 source: "SSH key registered"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تم تسجيل مفتاح SSH"
   cs: "Klíč SSH je zaregistrován"

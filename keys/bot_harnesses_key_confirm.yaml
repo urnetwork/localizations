@@ -2,6 +2,8 @@ description: "Android Bot T2. Explicit one-time confirmation for this SSH key."
 source: "Register SSH key"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تسجيل مفتاح SSH"
   cs: "Zaregistrovat klíč SSH"

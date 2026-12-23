@@ -2,6 +2,8 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Reserve thi
 source: "Reserve this month · {amount} for 30 days"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

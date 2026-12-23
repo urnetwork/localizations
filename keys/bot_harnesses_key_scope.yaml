@@ -2,6 +2,8 @@ description: "Android Bot T2. Outbound Harness SSH purpose and limits of registr
 source: "For outgoing connections to remote harnesses. Registration grants no access to other devices."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "للاتصال من هذا الجهاز ببيئات تشغيل بعيدة. لا يمنح التسجيل صلاحية الوصول إلى أجهزة أخرى."
   cs: "Pro odchozí připojení ke vzdáleným prostředím. Registrace neuděluje přístup k jiným zařízením."

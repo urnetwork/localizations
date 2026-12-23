@@ -2,6 +2,8 @@ description: "Label for the reported state of the selected agent."
 source: "Status"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "الحالة"
   cs: "Stav"

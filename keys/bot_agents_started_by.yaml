@@ -2,6 +2,8 @@ description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 i
 source: "Started by {name}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string
