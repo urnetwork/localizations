@@ -2,11 +2,7 @@ description: "The compute balance page and the compute plan sheets (T7 and T63 t
 source: "Includes {amount} of promotional credit, not for web search."
 platforms:
   - android
-  - apple
-  - windows
-  - web
   - site
-table: Sidecar
 placeholders:
   - name: amount
     type: string

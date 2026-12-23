@@ -2,11 +2,7 @@ description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a netw
 source: "For {name}"
 platforms:
   - android
-  - apple
-  - windows
-  - web
   - site
-table: Sidecar
 placeholders:
   - name: name
     type: string
