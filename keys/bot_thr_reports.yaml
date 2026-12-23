@@ -7,7 +7,7 @@ placeholders:
   - name: count
     type: int
 localizations:
-  ar: "عمليات التشغيل التي أبلغت عن هذه المشكلة · {count}"
+  ar: "عمليات التشغيل التي أبلغت عن هذه المشكلة: {count}"
   cs: "Počet běhů hlásících tento problém · {count}"
   de: "Läufe mit diesem Problem · {count}"
   el: "Εκτελέσεις που ανέφεραν το πρόβλημα · {count}"
@@ -15,7 +15,7 @@ localizations:
   es: "Ejecuciones que avisaron del problema · {count}"
   es-419: "Ejecuciones que avisaron del problema · {count}"
   es-MX: "Ejecuciones que avisaron del problema · {count}"
-  fa: "اجراهای گزارش‌دهندهٔ این مشکل · {count}"
+  fa: "اجراهای گزارش‌دهندهٔ این مشکل: {count}"
   fr: "Exécutions ayant signalé ce problème · {count}"
   he: "הרצות שדיווחו על הבעיה · {count}"
   hi: "इस समस्या की रिपोर्ट करने वाले रन · {count}"

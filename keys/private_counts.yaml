@@ -10,7 +10,7 @@ placeholders:
   - name: exports
     type: int
 localizations:
-  ar: "عدد التطابقات {places} · مرات التشغيل {runs} · عمليات التصدير {exports}"
+  ar: "عدد التطابقات {places}، مرات التشغيل {runs}، عمليات التصدير {exports}"
   cs: "{places} shod · {runs} spuštění · {exports} exportů"
   de: "{places} Treffer · {runs} Läufe · {exports} Exporte"
   el: "{places} αντιστοιχίες · {runs} εκτελέσεις · {exports} εξαγωγές"
@@ -18,7 +18,7 @@ localizations:
   es: "{places} coincidencias · {runs} ejecuciones · {exports} exportaciones"
   es-419: "{places} coincidencias · {runs} ejecuciones · {exports} exportaciones"
   es-MX: "{places} coincidencias · {runs} ejecuciones · {exports} exportaciones"
-  fa: "{places} مورد · {runs} اجرا · {exports} خروجی"
+  fa: "{places} مورد، {runs} اجرا، {exports} خروجی"
   fr: "{places} occurrences · {runs} exécutions · {exports} exports"
   he: "{places} התאמות · {runs} הרצות · {exports} ייצואים"
   hi: "{places} मिलान · {runs} रन · {exports} एक्सपोर्ट"
