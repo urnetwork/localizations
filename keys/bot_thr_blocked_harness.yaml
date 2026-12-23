@@ -1,0 +1,38 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "No harness with sidecar is open on {device}."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لا يوجد harness مع sidecar مفتوح على {device}."
+  cs: "Na zařízení {device} není otevřený žádný harness se sidecar."
+  de: "Auf {device} ist kein Harness mit sidecar offen."
+  el: "Δεν υπάρχει ανοιχτό harness με sidecar στο {device}."
+  en: "No harness with sidecar is open on {device}."
+  es: "No hay ningún harness con sidecar abierto en {device}."
+  es-419: "No hay ningún harness con sidecar abierto en {device}."
+  es-MX: "No hay ningún harness con sidecar abierto en {device}."
+  fa: "هیچ harness با sidecar در {device} باز نیست."
+  fr: "Aucun harness avec sidecar n’est ouvert sur {device}."
+  he: "אין ב-{device} harness פתוח עם sidecar."
+  hi: "{device} पर sidecar वाला कोई harness खुला नहीं है।"
+  id: "Tidak ada harness dengan sidecar yang terbuka di {device}."
+  it: "Su {device} non è aperto nessun harness con sidecar."
+  ja: "{device} で sidecar を使うハーネスが開かれていません。"
+  ko: "{device}에 sidecar를 쓰는 하네스가 열려 있지 않습니다."
+  nl: "Er is geen harness met sidecar open op {device}."
+  pl: "Na {device} nie jest otwarty żaden harness z sidecar."
+  pt: "Nenhum harness com sidecar está aberto em {device}."
+  pt-BR: "Nenhum harness com sidecar está aberto em {device}."
+  pt-PT: "Nenhum harness com sidecar está aberto em {device}."
+  ru: "На {device} не открыт ни один harness с sidecar."
+  sv: "Ingen harness med sidecar är öppen på {device}."
+  sw: "Hakuna harness yenye sidecar iliyo wazi kwenye {device}."
+  th: "ไม่มี harness ที่ใช้ sidecar เปิดอยู่บน {device}"
+  tr: "{device} üzerinde sidecar kullanan açık bir harness yok."
+  uk: "На {device} не відкрито жодного harness із sidecar."
+  vi: "Không có harness nào dùng sidecar đang mở trên {device}."
+  zh: "{device} 上没有打开使用 sidecar 的 harness。"
+  zh-HK: "{device} 上沒有開啟附有 sidecar 的 harness。"

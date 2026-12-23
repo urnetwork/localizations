@@ -1,0 +1,38 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "The question is dropped and its run doesn’t go on. You can restore it for {days} days."
+platforms:
+  - android
+placeholders:
+  - name: days
+    type: int
+localizations:
+  ar: "يُتخلى عن السؤال ولا يستمر تشغيله. يمكنك استعادته خلال {days} يومًا."
+  cs: "Otázka se zahodí a její běh nepokračuje. Obnovit ji můžete po dobu {days} dní."
+  de: "Die Frage wird verworfen und ihr Lauf geht nicht weiter. Du kannst sie {days} Tage lang wiederherstellen."
+  el: "Η ερώτηση απορρίπτεται και η εκτέλεσή της δεν συνεχίζει. Μπορείτε να την επαναφέρετε για {days} ημέρες."
+  en: "The question is dropped and its run doesn’t go on. You can restore it for {days} days."
+  es: "La pregunta se descarta y su ejecución no sigue. Puedes restaurarla durante {days} días."
+  es-419: "La pregunta se descarta y su ejecución no sigue. Puedes restaurarla durante {days} días."
+  es-MX: "La pregunta se descarta y su ejecución no sigue. Puedes restaurarla durante {days} días."
+  fa: "پرسش کنار گذاشته می‌شود و اجرای آن ادامه نمی‌یابد. تا {days} روز می‌توانید بازیابی کنید."
+  fr: "La question est abandonnée et son exécution ne continue pas. Vous pouvez la restaurer pendant {days} jours."
+  he: "השאלה נזנחת וההרצה שלה לא ממשיכה. אפשר לשחזר אותה במשך {days} ימים."
+  hi: "सवाल छोड़ दिया जाता है और उसका रन आगे नहीं बढ़ता। आप इसे {days} दिन तक वापस ला सकते हैं।"
+  id: "Pertanyaan dibuang dan prosesnya tidak dilanjutkan. Anda dapat memulihkannya selama {days} hari."
+  it: "La domanda viene scartata e la sua esecuzione non continua. Puoi ripristinarla per {days} giorni."
+  ja: "質問は破棄され、その実行は続きません。{days} 日以内なら復元できます。"
+  ko: "질문을 버리며 그 실행은 계속되지 않습니다. {days}일 동안 복원할 수 있습니다."
+  nl: "De vraag wordt verworpen en de run gaat niet door. Je kunt haar {days} dagen lang herstellen."
+  pl: "Pytanie zostanie porzucone, a jego przebieg nie pójdzie dalej. Możesz je przywrócić przez {days} dni."
+  pt: "A pergunta é descartada e a execução não continua. Pode restaurá-la durante {days} dias."
+  pt-BR: "A pergunta é descartada e a execução não continua. Você pode restaurá-la por {days} dias."
+  pt-PT: "A pergunta é descartada e a execução não continua. Pode restaurá-la durante {days} dias."
+  ru: "Вопрос будет отброшен, и его запуск не продолжится. Восстановить можно в течение {days} дн."
+  sv: "Frågan kasseras och dess körning fortsätter inte. Du kan återställa den i {days} dagar."
+  sw: "Swali linaachwa na uendeshaji wake hauendelei. Unaweza kulirejesha kwa siku {days}."
+  th: "คำถามจะถูกทิ้งและการทำงานจะไม่ดำเนินต่อ คุณกู้คืนได้ภายใน {days} วัน"
+  tr: "Soru bırakılır ve çalışması sürmez. {days} gün boyunca geri yükleyebilirsiniz."
+  uk: "Питання відкинуто, і його запуск не продовжиться. Відновити можна протягом {days} дн."
+  vi: "Câu hỏi bị bỏ và lượt chạy của nó không tiếp tục. Bạn có thể khôi phục trong {days} ngày."
+  zh: "问题会被放弃，它的运行不再继续。{days} 天内可以恢复。"
+  zh-HK: "問題會捨棄，其執行不會繼續。你可以在 {days} 天內還原。"

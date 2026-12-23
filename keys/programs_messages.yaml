@@ -1,7 +1,8 @@
 description: "Android Programs, T13 through T18. {from} messages {to} {from} is the source agent and {to} the target agent."
 source: "{from} messages {to}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: from
     type: string

@@ -1,7 +1,8 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Reserved for storage retention · the first value credits"
 source: "Reserved for storage retention · {amount} credits"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: amount
     type: string
