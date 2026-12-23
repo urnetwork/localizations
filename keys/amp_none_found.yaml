@@ -1,0 +1,40 @@
+description: "Settings > Memory (T30 in DESIGN-UI.md): what the member's AI agents remember from checked runs, as a searchable list. The search found nothing. The words that were searched."
+source: "Nothing remembered matches \"{query}\"."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: query
+    type: string
+localizations:
+  ar: "لا شيء من المحفوظ في الذاكرة يطابق «{query}»."
+  cs: "Hledanému výrazu „{query}“ neodpovídá nic zapamatovaného."
+  de: "Nichts Gemerktes passt zu „{query}“."
+  el: "Τίποτα από όσα έχουν απομνημονευτεί δεν ταιριάζει με «{query}»."
+  en: "Nothing remembered matches \"{query}\"."
+  es: "Nada de lo recordado coincide con «{query}»."
+  es-419: "Nada de lo recordado coincide con «{query}»."
+  es-MX: "Nada de lo recordado coincide con «{query}»."
+  fa: "هیچ‌یک از موارد به‌خاطرسپرده با «{query}» مطابقت ندارد."
+  fr: "Rien de mémorisé ne correspond à « {query} »."
+  he: "שום דבר שנשמר בזיכרון לא תואם ל־״{query}״."
+  hi: "“{query}” से मेल खाती कोई याद रखी गई चीज़ नहीं है।"
+  id: "Tidak ada yang diingat yang cocok dengan “{query}”."
+  it: "Nulla di memorizzato corrisponde a «{query}»."
+  ja: "「{query}」に一致する記憶はありません。"
+  ko: "‘{query}’에 해당하는 기억이 없습니다."
+  nl: "Niets wat onthouden is, komt overeen met “{query}”."
+  pl: "Nic z zapamiętanych rzeczy nie pasuje do „{query}”."
+  pt: "Nada do que foi lembrado corresponde a “{query}”."
+  pt-BR: "Nada do que foi lembrado corresponde a “{query}”."
+  pt-PT: "Nada do que foi memorizado corresponde a «{query}»."
+  ru: "В памяти ничего не найдено по запросу «{query}»."
+  sv: "Inget sparat minne matchar ”{query}”."
+  sw: "Hakuna kilichokumbukwa kinacholingana na “{query}”."
+  th: "ไม่มีสิ่งที่จำไว้ที่ตรงกับ “{query}”"
+  tr: "Hatırlananlar arasında “{query}” ile eşleşen bir şey yok."
+  uk: "У пам’яті нічого не знайдено за запитом «{query}»."
+  vi: "Không có điều gì đã ghi nhớ khớp với “{query}”."
+  zh: "没有与“{query}”匹配的记忆内容。"
+  zh-HK: "沒有符合「{query}」的記憶內容。"
