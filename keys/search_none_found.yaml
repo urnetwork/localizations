@@ -1,0 +1,38 @@
+description: "A search in one of the app's lists found nothing: the member's files, the skills an AI agent can use, or the items of a step of its plan. The words that were searched."
+source: "Nothing matches \"{query}\"."
+platforms:
+  - android
+placeholders:
+  - name: query
+    type: string
+localizations:
+  ar: "لا شيء يطابق «{query}»."
+  cs: "Výrazu „{query}“ nic neodpovídá."
+  de: "Nichts passt zu „{query}“."
+  el: "Τίποτα δεν ταιριάζει με «{query}»."
+  en: "Nothing matches \"{query}\"."
+  es: "Nada coincide con «{query}»."
+  es-419: "Nada coincide con «{query}»."
+  es-MX: "Nada coincide con «{query}»."
+  fa: "هیچ موردی با «{query}» مطابقت ندارد."
+  fr: "Rien ne correspond à « {query} »."
+  he: "שום דבר לא תואם ל־״{query}״."
+  hi: "“{query}” से मेल खाता कुछ नहीं मिला।"
+  id: "Tidak ada yang cocok dengan “{query}”."
+  it: "Nulla corrisponde a «{query}»."
+  ja: "「{query}」に一致するものはありません。"
+  ko: "‘{query}’에 해당하는 항목이 없습니다."
+  nl: "Niets komt overeen met \"{query}\"."
+  pl: "Nic nie pasuje do „{query}”."
+  pt: "Nada corresponde a “{query}”."
+  pt-BR: "Nada corresponde a “{query}”."
+  pt-PT: "Nada corresponde a «{query}»."
+  ru: "По запросу «{query}» ничего не найдено."
+  sv: "Inget matchar ”{query}”."
+  sw: "Hakuna kinacholingana na “{query}”."
+  th: "ไม่มีอะไรตรงกับ “{query}”"
+  tr: "“{query}” ile eşleşen bir şey yok."
+  uk: "За запитом «{query}» нічого не знайдено."
+  vi: "Không có gì khớp với “{query}”."
+  zh: "没有与“{query}”匹配的内容。"
+  zh-HK: "沒有符合「{query}」的內容。"
