@@ -1,0 +1,38 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. Under the time a program takes: nine of ten runs take this long or less."
+source: "9 in 10 runs take up to {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "9 من كل 10 عمليات تشغيل تستغرق {time} كحد أقصى"
+  cs: "Doba 9 z 10 běhů: nejvýše {time}"
+  de: "9 von 10 Läufen dauern bis zu {time}"
+  el: "9 στις 10 εκτελέσεις διαρκούν έως {time}"
+  en: "9 in 10 runs take up to {time}"
+  es: "9 de cada 10 ejecuciones tardan como máximo {time}"
+  es-419: "9 de cada 10 ejecuciones tardan como máximo {time}"
+  es-MX: "9 de cada 10 ejecuciones tardan como máximo {time}"
+  fa: "۹ اجرا از هر ۱۰ اجرا حداکثر {time} طول می‌کشد"
+  fr: "9 exécutions sur 10 durent au plus {time}"
+  he: "9 מתוך 10 הרצות נמשכות עד {time}"
+  hi: "10 में से 9 रन में ज़्यादा से ज़्यादा {time} लगते हैं"
+  id: "9 dari 10 proses memakan waktu hingga {time}"
+  it: "9 esecuzioni su 10 durano al massimo {time}"
+  ja: "10 回中 9 回の実行は {time} 以内"
+  ko: "실행 10번 중 9번은 최대 {time} 걸림"
+  nl: "9 van de 10 keer duurt het tot {time}"
+  pl: "Czas 9 z 10 uruchomień: najwyżej {time}"
+  pt: "9 em cada 10 execuções levam até {time}"
+  pt-BR: "9 em cada 10 execuções levam até {time}"
+  pt-PT: "9 em cada 10 execuções demoram até {time}"
+  ru: "Время 9 из 10 запусков: максимум {time}"
+  sv: "9 av 10 körningar tar upp till {time}"
+  sw: "Utekelezaji 9 kati ya 10 huchukua hadi {time}"
+  th: "การทำงาน 9 ใน 10 ครั้งใช้เวลาไม่เกิน {time}"
+  tr: "10 çalıştırmadan 9’u en çok {time} sürer"
+  uk: "Час 9 з 10 запусків: максимум {time}"
+  vi: "9 trên 10 lần chạy mất tối đa {time}"
+  zh: "10 次运行中有 9 次用时不超过 {time}"
+  zh-HK: "10 次執行中有 9 次用時不超過 {time}"

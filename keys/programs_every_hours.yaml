@@ -1,0 +1,107 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A program's schedule in a line: it starts every so many hours. One hour reads \"Every hour\"."
+source: "Every {count} hours"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "كل {count} ساعة"
+    one: "كل ساعة"
+    two: "كل ساعتين"
+    few: "كل {count} ساعات"
+    many: "كل {count} ساعة"
+    other: "كل {count} ساعة"
+  cs:
+    one: "Každou hodinu"
+    few: "Každé {count} hodiny"
+    many: "Každé {count} hodiny"
+    other: "Každých {count} hodin"
+  de:
+    one: "Jede Stunde"
+    other: "Alle {count} Stunden"
+  el:
+    one: "Κάθε ώρα"
+    other: "Κάθε {count} ώρες"
+  en:
+    one: "Every hour"
+    other: "Every {count} hours"
+  es:
+    one: "Cada hora"
+    other: "Cada {count} horas"
+  es-419:
+    one: "Cada hora"
+    other: "Cada {count} horas"
+  es-MX:
+    one: "Cada hora"
+    other: "Cada {count} horas"
+  fa:
+    one: "هر {count} ساعت"
+    other: "هر {count} ساعت"
+  fr:
+    one: "Toutes les heures"
+    other: "Toutes les {count} heures"
+  he:
+    one: "כל שעה"
+    two: "כל שעתיים"
+    many: "כל {count} שעות"
+    other: "כל {count} שעות"
+  hi:
+    one: "हर घंटे"
+    other: "हर {count} घंटे में"
+  id:
+    other: "Setiap {count} jam"
+  it:
+    one: "Ogni ora"
+    other: "Ogni {count} ore"
+  ja:
+    other: "{count} 時間ごと"
+  ko:
+    other: "{count}시간마다"
+  nl:
+    one: "Elk uur"
+    other: "Elke {count} uur"
+  pl:
+    one: "Co godzinę"
+    few: "Co {count} godziny"
+    many: "Co {count} godzin"
+    other: "Co {count} godziny"
+  pt:
+    one: "A cada hora"
+    other: "A cada {count} horas"
+  pt-BR:
+    one: "A cada hora"
+    other: "A cada {count} horas"
+  pt-PT:
+    one: "De hora a hora"
+    other: "A cada {count} horas"
+  ru:
+    one: "Раз в {count} час"
+    few: "Раз в {count} часа"
+    many: "Раз в {count} часов"
+    other: "Раз в {count} часа"
+  sv:
+    one: "Varje timme"
+    other: "Var {count}:e timme"
+  sw:
+    one: "Kila saa"
+    other: "Kila baada ya saa {count}"
+  th:
+    other: "ทุก {count} ชั่วโมง"
+  tr:
+    one: "Her saat"
+    other: "{count} saatte bir"
+  uk:
+    one: "Раз на {count} годину"
+    few: "Раз на {count} години"
+    many: "Раз на {count} годин"
+    other: "Раз на {count} години"
+  vi:
+    other: "Mỗi {count} giờ"
+  zh:
+    other: "每 {count} 小时"
+  zh-HK:
+    other: "每 {count} 小時"

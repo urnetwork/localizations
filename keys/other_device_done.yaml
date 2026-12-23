@@ -1,0 +1,38 @@
+description: "Settings > Other devices: the device was revoked. {name} is the device"
+source: "{name} no longer has access."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم إبطال وصول {name}."
+  cs: "Zařízení {name} už nemá přístup."
+  de: "{name} hat keinen Zugriff mehr."
+  el: "Η πρόσβαση για {name} ανακλήθηκε."
+  en: "{name} no longer has access."
+  es: "{name} ya no tiene acceso."
+  es-419: "{name} ya no tiene acceso."
+  es-MX: "{name} ya no tiene acceso."
+  fa: "{name} دیگر دسترسی ندارد."
+  fr: "{name} n’a plus accès."
+  he: "ל-{name} אין יותר גישה."
+  hi: "{name} के पास अब पहुँच नहीं है।"
+  id: "{name} tidak lagi memiliki akses."
+  it: "{name} non ha più accesso."
+  ja: "{name}のアクセス権を取り消しました。"
+  ko: "{name}에는 더 이상 접근 권한이 없습니다."
+  nl: "{name} heeft geen toegang meer."
+  pl: "{name} nie ma już dostępu."
+  pt: "{name} não tem mais acesso."
+  pt-BR: "{name} não tem mais acesso."
+  pt-PT: "{name} já não tem acesso."
+  ru: "У устройства {name} больше нет доступа."
+  sv: "{name} har inte längre åtkomst."
+  sw: "{name} hakina ufikiaji tena."
+  th: "{name} ไม่มีสิทธิ์เข้าถึงแล้ว"
+  tr: "{name} artık erişemiyor."
+  uk: "Пристрій {name} більше не має доступу."
+  vi: "{name} không còn quyền truy cập."
+  zh: "{name} 已无访问权限。"
+  zh-HK: "{name} 已沒有存取權限。"

@@ -1,0 +1,38 @@
+description: "Settings > Other devices: asks before a device is revoked. {name} is the device"
+source: "Revoke {name}?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد إبطال وصول {name}؟"
+  cs: "Odebrat přístup zařízení {name}?"
+  de: "{name} den Zugriff entziehen?"
+  el: "Ανάκληση πρόσβασης για {name};"
+  en: "Revoke {name}?"
+  es: "¿Revocar el acceso de {name}?"
+  es-419: "¿Revocar el acceso de {name}?"
+  es-MX: "¿Revocar el acceso de {name}?"
+  fa: "دسترسی {name} لغو شود؟"
+  fr: "Révoquer l’accès de {name} ?"
+  he: "לבטל את הגישה של {name}?"
+  hi: "{name} की पहुँच हटाएँ?"
+  id: "Cabut akses {name}?"
+  it: "Revocare l’accesso a {name}?"
+  ja: "{name}のアクセス権を取り消しますか？"
+  ko: "{name}의 접근 권한을 취소할까요?"
+  nl: "Toegang van {name} intrekken?"
+  pl: "Odebrać dostęp urządzeniu {name}?"
+  pt: "Revogar o acesso de {name}?"
+  pt-BR: "Revogar o acesso de {name}?"
+  pt-PT: "Revogar o acesso de {name}?"
+  ru: "Отозвать доступ устройства {name}?"
+  sv: "Återkalla åtkomsten för {name}?"
+  sw: "Ubatilishe ufikiaji wa {name}?"
+  th: "เพิกถอนสิทธิ์ของ {name} ไหม"
+  tr: "{name} erişimi iptal edilsin mi?"
+  uk: "Відкликати доступ пристрою {name}?"
+  vi: "Thu hồi quyền truy cập của {name}?"
+  zh: "撤销 {name} 的访问权限？"
+  zh-HK: "撤銷 {name} 的存取權限？"

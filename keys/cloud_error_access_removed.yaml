@@ -1,0 +1,38 @@
+description: "A cloud machine this device can no longer manage: its key was removed in the cloud's console. cloud is the cloud's name."
+source: "This device’s access was removed in {cloud}. Sign in here to manage it again."
+platforms:
+  - android
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "أُزيل وصول هذا الجهاز في {cloud}. سجّل الدخول هنا لإدارته من جديد."
+  cs: "Přístup tohoto zařízení byl v {cloud} odebrán. Pro další správu se tu přihlaste."
+  de: "Der Zugriff dieses Geräts wurde in {cloud} entfernt. Melde dich hier an, um es wieder zu verwalten."
+  el: "Η πρόσβαση αυτής της συσκευής καταργήθηκε στο {cloud}. Συνδέσου εδώ για να το διαχειριστείς ξανά."
+  en: "This device’s access was removed in {cloud}. Sign in here to manage it again."
+  es: "El acceso de este dispositivo se retiró en {cloud}. Inicia sesión aquí para volver a gestionarla."
+  es-419: "El acceso de este dispositivo se retiró en {cloud}. Inicia sesión aquí para volver a gestionarla."
+  es-MX: "El acceso de este dispositivo se retiró en {cloud}. Inicia sesión aquí para volver a gestionarla."
+  fa: "دسترسی این دستگاه در {cloud} حذف شده است. برای مدیریت دوباره، اینجا وارد شوید."
+  fr: "L’accès de cet appareil a été retiré dans {cloud}. Connectez-vous ici pour la gérer à nouveau."
+  he: "הגישה של המכשיר הזה הוסרה ב-{cloud}. יש להתחבר כאן כדי לנהל אותה שוב."
+  hi: "{cloud} में इस डिवाइस की पहुँच हटा दी गई है। इसे फिर से प्रबंधित करने के लिए यहाँ साइन इन करें।"
+  id: "Akses perangkat ini dihapus di {cloud}. Masuk di sini untuk mengelolanya lagi."
+  it: "L’accesso di questo dispositivo è stato rimosso in {cloud}. Accedi qui per gestirla di nuovo."
+  ja: "このデバイスのアクセス権は{cloud}で削除されました。もう一度管理するにはここでサインインしてください。"
+  ko: "{cloud}에서 이 기기의 액세스 권한이 제거되었습니다. 다시 관리하려면 여기에서 로그인하세요."
+  nl: "De toegang van dit apparaat is verwijderd in {cloud}. Log hier in om de machine weer te beheren."
+  pl: "Dostęp tego urządzenia usunięto w {cloud}. Zaloguj się tutaj, aby znów zarządzać maszyną."
+  pt: "O acesso deste dispositivo foi removido em {cloud}. Entre aqui para gerenciá-la de novo."
+  pt-BR: "O acesso deste dispositivo foi removido em {cloud}. Entre aqui para gerenciá-la de novo."
+  pt-PT: "O acesso deste dispositivo foi removido em {cloud}. Inicie sessão aqui para voltar a geri-la."
+  ru: "Доступ этого устройства удалён в {cloud}. Войдите здесь, чтобы снова управлять машиной."
+  sv: "Den här enhetens åtkomst har tagits bort i {cloud}. Logga in här för att hantera den igen."
+  sw: "Ufikiaji wa kifaa hiki uliondolewa kwenye {cloud}. Ingia hapa ili kuisimamia tena."
+  th: "สิทธิ์ของอุปกรณ์นี้ถูกนำออกใน {cloud} ลงชื่อเข้าใช้ที่นี่เพื่อจัดการอีกครั้ง"
+  tr: "Bu cihazın erişimi {cloud} içinde kaldırıldı. Yeniden yönetmek için buradan oturum açın."
+  uk: "Доступ цього пристрою вилучено в {cloud}. Увійдіть тут, щоб знову керувати машиною."
+  vi: "Quyền truy cập của thiết bị này đã bị xóa trong {cloud}. Hãy đăng nhập tại đây để quản lý lại."
+  zh: "此设备的访问权限已在 {cloud} 中移除。请在此登录以重新管理。"
+  zh-HK: "此裝置的存取權已在 {cloud} 中移除。請在此登入以重新管理。"

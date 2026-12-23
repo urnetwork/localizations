@@ -1,0 +1,40 @@
+description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A model's price: the amount for a million tokens sent to it, then for a million it writes, for example \"$3 in, $15 out per million tokens\"."
+source: "{input} in, {output} out per million tokens"
+platforms:
+  - android
+placeholders:
+  - name: input
+    type: string
+  - name: output
+    type: string
+localizations:
+  ar: "إدخال {input}، إخراج {output} لكل مليون رمز"
+  cs: "{input} vstup, {output} výstup za milion tokenů"
+  de: "{input} Eingabe, {output} Ausgabe pro Million Tokens"
+  el: "{input} είσοδος, {output} έξοδος ανά εκατομμύριο tokens"
+  en: "{input} in, {output} out per million tokens"
+  es: "{input} de entrada, {output} de salida por millón de tokens"
+  es-419: "{input} de entrada, {output} de salida por millón de tokens"
+  es-MX: "{input} de entrada, {output} de salida por millón de tokens"
+  fa: "ورودی {input}، خروجی {output} برای هر میلیون توکن"
+  fr: "{input} en entrée, {output} en sortie par million de jetons"
+  he: "קלט {input}, פלט {output} למיליון טוקנים"
+  hi: "इनपुट {input}, आउटपुट {output} प्रति दस लाख टोकन"
+  id: "Masuk {input}, keluar {output} per sejuta token"
+  it: "{input} in ingresso, {output} in uscita per milione di token"
+  ja: "入力 {input}、出力 {output}（100 万トークンあたり）"
+  ko: "입력 {input}, 출력 {output}(100만 토큰당)"
+  nl: "{input} invoer, {output} uitvoer per miljoen tokens"
+  pl: "{input} za wejście, {output} za wyjście na milion tokenów"
+  pt: "{input} de entrada, {output} de saída por milhão de tokens"
+  pt-BR: "{input} de entrada, {output} de saída por milhão de tokens"
+  pt-PT: "{input} de entrada, {output} de saída por milhão de tokens"
+  ru: "{input} за ввод, {output} за вывод за миллион токенов"
+  sv: "{input} in, {output} ut per miljon token"
+  sw: "Ingizo {input}, tokeo {output} kwa tokeni milioni moja"
+  th: "ขาเข้า {input} ขาออก {output} ต่อล้านโทเค็น"
+  tr: "Milyon token başına {input} girdi, {output} çıktı"
+  uk: "{input} за вхід, {output} за вихід за мільйон токенів"
+  vi: "Vào {input}, ra {output} mỗi triệu token"
+  zh: "输入 {input}，输出 {output}（每百万 token）"
+  zh-HK: "輸入 {input}，輸出 {output}（每百萬 token）"

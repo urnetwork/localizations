@@ -1,0 +1,40 @@
+description: "Moving storage: {name} was checked at its destination and is now being removed from {place}"
+source: "Freeing {name} on {place}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: place
+    type: string
+localizations:
+  ar: "تفريغ {name} على {place}"
+  cs: "Uvolňuje se {name} na {place}"
+  de: "{name} wird auf {place} freigegeben"
+  el: "Αποδέσμευση {name} στο {place}"
+  en: "Freeing {name} on {place}"
+  es: "Liberando {name} en {place}"
+  es-419: "Liberando {name} en {place}"
+  es-MX: "Liberando {name} en {place}"
+  fa: "آزادسازی {name} در {place}"
+  fr: "Libération de {name} sur {place}"
+  he: "מפנה את {name} ב-{place}"
+  hi: "{place} पर {name} खाली हो रहा है"
+  id: "Mengosongkan {name} di {place}"
+  it: "Liberazione di {name} su {place}"
+  ja: "{place} の {name} を解放しています"
+  ko: "{place}에서 {name} 비우는 중"
+  nl: "{name} vrijmaken op {place}"
+  pl: "Zwalnianie {name} na {place}"
+  pt: "Liberando {name} em {place}"
+  pt-BR: "Liberando {name} em {place}"
+  pt-PT: "A libertar {name} em {place}"
+  ru: "Освобождение {name} на {place}"
+  sv: "Frigör {name} på {place}"
+  sw: "Inaachilia {name} kwenye {place}"
+  th: "กำลังคืนพื้นที่ของ {name} บน {place}"
+  tr: "{place} üzerinde {name} boşaltılıyor"
+  uk: "Звільнення {name} на {place}"
+  vi: "Đang giải phóng {name} trên {place}"
+  zh: "正在释放 {place} 上的 {name}"
+  zh-HK: "正在釋放 {place} 上的 {name}"

@@ -1,0 +1,40 @@
+description: "A cloud machine the cloud itself stopped, for the reason the cloud gives. cloud is the cloud's name, reason its words."
+source: "{cloud} stopped it: {reason}"
+platforms:
+  - android
+placeholders:
+  - name: cloud
+    type: string
+  - name: reason
+    type: string
+localizations:
+  ar: "أوقفه {cloud}: {reason}"
+  cs: "Zastavil ho {cloud}: {reason}"
+  de: "Von {cloud} gestoppt: {reason}"
+  el: "Διακόπηκε από το {cloud}: {reason}"
+  en: "{cloud} stopped it: {reason}"
+  es: "{cloud} la detuvo: {reason}"
+  es-419: "{cloud} la detuvo: {reason}"
+  es-MX: "{cloud} la detuvo: {reason}"
+  fa: "{cloud} آن را متوقف کرد: {reason}"
+  fr: "{cloud} l’a arrêtée : {reason}"
+  he: "{cloud} עצר אותה: {reason}"
+  hi: "{cloud} ने इसे बंद किया: {reason}"
+  id: "{cloud} menghentikannya: {reason}"
+  it: "{cloud} l’ha arrestata: {reason}"
+  ja: "{cloud}が停止しました: {reason}"
+  ko: "{cloud}에서 중지함: {reason}"
+  nl: "Gestopt door {cloud}: {reason}"
+  pl: "Zatrzymane przez {cloud}: {reason}"
+  pt: "{cloud} a parou: {reason}"
+  pt-BR: "{cloud} a parou: {reason}"
+  pt-PT: "{cloud} parou-a: {reason}"
+  ru: "{cloud} остановил её: {reason}"
+  sv: "{cloud} stoppade den: {reason}"
+  sw: "{cloud} iliisimamisha: {reason}"
+  th: "{cloud} หยุดเครื่องนี้: {reason}"
+  tr: "{cloud} durdurdu: {reason}"
+  uk: "{cloud} зупинив її: {reason}"
+  vi: "{cloud} đã dừng máy: {reason}"
+  zh: "{cloud} 已将其停止：{reason}"
+  zh-HK: "{cloud} 已將其停止：{reason}"

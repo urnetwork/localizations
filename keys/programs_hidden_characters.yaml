@@ -1,0 +1,107 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A warning in a before and after view, and beside a file: the text holds characters that draw nothing (invisible or control characters), which could hide an instruction."
+source: "{count} characters you can't see"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أحرف غير مرئية"
+    one: "حرف واحد لا يمكنك رؤيته"
+    two: "حرفان لا يمكنك رؤيتهما"
+    few: "{count} أحرف لا يمكنك رؤيتها"
+    many: "{count} حرفًا لا يمكنك رؤيته"
+    other: "{count} حرف لا يمكنك رؤيته"
+  cs:
+    one: "{count} neviditelný znak"
+    few: "{count} neviditelné znaky"
+    many: "{count} neviditelného znaku"
+    other: "{count} neviditelných znaků"
+  de:
+    one: "{count} Zeichen, das du nicht siehst"
+    other: "{count} Zeichen, die du nicht siehst"
+  el:
+    one: "{count} αόρατος χαρακτήρας"
+    other: "{count} αόρατοι χαρακτήρες"
+  en:
+    one: "{count} character you can't see"
+    other: "{count} characters you can't see"
+  es:
+    one: "{count} carácter invisible"
+    other: "{count} caracteres invisibles"
+  es-419:
+    one: "{count} carácter invisible"
+    other: "{count} caracteres invisibles"
+  es-MX:
+    one: "{count} carácter invisible"
+    other: "{count} caracteres invisibles"
+  fa:
+    one: "{count} نویسه که نمی‌بینید"
+    other: "{count} نویسه که نمی‌بینید"
+  fr:
+    one: "{count} caractère invisible"
+    other: "{count} caractères invisibles"
+  he:
+    one: "תו אחד שאי אפשר לראות"
+    two: "שני תווים שאי אפשר לראות"
+    many: "{count} תווים שאי אפשר לראות"
+    other: "{count} תווים שאי אפשר לראות"
+  hi:
+    one: "{count} वर्ण जो आपको दिखाई नहीं देता"
+    other: "{count} वर्ण जो आपको दिखाई नहीं देते"
+  id:
+    other: "{count} karakter yang tidak dapat Anda lihat"
+  it:
+    one: "{count} carattere invisibile"
+    other: "{count} caratteri invisibili"
+  ja:
+    other: "見えない文字が {count} 個"
+  ko:
+    other: "보이지 않는 문자 {count}개"
+  nl:
+    one: "{count} teken dat je niet ziet"
+    other: "{count} tekens die je niet ziet"
+  pl:
+    one: "{count} niewidoczny znak"
+    few: "{count} niewidoczne znaki"
+    many: "{count} niewidocznych znaków"
+    other: "{count} niewidocznego znaku"
+  pt:
+    one: "{count} caractere invisível"
+    other: "{count} caracteres invisíveis"
+  pt-BR:
+    one: "{count} caractere invisível"
+    other: "{count} caracteres invisíveis"
+  pt-PT:
+    one: "{count} caráter invisível"
+    other: "{count} carateres invisíveis"
+  ru:
+    one: "{count} невидимый символ"
+    few: "{count} невидимых символа"
+    many: "{count} невидимых символов"
+    other: "{count} невидимого символа"
+  sv:
+    one: "{count} tecken du inte ser"
+    other: "{count} tecken du inte ser"
+  sw:
+    one: "Herufi {count} usiyoweza kuiona"
+    other: "Herufi {count} usizoweza kuziona"
+  th:
+    other: "อักขระที่คุณมองไม่เห็น {count} ตัว"
+  tr:
+    one: "{count} görünmez karakter"
+    other: "{count} görünmez karakter"
+  uk:
+    one: "{count} невидимий символ"
+    few: "{count} невидимі символи"
+    many: "{count} невидимих символів"
+    other: "{count} невидимого символу"
+  vi:
+    other: "{count} ký tự bạn không nhìn thấy"
+  zh:
+    other: "{count} 个你看不见的字符"
+  zh-HK:
+    other: "{count} 個你看不見的字元"

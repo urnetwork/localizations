@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A review's error: the member's rules, or the program's, don't allow this model."
+source: "{model} isn't allowed here"
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "{model} غير مسموح به هنا"
+  cs: "Model {model} tu není povolen"
+  de: "{model} ist hier nicht erlaubt"
+  el: "Το {model} δεν επιτρέπεται εδώ"
+  en: "{model} isn't allowed here"
+  es: "{model} no está permitido aquí"
+  es-419: "{model} no está permitido aquí"
+  es-MX: "{model} no está permitido aquí"
+  fa: "{model} اینجا مجاز نیست"
+  fr: "{model} n’est pas autorisé ici"
+  he: "{model} אינו מורשה כאן"
+  hi: "{model} की यहाँ अनुमति नहीं है"
+  id: "{model} tidak diizinkan di sini"
+  it: "{model} non è consentito qui"
+  ja: "{model} はここでは許可されていません"
+  ko: "여기서는 {model}이(가) 허용되지 않습니다"
+  nl: "{model} is hier niet toegestaan"
+  pl: "Model {model} jest tu niedozwolony"
+  pt: "{model} não é permitido aqui"
+  pt-BR: "{model} não é permitido aqui"
+  pt-PT: "{model} não é permitido aqui"
+  ru: "Модель {model} здесь не разрешена"
+  sv: "{model} är inte tillåten här"
+  sw: "{model} hairuhusiwi hapa"
+  th: "ไม่อนุญาตให้ใช้ {model} ที่นี่"
+  tr: "{model} burada kullanılamaz"
+  uk: "Модель {model} тут не дозволено"
+  vi: "{model} không được phép ở đây"
+  zh: "此处不允许使用 {model}"
+  zh-HK: "這裡不容許使用 {model}"

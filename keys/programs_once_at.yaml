@@ -1,0 +1,40 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A program's schedule in a line, for example \"Once, Dec 31 at 09:00\"."
+source: "Once, {date} at {time}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "مرة واحدة، {date} الساعة {time}"
+  cs: "Jednou, {date} v {time}"
+  de: "Einmal, {date} um {time}"
+  el: "Μία φορά, {date} στις {time}"
+  en: "Once, {date} at {time}"
+  es: "Una vez, {date} a las {time}"
+  es-419: "Una vez, {date} a las {time}"
+  es-MX: "Una vez, {date} a las {time}"
+  fa: "یک بار، {date} ساعت {time}"
+  fr: "Une fois, le {date} à {time}"
+  he: "פעם אחת, {date} ב־{time}"
+  hi: "एक बार, {date} को {time} पर"
+  id: "Sekali, {date} pukul {time}"
+  it: "Una volta, {date} alle {time}"
+  ja: "1 回のみ、{date} {time}"
+  ko: "한 번, {date} {time}"
+  nl: "Eenmalig, {date} om {time}"
+  pl: "Jeden raz, {date} o {time}"
+  pt: "Uma vez, {date} às {time}"
+  pt-BR: "Uma vez, {date} às {time}"
+  pt-PT: "Uma vez, {date} às {time}"
+  ru: "Один раз, {date} в {time}"
+  sv: "En gång, {date} kl. {time}"
+  sw: "Mara moja, {date} saa {time}"
+  th: "ครั้งเดียว {date} เวลา {time}"
+  tr: "Bir kez, {date} {time}"
+  uk: "Один раз, {date} о {time}"
+  vi: "Một lần, {date} lúc {time}"
+  zh: "一次，{date} {time}"
+  zh-HK: "一次，{date} {time}"

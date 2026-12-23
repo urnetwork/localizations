@@ -1,0 +1,38 @@
+description: "Account > Storage, Export: it is done; {size} is how much was written"
+source: "Exported · {size}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "تم التصدير · {size}"
+  cs: "Exportováno · {size}"
+  de: "Exportiert · {size}"
+  el: "Έγινε εξαγωγή · {size}"
+  en: "Exported · {size}"
+  es: "Exportado · {size}"
+  es-419: "Exportado · {size}"
+  es-MX: "Exportado · {size}"
+  fa: "برون‌بری شد · {size}"
+  fr: "Exporté · {size}"
+  he: "יוצא · {size}"
+  hi: "एक्सपोर्ट हुआ · {size}"
+  id: "Diekspor · {size}"
+  it: "Esportato · {size}"
+  ja: "書き出しました · {size}"
+  ko: "내보냄 · {size}"
+  nl: "Geëxporteerd · {size}"
+  pl: "Wyeksportowano · {size}"
+  pt: "Exportado · {size}"
+  pt-BR: "Exportado · {size}"
+  pt-PT: "Exportado · {size}"
+  ru: "Экспортировано · {size}"
+  sv: "Exporterat · {size}"
+  sw: "Imehamishwa · {size}"
+  th: "ส่งออกแล้ว · {size}"
+  tr: "Dışa aktarıldı · {size}"
+  uk: "Експортовано · {size}"
+  vi: "Đã xuất · {size}"
+  zh: "已导出 · {size}"
+  zh-HK: "已匯出 · {size}"

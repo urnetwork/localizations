@@ -1,0 +1,38 @@
+description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The heading of one of several drafts of a file the member saved, by number."
+source: "Your draft {number}"
+platforms:
+  - android
+placeholders:
+  - name: number
+    type: int
+localizations:
+  ar: "مسودتك {number}"
+  cs: "Váš koncept {number}"
+  de: "Dein Entwurf {number}"
+  el: "Το πρόχειρό σας {number}"
+  en: "Your draft {number}"
+  es: "Tu borrador {number}"
+  es-419: "Tu borrador {number}"
+  es-MX: "Tu borrador {number}"
+  fa: "پیش‌نویس {number} شما"
+  fr: "Votre brouillon {number}"
+  he: "הטיוטה שלך {number}"
+  hi: "आपका ड्राफ़्ट {number}"
+  id: "Draf Anda {number}"
+  it: "La tua bozza {number}"
+  ja: "自分の下書き {number}"
+  ko: "내 초안 {number}"
+  nl: "Jouw concept {number}"
+  pl: "Twoja wersja robocza {number}"
+  pt: "Seu rascunho {number}"
+  pt-BR: "Seu rascunho {number}"
+  pt-PT: "O seu rascunho {number}"
+  ru: "Ваш черновик {number}"
+  sv: "Ditt utkast {number}"
+  sw: "Rasimu yako ya {number}"
+  th: "ฉบับร่างที่ {number} ของคุณ"
+  tr: "Taslağınız {number}"
+  uk: "Ваша чернетка {number}"
+  vi: "Bản nháp {number} của bạn"
+  zh: "你的草稿 {number}"
+  zh-HK: "你的草稿 {number}"

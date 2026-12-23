@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. The body of the question before the link to a shared program stops working. The name of the device that answers the link."
+source: "{name} stops serving it. Copies already imported stay."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "سيتوقف {name} عن تقديمه. تبقى النسخ المستوردة سابقًا."
+  cs: "{name} ho přestane poskytovat. Již importované kopie zůstanou."
+  de: "{name} stellt es nicht mehr bereit. Bereits importierte Kopien bleiben."
+  el: "Η συσκευή {name} θα σταματήσει να το εξυπηρετεί. Τα αντίγραφα που έχουν ήδη εισαχθεί παραμένουν."
+  en: "{name} stops serving it. Copies already imported stay."
+  es: "{name} dejará de servirlo. Las copias ya importadas se conservan."
+  es-419: "{name} dejará de servirlo. Las copias ya importadas se conservan."
+  es-MX: "{name} dejará de servirlo. Las copias ya importadas se conservan."
+  fa: "{name} دیگر آن را ارائه نمی‌کند. نسخه‌هایی که پیش‌تر وارد شده‌اند می‌مانند."
+  fr: "{name} cessera de le servir. Les copies déjà importées restent."
+  he: "{name} יפסיק להגיש אותה. עותקים שכבר יובאו יישארו."
+  hi: "{name} इसे उपलब्ध कराना बंद कर देगा। पहले से आयात की गई कॉपी बनी रहेंगी।"
+  id: "{name} berhenti menyajikannya. Salinan yang sudah diimpor tetap ada."
+  it: "{name} smetterà di servirlo. Le copie già importate restano."
+  ja: "{name} は配信を停止します。すでにインポートされたコピーは残ります。"
+  ko: "{name}에서 더 이상 제공하지 않습니다. 이미 가져온 사본은 남습니다."
+  nl: "{name} biedt het niet meer aan. Kopieën die al zijn geïmporteerd blijven."
+  pl: "{name} przestanie go udostępniać. Kopie już zaimportowane pozostaną."
+  pt: "{name} deixará de disponibilizá-lo. As cópias já importadas permanecem."
+  pt-BR: "{name} deixará de disponibilizá-lo. As cópias já importadas permanecem."
+  pt-PT: "{name} deixará de o disponibilizar. As cópias já importadas mantêm-se."
+  ru: "{name} перестанет её обслуживать. Уже импортированные копии останутся."
+  sv: "{name} slutar tillhandahålla den. Kopior som redan importerats finns kvar."
+  sw: "{name} kitaacha kuitoa. Nakala ambazo tayari zimeletwa zitabaki."
+  th: "{name} จะหยุดให้บริการโปรแกรมนี้ สำเนาที่นำเข้าไปแล้วจะยังอยู่"
+  tr: "{name} bunu sunmayı bırakır. İçe aktarılmış kopyalar kalır."
+  uk: "{name} припинить її обслуговувати. Уже імпортовані копії залишаться."
+  vi: "{name} sẽ ngừng cung cấp chương trình này. Các bản sao đã nhập vẫn còn."
+  zh: "{name} 将停止提供此程序。已导入的副本会保留。"
+  zh-HK: "{name} 將停止提供此程式。已匯入的副本會保留。"
