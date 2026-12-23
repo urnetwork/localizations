@@ -2,6 +2,8 @@ description: "What an agent asks to do: listen on a network port"
 source: "Open a port"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "فتح منفذ"
   cs: "Otevřít port"

@@ -2,6 +2,8 @@ description: "Account › Storage (ST3 in DESIGN-UI.md), under the switch that p
 source: "The backup holds sealed copies only, with Google, and the keys go with it only if your phone's backup carries them."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تحتفظ النسخة الاحتياطية بنسخ مختومة فقط لدى Google، ولا تنتقل المفاتيح معها إلا إذا حملتها النسخة الاحتياطية لهاتفك."
   cs: "Záloha u Googlu obsahuje jen zapečetěné kopie a klíče jdou s ní, jen pokud je nese záloha vašeho telefonu."

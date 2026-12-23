@@ -2,6 +2,8 @@ description: "What an agent asks to do: make a payment"
 source: "Make a payment"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إجراء دفعة"
   cs: "Provést platbu"

@@ -2,6 +2,8 @@ description: "What an agent asks to do: create an enclave, a protected computer 
 source: "Create an enclave"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إنشاء بيئة معزولة"
   cs: "Vytvořit enklávu"

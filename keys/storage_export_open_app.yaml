@@ -2,6 +2,8 @@ description: "An export or a move that this phone runs itself: it goes on only w
 source: "It runs while the app is open, and goes on when you open it again."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يستمر ما دام التطبيق مفتوحًا، ويُستأنف حين تفتحه مجددًا."
   cs: "Pokračuje, dokud je aplikace otevřená, a naváže, až ji znovu otevřete."

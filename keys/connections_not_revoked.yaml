@@ -2,6 +2,8 @@ description: "Settings > Connected services: the agents no longer use the connec
 source: "It is off, but the service didn’t confirm that its access ended. You can still remove it here, then remove the access at the service."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "توقف استخدامه، لكن الخدمة لم تؤكد إنهاء وصولها. يمكنك إزالته من هنا مع ذلك، ثم إزالة الوصول لدى الخدمة."
   cs: "Už se nepoužívá, ale služba nepotvrdila konec přístupu. Můžete ji zde i tak odebrat a pak přístup zrušit u služby."

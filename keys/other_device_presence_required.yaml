@@ -2,6 +2,8 @@ description: "Android Settings L18. Presence requirement on the read-only select
 source: "Presence check required"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يلزم إثبات الحضور"
   cs: "Je třeba ověřit přítomnost"

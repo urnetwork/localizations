@@ -2,6 +2,8 @@ description: "What an agent asks to do: change something in a connected service"
 source: "Change something in a connected service"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيير في خدمة متصلة"
   cs: "Změnit něco v připojené službě"

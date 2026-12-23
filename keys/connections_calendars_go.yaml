@@ -2,6 +2,8 @@ description: "Settings > Connected services: ending a connection also removes th
 source: "These calendars go with it: {names}."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: names
     type: string

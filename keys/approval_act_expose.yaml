@@ -2,6 +2,8 @@ description: "What an agent asks to do: let others reach a service that runs on 
 source: "Expose a service"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إتاحة خدمة للآخرين"
   cs: "Zpřístupnit službu"

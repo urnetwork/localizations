@@ -2,6 +2,8 @@ description: "Account › Storage (ST3 in DESIGN-UI.md) on the free Community pl
 source: "Your data lives on your devices, and in your phone's encrypted backup with Apple or Google if backup is on."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "بياناتك موجودة على أجهزتك، وفي النسخة الاحتياطية المشفّرة لهاتفك لدى Apple أو Google إذا كان النسخ الاحتياطي مفعّلًا."
   cs: "Vaše data jsou ve vašich zařízeních a v šifrované záloze telefonu u Applu nebo Googlu, pokud je záloha zapnutá."

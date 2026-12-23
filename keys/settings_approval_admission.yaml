@@ -2,6 +2,8 @@ description: "Account Settings, pending approvals for the enrolled device. Devic
 source: "Device admission"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "قبول جهاز"
   cs: "Přijetí zařízení"

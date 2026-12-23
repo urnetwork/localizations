@@ -3,6 +3,8 @@ source: "about {duration} left"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: duration
     type: string

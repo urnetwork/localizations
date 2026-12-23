@@ -2,6 +2,8 @@ description: "Moving storage: the network's settings wait for someone who may ch
 source: "The network’s settings wait for someone who may change them. The rest moves without them."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تنتظر إعدادات الشبكة من يحق له تغييرها. ويُنقل الباقي من دونها."
   cs: "Nastavení sítě čeká na někoho, kdo ho smí měnit. Zbytek se přesune i bez něj."

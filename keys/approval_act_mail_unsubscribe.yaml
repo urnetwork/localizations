@@ -2,6 +2,8 @@ description: "What an agent asks to do: unsubscribe from a sender's mail"
 source: "Unsubscribe from mail"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إلغاء اشتراك بريدي"
   cs: "Odhlásit odběr pošty"

@@ -2,6 +2,8 @@ description: "Pending approvals: a row this device may not approve; another devi
 source: "This device can’t approve this"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يمكن لهذا الجهاز الموافقة على هذا"
   cs: "Toto zařízení to schválit nemůže"
