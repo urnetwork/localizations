@@ -3,6 +3,7 @@ source: "Too many addresses. The most is {count}."
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: count

@@ -3,6 +3,7 @@ source: "Receives until {date}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: date

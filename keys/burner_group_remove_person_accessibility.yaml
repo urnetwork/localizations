@@ -3,6 +3,7 @@ source: "Remove {person} from the group"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: person

@@ -3,6 +3,7 @@ source: "Move from monitoring to quarantine? Messages that fail DMARC may go to 
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "هل تريد الانتقال من المراقبة إلى العزل؟ قد تصل الرسائل التي لا تجتاز فحص DMARC إلى البريد العشوائي."

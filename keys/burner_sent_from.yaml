@@ -3,6 +3,7 @@ source: "from {address}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: address

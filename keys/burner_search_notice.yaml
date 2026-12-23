@@ -3,6 +3,7 @@ source: "Search more asks {device} ({member}) to search {group} for you. The dev
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: device

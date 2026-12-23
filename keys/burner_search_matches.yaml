@@ -3,6 +3,7 @@ source: "Matches shown: {count}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: count

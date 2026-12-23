@@ -3,6 +3,7 @@ source: "Your DNS host needs one change. We’ll maintain DKIM, MTA-STS and TLS 
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "يلزم تغيير واحد لدى موفر DNS. سنتولى DKIM وMTA-STS وتقارير TLS. يبقى MX وDMARC تحت إدارتك."
