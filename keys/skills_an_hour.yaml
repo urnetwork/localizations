@@ -1,0 +1,38 @@
+description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A price for each hour of use, for example \"$0.12 an hour\"."
+source: "{amount} an hour"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "{amount} في الساعة"
+  cs: "{amount} za hodinu"
+  de: "{amount} pro Stunde"
+  el: "{amount} ανά ώρα"
+  en: "{amount} an hour"
+  es: "{amount} por hora"
+  es-419: "{amount} por hora"
+  es-MX: "{amount} por hora"
+  fa: "{amount} در ساعت"
+  fr: "{amount} par heure"
+  he: "{amount} לשעה"
+  hi: "{amount} प्रति घंटा"
+  id: "{amount} per jam"
+  it: "{amount} all’ora"
+  ja: "1 時間あたり {amount}"
+  ko: "시간당 {amount}"
+  nl: "{amount} per uur"
+  pl: "{amount} za godzinę"
+  pt: "{amount} por hora"
+  pt-BR: "{amount} por hora"
+  pt-PT: "{amount} por hora"
+  ru: "{amount} в час"
+  sv: "{amount} i timmen"
+  sw: "{amount} kwa saa"
+  th: "{amount} ต่อชั่วโมง"
+  tr: "Saat başına {amount}"
+  uk: "{amount} за годину"
+  vi: "{amount} mỗi giờ"
+  zh: "每小时 {amount}"
+  zh-HK: "每小時 {amount}"

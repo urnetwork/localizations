@@ -1,0 +1,38 @@
+description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The hint in the field that searches inside a file, with the number of matches."
+source: "Find in this file ({number})"
+platforms:
+  - android
+placeholders:
+  - name: number
+    type: int
+localizations:
+  ar: "البحث في هذا الملف ({number})"
+  cs: "Hledat v tomto souboru ({number})"
+  de: "In dieser Datei suchen ({number})"
+  el: "Εύρεση σε αυτό το αρχείο ({number})"
+  en: "Find in this file ({number})"
+  es: "Buscar en este archivo ({number})"
+  es-419: "Buscar en este archivo ({number})"
+  es-MX: "Buscar en este archivo ({number})"
+  fa: "یافتن در این فایل ({number})"
+  fr: "Rechercher dans ce fichier ({number})"
+  he: "חיפוש בקובץ הזה ({number})"
+  hi: "इस फ़ाइल में खोजें ({number})"
+  id: "Temukan di file ini ({number})"
+  it: "Cerca in questo file ({number})"
+  ja: "このファイル内を検索（{number}）"
+  ko: "이 파일에서 찾기({number})"
+  nl: "Zoeken in dit bestand ({number})"
+  pl: "Szukaj w tym pliku ({number})"
+  pt: "Pesquisar neste arquivo ({number})"
+  pt-BR: "Pesquisar neste arquivo ({number})"
+  pt-PT: "Procurar neste ficheiro ({number})"
+  ru: "Найти в этом файле ({number})"
+  sv: "Sök i filen ({number})"
+  sw: "Tafuta katika faili hii ({number})"
+  th: "ค้นหาในไฟล์นี้ ({number})"
+  tr: "Bu dosyada bul ({number})"
+  uk: "Знайти в цьому файлі ({number})"
+  vi: "Tìm trong tệp này ({number})"
+  zh: "在此文件中查找（{number}）"
+  zh-HK: "在此檔案中尋找（{number}）"

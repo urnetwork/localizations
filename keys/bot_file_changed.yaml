@@ -1,0 +1,38 @@
+description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. In a file's details: when it was last changed, for example \"Changed 5 minutes ago\" or \"Changed Dec 3\"."
+source: "Changed {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "تغيّر {time}"
+  cs: "Změněno {time}"
+  de: "{time} geändert"
+  el: "Άλλαξε {time}"
+  en: "Changed {time}"
+  es: "Modificado {time}"
+  es-419: "Modificado {time}"
+  es-MX: "Modificado {time}"
+  fa: "{time} تغییر کرد"
+  fr: "Modifié {time}"
+  he: "שונה {time}"
+  hi: "{time} बदला गया"
+  id: "Diubah {time}"
+  it: "Modificato {time}"
+  ja: "{time} に変更"
+  ko: "{time} 변경됨"
+  nl: "{time} gewijzigd"
+  pl: "Zmieniono {time}"
+  pt: "Alterado {time}"
+  pt-BR: "Alterado {time}"
+  pt-PT: "Alterado {time}"
+  ru: "Изменено {time}"
+  sv: "Ändrad {time}"
+  sw: "Ilibadilishwa {time}"
+  th: "เปลี่ยนเมื่อ {time}"
+  tr: "Değiştirildi: {time}"
+  uk: "Змінено {time}"
+  vi: "Thay đổi {time}"
+  zh: "{time}更改"
+  zh-HK: "{time}更改"
