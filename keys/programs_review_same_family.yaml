@@ -2,6 +2,7 @@ description: "Android T18. The reviewer uses the same model family because no ot
 source: "Same family as the worker: no other is allowed here"
 platforms:
   - android
+  - site
 localizations:
   ar: "من عائلة نموذج العامل نفسها. لا يُسمح بعائلة أخرى."
   cs: "Stejná rodina jako u pracovního modelu. Jiná není povolena."

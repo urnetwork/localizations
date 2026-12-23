@@ -3,6 +3,7 @@ source: "Needs you ({count})"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: count
     type: string

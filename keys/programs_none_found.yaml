@@ -3,6 +3,7 @@ source: "No programs match “{query}”."
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: query
     type: string
