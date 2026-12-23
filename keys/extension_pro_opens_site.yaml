@@ -1,0 +1,38 @@
+description: "The Pro step of the browser extension's sign-in, under its button: what the button does. {name} is the name of the account (network) the extension is signed in to; it can be long. Keep ur.io as it is."
+source: "Opens ur.io in a new tab, signed in to {name}."
+platforms:
+  - web
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يفتح ur.io في علامة تبويب جديدة، مع تسجيل الدخول إلى {name}."
+  cs: "Otevře ur.io na nové kartě s přihlášením k účtu {name}."
+  de: "Öffnet ur.io in einem neuen Tab, angemeldet bei {name}."
+  el: "Ανοίγει το ur.io σε νέα καρτέλα, με σύνδεση στο {name}."
+  en: "Opens ur.io in a new tab, signed in to {name}."
+  es: "Abre ur.io en una pestaña nueva, con la sesión iniciada en {name}."
+  es-419: "Abre ur.io en una pestaña nueva, con la sesión iniciada en {name}."
+  es-MX: "Abre ur.io en una pestaña nueva, con la sesión iniciada en {name}."
+  fa: "سایت ur.io را در زبانه‌ای جدید و با ورود به {name} باز می‌کند."
+  fr: "Ouvre ur.io dans un nouvel onglet, connecté à {name}."
+  he: "פותח את ur.io בכרטיסייה חדשה, מחובר אל {name}."
+  hi: "{name} में साइन इन करके नए टैब में ur.io खोलता है।"
+  id: "Membuka ur.io di tab baru, masuk sebagai {name}."
+  it: "Apre ur.io in una nuova scheda, con accesso a {name}."
+  ja: "{name} にサインインした状態で、新しいタブに ur.io を開きます。"
+  ko: "{name}에 로그인된 상태로 새 탭에서 ur.io를 엽니다."
+  nl: "Opent ur.io in een nieuw tabblad, ingelogd bij {name}."
+  pl: "Otwiera ur.io w nowej karcie, z zalogowanym kontem {name}."
+  pt: "Abre o ur.io num novo separador, com sessão iniciada em {name}."
+  pt-BR: "Abre o ur.io em uma nova aba, com login em {name}."
+  pt-PT: "Abre o ur.io num novo separador, com sessão iniciada em {name}."
+  ru: "Открывает ur.io в новой вкладке со входом в {name}."
+  sv: "Öppnar ur.io i en ny flik, inloggad på {name}."
+  sw: "Hufungua ur.io kwenye kichupo kipya, ukiwa umeingia kwenye {name}."
+  th: "เปิด ur.io ในแท็บใหม่ โดยลงชื่อเข้าใช้ {name}"
+  tr: "ur.io'yu yeni sekmede, {name} hesabında oturum açılmış olarak açar."
+  uk: "Відкриває ur.io у новій вкладці з входом у {name}."
+  vi: "Mở ur.io trong thẻ mới, đã đăng nhập vào {name}."
+  zh: "在新标签页中打开 ur.io，并已登录 {name}。"
+  zh-HK: "在新分頁中開啟 ur.io，並已登入 {name}。"
