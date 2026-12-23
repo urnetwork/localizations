@@ -2,6 +2,7 @@ description: "What the Bot left open, and finishing or dropping it (T35 to T37).
 source: "Already going on with: {answer}"
 platforms:
   - android
+  - site
 placeholders:
   - name: answer
     type: string
