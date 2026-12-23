@@ -2,6 +2,7 @@ description: "The Bot tab shows the run's deadline. Estimated time to the first 
 source: "First pass in about {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

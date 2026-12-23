@@ -1,8 +1,7 @@
 description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): another device holds the network's store; this device keeps a cache of it, {size} of its cap {cap} (sizes such as 400 MB and 2 GB)."
-source: "This device's cache: {size} of {cap}"
+source: "This device’s cache: {size} of {cap}"
 platforms:
   - linux
-  - android
   - site
 placeholders:
   - name: size
@@ -14,7 +13,7 @@ localizations:
   cs: "Mezipaměť tohoto zařízení: {size} z {cap}"
   de: "Cache dieses Geräts: {size} von {cap}"
   el: "Κρυφή μνήμη αυτής της συσκευής: {size} από {cap}"
-  en: "This device's cache: {size} of {cap}"
+  en: "This device’s cache: {size} of {cap}"
   es: "Caché de este dispositivo: {size} de {cap}"
   es-419: "Caché de este dispositivo: {size} de {cap}"
   es-MX: "Caché de este dispositivo: {size} de {cap}"

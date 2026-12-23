@@ -1,0 +1,43 @@
+description: "The Bot tab, a question that an AI agent asks the person (T32 in DESIGN-UI.md): the quiet line under it says until when the agent waits for the answer; after that it goes on with what it recommends, or stops. {time} is a time of the day as the device writes it, such as “4:30 AM”, with the date before it where that isn’t today, such as “Dec 8, 2026 1:20 PM”, so the sentence has to read right before either."
+source: "Answer by {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "أجب قبل {time}"
+  cs: "Odpovězte do {time}"
+  de: "Antworte bis {time}"
+  el: "Απάντηση έως {time}"
+  en: "Answer by {time}"
+  es: "Plazo para responder: {time}"
+  es-419: "Plazo para responder: {time}"
+  es-MX: "Plazo para responder: {time}"
+  fa: "پاسخ تا {time}"
+  fr: "Répondre avant : {time}"
+  he: "יש לענות עד {time}"
+  hi: "{time} तक जवाब दें"
+  id: "Jawab sebelum {time}"
+  it: "Rispondi entro: {time}"
+  ja: "回答期限: {time}"
+  ko: "{time}까지 답변"
+  nl: "Antwoord uiterlijk {time}"
+  pl: "Odpowiedz do {time}"
+  pt: "Responda até: {time}"
+  pt-BR: "Responda até: {time}"
+  pt-PT: "Responda até: {time}"
+  ru: "Ответьте до {time}"
+  sv: "Svara senast {time}"
+  sw: "Jibu kabla ya {time}"
+  th: "ตอบภายใน {time}"
+  tr: "Son yanıt: {time}"
+  uk: "Відповісти до {time}"
+  vi: "Trả lời trước {time}"
+  zh: "请在 {time} 前回答"
+  zh-HK: "請在 {time} 前回答"

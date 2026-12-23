@@ -1,0 +1,41 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Pull request from {branch} to {target}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: branch
+    type: string
+  - name: target
+    type: string
+localizations:
+  ar: "طلب سحب من {branch} إلى {target}"
+  cs: "Pull request z {branch} do {target}"
+  de: "Pull Request von {branch} nach {target}"
+  el: "Pull request από {branch} σε {target}"
+  en: "Pull request from {branch} to {target}"
+  es: "Pull request de {branch} a {target}"
+  es-419: "Pull request de {branch} a {target}"
+  es-MX: "Pull request de {branch} a {target}"
+  fa: "درخواست ادغام از {branch} به {target}"
+  fr: "Pull request de {branch} vers {target}"
+  he: "בקשת משיכה מ-{branch} אל {target}"
+  hi: "{branch} से {target} में पुल रिक्वेस्ट"
+  id: "Pull request dari {branch} ke {target}"
+  it: "Pull request da {branch} a {target}"
+  ja: "{branch} から {target} へのプルリクエスト"
+  ko: "{branch}에서 {target}(으)로 풀 리퀘스트"
+  nl: "Pull request van {branch} naar {target}"
+  pl: "Pull request z {branch} do {target}"
+  pt: "Pull request de {branch} para {target}"
+  pt-BR: "Pull request de {branch} para {target}"
+  pt-PT: "Pull request de {branch} para {target}"
+  ru: "Pull request из {branch} в {target}"
+  sv: "Pull request från {branch} till {target}"
+  sw: "Pull request kutoka {branch} kwenda {target}"
+  th: "Pull request จาก {branch} ไปยัง {target}"
+  tr: "{branch} dalından {target} dalına pull request"
+  uk: "Запит на злиття з {branch} до {target}"
+  vi: "Pull request từ {branch} vào {target}"
+  zh: "从 {branch} 到 {target} 的拉取请求"
+  zh-HK: "從 {branch} 到 {target} 的提取要求"

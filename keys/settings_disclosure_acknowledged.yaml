@@ -1,7 +1,8 @@
 description: "Status of the recorded personal acknowledgment and whether it covers current use. Acknowledged version: {version}"
 source: "Acknowledged version: {version}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: version
     type: string
