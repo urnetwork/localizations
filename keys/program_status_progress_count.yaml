@@ -3,6 +3,7 @@ source: "{finished} of {total}"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: finished
     type: string

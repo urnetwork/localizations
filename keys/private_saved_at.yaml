@@ -2,6 +2,7 @@ description: "Android privacy settings and secure prompts. The saved at text."
 source: "Saved {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

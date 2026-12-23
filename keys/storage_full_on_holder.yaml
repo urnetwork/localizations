@@ -3,6 +3,7 @@ source: "Storage full on {holder}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: holder
     type: string

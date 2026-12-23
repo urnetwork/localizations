@@ -2,6 +2,7 @@ description: "Account > Storage: when a provider deletes the storage, or a plan'
 source: "This storage ends on {date} unless you move it"
 platforms:
   - android
+  - windows
 placeholders:
   - name: date
     type: string

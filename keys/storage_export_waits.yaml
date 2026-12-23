@@ -2,6 +2,7 @@ description: "Account > Storage: {device} holds the network's storage and is off
 source: "Waiting for {device}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: device
     type: string

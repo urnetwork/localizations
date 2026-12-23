@@ -2,6 +2,7 @@ description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.m
 source: "At most {count} screenshots in one message"
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int

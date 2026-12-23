@@ -2,6 +2,7 @@ description: "Account > Storage, storage cap of the device that holds the storag
 source: "At the cap, new files, mail and history aren’t saved until there’s room. Reading and deleting still work."
 platforms:
   - android
+  - windows
 localizations:
   ar: "عند بلوغ الحد، لا تُحفظ الملفات والرسائل والسجل الجديد حتى يتوفر مكان. تبقى القراءة والحذف ممكنين."
   cs: "Při dosažení limitu se nové soubory, pošta a historie neuloží, dokud nebude místo. Číst a mazat jde dál."
