@@ -3,6 +3,7 @@ source: "Current value · {value}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: value

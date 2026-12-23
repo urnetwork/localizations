@@ -3,6 +3,7 @@ source: "Couldn’t send to {domain}."
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: domain

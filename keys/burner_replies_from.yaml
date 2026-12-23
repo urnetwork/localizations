@@ -3,6 +3,7 @@ source: "Replies go out from {address}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: address

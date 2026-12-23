@@ -3,6 +3,7 @@ source: "{count} blocked of 5,000"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: count
