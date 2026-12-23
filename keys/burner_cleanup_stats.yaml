@@ -2,6 +2,7 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "{count} emails in 60 days · {opened} opened"
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: string
