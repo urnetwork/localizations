@@ -1,0 +1,38 @@
+description: "Account > Storage, the Export row while it runs; {size} is how much was written so far"
+source: "Copying · {size}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "جارٍ النسخ · {size}"
+  cs: "Kopíruje se · {size}"
+  de: "Wird kopiert · {size}"
+  el: "Αντιγραφή · {size}"
+  en: "Copying · {size}"
+  es: "Copiando · {size}"
+  es-419: "Copiando · {size}"
+  es-MX: "Copiando · {size}"
+  fa: "در حال رونوشت · {size}"
+  fr: "Copie en cours · {size}"
+  he: "מעתיק · {size}"
+  hi: "कॉपी हो रहा है · {size}"
+  id: "Menyalin · {size}"
+  it: "Copia in corso · {size}"
+  ja: "コピー中 · {size}"
+  ko: "복사 중 · {size}"
+  nl: "Bezig met kopiëren · {size}"
+  pl: "Kopiowanie · {size}"
+  pt: "Copiando · {size}"
+  pt-BR: "Copiando · {size}"
+  pt-PT: "A copiar · {size}"
+  ru: "Копирование · {size}"
+  sv: "Kopierar · {size}"
+  sw: "Inanakili · {size}"
+  th: "กำลังคัดลอก · {size}"
+  tr: "Kopyalanıyor · {size}"
+  uk: "Копіювання · {size}"
+  vi: "Đang sao chép · {size}"
+  zh: "正在复制 · {size}"
+  zh-HK: "正在複製 · {size}"

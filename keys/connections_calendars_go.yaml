@@ -1,0 +1,38 @@
+description: "Settings > Connected services: ending a connection also removes these calendars. {names} is a list"
+source: "These calendars go with it: {names}."
+platforms:
+  - android
+placeholders:
+  - name: names
+    type: string
+localizations:
+  ar: "تُزال معه أيضًا هذه التقاويم: {names}."
+  cs: "Odeberou se s ní i tyto kalendáře: {names}."
+  de: "Diese Kalender werden mit entfernt: {names}."
+  el: "Μαζί αφαιρούνται και τα ημερολόγια: {names}."
+  en: "These calendars go with it: {names}."
+  es: "También se quitan estos calendarios: {names}."
+  es-419: "También se quitan estos calendarios: {names}."
+  es-MX: "También se quitan estos calendarios: {names}."
+  fa: "این تقویم‌ها نیز همراه آن حذف می‌شوند: {names}."
+  fr: "Ces agendas partent avec elle : {names}."
+  he: "היומנים האלה יוסרו יחד איתו: {names}."
+  hi: "इसके साथ ये कैलेंडर भी हट जाएँगे: {names}।"
+  id: "Kalender ini ikut dihapus: {names}."
+  it: "Con esso vengono rimossi anche questi calendari: {names}."
+  ja: "次のカレンダーも一緒に削除されます: {names}"
+  ko: "다음 캘린더도 함께 제거됩니다: {names}"
+  nl: "Deze agenda’s gaan mee: {names}."
+  pl: "Razem z nią znikną te kalendarze: {names}."
+  pt: "Estes calendários também são removidos: {names}."
+  pt-BR: "Estes calendários também são removidos: {names}."
+  pt-PT: "Estes calendários também são removidos: {names}."
+  ru: "Вместе с ним будут удалены календари: {names}."
+  sv: "De här kalendrarna följer med: {names}."
+  sw: "Kalenda hizi zitaondolewa pamoja nayo: {names}."
+  th: "ปฏิทินเหล่านี้จะถูกนำออกด้วย: {names}"
+  tr: "Şu takvimler de kaldırılır: {names}."
+  uk: "Разом із ним буде видалено календарі: {names}."
+  vi: "Các lịch này cũng bị gỡ theo: {names}."
+  zh: "以下日历会一并移除：{names}"
+  zh-HK: "以下日曆會一併移除：{names}"

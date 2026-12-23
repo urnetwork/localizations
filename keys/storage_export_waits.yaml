@@ -1,0 +1,38 @@
+description: "Account > Storage: {device} holds the network's storage and is offline, so an export or a move waits for it"
+source: "Waiting for {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "بانتظار {device}"
+  cs: "Čeká se na {device}"
+  de: "Wartet auf {device}"
+  el: "Αναμονή για {device}"
+  en: "Waiting for {device}"
+  es: "Esperando a {device}"
+  es-419: "Esperando a {device}"
+  es-MX: "Esperando a {device}"
+  fa: "در انتظار {device}"
+  fr: "En attente de {device}"
+  he: "ממתין ל-{device}"
+  hi: "{device} का इंतज़ार है"
+  id: "Menunggu {device}"
+  it: "In attesa di {device}"
+  ja: "{device} を待っています"
+  ko: "{device} 기다리는 중"
+  nl: "Wacht op {device}"
+  pl: "Czeka na {device}"
+  pt: "Esperando {device}"
+  pt-BR: "Esperando {device}"
+  pt-PT: "À espera de {device}"
+  ru: "Ожидание {device}"
+  sv: "Väntar på {device}"
+  sw: "Inasubiri {device}"
+  th: "กำลังรอ {device}"
+  tr: "{device} bekleniyor"
+  uk: "Очікування {device}"
+  vi: "Đang chờ {device}"
+  zh: "正在等待 {device}"
+  zh-HK: "正在等待 {device}"

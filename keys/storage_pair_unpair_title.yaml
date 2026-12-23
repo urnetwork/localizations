@@ -1,0 +1,38 @@
+description: "Paired devices: asks before unpairing {device}"
+source: "Unpair {device}?"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "إلغاء اقتران {device}؟"
+  cs: "Zrušit párování s {device}?"
+  de: "{device} entkoppeln?"
+  el: "Κατάργηση σύζευξης με {device};"
+  en: "Unpair {device}?"
+  es: "¿Desvincular {device}?"
+  es-419: "¿Desvincular {device}?"
+  es-MX: "¿Desvincular {device}?"
+  fa: "جفت‌سازی با {device} لغو شود؟"
+  fr: "Dissocier {device} ?"
+  he: "לבטל את הצימוד עם {device}?"
+  hi: "{device} को अलग करें?"
+  id: "Lepas pasangan {device}?"
+  it: "Annullare l’abbinamento con {device}?"
+  ja: "{device} とのペアリングを解除しますか？"
+  ko: "{device} 페어링을 해제할까요?"
+  nl: "{device} ontkoppelen?"
+  pl: "Rozparować {device}?"
+  pt: "Desemparelhar {device}?"
+  pt-BR: "Desemparelhar {device}?"
+  pt-PT: "Desemparelhar {device}?"
+  ru: "Разорвать связь с {device}?"
+  sv: "Ta bort parningen med {device}?"
+  sw: "Ondoa uoanishaji wa {device}?"
+  th: "เลิกจับคู่ {device} ไหม"
+  tr: "{device} eşleşmesi kaldırılsın mı?"
+  uk: "Роз’єднати {device}?"
+  vi: "Hủy ghép đôi {device}?"
+  zh: "取消与 {device} 的配对？"
+  zh-HK: "取消與 {device} 的配對？"

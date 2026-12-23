@@ -1,0 +1,38 @@
+description: "Account > Storage, storage cap: how much this device's storage uses now"
+source: "{size} used now"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "{size} مستخدم الآن"
+  cs: "Teď se používá {size}"
+  de: "{size} jetzt genutzt"
+  el: "Χρησιμοποιούνται τώρα {size}"
+  en: "{size} used now"
+  es: "{size} en uso ahora"
+  es-419: "{size} en uso ahora"
+  es-MX: "{size} en uso ahora"
+  fa: "اکنون {size} استفاده شده"
+  fr: "{size} utilisés actuellement"
+  he: "{size} בשימוש עכשיו"
+  hi: "अभी {size} इस्तेमाल में"
+  id: "{size} dipakai sekarang"
+  it: "{size} usati ora"
+  ja: "現在 {size} 使用中"
+  ko: "현재 {size} 사용 중"
+  nl: "{size} nu in gebruik"
+  pl: "Teraz używane: {size}"
+  pt: "{size} em uso agora"
+  pt-BR: "{size} em uso agora"
+  pt-PT: "{size} em uso agora"
+  ru: "Сейчас занято {size}"
+  sv: "{size} används nu"
+  sw: "{size} zinatumika sasa"
+  th: "ใช้อยู่ {size}"
+  tr: "Şu anda {size} kullanılıyor"
+  uk: "Зараз використано {size}"
+  vi: "Đang dùng {size}"
+  zh: "当前已用 {size}"
+  zh-HK: "目前已用 {size}"

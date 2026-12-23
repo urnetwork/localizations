@@ -1,0 +1,38 @@
+description: "Settings > Connected services: a service was connected. {name} is its label"
+source: "{name} is connected."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم ربط {name}."
+  cs: "{name} připojeno."
+  de: "{name} ist verbunden."
+  el: "Συνδέθηκε: {name}."
+  en: "{name} is connected."
+  es: "{name} está conectado."
+  es-419: "{name} está conectado."
+  es-MX: "{name} está conectado."
+  fa: "{name} متصل شد."
+  fr: "{name} est connecté."
+  he: "{name} מחובר."
+  hi: "{name} कनेक्ट हो गया।"
+  id: "{name} terhubung."
+  it: "{name} è collegato."
+  ja: "{name}と連携しました。"
+  ko: "{name}이(가) 연결되었습니다."
+  nl: "{name} is gekoppeld."
+  pl: "Połączono: {name}."
+  pt: "{name} está ligado."
+  pt-BR: "{name} está ligado."
+  pt-PT: "{name} está ligado."
+  ru: "{name}: подключено."
+  sv: "{name} är ansluten."
+  sw: "{name} imeunganishwa."
+  th: "เชื่อมต่อ {name} แล้ว"
+  tr: "{name} bağlandı."
+  uk: "{name}: під’єднано."
+  vi: "Đã kết nối {name}."
+  zh: "{name} 已连接。"
+  zh-HK: "{name} 已連接。"

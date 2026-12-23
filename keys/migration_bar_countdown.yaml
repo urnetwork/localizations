@@ -1,0 +1,40 @@
+description: "The migration bar (ST1 and ST17 in DESIGN-UI.md) once the balance that pays for the network's storage at a compute provider has run out: the storage on {holder}, the provider's name, is deleted {when}, a relative time the system writes, such as \"in 6 days\". The bar's button, Move, opens the migration wizard."
+source: "Storage on {holder} ends {when}"
+platforms:
+  - android
+placeholders:
+  - name: holder
+    type: string
+  - name: when
+    type: string
+localizations:
+  ar: "ينتهي التخزين على {holder} {when}"
+  cs: "Úložiště na {holder} skončí {when}"
+  de: "Der Speicher bei {holder} endet {when}"
+  el: "Ο χώρος αποθήκευσης στο {holder} λήγει {when}"
+  en: "Storage on {holder} ends {when}"
+  es: "El almacenamiento en {holder} termina {when}"
+  es-419: "El almacenamiento en {holder} termina {when}"
+  es-MX: "El almacenamiento en {holder} termina {when}"
+  fa: "فضای ذخیره‌سازی روی {holder} {when} پایان می‌یابد"
+  fr: "Le stockage sur {holder} prend fin {when}"
+  he: "האחסון ב-{holder} מסתיים {when}"
+  hi: "{holder} पर स्टोरेज {when} खत्म हो जाएगा"
+  id: "Penyimpanan di {holder} berakhir {when}"
+  it: "Lo spazio di archiviazione su {holder} termina {when}"
+  ja: "{holder} のストレージは{when}に終了します"
+  ko: "{holder}의 저장 공간이 {when} 종료됩니다"
+  nl: "De opslag bij {holder} eindigt {when}"
+  pl: "Magazyn na {holder} kończy się {when}"
+  pt: "O armazenamento em {holder} termina {when}"
+  pt-BR: "O armazenamento em {holder} termina {when}"
+  pt-PT: "O armazenamento em {holder} termina {when}"
+  ru: "Хранилище на {holder} перестанет работать {when}"
+  sv: "Lagringen hos {holder} upphör {when}"
+  sw: "Hifadhi kwenye {holder} itaisha {when}"
+  th: "พื้นที่เก็บข้อมูลบน {holder} จะสิ้นสุด{when}"
+  tr: "{holder} üzerindeki depolama {when} sona eriyor"
+  uk: "Сховище на {holder} припинить роботу {when}"
+  vi: "Bộ nhớ trên {holder} sẽ kết thúc {when}"
+  zh: "{holder} 上的存储空间将于{when}终止"
+  zh-HK: "{holder} 上的儲存空間將於{when}終止"
