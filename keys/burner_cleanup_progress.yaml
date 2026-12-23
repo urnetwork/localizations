@@ -2,6 +2,8 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "{position} of {count}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: position
     type: string
