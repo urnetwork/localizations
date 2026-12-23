@@ -1,0 +1,38 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A result of an evaluation: the share of test tasks in which every repeated run succeeded, for example \"every run passes in 80% of tasks\"."
+source: "every run passes in {percent} of tasks"
+platforms:
+  - android
+placeholders:
+  - name: percent
+    type: string
+localizations:
+  ar: "تنجح كل عمليات التشغيل في {percent} من المهام"
+  cs: "všechny běhy uspějí u {percent} úloh"
+  de: "bei {percent} der Aufgaben besteht jeder Lauf"
+  el: "κάθε εκτέλεση πετυχαίνει στο {percent} των εργασιών"
+  en: "every run passes in {percent} of tasks"
+  es: "todas las ejecuciones tienen éxito en el {percent} de las tareas"
+  es-419: "todas las ejecuciones tienen éxito en el {percent} de las tareas"
+  es-MX: "todas las ejecuciones tienen éxito en el {percent} de las tareas"
+  fa: "همهٔ اجراها در {percent} از وظایف موفق می‌شوند"
+  fr: "toutes les exécutions réussissent dans {percent} des tâches"
+  he: "כל ההרצות עוברות ב־{percent} מהמשימות"
+  hi: "{percent} कार्यों में हर रन सफल होता है"
+  id: "setiap proses lulus di {percent} tugas"
+  it: "attività in cui riesce ogni esecuzione: {percent}"
+  ja: "タスクの {percent} ですべての実行が合格"
+  ko: "작업의 {percent}에서 모든 실행이 통과"
+  nl: "elke uitvoering slaagt bij {percent} van de taken"
+  pl: "wszystkie uruchomienia udane w {percent} zadań"
+  pt: "todas as execuções passam em {percent} das tarefas"
+  pt-BR: "todas as execuções passam em {percent} das tarefas"
+  pt-PT: "todas as execuções passam em {percent} das tarefas"
+  ru: "все запуски успешны в {percent} задач"
+  sv: "varje körning klarar {percent} av uppgifterna"
+  sw: "kila utekelezaji hufaulu katika {percent} ya kazi"
+  th: "ผ่านทุกครั้งที่ทำงานใน {percent} ของงานทั้งหมด"
+  tr: "her çalıştırmanın başarılı olduğu görevler: {percent}"
+  uk: "усі запуски успішні в {percent} завдань"
+  vi: "mọi lần chạy đều đạt ở {percent} tác vụ"
+  zh: "在 {percent} 的任务中，每次运行都通过"
+  zh-HK: "在 {percent} 的工作中，每次執行都通過"

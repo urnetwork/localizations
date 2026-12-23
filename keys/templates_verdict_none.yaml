@@ -1,0 +1,38 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The result of an evaluation of a rule: the measurement can't tell whether it helps. The number is the largest effect that can't be ruled out, in percentage points."
+source: "No detectable difference: it may help or hurt by up to {points} points"
+platforms:
+  - android
+placeholders:
+  - name: points
+    type: int
+localizations:
+  ar: "لا فرق قابل للكشف: قد تفيد أو تضر بما يصل إلى {points} نقطة مئوية"
+  cs: "Žádný zjistitelný rozdíl: může pomoci nebo uškodit až o {points} p. b."
+  de: "Kein erkennbarer Unterschied: Es könnte um bis zu {points} Punkte helfen oder schaden"
+  el: "Καμία ανιχνεύσιμη διαφορά: μπορεί να βοηθά ή να βλάπτει έως {points} μονάδες"
+  en: "No detectable difference: it may help or hurt by up to {points} points"
+  es: "Sin diferencia detectable: puede ayudar o perjudicar hasta en {points} puntos"
+  es-419: "Sin diferencia detectable: puede ayudar o perjudicar hasta en {points} puntos"
+  es-MX: "Sin diferencia detectable: puede ayudar o perjudicar hasta en {points} puntos"
+  fa: "تفاوت قابل تشخیصی ندارد: ممکن است تا {points} واحد درصد کمک کند یا زیان برساند"
+  fr: "Aucune différence détectable : la règle peut aider ou nuire jusqu’à {points} points"
+  he: "אין הבדל שניתן לזהות: ייתכן שהוא מועיל או מזיק בעד {points} נקודות אחוז"
+  hi: "कोई अंतर पता नहीं चला: इससे {points} प्रतिशत अंक तक मदद या नुकसान हो सकता है"
+  id: "Tidak ada perbedaan terdeteksi: mungkin membantu atau merugikan hingga {points} poin persentase"
+  it: "Nessuna differenza rilevabile: può aiutare o danneggiare fino a {points} punti"
+  ja: "検出できる差なし：最大 {points} ポイント、役に立つ可能性も悪影響の可能性もあります"
+  ko: "감지 가능한 차이 없음: 최대 {points}퍼센트포인트까지 도움이 되거나 해로울 수 있음"
+  nl: "Geen meetbaar verschil: het kan tot {points} punten helpen of schaden"
+  pl: "Brak wykrywalnej różnicy: może pomóc lub zaszkodzić najwyżej o {points} p.p."
+  pt: "Sem diferença detectável: pode ajudar ou prejudicar em até {points} pontos"
+  pt-BR: "Sem diferença detectável: pode ajudar ou prejudicar em até {points} pontos"
+  pt-PT: "Sem diferença detetável: pode ajudar ou prejudicar em até {points} pontos"
+  ru: "Разница не обнаружена: возможны польза или вред до {points} п. п."
+  sv: "Ingen mätbar skillnad: den kan hjälpa eller skada med upp till {points} poäng"
+  sw: "Hakuna tofauti inayotambulika: inaweza kusaidia au kudhuru kwa hadi pointi {points} za asilimia"
+  th: "ไม่พบความแตกต่าง: อาจช่วยหรือส่งผลเสียได้ถึง {points} จุดเปอร์เซ็นต์"
+  tr: "Saptanabilir fark yok: en çok {points} puan yarar veya zarar olabilir"
+  uk: "Немає виявної різниці: можливі користь або шкода до {points} в. п."
+  vi: "Không phát hiện khác biệt: có thể có ích hoặc gây hại tới {points} điểm phần trăm"
+  zh: "无可检测的差异：它可能有帮助，也可能有害，幅度最多 {points} 个百分点"
+  zh-HK: "未偵測到差異：它可能有幫助，也可能有害，幅度最多 {points} 個百分點"
