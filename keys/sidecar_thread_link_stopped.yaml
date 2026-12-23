@@ -1,0 +1,38 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the person stopped the enclave. {device} is the name of that device or enclave."
+source: "{device} is stopped."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تم إيقاف {device}."
+  cs: "Zařízení {device} je zastavené."
+  de: "{device} ist gestoppt."
+  el: "Η συσκευή {device} έχει σταματήσει."
+  en: "{device} is stopped."
+  es: "{device} está en pausa."
+  es-419: "{device} está en pausa."
+  es-MX: "{device} está en pausa."
+  fa: "{device} متوقف است."
+  fr: "{device} est à l’arrêt."
+  he: "המכשיר {device} עצור."
+  hi: "{device} रुका हुआ है।"
+  id: "{device} dihentikan."
+  it: "{device} non è in esecuzione."
+  ja: "{device} は停止しています。"
+  ko: "{device}이(가) 중지되었습니다."
+  nl: "{device} is gestopt."
+  pl: "Urządzenie {device} jest zatrzymane."
+  pt: "{device} não está em execução."
+  pt-BR: "{device} não está em execução."
+  pt-PT: "{device} não está em execução."
+  ru: "Устройство {device} остановлено."
+  sv: "{device} är stoppad."
+  sw: "{device} imesimamishwa."
+  th: "{device} หยุดทำงานอยู่"
+  tr: "{device} durduruldu."
+  uk: "Пристрій {device} зупинено."
+  vi: "{device} đang dừng."
+  zh: "{device} 已停止。"
+  zh-HK: "{device} 已停止。"
