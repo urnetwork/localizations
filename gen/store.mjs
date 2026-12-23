@@ -216,6 +216,8 @@ export function validate(keys) {
 		// categories other than `other` may omit it -- several languages spell the
 		// count out ("مضيف واحد" = "one host") rather than printing the digit.
 		const names = k.placeholders.map((p) => p.name);
+		// a name listed twice would shift the numbers of those after it, past what the app passes
+		if (new Set(names).size !== names.length) errs.push(`${k.id}: a placeholder is listed twice: ${names.join(", ")}`);
 		for (const [loc, v] of Object.entries(k.localizations || {})) {
 			const texts = k.plurals ? [v.other] : [v];
 			for (const t of texts)

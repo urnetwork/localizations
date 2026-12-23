@@ -7,8 +7,6 @@ placeholders:
     type: string
   - name: cloud
     type: string
-  - name: cloud
-    type: string
 localizations:
   ar: "حوالي {price} شهريًا بأسعار {cloud} المعلنة، تُدفع إلى {cloud}. تُضاف حركة البيانات فوق ذلك."
   cs: "Asi {price} měsíčně podle ceníku {cloud}, účtuje {cloud}. Provoz se platí navíc."
