@@ -2,6 +2,7 @@ description: "The migration bar (ST1 and ST17 in DESIGN-UI.md) once the balance 
 source: "Storage on {holder} ends {when}"
 platforms:
   - apple
+  - android
 table: Sidecar
 placeholders:
   - name: holder

@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Beside a run's budget, when the most it may spend was made smaller than it was, for example \"lowered from $5\"."
+source: "lowered from {amount}"
+platforms:
+  - android
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "خُفّضت من {amount}"
+  cs: "sníženo z {amount}"
+  de: "gesenkt von {amount}"
+  el: "μειώθηκε από {amount}"
+  en: "lowered from {amount}"
+  es: "reducido desde {amount}"
+  es-419: "reducido desde {amount}"
+  es-MX: "reducido desde {amount}"
+  fa: "کاهش‌یافته از {amount}"
+  fr: "réduit (avant : {amount})"
+  he: "הופחת מ־{amount}"
+  hi: "{amount} से घटाया गया"
+  id: "diturunkan dari {amount}"
+  it: "ridotto da {amount}"
+  ja: "{amount} から引き下げ"
+  ko: "{amount}에서 낮아짐"
+  nl: "verlaagd van {amount}"
+  pl: "obniżono z {amount}"
+  pt: "reduzido, antes {amount}"
+  pt-BR: "reduzido, antes {amount}"
+  pt-PT: "reduzido, antes {amount}"
+  ru: "снижено с {amount}"
+  sv: "sänkt från {amount}"
+  sw: "imepunguzwa kutoka {amount}"
+  th: "ลดลงจาก {amount}"
+  tr: "{amount} tutarından düşürüldü"
+  uk: "знижено з {amount}"
+  vi: "giảm từ {amount}"
+  zh: "从 {amount} 下调"
+  zh-HK: "由 {amount} 調低"

@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A row of a program's plan before it runs: this agent sends messages to another one. The name of the other agent."
+source: "messages {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يراسل {name}"
+  cs: "píše {name}"
+  de: "schreibt an {name}"
+  el: "στέλνει μηνύματα σε {name}"
+  en: "messages {name}"
+  es: "envía mensajes a {name}"
+  es-419: "envía mensajes a {name}"
+  es-MX: "envía mensajes a {name}"
+  fa: "به {name} پیام می‌دهد"
+  fr: "écrit à {name}"
+  he: "שולח הודעה אל {name}"
+  hi: "{name} को संदेश भेजता है"
+  id: "mengirim pesan ke {name}"
+  it: "scrive a {name}"
+  ja: "{name} にメッセージを送信"
+  ko: "{name}에게 메시지 전송"
+  nl: "stuurt berichten naar {name}"
+  pl: "wysyła wiadomości do {name}"
+  pt: "envia mensagens para {name}"
+  pt-BR: "envia mensagens para {name}"
+  pt-PT: "envia mensagens para {name}"
+  ru: "пишет {name}"
+  sv: "skriver till {name}"
+  sw: "anamtumia {name} ujumbe"
+  th: "ส่งข้อความถึง {name}"
+  tr: "{name} aracısına ileti gönderir"
+  uk: "пише {name}"
+  vi: "nhắn tin cho {name}"
+  zh: "向 {name} 发送消息"
+  zh-HK: "向 {name} 傳送訊息"

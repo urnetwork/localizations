@@ -1,0 +1,38 @@
+description: "Moving storage: {device} is another device of the person's that does the moving"
+source: "{device} does the moving. You can close this."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يتولى {device} النقل. يمكنك إغلاق هذه الصفحة."
+  cs: "Přesun dělá {device}. Můžete to zavřít."
+  de: "{device} übernimmt das Verschieben. Du kannst das hier schließen."
+  el: "Τη μετακίνηση την κάνει το {device}. Μπορείτε να το κλείσετε."
+  en: "{device} does the moving. You can close this."
+  es: "{device} hace el traslado. Puedes cerrar esto."
+  es-419: "{device} hace el traslado. Puedes cerrar esto."
+  es-MX: "{device} hace el traslado. Puedes cerrar esto."
+  fa: "{device} انتقال را انجام می‌دهد. می‌توانید اینجا را ببندید."
+  fr: "{device} s’occupe du déplacement. Vous pouvez fermer cette page."
+  he: "{device} מבצע את ההעברה. אפשר לסגור את זה."
+  hi: "{device} इसे ले जा रहा है। आप इसे बंद कर सकते हैं।"
+  id: "{device} yang memindahkan. Anda bisa menutup ini."
+  it: "Lo spostamento lo fa {device}. Puoi chiudere qui."
+  ja: "{device} が移動を行います。この画面は閉じてもかまいません。"
+  ko: "{device}에서 옮깁니다. 이 화면은 닫아도 됩니다."
+  nl: "{device} doet het verplaatsen. Je kunt dit sluiten."
+  pl: "Przenoszeniem zajmuje się {device}. Możesz to zamknąć."
+  pt: "{device} faz a mudança. Você pode fechar isto."
+  pt-BR: "{device} faz a mudança. Você pode fechar isto."
+  pt-PT: "{device} faz a mudança. Pode fechar isto."
+  ru: "Перенос выполняет {device}. Эту страницу можно закрыть."
+  sv: "{device} sköter flytten. Du kan stänga det här."
+  sw: "{device} ndicho kinahamisha. Unaweza kufunga hapa."
+  th: "{device} เป็นผู้ย้าย คุณปิดหน้านี้ได้"
+  tr: "Taşımayı {device} yapıyor. Bunu kapatabilirsiniz."
+  uk: "Перенесення виконує {device}. Це можна закрити."
+  vi: "{device} thực hiện việc chuyển. Bạn có thể đóng trang này."
+  zh: "由 {device} 执行移动。你可以关闭此页。"
+  zh-HK: "由 {device} 執行移動。您可以關閉此頁。"

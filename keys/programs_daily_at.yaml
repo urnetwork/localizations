@@ -1,0 +1,38 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A program's schedule in a line, for example \"Daily at 09:00\"."
+source: "Daily at {time}"
+platforms:
+  - android
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يوميًا الساعة {time}"
+  cs: "Denně v {time}"
+  de: "Täglich um {time}"
+  el: "Κάθε μέρα στις {time}"
+  en: "Daily at {time}"
+  es: "Cada día a las {time}"
+  es-419: "Cada día a las {time}"
+  es-MX: "Cada día a las {time}"
+  fa: "روزانه ساعت {time}"
+  fr: "Chaque jour à {time}"
+  he: "כל יום ב־{time}"
+  hi: "रोज़ {time} पर"
+  id: "Setiap hari pukul {time}"
+  it: "Ogni giorno alle {time}"
+  ja: "毎日 {time}"
+  ko: "매일 {time}"
+  nl: "Dagelijks om {time}"
+  pl: "Codziennie o {time}"
+  pt: "Todo dia às {time}"
+  pt-BR: "Todo dia às {time}"
+  pt-PT: "Todos os dias às {time}"
+  ru: "Ежедневно в {time}"
+  sv: "Dagligen kl. {time}"
+  sw: "Kila siku saa {time}"
+  th: "ทุกวัน เวลา {time}"
+  tr: "Her gün {time}"
+  uk: "Щодня о {time}"
+  vi: "Hằng ngày lúc {time}"
+  zh: "每天 {time}"
+  zh-HK: "每日 {time}"

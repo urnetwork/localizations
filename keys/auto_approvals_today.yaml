@@ -1,0 +1,38 @@
+description: "Settings > Automatic approvals: how many the check approved today. {count} is the number"
+source: "Today: {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "اليوم: {count}"
+  cs: "Dnes: {count}"
+  de: "Heute: {count}"
+  el: "Σήμερα: {count}"
+  en: "Today: {count}"
+  es: "Hoy: {count}"
+  es-419: "Hoy: {count}"
+  es-MX: "Hoy: {count}"
+  fa: "امروز: {count}"
+  fr: "Aujourd’hui : {count}"
+  he: "היום: {count}"
+  hi: "आज: {count}"
+  id: "Hari ini: {count}"
+  it: "Oggi: {count}"
+  ja: "今日: {count}"
+  ko: "오늘: {count}"
+  nl: "Vandaag: {count}"
+  pl: "Dzisiaj: {count}"
+  pt: "Hoje: {count}"
+  pt-BR: "Hoje: {count}"
+  pt-PT: "Hoje: {count}"
+  ru: "Сегодня: {count}"
+  sv: "I dag: {count}"
+  sw: "Leo: {count}"
+  th: "วันนี้: {count}"
+  tr: "Bugün: {count}"
+  uk: "Сьогодні: {count}"
+  vi: "Hôm nay: {count}"
+  zh: "今天：{count}"
+  zh-HK: "今天：{count}"

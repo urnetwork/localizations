@@ -1,0 +1,40 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A program's weekly schedule in a line, for example \"Monday at 09:00\". The first is the name of a week day."
+source: "{day} at {time}"
+platforms:
+  - android
+placeholders:
+  - name: day
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "{day} الساعة {time}"
+  cs: "{day} v {time}"
+  de: "{day} um {time}"
+  el: "{day} στις {time}"
+  en: "{day} at {time}"
+  es: "{day} a las {time}"
+  es-419: "{day} a las {time}"
+  es-MX: "{day} a las {time}"
+  fa: "{day} ساعت {time}"
+  fr: "{day} à {time}"
+  he: "{day} ב־{time}"
+  hi: "{day} को {time} पर"
+  id: "{day} pukul {time}"
+  it: "{day} alle {time}"
+  ja: "毎週{day} {time}"
+  ko: "매주 {day} {time}"
+  nl: "{day} om {time}"
+  pl: "{day} o {time}"
+  pt: "{day} às {time}"
+  pt-BR: "{day} às {time}"
+  pt-PT: "{day} às {time}"
+  ru: "{day}, {time}"
+  sv: "{day} kl. {time}"
+  sw: "{day} saa {time}"
+  th: "{day} เวลา {time}"
+  tr: "{day} {time}"
+  uk: "{day}, {time}"
+  vi: "{day} lúc {time}"
+  zh: "每{day} {time}"
+  zh-HK: "每{day} {time}"

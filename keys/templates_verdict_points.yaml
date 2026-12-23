@@ -1,0 +1,40 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The result of an evaluation of a rule: what was measured, then the change in percentage points, for example \"Fixed: +4 points\"."
+source: "{name}: {points} points"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: points
+    type: string
+localizations:
+  ar: "{name}: {points} نقطة مئوية"
+  cs: "{name}: {points} p. b."
+  de: "{name}: {points} Punkte"
+  el: "{name}: {points} μονάδες"
+  en: "{name}: {points} points"
+  es: "{name}: {points} puntos"
+  es-419: "{name}: {points} puntos"
+  es-MX: "{name}: {points} puntos"
+  fa: "{name}: {points} واحد درصد"
+  fr: "{name} : {points} points"
+  he: "{name}: {points} נקודות אחוז"
+  hi: "{name}: {points} प्रतिशत अंक"
+  id: "{name}: {points} poin persentase"
+  it: "{name}: {points} punti"
+  ja: "{name}: {points} ポイント"
+  ko: "{name}: {points}퍼센트포인트"
+  nl: "{name}: {points} punten"
+  pl: "{name}: {points} p.p."
+  pt: "{name}: {points} pontos"
+  pt-BR: "{name}: {points} pontos"
+  pt-PT: "{name}: {points} pontos"
+  ru: "{name}: {points} п. п."
+  sv: "{name}: {points} poäng"
+  sw: "{name}: pointi {points} za asilimia"
+  th: "{name}: {points} จุดเปอร์เซ็นต์"
+  tr: "{name}: {points} puan"
+  uk: "{name}: {points} в. п."
+  vi: "{name}: {points} điểm phần trăm"
+  zh: "{name}：{points} 个百分点"
+  zh-HK: "{name}：{points} 個百分點"

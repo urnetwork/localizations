@@ -1,0 +1,107 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. In a before and after view of a text: a folded stretch of lines that are the same in both. Tapping it shows them."
+source: "{count} lines the same"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا أسطر متطابقة"
+    one: "سطر واحد متطابق"
+    two: "سطران متطابقان"
+    few: "{count} أسطر متطابقة"
+    many: "{count} سطرًا متطابقًا"
+    other: "{count} سطر متطابق"
+  cs:
+    one: "{count} řádek beze změny"
+    few: "{count} řádky beze změny"
+    many: "{count} řádku beze změny"
+    other: "{count} řádků beze změny"
+  de:
+    one: "{count} Zeile unverändert"
+    other: "{count} Zeilen unverändert"
+  el:
+    one: "{count} γραμμή χωρίς αλλαγές"
+    other: "{count} γραμμές χωρίς αλλαγές"
+  en:
+    one: "{count} line the same"
+    other: "{count} lines the same"
+  es:
+    one: "{count} línea sin cambios"
+    other: "{count} líneas sin cambios"
+  es-419:
+    one: "{count} línea sin cambios"
+    other: "{count} líneas sin cambios"
+  es-MX:
+    one: "{count} línea sin cambios"
+    other: "{count} líneas sin cambios"
+  fa:
+    one: "{count} خط یکسان"
+    other: "{count} خط یکسان"
+  fr:
+    one: "{count} ligne identique"
+    other: "{count} lignes identiques"
+  he:
+    one: "שורה אחת זהה"
+    two: "שתי שורות זהות"
+    many: "{count} שורות זהות"
+    other: "{count} שורות זהות"
+  hi:
+    one: "{count} लाइन एक जैसी"
+    other: "{count} लाइनें एक जैसी"
+  id:
+    other: "{count} baris sama"
+  it:
+    one: "{count} riga invariata"
+    other: "{count} righe invariate"
+  ja:
+    other: "{count} 行は同じ"
+  ko:
+    other: "동일한 줄 {count}개"
+  nl:
+    one: "{count} regel hetzelfde"
+    other: "{count} regels hetzelfde"
+  pl:
+    one: "{count} wiersz bez zmian"
+    few: "{count} wiersze bez zmian"
+    many: "{count} wierszy bez zmian"
+    other: "{count} wiersza bez zmian"
+  pt:
+    one: "{count} linha sem alterações"
+    other: "{count} linhas sem alterações"
+  pt-BR:
+    one: "{count} linha sem alterações"
+    other: "{count} linhas sem alterações"
+  pt-PT:
+    one: "{count} linha sem alterações"
+    other: "{count} linhas sem alterações"
+  ru:
+    one: "{count} строка без изменений"
+    few: "{count} строки без изменений"
+    many: "{count} строк без изменений"
+    other: "{count} строки без изменений"
+  sv:
+    one: "{count} rad oförändrad"
+    other: "{count} rader oförändrade"
+  sw:
+    one: "Mstari {count} haujabadilika"
+    other: "Mistari {count} haijabadilika"
+  th:
+    other: "เหมือนกัน {count} บรรทัด"
+  tr:
+    one: "{count} satır aynı"
+    other: "{count} satır aynı"
+  uk:
+    one: "{count} рядок без змін"
+    few: "{count} рядки без змін"
+    many: "{count} рядків без змін"
+    other: "{count} рядка без змін"
+  vi:
+    other: "{count} dòng giống nhau"
+  zh:
+    other: "{count} 行相同"
+  zh-HK:
+    other: "{count} 行相同"

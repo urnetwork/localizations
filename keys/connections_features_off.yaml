@@ -1,0 +1,38 @@
+description: "Settings > Connected services: connected, but the service did not allow every feature the person chose. {name} is its label"
+source: "{name} is connected, but the service didn’t allow everything you chose."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم ربط {name}، لكن الخدمة لم تسمح بكل ما اخترته."
+  cs: "{name} připojeno, ale služba nepovolila vše, co jste vybrali."
+  de: "{name} ist verbunden, aber der Dienst hat nicht alles erlaubt, was du gewählt hast."
+  el: "Συνδέθηκε: {name}, αλλά η υπηρεσία δεν επέτρεψε όλα όσα επιλέξατε."
+  en: "{name} is connected, but the service didn’t allow everything you chose."
+  es: "{name} está conectado, pero el servicio no permitió todo lo que elegiste."
+  es-419: "{name} está conectado, pero el servicio no permitió todo lo que elegiste."
+  es-MX: "{name} está conectado, pero el servicio no permitió todo lo que elegiste."
+  fa: "{name} متصل شد، اما سرویس همه انتخاب‌های شما را مجاز ندانست."
+  fr: "{name} est connecté, mais le service n’a pas autorisé tout ce que vous aviez choisi."
+  he: "{name} מחובר, אבל השירות לא אישר את כל מה שנבחר."
+  hi: "{name} कनेक्ट हो गया, पर सेवा ने आपकी चुनी हर चीज़ की अनुमति नहीं दी।"
+  id: "{name} terhubung, tetapi layanan tidak mengizinkan semua yang Anda pilih."
+  it: "{name} è collegato, ma il servizio non ha consentito tutto ciò che hai scelto."
+  ja: "{name}と連携しましたが、選択した項目の一部がサービスに許可されませんでした。"
+  ko: "{name}이(가) 연결되었지만 선택한 항목 중 일부는 서비스에서 허용하지 않았습니다."
+  nl: "{name} is gekoppeld, maar de dienst stond niet alles toe wat je koos."
+  pl: "Połączono: {name}, ale usługa nie zezwoliła na wszystko, co wybrano."
+  pt: "{name} está ligado, mas o serviço não permitiu tudo o que você escolheu."
+  pt-BR: "{name} está ligado, mas o serviço não permitiu tudo o que você escolheu."
+  pt-PT: "{name} está ligado, mas o serviço não permitiu tudo o que escolheu."
+  ru: "{name}: подключено, но сервис разрешил не всё, что вы выбрали."
+  sv: "{name} är ansluten, men tjänsten tillät inte allt du valde."
+  sw: "{name} imeunganishwa, lakini huduma haikuruhusu yote uliyochagua."
+  th: "เชื่อมต่อ {name} แล้ว แต่บริการไม่อนุญาตทุกอย่างที่คุณเลือก"
+  tr: "{name} bağlandı, ancak hizmet seçtiklerinizin tümüne izin vermedi."
+  uk: "{name}: під’єднано, але сервіс дозволив не все, що ви вибрали."
+  vi: "Đã kết nối {name}, nhưng dịch vụ không cho phép tất cả những gì bạn chọn."
+  zh: "{name} 已连接，但该服务未允许你选择的全部内容。"
+  zh-HK: "{name} 已連接，但該服務未允許你選擇的全部項目。"

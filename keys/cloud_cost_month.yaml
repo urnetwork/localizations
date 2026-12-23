@@ -1,0 +1,38 @@
+description: "A cloud machine's estimated cost. price is a formatted amount of money."
+source: "About {price} a month"
+platforms:
+  - android
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "حوالي {price} شهريًا"
+  cs: "Asi {price} měsíčně"
+  de: "Etwa {price} pro Monat"
+  el: "Περίπου {price} τον μήνα"
+  en: "About {price} a month"
+  es: "Unos {price} al mes"
+  es-419: "Unos {price} al mes"
+  es-MX: "Unos {price} al mes"
+  fa: "حدود {price} در ماه"
+  fr: "Environ {price} par mois"
+  he: "כ-{price} לחודש"
+  hi: "लगभग {price} प्रति माह"
+  id: "Sekitar {price} per bulan"
+  it: "Circa {price} al mese"
+  ja: "月額 約{price}"
+  ko: "월 약 {price}"
+  nl: "Ongeveer {price} per maand"
+  pl: "Około {price} miesięcznie"
+  pt: "Cerca de {price} por mês"
+  pt-BR: "Cerca de {price} por mês"
+  pt-PT: "Cerca de {price} por mês"
+  ru: "Около {price} в месяц"
+  sv: "Cirka {price} i månaden"
+  sw: "Takriban {price} kwa mwezi"
+  th: "ประมาณ {price} ต่อเดือน"
+  tr: "Ayda yaklaşık {price}"
+  uk: "Близько {price} на місяць"
+  vi: "Khoảng {price} mỗi tháng"
+  zh: "每月约 {price}"
+  zh-HK: "每月約 {price}"

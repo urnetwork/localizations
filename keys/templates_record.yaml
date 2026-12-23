@@ -1,0 +1,42 @@
+description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A program's record: of its last findings, how many were fixed and merged, and how many the member marked as not useful. Three numbers."
+source: "{count} of the last {count2} fixed and merged, {count3} not useful"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+  - name: count2
+    type: string
+  - name: count3
+    type: string
+localizations:
+  ar: "أُصلح ودُمج {count} من آخر {count2}، و{count3} غير مفيد"
+  cs: "Z posledních {count2}: opraveno a sloučeno {count}, neužitečné {count3}"
+  de: "{count} der letzten {count2} behoben und gemergt, {count3} nicht nützlich"
+  el: "{count} από τα τελευταία {count2} διορθώθηκαν και συγχωνεύτηκαν, {count3} δεν ήταν χρήσιμα"
+  en: "{count} of the last {count2} fixed and merged, {count3} not useful"
+  es: "{count} de los últimos {count2} corregidos e integrados, {count3} no útiles"
+  es-419: "{count} de los últimos {count2} corregidos e integrados, {count3} no útiles"
+  es-MX: "{count} de los últimos {count2} corregidos e integrados, {count3} no útiles"
+  fa: "{count} مورد از {count2} مورد آخر اصلاح و ادغام شد، {count3} مورد مفید نبود"
+  fr: "Sur les {count2} derniers : {count} corrigés et fusionnés, {count3} pas utiles"
+  he: "{count} מתוך {count2} האחרונים תוקנו ומוזגו, {count3} לא מועילים"
+  hi: "पिछले {count2} में से {count} सुधारे और मर्ज किए गए, {count3} उपयोगी नहीं"
+  id: "{count} dari {count2} terakhir diperbaiki dan digabung, {count3} tidak berguna"
+  it: "{count} degli ultimi {count2} corretti e integrati, {count3} non utili"
+  ja: "直近 {count2} 件のうち {count} 件を修正してマージ、{count3} 件は役に立たない"
+  ko: "최근 {count2}건 중 {count}건 수정 및 병합됨, {count3}건은 도움이 되지 않음"
+  nl: "{count} van de laatste {count2} opgelost en samengevoegd, {count3} niet nuttig"
+  pl: "Z ostatnich {count2}: naprawione i scalone {count}, nieprzydatne {count3}"
+  pt: "{count} dos últimos {count2} corrigidos e integrados, {count3} não úteis"
+  pt-BR: "{count} dos últimos {count2} corrigidos e integrados, {count3} não úteis"
+  pt-PT: "{count} dos últimos {count2} corrigidos e integrados, {count3} não úteis"
+  ru: "Из последних {count2}: исправлено и объединено {count}, не полезно {count3}"
+  sv: "{count} av de senaste {count2} åtgärdade och sammanslagna, {count3} inte användbara"
+  sw: "{count} kati ya {count2} ya mwisho yamerekebishwa na kuunganishwa, {count3} hayafai"
+  th: "จาก {count2} รายการล่าสุด แก้ไขและรวมแล้ว {count} ไม่มีประโยชน์ {count3}"
+  tr: "Son {count2} içinden {count} düzeltilip birleştirildi, {count3} yararlı değil"
+  uk: "З останніх {count2}: виправлено й об’єднано {count}, не корисно {count3}"
+  vi: "{count} trên {count2} mục gần nhất đã sửa và hợp nhất, {count3} không hữu ích"
+  zh: "最近 {count2} 个中有 {count} 个已修复并合并，{count3} 个没有帮助"
+  zh-HK: "最近 {count2} 個中有 {count} 個已修正並合併，{count3} 個沒有幫助"

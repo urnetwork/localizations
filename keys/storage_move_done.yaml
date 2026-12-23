@@ -1,0 +1,40 @@
+description: "Moving storage, done: {size} is how much moved, {place} is where it is now"
+source: "Moved {size} to {place}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+  - name: place
+    type: string
+localizations:
+  ar: "نُقل {size} إلى {place}"
+  cs: "Přesunuto {size} na {place}"
+  de: "{size} nach {place} verschoben"
+  el: "Μετακινήθηκαν {size} στο {place}"
+  en: "Moved {size} to {place}"
+  es: "Se movieron {size} a {place}"
+  es-419: "Se movieron {size} a {place}"
+  es-MX: "Se movieron {size} a {place}"
+  fa: "{size} به {place} منتقل شد"
+  fr: "{size} déplacés vers {place}"
+  he: "{size} הועברו אל {place}"
+  hi: "{size} को {place} पर ले जाया गया"
+  id: "{size} dipindahkan ke {place}"
+  it: "{size} spostati su {place}"
+  ja: "{size} を {place} に移動しました"
+  ko: "{size}을(를) {place}(으)로 옮겼습니다"
+  nl: "{size} verplaatst naar {place}"
+  pl: "Przeniesiono {size} na {place}"
+  pt: "{size} movidos para {place}"
+  pt-BR: "{size} movidos para {place}"
+  pt-PT: "{size} movidos para {place}"
+  ru: "Перенесено {size} на {place}"
+  sv: "Flyttade {size} till {place}"
+  sw: "Imehamisha {size} hadi {place}"
+  th: "ย้าย {size} ไปยัง {place} แล้ว"
+  tr: "{size}, {place} konumuna taşındı"
+  uk: "Перенесено {size} на {place}"
+  vi: "Đã chuyển {size} sang {place}"
+  zh: "已将 {size} 移至 {place}"
+  zh-HK: "已將 {size} 移至 {place}"

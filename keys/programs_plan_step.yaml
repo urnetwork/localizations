@@ -1,0 +1,40 @@
+description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Read by a screen reader for one step of a plan: its name, then its state. Only the order and the stop between them may differ by language."
+source: "{name}. {text}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: text
+    type: string
+localizations:
+  ar: "{name}. {text}"
+  cs: "{name}. {text}"
+  de: "{name}. {text}"
+  el: "{name}. {text}"
+  en: "{name}. {text}"
+  es: "{name}. {text}"
+  es-419: "{name}. {text}"
+  es-MX: "{name}. {text}"
+  fa: "{name}. {text}"
+  fr: "{name}. {text}"
+  he: "{name}. {text}"
+  hi: "{name}. {text}"
+  id: "{name}. {text}"
+  it: "{name}. {text}"
+  ja: "{name}。{text}"
+  ko: "{name}. {text}"
+  nl: "{name}. {text}"
+  pl: "{name}. {text}"
+  pt: "{name}. {text}"
+  pt-BR: "{name}. {text}"
+  pt-PT: "{name}. {text}"
+  ru: "{name}. {text}"
+  sv: "{name}. {text}"
+  sw: "{name}. {text}"
+  th: "{name}. {text}"
+  tr: "{name}. {text}"
+  uk: "{name}. {text}"
+  vi: "{name}. {text}"
+  zh: "{name}。{text}"
+  zh-HK: "{name}。{text}"

@@ -1,0 +1,38 @@
+description: "Account > Storage: the cap this device's storage has, as \"Cap 120 GB\""
+source: "Cap {size}"
+platforms:
+  - android
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "الحد {size}"
+  cs: "Limit {size}"
+  de: "Limit {size}"
+  el: "Όριο {size}"
+  en: "Cap {size}"
+  es: "Límite {size}"
+  es-419: "Límite {size}"
+  es-MX: "Límite {size}"
+  fa: "سقف {size}"
+  fr: "Limite {size}"
+  he: "תקרה {size}"
+  hi: "सीमा {size}"
+  id: "Batas {size}"
+  it: "Limite {size}"
+  ja: "上限 {size}"
+  ko: "한도 {size}"
+  nl: "Limiet {size}"
+  pl: "Limit {size}"
+  pt: "Limite {size}"
+  pt-BR: "Limite {size}"
+  pt-PT: "Limite {size}"
+  ru: "Лимит {size}"
+  sv: "Tak {size}"
+  sw: "Kikomo {size}"
+  th: "จำกัด {size}"
+  tr: "Sınır {size}"
+  uk: "Ліміт {size}"
+  vi: "Giới hạn {size}"
+  zh: "上限 {size}"
+  zh-HK: "上限 {size}"

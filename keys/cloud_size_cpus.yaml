@@ -1,0 +1,38 @@
+description: "A cloud machine's size by its number of virtual processors."
+source: "{count} vCPU"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "{count} من المعالجات الافتراضية"
+  cs: "{count} vCPU"
+  de: "{count} vCPU"
+  el: "{count} vCPU"
+  en: "{count} vCPU"
+  es: "{count} vCPU"
+  es-419: "{count} vCPU"
+  es-MX: "{count} vCPU"
+  fa: "{count} vCPU"
+  fr: "{count} vCPU"
+  he: "{count} vCPU"
+  hi: "{count} vCPU"
+  id: "{count} vCPU"
+  it: "{count} vCPU"
+  ja: "{count} vCPU"
+  ko: "vCPU {count}개"
+  nl: "{count} vCPU"
+  pl: "{count} vCPU"
+  pt: "{count} vCPU"
+  pt-BR: "{count} vCPU"
+  pt-PT: "{count} vCPU"
+  ru: "{count} vCPU"
+  sv: "{count} vCPU"
+  sw: "vCPU {count}"
+  th: "{count} vCPU"
+  tr: "{count} vCPU"
+  uk: "{count} vCPU"
+  vi: "{count} vCPU"
+  zh: "{count} 个 vCPU"
+  zh-HK: "{count} 個 vCPU"
