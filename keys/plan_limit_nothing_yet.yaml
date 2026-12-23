@@ -2,6 +2,9 @@ description: "The Bot run's card when the person's ChatGPT or Grok plan reached 
 source: "Nothing runs and nothing is charged until you choose."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لن يُشغَّل شيء ولن تُفرض أي رسوم حتى تختار."
   cs: "Dokud nevyberete, nic se nespustí a nic se neúčtuje."

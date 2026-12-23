@@ -1,8 +1,11 @@
 description: "Pending approvals: the decision is signed here, and another admin has to sign too"
 source: "Signed. Another admin must sign too."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تم التوقيع. يلزم توقيع مشرف آخر."
   cs: "Podepsáno. Je nutný podpis dalšího správce."

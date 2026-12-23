@@ -1,8 +1,11 @@
 description: "Settings > Connected services: opens the service's own page, where the person removes what it keeps of the connection"
 source: "Manage access at the service"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إدارة الوصول لدى الخدمة"
   cs: "Spravovat přístup u služby"

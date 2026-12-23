@@ -1,8 +1,11 @@
 description: "Paired devices: under the name of a device that asked to pair"
 source: "Wants to pair"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يريد الاقتران"
   cs: "Chce se spárovat"

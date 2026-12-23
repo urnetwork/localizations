@@ -1,8 +1,11 @@
 description: "Settings > Disclosures: this device could not read whether it is acknowledged"
 source: "Couldn’t check"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر التحقق"
   cs: "Nepodařilo se ověřit"

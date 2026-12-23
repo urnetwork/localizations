@@ -1,8 +1,11 @@
 description: "Moving storage, a clash: a network has only one of this repo, such as its settings"
 source: "Your network keeps only one of these"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تحتفظ شبكتك إلا بواحد من هذا"
   cs: "Vaše síť může mít jen jedno takové"

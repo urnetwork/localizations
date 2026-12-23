@@ -1,8 +1,11 @@
 description: "Pending approvals: another admin asks for this person's signature to take a device away"
 source: "Device removal needs your signature"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إزالة جهاز تحتاج إلى توقيعك"
   cs: "Odebrání zařízení čeká na váš podpis"

@@ -2,6 +2,9 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). The local session histo
 source: "Could not search session history."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر البحث في سجل الجلسات."
   cs: "Historii relací se nepodařilo prohledat."

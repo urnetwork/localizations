@@ -1,13 +1,16 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. Under an enclave: what the AI company sees."
-source: "The company sees your enclave's address"
+source: "The company sees your enclave’s address"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ترى الشركة عنوان بيئتك المعزولة"
   cs: "Společnost vidí adresu vaší enklávy"
   de: "Das Unternehmen sieht die Adresse Ihrer Enklave"
   el: "Η εταιρεία βλέπει τη διεύθυνση του θύλακά σας"
-  en: "The company sees your enclave's address"
+  en: "The company sees your enclave’s address"
   es: "La empresa ve la dirección de tu enclave"
   es-419: "La empresa ve la dirección de tu enclave"
   es-MX: "La empresa ve la dirección de tu enclave"

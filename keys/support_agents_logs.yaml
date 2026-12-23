@@ -1,8 +1,11 @@
 description: "The Support tab's settings for the person's AI agents, which may write to support under their own names. A switch: whether the agents' messages may carry the support bundle (the support_attach_bundle key names it)."
 source: "Can attach the support bundle"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يمكنهم إرفاق حزمة الدعم"
   cs: "Mohou přiložit balíček pro podporu"

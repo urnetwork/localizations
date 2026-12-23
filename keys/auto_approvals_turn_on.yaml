@@ -1,8 +1,11 @@
 description: "Settings > Automatic approvals: the title of the page that turns them on"
 source: "Turn on automatic approvals"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تفعيل الموافقات التلقائية"
   cs: "Zapnout automatická schválení"

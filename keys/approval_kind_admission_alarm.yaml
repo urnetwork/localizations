@@ -1,8 +1,11 @@
 description: "Pending approvals: a device joined this person's network without asking this device. The person may revoke it"
 source: "A device was added"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تمت إضافة جهاز"
   cs: "Bylo přidáno zařízení"

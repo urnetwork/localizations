@@ -1,8 +1,11 @@
 description: "Settings > Other devices: the revocation is signed and on its way to the network. {name} is the device"
 source: "Signed. The revocation of {name} is still being sent."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

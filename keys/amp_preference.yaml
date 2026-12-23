@@ -1,8 +1,11 @@
 description: "Bot amplifier controls and checked run results. Preference."
 source: "Preference"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تفضيل"
   cs: "Předvolba"

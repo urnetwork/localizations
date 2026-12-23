@@ -2,6 +2,9 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "Whether its agent is still at work couldn’t be read, so it can’t be switched into now."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت معرفة ما إذا كان وكيلها ما زال يعمل، لذا لا يمكن التبديل إليها الآن."
   cs: "Nepodařilo se zjistit, zda její agent ještě pracuje, takže na ni teď nelze přepnout."

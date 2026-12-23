@@ -1,8 +1,11 @@
 description: "Settings > Connected services: deletes the connection here although the service did not confirm that its access ended"
 source: "Remove anyway"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الإزالة على أي حال"
   cs: "Přesto odebrat"

@@ -1,9 +1,12 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md): the network's data lives on an indexer enclave, a sealed confidential machine, rented from the compute provider {provider} (a company name, such as Hippius)."
-source: "Your data lives on your indexer enclave, on its disk at {provider}. It's sealed: {provider} sees its sizes and timing, never what's in it."
+source: "Your data lives on your indexer enclave, on its disk at {provider}. It’s sealed: {provider} sees its sizes and timing, never what’s in it."
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string
@@ -12,12 +15,12 @@ localizations:
   cs: "Vaše data jsou na enklávě vašeho indexeru, na jejím disku u {provider}. Jsou zapečetěná: {provider} vidí jejich velikost a časování, nikdy obsah."
   de: "Deine Daten liegen auf deiner Indexer-Enklave, auf ihrer Festplatte bei {provider}. Sie sind versiegelt: {provider} sieht Größen und Zeitpunkte, nie den Inhalt."
   el: "Τα δεδομένα σας βρίσκονται στο enclave του ευρετηριαστή σας, στον δίσκο του στην {provider}. Είναι σφραγισμένα: η {provider} βλέπει μεγέθη και χρονισμό, ποτέ το περιεχόμενο."
-  en: "Your data lives on your indexer enclave, on its disk at {provider}. It's sealed: {provider} sees its sizes and timing, never what's in it."
+  en: "Your data lives on your indexer enclave, on its disk at {provider}. It’s sealed: {provider} sees its sizes and timing, never what’s in it."
   es: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
   es-419: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
   es-MX: "Tus datos están en tu enclave indexador, en su disco en {provider}. Están sellados: {provider} ve sus tamaños y tiempos, nunca su contenido."
   fa: "داده‌های شما روی انکلیو نمایه‌ساز شماست، روی دیسک آن نزد {provider}. مهروموم است: {provider} اندازه و زمان‌بندی را می‌بیند، نه محتوا را."
-  fr: "Vos données sont sur votre enclave d'indexation, sur son disque chez {provider}. Elles sont scellées : {provider} voit leurs tailles et leur rythme, jamais leur contenu."
+  fr: "Vos données sont sur votre enclave d’indexation, sur son disque chez {provider}. Elles sont scellées : {provider} voit leurs tailles et leur rythme, jamais leur contenu."
   he: "הנתונים שלך נמצאים במובלעת האינדקסר שלך, בדיסק שלה אצל {provider}. הם חתומים: {provider} רואה גדלים ותזמון, אף פעם לא את התוכן."
   hi: "आपका डेटा आपके इंडेक्सर एन्क्लेव पर है, {provider} पर उसकी डिस्क में। यह सील है: {provider} इसका आकार और समय देखता है, अंदर क्या है कभी नहीं।"
   id: "Data Anda ada di enklave pengindeks Anda, di disknya di {provider}. Data tersegel: {provider} melihat ukuran dan waktunya, tidak pernah isinya."

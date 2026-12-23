@@ -1,5 +1,5 @@
 description: "The migration bar (ST1 in DESIGN-UI.md), one line above every tab while this device holds content outside its network's current store: {count} repos holding {size} on the device {source} have not moved to the store's holder {destination} yet. The bar's button, Move, opens the migration wizard."
-source: "{count} repos, {size} on {source} aren't on {destination} yet"
+source: "{count} repos, {size} on {source} aren’t on {destination} yet"
 platforms:
   - android
   - linux
@@ -37,8 +37,8 @@ localizations:
     one: "{count} αποθετήριο, {size} στο {source} δεν είναι ακόμη στο {destination}"
     other: "{count} αποθετήρια, {size} στο {source} δεν είναι ακόμη στο {destination}"
   en:
-    one: "{count} repo, {size} on {source} isn't on {destination} yet"
-    other: "{count} repos, {size} on {source} aren't on {destination} yet"
+    one: "{count} repo, {size} on {source} isn’t on {destination} yet"
+    other: "{count} repos, {size} on {source} aren’t on {destination} yet"
   es:
     one: "{count} repositorio, {size} en {source} aún no está en {destination}"
     other: "{count} repositorios, {size} en {source} aún no están en {destination}"
@@ -52,7 +52,7 @@ localizations:
     one: "{count} مخزن، {size} روی {source} هنوز روی {destination} نیست"
     other: "{count} مخزن، {size} روی {source} هنوز روی {destination} نیست"
   fr:
-    one: "{count} dépôt, {size} sur {source} n'est pas encore sur {destination}"
+    one: "{count} dépôt, {size} sur {source} n’est pas encore sur {destination}"
     other: "{count} dépôts, {size} sur {source} ne sont pas encore sur {destination}"
   he:
     one: "מאגר אחד, {size} ב-{source} עדיין לא ב-{destination}"
@@ -73,7 +73,7 @@ localizations:
     other: "리포지토리 {count}개, {source}의 {size}가 아직 {destination}에 없습니다"
   nl:
     one: "{count} repo, {size} op {source} staat nog niet op {destination}"
-    other: "{count} repo's, {size} op {source} staan nog niet op {destination}"
+    other: "{count} repo’s, {size} op {source} staan nog niet op {destination}"
   pl:
     one: "{count} repozytorium, {size} na {source} nie jest jeszcze na {destination}"
     few: "{count} repozytoria, {size} na {source} nie są jeszcze na {destination}"

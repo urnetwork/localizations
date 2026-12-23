@@ -3,6 +3,9 @@ source: "Reserved until {date} · {amount}"
 platforms:
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

@@ -1,8 +1,11 @@
 description: "Pending approvals: the network holds nearly as many browser devices as it may, so old ones should go"
 source: "Old browser devices to remove"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أجهزة متصفح قديمة يجب إزالتها"
   cs: "Stará zařízení prohlížeče k odebrání"

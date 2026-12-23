@@ -1,7 +1,8 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. A row that is coming: the harnesses in the person's enclaves."
 source: "Your enclaves"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جيوبك الآمنة"
   cs: "Vaše enklávy"

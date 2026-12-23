@@ -1,8 +1,11 @@
 description: "Settings > Disclosures: they could not be read"
 source: "Couldn’t load disclosures."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر تحميل الإفصاحات."
   cs: "Oznámení se nepodařilo načíst."

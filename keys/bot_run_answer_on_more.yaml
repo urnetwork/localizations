@@ -1,0 +1,40 @@
+description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. More than three can: {first} and {second} are the names of two of them, and the others are not named."
+source: "Answer on {first}, {second} or another of your devices"
+platforms:
+  - android
+placeholders:
+  - name: first
+    type: string
+  - name: second
+    type: string
+localizations:
+  ar: "أجب على {first} أو {second} أو جهاز آخر من أجهزتك"
+  cs: "Odpovězte na zařízení {first}, {second} nebo na jiném ze svých zařízení"
+  de: "Auf {first}, {second} oder einem anderen deiner Geräte antworten"
+  el: "Απαντήστε στη συσκευή {first}, {second} ή σε άλλη από τις συσκευές σας"
+  en: "Answer on {first}, {second} or another of your devices"
+  es: "Responde en {first}, {second} u otro de tus dispositivos"
+  es-419: "Responde en {first}, {second} u otro de tus dispositivos"
+  es-MX: "Responde en {first}, {second} u otro de tus dispositivos"
+  fa: "در {first}، {second} یا دستگاه دیگری از دستگاه‌های خود پاسخ دهید"
+  fr: "Répondez sur {first}, {second} ou un autre de vos appareils"
+  he: "ענו במכשיר {first}, {second} או במכשיר אחר שלכם"
+  hi: "{first}, {second} या अपने किसी दूसरे डिवाइस पर जवाब दें"
+  id: "Jawab di {first}, {second}, atau perangkat Anda yang lain"
+  it: "Rispondi su {first}, {second} o un altro dei tuoi dispositivi"
+  ja: "{first}、{second}、またはお使いの別のデバイスで回答してください"
+  ko: "{first}, {second} 또는 다른 내 기기에서 답하세요"
+  nl: "Antwoord op {first}, {second} of een ander apparaat van je"
+  pl: "Odpowiedz na urządzeniu {first}, {second} lub na innym swoim urządzeniu"
+  pt: "Responda em {first}, {second} ou noutro dos seus dispositivos"
+  pt-BR: "Responda em {first}, {second} ou em outro dos seus dispositivos"
+  pt-PT: "Responda em {first}, {second} ou noutro dos seus dispositivos"
+  ru: "Ответьте на устройстве {first}, {second} или на другом своём устройстве"
+  sv: "Svara på {first}, {second} eller en annan av dina enheter"
+  sw: "Jibu kwenye {first}, {second} au kifaa chako kingine"
+  th: "ตอบบน {first}, {second} หรืออุปกรณ์อื่นของคุณ"
+  tr: "{first}, {second} veya başka bir cihazınızda yanıtlayın"
+  uk: "Дайте відповідь на пристрої {first}, {second} або на іншому своєму пристрої"
+  vi: "Trả lời trên {first}, {second} hoặc một thiết bị khác của bạn"
+  zh: "请在 {first}、{second} 或你的其他设备上回答"
+  zh-HK: "請在 {first}、{second} 或你的其他裝置上回答"

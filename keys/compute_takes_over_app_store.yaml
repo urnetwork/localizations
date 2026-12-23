@@ -1,11 +1,9 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: above the Continue button, when the network's current plan is billed through the App Store, which only the person can end. {plan} is the current plan's name and {date} the last day it is paid for, already formatted."
-source: "{plan}'s days until {date} are added to this plan. After you buy, end its renewal in the App Store."
+source: "{plan}’s days until {date} are added to this plan. After you buy, end its renewal in the App Store."
 platforms:
   - android
   - apple
   - windows
-  - linux
-  - web
   - site
 table: Sidecar
 placeholders:
@@ -18,7 +16,7 @@ localizations:
   cs: "Dny tarifu {plan} do {date} se přičtou k tomuto tarifu. Po nákupu ukončete jeho obnovování v App Storu."
   de: "Die Tage von {plan} bis {date} werden diesem Tarif gutgeschrieben. Beende nach dem Kauf die Verlängerung im App Store."
   el: "Οι ημέρες του {plan} έως {date} προστίθενται σε αυτό το πρόγραμμα. Μετά την αγορά, τερματίστε την ανανέωσή του στο App Store."
-  en: "{plan}'s days until {date} are added to this plan. After you buy, end its renewal in the App Store."
+  en: "{plan}’s days until {date} are added to this plan. After you buy, end its renewal in the App Store."
   es: "Los días de {plan} hasta el {date} se añaden a este plan. Después de comprar, cancela su renovación en el App Store."
   es-419: "Los días de {plan} hasta el {date} se agregan a este plan. Después de comprar, cancela su renovación en App Store."
   es-MX: "Los días de {plan} hasta el {date} se agregan a este plan. Después de comprar, cancela su renovación en App Store."
@@ -27,7 +25,7 @@ localizations:
   he: "הימים של {plan} עד {date} מתווספים לתוכנית הזו. אחרי הקנייה יש לסיים את החידוש שלו ב-App Store."
   hi: "{date} तक के {plan} के दिन इस प्लान में जुड़ जाएँगे। खरीदने के बाद App Store में उसका नवीनीकरण बंद करें।"
   id: "Hari {plan} hingga {date} ditambahkan ke paket ini. Setelah membeli, akhiri perpanjangannya di App Store."
-  it: "I giorni di {plan} fino al {date} si aggiungono a questo piano. Dopo l'acquisto, interrompi il rinnovo nell'App Store."
+  it: "I giorni di {plan} fino al {date} si aggiungono a questo piano. Dopo l’acquisto, interrompi il rinnovo nell’App Store."
   ja: "{plan} の {date} までの日数がこのプランに加算されます。購入後、App Store で更新を停止してください。"
   ko: "{plan}의 {date}까지 남은 날이 이 요금제에 추가됩니다. 구매 후 App Store에서 갱신을 종료하세요."
   nl: "De dagen van {plan} tot {date} komen bij dit abonnement. Beëindig na je aankoop de verlenging in de App Store."
@@ -39,7 +37,7 @@ localizations:
   sv: "Dagarna i {plan} till {date} läggs till i den här planen. Avsluta förnyelsen i App Store efter köpet."
   sw: "Siku za {plan} hadi {date} zinaongezwa kwenye mpango huu. Baada ya kununua, sitisha usasishaji wake katika App Store."
   th: "วันที่เหลือของ {plan} ถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้ หลังซื้อแล้ว โปรดยกเลิกการต่ออายุใน App Store"
-  tr: "{plan} planının {date} tarihine kadar olan günleri bu plana eklenecek. Satın aldıktan sonra App Store'da yenilemesini sonlandırın."
+  tr: "{plan} planının {date} tarihine kadar olan günleri bu plana eklenecek. Satın aldıktan sonra App Store’da yenilemesini sonlandırın."
   uk: "Дні {plan} до {date} додадуться до цього тарифу. Після покупки вимкніть його поновлення в App Store."
   vi: "Số ngày của {plan} đến {date} được cộng vào gói này. Sau khi mua, hãy dừng gia hạn gói đó trong App Store."
   zh: "{plan} 截至 {date} 的剩余天数会加到此方案中。购买后，请在 App Store 中停止其续订。"

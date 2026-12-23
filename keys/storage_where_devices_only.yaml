@@ -1,8 +1,11 @@
 description: "Account > Storage, where the data lives when no backup holds it: each device keeps its own"
 source: "Your data lives on your devices."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعيش بياناتك على أجهزتك."
   cs: "Vaše data jsou na vašich zařízeních."

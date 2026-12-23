@@ -1,8 +1,11 @@
 description: "Settings > Connected services: a service was connected. {name} is its label"
 source: "{name} is connected."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

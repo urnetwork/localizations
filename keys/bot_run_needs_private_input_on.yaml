@@ -1,0 +1,38 @@
+description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that has not been carried out yet, while the agent goes on with other work: what the step waits for: a secret such as a password, which the person can type only on the device that runs the agent, and this session is shown on another one. {device} is that device’s name."
+source: "Waits until you enter something private on {device}."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "في انتظار أن تُدخل شيئًا سريًا على {device}."
+  cs: "Čeká, až na zařízení {device} zadáte něco soukromého."
+  de: "Wartet, bis du auf {device} etwas Vertrauliches eingibst."
+  el: "Περιμένει να εισαγάγετε κάτι απόρρητο στη συσκευή {device}."
+  en: "Waits until you enter something private on {device}."
+  es: "Espera a que introduzcas algo privado en {device}."
+  es-419: "Espera a que ingreses algo privado en {device}."
+  es-MX: "Espera a que ingreses algo privado en {device}."
+  fa: "منتظر است در {device} چیزی محرمانه وارد کنید."
+  fr: "En attente d’une saisie confidentielle de votre part sur {device}."
+  he: "ממתין שתזינו משהו סודי במכשיר {device}."
+  hi: "{device} पर आपके कुछ निजी दर्ज करने का इंतज़ार है।"
+  id: "Menunggu Anda memasukkan sesuatu yang rahasia di {device}."
+  it: "Attende che tu inserisca qualcosa di riservato su {device}."
+  ja: "{device} であなたが秘密の情報を入力するのを待っています。"
+  ko: "{device}에서 비공개 정보를 입력하기를 기다리고 있습니다."
+  nl: "Wacht tot je op {device} iets vertrouwelijks invoert."
+  pl: "Czeka, aż na urządzeniu {device} wpiszesz coś poufnego."
+  pt: "Aguarda que introduza algo confidencial em {device}."
+  pt-BR: "Aguardando você inserir algo confidencial em {device}."
+  pt-PT: "Aguarda que introduza algo confidencial em {device}."
+  ru: "Ожидает, пока вы введёте что-то секретное на устройстве {device}."
+  sv: "Väntar på att du anger något privat på {device}."
+  sw: "Inasubiri uweke jambo la siri kwenye {device}."
+  th: "กำลังรอให้คุณป้อนข้อมูลลับบน {device}"
+  tr: "{device} cihazında gizli bir bilgi girmenizi bekliyor."
+  uk: "Очікує, поки ви введете щось секретне на пристрої {device}."
+  vi: "Đang chờ bạn nhập thông tin bí mật trên {device}."
+  zh: "正在等待你在 {device} 上输入私密信息。"
+  zh-HK: "正在等待你在 {device} 上輸入私密資料。"
