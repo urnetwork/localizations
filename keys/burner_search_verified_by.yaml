@@ -2,6 +2,7 @@ description: "Burner search (B5 in DESIGN-UI.md). The named indexer verified a s
 source: "Verified by {device}"
 platforms:
   - android
+  - site
 placeholders:
   - name: device
     type: string

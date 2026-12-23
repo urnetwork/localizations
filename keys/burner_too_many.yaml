@@ -2,6 +2,7 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "Too many addresses. The most is {count}."
 platforms:
   - android
+  - site
 placeholders:
   - name: count
     type: int
