@@ -1,0 +1,39 @@
+description: "Check access (TM7): why there is no yes or no. The first “device” is the one to reach, and “this device” is the one the person holds."
+source: "The rule opens this port only while the device shares a service on it, and this device can’t see whether it does."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "تفتح القاعدة هذا المنفذ فقط ما دام الجهاز يشارك خدمة عليه، ولا يستطيع هذا الجهاز معرفة ما إذا كان يفعل ذلك."
+  cs: "Pravidlo otevírá tento port jen tehdy, když na něm zařízení sdílí službu, a toto zařízení nevidí, zda ji sdílí."
+  de: "Die Regel öffnet diesen Port nur, solange das Gerät dort einen Dienst teilt. Ob es das tut, kann dieses Gerät nicht sehen."
+  el: "Ο κανόνας ανοίγει αυτή τη θύρα μόνο όσο η συσκευή μοιράζεται μια υπηρεσία σε αυτή, και αυτή η συσκευή δεν μπορεί να δει αν το κάνει."
+  en: "The rule opens this port only while the device shares a service on it, and this device can’t see whether it does."
+  es: "La regla abre este puerto solo mientras el dispositivo comparte un servicio en él, y este dispositivo no puede ver si lo hace."
+  es-419: "La regla abre este puerto solo mientras el dispositivo comparte un servicio en él, y este dispositivo no puede ver si lo hace."
+  es-MX: "La regla abre este puerto solo mientras el dispositivo comparte un servicio en él, y este dispositivo no puede ver si lo hace."
+  fa: "این قانون درگاه را فقط تا وقتی باز می‌کند که آن دستگاه روی آن سرویسی به اشتراک بگذارد، و این دستگاه نمی‌تواند ببیند که چنین است یا نه."
+  fr: "La règle n’ouvre ce port que tant que l’appareil y partage un service, et cet appareil ne peut pas voir si c’est le cas."
+  he: "הכלל פותח את הפורט הזה רק כל עוד המכשיר משתף בו שירות, והמכשיר הזה לא יכול לראות אם זה כך."
+  hi: "यह नियम इस पोर्ट को तभी तक खोलता है जब तक वह डिवाइस उस पर कोई सेवा साझा करता है, और यह डिवाइस नहीं देख सकता कि ऐसा है या नहीं।"
+  id: "Aturan ini membuka port tersebut hanya selama perangkat itu membagikan layanan di sana, dan perangkat ini tidak dapat melihat apakah itu terjadi."
+  it: "La regola apre questa porta solo mentre il dispositivo vi condivide un servizio, e questo dispositivo non può vedere se lo fa."
+  ja: "このルールがポートを開くのは、相手のデバイスがそこでサービスを共有している間だけです。共有しているかどうかは、このデバイスからは確認できません。"
+  ko: "이 규칙은 해당 기기가 이 포트에서 서비스를 공유하는 동안에만 포트를 엽니다. 이 기기에서는 공유 중인지 볼 수 없습니다."
+  nl: "De regel opent deze poort alleen zolang het apparaat er een dienst op deelt, en dit apparaat kan niet zien of dat zo is."
+  pl: "Reguła otwiera ten port tylko wtedy, gdy urządzenie udostępnia na nim usługę, a to urządzenie nie widzi, czy tak jest."
+  pt: "A regra só abre esta porta enquanto o dispositivo partilha nela um serviço, e este dispositivo não consegue ver se o faz."
+  pt-BR: "A regra só abre esta porta enquanto o dispositivo compartilha um serviço nela, e este dispositivo não consegue ver se ele faz isso."
+  pt-PT: "A regra só abre esta porta enquanto o dispositivo partilha nela um serviço, e este dispositivo não consegue ver se o faz."
+  ru: "Правило открывает этот порт, только пока устройство предоставляет на нём службу, а это устройство не видит, так ли это."
+  sv: "Regeln öppnar porten bara medan enheten delar en tjänst på den, och den här enheten kan inte se om den gör det."
+  sw: "Kanuni inafungua lango hili wakati tu kifaa hicho kinashiriki huduma hapo, na kifaa hiki hakiwezi kuona kama kinafanya hivyo."
+  th: "กฎนี้เปิดพอร์ตนี้เฉพาะเมื่ออุปกรณ์นั้นแชร์บริการอยู่บนพอร์ต และอุปกรณ์นี้มองไม่เห็นว่าเป็นเช่นนั้นหรือไม่"
+  tr: "Kural bu bağlantı noktasını yalnızca cihaz orada bir hizmet paylaşırken açıyor ve bu cihaz bunu yapıp yapmadığını göremiyor."
+  uk: "Правило відкриває цей порт, лише поки пристрій надає на ньому службу, а цей пристрій не бачить, чи це так."
+  vi: "Quy tắc chỉ mở cổng này khi thiết bị kia đang chia sẻ một dịch vụ trên đó, và thiết bị này không thấy được điều đó."
+  zh: "只有当那台设备在此端口上共享服务时，此规则才会开放该端口，而此设备看不到它是否在共享。"
+  zh-HK: "只有當那部裝置在此連接埠上分享服務時，此規則才會開放該連接埠，而此裝置看不到它是否正在分享。"
