@@ -1,0 +1,111 @@
+description: "Bot, left open (T35). How many different runs report one and the same problem, in the row of the problem and over the list of those runs."
+source: "{count} runs report this problem"
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "أبلغت {count} عملية تشغيل عن هذه المشكلة"
+    one: "أبلغت {count} عملية تشغيل عن هذه المشكلة"
+    two: "أبلغت {count} عملية تشغيل عن هذه المشكلة"
+    few: "أبلغت {count} عمليات تشغيل عن هذه المشكلة"
+    many: "أبلغت {count} عملية تشغيل عن هذه المشكلة"
+    other: "أبلغت {count} عملية تشغيل عن هذه المشكلة"
+  cs:
+    one: "{count} běh hlásí tento problém"
+    few: "{count} běhy hlásí tento problém"
+    many: "{count} běhu hlásí tento problém"
+    other: "{count} běhů hlásí tento problém"
+  de:
+    one: "{count} Lauf meldet dieses Problem"
+    other: "{count} Läufe melden dieses Problem"
+  el:
+    one: "{count} εκτέλεση αναφέρει αυτό το πρόβλημα"
+    other: "{count} εκτελέσεις αναφέρουν αυτό το πρόβλημα"
+  en:
+    one: "{count} run reports this problem"
+    other: "{count} runs report this problem"
+  es:
+    one: "{count} ejecución avisa de este problema"
+    other: "{count} ejecuciones avisan de este problema"
+  es-419:
+    one: "{count} ejecución avisa de este problema"
+    other: "{count} ejecuciones avisan de este problema"
+  es-MX:
+    one: "{count} ejecución avisa de este problema"
+    other: "{count} ejecuciones avisan de este problema"
+  fa:
+    one: "{count} اجرا این مشکل را گزارش کرده است"
+    other: "{count} اجرا این مشکل را گزارش کرده‌اند"
+  fr:
+    one: "{count} exécution signale ce problème"
+    other: "{count} exécutions signalent ce problème"
+  he:
+    one: "הרצה {count} מדווחת על הבעיה"
+    two: "{count} הרצות מדווחות על הבעיה"
+    many: "{count} הרצות מדווחות על הבעיה"
+    other: "{count} הרצות מדווחות על הבעיה"
+  hi:
+    one: "{count} रन इस समस्या की रिपोर्ट करता है"
+    other: "{count} रन इस समस्या की रिपोर्ट करते हैं"
+  id:
+    other: "{count} proses melaporkan masalah ini"
+  it:
+    one: "{count} esecuzione segnala questo problema"
+    other: "{count} esecuzioni segnalano questo problema"
+  ja:
+    other: "{count}件の実行がこの問題を報告しています"
+  ko:
+    other: "실행 {count}회에서 이 문제를 보고했습니다"
+  nl:
+    one: "{count} run meldt dit probleem"
+    other: "{count} runs melden dit probleem"
+  pl:
+    one: "{count} przebieg zgłasza ten problem"
+    few: "{count} przebiegi zgłaszają ten problem"
+    many: "{count} przebiegów zgłasza ten problem"
+    other: "{count} przebiegu zgłasza ten problem"
+  pt:
+    one: "{count} execução informa este problema"
+    other: "{count} execuções informam este problema"
+  pt-BR:
+    one: "{count} execução informa este problema"
+    other: "{count} execuções informam este problema"
+  pt-PT:
+    one: "{count} execução comunica este problema"
+    other: "{count} execuções comunicam este problema"
+  ru:
+    one: "{count} запуск сообщает об этой проблеме"
+    few: "{count} запуска сообщают об этой проблеме"
+    many: "{count} запусков сообщают об этой проблеме"
+    other: "{count} запуска сообщают об этой проблеме"
+  sv:
+    one: "{count} körning rapporterar problemet"
+    other: "{count} körningar rapporterar problemet"
+  sw:
+    one: "Uendeshaji {count} unaripoti tatizo hili"
+    other: "Uendeshaji {count} unaripoti tatizo hili"
+  th:
+    other: "การทำงาน {count} ครั้งรายงานปัญหานี้"
+  tr:
+    one: "{count} çalıştırma bu sorunu bildiriyor"
+    other: "{count} çalıştırma bu sorunu bildiriyor"
+  uk:
+    one: "{count} запуск повідомляє про цю проблему"
+    few: "{count} запуски повідомляють про цю проблему"
+    many: "{count} запусків повідомляють про цю проблему"
+    other: "{count} запуску повідомляють про цю проблему"
+  vi:
+    other: "{count} lượt chạy báo lỗi này"
+  zh:
+    other: "{count} 次运行报告了此问题"
+  zh-HK:
+    other: "{count} 次執行報告了此問題"
