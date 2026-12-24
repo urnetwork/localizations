@@ -1,6 +1,7 @@
 description: "Agent status when the service has no recognized status to show."
 source: "Unknown"
 platforms:
+  - linux
   - android
   - windows
   - apple

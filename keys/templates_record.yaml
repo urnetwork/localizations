@@ -1,6 +1,7 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A program's record: of its last findings, how many were fixed and merged, and how many the member marked as not useful. Three numbers."
 source: "{count} of the last {count2} fixed and merged, {count3} not useful"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

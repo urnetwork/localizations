@@ -1,6 +1,7 @@
 description: "Android T18. Amount in USD set aside for the independent reviewer’s two checks."
 source: "Two checks reserve {amount}"
 platforms:
+  - linux
   - android
   - windows
 placeholders:

@@ -3,6 +3,7 @@ source: "This creates the mailbox and publishes the network’s mail records."
 platforms:
   - android
   - windows
+  - site
   - apple
 table: Sidecar
 localizations:

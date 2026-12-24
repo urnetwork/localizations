@@ -1,6 +1,7 @@
 description: "A task sent from Bot to an attached session on a device. Position."
 source: "Position {count}"
 platforms:
+  - linux
   - android
   - windows
   - apple

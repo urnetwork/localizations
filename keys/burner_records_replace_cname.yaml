@@ -3,6 +3,7 @@ source: "Replace the CNAME at _dmarc with this record"
 platforms:
   - android
   - windows
+  - site
   - apple
 table: Sidecar
 localizations:

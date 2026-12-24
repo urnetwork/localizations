@@ -1,9 +1,9 @@
 description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for an AI model or an online service. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
 source: "Waited {time} for a model or service"
 platforms:
+  - linux
   - android
   - apple
-  - linux
   - site
   - windows
 table: Sidecar

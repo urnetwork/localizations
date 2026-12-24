@@ -1,6 +1,7 @@
 description: "Android T18. Wait within the approved deadline. The interval starts at actual run start. Amount is the estimated saving in USD."
 source: "Cheapest by the deadline · {duration} from start · about {amount} less per run"
 platforms:
+  - linux
   - android
   - windows
 placeholders:
