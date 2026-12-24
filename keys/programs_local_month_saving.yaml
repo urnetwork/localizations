@@ -1,6 +1,7 @@
 description: "Android T18. Confirmed discount for this schedule on this device during the current UTC month. The amount is already formatted as USD."
 source: "Saved {amount} by waiting on this device this month (UTC)"
 platforms:
+  - linux
   - android
 placeholders:
   - name: amount

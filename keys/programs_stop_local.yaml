@@ -1,6 +1,7 @@
 description: "Android Programs, T13 through T18. Stop only the agents running on this device."
 source: "Stop only the agents running on this device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "إيقاف الوكلاء على هذا الجهاز فقط."
