@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. After an improvement of a program is turned off: the runs that follow use the program as it was written."
 source: "Its next runs are plain ones."
 platforms:
+  - linux
   - android
 localizations:
   ar: "عمليات تشغيله التالية عادية."
