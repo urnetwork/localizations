@@ -1,0 +1,41 @@
+description: "Title of the question after bot_run_another_provider, with the answers Once and Always: whether the company named runs this model from now on, or for this run alone."
+source: "Use {provider} for {model}?"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: provider
+    type: string
+  - name: model
+    type: string
+localizations:
+  ar: "هل تريد استخدام {provider} لتشغيل {model}؟"
+  cs: "Použít pro {model} poskytovatele {provider}?"
+  de: "{provider} für {model} verwenden?"
+  el: "Χρήση του {provider} για το {model};"
+  en: "Use {provider} for {model}?"
+  es: "¿Usar {provider} para {model}?"
+  es-419: "¿Usar {provider} para {model}?"
+  es-MX: "¿Usar {provider} para {model}?"
+  fa: "از {provider} برای {model} استفاده شود؟"
+  fr: "Utiliser {provider} pour {model} ?"
+  he: "להשתמש ב-{provider} עבור {model}?"
+  hi: "{model} के लिए {provider} का इस्तेमाल करें?"
+  id: "Gunakan {provider} untuk {model}?"
+  it: "Usare {provider} per {model}?"
+  ja: "{model} に {provider} を使いますか？"
+  ko: "{model}에 {provider}을(를) 사용할까요?"
+  nl: "{provider} gebruiken voor {model}?"
+  pl: "Użyć {provider} dla {model}?"
+  pt: "Usar {provider} para {model}?"
+  pt-BR: "Usar {provider} para {model}?"
+  pt-PT: "Usar {provider} para {model}?"
+  ru: "Использовать {provider} для {model}?"
+  sv: "Använda {provider} för {model}?"
+  sw: "Utumie {provider} kwa {model}?"
+  th: "ใช้ {provider} สำหรับ {model} ไหม"
+  tr: "{model} için {provider} kullanılsın mı?"
+  uk: "Використати {provider} для {model}?"
+  vi: "Dùng {provider} cho {model}?"
+  zh: "要用 {provider} 运行 {model} 吗？"
+  zh-HK: "要用 {provider} 執行 {model} 嗎？"
