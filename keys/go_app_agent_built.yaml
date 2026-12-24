@@ -2,6 +2,8 @@ description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person wri
 source: "{agent} built this. It may do no more than that agent’s run until you allow it here."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: agent
     type: string

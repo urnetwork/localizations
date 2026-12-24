@@ -2,6 +2,8 @@ description: "A session of an agent on another device or in an enclave (T9 in DE
 source: "{device} is stopped until credit is added."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string
