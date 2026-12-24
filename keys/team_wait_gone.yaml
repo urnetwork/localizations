@@ -3,6 +3,10 @@ source: "This device is no longer waiting."
 platforms:
   - android
   - apple
+  - windows
+  - linux
+  - web
+  - site
 table: Sidecar
 localizations:
   ar: "لم يعد هذا الجهاز في الانتظار."
