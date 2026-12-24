@@ -1,0 +1,39 @@
+description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this device keeps of agents' sessions because work in them is not saved anywhere else. {name} is a repository."
+source: "Pushed {name}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم دفع {name} إلى الخادم"
+  cs: "Push proveden: {name}"
+  de: "{name} gepusht"
+  el: "Έγινε push: {name}"
+  en: "Pushed {name}"
+  es: "Push hecho: {name}"
+  es-419: "Push hecho: {name}"
+  es-MX: "Push hecho: {name}"
+  fa: "push برای {name} انجام شد"
+  fr: "Push effectué : {name}"
+  he: "הדחיפה של {name} בוצעה"
+  hi: "push किया गया: {name}"
+  id: "{name} sudah di-push"
+  it: "Push eseguito: {name}"
+  ja: "{name} をプッシュしました"
+  ko: "{name} 푸시됨"
+  nl: "{name} gepusht"
+  pl: "Wykonano push: {name}"
+  pt: "Push feito: {name}"
+  pt-BR: "Push feito: {name}"
+  pt-PT: "Push feito: {name}"
+  ru: "Push выполнен: {name}"
+  sv: "{name} har pushats"
+  sw: "Push ya {name} imefanywa"
+  th: "พุช {name} แล้ว"
+  tr: "Push yapıldı: {name}"
+  uk: "Push виконано: {name}"
+  vi: "Đã push {name}"
+  zh: "已推送 {name}"
+  zh-HK: "已推送 {name}"
