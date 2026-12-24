@@ -3,6 +3,7 @@ source: "Nothing matches “{query}”."
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: query
     type: string
