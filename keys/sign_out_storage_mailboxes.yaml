@@ -1,0 +1,33 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d mailboxes"
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} صندوق بريد"
+    one: "صندوق بريد واحد"
+    two: "صندوقا بريد"
+    few: "{count} صناديق بريد"
+    many: "{count} صندوق بريد"
+    other: "{count} صندوق بريد"
+  de:
+    one: "{count} Postfach"
+    other: "{count} Postfächer"
+  en:
+    one: "{count} mailbox"
+    other: "{count} mailboxes"
+  es:
+    one: "{count} buzón"
+    other: "{count} buzones"
+  ru:
+    one: "{count} почтовый ящик"
+    few: "{count} почтовых ящика"
+    many: "{count} почтовых ящиков"
+    other: "{count} почтового ящика"
+  zh:
+    other: "{count} 个邮箱"

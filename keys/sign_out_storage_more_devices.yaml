@@ -1,0 +1,33 @@
+description: "Ends the list of who else uses a network's storage, after the devices whose names are known: \"nas, sam-phone and 1 more device\""
+source: "%1$d more devices"
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} جهاز آخر"
+    one: "جهاز آخر"
+    two: "جهازان آخران"
+    few: "{count} أجهزة أخرى"
+    many: "{count} جهازًا آخر"
+    other: "{count} جهاز آخر"
+  de:
+    one: "{count} weiteres Gerät"
+    other: "{count} weitere Geräte"
+  en:
+    one: "{count} more device"
+    other: "{count} more devices"
+  es:
+    one: "{count} dispositivo más"
+    other: "{count} dispositivos más"
+  ru:
+    one: "ещё {count} устройство"
+    few: "ещё {count} устройства"
+    many: "ещё {count} устройств"
+    other: "ещё {count} устройства"
+  zh:
+    other: "另外 {count} 台设备"
