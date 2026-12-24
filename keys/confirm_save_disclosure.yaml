@@ -1,0 +1,38 @@
+description: "On ur.io in a browser, above the buttons Cancel and Confirm with your passkey. It says what the passkey confirms: the person accepted what an AI provider sees of the work that their agents send to its models. {provider} is that provider's name, such as Anthropic. It can stand after another sentence about what is saved."
+source: "Your agents may then send work to {provider} without asking."
+platforms:
+  - site
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "قد يرسل وكلاؤك بعد ذلك عملًا إلى {provider} دون أن يسألوك."
+  cs: "Vaši agenti pak smějí posílat práci poskytovateli {provider} bez ptaní."
+  de: "Deine Agenten dürfen dann Arbeit an {provider} senden, ohne zu fragen."
+  el: "Οι πράκτορές σας θα μπορούν τότε να στέλνουν εργασία στο {provider} χωρίς να ρωτούν."
+  en: "Your agents may then send work to {provider} without asking."
+  es: "Tus agentes podrán entonces enviar trabajo a {provider} sin preguntar."
+  es-419: "Tus agentes podrán entonces enviar trabajo a {provider} sin preguntar."
+  es-MX: "Tus agentes podrán entonces enviar trabajo a {provider} sin preguntar."
+  fa: "پس از آن عامل‌های شما می‌توانند بدون پرسیدن، کار را به {provider} بفرستند."
+  fr: "Vos agents pourront alors envoyer du travail à {provider} sans demander."
+  he: "לאחר מכן הסוכנים שלך יוכלו לשלוח עבודה אל {provider} בלי לשאול."
+  hi: "इसके बाद आपके एजेंट बिना पूछे {provider} को काम भेज सकेंगे।"
+  id: "Agen Anda kemudian boleh mengirim pekerjaan ke {provider} tanpa bertanya."
+  it: "I tuoi agenti potranno poi inviare lavoro a {provider} senza chiedere."
+  ja: "その後、エージェントは確認せずに {provider} に作業内容を送信できるようになります。"
+  ko: "그러면 에이전트가 묻지 않고 {provider}에 작업 내용을 보낼 수 있습니다."
+  nl: "Je agents mogen dan zonder te vragen werk naar {provider} sturen."
+  pl: "Twoi agenci będą mogli wtedy bez pytania wysyłać pracę do {provider}."
+  pt: "Os seus agentes vão poder então enviar trabalho para {provider} sem perguntar."
+  pt-BR: "Os seus agentes vão poder então enviar trabalho para {provider} sem perguntar."
+  pt-PT: "Os seus agentes vão poder então enviar trabalho para {provider} sem perguntar."
+  ru: "После этого ваши агенты смогут отправлять работу в {provider} без вопросов."
+  sv: "Dina agenter får då skicka arbete till {provider} utan att fråga."
+  sw: "Kisha mawakala wako wanaweza kutuma kazi kwa {provider} bila kuuliza."
+  th: "จากนั้นเอเจนต์ของคุณจะส่งงานไปยัง {provider} ได้โดยไม่ต้องถาม"
+  tr: "Aracılarınız bundan sonra sormadan {provider} sağlayıcısına iş gönderebilir."
+  uk: "Після цього ваші агенти зможуть надсилати роботу до {provider} без запитань."
+  vi: "Sau đó tác nhân của bạn có thể gửi công việc đến {provider} mà không cần hỏi."
+  zh: "之后，你的智能体可以不经询问就把工作内容发送给 {provider}。"
+  zh-HK: "之後，你的智能體可以不經詢問就把工作內容傳送給 {provider}。"
