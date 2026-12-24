@@ -1,6 +1,6 @@
 description: "DRAFT (G13, owner approval pending). ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The second step's text."
-source: "Sees which host the mail is for and sealed bytes. Holds no key and keeps no message."
+source: "Passes sealed bytes on. Sees the sending server, your network's name, the time and the size. Holds no key and keeps no message."
 platforms:
   - site
 localizations:
-  en: "Sees which host the mail is for and sealed bytes. Holds no key and keeps no message."
+  en: "Passes sealed bytes on. Sees the sending server, your network's name, the time and the size. Holds no key and keeps no message."
