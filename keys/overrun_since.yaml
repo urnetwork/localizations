@@ -2,6 +2,7 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{provider} · {count} over budget since your answer"
 platforms:
   - android
+  - windows
 placeholders:
   - name: provider
     type: string

@@ -2,6 +2,7 @@ description: "An enclave on Google Cloud with AMD SEV-SNP: its label, its holder
 source: "AP · Google Cloud. Your devices check its chip’s report and its firmware; Google vouches for the rest of what it boots."
 platforms:
   - android
+  - windows
 localizations:
   ar: "AP · Google Cloud. تتحقق أجهزتك من تقرير شريحته وبرنامجه الثابت، وتضمن Google بقية ما يقلع به."
   cs: "AP · Google Cloud. Vaše zařízení kontrolují hlášení jeho čipu a jeho firmware; za zbytek toho, co spouští, ručí Google."
