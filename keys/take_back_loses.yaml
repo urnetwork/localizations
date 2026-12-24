@@ -1,10 +1,7 @@
 description: "On the page \"Go back to the old device\", above the field for the recovery code: what is deleted. {date} is a day with the time, such as \"Dec 24, 10:53\". The network's storage is on URnetwork's servers here, so only what this device alone had is lost."
 source: "This deletes what this device has stored since {date}."
 platforms:
-  - android
   - apple
-  - windows
-  - linux
 table: Sidecar
 placeholders:
   - name: date

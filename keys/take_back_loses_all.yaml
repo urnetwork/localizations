@@ -1,10 +1,7 @@
 description: "The same as take_back_loses, where this device holds the network's whole storage. Mail that has arrived since is lost too, and is nowhere else."
 source: "This deletes everything stored on this device since {date}, including mail that has arrived since."
 platforms:
-  - android
   - apple
-  - windows
-  - linux
 table: Sidecar
 placeholders:
   - name: date
