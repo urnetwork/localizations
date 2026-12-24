@@ -1,6 +1,7 @@
 description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the other device runs a version that is too old to show the session. {device} is the name of that device or enclave."
 source: "Update URnetwork on {device} to open this session here."
 platforms:
+  - linux
   - android
 placeholders:
   - name: device
