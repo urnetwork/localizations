@@ -1,0 +1,40 @@
+description: "A program is a set of AI agents that work on a goal; its schedule starts it by itself at set times. On the program's page, beside its next run: the last run asked the person something, for example an approval, and was ended after the time it may wait. The next run still comes. {time} is the localized date and time that this run was due."
+source: "The run due {time} was stopped: it waited too long for your answer."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "أُوقف التشغيل المقرر {time}: انتظر إجابتك مدة أطول من اللازم."
+  cs: "Spuštění plánované na {time} bylo zastaveno: příliš dlouho čekalo na vaši odpověď."
+  de: "Der für {time} geplante Lauf wurde beendet: Er hat zu lange auf deine Antwort gewartet."
+  el: "Η εκτέλεση για {time} διακόπηκε: περίμενε πάρα πολύ την απάντησή σας."
+  en: "The run due {time} was stopped: it waited too long for your answer."
+  es: "La ejecución prevista para {time} se detuvo: esperó tu respuesta demasiado tiempo."
+  es-419: "La ejecución prevista para {time} se detuvo: esperó tu respuesta demasiado tiempo."
+  es-MX: "La ejecución prevista para {time} se detuvo: esperó tu respuesta demasiado tiempo."
+  fa: "اجرای مقرر در {time} متوقف شد: بیش از حد منتظر پاسخ شما ماند."
+  fr: "L’exécution prévue {time} a été arrêtée : elle a attendu votre réponse trop longtemps."
+  he: "ההרצה שתוכננה ל־{time} הופסקה: היא המתינה לתשובה שלך זמן רב מדי."
+  hi: "{time} के लिए तय रन रोक दिया गया: इसने आपके जवाब का बहुत देर तक इंतज़ार किया।"
+  id: "Proses yang dijadwalkan {time} dihentikan: terlalu lama menunggu jawaban Anda."
+  it: "L’esecuzione prevista per {time} è stata interrotta: ha atteso troppo a lungo la tua risposta."
+  ja: "{time} に予定されていた実行は停止されました。回答を待つ時間が長すぎました。"
+  ko: "{time}에 예정된 실행이 중지되었습니다. 답변을 너무 오래 기다렸습니다."
+  nl: "De uitvoering van {time} is gestopt: er is te lang op je antwoord gewacht."
+  pl: "Uruchomienie zaplanowane na {time} zostało zatrzymane: zbyt długo czekało na Twoją odpowiedź."
+  pt: "A execução prevista para {time} foi interrompida: esperou demasiado tempo pela sua resposta."
+  pt-BR: "A execução prevista para {time} foi interrompida: esperou tempo demais pela sua resposta."
+  pt-PT: "A execução prevista para {time} foi interrompida: esperou demasiado tempo pela sua resposta."
+  ru: "Запуск, назначенный на {time}, остановлен: он слишком долго ждал вашего ответа."
+  sv: "Körningen som var planerad till {time} stoppades: den väntade för länge på ditt svar."
+  sw: "Uendeshaji uliopangwa {time} umesimamishwa: ulisubiri jibu lako kwa muda mrefu mno."
+  th: "การรันที่กำหนดไว้ {time} ถูกหยุด: รอคำตอบของคุณนานเกินไป"
+  tr: "{time} için planlanan çalıştırma durduruldu: Yanıtını çok uzun süre bekledi."
+  uk: "Запуск, призначений на {time}, зупинено: він надто довго чекав на вашу відповідь."
+  vi: "Lần chạy dự kiến lúc {time} đã bị dừng: nó chờ câu trả lời của bạn quá lâu."
+  zh: "原定 {time} 的运行已停止：等待你的答复时间过长。"
+  zh-HK: "原定 {time} 的執行已停止：等待你的答覆時間過長。"
