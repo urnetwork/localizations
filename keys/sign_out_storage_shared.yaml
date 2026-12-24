@@ -1,0 +1,42 @@
+description: "In place of \"Sign out?\" where this device holds the storage of a network that others use too. {others} is a list: device names, then \"1 more device\" or \"1 more person\". The buttons are \"Sign out and leave it here\", Devices and Cancel."
+source: "Others use your network’s storage on this device: {others}. So this device has to stay in your network. You can still sign out and leave everything here."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: others
+    type: string
+localizations:
+  ar: "يستخدم آخرون مساحة تخزين شبكتك على هذا الجهاز: {others}. لذا يجب أن يبقى هذا الجهاز في شبكتك. لا يزال بإمكانك تسجيل الخروج وترك كل شيء هنا."
+  cs: "Úložiště vaší sítě na tomto zařízení používají i jiní: {others}. Toto zařízení proto musí zůstat ve vaší síti. Přesto se můžete odhlásit a nechat vše zde."
+  de: "Andere nutzen den Speicher deines Netzwerks auf diesem Gerät: {others}. Darum muss dieses Gerät in deinem Netzwerk bleiben. Du kannst dich trotzdem abmelden und alles hier lassen."
+  el: "Τον χώρο αποθήκευσης του δικτύου σας σε αυτή τη συσκευή τον χρησιμοποιούν και άλλοι: {others}. Γι’ αυτό η συσκευή πρέπει να μείνει στο δίκτυό σας. Μπορείτε και πάλι να αποσυνδεθείτε και να αφήσετε τα πάντα εδώ."
+  en: "Others use your network’s storage on this device: {others}. So this device has to stay in your network. You can still sign out and leave everything here."
+  es: "Otros usan el almacenamiento de tu red en este dispositivo: {others}. Por eso este dispositivo tiene que seguir en tu red. Aun así puedes cerrar sesión y dejarlo todo aquí."
+  es-419: "Otros usan el almacenamiento de tu red en este dispositivo: {others}. Por eso este dispositivo tiene que seguir en tu red. Aun así puedes cerrar sesión y dejarlo todo aquí."
+  es-MX: "Otros usan el almacenamiento de tu red en este dispositivo: {others}. Por eso este dispositivo tiene que seguir en tu red. Aun así puedes cerrar sesión y dejarlo todo aquí."
+  fa: "دیگران از فضای ذخیره‌سازی شبکهٔ شما روی این دستگاه استفاده می‌کنند: {others}. بنابراین این دستگاه باید در شبکهٔ شما بماند. همچنان می‌توانید از حساب خارج شوید و همه‌چیز را اینجا بگذارید."
+  fr: "D’autres utilisent le stockage de votre réseau sur cet appareil : {others}. Cet appareil doit donc rester dans votre réseau. Vous pouvez quand même vous déconnecter et tout laisser ici."
+  he: "אחרים משתמשים באחסון של הרשת שלך במכשיר הזה: {others}. לכן המכשיר הזה צריך להישאר ברשת שלך. עדיין אפשר להתנתק ולהשאיר הכול כאן."
+  hi: "इस डिवाइस पर आपके नेटवर्क का स्टोरेज दूसरे भी इस्तेमाल करते हैं: {others}। इसलिए इस डिवाइस को आपके नेटवर्क में ही रहना होगा। आप फिर भी साइन आउट कर सकते हैं और सब कुछ यहीं छोड़ सकते हैं।"
+  id: "Penyimpanan jaringan Anda di perangkat ini juga dipakai yang lain: {others}. Jadi perangkat ini harus tetap berada di jaringan Anda. Anda tetap bisa keluar dan membiarkan semuanya di sini."
+  it: "Altri usano lo spazio di archiviazione della tua rete su questo dispositivo: {others}. Perciò questo dispositivo deve restare nella tua rete. Puoi comunque uscire e lasciare tutto qui."
+  ja: "このデバイスにあるネットワークのストレージは、ほかでも使用されています: {others}。そのため、このデバイスはネットワークに残る必要があります。すべてをここに残したままサインアウトすることはできます。"
+  ko: "이 기기에 있는 네트워크 저장소를 다른 곳에서도 사용합니다: {others}. 그래서 이 기기는 네트워크에 남아 있어야 합니다. 그래도 모든 것을 여기에 두고 로그아웃할 수 있습니다."
+  nl: "Anderen gebruiken de opslag van je netwerk op dit apparaat: {others}. Daarom moet dit apparaat in je netwerk blijven. Je kunt wel uitloggen en alles hier laten."
+  pl: "Z pamięci Twojej sieci na tym urządzeniu korzystają też inni: {others}. Dlatego to urządzenie musi pozostać w Twojej sieci. Mimo to możesz się wylogować i zostawić wszystko tutaj."
+  pt: "Outros usam o armazenamento da sua rede neste dispositivo: {others}. Por isso, este dispositivo tem de continuar na sua rede. Mesmo assim, pode terminar sessão e deixar tudo aqui."
+  pt-BR: "Outros usam o armazenamento da sua rede neste dispositivo: {others}. Por isso, este dispositivo precisa continuar na sua rede. Mesmo assim, você pode sair e deixar tudo aqui."
+  pt-PT: "Outros usam o armazenamento da sua rede neste dispositivo: {others}. Por isso, este dispositivo tem de continuar na sua rede. Mesmo assim, pode terminar sessão e deixar tudo aqui."
+  ru: "Хранилище вашей сети на этом устройстве используют и другие: {others}. Поэтому это устройство должно остаться в вашей сети. Вы всё равно можете выйти и оставить всё здесь."
+  sv: "Andra använder ditt nätverks lagring på den här enheten: {others}. Därför måste den här enheten vara kvar i ditt nätverk. Du kan ändå logga ut och lämna allt här."
+  sw: "Wengine wanatumia hifadhi ya mtandao wako kwenye kifaa hiki: {others}. Kwa hivyo kifaa hiki lazima kibaki kwenye mtandao wako. Bado unaweza kutoka na kuacha kila kitu hapa."
+  th: "มีผู้อื่นใช้พื้นที่จัดเก็บของเครือข่ายคุณบนอุปกรณ์นี้: {others} อุปกรณ์นี้จึงต้องอยู่ในเครือข่ายของคุณต่อไป คุณยังออกจากระบบและเก็บทุกอย่างไว้ที่นี่ได้"
+  tr: "Ağınızın bu cihazdaki depolama alanını başkaları da kullanıyor: {others}. Bu yüzden bu cihazın ağınızda kalması gerekir. Yine de çıkış yapabilir ve her şeyi burada bırakabilirsiniz."
+  uk: "Сховищем вашої мережі на цьому пристрої користуються й інші: {others}. Тому цей пристрій має залишитися у вашій мережі. Ви все одно можете вийти й залишити все тут."
+  vi: "Bộ nhớ của mạng bạn trên thiết bị này còn được dùng bởi: {others}. Vì vậy thiết bị này phải ở lại trong mạng của bạn. Bạn vẫn có thể đăng xuất và để lại mọi thứ ở đây."
+  zh: "其他设备或用户正在使用此设备上的网络存储：{others}。因此此设备必须留在你的网络中。你仍可以退出登录，并把一切留在这里。"
+  zh-HK: "其他裝置或用戶正在使用此裝置上的網絡儲存空間：{others}。因此此裝置必須留在你的網絡中。你仍可以登出，並把一切留在這裡。"

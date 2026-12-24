@@ -1,0 +1,112 @@
+description: "Ends the list of who else uses a network's storage, after the devices whose names are known: \"nas, sam-phone and 1 more device\""
+source: "%1$d more devices"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} جهاز آخر"
+    one: "جهاز آخر"
+    two: "جهازان آخران"
+    few: "{count} أجهزة أخرى"
+    many: "{count} جهازًا آخر"
+    other: "{count} جهاز آخر"
+  cs:
+    one: "{count} další zařízení"
+    few: "{count} další zařízení"
+    many: "{count} dalšího zařízení"
+    other: "{count} dalších zařízení"
+  de:
+    one: "{count} weiteres Gerät"
+    other: "{count} weitere Geräte"
+  el:
+    one: "{count} ακόμη συσκευή"
+    other: "{count} ακόμη συσκευές"
+  en:
+    one: "{count} more device"
+    other: "{count} more devices"
+  es:
+    one: "{count} dispositivo más"
+    other: "{count} dispositivos más"
+  es-419:
+    one: "{count} dispositivo más"
+    other: "{count} dispositivos más"
+  es-MX:
+    one: "{count} dispositivo más"
+    other: "{count} dispositivos más"
+  fa:
+    one: "{count} دستگاه دیگر"
+    other: "{count} دستگاه دیگر"
+  fr:
+    one: "{count} autre appareil"
+    other: "{count} autres appareils"
+  he:
+    one: "עוד מכשיר אחד"
+    two: "עוד {count} מכשירים"
+    many: "עוד {count} מכשירים"
+    other: "עוד {count} מכשירים"
+  hi:
+    one: "{count} और डिवाइस"
+    other: "{count} और डिवाइस"
+  id:
+    other: "{count} perangkat lain"
+  it:
+    one: "{count} altro dispositivo"
+    other: "altri {count} dispositivi"
+  ja:
+    other: "ほか {count} 台のデバイス"
+  ko:
+    other: "다른 기기 {count}대"
+  nl:
+    one: "{count} ander apparaat"
+    other: "{count} andere apparaten"
+  pl:
+    one: "{count} inne urządzenie"
+    few: "{count} inne urządzenia"
+    many: "{count} innych urządzeń"
+    other: "{count} innego urządzenia"
+  pt:
+    one: "mais {count} dispositivo"
+    other: "mais {count} dispositivos"
+  pt-BR:
+    one: "mais {count} dispositivo"
+    other: "mais {count} dispositivos"
+  pt-PT:
+    one: "mais {count} dispositivo"
+    other: "mais {count} dispositivos"
+  ru:
+    one: "ещё {count} устройство"
+    few: "ещё {count} устройства"
+    many: "ещё {count} устройств"
+    other: "ещё {count} устройства"
+  sv:
+    one: "{count} enhet till"
+    other: "{count} enheter till"
+  sw:
+    one: "kifaa {count} zaidi"
+    other: "vifaa {count} zaidi"
+  th:
+    other: "อุปกรณ์อื่นอีก {count} เครื่อง"
+  tr:
+    one: "{count} cihaz daha"
+    other: "{count} cihaz daha"
+  uk:
+    one: "ще {count} пристрій"
+    few: "ще {count} пристрої"
+    many: "ще {count} пристроїв"
+    other: "ще {count} пристрою"
+  vi:
+    other: "{count} thiết bị khác"
+  zh:
+    other: "另外 {count} 台设备"
+  zh-HK:
+    other: "另外 {count} 部裝置"

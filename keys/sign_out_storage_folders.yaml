@@ -1,0 +1,112 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d folders"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} مجلد"
+    one: "مجلد واحد"
+    two: "مجلدان"
+    few: "{count} مجلدات"
+    many: "{count} مجلدًا"
+    other: "{count} مجلد"
+  cs:
+    one: "{count} složka"
+    few: "{count} složky"
+    many: "{count} složky"
+    other: "{count} složek"
+  de:
+    one: "{count} Ordner"
+    other: "{count} Ordner"
+  el:
+    one: "{count} φάκελος"
+    other: "{count} φάκελοι"
+  en:
+    one: "{count} folder"
+    other: "{count} folders"
+  es:
+    one: "{count} carpeta"
+    other: "{count} carpetas"
+  es-419:
+    one: "{count} carpeta"
+    other: "{count} carpetas"
+  es-MX:
+    one: "{count} carpeta"
+    other: "{count} carpetas"
+  fa:
+    one: "{count} پوشه"
+    other: "{count} پوشه"
+  fr:
+    one: "{count} dossier"
+    other: "{count} dossiers"
+  he:
+    one: "תיקייה אחת"
+    two: "{count} תיקיות"
+    many: "{count} תיקיות"
+    other: "{count} תיקיות"
+  hi:
+    one: "{count} फ़ोल्डर"
+    other: "{count} फ़ोल्डर"
+  id:
+    other: "{count} folder"
+  it:
+    one: "{count} cartella"
+    other: "{count} cartelle"
+  ja:
+    other: "{count} 個のフォルダ"
+  ko:
+    other: "폴더 {count}개"
+  nl:
+    one: "{count} map"
+    other: "{count} mappen"
+  pl:
+    one: "{count} folder"
+    few: "{count} foldery"
+    many: "{count} folderów"
+    other: "{count} folderu"
+  pt:
+    one: "{count} pasta"
+    other: "{count} pastas"
+  pt-BR:
+    one: "{count} pasta"
+    other: "{count} pastas"
+  pt-PT:
+    one: "{count} pasta"
+    other: "{count} pastas"
+  ru:
+    one: "{count} папка"
+    few: "{count} папки"
+    many: "{count} папок"
+    other: "{count} папки"
+  sv:
+    one: "{count} mapp"
+    other: "{count} mappar"
+  sw:
+    one: "folda {count}"
+    other: "folda {count}"
+  th:
+    other: "{count} โฟลเดอร์"
+  tr:
+    one: "{count} klasör"
+    other: "{count} klasör"
+  uk:
+    one: "{count} папка"
+    few: "{count} папки"
+    many: "{count} папок"
+    other: "{count} папки"
+  vi:
+    other: "{count} thư mục"
+  zh:
+    other: "{count} 个文件夹"
+  zh-HK:
+    other: "{count} 個資料夾"

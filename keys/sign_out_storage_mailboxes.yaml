@@ -1,0 +1,112 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d mailboxes"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} صندوق بريد"
+    one: "صندوق بريد واحد"
+    two: "صندوقا بريد"
+    few: "{count} صناديق بريد"
+    many: "{count} صندوق بريد"
+    other: "{count} صندوق بريد"
+  cs:
+    one: "{count} schránka"
+    few: "{count} schránky"
+    many: "{count} schránky"
+    other: "{count} schránek"
+  de:
+    one: "{count} Postfach"
+    other: "{count} Postfächer"
+  el:
+    one: "{count} γραμματοκιβώτιο"
+    other: "{count} γραμματοκιβώτια"
+  en:
+    one: "{count} mailbox"
+    other: "{count} mailboxes"
+  es:
+    one: "{count} buzón"
+    other: "{count} buzones"
+  es-419:
+    one: "{count} buzón"
+    other: "{count} buzones"
+  es-MX:
+    one: "{count} buzón"
+    other: "{count} buzones"
+  fa:
+    one: "{count} صندوق ایمیل"
+    other: "{count} صندوق ایمیل"
+  fr:
+    one: "{count} boîte mail"
+    other: "{count} boîtes mail"
+  he:
+    one: "תיבת דואר אחת"
+    two: "{count} תיבות דואר"
+    many: "{count} תיבות דואר"
+    other: "{count} תיבות דואר"
+  hi:
+    one: "{count} मेलबॉक्स"
+    other: "{count} मेलबॉक्स"
+  id:
+    other: "{count} kotak surat"
+  it:
+    one: "{count} casella di posta"
+    other: "{count} caselle di posta"
+  ja:
+    other: "{count} 個のメールボックス"
+  ko:
+    other: "메일함 {count}개"
+  nl:
+    one: "{count} mailbox"
+    other: "{count} mailboxen"
+  pl:
+    one: "{count} skrzynka pocztowa"
+    few: "{count} skrzynki pocztowe"
+    many: "{count} skrzynek pocztowych"
+    other: "{count} skrzynki pocztowej"
+  pt:
+    one: "{count} caixa de correio"
+    other: "{count} caixas de correio"
+  pt-BR:
+    one: "{count} caixa de correio"
+    other: "{count} caixas de correio"
+  pt-PT:
+    one: "{count} caixa de correio"
+    other: "{count} caixas de correio"
+  ru:
+    one: "{count} почтовый ящик"
+    few: "{count} почтовых ящика"
+    many: "{count} почтовых ящиков"
+    other: "{count} почтового ящика"
+  sv:
+    one: "{count} brevlåda"
+    other: "{count} brevlådor"
+  sw:
+    one: "kisanduku {count} cha barua"
+    other: "visanduku {count} vya barua"
+  th:
+    other: "{count} กล่องจดหมาย"
+  tr:
+    one: "{count} posta kutusu"
+    other: "{count} posta kutusu"
+  uk:
+    one: "{count} поштова скринька"
+    few: "{count} поштові скриньки"
+    many: "{count} поштових скриньок"
+    other: "{count} поштової скриньки"
+  vi:
+    other: "{count} hộp thư"
+  zh:
+    other: "{count} 个邮箱"
+  zh-HK:
+    other: "{count} 個郵箱"

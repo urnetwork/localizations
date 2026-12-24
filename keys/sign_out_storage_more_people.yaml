@@ -1,0 +1,112 @@
+description: "Ends the list of who else uses a network's storage, after the devices whose names are known: \"nas, sam-phone and 1 more person\""
+source: "%1$d more people"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} شخص آخر"
+    one: "شخص آخر"
+    two: "شخصان آخران"
+    few: "{count} أشخاص آخرين"
+    many: "{count} شخصًا آخر"
+    other: "{count} شخص آخر"
+  cs:
+    one: "{count} další osoba"
+    few: "{count} další osoby"
+    many: "{count} další osoby"
+    other: "{count} dalších osob"
+  de:
+    one: "{count} weitere Person"
+    other: "{count} weitere Personen"
+  el:
+    one: "{count} ακόμη άτομο"
+    other: "{count} ακόμη άτομα"
+  en:
+    one: "{count} more person"
+    other: "{count} more people"
+  es:
+    one: "{count} persona más"
+    other: "{count} personas más"
+  es-419:
+    one: "{count} persona más"
+    other: "{count} personas más"
+  es-MX:
+    one: "{count} persona más"
+    other: "{count} personas más"
+  fa:
+    one: "{count} نفر دیگر"
+    other: "{count} نفر دیگر"
+  fr:
+    one: "{count} autre personne"
+    other: "{count} autres personnes"
+  he:
+    one: "עוד אדם אחד"
+    two: "עוד {count} אנשים"
+    many: "עוד {count} אנשים"
+    other: "עוד {count} אנשים"
+  hi:
+    one: "{count} और व्यक्ति"
+    other: "{count} और लोग"
+  id:
+    other: "{count} orang lain"
+  it:
+    one: "{count} altra persona"
+    other: "altre {count} persone"
+  ja:
+    other: "ほか {count} 人"
+  ko:
+    other: "다른 사용자 {count}명"
+  nl:
+    one: "{count} andere persoon"
+    other: "{count} andere personen"
+  pl:
+    one: "{count} inna osoba"
+    few: "{count} inne osoby"
+    many: "{count} innych osób"
+    other: "{count} innej osoby"
+  pt:
+    one: "mais {count} pessoa"
+    other: "mais {count} pessoas"
+  pt-BR:
+    one: "mais {count} pessoa"
+    other: "mais {count} pessoas"
+  pt-PT:
+    one: "mais {count} pessoa"
+    other: "mais {count} pessoas"
+  ru:
+    one: "ещё {count} человек"
+    few: "ещё {count} человека"
+    many: "ещё {count} человек"
+    other: "ещё {count} человека"
+  sv:
+    one: "{count} person till"
+    other: "{count} personer till"
+  sw:
+    one: "mtu {count} zaidi"
+    other: "watu {count} zaidi"
+  th:
+    other: "คนอื่นอีก {count} คน"
+  tr:
+    one: "{count} kişi daha"
+    other: "{count} kişi daha"
+  uk:
+    one: "ще {count} особа"
+    few: "ще {count} особи"
+    many: "ще {count} осіб"
+    other: "ще {count} особи"
+  vi:
+    other: "{count} người khác"
+  zh:
+    other: "另外 {count} 人"
+  zh-HK:
+    other: "另外 {count} 人"

@@ -1,0 +1,112 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d vaults of saved logins"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} خزنة لبيانات الدخول المحفوظة"
+    one: "خزنة واحدة لبيانات الدخول المحفوظة"
+    two: "خزنتان لبيانات الدخول المحفوظة"
+    few: "{count} خزائن لبيانات الدخول المحفوظة"
+    many: "{count} خزنة لبيانات الدخول المحفوظة"
+    other: "{count} خزنة لبيانات الدخول المحفوظة"
+  cs:
+    one: "{count} trezor uložených přihlášení"
+    few: "{count} trezory uložených přihlášení"
+    many: "{count} trezoru uložených přihlášení"
+    other: "{count} trezorů uložených přihlášení"
+  de:
+    one: "{count} Tresor mit gespeicherten Anmeldungen"
+    other: "{count} Tresore mit gespeicherten Anmeldungen"
+  el:
+    one: "{count} θησαυροφυλάκιο αποθηκευμένων στοιχείων σύνδεσης"
+    other: "{count} θησαυροφυλάκια αποθηκευμένων στοιχείων σύνδεσης"
+  en:
+    one: "{count} vault of saved logins"
+    other: "{count} vaults of saved logins"
+  es:
+    one: "{count} bóveda de inicios de sesión guardados"
+    other: "{count} bóvedas de inicios de sesión guardados"
+  es-419:
+    one: "{count} bóveda de inicios de sesión guardados"
+    other: "{count} bóvedas de inicios de sesión guardados"
+  es-MX:
+    one: "{count} bóveda de inicios de sesión guardados"
+    other: "{count} bóvedas de inicios de sesión guardados"
+  fa:
+    one: "{count} گاوصندوق اطلاعات ورود ذخیره‌شده"
+    other: "{count} گاوصندوق اطلاعات ورود ذخیره‌شده"
+  fr:
+    one: "{count} coffre d’identifiants enregistrés"
+    other: "{count} coffres d’identifiants enregistrés"
+  he:
+    one: "כספת אחת של פרטי כניסה שמורים"
+    two: "{count} כספות של פרטי כניסה שמורים"
+    many: "{count} כספות של פרטי כניסה שמורים"
+    other: "{count} כספות של פרטי כניסה שמורים"
+  hi:
+    one: "सहेजे गए लॉगिन की {count} तिजोरी"
+    other: "सहेजे गए लॉगिन की {count} तिजोरियाँ"
+  id:
+    other: "{count} brankas info masuk tersimpan"
+  it:
+    one: "{count} cassaforte di accessi salvati"
+    other: "{count} casseforti di accessi salvati"
+  ja:
+    other: "保存したログイン情報の保管庫 {count} 個"
+  ko:
+    other: "저장된 로그인 정보 보관함 {count}개"
+  nl:
+    one: "{count} kluis met opgeslagen inloggegevens"
+    other: "{count} kluizen met opgeslagen inloggegevens"
+  pl:
+    one: "{count} sejf zapisanych loginów"
+    few: "{count} sejfy zapisanych loginów"
+    many: "{count} sejfów zapisanych loginów"
+    other: "{count} sejfu zapisanych loginów"
+  pt:
+    one: "{count} cofre de inícios de sessão guardados"
+    other: "{count} cofres de inícios de sessão guardados"
+  pt-BR:
+    one: "{count} cofre de logins salvos"
+    other: "{count} cofres de logins salvos"
+  pt-PT:
+    one: "{count} cofre de inícios de sessão guardados"
+    other: "{count} cofres de inícios de sessão guardados"
+  ru:
+    one: "{count} сейф с сохранёнными логинами"
+    few: "{count} сейфа с сохранёнными логинами"
+    many: "{count} сейфов с сохранёнными логинами"
+    other: "{count} сейфа с сохранёнными логинами"
+  sv:
+    one: "{count} valv med sparade inloggningar"
+    other: "{count} valv med sparade inloggningar"
+  sw:
+    one: "hazina {count} ya taarifa za kuingia zilizohifadhiwa"
+    other: "hazina {count} za taarifa za kuingia zilizohifadhiwa"
+  th:
+    other: "ตู้นิรภัยข้อมูลเข้าสู่ระบบที่บันทึกไว้ {count} ตู้"
+  tr:
+    one: "{count} kayıtlı giriş kasası"
+    other: "{count} kayıtlı giriş kasası"
+  uk:
+    one: "{count} сейф зі збереженими логінами"
+    few: "{count} сейфи зі збереженими логінами"
+    many: "{count} сейфів зі збереженими логінами"
+    other: "{count} сейфа зі збереженими логінами"
+  vi:
+    other: "{count} kho thông tin đăng nhập đã lưu"
+  zh:
+    other: "{count} 个已保存登录信息的保险库"
+  zh-HK:
+    other: "{count} 個已儲存登入資料的保險庫"
