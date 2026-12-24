@@ -1,6 +1,7 @@
 description: "Secrets found in a run and private input for an agent (T38 to T42): after a token’s kind: its last characters."
 source: "ends {tail}"
 platforms:
+  - linux
   - android
   - windows
   - apple
