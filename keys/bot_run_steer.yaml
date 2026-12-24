@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Read aloud for the send button while the agent works: the message reaches the agent after its current step, to change course."
 source: "Send now to steer"
 platforms:
+  - linux
   - android
   - windows
   - apple

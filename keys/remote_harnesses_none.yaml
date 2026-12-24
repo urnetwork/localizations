@@ -1,6 +1,7 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Shown under remote_harnesses_devices when the list is empty. ur is the command-line app's name: keep it as is."
 source: "None of your other devices is running ur."
 platforms:
+  - linux
   - android
   - windows
   - apple

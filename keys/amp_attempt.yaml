@@ -1,6 +1,7 @@
 description: "Bot amplifier controls and checked run results. Attempt."
 source: "Attempt {count}"
 platforms:
+  - linux
   - android
   - windows
   - apple

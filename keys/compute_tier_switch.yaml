@@ -1,6 +1,7 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Switching writes the first value tokens for the second value. Reading the current cache costs the third value. Cached so far · the fourth value"
 source: "Switching writes {tokens} tokens for {write}. Reading the current cache costs {read}. Cached so far · {share}"
 platforms:
+  - linux
   - android
   - windows
   - apple
@@ -16,7 +17,7 @@ placeholders:
   - name: share
     type: string
 localizations:
-  ar: "يكتب التبديل {tokens} رمز مقابل {write}. قراءة الذاكرة المؤقتة الحالية تكلف {read}. المخزّن حتى الآن · {share}"
+  ar: "يكتب التبديل {tokens} رمز مقابل {write}. قراءة الذاكرة المؤقتة الحالية تكلف {read}. المخزّن حتى الآن، {share}"
   cs: "Změna zapíše {tokens} tokenů za {write}. Čtení aktuální mezipaměti stojí {read}. Dosud v mezipaměti · {share}"
   de: "Beim Wechsel werden {tokens} Token für {write} geschrieben. Das Lesen des aktuellen Caches kostet {read}. Bisher im Cache · {share}"
   el: "Η αλλαγή γράφει {tokens} διακριτικά για {write}. Η ανάγνωση της τρέχουσας μνήμης κοστίζει {read}. Έως τώρα στην κρυφή μνήμη · {share}"
@@ -24,7 +25,7 @@ localizations:
   es: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
   es-419: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
   es-MX: "El cambio escribe {tokens} tokens por {write}. Leer la caché actual cuesta {read}. En caché hasta ahora · {share}"
-  fa: "با تغییر مدل، نوشتن {tokens} توکن {write} هزینه دارد. خواندن حافظهٔ نهان فعلی {read} هزینه دارد. ذخیره‌شده تا کنون · {share}"
+  fa: "با تغییر مدل، نوشتن {tokens} توکن {write} هزینه دارد. خواندن حافظهٔ نهان فعلی {read} هزینه دارد. ذخیره‌شده تا کنون، {share}"
   fr: "Le changement écrit {tokens} jetons pour {write}. La lecture du cache actuel coûte {read}. Part en cache · {share}"
   he: "המעבר כותב {tokens} אסימונים בעלות {write}. קריאת המטמון הנוכחי עולה {read}. במטמון עד כה · {share}"
   hi: "बदलने पर {tokens} टोकन लिखने की लागत {write} है। मौजूदा कैश पढ़ने की लागत {read} है। अब तक कैश में · {share}"

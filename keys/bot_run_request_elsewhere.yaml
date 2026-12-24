@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On a request card this screen cannot answer (such as connecting an account): the person can answer it on another device, or cancel it."
 source: "This can be answered on another device"
 platforms:
+  - linux
   - android
   - windows
   - apple

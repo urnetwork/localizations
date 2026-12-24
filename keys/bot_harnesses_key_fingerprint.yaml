@@ -1,6 +1,7 @@
 description: "Android Bot T2. Label for the SHA-256 fingerprint of the device SSH public key."
 source: "SHA-256 fingerprint"
 platforms:
+  - linux
   - android
   - windows
   - apple

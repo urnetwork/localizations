@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Last activity of an idle run. {time} is already formatted as a localized relative time."
 source: "active {time}"
 platforms:
+  - linux
   - android
   - windows
   - apple

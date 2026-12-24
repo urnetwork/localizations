@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run once the session's conversation was summarized: how many tokens (the units an AI model reads) the context held before, and about how many it holds now. {before} and {after} are numbers."
 source: "Context compacted from {before} to about {after} tokens"
 platforms:
+  - linux
   - android
   - windows
   - apple

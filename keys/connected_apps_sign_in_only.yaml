@@ -1,8 +1,12 @@
 description: "Connected apps (A5). The group of sites the person signed in to that charge nothing."
 source: "Sign-in only"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
   - site
+table: Sidecar
 localizations:
   ar: "تسجيل الدخول فقط"
   cs: "Jen přihlášení"

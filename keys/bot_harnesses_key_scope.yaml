@@ -1,6 +1,7 @@
 description: "Android Bot T2. Outbound Harness SSH purpose and limits of registration."
 source: "For outgoing connections to remote harnesses. Registration grants no access to other devices."
 platforms:
+  - linux
   - android
   - windows
   - apple

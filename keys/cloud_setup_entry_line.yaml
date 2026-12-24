@@ -2,6 +2,7 @@ description: "Burner's indexer setup (B10 in DESIGN-UI.md): under In your own cl
 source: "An indexer or an enclave in your Google Cloud or AWS account, billed there."
 platforms:
   - android
+  - windows
   - site
   - apple
 table: Sidecar

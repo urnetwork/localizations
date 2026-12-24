@@ -1,6 +1,7 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md): this device's harness has an agent at work. Also Android Bot Sessions (T9), in place of the action on the current session's row while its agent works. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses."
 source: "Working"
 platforms:
+  - linux
   - android
   - windows
   - apple

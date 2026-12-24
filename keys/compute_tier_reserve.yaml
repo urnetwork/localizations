@@ -1,6 +1,7 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Reserve this month · the first value for 30 days"
 source: "Reserve this month · {amount} for 30 days"
 platforms:
+  - linux
   - android
   - windows
   - apple
@@ -9,7 +10,7 @@ placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "احجز هذا الشهر · {amount} مقابل 30 يومًا"
+  ar: "احجز هذا الشهر، {amount} مقابل ثلاثين يومًا"
   cs: "Rezervovat tento měsíc · {amount} na 30 dní"
   de: "Diesen Monat reservieren · {amount} für 30 Tage"
   el: "Δέσμευση για τον μήνα · {amount} για 30 ημέρες"
@@ -17,7 +18,7 @@ localizations:
   es: "Reservar este mes · {amount} por 30 días"
   es-419: "Reservar este mes · {amount} por 30 días"
   es-MX: "Reservar este mes · {amount} por 30 días"
-  fa: "رزرو این ماه · {amount} برای ۳۰ روز"
+  fa: "رزرو این ماه، {amount} برای سی روز"
   fr: "Réserver ce mois · {amount} pour 30 jours"
   he: "שמירת סכום לחודש · {amount} ל־30 יום"
   hi: "इस महीने के लिए आरक्षित करें · 30 दिन के लिए {amount}"
