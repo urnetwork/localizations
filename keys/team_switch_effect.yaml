@@ -2,7 +2,9 @@ description: "Team (A3): what going to another of the person’s networks does h
 source: "This signs you out of {network} on this device. You can switch back."
 platforms:
   - android
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: network
     type: string

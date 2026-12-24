@@ -2,7 +2,9 @@ description: "Join a team (TM2): once the person has joined. Opening the team si
 source: "You’re in the team. This device gets access once someone there approves it."
 platforms:
   - android
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "أصبحت في الفريق. يحصل هذا الجهاز على وصول عندما يوافق عليه أحد أعضائه."
   cs: "Jste v týmu. Toto zařízení získá přístup, až ho tam někdo schválí."
