@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Part of the line under each of the agent's answers, after the AI model's name: the model is not in a TEE, so the company that runs it can read what is sent to it. TEE stays as written."
 source: "not in a TEE: the provider can read this"
 platforms:
+  - linux
   - android
   - apple
   - linux
