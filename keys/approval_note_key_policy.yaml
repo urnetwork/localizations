@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, under the request's name, where the person's approval key approves it and the computer's own unlock (Windows Hello, Touch ID, or the account's password) doesn't. The person is not to take the key for the unlock. Approval key: as in approval_key_title. The first sentence is approval_note_unlock_policy: the rules of the person's network, which its Admins set, take no unlock for a request like this one, or for any."
+source: "Your network’s rules don’t accept an unlock on this computer for this request. Your approval key on this computer approves this request."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "قواعد شبكتك لا تقبل فتح القفل على هذا الكمبيوتر لهذا الطلب. مفتاح الموافقة الخاص بك على هذا الكمبيوتر هو الذي يوافق على هذا الطلب."
+  cs: "Pravidla vaší sítě pro tuto žádost neuznávají odemknutí tohoto počítače. Tuto žádost schválí váš schvalovací klíč na tomto počítači."
+  de: "Nach den Regeln deines Netzwerks reicht für diese Anfrage das Entsperren an diesem Computer nicht aus. Diese Anfrage genehmigt dein Freigabeschlüssel auf diesem Computer."
+  el: "Οι κανόνες του δικτύου σας δεν δέχονται ξεκλείδωμα σε αυτόν τον υπολογιστή για αυτό το αίτημα. Αυτό το αίτημα το εγκρίνει το κλειδί έγκρισής σας σε αυτόν τον υπολογιστή."
+  en: "Your network’s rules don’t accept an unlock on this computer for this request. Your approval key on this computer approves this request."
+  es: "Las reglas de tu red no aceptan el desbloqueo de este ordenador para esta solicitud. Esta solicitud la aprueba tu llave de aprobación en este ordenador."
+  es-419: "Las reglas de tu red no aceptan el desbloqueo de esta computadora para esta solicitud. Esta solicitud la aprueba tu llave de aprobación en esta computadora."
+  es-MX: "Las reglas de tu red no aceptan el desbloqueo de esta computadora para esta solicitud. Esta solicitud la aprueba tu llave de aprobación en esta computadora."
+  fa: "قوانین شبکهٔ شما برای این درخواست باز کردن قفل این رایانه را نمی‌پذیرند. این درخواست را کلید تأیید شما در این رایانه تأیید می‌کند."
+  fr: "Les règles de votre réseau n’acceptent pas le déverrouillage de cet ordinateur pour cette demande. C’est votre clé d’approbation sur cet ordinateur qui approuve cette demande."
+  he: "הכללים של הרשת שלך לא מקבלים ביטול נעילה במחשב הזה עבור הבקשה הזו. מפתח האישור שלך במחשב הזה הוא שמאשר את הבקשה הזו."
+  hi: "आपके नेटवर्क के नियम इस अनुरोध के लिए इस कंप्यूटर को अनलॉक करना काफ़ी नहीं मानते। इस अनुरोध को इस कंप्यूटर पर मौजूद आपकी मंज़ूरी की कुंजी मंज़ूरी देती है।"
+  id: "Aturan jaringan Anda tidak menerima pembukaan kunci di komputer ini untuk permintaan ini. Permintaan ini disetujui oleh kunci persetujuan Anda di komputer ini."
+  it: "Le regole della tua rete non accettano lo sblocco di questo computer per questa richiesta. Questa richiesta viene approvata dalla tua chiave di approvazione su questo computer."
+  ja: "ネットワークのルールでは、このリクエストをこのコンピューターのロック解除で承認することはできません。このリクエストは、このコンピューターにある承認キーで承認します。"
+  ko: "네트워크 규칙상 이 요청은 이 컴퓨터의 잠금 해제로 승인할 수 없습니다. 이 요청은 이 컴퓨터에 있는 승인 키로 승인합니다."
+  nl: "De regels van je netwerk accepteren voor dit verzoek geen ontgrendeling op deze computer. Dit verzoek keur je goed met je goedkeuringssleutel op deze computer."
+  pl: "Zasady Twojej sieci nie uznają odblokowania na tym komputerze dla tej prośby. Tę prośbę zatwierdza Twój klucz zatwierdzania na tym komputerze."
+  pt: "As regras da sua rede não aceitam o desbloqueio neste computador para este pedido. Este pedido é aprovado pela sua chave de aprovação neste computador."
+  pt-BR: "As regras da sua rede não aceitam o desbloqueio neste computador para esta solicitação. Esta solicitação é aprovada pela sua chave de aprovação neste computador."
+  pt-PT: "As regras da sua rede não aceitam o desbloqueio neste computador para este pedido. Este pedido é aprovado pela sua chave de aprovação neste computador."
+  ru: "Правила вашей сети не принимают разблокировку на этом компьютере для этого запроса. Этот запрос одобряет ваш ключ подтверждения на этом компьютере."
+  sv: "Ditt nätverks regler godtar inte upplåsning på den här datorn för den här begäran. Den här begäran godkänns av din godkännandenyckel på den här datorn."
+  sw: "Kanuni za mtandao wako hazikubali kufungua kwenye kompyuta hii kwa ombi hili. Ombi hili linaidhinishwa na ufunguo wako wa idhini kwenye kompyuta hii."
+  th: "กฎของเครือข่ายของคุณไม่ยอมรับการปลดล็อกบนคอมพิวเตอร์เครื่องนี้สำหรับคำขอนี้ คำขอนี้อนุมัติด้วยคีย์อนุมัติของคุณบนคอมพิวเตอร์เครื่องนี้"
+  tr: "Ağınızın kuralları bu istek için bu bilgisayarda kilit açmayı kabul etmiyor. Bu isteği bu bilgisayardaki onay anahtarınız onaylar."
+  uk: "Правила вашої мережі не приймають розблокування на цьому комп’ютері для цього запиту. Цей запит схвалює ваш ключ підтвердження на цьому комп’ютері."
+  vi: "Quy tắc của mạng của bạn không chấp nhận việc mở khóa trên máy tính này cho yêu cầu này. Yêu cầu này được phê duyệt bằng khóa phê duyệt của bạn trên máy tính này."
+  zh: "你的网络规则不接受以解锁此电脑的方式批准此请求。此请求由此电脑上的批准密钥批准。"
+  zh-HK: "你的網絡規則不接受以解鎖此電腦的方式批准此請求。此請求由此電腦上的批准密鑰批准。"
