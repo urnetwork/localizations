@@ -1,6 +1,7 @@
 description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that was not carried out: it needed a secret such as a password from the person, and the device that runs the agent has no protected dialog for it, or no way to check that it is the person (no screen lock, fingerprint or passkey)."
 source: "The agent needed something private from you, and the device it runs on can’t ask for it safely."
 platforms:
+  - linux
   - android
 localizations:
   ar: "احتاج الوكيل إلى شيء سري منك، والجهاز الذي يعمل عليه لا يستطيع طلبه بأمان."

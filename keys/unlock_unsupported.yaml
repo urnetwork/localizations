@@ -1,7 +1,10 @@
-description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. The computer's system has no unlock that a program can ask for and check (UNLOCK_UNSUPPORTED)."
+description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. The computer's system has no unlock that a program can ask for and check (UNLOCK_UNSUPPORTED). Also in the Bot, over the list of sessions and in the list of devices (DESIGN-UI T2, T9): sessions of the person's other devices can't be opened from this computer, for the same reason."
 source: "URnetwork can’t ask for an unlock on this computer, so it can’t show this here."
 platforms:
+  - apple
   - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لا يمكن لـ URnetwork طلب فتح القفل على هذا الكمبيوتر، لذلك لا يمكنه عرض هذا هنا."
   cs: "URnetwork nemůže na tomto počítači požádat o odemknutí, takže to tady nemůže zobrazit."

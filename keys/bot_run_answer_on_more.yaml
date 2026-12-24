@@ -1,6 +1,7 @@
 description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. More than three can: {first} and {second} are the names of two of them, and the others are not named."
 source: "Answer on {first}, {second} or another of your devices"
 platforms:
+  - linux
   - android
 placeholders:
   - name: first

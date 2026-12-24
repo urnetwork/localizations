@@ -1,6 +1,7 @@
 description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that has not been carried out yet, while the agent goes on with other work: what the step waits for: a secret such as a password, which the person types into a dialog of its own (T42)."
 source: "Waits until you enter something private."
 platforms:
+  - linux
   - android
 localizations:
   ar: "في انتظار أن تُدخل شيئًا سريًا."
