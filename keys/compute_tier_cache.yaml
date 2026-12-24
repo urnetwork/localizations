@@ -2,13 +2,15 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Cached the 
 source: "Cached {share} · {writes} tokens written to cache"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: share
     type: string
   - name: writes
     type: string
 localizations:
-  ar: "المخزّن مؤقتًا {share} · كُتب {writes} رمز في الذاكرة المؤقتة"
+  ar: "المخزّن مؤقتًا {share}، كُتب {writes} رمز في الذاكرة المؤقتة"
   cs: "V mezipaměti {share} · Zapsáno tokenů {writes}"
   de: "Im Cache {share} · {writes} Token geschrieben"
   el: "Στην κρυφή μνήμη {share} · Γράφτηκαν {writes} διακριτικά"
@@ -16,7 +18,7 @@ localizations:
   es: "En caché {share} · {writes} tokens escritos en caché"
   es-419: "En caché {share} · {writes} tokens escritos en caché"
   es-MX: "En caché {share} · {writes} tokens escritos en caché"
-  fa: "ذخیره در حافظهٔ نهان {share} · {writes} توکن نوشته شد"
+  fa: "ذخیره در حافظهٔ نهان {share}، {writes} توکن نوشته شد"
   fr: "En cache {share} · {writes} jetons écrits en cache"
   he: "במטמון {share} · נכתבו {writes} אסימונים למטמון"
   hi: "कैश में {share} · कैश में {writes} टोकन लिखे गए"

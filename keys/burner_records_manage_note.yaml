@@ -2,6 +2,8 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Point DMARC at URnetwork. We’ll tighten the policy as reports confirm signed mail. We never lower it. Stop any time."
 platforms:
   - android
+  - windows
+  - site
   - apple
 table: Sidecar
 localizations:

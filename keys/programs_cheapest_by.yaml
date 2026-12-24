@@ -10,7 +10,7 @@ placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "الأرخص قبل الموعد النهائي · {duration} من البدء · توفير نحو {amount} لكل تشغيل"
+  ar: "الأرخص قبل الموعد النهائي، {duration} من البدء، توفير نحو {amount} لكل تشغيل"
   cs: "Nejlevněji do termínu · {duration} od spuštění · úspora asi {amount} na běh"
   de: "Am günstigsten bis zur Frist · {duration} ab Start · etwa {amount} weniger pro Lauf"
   el: "Φθηνότερα μέχρι τη λήξη · {duration} από την έναρξη · περίπου {amount} λιγότερα ανά εκτέλεση"
@@ -18,7 +18,7 @@ localizations:
   es: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
   es-419: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
   es-MX: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
-  fa: "ارزان‌ترین تا مهلت مقرر · {duration} از شروع · حدود {amount} کمتر در هر اجرا"
+  fa: "ارزان‌ترین تا مهلت مقرر، {duration} از شروع، حدود {amount} کمتر در هر اجرا"
   fr: "Le moins cher avant l’échéance · {duration} après le début · environ {amount} de moins par exécution"
   he: "הזול ביותר עד המועד האחרון · {duration} מההתחלה · כ־{amount} פחות לכל הפעלה"
   hi: "समय सीमा तक सबसे सस्ता · शुरू होने से {duration} · हर बार लगभग {amount} कम"

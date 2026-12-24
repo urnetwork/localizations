@@ -2,13 +2,15 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{provider} · {count} over budget since your answer"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string
   - name: count
     type: int
 localizations:
-  ar: "{provider} · التجاوزات منذ الرد {count}"
+  ar: "{provider}، التجاوزات منذ الرد {count}"
   cs: "{provider} · překročení od odpovědi {count}"
   de: "{provider} · {count} Überschreitungen seit deiner Antwort"
   el: "{provider} · {count} υπερβάσεις μετά την απάντηση"
@@ -16,7 +18,7 @@ localizations:
   es: "{provider} · {count} excesos desde la respuesta"
   es-419: "{provider} · {count} excesos desde la respuesta"
   es-MX: "{provider} · {count} excesos desde la respuesta"
-  fa: "{provider} · {count} بار عبور پس از پاسخ"
+  fa: "{provider}، {count} بار عبور پس از پاسخ"
   fr: "{provider} · {count} dépassements depuis la réponse"
   he: "{provider} · {count} חריגות מאז התשובה"
   hi: "{provider} · जवाब के बाद {count} बार अधिक"

@@ -2,8 +2,10 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "Last 7 days"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
-  ar: "آخر 7 أيام"
+  ar: "آخر سبعة أيام"
   cs: "Posledních 7 dní"
   de: "Letzte 7 Tage"
   el: "Τελευταίες 7 ημέρες"
@@ -11,7 +13,7 @@ localizations:
   es: "Últimos 7 días"
   es-419: "Últimos 7 días"
   es-MX: "Últimos 7 días"
-  fa: "۷ روز گذشته"
+  fa: "هفت روز گذشته"
   fr: "7 derniers jours"
   he: "7 הימים האחרונים"
   hi: "पिछले 7 दिन"

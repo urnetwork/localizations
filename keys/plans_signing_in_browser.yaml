@@ -2,13 +2,15 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "Finish signing in on the {company} page."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: company
     type: string
 localizations:
   ar: "أكمل تسجيل الدخول في صفحة {company}."
   cs: "Dokončete přihlášení na stránce {company}."
-  de: "Schließen Sie die Anmeldung auf der Seite von {company} ab."
+  de: "Schließe die Anmeldung auf der Seite von {company} ab."
   el: "Ολοκληρώστε τη σύνδεση στη σελίδα της {company}."
   en: "Finish signing in on the {company} page."
   es: "Termina de iniciar sesión en la página de {company}."

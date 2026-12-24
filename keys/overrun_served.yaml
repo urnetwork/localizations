@@ -2,13 +2,15 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Served {model} · Declared {declared}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string
   - name: declared
     type: string
 localizations:
-  ar: "المستخدم {model} · المعلن {declared}"
+  ar: "المستخدم {model}، المعلن {declared}"
   cs: "Použitý {model} · Ohlášený {declared}"
   de: "Genutzt {model} · Angegeben {declared}"
   el: "Χρησιμοποιήθηκε {model} · Δηλώθηκε {declared}"
@@ -16,7 +18,7 @@ localizations:
   es: "Usado {model} · Declarado {declared}"
   es-419: "Usado {model} · Declarado {declared}"
   es-MX: "Usado {model} · Declarado {declared}"
-  fa: "اجرا {model} · اعلام {declared}"
+  fa: "اجرا {model}، اعلام {declared}"
   fr: "Utilisé {model} · Déclaré {declared}"
   he: "בפועל {model} · הוצהר {declared}"
   hi: "इस्तेमाल {model} · घोषित {declared}"

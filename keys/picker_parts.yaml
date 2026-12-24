@@ -2,6 +2,8 @@ description: "The Bot model picker, T4, T47 to T49. What went into a measured sc
 source: "{price} per finished task · {success} success · {time} min"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: price
     type: string
@@ -10,7 +12,7 @@ placeholders:
   - name: time
     type: string
 localizations:
-  ar: "{price} لكل مهمة مكتملة · النجاح {success} · {time} د"
+  ar: "{price} لكل مهمة مكتملة، النجاح {success}، {time} د"
   cs: "{price} za dokončenou úlohu · úspěšnost {success} · {time} min"
   de: "{price} pro erledigter Aufgabe · {success} Erfolg · {time} Min."
   el: "{price} ανά ολοκληρωμένη εργασία · επιτυχία {success} · {time} λεπτά"
@@ -18,7 +20,7 @@ localizations:
   es: "{price} por tarea completada · éxito del {success} · {time} min"
   es-419: "{price} por tarea completada · éxito del {success} · {time} min"
   es-MX: "{price} por tarea completada · éxito del {success} · {time} min"
-  fa: "{price} برای هر کار تکمیل‌شده · موفقیت {success} · {time} دقیقه"
+  fa: "{price} برای هر کار تکمیل‌شده، موفقیت {success}، {time} دقیقه"
   fr: "{price} par tâche terminée · {success} de réussite · {time} min"
   he: "{price} למשימה שהושלמה · {success} הצלחה · {time} דקות"
   hi: "हर पूरे काम की लागत {price} · सफलता {success} · {time} मिनट"

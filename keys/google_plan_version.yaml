@@ -2,6 +2,8 @@ description: "Android account plans and the Google AI connection screen. Antigra
 source: "Antigravity {version}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: version
     type: string

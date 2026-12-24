@@ -1,0 +1,38 @@
+description: "On ur.io/app in a browser on a Mac, Windows or Linux computer, the page before the web app that suggests the desktop app. The main button; it leads to the install page of that system. {system} is Mac, Windows or Linux and is never translated."
+source: "Get the {system} app"
+platforms:
+  - site
+placeholders:
+  - name: system
+    type: string
+localizations:
+  ar: "احصل على تطبيق {system}"
+  cs: "Získat aplikaci pro {system}"
+  de: "{system}-App holen"
+  el: "Λήψη εφαρμογής για {system}"
+  en: "Get the {system} app"
+  es: "Obtener la app para {system}"
+  es-419: "Obtener la app para {system}"
+  es-MX: "Obtener la app para {system}"
+  fa: "دریافت برنامهٔ {system}"
+  fr: "Obtenir l’app pour {system}"
+  he: "להורדת האפליקציה ל-{system}"
+  hi: "{system} ऐप पाएँ"
+  id: "Dapatkan aplikasi {system}"
+  it: "Scarica l’app per {system}"
+  ja: "{system}アプリを入手"
+  ko: "{system} 앱 받기"
+  nl: "{system}-app downloaden"
+  pl: "Pobierz aplikację dla {system}"
+  pt: "Obter a app para {system}"
+  pt-BR: "Baixar o app para {system}"
+  pt-PT: "Obter a app para {system}"
+  ru: "Установить приложение для {system}"
+  sv: "Hämta {system}-appen"
+  sw: "Pata programu ya {system}"
+  th: "รับแอปสำหรับ {system}"
+  tr: "{system} uygulamasını al"
+  uk: "Отримати застосунок для {system}"
+  vi: "Tải ứng dụng {system}"
+  zh: "获取 {system} 应用"
+  zh-HK: "取得 {system} 應用程式"
