@@ -1,6 +1,7 @@
-description: "Shown when the device cannot send claims (no gas key on this host)."
+description: "Shown when the device cannot send claims (no gas key on this host). Linux and Windows."
 source: "Claiming is not available on this device yet."
 platforms:
+  - windows
   - linux
 localizations:
   ar: "المطالبة غير متاحة على هذا الجهاز بعد."
