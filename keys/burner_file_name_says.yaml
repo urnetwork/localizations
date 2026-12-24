@@ -1,0 +1,42 @@
+description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. In red on the sheet of a file that came with the email, above its Save button: the file's name ends as one format and its content is another. Both placeholders are short names of file formats, such as PDF or EXE."
+source: "Its name says {named}, but it’s really {format}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: named
+    type: string
+  - name: format
+    type: string
+localizations:
+  ar: "اسمه يقول {named}، لكنه في الحقيقة {format}."
+  cs: "Podle názvu je to {named}, ale ve skutečnosti je to {format}."
+  de: "Dem Namen nach ist es {named}, tatsächlich ist es {format}."
+  el: "Το όνομά του λέει {named}, αλλά στην πραγματικότητα είναι {format}."
+  en: "Its name says {named}, but it’s really {format}."
+  es: "Su nombre dice {named}, pero en realidad es {format}."
+  es-419: "Su nombre dice {named}, pero en realidad es {format}."
+  es-MX: "Su nombre dice {named}, pero en realidad es {format}."
+  fa: "نامش می‌گوید {named}، اما در واقع {format} است."
+  fr: "Son nom indique {named}, mais c’est en réalité {format}."
+  he: "לפי השם זה {named}, אבל בפועל זה {format}."
+  hi: "इसका नाम {named} बताता है, लेकिन असल में यह {format} है।"
+  id: "Namanya menyebut {named}, tetapi sebenarnya {format}."
+  it: "Il nome dice {named}, ma in realtà è {format}."
+  ja: "名前は {named} ですが、実際は {format} です。"
+  ko: "이름은 {named}(이)지만 실제로는 {format}입니다."
+  nl: "De naam zegt {named}, maar het is eigenlijk {format}."
+  pl: "Nazwa wskazuje {named}, ale w rzeczywistości to {format}."
+  pt: "O nome diz {named}, mas na verdade é {format}."
+  pt-BR: "O nome diz {named}, mas na verdade é {format}."
+  pt-PT: "O nome diz {named}, mas na verdade é {format}."
+  ru: "Судя по имени, это {named}, но на самом деле это {format}."
+  sv: "Namnet säger {named}, men det är egentligen {format}."
+  sw: "Jina lake linasema {named}, lakini kwa kweli ni {format}."
+  th: "ชื่อบอกว่าเป็น {named} แต่จริงๆ แล้วเป็น {format}"
+  tr: "Adı {named} diyor, ama aslında {format}."
+  uk: "За назвою це {named}, але насправді це {format}."
+  vi: "Tên tệp ghi {named}, nhưng thực ra là {format}."
+  zh: "文件名显示为 {named}，但实际是 {format}。"
+  zh-HK: "檔案名稱顯示為 {named}，但實際是 {format}。"

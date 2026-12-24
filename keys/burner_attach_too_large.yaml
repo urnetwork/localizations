@@ -1,0 +1,42 @@
+description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. In red above Send, after the person chose a file: it was not attached, since the files of the email would be too large together. {name} is the file's name. {size} is a size with its unit, such as 35 MB."
+source: "{name} isn’t attached. All files together can be up to {size}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "لم يُرفق {name}. الحد الأقصى لجميع الملفات معًا هو {size}."
+  cs: "Soubor {name} není připojen. Všechny soubory dohromady mohou mít nejvýš {size}."
+  de: "{name} ist nicht angehängt. Alle Dateien zusammen dürfen bis zu {size} groß sein."
+  el: "Το {name} δεν επισυνάφθηκε. Όλα τα αρχεία μαζί μπορούν να είναι έως {size}."
+  en: "{name} isn’t attached. All files together can be up to {size}."
+  es: "{name} no se adjuntó. Todos los archivos juntos pueden ocupar hasta {size}."
+  es-419: "{name} no se adjuntó. Todos los archivos juntos pueden ocupar hasta {size}."
+  es-MX: "{name} no se adjuntó. Todos los archivos juntos pueden ocupar hasta {size}."
+  fa: "{name} پیوست نشد. همه فایل‌ها با هم حداکثر {size} می‌توانند باشند."
+  fr: "{name} n’est pas joint. Tous les fichiers ensemble peuvent faire {size} au maximum."
+  he: "{name} לא צורף. כל הקבצים יחד יכולים להגיע עד {size}."
+  hi: "{name} अटैच नहीं हुई। सभी फ़ाइलें मिलाकर {size} तक हो सकती हैं।"
+  id: "{name} tidak dilampirkan. Semua file bersama-sama maksimal {size}."
+  it: "{name} non è allegato. Tutti i file insieme possono arrivare a {size}."
+  ja: "{name} は添付されていません。すべてのファイルの合計は最大 {size} です。"
+  ko: "{name} 파일이 첨부되지 않았습니다. 모든 파일의 합계는 최대 {size}입니다."
+  nl: "{name} is niet bijgevoegd. Alle bestanden samen mogen tot {size} groot zijn."
+  pl: "Plik {name} nie został dołączony. Wszystkie pliki razem mogą mieć do {size}."
+  pt: "{name} não foi anexado. Todos os ficheiros juntos podem ter até {size}."
+  pt-BR: "{name} não foi anexado. Todos os arquivos juntos podem ter até {size}."
+  pt-PT: "{name} não foi anexado. Todos os ficheiros juntos podem ter até {size}."
+  ru: "Файл {name} не прикреплён. Все файлы вместе могут занимать до {size}."
+  sv: "{name} är inte bifogad. Alla filer tillsammans får vara upp till {size}."
+  sw: "{name} haijaambatishwa. Faili zote pamoja zinaweza kuwa hadi {size}."
+  th: "ไม่ได้แนบ {name} ไฟล์ทั้งหมดรวมกันได้ไม่เกิน {size}"
+  tr: "{name} eklenmedi. Tüm dosyalar birlikte en fazla {size} olabilir."
+  uk: "Файл {name} не прикріплено. Усі файли разом можуть займати до {size}."
+  vi: "{name} chưa được đính kèm. Tổng tất cả tệp tối đa là {size}."
+  zh: "{name} 未添加。所有文件合计最大为 {size}。"
+  zh-HK: "{name} 未附加。所有檔案合計最大為 {size}。"
