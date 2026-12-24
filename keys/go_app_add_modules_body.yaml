@@ -1,0 +1,39 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What Add module does when the source uses several libraries that go.mod does not name, asked before: packages is the list of their names, with commas."
+source: "This adds the modules that have these packages to go.mod, and builds again: {packages}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: packages
+    type: string
+localizations:
+  ar: "يضيف هذا إلى go.mod الوحدات التي تحتوي على هذه الحزم، ويعيد البناء: {packages}"
+  cs: "Přidá do go.mod moduly, které obsahují tyto balíčky, a sestaví aplikaci znovu: {packages}"
+  de: "Das fügt die Module mit diesen Paketen zu go.mod hinzu und erstellt die App erneut: {packages}"
+  el: "Προσθέτει στο go.mod τις λειτουργικές μονάδες που περιέχουν αυτά τα πακέτα και δημιουργεί ξανά: {packages}"
+  en: "This adds the modules that have these packages to go.mod, and builds again: {packages}"
+  es: "Esto añade a go.mod los módulos que contienen estos paquetes y vuelve a compilar: {packages}"
+  es-419: "Esto agrega a go.mod los módulos que contienen estos paquetes y vuelve a compilar: {packages}"
+  es-MX: "Esto agrega a go.mod los módulos que contienen estos paquetes y vuelve a compilar: {packages}"
+  fa: "این کار ماژول‌هایی را که این بسته‌ها را دارند به go.mod اضافه می‌کند و دوباره می‌سازد: {packages}"
+  fr: "Cela ajoute à go.mod les modules qui contiennent ces paquets, puis relance la compilation : {packages}"
+  he: "המודולים שמכילים את החבילות האלה יתווספו ל-go.mod, והבנייה תתחיל שוב: {packages}"
+  hi: "इससे इन पैकेज वाले मॉड्यूल go.mod में जुड़ जाते हैं और फिर से बिल्ड होता है: {packages}"
+  id: "Ini menambahkan modul yang berisi paket berikut ke go.mod, lalu membangun lagi: {packages}"
+  it: "Aggiunge a go.mod i moduli che contengono questi pacchetti e compila di nuovo: {packages}"
+  ja: "次のパッケージを含むモジュールを go.mod に追加し、もう一度ビルドします: {packages}"
+  ko: "다음 패키지가 있는 모듈을 go.mod에 추가하고 다시 빌드합니다: {packages}"
+  nl: "Dit voegt de modules met deze pakketten toe aan go.mod en bouwt opnieuw: {packages}"
+  pl: "To dodaje do go.mod moduły zawierające te pakiety i buduje ponownie: {packages}"
+  pt: "Isto adiciona ao go.mod os módulos que contêm estes pacotes e compila de novo: {packages}"
+  pt-BR: "Isto adiciona ao go.mod os módulos que contêm estes pacotes e compila de novo: {packages}"
+  pt-PT: "Isto adiciona ao go.mod os módulos que contêm estes pacotes e compila de novo: {packages}"
+  ru: "Модули с этими пакетами будут добавлены в go.mod, и сборка начнётся снова: {packages}"
+  sv: "Det här lägger till modulerna med de här paketen i go.mod och bygger igen: {packages}"
+  sw: "Hii huongeza moduli zenye vifurushi hivi kwenye go.mod, kisha hujenga tena: {packages}"
+  th: "การดำเนินการนี้จะเพิ่มโมดูลที่มีแพ็กเกจเหล่านี้ลงใน go.mod แล้วบิลด์อีกครั้ง: {packages}"
+  tr: "Bu paketleri içeren modülleri go.mod dosyasına ekler ve tekrar derler: {packages}"
+  uk: "Модулі з цими пакетами буде додано до go.mod, і збирання почнеться знову: {packages}"
+  vi: "Thao tác này thêm các mô-đun chứa những gói này vào go.mod rồi dựng lại: {packages}"
+  zh: "这会将包含以下软件包的模块添加到 go.mod，然后再次构建：{packages}"
+  zh-HK: "這會將包含以下套件的模組加入 go.mod，然後再次建置：{packages}"

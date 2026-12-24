@@ -1,0 +1,39 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. No line has what was searched for, which is query."
+source: "No lines match “{query}”."
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: query
+    type: string
+localizations:
+  ar: "لا توجد أسطر تطابق “{query}”."
+  cs: "Hledání „{query}“ neodpovídá žádný řádek."
+  de: "Keine Zeile passt zu „{query}“."
+  el: "Καμία γραμμή δεν ταιριάζει με «{query}»."
+  en: "No lines match “{query}”."
+  es: "Ninguna línea coincide con «{query}»."
+  es-419: "Ninguna línea coincide con «{query}»."
+  es-MX: "Ninguna línea coincide con «{query}»."
+  fa: "هیچ خطی با «{query}» مطابقت ندارد."
+  fr: "Aucune ligne ne correspond à « {query} »."
+  he: "אין שורות שתואמות ל-“{query}”."
+  hi: "“{query}” से मेल खाने वाली कोई पंक्ति नहीं है।"
+  id: "Tidak ada baris yang cocok dengan “{query}”."
+  it: "Nessuna riga corrisponde a “{query}”."
+  ja: "「{query}」に一致する行はありません。"
+  ko: "“{query}”와(과) 일치하는 줄이 없습니다."
+  nl: "Geen regel komt overeen met “{query}”."
+  pl: "Żaden wiersz nie pasuje do „{query}”."
+  pt: "Nenhuma linha corresponde a “{query}”."
+  pt-BR: "Nenhuma linha corresponde a “{query}”."
+  pt-PT: "Nenhuma linha corresponde a “{query}”."
+  ru: "Нет строк по запросу «{query}»."
+  sv: "Ingen rad matchar ”{query}”."
+  sw: "Hakuna mstari unaolingana na “{query}”."
+  th: "ไม่มีบรรทัดที่ตรงกับ “{query}”"
+  tr: "“{query}” ile eşleşen satır yok."
+  uk: "Немає рядків за запитом «{query}»."
+  vi: "Không có dòng nào khớp với “{query}”."
+  zh: "没有与“{query}”匹配的行。"
+  zh-HK: "沒有符合「{query}」的行。"

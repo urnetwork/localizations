@@ -1,0 +1,39 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. An agent built it, by its name."
+source: "{agent} built this. It may do no more than that agent’s run until you allow it here."
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: agent
+    type: string
+localizations:
+  ar: "بنى {agent} هذا. لا يمكنه فعل أكثر مما يفعله تشغيل ذلك الوكيل حتى تسمح به هنا."
+  cs: "Toto sestavil(a) {agent}. Nesmí víc než běh tohoto agenta, dokud to tady nepovolíte."
+  de: "{agent} hat das erstellt. Es darf nicht mehr als der Lauf dieses Agenten, bis du es hier erlaubst."
+  el: "Αυτό το δημιούργησε ο {agent}. Δεν μπορεί να κάνει περισσότερα από την εκτέλεση αυτού του πράκτορα μέχρι να το επιτρέψετε εδώ."
+  en: "{agent} built this. It may do no more than that agent’s run until you allow it here."
+  es: "{agent} compiló esto. No puede hacer más que la ejecución de ese agente hasta que lo permitas aquí."
+  es-419: "{agent} compiló esto. No puede hacer más que la ejecución de ese agente hasta que lo permitas aquí."
+  es-MX: "{agent} compiló esto. No puede hacer más que la ejecución de ese agente hasta que lo permitas aquí."
+  fa: "این را {agent} ساخته است. تا وقتی اینجا اجازه ندهید، بیش از اجرای آن عامل کاری از آن برنمی‌آید."
+  fr: "{agent} a compilé ceci. Il ne peut rien faire de plus que l’exécution de cet agent tant que vous ne l’autorisez pas ici."
+  he: "{agent} בנה את זה. עד לאישור שלך כאן, מותר לו לא יותר מאשר להרצה של הסוכן ההוא."
+  hi: "इसे {agent} ने बनाया है। जब तक आप यहाँ अनुमति नहीं देते, यह उस एजेंट के रन से ज़्यादा कुछ नहीं कर सकता।"
+  id: "{agent} membangun ini. Ini tidak boleh melakukan lebih dari proses agen itu sampai Anda mengizinkannya di sini."
+  it: "{agent} l’ha compilata. Non può fare più dell’esecuzione di quell’agente finché non lo consenti qui."
+  ja: "{agent} がビルドしました。ここで許可するまで、そのエージェントの実行を超えることはできません。"
+  ko: "{agent}이(가) 빌드했습니다. 여기서 허용하기 전에는 그 에이전트의 실행보다 더 많은 일을 할 수 없습니다."
+  nl: "{agent} heeft dit gebouwd. Het mag niet meer dan de run van die agent, totdat je het hier toestaat."
+  pl: "{agent} to zbudował(a). Wolno temu nie więcej niż uruchomieniu tego agenta, dopóki nie pozwolisz na to tutaj."
+  pt: "{agent} compilou isto. Não pode fazer mais do que a execução desse agente até você permitir aqui."
+  pt-BR: "{agent} compilou isto. Não pode fazer mais do que a execução desse agente até você permitir aqui."
+  pt-PT: "{agent} compilou isto. Não pode fazer mais do que a execução desse agente até o permitir aqui."
+  ru: "Это собрал {agent}. Ему можно не больше, чем запуску этого агента, пока вы не разрешите это здесь."
+  sv: "{agent} byggde det här. Det får inte göra mer än den agentens körning förrän du tillåter det här."
+  sw: "{agent} alijenga hii. Haiwezi kufanya zaidi ya uendeshaji wa wakala huyo hadi uiruhusu hapa."
+  th: "{agent} เป็นผู้บิลด์ ไฟล์นี้ทำได้ไม่เกินการทำงานของเอเจนต์นั้นจนกว่าคุณจะอนุญาตที่นี่"
+  tr: "Bunu {agent} derledi. Siz burada izin verene kadar o aracının çalıştırmasından fazlasını yapamaz."
+  uk: "Це зібрав {agent}. Йому можна не більше, ніж запуску цього агента, доки ви не дозволите це тут."
+  vi: "{agent} đã dựng tệp này. Nó không được làm nhiều hơn lượt chạy của tác tử đó cho đến khi bạn cho phép tại đây."
+  zh: "这是 {agent} 构建的。在你于此处允许之前，它能做的不会超过该智能体的运行。"
+  zh-HK: "這是 {agent} 建置的。在你於此處允許之前，它能做的不會超過該代理程式的執行。"

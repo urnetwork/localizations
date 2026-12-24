@@ -1,0 +1,39 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What that does, while name runs."
+source: "{name} stops now. It asks again the next time it needs this."
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يتوقف {name} الآن. سيسأل مجددًا في المرة القادمة التي يحتاج فيها إلى هذا."
+  cs: "{name} se teď zastaví a zeptá se znovu, až to bude potřeba."
+  de: "{name} wird jetzt gestoppt und fragt wieder, wenn das nächste Mal etwas davon gebraucht wird."
+  el: "{name}: σταματά τώρα και θα ρωτήσει ξανά την επόμενη φορά που θα το χρειαστεί."
+  en: "{name} stops now. It asks again the next time it needs this."
+  es: "{name} se detiene ahora. Volverá a preguntar la próxima vez que lo necesite."
+  es-419: "{name} se detiene ahora. Volverá a preguntar la próxima vez que lo necesite."
+  es-MX: "{name} se detiene ahora. Volverá a preguntar la próxima vez que lo necesite."
+  fa: "{name} اکنون متوقف می‌شود و دفعهٔ بعد که به این نیاز داشته باشد دوباره می‌پرسد."
+  fr: "{name} s’arrête maintenant. La demande reviendra la prochaine fois que ce sera nécessaire."
+  he: "{name} תיעצר עכשיו ותשאל שוב בפעם הבאה שזה יידרש."
+  hi: "{name} अभी रुक जाता है। अगली बार ज़रूरत होने पर यह फिर पूछता है।"
+  id: "{name} berhenti sekarang. Aplikasi akan bertanya lagi saat berikutnya memerlukan ini."
+  it: "{name} si ferma ora. Lo chiederà di nuovo la prossima volta che serve."
+  ja: "{name} は今すぐ停止します。次に必要になると、また確認を求めます。"
+  ko: "{name}이(가) 지금 중지됩니다. 다음에 필요할 때 다시 묻습니다."
+  nl: "{name} stopt nu en vraagt het opnieuw als het weer nodig is."
+  pl: "{name} zatrzyma się teraz i zapyta ponownie, gdy będzie to potrzebne."
+  pt: "{name} para agora. O pedido volta na próxima vez que isto for necessário."
+  pt-BR: "{name} para agora. O pedido volta na próxima vez que isto for necessário."
+  pt-PT: "{name} para agora. O pedido volta da próxima vez que isto for necessário."
+  ru: "{name} сейчас остановится и спросит снова, когда это понадобится."
+  sv: "{name} stoppas nu och frågar igen nästa gång det behövs."
+  sw: "{name} inasimama sasa. Itauliza tena itakapohitaji hii."
+  th: "{name} จะหยุดตอนนี้ และจะถามอีกครั้งเมื่อต้องใช้ครั้งต่อไป"
+  tr: "{name} şimdi durur. Buna tekrar ihtiyaç duyduğunda yeniden sorar."
+  uk: "{name} зараз зупиниться і запитає знову, коли це знадобиться."
+  vi: "{name} dừng ngay bây giờ và sẽ hỏi lại vào lần tới khi cần."
+  zh: "{name} 会立即停止。下次需要时会再次询问。"
+  zh-HK: "{name} 會立即停止。下次需要時會再次詢問。"
