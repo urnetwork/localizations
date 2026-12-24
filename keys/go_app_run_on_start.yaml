@@ -1,0 +1,39 @@
+description: "Android Go apps (T77 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. The button of that sheet, for the device that is picked."
+source: "Run on {device}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "التشغيل على {device}"
+  cs: "Spustit na {device}"
+  de: "Auf {device} ausführen"
+  el: "Εκτέλεση σε {device}"
+  en: "Run on {device}"
+  es: "Ejecutar en {device}"
+  es-419: "Ejecutar en {device}"
+  es-MX: "Ejecutar en {device}"
+  fa: "اجرا روی {device}"
+  fr: "Exécuter sur {device}"
+  he: "הפעלה ב-{device}"
+  hi: "{device} पर चलाएँ"
+  id: "Jalankan di {device}"
+  it: "Esegui su {device}"
+  ja: "{device} で実行"
+  ko: "{device}에서 실행"
+  nl: "Uitvoeren op {device}"
+  pl: "Uruchom na {device}"
+  pt: "Executar em {device}"
+  pt-BR: "Executar em {device}"
+  pt-PT: "Executar em {device}"
+  ru: "Запустить на {device}"
+  sv: "Kör på {device}"
+  sw: "Endesha kwenye {device}"
+  th: "เรียกใช้บน {device}"
+  tr: "{device} üzerinde çalıştır"
+  uk: "Запустити на {device}"
+  vi: "Chạy trên {device}"
+  zh: "在 {device} 上运行"
+  zh-HK: "在 {device} 上執行"

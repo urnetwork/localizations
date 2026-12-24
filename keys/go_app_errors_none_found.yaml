@@ -1,0 +1,39 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. No error has what was searched for, which is query."
+source: "No errors match “{query}”."
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: query
+    type: string
+localizations:
+  ar: "لا توجد أخطاء تطابق “{query}”."
+  cs: "Hledání „{query}“ neodpovídá žádná chyba."
+  de: "Kein Fehler passt zu „{query}“."
+  el: "Κανένα σφάλμα δεν ταιριάζει με «{query}»."
+  en: "No errors match “{query}”."
+  es: "Ningún error coincide con «{query}»."
+  es-419: "Ningún error coincide con «{query}»."
+  es-MX: "Ningún error coincide con «{query}»."
+  fa: "هیچ خطایی با «{query}» مطابقت ندارد."
+  fr: "Aucune erreur ne correspond à « {query} »."
+  he: "אין שגיאות שתואמות ל-“{query}”."
+  hi: "“{query}” से मेल खाने वाली कोई गड़बड़ी नहीं है।"
+  id: "Tidak ada kesalahan yang cocok dengan “{query}”."
+  it: "Nessun errore corrisponde a “{query}”."
+  ja: "「{query}」に一致するエラーはありません。"
+  ko: "“{query}”와(과) 일치하는 오류가 없습니다."
+  nl: "Geen fout komt overeen met “{query}”."
+  pl: "Żaden błąd nie pasuje do „{query}”."
+  pt: "Nenhum erro corresponde a “{query}”."
+  pt-BR: "Nenhum erro corresponde a “{query}”."
+  pt-PT: "Nenhum erro corresponde a “{query}”."
+  ru: "Нет ошибок по запросу «{query}»."
+  sv: "Inget fel matchar ”{query}”."
+  sw: "Hakuna hitilafu inayolingana na “{query}”."
+  th: "ไม่มีข้อผิดพลาดที่ตรงกับ “{query}”"
+  tr: "“{query}” ile eşleşen hata yok."
+  uk: "Немає помилок за запитом «{query}»."
+  vi: "Không có lỗi nào khớp với “{query}”."
+  zh: "没有与“{query}”匹配的错误。"
+  zh-HK: "沒有符合「{query}」的錯誤。"
