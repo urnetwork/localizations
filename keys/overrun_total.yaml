@@ -2,6 +2,8 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Last 30 days · {count} over budget · {amount} total excess"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

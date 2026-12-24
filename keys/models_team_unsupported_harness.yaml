@@ -2,6 +2,8 @@ description: "The Team has excluded this harness provider. {name} is the name of
 source: "Your team doesn’t allow {name}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

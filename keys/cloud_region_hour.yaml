@@ -2,6 +2,8 @@ description: "A cloud region's list price for the machine. price is a formatted 
 source: "{price} an hour"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: price
     type: string
