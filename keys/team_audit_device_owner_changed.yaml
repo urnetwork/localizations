@@ -1,6 +1,7 @@
 description: "Team, the audit log. What an event was, as the title of its row."
 source: "Device’s owner changed"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تغيّر مالك الجهاز"

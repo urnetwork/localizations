@@ -1,6 +1,7 @@
 description: "Team, the audit log. An Owner or Admin disconnected an app that another member had connected."
 source: "A person’s app was disconnected"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تم فصل تطبيق أحد الأشخاص"

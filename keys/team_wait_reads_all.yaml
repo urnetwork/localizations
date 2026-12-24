@@ -1,6 +1,7 @@
 description: "The approval of the person's own new device, in a network of their own. What it can read once it is approved."
 source: "Whoever has that device can then read your mail, passwords and bot sessions."
 platforms:
+  - linux
   - android
 localizations:
   ar: "عندها يستطيع من يملك ذلك الجهاز قراءة بريدك وكلمات مرورك وجلسات البوت."

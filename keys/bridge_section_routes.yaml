@@ -1,6 +1,7 @@
 description: "Bridge (BR2, BR3). The group of subnets a device routes, and the devices of its local network."
 source: "Subnets and local devices"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الشبكات الفرعية والأجهزة المحلية"

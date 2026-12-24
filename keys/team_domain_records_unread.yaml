@@ -1,6 +1,7 @@
 description: "Team, domains (TM9). The DNS records this domain needs could not be read."
 source: "Its DNS records couldn’t be read."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّرت قراءة سجلات DNS الخاصة به."
