@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before a domain, the part of an email address after the @: mail to it could go through a server that can’t prove who it is."
+source: "Mail to"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "بريد إلى"
+  cs: "Pošta do domény"
+  de: "E-Mails an"
+  el: "Αλληλογραφία προς"
+  en: "Mail to"
+  es: "Correo para"
+  es-419: "Correo para"
+  es-MX: "Correo para"
+  fa: "ایمیل به"
+  fr: "Courriels vers"
+  he: "דואר אל"
+  hi: "इसे मेल"
+  id: "Surel ke"
+  it: "Posta verso"
+  ja: "メールの宛先ドメイン"
+  ko: "메일 받는 도메인"
+  nl: "Mail naar"
+  pl: "Poczta do"
+  pt: "Correio para"
+  pt-BR: "E-mails para"
+  pt-PT: "Correio para"
+  ru: "Почта для"
+  sv: "E-post till"
+  sw: "Barua kwenda"
+  th: "อีเมลถึง"
+  tr: "Posta alıcısı"
+  uk: "Пошта для"
+  vi: "Thư gửi đến"
+  zh: "发往的邮件域名"
+  zh-HK: "郵件寄往網域"
