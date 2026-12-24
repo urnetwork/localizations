@@ -2,6 +2,8 @@ description: "Team, audit log (TM7). The web addresses the log is sent to. Webho
 source: "Webhooks"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "الويب هوك"
   cs: "Webhooky"
