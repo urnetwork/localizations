@@ -2,8 +2,11 @@ description: "Feedback screen: label of the Send button while the feedback is be
 source: "Sending…"
 platforms:
   - android
+  - apple
   - windows
   - linux
+  - web
+  - site
 localizations:
   ar: "جارٍ الإرسال…"
   cs: "Odesílání…"
