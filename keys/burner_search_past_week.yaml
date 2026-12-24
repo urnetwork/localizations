@@ -1,9 +1,12 @@
 description: "Burner search (B5 in DESIGN-UI.md). A date filter over the preceding week."
 source: "Past week"
 platforms:
+  - linux
   - android
+  - site
   - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "الأسبوع الماضي"

@@ -1,7 +1,9 @@
 description: "A search in one of the app's lists found nothing: the member's files, the skills an AI agent can use, or the items of a step of its plan. The words that were searched."
 source: "Nothing matches “{query}”."
 platforms:
+  - linux
   - android
+  - windows
 placeholders:
   - name: query
     type: string

@@ -1,6 +1,7 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Accessible announcement while the program row is waiting for a status read."
 source: "Loading program status"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

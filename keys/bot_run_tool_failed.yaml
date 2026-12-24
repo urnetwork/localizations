@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Read aloud for the cross on a tool call's card: the tool ended on an error."
 source: "Failed"
 platforms:
+  - linux
   - android
   - windows
   - apple

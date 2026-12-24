@@ -2,6 +2,8 @@ description: "Android mail settings. The administrator can approve copying a sug
 source: "Approve and copy TXT value"
 platforms:
   - android
+  - windows
+  - site
   - apple
 table: Sidecar
 localizations:

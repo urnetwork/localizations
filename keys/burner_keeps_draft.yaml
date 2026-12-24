@@ -2,6 +2,8 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "If you leave, this waits in the Outbox while the app is open."
 platforms:
   - android
+  - windows
+  - site
   - apple
 table: Sidecar
 localizations:
