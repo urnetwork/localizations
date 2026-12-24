@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent work to do and watches it happen, like a terminal. A quiet line at the top of a run's text on a device that has not received all of it yet: earlier messages exist and are still on their way. \"Here\" is this device."
 source: "Earlier messages aren’t here yet"
 platforms:
+  - linux
   - android
   - site
   - windows

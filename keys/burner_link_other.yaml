@@ -2,6 +2,7 @@ description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab
 source: "The text says {named}, but this opens {opens}."
 platforms:
   - android
+  - linux
 placeholders:
   - name: named
     type: string

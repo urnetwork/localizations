@@ -2,6 +2,7 @@ description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab
 source: "Its name says {named}, but it’s really {format}."
 platforms:
   - android
+  - linux
 placeholders:
   - name: named
     type: string

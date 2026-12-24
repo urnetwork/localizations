@@ -3,6 +3,7 @@ source: "after {amount} refunded"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: amount

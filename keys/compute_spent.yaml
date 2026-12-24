@@ -3,6 +3,7 @@ source: "{amount} spent"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: amount

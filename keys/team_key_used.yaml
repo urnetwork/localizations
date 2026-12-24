@@ -3,6 +3,7 @@ source: "Used {uses} of {max}"
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: uses
     type: int

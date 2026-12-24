@@ -3,6 +3,7 @@ source: "This device may not open sessions on {device}."
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: device
     type: string

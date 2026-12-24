@@ -3,6 +3,7 @@ source: "About {price} a month at {cloud}’s list prices, billed by {cloud} to 
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: price

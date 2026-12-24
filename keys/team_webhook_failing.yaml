@@ -3,6 +3,7 @@ source: "Failing since {time}"
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: time
     type: string

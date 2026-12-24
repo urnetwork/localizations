@@ -3,6 +3,7 @@ source: "DNS records missing. Dropped {time}."
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: time
     type: string

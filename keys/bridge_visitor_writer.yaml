@@ -1,6 +1,7 @@
 description: "Android Bridge BR5. Only a configuration writer can change routes and invitations."
 source: "Only a configuration writer can change routes and invitations."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا يغيّر المسارات والدعوات إلا من يملك صلاحية كتابة الإعدادات."

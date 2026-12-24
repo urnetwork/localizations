@@ -3,6 +3,7 @@ source: "{provider} · {count} over budget since your answer"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: provider

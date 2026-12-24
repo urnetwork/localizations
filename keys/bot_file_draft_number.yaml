@@ -3,6 +3,7 @@ source: "Your draft {number}"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: number

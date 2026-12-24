@@ -3,6 +3,7 @@ source: "Finish signing in on the {company} page."
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: company
