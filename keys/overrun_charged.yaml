@@ -14,7 +14,7 @@ placeholders:
   - name: budget
     type: string
 localizations:
-  ar: "رسوم {provider} بلغت {amount}. التجاوز {over} · {budget}"
+  ar: "رسوم {provider} بلغت {amount}. التجاوز {over}، {budget}"
   cs: "{provider} účtoval {amount}. Navíc {over} · {budget}"
   de: "{provider} berechnete {amount}. {over} über Budget · {budget}"
   el: "Χρέωση {provider} {amount}. Υπέρβαση {over} · {budget}"
@@ -22,7 +22,7 @@ localizations:
   es: "{provider} cobró {amount}. Exceso de {over} · {budget}"
   es-419: "{provider} cobró {amount}. Exceso de {over} · {budget}"
   es-MX: "{provider} cobró {amount}. Exceso de {over} · {budget}"
-  fa: "هزینهٔ {provider} برابر {amount}. اضافه {over} · {budget}"
+  fa: "هزینهٔ {provider} برابر {amount}. اضافه {over}، {budget}"
   fr: "{provider} a facturé {amount}. Dépassement de {over} · {budget}"
   he: "{provider} חייב {amount}. חריגה של {over} · {budget}"
   hi: "{provider} ने {amount} लिए। {over} अतिरिक्त · {budget}"
