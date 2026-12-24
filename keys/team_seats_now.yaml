@@ -1,6 +1,8 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): after more seats were paid for."
 source: "Seats now: {count}"
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

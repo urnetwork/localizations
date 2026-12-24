@@ -1,6 +1,8 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): the button that removes seats from the next renewal on."
 source: "Remove seats"
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 localizations:
   ar: "إزالة مقاعد"
   cs: "Odebrat místa"
