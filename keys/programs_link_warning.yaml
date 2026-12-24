@@ -3,6 +3,10 @@ source: "Anyone with the link sees the program’s name, its description and you
 platforms:
   - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "كل من لديه الرابط يرى اسم البرنامج ووصفه واسم شبكتك. وحدهم أعضاء شبكتك الذين يسجّلون الدخول يمكنهم رؤية وكلائه واستيراده، ما دام جهاز موثّق يخدم الرابط."
   cs: "Kdokoli s odkazem uvidí název programu, jeho popis a název vaší sítě. Agenty programu uvidí a program mohou importovat jen přihlášení členové vaší sítě, dokud odkaz poskytuje ověřené zařízení."
