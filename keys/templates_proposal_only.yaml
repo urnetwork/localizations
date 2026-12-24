@@ -1,7 +1,9 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The member changed the program after this update was made, so the update can only be read, and not installed over those changes."
 source: "The program was changed since, so this update is a proposal to read. It can’t be installed."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "تغيّر البرنامج منذ ذلك الحين، لذا فإن هذا التحديث اقتراح للقراءة. لا يمكن تثبيته."
   cs: "Program byl od té doby změněn, takže tato aktualizace je návrh k přečtení. Nelze ji nainstalovat."

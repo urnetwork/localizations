@@ -1,0 +1,38 @@
+description: "Linux, App split rules: the name of an included app's launcher copy in the user's app menu. While any app is included, only apps opened from these launchers use the VPN. {app} is the app's own name. The suffix in parentheses must match app_split_include_launcher_note_linux, and parallel exclude_app_launcher_name."
+source: "{app} (VPN only)"
+platforms:
+  - linux
+placeholders:
+  - name: app
+    type: string
+localizations:
+  ar: "{app} (عبر VPN فقط)"
+  cs: "{app} (jen přes VPN)"
+  de: "{app} (nur über VPN)"
+  el: "{app} (μόνο μέσω VPN)"
+  en: "{app} (VPN only)"
+  es: "{app} (solo con VPN)"
+  es-419: "{app} (solo con VPN)"
+  es-MX: "{app} (solo con VPN)"
+  fa: "{app} (فقط از طریق VPN)"
+  fr: "{app} (VPN uniquement)"
+  he: "{app} (רק דרך VPN)"
+  hi: "{app} (केवल VPN से)"
+  id: "{app} (hanya lewat VPN)"
+  it: "{app} (solo tramite VPN)"
+  ja: "{app}（VPNのみ）"
+  ko: "{app} (VPN 전용)"
+  nl: "{app} (alleen via VPN)"
+  pl: "{app} (tylko przez VPN)"
+  pt: "{app} (somente pela VPN)"
+  pt-BR: "{app} (somente pela VPN)"
+  pt-PT: "{app} (apenas pela VPN)"
+  ru: "{app} (только через VPN)"
+  sv: "{app} (endast via VPN)"
+  sw: "{app} (kupitia VPN pekee)"
+  th: "{app} (ผ่าน VPN เท่านั้น)"
+  tr: "{app} (yalnızca VPN ile)"
+  uk: "{app} (лише через VPN)"
+  vi: "{app} (chỉ qua VPN)"
+  zh: "{app}（仅通过 VPN）"
+  zh-HK: "{app}（只經 VPN）"

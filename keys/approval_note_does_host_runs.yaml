@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, after the one that says what the push does: it changes build or test files, which the git host runs."
+source: "It changes files that tell the git host what to run."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "ويغيّر ملفات تحدد لخادم Git ما يشغّله."
+  cs: "Mění soubory, které serveru Git říkají, co má spustit."
+  de: "Er ändert Dateien, die dem Git-Server sagen, was er ausführen soll."
+  el: "Αλλάζει αρχεία που λένε στον διακομιστή Git τι να εκτελέσει."
+  en: "It changes files that tell the git host what to run."
+  es: "Cambia archivos que le dicen al servidor de Git qué ejecutar."
+  es-419: "Cambia archivos que le dicen al servidor de Git qué ejecutar."
+  es-MX: "Cambia archivos que le dicen al servidor de Git qué ejecutar."
+  fa: "فایل‌هایی را تغییر می‌دهد که به سرور Git می‌گویند چه چیزی اجرا کند."
+  fr: "Il modifie des fichiers qui disent au serveur Git ce qu’il doit exécuter."
+  he: "היא משנה קבצים שאומרים לשרת ה-Git מה להריץ."
+  hi: "यह उन फ़ाइलों को बदलता है जो Git सर्वर को बताती हैं कि क्या चलाना है।"
+  id: "Push ini mengubah berkas yang memberi tahu server Git apa yang harus dijalankan."
+  it: "Modifica file che dicono al server Git che cosa eseguire."
+  ja: "Gitサーバーに何を実行するかを伝えるファイルを変更します。"
+  ko: "Git 서버에 무엇을 실행할지 알려 주는 파일을 변경합니다."
+  nl: "Hij wijzigt bestanden die de Git-server zeggen wat hij moet uitvoeren."
+  pl: "Zmienia pliki, które mówią serwerowi Git, co uruchomić."
+  pt: "Altera ficheiros que dizem ao servidor Git o que executar."
+  pt-BR: "Ele altera arquivos que dizem ao servidor Git o que executar."
+  pt-PT: "Altera ficheiros que dizem ao servidor Git o que executar."
+  ru: "Он изменяет файлы, которые указывают серверу Git, что запускать."
+  sv: "Den ändrar filer som säger åt Git-servern vad den ska köra."
+  sw: "Inabadilisha faili zinazoiambia seva ya Git nini cha kuendesha."
+  th: "มีการเปลี่ยนไฟล์ที่บอกเซิร์ฟเวอร์ Git ว่าให้เรียกใช้อะไร"
+  tr: "Git sunucusuna ne çalıştıracağını söyleyen dosyaları değiştirir."
+  uk: "Він змінює файли, які кажуть серверу Git, що запускати."
+  vi: "Nó thay đổi các tệp cho máy chủ Git biết phải chạy gì."
+  zh: "它会更改告诉 Git 服务器要运行什么的文件。"
+  zh-HK: "它會更改告訴 Git 伺服器要執行甚麼的檔案。"

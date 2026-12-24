@@ -1,7 +1,9 @@
 description: "Android personal skill review, idle."
 source: "Stop after idle minutes"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "إيقاف بعد دقائق من الخمول"
   cs: "Zastavit po minutách nečinnosti"

@@ -1,7 +1,8 @@
 description: "Shown inline in the upgrade flow when a StoreKit purchase attempt throws (Shared/ViewModels/AppStoreSubscriptionManager.swift). Every purchase failure is shown to the user — a payment error they cannot see is one they will hit again. User cancellation is not an error and never shows this."
 source: "The purchase could not be completed. Please try again."
-platforms:
+deprecated:
   - apple
+platforms: []
 localizations:
   ar: "تعذّر إتمام عملية الشراء. يرجى المحاولة مرة أخرى."
   cs: "Nákup se nepodařilo dokončit. Zkuste to znovu."

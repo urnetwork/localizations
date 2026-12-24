@@ -1,7 +1,9 @@
 description: "A program's page on a phone. The button beside \"Agents\": opens a drawing of the program's agents, a box each, with a line for who starts whom and who sends whom messages."
 source: "Show graph"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "إظهار المخطط"
   cs: "Zobrazit diagram"

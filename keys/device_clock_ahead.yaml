@@ -1,0 +1,41 @@
+description: "Shown when URnetwork measured this device's clock more than 5 minutes ahead of the real time (sdk WindowStatus.DeviceClockWrong with a positive DeviceClockSkewMillis): as a banner while connected, and in place of the \"Can't reach URnetwork\" prompt when the connection stalls with device-clock-wrong. Where the platform allows, tapping it opens the system's date and time settings. {duration} is how far ahead, written by the platform's own duration formatter in the UI language, in full words, rounded to the minute (\"8 hours\", \"1 hour 12 minutes\"), and inserted as it comes: a translation places it where it needs no case ending (ru, uk, pl and cs give the difference as its own phrase)."
+source: "This device's clock is %@ ahead. Turn on setting the date and time automatically, then connect again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  ar: "ساعة هذا الجهاز متقدمة بمقدار {duration}. فعّل ضبط التاريخ والوقت تلقائيًا، ثم اتصل مجددًا."
+  cs: "Hodiny tohoto zařízení jdou napřed, rozdíl je {duration}. Zapněte automatické nastavení data a času a pak se znovu připojte."
+  de: "Die Uhr dieses Geräts geht {duration} vor. Schalte die automatische Einstellung von Datum und Uhrzeit ein und verbinde dich dann erneut."
+  el: "Το ρολόι αυτής της συσκευής πάει μπροστά κατά {duration}. Ενεργοποιήστε την αυτόματη ρύθμιση ημερομηνίας και ώρας και, στη συνέχεια, συνδεθείτε ξανά."
+  en: "This device's clock is {duration} ahead. Turn on setting the date and time automatically, then connect again."
+  es: "El reloj de este dispositivo va {duration} adelantado. Activa el ajuste automático de la fecha y la hora y luego vuelve a conectarte."
+  es-419: "El reloj de este dispositivo va {duration} adelantado. Activa la configuración automática de fecha y hora y luego vuelve a conectarte."
+  es-MX: "El reloj de este dispositivo va {duration} adelantado. Activa la configuración automática de fecha y hora y luego vuelve a conectarte."
+  fa: "ساعت این دستگاه {duration} جلو است. تنظیم خودکار تاریخ و زمان را روشن کنید، سپس دوباره متصل شوید."
+  fr: "L’horloge de cet appareil avance de {duration}. Activez le réglage automatique de la date et de l’heure, puis reconnectez-vous."
+  he: "השעון של המכשיר הזה מקדים ב-{duration}. הפעילו את ההגדרה האוטומטית של התאריך והשעה, ואז התחברו שוב."
+  hi: "इस डिवाइस की घड़ी {duration} आगे है। तारीख और समय अपने-आप सेट होने की सेटिंग चालू करें, फिर दोबारा कनेक्ट करें।"
+  id: "Jam perangkat ini lebih cepat {duration}. Aktifkan pengaturan tanggal dan waktu otomatis, lalu hubungkan lagi."
+  it: "L’orologio di questo dispositivo è avanti di {duration}. Attiva l’impostazione automatica di data e ora, poi riconnettiti."
+  ja: "このデバイスの時計が {duration} 進んでいます。日付と時刻の自動設定をオンにしてから、もう一度接続してください。"
+  ko: "이 기기의 시계가 {duration} 빠릅니다. 날짜 및 시간 자동 설정을 켠 다음 다시 연결하세요."
+  nl: "De klok van dit apparaat loopt {duration} voor. Zet het automatisch instellen van datum en tijd aan en maak daarna opnieuw verbinding."
+  pl: "Zegar tego urządzenia spieszy się – różnica to {duration}. Włącz automatyczne ustawianie daty i godziny, a potem połącz się ponownie."
+  pt: "O relógio deste dispositivo está {duration} adiantado. Ative o ajuste automático de data e hora e depois conecte-se de novo."
+  pt-BR: "O relógio deste dispositivo está {duration} adiantado. Ative o ajuste automático de data e hora e depois conecte-se de novo."
+  pt-PT: "O relógio deste dispositivo está {duration} adiantado. Ative a definição automática da data e hora e, depois, volte a ligar."
+  ru: "Часы этого устройства спешат, разница — {duration}. Включите автоматическую установку даты и времени, затем подключитесь снова."
+  sv: "Den här enhetens klocka går {duration} före. Slå på automatisk inställning av datum och tid och anslut sedan igen."
+  sw: "Saa ya kifaa hiki iko mbele kwa {duration}. Washa mpangilio wa tarehe na saa kiotomatiki, kisha unganisha tena."
+  th: "นาฬิกาของอุปกรณ์นี้เร็วไป {duration} เปิดการตั้งวันที่และเวลาอัตโนมัติ แล้วเชื่อมต่ออีกครั้ง"
+  tr: "Bu cihazın saati {duration} ileride. Tarih ve saatin otomatik olarak ayarlanmasını açın, ardından yeniden bağlanın."
+  uk: "Годинник цього пристрою поспішає, різниця — {duration}. Увімкніть автоматичне встановлення дати й часу, а потім підключіться знову."
+  vi: "Đồng hồ của thiết bị này đang nhanh {duration}. Hãy bật cài đặt ngày và giờ tự động, rồi kết nối lại."
+  zh: "此设备的时钟快了 {duration}。请开启自动设置日期和时间，然后重新连接。"
+  zh-HK: "此裝置的時鐘快了 {duration}。請開啟自動設定日期和時間，然後重新連線。"

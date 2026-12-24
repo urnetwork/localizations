@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a line’s value. After What it’s for. The command runs on another machine."
+source: "A command on that device gets what this run holds"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يحصل أمر على ذلك الجهاز على محتوى هذا التشغيل"
+  cs: "Příkaz na tom zařízení dostane obsah tohoto běhu"
+  de: "Ein Befehl auf jenem Gerät bekommt den Inhalt dieses Laufs"
+  el: "Μια εντολή σε εκείνη τη συσκευή παίρνει το περιεχόμενο αυτής της εκτέλεσης"
+  en: "A command on that device gets what this run holds"
+  es: "Un comando en ese dispositivo recibe el contenido de esta ejecución"
+  es-419: "Un comando en ese dispositivo recibe el contenido de esta ejecución"
+  es-MX: "Un comando en ese dispositivo recibe el contenido de esta ejecución"
+  fa: "دستوری در آن دستگاه محتوای این اجرا را می‌گیرد"
+  fr: "Une commande sur cet appareil reçoit le contenu de cette exécution"
+  he: "פקודה במכשיר ההוא מקבלת את תוכן ההרצה הזו"
+  hi: "उस डिवाइस पर एक कमांड को इस रन की सामग्री मिलेगी"
+  id: "Perintah di perangkat itu menerima isi proses ini"
+  it: "Un comando su quel dispositivo riceve il contenuto di questa esecuzione"
+  ja: "そのデバイスのコマンドがこの実行の内容を受け取る"
+  ko: "그 기기의 명령이 이 실행의 내용을 받음"
+  nl: "Een opdracht op dat apparaat krijgt de inhoud van deze run"
+  pl: "Polecenie na tamtym urządzeniu dostaje treść tego uruchomienia"
+  pt: "Um comando nesse dispositivo recebe o conteúdo desta execução"
+  pt-BR: "Um comando nesse dispositivo recebe o conteúdo desta execução"
+  pt-PT: "Um comando nesse dispositivo recebe o conteúdo desta execução"
+  ru: "Команда на том устройстве получит содержимое этого запуска"
+  sv: "Ett kommando på den enheten får körningens innehåll"
+  sw: "Amri kwenye kifaa hicho inapata yaliyomo kwenye uendeshaji huu"
+  th: "คำสั่งบนอุปกรณ์นั้นจะได้เนื้อหาของการทำงานนี้"
+  tr: "O cihazdaki bir komut bu çalıştırmanın içeriğini alır"
+  uk: "Команда на тому пристрої отримає вміст цього запуску"
+  vi: "Một lệnh trên thiết bị đó nhận nội dung của lần chạy này"
+  zh: "该设备上的命令会获得此次运行的内容"
+  zh-HK: "該裝置上的指令會取得這次執行的內容"

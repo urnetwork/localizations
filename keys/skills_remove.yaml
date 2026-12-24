@@ -1,7 +1,9 @@
 description: "Android personal skill review, remove."
 source: "Remove its enclave and setup snapshot. Your program history, branches and open pull requests stay."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "ستُحذف بيئته المعزولة ولقطة الإعداد. سيبقى سجل البرنامج والفروع وطلبات السحب المفتوحة."
   cs: "Odebere se enkláva a snímek nastavení. Historie programu, větve a otevřené žádosti o začlenění zůstanou."

@@ -1,7 +1,9 @@
 description: "Android personal skill review, cached."
 source: "Cached input per million tokens"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "الإدخال المخزّن مؤقتًا لكل مليون رمز"
   cs: "Vstup z mezipaměti za milion tokenů"

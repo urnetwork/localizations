@@ -1,7 +1,9 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. The label of a skill's version, which is a git commit's short name."
 source: "Version"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "الإصدار"
   cs: "Verze"

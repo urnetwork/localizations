@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before the names of changed files that tell the git host what to run, a build or a test."
+source: "Changed files that the git host runs"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "ملفات متغيرة يشغّلها خادم Git"
+  cs: "Změněné soubory, které spouští server Git"
+  de: "Geänderte Dateien, die der Git-Server ausführt"
+  el: "Αλλαγμένα αρχεία που εκτελεί ο διακομιστής Git"
+  en: "Changed files that the git host runs"
+  es: "Archivos modificados que ejecuta el servidor de Git"
+  es-419: "Archivos modificados que ejecuta el servidor de Git"
+  es-MX: "Archivos modificados que ejecuta el servidor de Git"
+  fa: "فایل‌های تغییرکرده‌ای که سرور Git اجرا می‌کند"
+  fr: "Fichiers modifiés que le serveur Git exécute"
+  he: "קבצים ששונו ושרת ה-Git מריץ"
+  hi: "बदली हुई फ़ाइलें जिन्हें Git सर्वर चलाता है"
+  id: "Berkas yang diubah dan dijalankan server Git"
+  it: "File modificati che il server Git esegue"
+  ja: "Gitサーバーが実行する変更ファイル"
+  ko: "Git 서버가 실행하는 변경된 파일"
+  nl: "Gewijzigde bestanden die de Git-server uitvoert"
+  pl: "Zmienione pliki, które uruchamia serwer Git"
+  pt: "Ficheiros alterados que o servidor Git executa"
+  pt-BR: "Arquivos alterados que o servidor Git executa"
+  pt-PT: "Ficheiros alterados que o servidor Git executa"
+  ru: "Изменённые файлы, которые запускает сервер Git"
+  sv: "Ändrade filer som Git-servern kör"
+  sw: "Faili zilizobadilishwa ambazo seva ya Git inaendesha"
+  th: "ไฟล์ที่เปลี่ยนซึ่งเซิร์ฟเวอร์ Git เรียกใช้"
+  tr: "Git sunucusunun çalıştırdığı değişen dosyalar"
+  uk: "Змінені файли, які запускає сервер Git"
+  vi: "Tệp đã thay đổi mà máy chủ Git chạy"
+  zh: "Git 服务器会运行的已更改文件"
+  zh-HK: "Git 伺服器會執行的已更改檔案"

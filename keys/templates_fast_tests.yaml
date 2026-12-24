@@ -1,7 +1,9 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The label of a row: the time a program's quick tests take."
 source: "Fast tests"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "الاختبارات السريعة"
   cs: "Rychlé testy"

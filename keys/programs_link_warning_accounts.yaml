@@ -2,6 +2,11 @@ description: "The Bot tab’s page that shares a program by link (T16 in DESIGN-
 source: "Anyone with the link sees the program’s name, its description and your network’s name. Anyone who signs in with a URnetwork account, in any network, can see its agents and import it, while a verified device serves the link."
 platforms:
   - android
+  - linux
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "كل من لديه الرابط يرى اسم البرنامج ووصفه واسم شبكتك. وكل من يسجّل الدخول بحساب URnetwork، في أي شبكة، يمكنه رؤية وكلائه واستيراده، ما دام جهاز موثّق يخدم الرابط."
   cs: "Kdokoli s odkazem uvidí název programu, jeho popis a název vaší sítě. Kdokoli se přihlásí účtem URnetwork, v jakékoli síti, uvidí agenty programu a může ho importovat, dokud odkaz poskytuje ověřené zařízení."

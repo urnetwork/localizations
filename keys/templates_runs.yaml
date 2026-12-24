@@ -1,7 +1,9 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The label of a row: how many runs a measurement is based on."
 source: "Runs measured"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "عمليات التشغيل المقيسة"
   cs: "Měřené běhy"

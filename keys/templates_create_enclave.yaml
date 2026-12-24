@@ -1,7 +1,9 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A state on a template's start page: a private cloud machine is being made for it."
 source: "Creating the enclave"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "جارٍ إنشاء البيئة المعزولة"
   cs: "Vytváření enklávy"

@@ -1,7 +1,9 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A button that starts a program now."
 source: "Run"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "تشغيل"
   cs: "Spustit"

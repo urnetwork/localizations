@@ -1,7 +1,9 @@
 description: "A program's page. A switch: tell this person, with a notification, when the program's goal is done or its run stops or fails."
 source: "Tell me when it finishes"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "أخبرني عند انتهائه"
   cs: "Upozornit mě, až skončí"

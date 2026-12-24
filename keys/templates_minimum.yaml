@@ -1,7 +1,9 @@
 description: "Android Programs private checks and evaluation report. Smallest detectable effect."
 source: "Smallest detectable effect"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "أصغر أثر قابل للكشف"
   cs: "Nejmenší zjistitelný účinek"

@@ -1,7 +1,9 @@
 description: "The Bot shows how these amplifiers affect a run. Retries."
 source: "When a check fails, the agent tries again with what went wrong, up to 3 times."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "عند فشل الفحص يحاول الوكيل من جديد مع سبب الفشل، حتى ثلاث مرات."
   cs: "Po neúspěšné kontrole agent využije zjištěnou chybu a zkusí to znovu až třikrát."

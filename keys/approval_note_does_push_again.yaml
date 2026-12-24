@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, the last: the session has had an answer to exactly this push before."
+source: "This session has asked for this same push before."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "سبق أن طلبت هذه الجلسة هذا الدفع نفسه."
+  cs: "Tato relace už o přesně tento push žádala."
+  de: "Diese Sitzung hat schon einmal um genau diesen Push gebeten."
+  el: "Αυτή η συνεδρία έχει ζητήσει ξανά ακριβώς αυτό το push."
+  en: "This session has asked for this same push before."
+  es: "Esta sesión ya pidió este mismo push antes."
+  es-419: "Esta sesión ya pidió este mismo push antes."
+  es-MX: "Esta sesión ya pidió este mismo push antes."
+  fa: "این نشست پیش‌تر هم دقیقاً همین push را خواسته است."
+  fr: "Cette session a déjà demandé exactement ce push."
+  he: "ההפעלה הזאת כבר ביקשה בדיוק את הדחיפה הזאת."
+  hi: "यह सत्र ठीक यही push पहले भी माँग चुका है।"
+  id: "Sesi ini sudah pernah meminta push yang persis sama."
+  it: "Questa sessione ha già chiesto questo stesso push."
+  ja: "このセッションは、まったく同じプッシュを以前にも求めています。"
+  ko: "이 세션은 전에도 똑같은 푸시를 요청했습니다."
+  nl: "Deze sessie heeft al eerder om precies deze push gevraagd."
+  pl: "Ta sesja prosiła już wcześniej o dokładnie ten push."
+  pt: "Esta sessão já pediu exatamente este push."
+  pt-BR: "Esta sessão já pediu exatamente este push antes."
+  pt-PT: "Esta sessão já pediu exatamente este push."
+  ru: "Этот сеанс уже просил ровно такой же push."
+  sv: "Den här sessionen har redan bett om exakt samma push."
+  sw: "Kipindi hiki kiliwahi kuomba push hii hii."
+  th: "เซสชันนี้เคยขอการพุชเดียวกันนี้มาก่อน"
+  tr: "Bu oturum tam olarak bu push’u daha önce de istedi."
+  uk: "Цей сеанс уже просив саме такий push."
+  vi: "Phiên này từng xin đúng lần push này."
+  zh: "此会话之前请求过完全相同的推送。"
+  zh-HK: "此工作階段之前曾要求完全相同的推送。"

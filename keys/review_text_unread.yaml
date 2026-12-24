@@ -1,7 +1,9 @@
 description: "A review the member reads before accepting something in the Bot tab (DESIGN-UI.md): it shows exactly what is accepted. A text the member must agree to could not be loaded, so the button to accept it is off."
 source: "Couldn’t load this text. It can’t be accepted before you’ve read it."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "تعذّر تحميل هذا النص. لا يمكن قبوله قبل أن تقرأه."
   cs: "Tento text se nepodařilo načíst. Nelze ho přijmout, dokud si ho nepřečtete."

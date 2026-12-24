@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, the first of a push that deletes a branch or a tag on the git host."
+source: "This push deletes a branch or a tag on the git host."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يحذف هذا الدفع فرعًا أو وسمًا على خادم Git."
+  cs: "Tento push maže větev nebo tag na serveru Git."
+  de: "Dieser Push löscht einen Branch oder ein Tag auf dem Git-Server."
+  el: "Αυτό το push διαγράφει έναν κλάδο ή μια ετικέτα στον διακομιστή Git."
+  en: "This push deletes a branch or a tag on the git host."
+  es: "Este push elimina una rama o una etiqueta en el servidor de Git."
+  es-419: "Este push elimina una rama o una etiqueta en el servidor de Git."
+  es-MX: "Este push elimina una rama o una etiqueta en el servidor de Git."
+  fa: "این push یک شاخه یا برچسب را روی سرور Git حذف می‌کند."
+  fr: "Ce push supprime une branche ou un tag sur le serveur Git."
+  he: "הדחיפה הזאת מוחקת ענף או תג בשרת ה-Git."
+  hi: "यह push Git सर्वर पर एक ब्रांच या टैग मिटाता है।"
+  id: "Push ini menghapus cabang atau tag di server Git."
+  it: "Questo push elimina un ramo o un tag sul server Git."
+  ja: "このプッシュは、Gitサーバーのブランチまたはタグを削除します。"
+  ko: "이 푸시는 Git 서버의 브랜치나 태그를 삭제합니다."
+  nl: "Deze push verwijdert een branch of een tag op de Git-server."
+  pl: "Ten push usuwa gałąź lub tag na serwerze Git."
+  pt: "Este push elimina um ramo ou uma tag no servidor Git."
+  pt-BR: "Este push exclui um ramo ou uma tag no servidor Git."
+  pt-PT: "Este push elimina um ramo ou uma tag no servidor Git."
+  ru: "Этот push удаляет ветку или тег на сервере Git."
+  sv: "Den här pushen tar bort en gren eller en tagg på Git-servern."
+  sw: "Push hii inafuta tawi au lebo kwenye seva ya Git."
+  th: "การพุชนี้ลบสาขาหรือแท็กบนเซิร์ฟเวอร์ Git"
+  tr: "Bu push, Git sunucusunda bir dalı veya etiketi siler."
+  uk: "Цей push видаляє гілку або тег на сервері Git."
+  vi: "Lần push này xóa một nhánh hoặc thẻ trên máy chủ Git."
+  zh: "此推送会删除 Git 服务器上的一个分支或标签。"
+  zh-HK: "此推送會刪除 Git 伺服器上的一個分支或標籤。"

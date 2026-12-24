@@ -3,6 +3,7 @@ source: "Includes {amount} of promotional credit, not for web search."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: amount
     type: string

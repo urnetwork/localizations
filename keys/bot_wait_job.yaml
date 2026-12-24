@@ -1,7 +1,9 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A background job and its identifier."
 source: "Job"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "مهمة"
   cs: "Úloha"

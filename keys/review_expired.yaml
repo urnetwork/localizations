@@ -1,7 +1,9 @@
 description: "A review the member reads before accepting something in the Bot tab (DESIGN-UI.md): it shows exactly what is accepted. The member read a review of a change and accepted it too late. Nothing was done."
 source: "This review is too old to act on. Review it again."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "هذه المراجعة قديمة جدًا ولا يمكن العمل بها. راجع مجددًا."
   cs: "Tato kontrola je příliš stará a nelze podle ní jednat. Zkontrolujte to znovu."

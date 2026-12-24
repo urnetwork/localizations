@@ -2,6 +2,7 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Served {model} · Declared {declared}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: model
     type: string

@@ -1,7 +1,9 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A run's result: how many problems were fixed and how many are left. Two numbers."
 source: "{count} fixed, {count2} left"
 platforms:
+  - linux
   - android
+  - windows
 placeholders:
   - name: count
     type: string

@@ -1,7 +1,9 @@
 description: "Android Programs. Consent to use a specific plan model for an agent in a derived program."
 source: "Use {model} for {agent} in {program} with my plan"
 platforms:
+  - linux
   - android
+  - windows
 placeholders:
   - name: model
     type: string

@@ -1,7 +1,9 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. The heading over the programs in the list that have no run now."
 source: "Not running"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "ليست قيد التشغيل"
   cs: "Neběží"

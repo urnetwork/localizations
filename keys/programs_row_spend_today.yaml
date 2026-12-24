@@ -3,6 +3,7 @@ source: "{amount} today"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: amount
     type: string

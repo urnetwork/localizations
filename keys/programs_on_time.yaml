@@ -1,7 +1,9 @@
 description: "Android T18. Use the normal interactive price on a scheduled run."
 source: "On time"
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "في الموعد"
   cs: "Včas"

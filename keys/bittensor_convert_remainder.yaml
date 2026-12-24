@@ -1,0 +1,41 @@
+description: "Convert SN25α to TAO screen, a note under the numbers: what would be left is so small that Bittensor sells it too. The amount comes with its unit, SN25α."
+source: "The other %@ converts too, because Bittensor doesn't keep a balance that small."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يُحوَّل المتبقي {amount} أيضًا، لأن Bittensor لا تحتفظ برصيد بهذا الصغر."
+  cs: "Převede se i zbývajících {amount}, protože Bittensor tak malý zůstatek neuchovává."
+  de: "Die übrigen {amount} werden auch umgewandelt, weil Bittensor kein so kleines Guthaben behält."
+  el: "Μετατρέπονται και τα υπόλοιπα {amount}, επειδή το Bittensor δεν διατηρεί τόσο μικρό υπόλοιπο."
+  en: "The other {amount} converts too, because Bittensor doesn't keep a balance that small."
+  es: "Los otros {amount} también se convierten, porque Bittensor no conserva un saldo tan pequeño."
+  es-419: "Los otros {amount} también se convierten, porque Bittensor no conserva un saldo tan pequeño."
+  es-MX: "Los otros {amount} también se convierten, porque Bittensor no conserva un saldo tan pequeño."
+  fa: "{amount} باقی‌مانده هم تبدیل می‌شود، چون Bittensor موجودی به این کمی را نگه نمی‌دارد."
+  fr: "Les {amount} restants sont convertis aussi, car Bittensor ne conserve pas un solde aussi petit."
+  he: "גם {amount} הנותרים מומרים, כי Bittensor לא שומרת יתרה כל כך קטנה."
+  hi: "बाकी {amount} भी बदला जाएगा, क्योंकि Bittensor इतना छोटा बैलेंस नहीं रखता।"
+  id: "Sisa {amount} juga dikonversi, karena Bittensor tidak menyimpan saldo sekecil itu."
+  it: "Anche gli altri {amount} vengono convertiti, perché Bittensor non mantiene un saldo così piccolo."
+  ja: "残りの {amount} も変換されます。Bittensor はこれほど少ない残高を保持しないためです。"
+  ko: "나머지 {amount}도 전환됩니다. Bittensor는 그렇게 적은 잔액을 유지하지 않기 때문입니다."
+  nl: "De overige {amount} wordt ook omgezet, omdat Bittensor zo'n klein saldo niet bewaart."
+  pl: "Pozostałe {amount} też zostanie zamienione, bo Bittensor nie przechowuje tak małego salda."
+  pt: "Os outros {amount} também são convertidos, porque a Bittensor não mantém um saldo tão pequeno."
+  pt-BR: "Os outros {amount} também são convertidos, porque a Bittensor não mantém um saldo tão pequeno."
+  pt-PT: "Os outros {amount} também são convertidos, porque a Bittensor não mantém um saldo tão pequeno."
+  ru: "Остальные {amount} тоже конвертируются, потому что Bittensor не хранит такой маленький баланс."
+  sv: "Övriga {amount} konverteras också, eftersom Bittensor inte behåller ett så litet saldo."
+  sw: "{amount} zinazobaki pia zitabadilishwa, kwa sababu Bittensor haiweki salio dogo kama hilo."
+  th: "อีก {amount} ที่เหลือจะแปลงด้วย เพราะ Bittensor ไม่เก็บยอดคงเหลือที่น้อยเช่นนั้น"
+  tr: "Kalan {amount} da dönüştürülür, çünkü Bittensor bu kadar küçük bir bakiyeyi tutmaz."
+  uk: "Решта {amount} теж конвертується, бо Bittensor не зберігає такий малий баланс."
+  vi: "Phần còn lại {amount} cũng được chuyển đổi, vì Bittensor không giữ số dư nhỏ như vậy."
+  zh: "其余 {amount} 也会一并转换，因为 Bittensor 不保留这么小的余额。"
+  zh-HK: "其餘 {amount} 也會一併轉換，因為 Bittensor 不保留這麼小的餘額。"

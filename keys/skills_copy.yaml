@@ -1,7 +1,9 @@
 description: "Android personal skill review, copy."
 source: "This creates a separate copy without Featured status or curated setup. Choose a new name and review every permission. The original stays unchanged."
 platforms:
+  - linux
   - android
+  - windows
 localizations:
   ar: "ينشئ هذا نسخة منفصلة بلا تمييز أو إعداد مختار. اختر اسمًا جديدًا وراجع كل إذن. لن يتغير الأصل."
   cs: "Vznikne samostatná kopie bez doporučení a připraveného nastavení. Zvolte nový název a prověřte všechna oprávnění. Originál se nezmění."
