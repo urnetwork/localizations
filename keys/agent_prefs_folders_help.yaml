@@ -1,6 +1,7 @@
 description: "Android T34, Agents settings for instructions, personal defaults and open work. Your files in these folders are indexed by name, so you can find them, and their repositories are checked for work that isn’t merged. Nothing outside them is read."
 source: "Your files in these folders are indexed by name, so you can find them, and their repositories are checked for work that isn’t merged. Nothing outside them is read."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تُفهرس الملفات في هذه المجلدات بالاسم للعثور عليها، وتُفحص مستودعاتها بحثًا عن عمل لم يُدمج. لا يُقرأ شيء خارجها."

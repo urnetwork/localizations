@@ -1,6 +1,7 @@
 description: "T34 Agents settings after a completed scan. {files} and {repositories} are exact, already formatted nonnegative counts. Either can be zero."
 source: "Files {files} · Repositories {repositories}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: files

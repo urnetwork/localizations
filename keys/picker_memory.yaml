@@ -1,6 +1,7 @@
 description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: in a model file's line: how much memory the device needs to run it. {size} is a size, such as 6 GB."
 source: "Needs {size} of memory"
 platforms:
+  - linux
   - android
   - apple
   - windows
