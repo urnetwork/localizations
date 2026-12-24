@@ -3,6 +3,8 @@ source: "About {price} a month"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: price
     type: string

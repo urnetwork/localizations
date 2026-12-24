@@ -2,7 +2,8 @@ description: "Account Team (A4): disabled upgrade button until a store-backed Te
 source: "Upgrade to Team"
 deprecated:
   - android
-platforms: []
+platforms:
+  - windows
 localizations:
   ar: "الترقية إلى Team"
   cs: "Upgradovat na Team"

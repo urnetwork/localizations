@@ -2,7 +2,9 @@ description: "The dialog in which an AI agent asks the person for a secret, such
 source: "This address looks like a well-known name, but it’s spelled differently."
 platforms:
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "يشبه هذا العنوان اسمًا معروفًا، لكنه مكتوب بطريقة مختلفة."
   cs: "Tato adresa vypadá jako známé jméno, ale píše se jinak."

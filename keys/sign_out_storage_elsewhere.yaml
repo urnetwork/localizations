@@ -1,0 +1,42 @@
+description: "Under \"Sign out?\": which of the person's other devices holds their network's storage. {device} is its name."
+source: "Your network’s storage is on {device}. It stays there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "مساحة تخزين شبكتك موجودة على {device}، وستبقى هناك."
+  cs: "Úložiště vaší sítě je na zařízení {device}. Zůstane tam."
+  de: "Der Speicher deines Netzwerks ist auf {device}. Er bleibt dort."
+  el: "Ο χώρος αποθήκευσης του δικτύου σας βρίσκεται στη συσκευή {device}. Μένει εκεί."
+  en: "Your network’s storage is on {device}. It stays there."
+  es: "El almacenamiento de tu red está en {device}. Se queda allí."
+  es-419: "El almacenamiento de tu red está en {device}. Se queda allí."
+  es-MX: "El almacenamiento de tu red está en {device}. Se queda allí."
+  fa: "فضای ذخیره‌سازی شبکهٔ شما روی {device} است. همان‌جا می‌ماند."
+  fr: "Le stockage de votre réseau se trouve sur {device}. Il y reste."
+  he: "האחסון של הרשת שלך נמצא ב-{device}. הוא נשאר שם."
+  hi: "आपके नेटवर्क का स्टोरेज {device} पर है। वह वहीं रहेगा।"
+  id: "Penyimpanan jaringan Anda ada di {device}. Tetap berada di sana."
+  it: "Lo spazio di archiviazione della tua rete è su {device}. Resta lì."
+  ja: "ネットワークのストレージは {device} にあります。そのまま残ります。"
+  ko: "네트워크의 저장소는 {device}에 있습니다. 거기에 그대로 남습니다."
+  nl: "De opslag van je netwerk staat op {device}. Die blijft daar."
+  pl: "Pamięć Twojej sieci jest na urządzeniu {device}. Zostaje tam."
+  pt: "O armazenamento da sua rede está em {device}. Continua lá."
+  pt-BR: "O armazenamento da sua rede está em {device}. Ele continua lá."
+  pt-PT: "O armazenamento da sua rede está em {device}. Continua lá."
+  ru: "Хранилище вашей сети находится на устройстве {device}. Оно останется там."
+  sv: "Ditt nätverks lagring finns på {device}. Den stannar där."
+  sw: "Hifadhi ya mtandao wako iko kwenye {device}. Inabaki huko."
+  th: "พื้นที่จัดเก็บของเครือข่ายคุณอยู่บน {device} และจะยังอยู่ที่นั่น"
+  tr: "Ağınızın depolama alanı {device} üzerinde. Orada kalır."
+  uk: "Сховище вашої мережі розташоване на пристрої {device}. Воно залишиться там."
+  vi: "Bộ nhớ của mạng bạn nằm trên {device}. Bộ nhớ vẫn ở đó."
+  zh: "你的网络存储在 {device} 上，会继续留在那里。"
+  zh-HK: "你的網絡儲存空間在 {device} 上，會繼續留在那裡。"

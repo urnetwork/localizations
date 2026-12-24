@@ -1,0 +1,42 @@
+description: "On the page \"Go back to the old device\", above the field for the recovery code: what is deleted. {date} is a day with the time, such as \"Dec 24, 10:53\". The network's storage is on URnetwork's servers here, so only what this device alone had is lost."
+source: "This deletes what this device has stored since {date}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يؤدي هذا إلى حذف ما خزّنه هذا الجهاز منذ {date}."
+  cs: "Tím se smaže to, co toto zařízení uložilo od {date}."
+  de: "Das löscht, was dieses Gerät seit {date} gespeichert hat."
+  el: "Έτσι διαγράφεται ό,τι έχει αποθηκεύσει αυτή η συσκευή από {date}."
+  en: "This deletes what this device has stored since {date}."
+  es: "Esto borra lo que este dispositivo ha guardado desde {date}."
+  es-419: "Esto borra lo que este dispositivo ha guardado desde {date}."
+  es-MX: "Esto borra lo que este dispositivo ha guardado desde {date}."
+  fa: "این کار آنچه را این دستگاه از {date} ذخیره کرده است حذف می‌کند."
+  fr: "Cela supprime ce que cet appareil a enregistré depuis {date}."
+  he: "הפעולה הזו מוחקת את מה שהמכשיר הזה שמר מאז {date}."
+  hi: "इससे वह सब मिट जाएगा जो इस डिवाइस ने {date} से सहेजा है।"
+  id: "Ini menghapus yang disimpan perangkat ini sejak {date}."
+  it: "Questo elimina ciò che questo dispositivo ha salvato da {date}."
+  ja: "これにより、{date} 以降にこのデバイスが保存した内容が削除されます。"
+  ko: "{date} 이후 이 기기가 저장한 내용이 삭제됩니다."
+  nl: "Dit verwijdert wat dit apparaat sinds {date} heeft opgeslagen."
+  pl: "To usunie wszystko, co to urządzenie zapisało od {date}."
+  pt: "Isto elimina o que este dispositivo guardou desde {date}."
+  pt-BR: "Isso exclui o que este dispositivo armazenou desde {date}."
+  pt-PT: "Isto elimina o que este dispositivo guardou desde {date}."
+  ru: "Это удалит всё, что это устройство сохранило с {date}."
+  sv: "Det här raderar det som den här enheten har sparat sedan {date}."
+  sw: "Hii inafuta kilichohifadhiwa na kifaa hiki tangu {date}."
+  th: "การทำเช่นนี้จะลบสิ่งที่อุปกรณ์นี้จัดเก็บไว้ตั้งแต่ {date}"
+  tr: "Bu işlem, bu cihazın {date} tarihinden beri depoladıklarını siler."
+  uk: "Це видалить усе, що цей пристрій зберіг із {date}."
+  vi: "Thao tác này xóa những gì thiết bị này đã lưu từ {date}."
+  zh: "这会删除此设备自 {date} 以来存储的内容。"
+  zh-HK: "這會刪除此裝置自 {date} 以來儲存的內容。"

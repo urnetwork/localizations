@@ -1,0 +1,41 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. A question to the person. name is the Go app, thing an email address."
+source: "{name} wants to send mail to {thing}."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  ar: "يريد {name} إرسال بريد إلى {thing}."
+  cs: "{name} chce poslat e-mail na {thing}."
+  de: "{name} möchte E-Mails an {thing} senden."
+  el: "{name}: ζητά αποστολή email προς {thing}."
+  en: "{name} wants to send mail to {thing}."
+  es: "{name} quiere enviar correo a {thing}."
+  es-419: "{name} quiere enviar correo a {thing}."
+  es-MX: "{name} quiere enviar correo a {thing}."
+  fa: "{name} می‌خواهد به {thing} ایمیل بفرستد."
+  fr: "{name} veut envoyer un e-mail à {thing}."
+  he: "{name} מבקשת לשלוח דואר אל {thing}."
+  hi: "{name} {thing} को मेल भेजना चाहता है।"
+  id: "{name} ingin mengirim email ke {thing}."
+  it: "{name} vuole inviare email a {thing}."
+  ja: "{name} が {thing} へのメール送信を求めています。"
+  ko: "{name}이(가) {thing}(으)로 메일을 보내려고 합니다."
+  nl: "{name} wil e-mail sturen naar {thing}."
+  pl: "{name} chce wysłać pocztę do {thing}."
+  pt: "{name} quer enviar e-mail para {thing}."
+  pt-BR: "{name} quer enviar e-mail para {thing}."
+  pt-PT: "{name} quer enviar e-mail para {thing}."
+  ru: "{name} хочет отправить письмо на {thing}."
+  sv: "{name} vill skicka e-post till {thing}."
+  sw: "{name} inataka kutuma barua pepe kwa {thing}."
+  th: "{name} ต้องการส่งอีเมลถึง {thing}"
+  tr: "{name}, {thing} adresine e-posta göndermek istiyor."
+  uk: "{name} хоче надіслати лист на {thing}."
+  vi: "{name} muốn gửi thư đến {thing}."
+  zh: "{name} 想要向 {thing} 发送邮件。"
+  zh-HK: "{name} 想傳送郵件至 {thing}。"

@@ -1,0 +1,14 @@
+description: "ur.io/app, on the free plan, \"Restore from an export\": of the checked export. The page can't say that nothing came after it"
+source: "This export was made on {date}. Everything newer will be gone."
+platforms:
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "أُنشئت هذه النسخة في {date}. سيضيع كل ما هو أحدث منها."
+  de: "Dieser Export ist vom {date}. Alles Neuere geht verloren."
+  en: "This export was made on {date}. Everything newer will be gone."
+  es: "Esta exportación es del {date}. Se perderá todo lo posterior."
+  ru: "Этот экспорт сделан {date}. Всё более новое будет потеряно."
+  zh: "此导出创建于 {date}。之后的所有内容都会丢失。"

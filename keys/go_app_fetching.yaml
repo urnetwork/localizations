@@ -1,0 +1,108 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What the build does now: it gets the modules, the libraries that the source uses."
+source: "Fetching {count} modules"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا وحدات لجلبها"
+    one: "جارٍ جلب وحدة واحدة"
+    two: "جارٍ جلب وحدتين"
+    few: "جارٍ جلب {count} وحدات"
+    many: "جارٍ جلب {count} وحدة"
+    other: "جارٍ جلب {count} وحدة"
+  cs:
+    one: "Stahuje se {count} modul"
+    few: "Stahují se {count} moduly"
+    many: "Stahuje se {count} modulu"
+    other: "Stahuje se {count} modulů"
+  de:
+    one: "{count} Modul wird geladen"
+    other: "{count} Module werden geladen"
+  el:
+    one: "Λήψη {count} λειτουργικής μονάδας"
+    other: "Λήψη {count} λειτουργικών μονάδων"
+  en:
+    one: "Fetching {count} module"
+    other: "Fetching {count} modules"
+  es:
+    one: "Descargando {count} módulo"
+    other: "Descargando {count} módulos"
+  es-419:
+    one: "Descargando {count} módulo"
+    other: "Descargando {count} módulos"
+  es-MX:
+    one: "Descargando {count} módulo"
+    other: "Descargando {count} módulos"
+  fa:
+    one: "در حال دریافت {count} ماژول"
+    other: "در حال دریافت {count} ماژول"
+  fr:
+    one: "Récupération de {count} module"
+    other: "Récupération de {count} modules"
+  he:
+    one: "מודול אחד בהורדה"
+    two: "שני מודולים בהורדה"
+    many: "{count} מודולים בהורדה"
+    other: "{count} מודולים בהורדה"
+  hi:
+    one: "{count} मॉड्यूल लाया जा रहा है"
+    other: "{count} मॉड्यूल लाए जा रहे हैं"
+  id:
+    other: "Mengambil {count} modul"
+  it:
+    one: "Recupero di {count} modulo"
+    other: "Recupero di {count} moduli"
+  ja:
+    other: "{count} 個のモジュールを取得中"
+  ko:
+    other: "모듈 {count}개 가져오는 중"
+  nl:
+    one: "{count} module ophalen"
+    other: "{count} modules ophalen"
+  pl:
+    one: "Pobieranie {count} modułu"
+    few: "Pobieranie {count} modułów"
+    many: "Pobieranie {count} modułów"
+    other: "Pobieranie {count} modułu"
+  pt:
+    one: "Baixando {count} módulo"
+    other: "Baixando {count} módulos"
+  pt-BR:
+    one: "Baixando {count} módulo"
+    other: "Baixando {count} módulos"
+  pt-PT:
+    one: "A obter {count} módulo"
+    other: "A obter {count} módulos"
+  ru:
+    one: "Загружается {count} модуль"
+    few: "Загружаются {count} модуля"
+    many: "Загружаются {count} модулей"
+    other: "Загружаются {count} модуля"
+  sv:
+    one: "Hämtar {count} modul"
+    other: "Hämtar {count} moduler"
+  sw:
+    one: "Inapata moduli {count}"
+    other: "Inapata moduli {count}"
+  th:
+    other: "กำลังดึงโมดูล {count} รายการ"
+  tr:
+    one: "{count} modül alınıyor"
+    other: "{count} modül alınıyor"
+  uk:
+    one: "Завантажується {count} модуль"
+    few: "Завантажуються {count} модулі"
+    many: "Завантажуються {count} модулів"
+    other: "Завантажуються {count} модуля"
+  vi:
+    other: "Đang tải {count} mô-đun"
+  zh:
+    other: "正在获取 {count} 个模块"
+  zh-HK:
+    other: "正在取得 {count} 個模組"

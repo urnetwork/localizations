@@ -1,0 +1,39 @@
+description: "Android Go apps (T76, T77 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. The network’s storage is on this device alone, a phone for example. devices are the other devices it runs on, by their names, joined such as “nas and dana-laptop”."
+source: "Its data is stored on this device. While this app is closed, what it saves waits, and it can read only what was kept on {devices}."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: devices
+    type: string
+localizations:
+  ar: "بياناته مخزّنة على هذا الجهاز. ما دام هذا التطبيق مغلقًا، ينتظر ما يحفظه، ولا يمكنه قراءة إلا ما حُفظ على {devices}."
+  cs: "Její data jsou uložená na tomto zařízení. Dokud je tato aplikace zavřená, to, co ukládá, čeká a číst může jen to, co zůstalo na {devices}."
+  de: "Ihre Daten liegen auf diesem Gerät. Solange diese App geschlossen ist, wartet, was sie speichert, und sie kann nur lesen, was auf {devices} aufbewahrt wurde."
+  el: "Τα δεδομένα της είναι αποθηκευμένα σε αυτή τη συσκευή. Όσο αυτή η εφαρμογή είναι κλειστή, ό,τι αποθηκεύει περιμένει και μπορεί να διαβάσει μόνο όσα διατηρήθηκαν σε {devices}."
+  en: "Its data is stored on this device. While this app is closed, what it saves waits, and it can read only what was kept on {devices}."
+  es: "Sus datos están guardados en este dispositivo. Mientras esta app esté cerrada, lo que guarda espera, y solo puede leer lo que se conservó en {devices}."
+  es-419: "Sus datos están guardados en este dispositivo. Mientras esta app esté cerrada, lo que guarda espera, y solo puede leer lo que se conservó en {devices}."
+  es-MX: "Sus datos están guardados en este dispositivo. Mientras esta app esté cerrada, lo que guarda espera, y solo puede leer lo que se conservó en {devices}."
+  fa: "داده‌های آن روی این دستگاه ذخیره شده است. تا وقتی این برنامه بسته است، آنچه ذخیره می‌کند منتظر می‌ماند و فقط آنچه را روی {devices} نگهداری شده می‌تواند بخواند."
+  fr: "Ses données sont stockées sur cet appareil. Tant que cette appli est fermée, ce qu’elle enregistre attend, et elle ne peut lire que ce qui a été conservé sur {devices}."
+  he: "הנתונים שלה שמורים במכשיר הזה. כל עוד האפליקציה הזאת סגורה, מה שהיא שומרת ממתין, והיא יכולה לקרוא רק את מה שנשמר ב-{devices}."
+  hi: "इसका डेटा इस डिवाइस पर रखा है। यह ऐप बंद रहने पर, यह जो सहेजता है वह इंतज़ार करता है, और यह केवल वही पढ़ सकता है जो {devices} पर रखा गया है।"
+  id: "Datanya disimpan di perangkat ini. Selama aplikasi ini tertutup, yang disimpannya menunggu, dan hanya yang tersimpan di {devices} yang dapat dibaca."
+  it: "I suoi dati sono salvati su questo dispositivo. Finché questa app è chiusa, ciò che salva attende, e può leggere solo ciò che è stato conservato su {devices}."
+  ja: "データはこのデバイスに保存されています。このアプリを閉じている間、保存する内容は待機し、読み取れるのは {devices} に残っているものだけです。"
+  ko: "데이터는 이 기기에 저장되어 있습니다. 이 앱이 닫혀 있는 동안 저장하는 내용은 대기하고 {devices}에 보관된 것만 읽을 수 있습니다."
+  nl: "De gegevens staan op dit apparaat. Zolang deze app gesloten is, wacht wat hij opslaat, en kan hij alleen lezen wat op {devices} is bewaard."
+  pl: "Jej dane są zapisane na tym urządzeniu. Gdy ta aplikacja jest zamknięta, to, co zapisuje, czeka, a czytać może tylko to, co zachowano na {devices}."
+  pt: "Os dados dele ficam neste dispositivo. Enquanto este app estiver fechado, o que ele salva espera, e ele só pode ler o que foi guardado em {devices}."
+  pt-BR: "Os dados dele ficam neste dispositivo. Enquanto este app estiver fechado, o que ele salva espera, e ele só pode ler o que foi guardado em {devices}."
+  pt-PT: "Os dados estão guardados neste dispositivo. Enquanto esta app estiver fechada, o que guarda fica à espera, e só pode ler o que ficou guardado em {devices}."
+  ru: "Его данные хранятся на этом устройстве. Пока это приложение закрыто, сохранённое ждёт, а прочитать можно только то, что осталось на {devices}."
+  sv: "Dess data lagras på den här enheten. Medan appen är stängd väntar det den sparar, och den kan bara läsa det som behållits på {devices}."
+  sw: "Data yake imehifadhiwa kwenye kifaa hiki. Programu hii ikiwa imefungwa, inachohifadhi husubiri, na inaweza kusoma tu kilichowekwa kwenye {devices}."
+  th: "ข้อมูลของแอปเก็บอยู่ในอุปกรณ์นี้ ระหว่างที่ปิดแอปนี้ สิ่งที่บันทึกจะรอไว้ และอ่านได้เฉพาะสิ่งที่เก็บไว้บน {devices}"
+  tr: "Verileri bu cihazda saklanıyor. Bu uygulama kapalıyken kaydettikleri bekler ve yalnızca {devices} üzerinde saklananları okuyabilir."
+  uk: "Його дані зберігаються на цьому пристрої. Поки цей застосунок закрито, збережене чекає, а прочитати можна лише те, що залишилося на {devices}."
+  vi: "Dữ liệu được lưu trên thiết bị này. Khi ứng dụng này đóng, những gì được lưu sẽ chờ, và chỉ có thể đọc những gì được giữ trên {devices}."
+  zh: "它的数据存储在此设备上。此应用关闭期间，它保存的内容会等待，并且只能读取保留在 {devices} 上的内容。"
+  zh-HK: "它的資料儲存在此裝置上。此應用程式關閉期間，它儲存的內容會等待，並且只能讀取保留在 {devices} 上的內容。"

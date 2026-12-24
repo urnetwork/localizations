@@ -1,0 +1,38 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): how many people wait for one."
+source: "Waiting for a seat: {count}"
+platforms:
+  - windows
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "بانتظار مقعد: {count}"
+  cs: "Čekají na místo: {count}"
+  de: "Warten auf einen Platz: {count}"
+  el: "Περιμένουν θέση: {count}"
+  en: "Waiting for a seat: {count}"
+  es: "Esperan una plaza: {count}"
+  es-419: "Esperan una plaza: {count}"
+  es-MX: "Esperan una plaza: {count}"
+  fa: "در انتظار جایگاه: {count}"
+  fr: "En attente d’une place : {count}"
+  he: "ממתינים למקום: {count}"
+  hi: "सीट का इंतज़ार: {count}"
+  id: "Menunggu kursi: {count}"
+  it: "In attesa di un posto: {count}"
+  ja: "席待ち: {count}"
+  ko: "좌석 대기 중: {count}"
+  nl: "Wachten op een plaats: {count}"
+  pl: "Czekają na miejsce: {count}"
+  pt: "À espera de um lugar: {count}"
+  pt-BR: "Esperando um lugar: {count}"
+  pt-PT: "À espera de um lugar: {count}"
+  ru: "Ждут места: {count}"
+  sv: "Väntar på en plats: {count}"
+  sw: "Wanasubiri nafasi: {count}"
+  th: "รอที่นั่ง: {count}"
+  tr: "Koltuk bekleyen: {count}"
+  uk: "Чекають на місце: {count}"
+  vi: "Đang chờ chỗ: {count}"
+  zh: "等待席位：{count}"
+  zh-HK: "等候席位：{count}"
