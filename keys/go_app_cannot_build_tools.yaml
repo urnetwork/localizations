@@ -1,0 +1,40 @@
+description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. Stands where the Build button would be. This version of the app, or of the site, came without the compiler. A file that another device built still runs here."
+source: "This version can’t build Go apps. Build on another device."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "لا يمكن لهذا الإصدار بناء تطبيقات Go. ابنِ على جهاز آخر."
+  cs: "Tato verze neumí sestavovat aplikace Go. Sestavujte na jiném zařízení."
+  de: "Diese Version kann keine Go-Apps bauen. Baue auf einem anderen Gerät."
+  el: "Αυτή η έκδοση δεν μπορεί να δημιουργήσει εφαρμογές Go. Χρησιμοποιήστε άλλη συσκευή."
+  en: "This version can’t build Go apps. Build on another device."
+  es: "Esta versión no puede compilar apps de Go. Compila en otro dispositivo."
+  es-419: "Esta versión no puede compilar apps de Go. Compila en otro dispositivo."
+  es-MX: "Esta versión no puede compilar apps de Go. Compila en otro dispositivo."
+  fa: "این نسخه نمی‌تواند برنامه‌های Go بسازد. روی دستگاه دیگری بسازید."
+  fr: "Cette version ne peut pas compiler d’applis Go. Compilez sur un autre appareil."
+  he: "הגרסה הזו לא יכולה לבנות אפליקציות Go. יש לבנות במכשיר אחר."
+  hi: "यह वर्शन Go ऐप बिल्ड नहीं कर सकता। दूसरे डिवाइस पर बिल्ड करें।"
+  id: "Versi ini tidak dapat membangun aplikasi Go. Bangun di perangkat lain."
+  it: "Questa versione non può compilare app Go. Compila su un altro dispositivo."
+  ja: "このバージョンでは Go アプリをビルドできません。別のデバイスでビルドしてください。"
+  ko: "이 버전에서는 Go 앱을 빌드할 수 없습니다. 다른 기기에서 빌드하세요."
+  nl: "Deze versie kan geen Go-apps bouwen. Bouw op een ander apparaat."
+  pl: "Ta wersja nie może budować aplikacji Go. Buduj na innym urządzeniu."
+  pt: "Esta versão não consegue compilar apps Go. Compile em outro dispositivo."
+  pt-BR: "Esta versão não consegue compilar apps Go. Compile em outro dispositivo."
+  pt-PT: "Esta versão não consegue compilar apps Go. Compile noutro dispositivo."
+  ru: "Эта версия не может собирать приложения Go. Собирайте на другом устройстве."
+  sv: "Den här versionen kan inte bygga Go-appar. Bygg på en annan enhet."
+  sw: "Toleo hili haliwezi kujenga programu za Go. Jenga kwenye kifaa kingine."
+  th: "เวอร์ชันนี้บิลด์แอป Go ไม่ได้ โปรดบิลด์บนอุปกรณ์อื่น"
+  tr: "Bu sürüm Go uygulamalarını derleyemez. Başka bir cihazda derleyin."
+  uk: "Ця версія не може збирати застосунки Go. Збирайте на іншому пристрої."
+  vi: "Phiên bản này không thể dựng ứng dụng Go. Hãy dựng trên thiết bị khác."
+  zh: "此版本无法构建 Go 应用。请在其他设备上构建。"
+  zh-HK: "此版本無法建置 Go 應用程式。請在其他裝置上建置。"
