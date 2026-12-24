@@ -3,6 +3,8 @@ source: "No programs match “{query}”."
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: query
     type: string

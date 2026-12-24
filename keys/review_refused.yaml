@@ -1,7 +1,10 @@
 description: "A review the member reads before accepting something in the Bot tab (DESIGN-UI.md): it shows exactly what is accepted. The change was refused because an entered value isn't valid. Nothing was done."
 source: "This can’t be done as it is. Check what you entered."
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يمكن تنفيذ هذا بوضعه الحالي. تحقّق مما أدخلته."
   cs: "Takto to nejde. Zkontrolujte, co jste zadali."

@@ -1,7 +1,10 @@
 description: "Developer screen: the automatic IP family option."
 source: "Automatic"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تلقائي"
   cs: "Automaticky"

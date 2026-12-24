@@ -1,7 +1,10 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. About a problem a program found: a draft pull request with the fix is open on the code host."
 source: "A draft pull request is open for it"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يوجد لها طلب سحب مفتوح كمسودة"
   cs: "Je pro to otevřený koncept žádosti o začlenění"

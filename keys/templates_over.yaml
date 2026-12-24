@@ -1,7 +1,10 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. Beside a measured time: it is longer than the limit."
 source: "Over the limit"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تجاوز الحد"
   cs: "Nad limitem"
