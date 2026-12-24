@@ -1,0 +1,38 @@
+description: "Account, Storage, on a computer whose files were restored from a backup without the keys, which the backup never holds."
+source: "This computer’s storage came back from its backup, but its keys didn’t. Your recovery brings them back; without it, this storage can’t be read."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "عاد تخزين هذا الكمبيوتر من نسخته الاحتياطية، لكن مفاتيحه لم تعد. يعيدها الاسترداد، ومن دونه لا يمكن قراءة هذا التخزين."
+  cs: "Úložiště tohoto počítače se vrátilo ze zálohy, ale jeho klíče ne. Vrátí je obnovení. Bez něj toto úložiště nepůjde přečíst."
+  de: "Der Speicher dieses Computers kam aus der Sicherung zurück, seine Schlüssel nicht. Deine Wiederherstellung bringt sie zurück. Ohne sie ist dieser Speicher nicht lesbar."
+  el: "Ο χώρος του υπολογιστή επανήλθε από το αντίγραφο ασφαλείας, αλλά τα κλειδιά του όχι. Η ανάκτηση τα επαναφέρει. Χωρίς αυτήν ο χώρος δεν διαβάζεται."
+  en: "This computer’s storage came back from its backup, but its keys didn’t. Your recovery brings them back; without it, this storage can’t be read."
+  es: "El almacenamiento de este ordenador volvió de su copia de seguridad, pero sus claves no. Tu recuperación las devuelve; sin ella, este almacenamiento no se puede leer."
+  es-419: "El almacenamiento de esta computadora volvió de su copia de seguridad, pero sus claves no. Tu recuperación las devuelve; sin ella, este almacenamiento no se puede leer."
+  es-MX: "El almacenamiento de esta computadora volvió de su copia de seguridad, pero sus claves no. Tu recuperación las devuelve; sin ella, este almacenamiento no se puede leer."
+  fa: "ذخیرهٔ این رایانه از پشتیبان بازگشت، اما کلیدهایش نه. بازیابی شما آن‌ها را برمی‌گرداند. بدون آن، این ذخیره خواندنی نیست."
+  fr: "Le stockage de cet ordinateur est revenu de sa sauvegarde, mais pas ses clés. Votre récupération les restaure ; sans elle, ce stockage est illisible."
+  he: "האחסון של המחשב חזר מהגיבוי, אבל המפתחות שלו לא. השחזור שלך מחזיר אותם. בלעדיו אי אפשר לקרוא את האחסון."
+  hi: "इस कंप्यूटर का स्टोरेज बैकअप से वापस आ गया, पर इसकी कुंजियाँ नहीं। आपकी रिकवरी उन्हें वापस लाती है। उसके बिना यह स्टोरेज पढ़ा नहीं जा सकता।"
+  id: "Penyimpanan komputer ini kembali dari cadangannya, tetapi kuncinya tidak. Pemulihan Anda mengembalikannya. Tanpa itu, penyimpanan ini tidak dapat dibaca."
+  it: "Lo spazio di questo computer è tornato dal backup, ma le sue chiavi no. Il recupero le riporta; senza, questo spazio non si può leggere."
+  ja: "このコンピューターのストレージはバックアップから戻りましたが、鍵は戻っていません。復元で鍵が戻ります。復元しないと、このストレージは読めません。"
+  ko: "이 컴퓨터의 저장소는 백업에서 돌아왔지만 키는 돌아오지 않았습니다. 복구하면 키가 돌아옵니다. 복구하지 않으면 이 저장소를 읽을 수 없습니다."
+  nl: "De opslag van deze computer kwam terug uit de back-up, maar de sleutels niet. Je herstel brengt ze terug. Zonder dat is deze opslag niet te lezen."
+  pl: "Pamięć tego komputera wróciła z kopii zapasowej, ale jej klucze nie. Przywróci je odzyskiwanie. Bez niego tej pamięci nie da się odczytać."
+  pt: "O armazenamento deste computador voltou da cópia de segurança, mas as chaves não. A sua recuperação trá-las de volta; sem ela, este armazenamento não pode ser lido."
+  pt-BR: "O armazenamento deste computador voltou do backup, mas as chaves não. Sua recuperação as traz de volta; sem ela, este armazenamento não pode ser lido."
+  pt-PT: "O armazenamento deste computador voltou da cópia de segurança, mas as chaves não. A sua recuperação trá-las de volta; sem ela, este armazenamento não pode ser lido."
+  ru: "Хранилище компьютера вернулось из резервной копии, а его ключи нет. Их вернёт восстановление. Без него это хранилище не прочитать."
+  sv: "Datorns lagring kom tillbaka från säkerhetskopian, men inte dess nycklar. Din återställning hämtar tillbaka dem. Utan den går lagringen inte att läsa."
+  sw: "Hifadhi ya kompyuta hii ilirudi kutoka nakala rudufu, lakini funguo zake hazikurudi. Urejeshaji wako huzirudisha. Bila huo, hifadhi hii haisomeki."
+  th: "ที่เก็บข้อมูลของคอมพิวเตอร์นี้กลับมาจากข้อมูลสำรองแล้ว แต่กุญแจยังไม่กลับมา การกู้คืนของคุณจะนำกุญแจกลับมา หากไม่มีจะอ่านที่เก็บนี้ไม่ได้"
+  tr: "Bu bilgisayarın depolaması yedeğinden geri geldi ama anahtarları gelmedi. Kurtarma onları geri getirir; onsuz bu depolama okunamaz."
+  uk: "Сховище цього комп’ютера повернулося з резервної копії, а його ключі ні. Їх поверне відновлення. Без нього це сховище не прочитати."
+  vi: "Bộ nhớ của máy tính này đã trở lại từ bản sao lưu, nhưng khóa thì chưa. Quá trình khôi phục sẽ mang khóa trở lại. Nếu không có, không thể đọc bộ nhớ này."
+  zh: "此电脑的存储已从备份恢复，但密钥没有。恢复流程会带回密钥；没有密钥，此存储无法读取。"
+  zh-HK: "此電腦的儲存內容已從備份還原，但金鑰沒有。復原程序會帶回金鑰；沒有金鑰，此儲存內容無法讀取。"
