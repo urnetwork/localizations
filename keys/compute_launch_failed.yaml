@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: starting an enclave (a private server) didn't go through, and it isn't certain that nothing started."
 source: "That didn’t go through. Check your enclaves, then try again."
 platforms:
+  - linux
   - android
   - apple
   - windows
