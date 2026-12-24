@@ -1,6 +1,7 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). Local session history could not be searched and no matches were returned."
 source: "Session history is unavailable on this device."
 platforms:
+  - linux
   - android
   - windows
   - apple

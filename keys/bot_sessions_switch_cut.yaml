@@ -1,6 +1,7 @@
 description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Part of the session's history was erased, withheld or dropped, so this device continues without it."
 source: "Part of its history isn’t held on this device, so it goes on without that part."
 platforms:
+  - linux
   - android
   - windows
   - apple

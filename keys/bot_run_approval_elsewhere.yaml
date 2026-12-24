@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the approval card when this device may not decide it: where the person can. A presence key is a hardware security key; ur approve is a command typed as written."
 source: "Decide on another of your devices, with a presence key, or with ur approve. The run waits until then."
 platforms:
+  - linux
   - android
   - windows
   - apple

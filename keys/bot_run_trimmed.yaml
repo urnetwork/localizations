@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. At the top of a long run: its earliest lines are no longer kept on this screen."
 source: "Earlier output isn’t kept here"
 platforms:
+  - linux
   - android
   - windows
   - apple

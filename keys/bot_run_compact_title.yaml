@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. The title of the sheet that compacts the session: the earlier conversation is summarized to free room in the AI model's context window."
 source: "Compact this session"
 platforms:
+  - linux
   - android
   - windows
   - apple

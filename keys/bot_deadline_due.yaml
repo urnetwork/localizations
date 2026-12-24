@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. The local date and time the run is due."
 source: "Due {time}"
 platforms:
+  - linux
   - android
   - windows
   - apple

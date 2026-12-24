@@ -1,6 +1,7 @@
 description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: after a press that was not carried out, because what the model costs or where it runs had changed since it was shown."
 source: "This model changed. Check it and choose again."
 platforms:
+  - linux
   - android
   - apple
   - windows
