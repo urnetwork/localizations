@@ -3,6 +3,8 @@ source: "Once, {date} at {time}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

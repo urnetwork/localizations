@@ -3,6 +3,8 @@ source: "No detectable difference: it may help or hurt by up to {points} points"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: points
     type: int

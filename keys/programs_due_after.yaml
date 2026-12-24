@@ -3,6 +3,8 @@ source: "Due {time} after it starts"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -3,6 +3,8 @@ source: "Doesn’t run while its app is away"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يعمل عندما لا يكون تطبيقه مفتوحًا"
   cs: "Nefunguje, když je jeho aplikace zavřená"

@@ -3,6 +3,8 @@ source: "Retry the failed step with a fresh check of permissions and costs."
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "أعد محاولة الخطوة الفاشلة بعد فحص الأذونات والتكاليف مجددًا."
   cs: "Zopakovat neúspěšný krok s novou kontrolou oprávnění a nákladů."

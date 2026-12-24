@@ -3,6 +3,8 @@ source: "Saved, {time}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

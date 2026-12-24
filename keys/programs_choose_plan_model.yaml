@@ -3,6 +3,8 @@ source: "Use {model} for {agent} in {program} with my plan"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

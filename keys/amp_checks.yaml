@@ -3,6 +3,8 @@ source: "Results are checked before they count: tests run, writes read back, fil
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يفحص النتائج بتشغيل الاختبارات وقراءة ما كُتب وتحليل الملفات."
   cs: "Před přijetím výsledků spouští testy, čte zápisy a analyzuje soubory."

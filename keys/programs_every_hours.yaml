@@ -3,6 +3,8 @@ source: "Every {count} hours"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

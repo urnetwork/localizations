@@ -3,6 +3,8 @@ source: "{count} lines the same"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

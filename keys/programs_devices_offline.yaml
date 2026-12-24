@@ -3,6 +3,8 @@ source: "{count} devices offline"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

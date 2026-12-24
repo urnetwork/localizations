@@ -3,6 +3,8 @@ source: "{count} fixed, {count2} left"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

@@ -3,6 +3,8 @@ source: "Allowed {amount}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string
