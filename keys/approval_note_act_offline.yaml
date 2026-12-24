@@ -1,0 +1,43 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve, before every other. The person went on with a Bot session here while the device that had it could not be reached, so nobody knows what its agent did since. {device} is that device’s name. The button bot_run_stop_asking_away can stand beside it."
+source: "{device} was offline when you went on here. It may have done this already."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "كان {device} غير متصل عندما تابعت هنا. ربما نفّذ هذا بالفعل."
+  cs: "Zařízení {device} bylo offline, když jste pokračovali zde. Možná to už udělalo."
+  de: "{device} war offline, als du hier weitergemacht hast. Vielleicht ist das dort schon passiert."
+  el: "Η συσκευή {device} ήταν εκτός σύνδεσης όταν συνεχίσατε εδώ. Μπορεί να το έχει ήδη κάνει."
+  en: "{device} was offline when you went on here. It may have done this already."
+  es: "{device} no tenía conexión cuando continuaste aquí. Puede que ya haya hecho esto."
+  es-419: "{device} no tenía conexión cuando continuaste aquí. Puede que ya haya hecho esto."
+  es-MX: "{device} no tenía conexión cuando continuaste aquí. Puede que ya haya hecho esto."
+  fa: "وقتی اینجا ادامه دادید، {device} آفلاین بود. شاید این کار را انجام داده باشد."
+  fr: "{device} était hors ligne quand vous avez continué ici. Cet appareil a peut-être déjà fait cela."
+  he: "המכשיר {device} היה לא מקוון כשהמשכת כאן. ייתכן שהוא כבר עשה את זה."
+  hi: "जब आपने यहाँ जारी रखा, तब {device} ऑफ़लाइन था। हो सकता है वह यह पहले ही कर चुका हो।"
+  id: "{device} sedang offline saat Anda melanjutkan di sini. Perangkat itu mungkin sudah melakukan ini."
+  it: "{device} era offline quando hai continuato qui. Potrebbe averlo già fatto."
+  ja: "ここで続けたとき、{device} はオフラインでした。すでにこれを行った可能性があります。"
+  ko: "여기서 계속했을 때 {device}은(는) 오프라인이었습니다. 이미 이 작업을 실행했을 수 있습니다."
+  nl: "{device} was offline toen je hier verderging. Misschien is dit daar al gedaan."
+  pl: "Urządzenie {device} było offline, gdy praca była kontynuowana tutaj. Mogło już to zrobić."
+  pt: "{device} estava offline quando continuou aqui. Pode já ter feito isto."
+  pt-BR: "{device} estava offline quando você continuou aqui. Esse dispositivo pode já ter feito isso."
+  pt-PT: "{device} estava offline quando continuou aqui. Pode já ter feito isto."
+  ru: "Устройство {device} было не в сети, когда вы продолжили здесь. Возможно, оно уже сделало это."
+  sv: "{device} var offline när du fortsatte här. Enheten kan redan ha gjort det här."
+  sw: "Kifaa {device} kilikuwa nje ya mtandao ulipoendelea hapa. Huenda tayari kimefanya hivi."
+  th: "{device} ออฟไลน์อยู่ตอนที่คุณทำต่อที่นี่ อุปกรณ์นั้นอาจทำสิ่งนี้ไปแล้ว"
+  tr: "Burada devam ettiğinde {device} cihazı çevrimdışıydı. Bunu zaten yapmış olabilir."
+  uk: "Пристрій {device} був не в мережі, коли ви продовжили тут. Можливо, він уже зробив це."
+  vi: "{device} đang ngoại tuyến khi bạn tiếp tục tại đây. Thiết bị đó có thể đã làm việc này."
+  zh: "你在这里继续时，{device} 处于离线状态。它可能已经执行过此操作。"
+  zh-HK: "你在這裏繼續時，{device} 處於離線狀態。它可能已經執行過此操作。"
