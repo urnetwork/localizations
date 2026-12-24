@@ -2,6 +2,8 @@ description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person wri
 source: "This adds the modules that have these packages to go.mod, and builds again: {packages}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: packages
     type: string

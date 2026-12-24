@@ -2,6 +2,8 @@ description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person wri
 source: "{name} wants to use {thing}."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

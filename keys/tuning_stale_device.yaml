@@ -2,6 +2,8 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Your settings for {model} were last changed on a device you removed, so the release’s are used."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

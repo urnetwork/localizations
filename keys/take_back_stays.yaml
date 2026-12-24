@@ -1,0 +1,42 @@
+description: "On \"Go back to the old device\": the storage made since this device started over isn't lost. The two storages are the old device's and the newer one. {date} is a day and a time."
+source: "What this device has stored since {date} stays here too. The two storages aren’t put together. You choose which one this device uses."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يبقى هنا أيضًا ما خزّنه هذا الجهاز منذ {date}. ولا تُدمج مساحتا التخزين معًا. أنت تختار أيهما يستخدم هذا الجهاز."
+  cs: "To, co toto zařízení uložilo od {date}, zde zůstane také. Obě úložiště se nespojí. Vy vyberete, které toto zařízení používá."
+  de: "Was dieses Gerät seit {date} gespeichert hat, bleibt ebenfalls hier. Die beiden Speicher werden nicht zusammengeführt. Du wählst, welchen dieses Gerät nutzt."
+  el: "Όσα έχει αποθηκεύσει αυτή η συσκευή από {date} μένουν κι αυτά εδώ. Οι δύο χώροι αποθήκευσης δεν ενώνονται. Εσείς επιλέγετε ποιον χρησιμοποιεί αυτή η συσκευή."
+  en: "What this device has stored since {date} stays here too. The two storages aren’t put together. You choose which one this device uses."
+  es: "Lo que este dispositivo ha guardado desde {date} también se queda aquí. Los dos almacenamientos no se juntan. Tú eliges cuál usa este dispositivo."
+  es-419: "Lo que este dispositivo ha guardado desde {date} también se queda aquí. Los dos almacenamientos no se juntan. Tú eliges cuál usa este dispositivo."
+  es-MX: "Lo que este dispositivo ha guardado desde {date} también se queda aquí. Los dos almacenamientos no se juntan. Tú eliges cuál usa este dispositivo."
+  fa: "آنچه این دستگاه از {date} ذخیره کرده است نیز اینجا می‌ماند. این دو فضای ذخیره‌سازی با هم ادغام نمی‌شوند. شما انتخاب می‌کنید این دستگاه از کدام استفاده کند."
+  fr: "Ce que cet appareil a enregistré depuis {date} reste ici aussi. Les deux stockages ne sont pas réunis. Vous choisissez celui que cet appareil utilise."
+  he: "גם מה שהמכשיר הזה שמר מאז {date} נשאר כאן. שני האחסונים לא מתאחדים. הבחירה באיזה מהם המכשיר הזה משתמש היא שלך."
+  hi: "इस डिवाइस ने {date} से जो सहेजा है, वह भी यहीं रहेगा। दोनों स्टोरेज आपस में नहीं मिलाए जाते। यह डिवाइस कौन-सा इस्तेमाल करे, यह आप चुनते हैं।"
+  id: "Yang disimpan perangkat ini sejak {date} juga tetap di sini. Kedua penyimpanan tidak digabungkan. Anda memilih mana yang dipakai perangkat ini."
+  it: "Anche ciò che questo dispositivo ha salvato da {date} resta qui. I due spazi di archiviazione non vengono uniti. Scegli tu quale usa questo dispositivo."
+  ja: "{date} 以降にこのデバイスが保存した内容もここに残ります。2 つのストレージは統合されません。このデバイスがどちらを使用するかは、あなたが選びます。"
+  ko: "{date} 이후 이 기기가 저장한 내용도 여기에 남습니다. 두 저장소는 합쳐지지 않습니다. 이 기기가 사용할 저장소를 직접 선택합니다."
+  nl: "Wat dit apparaat sinds {date} heeft opgeslagen, blijft hier ook. De twee opslagen worden niet samengevoegd. Jij kiest welke dit apparaat gebruikt."
+  pl: "To, co to urządzenie zapisało od {date}, też tu zostaje. Obie pamięci nie są łączone. Wybierasz, z której korzysta to urządzenie."
+  pt: "O que este dispositivo guardou desde {date} também fica aqui. Os dois armazenamentos não são reunidos. Escolhe qual deles este dispositivo usa."
+  pt-BR: "O que este dispositivo armazenou desde {date} também fica aqui. Os dois armazenamentos não são reunidos. Você escolhe qual este dispositivo usa."
+  pt-PT: "O que este dispositivo guardou desde {date} também fica aqui. Os dois armazenamentos não são reunidos. Escolhe qual deles este dispositivo usa."
+  ru: "То, что это устройство сохранило с {date}, тоже останется здесь. Два хранилища не объединяются. Вы выбираете, какое из них использует это устройство."
+  sv: "Det som den här enheten har sparat sedan {date} stannar också här. De två lagringarna slås inte ihop. Du väljer vilken den här enheten använder."
+  sw: "Kilichohifadhiwa na kifaa hiki tangu {date} pia kinabaki hapa. Hifadhi hizo mbili haziunganishwi. Wewe unachagua ipi kifaa hiki kinatumia."
+  th: "สิ่งที่อุปกรณ์นี้จัดเก็บไว้ตั้งแต่ {date} จะยังอยู่ที่นี่เช่นกัน พื้นที่จัดเก็บทั้งสองจะไม่ถูกรวมกัน คุณเป็นผู้เลือกว่าอุปกรณ์นี้จะใช้พื้นที่ใด"
+  tr: "Bu cihazın {date} tarihinden beri depoladıkları da burada kalır. İki depolama alanı birleştirilmez. Bu cihazın hangisini kullanacağını siz seçersiniz."
+  uk: "Те, що цей пристрій зберіг із {date}, теж залишиться тут. Два сховища не об’єднуються. Ви вибираєте, яким із них користується цей пристрій."
+  vi: "Những gì thiết bị này đã lưu từ {date} cũng vẫn ở đây. Hai bộ nhớ không được gộp lại. Bạn chọn bộ nhớ mà thiết bị này dùng."
+  zh: "此设备自 {date} 以来存储的内容也会留在这里。两个存储不会合并。由你选择此设备使用哪一个。"
+  zh-HK: "此裝置自 {date} 以來儲存的內容也會留在這裡。兩個儲存空間不會合併。由你選擇此裝置使用哪一個。"
