@@ -2,6 +2,8 @@ description: "Under a key's monthly limit, which the person's devices count them
 source: "Set a limit at {provider} too. That one is exact."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "عيّن حدًا لدى {provider} أيضًا. ذلك الحد دقيق."
   cs: "Nastavte limit i u {provider}. Ten je přesný."

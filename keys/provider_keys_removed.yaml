@@ -2,6 +2,8 @@ description: "After the person removed a key from all their devices. {provider} 
 source: "Removed from your devices. It still works until you delete it at {provider}."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تمت الإزالة من أجهزتك. سيظل يعمل حتى تحذفه لدى {provider}."
   cs: "Odebráno z vašich zařízení. Funguje dál, dokud ho nesmažete u {provider}."

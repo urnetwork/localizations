@@ -2,6 +2,8 @@ description: "When the person chooses one more model of a key than there may be.
 source: "A key can have up to {count} models."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يمكن أن يضم المفتاح {count} من النماذج كحد أقصى."
   cs: "Klíč může mít nejvýše {count} modelů."

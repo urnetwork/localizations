@@ -2,6 +2,8 @@ description: "Under what a key cost this month: calls whose cost this device cou
 source: "Includes up to {amount} for calls whose cost isn’t known yet."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يشمل ما يصل إلى {amount} لاستدعاءات لم تُعرف تكلفتها بعد."
   cs: "Zahrnuje až {amount} za volání, jejichž cena zatím není známa."

@@ -2,6 +2,8 @@ description: "A button that opens the provider's own page of keys in the browser
 source: "Open {provider}"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "فتح {provider}"
   cs: "Otevřít {provider}"

@@ -2,6 +2,8 @@ description: "On a key's page: the key was saved while its provider couldn't be 
 source: "This key hasn’t been checked yet."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُفحص هذا المفتاح بعد."
   cs: "Tento klíč zatím nebyl ověřen."

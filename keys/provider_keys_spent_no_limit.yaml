@@ -2,6 +2,8 @@ description: "Under a provider key without a monthly limit: what it cost this mo
 source: "About {amount} this month"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "نحو {amount} هذا الشهر"
   cs: "Přibližně {amount} tento měsíc"

@@ -2,6 +2,8 @@ description: "When the person adds one more web address of their own than there 
 source: "You can have up to {count} addresses."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يمكنك إضافة {count} من العناوين كحد أقصى."
   cs: "Můžete mít nejvýše {count} adres."

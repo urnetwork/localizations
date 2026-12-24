@@ -2,6 +2,8 @@ description: "The question of a run that stopped: the monthly limit that the per
 source: "This month’s limit of your {provider} key is used up."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "استُنفد حد هذا الشهر لمفتاح {provider} الخاص بك."
   cs: "Limit vašeho klíče {provider} na tento měsíc je vyčerpaný."
