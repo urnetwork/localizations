@@ -2,6 +2,7 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): after more seats were
 source: "Seats now: {count}"
 platforms:
   - site
+  - windows
 placeholders:
   - name: count
     type: int

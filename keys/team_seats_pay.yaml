@@ -2,6 +2,7 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): the button that agree
 source: "Pay {amount}"
 platforms:
   - site
+  - windows
 placeholders:
   - name: amount
     type: string

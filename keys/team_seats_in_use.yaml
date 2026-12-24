@@ -2,6 +2,7 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): why seats were not re
 source: "Seats in use: {count}. Remove a person first."
 platforms:
   - site
+  - windows
 placeholders:
   - name: count
     type: int

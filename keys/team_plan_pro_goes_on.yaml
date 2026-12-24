@@ -2,6 +2,7 @@ description: "The Team plan (A4 in DESIGN-UI.md): said before the payment on ur.
 source: "The unused time of your UR Pro, {amount}, comes off your next Team bill. Apple keeps billing it until you end it in your Apple subscriptions."
 platforms:
   - site
+  - windows
 placeholders:
   - name: amount
     type: string

@@ -2,6 +2,10 @@ description: "Subscription: date line when auto-renew is off (cancelled, or a on
 source: "Ends on {date}"
 platforms:
   - site
+  - windows
+placeholders:
+  - name: date
+    type: string
 localizations:
   en: "Ends on {date}"
   ar: "ينتهي في {date}"

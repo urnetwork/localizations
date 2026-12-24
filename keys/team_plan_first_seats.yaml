@@ -2,6 +2,7 @@ description: "The Team plan (A4 in DESIGN-UI.md): what the plan's first price is
 source: "The first {count} seats together"
 platforms:
   - site
+  - windows
 placeholders:
   - name: count
     type: int

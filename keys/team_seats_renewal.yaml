@@ -2,6 +2,7 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): below what is charged
 source: "From {date} on, they’re billed with the plan."
 platforms:
   - site
+  - windows
 placeholders:
   - name: date
     type: string
