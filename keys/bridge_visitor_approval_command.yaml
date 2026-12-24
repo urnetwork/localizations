@@ -3,6 +3,8 @@ source: "ur approve · {id}"
 translatable: false
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: id
     type: string

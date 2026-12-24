@@ -1,8 +1,10 @@
 description: "Account Bridge. The signed publishing disclosure or its acknowledgment could not be verified."
 source: "Publishing consent could not be verified"
 platforms:
-  - linux
   - android
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تعذر التحقق من الموافقة على النشر"
   cs: "Souhlas se zveřejněním se nepodařilo ověřit"

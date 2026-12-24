@@ -2,6 +2,8 @@ description: "Account Bridge endpoint and device controls. This replaces the por
 source: "This replaces the port label and DNS-SD type. Leave both empty to clear the label and restore the default type."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يستبدل هذا تسمية المنفذ ونوع DNS-SD. اترك الحقلين فارغين لمسح التسمية واستعادة النوع الافتراضي."
   cs: "Nahradí se popisek portu a typ DNS-SD. Ponecháte-li obě pole prázdná, popisek se smaže a obnoví se výchozí typ."

@@ -2,8 +2,10 @@ description: "Device list: the label of the row for the device the app runs on. 
 source: "This device"
 platforms:
   - android
-  - windows
+  - apple
   - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "هذا الجهاز"
   cs: "Toto zařízení"

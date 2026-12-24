@@ -2,6 +2,8 @@ description: "Bridge (BR2 in DESIGN-UI.md), one endpoint. Two devices may hold t
 source: "This address may belong to another device."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "قد يكون هذا العنوان لجهاز آخر."
   cs: "Tato adresa může patřit jinému zařízení."
