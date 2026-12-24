@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the second line of the Pay again row: paying now takes money a second time, and does not take the first payment back."
 source: "This is a second payment. It doesn’t undo the first one."
 platforms:
+  - linux
   - android
   - site
 localizations:

@@ -1,6 +1,7 @@
 description: "A cloud machine's estimated cost. price is a formatted amount of money."
 source: "About {price} a month"
 platforms:
+  - linux
   - android
 placeholders:
   - name: price

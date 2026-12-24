@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. Under the choice \"Take theirs\" when a file was changed while the member edited it: the member's edits are lost."
 source: "Your changes are deleted."
 platforms:
+  - linux
   - android
 localizations:
   ar: "ستُحذف تغييراتك."

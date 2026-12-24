@@ -1,6 +1,7 @@
 description: "Cloud setup, over the Create button: the cloud's list-price estimate and the project it is billed to. price is money, cloud the cloud's name, account the project's name."
 source: "About {price} a month at {cloud}’s list prices, billed by {cloud} to {account}. Traffic comes on top."
 platforms:
+  - linux
   - android
 placeholders:
   - name: price

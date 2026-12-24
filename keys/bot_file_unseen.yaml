@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. Two versions of a file look the same because they differ only in invisible characters."
 source: "They differ only in characters you can’t see."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا تختلفان إلا في أحرف لا يمكنك رؤيتها."

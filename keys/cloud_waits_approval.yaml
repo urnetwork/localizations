@@ -1,6 +1,7 @@
 description: "Cloud setup: the machine joined and waits for the person to approve it."
 source: "The machine is waiting for your approval."
 platforms:
+  - linux
   - android
 localizations:
   ar: "الجهاز ينتظر موافقتك."

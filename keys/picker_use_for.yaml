@@ -1,6 +1,7 @@
 description: "The Bot model picker, T4, T47 to T49. Apply this combination to the selected task type. {task} is the localized type."
 source: "Use for {task}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: task

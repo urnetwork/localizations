@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. Your network’s admins were asked whether to keep using {provider}. {provider} is a direct model provider name."
 source: "Your network’s admins were asked whether to keep using {provider}."
 platforms:
+  - linux
   - android
 placeholders:
   - name: provider

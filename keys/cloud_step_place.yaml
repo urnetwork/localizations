@@ -1,6 +1,7 @@
 description: "Cloud setup: the title of the step that chooses the region, size and disk."
 source: "Where and how big"
 platforms:
+  - linux
   - android
 localizations:
   ar: "المكان والحجم"

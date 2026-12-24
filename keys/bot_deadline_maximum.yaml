@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. The upper limit on an automatically proposed deadline."
 source: "Longest deadline an agent may propose"
 platforms:
+  - linux
   - android
 localizations:
   ar: "أطول مهلة يمكن للوكيل اقتراحها"

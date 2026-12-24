@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The hint in the field that searches inside a file, with the number of matches."
 source: "Find in this file ({number})"
 platforms:
+  - linux
   - android
 placeholders:
   - name: number

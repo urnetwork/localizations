@@ -1,6 +1,7 @@
 description: "The compute balance page and the compute plan sheets (T7 and T63 to T67 in DESIGN-UI.md): the label of the amount set aside, beside the enclaves' reserves, for the time that stored files may be kept after they are deleted or after the balance ran out."
 source: "Reserved for storage retention"
 platforms:
+  - linux
   - android
   - site
 localizations:

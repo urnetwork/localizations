@@ -1,6 +1,7 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Renews the first value"
 source: "Renews {date}"
 platforms:
+  - linux
   - android
   - site
 placeholders:

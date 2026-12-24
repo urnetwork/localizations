@@ -1,6 +1,7 @@
 description: "The confirm before a cloud machine is deleted, and a refusal: the network's storage is on it."
 source: "Your network’s storage is on it. Move or export the storage first."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يوجد تخزين شبكتك على هذا الجهاز. انقله أو صدّره أولًا."

@@ -1,6 +1,7 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. On AWS's card: who bills the person, as Google Cloud's card says it."
 source: "AWS bills you directly, at its own prices. Nothing goes through URnetwork."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تُرسل AWS الفاتورة إليك مباشرة، بأسعارها الخاصة. لا يمر شيء عبر URnetwork."

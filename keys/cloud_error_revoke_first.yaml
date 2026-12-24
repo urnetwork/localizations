@@ -1,6 +1,7 @@
 description: "Deleting a cloud machine was refused: its device must be revoked first."
 source: "Revoke this device in Devices before you delete it."
 platforms:
+  - linux
   - android
 localizations:
   ar: "ألغِ وصول هذا الجهاز في الأجهزة قبل حذفه."

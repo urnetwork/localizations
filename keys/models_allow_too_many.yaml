@@ -1,6 +1,7 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models an agent can use, by where they run, and which ones the network allows. While an Owner or Admin changes the allowed models: the models checked take {count} names (one for each effort a model runs at), more than the {max} the list holds; Save waits until fewer are checked."
 source: "The models checked take {count} names (one for each effort), but the list holds at most {max}. Check fewer, or allow every model."
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

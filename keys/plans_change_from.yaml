@@ -1,6 +1,7 @@
 description: "Android account plans replacement confirmation. Current account · {account} {account} is the displayed account name."
 source: "Current account · {account}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: account

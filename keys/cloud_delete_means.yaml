@@ -1,6 +1,7 @@
 description: "The body of the confirm before a cloud machine is deleted."
 source: "This deletes the machine and its disk in your cloud. It can’t be undone."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يؤدي هذا إلى حذف الجهاز وقرصه في سحابتك. لا يمكن التراجع عن ذلك."

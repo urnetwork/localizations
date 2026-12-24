@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. Stopping {provider} moves your network’s calls to the other providers you set, or stops them. {provider} is a direct model provider name."
 source: "Stopping {provider} moves your network’s calls to the other providers you set, or stops them."
 platforms:
+  - linux
   - android
 placeholders:
   - name: provider

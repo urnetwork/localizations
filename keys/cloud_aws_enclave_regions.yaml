@@ -1,6 +1,7 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. On AWS's card, under an enclave line: where AWS runs the enclaves. US East (Ohio) and Europe (Ireland) are AWS's own region names; keep them as written."
 source: "Its enclaves run in US East (Ohio) and Europe (Ireland) only."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعمل جيوبها الآمنة في US East (Ohio) وEurope (Ireland) فقط."

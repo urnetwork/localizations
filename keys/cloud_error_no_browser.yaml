@@ -1,6 +1,7 @@
 description: "Cloud setup needs a browser to sign in with, and this device has none."
 source: "Signing in needs a browser, and this device has none."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يحتاج تسجيل الدخول إلى متصفح، ولا يوجد متصفح على هذا الجهاز."
