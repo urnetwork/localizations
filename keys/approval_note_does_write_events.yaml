@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: what approving does, a sentence under the request’s name. The values stand on lines of their own. Each event is a card with a switch."
+source: "Approving writes the events whose switch is on, and none of the others."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "الموافقة تكتب الأحداث التي مفتاحها مفعّل فقط، ولا شيء غيرها."
+  cs: "Schválením se zapíšou události se zapnutým přepínačem, ostatní ne."
+  de: "Mit deiner Zustimmung werden nur die Termine eingetragen, deren Schalter an ist."
+  el: "Με την έγκριση γράφονται τα συμβάντα με ενεργό διακόπτη και κανένα άλλο."
+  en: "Approving writes the events whose switch is on, and none of the others."
+  es: "Al aprobar se escriben los eventos con el interruptor activado, y ningún otro."
+  es-419: "Al aprobar se escriben los eventos con el interruptor activado, y ningún otro."
+  es-MX: "Al aprobar se escriben los eventos con el interruptor activado, y ningún otro."
+  fa: "با تأیید فقط رویدادهایی که کلیدشان روشن است نوشته می‌شوند."
+  fr: "En approuvant, seuls les événements dont l’interrupteur est activé sont écrits."
+  he: "אישור כותב רק את האירועים שהמתג שלהם פועל."
+  hi: "मंज़ूरी देने पर वही इवेंट लिखे जाते हैं जिनका स्विच चालू है, बाकी नहीं।"
+  id: "Jika disetujui, hanya acara yang sakelarnya aktif yang ditulis."
+  it: "Approvando vengono scritti solo gli eventi con l’interruttore attivo."
+  ja: "承認すると、スイッチがオンの予定だけが書き込まれます。"
+  ko: "승인하면 스위치가 켜진 일정만 기록됩니다."
+  nl: "Als je goedkeurt, worden alleen de afspraken met de schakelaar aan geschreven."
+  pl: "Zatwierdzenie zapisuje tylko wydarzenia z włączonym przełącznikiem."
+  pt: "Ao aprovar, só são escritos os eventos com o interruptor ligado."
+  pt-BR: "Ao aprovar, só são gravados os eventos com a chave ligada."
+  pt-PT: "Ao aprovar, só são escritos os eventos com o interruptor ligado."
+  ru: "После одобрения запишутся только события с включённым переключателем."
+  sv: "Om du godkänner skrivs bara händelserna vars reglage är på."
+  sw: "Ukiidhinisha, ni matukio yenye swichi iliyowashwa pekee yanayoandikwa."
+  th: "เมื่ออนุมัติ จะบันทึกเฉพาะกิจกรรมที่เปิดสวิตช์ไว้"
+  tr: "Onaylarsan yalnızca anahtarı açık olan etkinlikler yazılır."
+  uk: "Після схвалення запишуться лише події з увімкненим перемикачем."
+  vi: "Nếu bạn duyệt, chỉ những sự kiện đang bật công tắc được ghi."
+  zh: "批准后只写入开关已打开的日程。"
+  zh-HK: "批准後只會寫入開關已開啟的活動。"

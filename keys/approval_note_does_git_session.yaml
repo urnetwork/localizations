@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name: why a session asks again for a repository the person already allowed, and what approving does."
+source: "This repository is on your list, but the session has read text from outside, which can mislead an agent. Approving allows it for this session."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "هذا المستودع في قائمتك، لكن الجلسة قرأت نصًا من الخارج قد يضلّل الوكيل. الموافقة تسمح به لهذه الجلسة."
+  cs: "Tento repozitář je na vašem seznamu, ale relace četla text zvenčí, který může agenta zmást. Schválením ho povolíte pro tuto relaci."
+  de: "Dieses Repository steht auf deiner Liste, aber die Sitzung hat Text von außen gelesen, der einen Agenten in die Irre führen kann. Deine Zustimmung gilt für diese Sitzung."
+  el: "Αυτό το αποθετήριο είναι στη λίστα σας, αλλά η συνεδρία έχει διαβάσει κείμενο από έξω, που μπορεί να παραπλανήσει έναν πράκτορα. Με την έγκριση επιτρέπεται για αυτή τη συνεδρία."
+  en: "This repository is on your list, but the session has read text from outside, which can mislead an agent. Approving allows it for this session."
+  es: "Este repositorio está en tu lista, pero la sesión ha leído texto de fuera, que puede engañar a un agente. Al aprobar, lo permites para esta sesión."
+  es-419: "Este repositorio está en tu lista, pero la sesión ha leído texto de fuera, que puede engañar a un agente. Al aprobar, lo permites para esta sesión."
+  es-MX: "Este repositorio está en tu lista, pero la sesión ha leído texto de fuera, que puede engañar a un agente. Al aprobar, lo permites para esta sesión."
+  fa: "این مخزن در فهرست شماست، اما نشست متنی از بیرون خوانده که می‌تواند عامل را گمراه کند. تأیید آن را برای این نشست مجاز می‌کند."
+  fr: "Ce dépôt est dans votre liste, mais la session a lu du texte venu de l’extérieur, qui peut tromper un agent. En approuvant, vous l’autorisez pour cette session."
+  he: "המאגר הזה ברשימה שלך, אבל ההפעלה קראה טקסט מבחוץ, שעלול להטעות סוכן. האישור מתיר אותו להפעלה הזאת."
+  hi: "यह रिपॉज़िटरी आपकी सूची में है, लेकिन सत्र ने बाहर का टेक्स्ट पढ़ा है, जो एजेंट को गुमराह कर सकता है। मंज़ूरी देने पर इस सत्र के लिए इसकी अनुमति मिलती है।"
+  id: "Repositori ini ada di daftar Anda, tetapi sesi ini telah membaca teks dari luar yang dapat menyesatkan agen. Menyetujui mengizinkannya untuk sesi ini."
+  it: "Questo repository è nel tuo elenco, ma la sessione ha letto testo dall’esterno, che può ingannare un agente. Approvando, lo consenti per questa sessione."
+  ja: "このリポジトリはリストにありますが、このセッションは外部の文章を読んでおり、それがエージェントを惑わす可能性があります。承認すると、このセッションに限り許可されます。"
+  ko: "이 저장소는 목록에 있지만, 이 세션은 에이전트를 속일 수 있는 외부 텍스트를 읽었습니다. 승인하면 이 세션에서만 허용됩니다."
+  nl: "Deze repository staat op je lijst, maar de sessie heeft tekst van buiten gelezen, die een agent kan misleiden. Als je goedkeurt, mag het voor deze sessie."
+  pl: "To repozytorium jest na Twojej liście, ale sesja przeczytała tekst z zewnątrz, który może zmylić agenta. Zatwierdzenie zezwala na nie w tej sesji."
+  pt: "Este repositório está na sua lista, mas a sessão leu texto de fora, que pode enganar um agente. Ao aprovar, permite-o para esta sessão."
+  pt-BR: "Este repositório está na sua lista, mas a sessão leu texto de fora, que pode enganar um agente. Ao aprovar, você o permite para esta sessão."
+  pt-PT: "Este repositório está na sua lista, mas a sessão leu texto de fora, que pode enganar um agente. Ao aprovar, permite-o para esta sessão."
+  ru: "Этот репозиторий есть в вашем списке, но сеанс читал текст извне, который может ввести агента в заблуждение. Одобрение разрешает его для этого сеанса."
+  sv: "Kodförrådet finns på din lista, men sessionen har läst text utifrån, som kan vilseleda en agent. Om du godkänner tillåts det i den här sessionen."
+  sw: "Hazina hii iko kwenye orodha yako, lakini kipindi kimesoma maandishi kutoka nje, ambayo yanaweza kumpotosha wakala. Kuidhinisha kunairuhusu kwa kipindi hiki."
+  th: "ที่เก็บนี้อยู่ในรายการของคุณ แต่เซสชันนี้ได้อ่านข้อความจากภายนอกซึ่งอาจทำให้เอเจนต์เข้าใจผิด การอนุมัติจะอนุญาตสำหรับเซสชันนี้"
+  tr: "Bu depo listende, ancak oturum dışarıdan metin okudu ve bu bir ajanı yanıltabilir. Onaylarsan bu oturum için izin verilir."
+  uk: "Цей репозиторій є у вашому списку, але сеанс читав текст ззовні, який може ввести агента в оману. Схвалення дозволяє його для цього сеансу."
+  vi: "Kho này có trong danh sách của bạn, nhưng phiên đã đọc văn bản từ bên ngoài, có thể đánh lừa tác nhân. Nếu bạn duyệt, kho được phép trong phiên này."
+  zh: "此仓库在你的列表中，但此会话读过外部文本，可能会误导代理。批准后仅允许在此会话中使用。"
+  zh-HK: "此儲存庫在你的清單中，但此工作階段讀過外來文字，可能會誤導代理。批准後只在此工作階段允許使用。"

@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. The agent says that the event comes from an email message. The app could not find or read that message on this device, so nothing here confirms what the agent says."
+source: "This device couldn’t read the message the agent cites."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "تعذّر على هذا الجهاز قراءة الرسالة التي يستند إليها الوكيل."
+  cs: "Toto zařízení nemohlo přečíst zprávu, na kterou se agent odvolává."
+  de: "Dieses Gerät konnte die Nachricht nicht lesen, auf die sich der Agent beruft."
+  el: "Αυτή η συσκευή δεν μπόρεσε να διαβάσει το μήνυμα που επικαλείται ο πράκτορας."
+  en: "This device couldn’t read the message the agent cites."
+  es: "Este dispositivo no pudo leer el mensaje que cita el agente."
+  es-419: "Este dispositivo no pudo leer el mensaje que cita el agente."
+  es-MX: "Este dispositivo no pudo leer el mensaje que cita el agente."
+  fa: "این دستگاه نتوانست پیامی را که عامل به آن استناد می‌کند بخواند."
+  fr: "Cet appareil n’a pas pu lire le message que cite l’agent."
+  he: "המכשיר הזה לא הצליח לקרוא את ההודעה שהסוכן מסתמך עליה."
+  hi: "यह डिवाइस वह संदेश नहीं पढ़ सका जिसका एजेंट हवाला देता है।"
+  id: "Perangkat ini tidak dapat membaca pesan yang dikutip agen."
+  it: "Questo dispositivo non è riuscito a leggere il messaggio citato dall’agente."
+  ja: "エージェントが挙げたメッセージを、このデバイスでは読み取れませんでした。"
+  ko: "에이전트가 근거로 든 메시지를 이 기기에서 읽을 수 없었습니다."
+  nl: "Dit apparaat kon het bericht waarnaar de agent verwijst niet lezen."
+  pl: "To urządzenie nie mogło odczytać wiadomości, na którą powołuje się agent."
+  pt: "Este dispositivo não conseguiu ler a mensagem que o agente cita."
+  pt-BR: "Este dispositivo não conseguiu ler a mensagem que o agente cita."
+  pt-PT: "Este dispositivo não conseguiu ler a mensagem que o agente cita."
+  ru: "Этому устройству не удалось прочитать сообщение, на которое ссылается агент."
+  sv: "Den här enheten kunde inte läsa meddelandet som agenten hänvisar till."
+  sw: "Kifaa hiki hakikuweza kusoma ujumbe ambao wakala anautaja."
+  th: "อุปกรณ์นี้อ่านข้อความที่เอเจนต์อ้างถึงไม่ได้"
+  tr: "Bu cihaz, ajanın dayandığı mesajı okuyamadı."
+  uk: "Цей пристрій не зміг прочитати повідомлення, на яке посилається агент."
+  vi: "Thiết bị này không đọc được tin nhắn mà tác nhân viện dẫn."
+  zh: "此设备无法读取代理所引用的消息。"
+  zh-HK: "此裝置無法讀取代理所引用的訊息。"
