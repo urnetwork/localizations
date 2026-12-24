@@ -1,0 +1,43 @@
+description: "T38 and T39 (DESIGN-UI.md): where a secret found in a run already went, before the question whether to redact it. {place} is the provider, the model, how it is protected and when, joined with middle dots."
+source: "Already sent to {place}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: place
+    type: string
+localizations:
+  ar: "أُرسل بالفعل إلى: {place}"
+  cs: "Už odesláno: {place}"
+  de: "Bereits gesendet an {place}"
+  el: "Στάλθηκε ήδη σε: {place}"
+  en: "Already sent to {place}"
+  es: "Ya se envió a {place}"
+  es-419: "Ya se envió a {place}"
+  es-MX: "Ya se envió a {place}"
+  fa: "پیش‌تر فرستاده شده به: {place}"
+  fr: "Déjà envoyé à : {place}"
+  he: "כבר נשלח אל: {place}"
+  hi: "पहले ही भेजा जा चुका है: {place}"
+  id: "Sudah dikirim ke {place}"
+  it: "Già inviato a {place}"
+  ja: "送信済み: {place}"
+  ko: "이미 보낸 곳: {place}"
+  nl: "Al verzonden naar {place}"
+  pl: "Już wysłano do: {place}"
+  pt: "Já enviado para {place}"
+  pt-BR: "Já enviado para {place}"
+  pt-PT: "Já enviado para {place}"
+  ru: "Уже отправлено: {place}"
+  sv: "Redan skickat till {place}"
+  sw: "Tayari imetumwa kwa {place}"
+  th: "ส่งไปแล้วที่: {place}"
+  tr: "Zaten gönderildi: {place}"
+  uk: "Уже надіслано: {place}"
+  vi: "Đã gửi đến {place}"
+  zh: "已发送至：{place}"
+  zh-HK: "已傳送至：{place}"
