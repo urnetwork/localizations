@@ -3,6 +3,9 @@ source: "Checking with {provider}"
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "جارٍ التحقق لدى {provider}"
   cs: "Ověřuje se u {provider}"

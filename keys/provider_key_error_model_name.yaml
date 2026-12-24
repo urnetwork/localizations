@@ -3,6 +3,9 @@ source: "Enter the model’s name as {provider} writes it."
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "أدخل اسم النموذج كما يكتبه {provider}."
   cs: "Zadejte název modelu tak, jak ho píše {provider}."

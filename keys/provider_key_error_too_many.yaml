@@ -3,6 +3,9 @@ source: "You can have up to {count} addresses."
 platforms:
   - android
   - linux
+placeholders:
+  - name: count
+    type: string
 localizations:
   ar: "يمكنك إضافة {count} من العناوين كحد أقصى."
   cs: "Můžete mít nejvýše {count} adres."

@@ -3,6 +3,9 @@ source: "{provider} refused this key."
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "رفض {provider} هذا المفتاح."
   cs: "{provider} tento klíč odmítl."

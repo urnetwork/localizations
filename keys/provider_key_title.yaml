@@ -3,6 +3,9 @@ source: "{provider} key"
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "مفتاح {provider}"
   cs: "Klíč {provider}"

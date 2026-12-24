@@ -3,6 +3,9 @@ source: "This month’s limit of your {provider} key is used up."
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "استُنفد حد هذا الشهر لمفتاح {provider} الخاص بك."
   cs: "Limit vašeho klíče {provider} na tento měsíc je vyčerpaný."

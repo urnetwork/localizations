@@ -3,6 +3,9 @@ source: "Set a limit at {provider} too. That one is exact."
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "عيّن حدًا لدى {provider} أيضًا. ذلك الحد دقيق."
   cs: "Nastavte limit i u {provider}. Ten je přesný."

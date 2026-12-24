@@ -3,6 +3,9 @@ source: "This key has reached its limit at {provider}."
 platforms:
   - android
   - linux
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "بلغ هذا المفتاح حدّه لدى {provider}."
   cs: "Tento klíč dosáhl svého limitu u {provider}."

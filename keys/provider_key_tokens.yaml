@@ -3,6 +3,11 @@ source: "{input} tokens in · {output} out"
 platforms:
   - android
   - linux
+placeholders:
+  - name: input
+    type: string
+  - name: output
+    type: string
 localizations:
   ar: "{input} رمز إدخال، {output} رمز إخراج"
   cs: "{input} tokenů vstup · {output} výstup"
