@@ -1,0 +1,44 @@
+description: "The page of a signed-in device that is not in its network yet: another device has to let it in, which is to approve it and not to open a door. The recovery code is 12 words the person wrote down. Above the field for the code. The person enters the same code a second time after the wait."
+source: "Your recovery code lets this device in after {hours} hours. Until then your other devices can stop it. You’ll need the code again then."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+  - web
+table: Sidecar
+placeholders:
+  - name: hours
+    type: int
+localizations:
+  ar: "رمز الاسترداد الخاص بك يوافق على هذا الجهاز بعد {hours} ساعة. وحتى ذلك الحين يمكن لأجهزتك الأخرى إيقاف ذلك. وستحتاج إلى الرمز مرة أخرى حينها."
+  cs: "Váš kód pro obnovu schválí toto zařízení za {hours} hodin. Do té doby to vaše ostatní zařízení mohou zastavit. Potom budete kód potřebovat znovu."
+  de: "Dein Wiederherstellungscode lässt dieses Gerät nach {hours} Stunden zu. Bis dahin können deine anderen Geräte es stoppen. Danach brauchst du den Code noch einmal."
+  el: "Ο κωδικός ανάκτησης εγκρίνει αυτή τη συσκευή μετά από {hours} ώρες. Μέχρι τότε μπορούν να το σταματήσουν οι άλλες συσκευές σας. Τότε θα χρειαστείτε ξανά τον κωδικό."
+  en: "Your recovery code lets this device in after {hours} hours. Until then your other devices can stop it. You’ll need the code again then."
+  es: "Tu código de recuperación aprueba este dispositivo pasadas {hours} horas. Hasta entonces, tus otros dispositivos pueden detenerlo. Entonces necesitarás el código otra vez."
+  es-419: "Tu código de recuperación aprueba este dispositivo pasadas {hours} horas. Hasta entonces, tus otros dispositivos pueden detenerlo. Entonces necesitarás el código otra vez."
+  es-MX: "Tu código de recuperación aprueba este dispositivo pasadas {hours} horas. Hasta entonces, tus otros dispositivos pueden detenerlo. Entonces necesitarás el código otra vez."
+  fa: "کد بازیابی شما این دستگاه را پس از {hours} ساعت تأیید می‌کند. تا آن زمان دستگاه‌های دیگر شما می‌توانند جلوی آن را بگیرند. در آن زمان دوباره به کد نیاز خواهید داشت."
+  fr: "Votre code de récupération approuve cet appareil au bout de {hours} heures. D’ici là, vos autres appareils peuvent l’arrêter. Vous aurez alors de nouveau besoin du code."
+  he: "קוד השחזור שלך מאשר את המכשיר הזה אחרי {hours} שעות. עד אז המכשירים האחרים שלך יכולים לעצור זאת. אז יהיה צורך בקוד שוב."
+  hi: "आपका रिकवरी कोड {hours} घंटे बाद इस डिवाइस को मंज़ूरी देता है। तब तक आपके दूसरे डिवाइस इसे रोक सकते हैं। तब आपको कोड की फिर से ज़रूरत होगी।"
+  id: "Kode pemulihan Anda menyetujui perangkat ini setelah {hours} jam. Sampai saat itu, perangkat Anda yang lain dapat menghentikannya. Saat itu Anda akan memerlukan kodenya lagi."
+  it: "Il tuo codice di recupero approva questo dispositivo dopo {hours} ore. Fino ad allora gli altri tuoi dispositivi possono fermarlo. A quel punto il codice ti servirà di nuovo."
+  ja: "復元コードを使うと、{hours} 時間後にこのデバイスを承認できます。それまでは、ほかのデバイスから止めることができます。そのときにもう一度コードが必要です。"
+  ko: "복구 코드를 사용하면 {hours}시간 후에 이 기기가 승인됩니다. 그 전까지는 다른 내 기기에서 중지할 수 있습니다. 그때 코드가 다시 필요합니다."
+  nl: "Je herstelcode laat dit apparaat na {hours} uur toe. Tot die tijd kunnen je andere apparaten het stoppen. Daarna heb je de code nog een keer nodig."
+  pl: "Twój kod odzyskiwania zatwierdzi to urządzenie po {hours} godzinach. Do tego czasu inne Twoje urządzenia mogą to zatrzymać. Wtedy kod będzie potrzebny jeszcze raz."
+  pt: "O seu código de recuperação aprova este dispositivo passadas {hours} horas. Até lá, os seus outros dispositivos podem impedi-lo. Nessa altura vai precisar novamente do código."
+  pt-BR: "Seu código de recuperação aprova este dispositivo depois de {hours} horas. Até lá, seus outros dispositivos podem impedir isso. Você vai precisar do código de novo nesse momento."
+  pt-PT: "O seu código de recuperação aprova este dispositivo passadas {hours} horas. Até lá, os seus outros dispositivos podem impedi-lo. Nessa altura vai precisar novamente do código."
+  ru: "Ваш код восстановления одобрит это устройство через {hours} ч. До этого другие ваши устройства могут это остановить. Тогда код понадобится ещё раз."
+  sv: "Din återställningskod godkänner den här enheten efter {hours} timmar. Fram till dess kan dina andra enheter stoppa det. Då behöver du koden igen."
+  sw: "Msimbo wako wa urejeshaji unaidhinisha kifaa hiki baada ya saa {hours}. Hadi wakati huo vifaa vyako vingine vinaweza kusimamisha hilo. Wakati huo utahitaji msimbo tena."
+  th: "รหัสกู้คืนของคุณจะอนุมัติอุปกรณ์นี้หลังจาก {hours} ชั่วโมง ก่อนถึงเวลานั้นอุปกรณ์อื่นของคุณหยุดได้ เมื่อถึงตอนนั้นคุณจะต้องใช้รหัสอีกครั้ง"
+  tr: "Kurtarma kodunuz bu cihazı {hours} saat sonra onaylar. O zamana kadar diğer cihazlarınız bunu durdurabilir. O zaman koda yeniden ihtiyacınız olacak."
+  uk: "Ваш код відновлення схвалить цей пристрій через {hours} год. До того інші ваші пристрої можуть це зупинити. Тоді код знадобиться ще раз."
+  vi: "Mã khôi phục của bạn sẽ phê duyệt thiết bị này sau {hours} giờ. Cho đến lúc đó, các thiết bị khác của bạn có thể chặn việc này. Khi đó bạn sẽ cần mã một lần nữa."
+  zh: "你的恢复码会在 {hours} 小时后批准此设备。在此之前，你的其他设备可以阻止。届时你需要再次输入恢复码。"
+  zh-HK: "你的復原碼會在 {hours} 小時後批准此裝置。在此之前，你的其他裝置可以阻止。屆時你需要再次輸入復原碼。"

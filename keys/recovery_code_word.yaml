@@ -1,0 +1,44 @@
+description: "The phone apps' page of a device that lost its keys: its secure storage lost them, so what this device kept for the network stays closed. The page offers two ways back: the recovery code, or to start new. Also on the page of a new device that waits to be let in, where the code is the person's own way. Under the field for the recovery code, whose words come from a fixed list. {position} is the place of the word that isn't on it, from 1 to 12; the word itself is never shown."
+source: "Word {position} isn’t on the list. Check its spelling."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+  - web
+table: Sidecar
+placeholders:
+  - name: position
+    type: int
+localizations:
+  ar: "الكلمة رقم {position} ليست في القائمة. تحقق من كتابتها."
+  cs: "Slovo číslo {position} není na seznamu. Zkontrolujte, jak je napsané."
+  de: "Wort {position} steht nicht auf der Liste. Prüfe die Schreibweise."
+  el: "Η λέξη {position} δεν υπάρχει στη λίστα. Ελέγξτε την ορθογραφία της."
+  en: "Word {position} isn’t on the list. Check its spelling."
+  es: "La palabra {position} no está en la lista. Revisa cómo está escrita."
+  es-419: "La palabra {position} no está en la lista. Revisa cómo está escrita."
+  es-MX: "La palabra {position} no está en la lista. Revisa cómo está escrita."
+  fa: "کلمهٔ شمارهٔ {position} در فهرست نیست. املای آن را بررسی کنید."
+  fr: "Le mot {position} n’est pas dans la liste. Vérifiez son orthographe."
+  he: "מילה מספר {position} לא נמצאת ברשימה. יש לבדוק את האיות שלה."
+  hi: "शब्द {position} सूची में नहीं है। उसकी वर्तनी देखें।"
+  id: "Kata ke-{position} tidak ada dalam daftar. Periksa ejaannya."
+  it: "La parola {position} non è nell’elenco. Controlla come è scritta."
+  ja: "{position} 番目の単語はリストにありません。つづりを確認してください。"
+  ko: "{position}번째 단어가 목록에 없습니다. 철자를 확인하세요."
+  nl: "Woord {position} staat niet op de lijst. Controleer de spelling."
+  pl: "Słowa numer {position} nie ma na liście. Sprawdź jego pisownię."
+  pt: "A palavra {position} não está na lista. Verifique a grafia."
+  pt-BR: "A palavra {position} não está na lista. Verifique a grafia."
+  pt-PT: "A palavra {position} não está na lista. Verifique a grafia."
+  ru: "Слова номер {position} нет в списке. Проверьте, как оно написано."
+  sv: "Ord {position} finns inte i listan. Kontrollera stavningen."
+  sw: "Neno la {position} halipo kwenye orodha. Angalia tahajia yake."
+  th: "คำที่ {position} ไม่อยู่ในรายการ ตรวจสอบการสะกด"
+  tr: "{position}. kelime listede yok. Yazımını kontrol edin."
+  uk: "Слова номер {position} немає у списку. Перевірте, як воно написане."
+  vi: "Từ thứ {position} không có trong danh sách. Hãy kiểm tra chính tả."
+  zh: "第 {position} 个单词不在词表中。请检查拼写。"
+  zh-HK: "第 {position} 個單字不在詞表中。請檢查拼寫。"

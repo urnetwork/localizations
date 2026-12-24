@@ -1,0 +1,44 @@
+description: "The page of a signed-in device that is not in its network yet: another device has to let it in, which is to approve it and not to open a door. The person entered their recovery code, which is 12 words they wrote down. The server lets the device in by itself on {from}, a date with its time, such as Dec 26, 8:20 PM. The person enters the same 12 words a second time after that, with no end date."
+source: "You’re let in on {from}, unless another device stops it. The app can stay closed. Then enter your 12 words once more."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+  - web
+table: Sidecar
+placeholders:
+  - name: from
+    type: string
+localizations:
+  ar: "ستتم الموافقة على هذا الجهاز في {from}، ما لم يوقف جهاز آخر ذلك. يمكن أن يبقى التطبيق مغلقًا. بعد ذلك أدخل كلماتك الـ 12 مرة أخرى."
+  cs: "Toto zařízení bude schváleno {from}, pokud to jiné zařízení nezastaví. Aplikace může zůstat zavřená. Potom zadejte svých 12 slov ještě jednou."
+  de: "Dieses Gerät wird am {from} zugelassen, wenn kein anderes Gerät es stoppt. Die App kann geschlossen bleiben. Gib danach deine 12 Wörter noch einmal ein."
+  el: "Αυτή η συσκευή θα εγκριθεί στις {from}, εκτός αν το σταματήσει άλλη συσκευή. Η εφαρμογή μπορεί να μείνει κλειστή. Μετά εισαγάγετε ξανά τις 12 λέξεις σας."
+  en: "You’re let in on {from}, unless another device stops it. The app can stay closed. Then enter your 12 words once more."
+  es: "Este dispositivo se aprobará el {from}, salvo que otro dispositivo lo detenga. La app puede seguir cerrada. Después, introduce tus 12 palabras una vez más."
+  es-419: "Este dispositivo se aprobará el {from}, salvo que otro dispositivo lo detenga. La app puede seguir cerrada. Después, ingresa tus 12 palabras una vez más."
+  es-MX: "Este dispositivo se aprobará el {from}, salvo que otro dispositivo lo detenga. La app puede seguir cerrada. Después, ingresa tus 12 palabras una vez más."
+  fa: "این دستگاه در {from} تأیید می‌شود، مگر اینکه دستگاه دیگری جلوی آن را بگیرد. برنامه می‌تواند بسته بماند. سپس 12 واژهٔ خود را یک بار دیگر وارد کنید."
+  fr: "Cet appareil sera approuvé le {from}, sauf si un autre appareil l’arrête. L’application peut rester fermée. Saisissez ensuite vos 12 mots une fois de plus."
+  he: "המכשיר הזה יאושר ב-{from}, אלא אם מכשיר אחר יעצור זאת. האפליקציה יכולה להישאר סגורה. לאחר מכן יש להזין את 12 המילים שלך פעם נוספת."
+  hi: "अगर कोई दूसरा डिवाइस इसे न रोके, तो इस डिवाइस को {from} पर मंज़ूरी मिल जाएगी। ऐप बंद रह सकता है। इसके बाद अपने 12 शब्द एक बार और डालें।"
+  id: "Perangkat ini akan disetujui pada {from}, kecuali perangkat lain menghentikannya. Aplikasi boleh tetap tertutup. Setelah itu, masukkan 12 kata Anda sekali lagi."
+  it: "Questo dispositivo sarà approvato il {from}, a meno che un altro dispositivo non lo fermi. L’app può restare chiusa. Poi inserisci le tue 12 parole ancora una volta."
+  ja: "別のデバイスが止めなければ、このデバイスは {from} に承認されます。アプリは閉じたままでかまいません。その後、12 個の単語をもう一度入力してください。"
+  ko: "다른 기기가 중지하지 않으면 이 기기는 {from}에 승인됩니다. 앱은 닫아 두어도 됩니다. 그런 다음 12개 단어를 한 번 더 입력하세요."
+  nl: "Dit apparaat wordt op {from} toegelaten, tenzij een ander apparaat het stopt. De app mag gesloten blijven. Voer daarna je 12 woorden nog een keer in."
+  pl: "To urządzenie zostanie zatwierdzone {from}, chyba że inne urządzenie to zatrzyma. Aplikacja może pozostać zamknięta. Potem wpisz swoje 12 słów jeszcze raz."
+  pt: "Este dispositivo será aprovado a {from}, a menos que outro dispositivo o impeça. A aplicação pode ficar fechada. Depois, introduza as suas 12 palavras mais uma vez."
+  pt-BR: "Este dispositivo será aprovado em {from}, a menos que outro dispositivo impeça. O app pode ficar fechado. Depois, digite suas 12 palavras mais uma vez."
+  pt-PT: "Este dispositivo será aprovado a {from}, a menos que outro dispositivo o impeça. A aplicação pode ficar fechada. Depois, introduza as suas 12 palavras mais uma vez."
+  ru: "Это устройство будет одобрено {from}, если другое устройство это не остановит. Приложение может оставаться закрытым. Затем введите свои 12 слов ещё раз."
+  sv: "Den här enheten godkänns {from}, om inte en annan enhet stoppar det. Appen kan vara stängd. Ange sedan dina 12 ord en gång till."
+  sw: "Kifaa hiki kitaidhinishwa {from}, isipokuwa kifaa kingine kikisimamisha. Programu inaweza kubaki imefungwa. Kisha weka maneno yako 12 mara moja zaidi."
+  th: "อุปกรณ์นี้จะได้รับการอนุมัติในวันที่ {from} เว้นแต่อุปกรณ์อื่นจะหยุดไว้ ปิดแอปไว้ได้ จากนั้นป้อนคำ 12 คำของคุณอีกครั้ง"
+  tr: "Başka bir cihaz durdurmazsa bu cihaz {from} tarihinde onaylanır. Uygulama kapalı kalabilir. Ardından 12 kelimenizi bir kez daha girin."
+  uk: "Цей пристрій буде схвалено {from}, якщо інший пристрій це не зупинить. Застосунок може залишатися закритим. Потім введіть свої 12 слів ще раз."
+  vi: "Thiết bị này sẽ được phê duyệt vào {from}, trừ khi một thiết bị khác chặn lại. Ứng dụng có thể vẫn đóng. Sau đó hãy nhập 12 từ của bạn một lần nữa."
+  zh: "如果没有其他设备阻止，此设备将在 {from} 获得批准。应用可以保持关闭。之后请再次输入你的 12 个单词。"
+  zh-HK: "如果沒有其他裝置阻止，此裝置將在 {from} 獲得批准。應用程式可以保持關閉。之後請再次輸入你的 12 個單字。"
