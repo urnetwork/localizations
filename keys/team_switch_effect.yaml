@@ -3,6 +3,7 @@ source: "This signs you out of {network} on this device. You can switch back."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: network
     type: string
