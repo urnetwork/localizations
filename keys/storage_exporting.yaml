@@ -11,7 +11,7 @@ placeholders:
   - name: size
     type: string
 localizations:
-  ar: "جارٍ النسخ · {size}"
+  ar: "جارٍ النسخ: {size}"
   cs: "Kopíruje se · {size}"
   de: "Wird kopiert · {size}"
   el: "Αντιγραφή · {size}"
@@ -19,7 +19,7 @@ localizations:
   es: "Copiando · {size}"
   es-419: "Copiando · {size}"
   es-MX: "Copiando · {size}"
-  fa: "در حال رونوشت · {size}"
+  fa: "در حال رونوشت: {size}"
   fr: "Copie en cours · {size}"
   he: "מעתיק · {size}"
   hi: "कॉपी हो रहा है · {size}"

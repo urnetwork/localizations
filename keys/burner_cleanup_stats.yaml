@@ -2,6 +2,8 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "{count} emails in 60 days · {opened} opened"
 platforms:
   - android
+  - windows
+  - site
   - apple
 table: Sidecar
 placeholders:
@@ -10,7 +12,7 @@ placeholders:
   - name: opened
     type: string
 localizations:
-  ar: "{count} رسالة في 60 يومًا · فُتحت {opened} منها"
+  ar: "{count} رسالة في ستين يومًا، فُتحت {opened} منها"
   cs: "{count} zpráv za 60 dní · otevřeno {opened}"
   de: "{count} E-Mails in 60 Tagen · {opened} geöffnet"
   el: "{count} μηνύματα σε 60 ημέρες · {opened} ανοίχτηκαν"
@@ -18,7 +20,7 @@ localizations:
   es: "{count} correos en 60 días · {opened} abiertos"
   es-419: "{count} correos en 60 días · {opened} abiertos"
   es-MX: "{count} correos en 60 días · {opened} abiertos"
-  fa: "{count} ایمیل در ۶۰ روز · {opened} مورد باز شده"
+  fa: "{count} ایمیل در شصت روز، {opened} مورد باز شده"
   fr: "{count} messages en 60 jours · {opened} ouverts"
   he: "{count} הודעות ב־60 ימים · {opened} נפתחו"
   hi: "60 दिनों में {count} ईमेल · {opened} खोले गए"

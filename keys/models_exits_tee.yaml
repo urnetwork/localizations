@@ -1,6 +1,7 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. For a provider whose models run in a TEE: URnetwork's broker calls the provider, so the provider never sees the person's address; the way chosen covers only the path to the broker."
 source: "The provider never sees your address: URnetwork’s broker calls it"
 platforms:
+  - linux
   - android
   - windows
   - apple
@@ -8,7 +9,7 @@ table: Sidecar
 localizations:
   ar: "لا يرى المزوّد عنوانك أبدًا: وسيط URnetwork هو من يتصل به"
   cs: "Poskytovatel nikdy nevidí vaši adresu: volá ho zprostředkovatel URnetwork"
-  de: "Der Anbieter sieht Ihre Adresse nie: Der Broker von URnetwork ruft ihn auf"
+  de: "Der Anbieter sieht deine Adresse nie: Der Broker von URnetwork ruft ihn auf"
   el: "Ο πάροχος δεν βλέπει ποτέ τη διεύθυνσή σας: τον καλεί ο μεσολαβητής της URnetwork"
   en: "The provider never sees your address: URnetwork’s broker calls it"
   es: "El proveedor nunca ve tu dirección: lo llama el intermediario de URnetwork"

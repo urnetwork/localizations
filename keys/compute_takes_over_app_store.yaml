@@ -4,7 +4,6 @@ platforms:
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 placeholders:
@@ -14,8 +13,8 @@ placeholders:
     type: string
 localizations:
   ar: "تُضاف أيام {plan} حتى {date} إلى هذه الخطة. بعد الشراء، أوقف تجديده في App Store."
-  cs: "Dny tarifu {plan} do {date} se přičtou k tomuto tarifu. Po nákupu ukončete jeho obnovování v App Storu."
-  de: "Die Tage von {plan} bis {date} werden diesem Tarif gutgeschrieben. Beende nach dem Kauf die Verlängerung im App Store."
+  cs: "Dny plánu {plan} do {date} se přičtou k tomuto plánu. Po nákupu ukončete jeho obnovování v App Storu."
+  de: "Die Tage von {plan} bis {date} werden diesem Plan gutgeschrieben. Beende nach dem Kauf die Verlängerung im App Store."
   el: "Οι ημέρες του {plan} έως {date} προστίθενται σε αυτό το πρόγραμμα. Μετά την αγορά, τερματίστε την ανανέωσή του στο App Store."
   en: "{plan}’s days until {date} are added to this plan. After you buy, end its renewal in the App Store."
   es: "Los días de {plan} hasta el {date} se añaden a este plan. Después de comprar, cancela su renovación en el App Store."
@@ -34,12 +33,12 @@ localizations:
   pt: "Os dias de {plan} até {date} são adicionados a este plano. Depois de comprar, encerre a renovação na App Store."
   pt-BR: "Os dias de {plan} até {date} são adicionados a este plano. Depois de comprar, encerre a renovação na App Store."
   pt-PT: "Os dias do {plan} até {date} são adicionados a este plano. Depois de comprar, termine a renovação na App Store."
-  ru: "Дни {plan} до {date} добавятся к этому тарифу. После покупки отключите его продление в App Store."
+  ru: "Дни {plan} до {date} добавятся к этому плану. После покупки отключите его продление в App Store."
   sv: "Dagarna i {plan} till {date} läggs till i den här planen. Avsluta förnyelsen i App Store efter köpet."
   sw: "Siku za {plan} hadi {date} zinaongezwa kwenye mpango huu. Baada ya kununua, sitisha usasishaji wake katika App Store."
   th: "วันที่เหลือของ {plan} ถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้ หลังซื้อแล้ว โปรดยกเลิกการต่ออายุใน App Store"
   tr: "{plan} planının {date} tarihine kadar olan günleri bu plana eklenecek. Satın aldıktan sonra App Store’da yenilemesini sonlandırın."
-  uk: "Дні {plan} до {date} додадуться до цього тарифу. Після покупки вимкніть його поновлення в App Store."
+  uk: "Дні {plan} до {date} додадуться до цього плану. Після покупки вимкніть його поновлення в App Store."
   vi: "Số ngày của {plan} đến {date} được cộng vào gói này. Sau khi mua, hãy dừng gia hạn gói đó trong App Store."
-  zh: "{plan} 截至 {date} 的剩余天数会加到此方案中。购买后，请在 App Store 中停止其续订。"
+  zh: "{plan} 截至 {date} 的剩余天数会加到此套餐中。购买后，请在 App Store 中停止其续订。"
   zh-HK: "{plan} 截至 {date} 的剩餘日數會加到此計劃中。購買後，請在 App Store 停止其續訂。"

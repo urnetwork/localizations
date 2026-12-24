@@ -1,6 +1,7 @@
 description: "The Bot tab's Sessions list (T9 in DESIGN-UI.md): the row of the session that is open now, among short facts between middle dots, after \"Current\". How full the session's context is, as the share of what its model can hold. Shown only once it is nearly full. {share} is a percentage as the language writes it, such as 90%."
 source: "{share} of its context used"
 platforms:
+  - linux
   - android
   - windows
   - apple

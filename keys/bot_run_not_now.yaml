@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A button on the notice's card and sheet: declines to read or agree now, so this step of the agent's work does not go ahead."
 source: "Not now"
 platforms:
+  - linux
   - android
   - windows
   - apple

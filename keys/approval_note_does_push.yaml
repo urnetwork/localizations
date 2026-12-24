@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name: what approving a push to a git host does, where nothing there is taken away."
+source: "Approving sends this push to the git host, once."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "الموافقة ترسل هذا الدفع إلى خادم Git مرة واحدة."
+  cs: "Schválením se tento push jednou odešle na server Git."
+  de: "Mit deiner Zustimmung wird dieser Push einmal an den Git-Server gesendet."
+  el: "Με την έγκριση αυτό το push στέλνεται μία φορά στον διακομιστή Git."
+  en: "Approving sends this push to the git host, once."
+  es: "Al aprobar, este push se envía una vez al servidor de Git."
+  es-419: "Al aprobar, este push se envía una vez al servidor de Git."
+  es-MX: "Al aprobar, este push se envía una vez al servidor de Git."
+  fa: "با تأیید، این push یک بار به سرور Git فرستاده می‌شود."
+  fr: "En approuvant, ce push est envoyé une fois au serveur Git."
+  he: "אישור שולח את הדחיפה הזאת לשרת ה-Git, פעם אחת."
+  hi: "मंज़ूरी देने पर यह push एक बार Git सर्वर को भेजा जाता है।"
+  id: "Jika disetujui, push ini dikirim ke server Git satu kali."
+  it: "Approvando, questo push viene inviato una volta al server Git."
+  ja: "承認すると、このプッシュがGitサーバーに一度だけ送信されます。"
+  ko: "승인하면 이 푸시가 Git 서버에 한 번 전송됩니다."
+  nl: "Als je goedkeurt, wordt deze push één keer naar de Git-server gestuurd."
+  pl: "Zatwierdzenie wysyła ten push na serwer Git, jeden raz."
+  pt: "Ao aprovar, este push é enviado uma vez ao servidor Git."
+  pt-BR: "Ao aprovar, este push é enviado uma vez ao servidor Git."
+  pt-PT: "Ao aprovar, este push é enviado uma vez ao servidor Git."
+  ru: "После одобрения этот push будет один раз отправлен на сервер Git."
+  sv: "Om du godkänner skickas den här pushen en gång till Git-servern."
+  sw: "Ukiidhinisha, push hii inatumwa kwa seva ya Git mara moja."
+  th: "เมื่ออนุมัติ การพุชนี้จะถูกส่งไปยังเซิร์ฟเวอร์ Git หนึ่งครั้ง"
+  tr: "Onaylarsan bu push Git sunucusuna bir kez gönderilir."
+  uk: "Після схвалення цей push буде один раз надіслано на сервер Git."
+  vi: "Nếu bạn duyệt, lần push này được gửi đến máy chủ Git một lần."
+  zh: "批准后，此推送会向 Git 服务器发送一次。"
+  zh-HK: "批准後，此推送會向 Git 伺服器傳送一次。"

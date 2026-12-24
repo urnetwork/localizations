@@ -2,6 +2,8 @@ description: "Android mail settings. The administrator can approve copying a sug
 source: "Move from monitoring to quarantine? Messages that fail DMARC may go to spam."
 platforms:
   - android
+  - windows
+  - site
   - apple
 table: Sidecar
 localizations:

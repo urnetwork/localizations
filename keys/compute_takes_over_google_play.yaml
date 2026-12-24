@@ -4,7 +4,6 @@ platforms:
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 placeholders:
@@ -14,8 +13,8 @@ placeholders:
     type: string
 localizations:
   ar: "لن يتجدد {plan} في Google Play، وتُضاف أيامه حتى {date} إلى هذه الخطة."
-  cs: "{plan} v Google Play se neobnoví a jeho dny do {date} se přičtou k tomuto tarifu."
-  de: "{plan} in Google Play verlängert sich nicht, und seine Tage bis {date} werden diesem Tarif gutgeschrieben."
+  cs: "{plan} v Google Play se neobnoví a jeho dny do {date} se přičtou k tomuto plánu."
+  de: "{plan} in Google Play verlängert sich nicht, und seine Tage bis {date} werden diesem Plan gutgeschrieben."
   el: "Το {plan} στο Google Play δεν θα ανανεωθεί και οι ημέρες του έως {date} προστίθενται σε αυτό το πρόγραμμα."
   en: "{plan} in Google Play won’t renew, and its days until {date} are added to this plan."
   es: "{plan} en Google Play no se renovará y sus días hasta el {date} se añaden a este plan."
@@ -34,12 +33,12 @@ localizations:
   pt: "{plan} no Google Play não será renovado, e seus dias até {date} são adicionados a este plano."
   pt-BR: "{plan} no Google Play não será renovado, e seus dias até {date} são adicionados a este plano."
   pt-PT: "O {plan} no Google Play não será renovado e os seus dias até {date} são adicionados a este plano."
-  ru: "{plan} в Google Play не продлится, а его дни до {date} добавятся к этому тарифу."
+  ru: "{plan} в Google Play не продлится, а его дни до {date} добавятся к этому плану."
   sv: "{plan} i Google Play förnyas inte, och dagarna till {date} läggs till i den här planen."
   sw: "{plan} katika Google Play haitajisasisha, na siku zake hadi {date} zinaongezwa kwenye mpango huu."
   th: "{plan} ใน Google Play จะไม่ต่ออายุ และวันที่เหลือถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้"
   tr: "Google Play’deki {plan} yenilenmeyecek ve {date} tarihine kadar olan günleri bu plana eklenecek."
-  uk: "{plan} у Google Play не поновиться, а його дні до {date} додадуться до цього тарифу."
+  uk: "{plan} у Google Play не поновиться, а його дні до {date} додадуться до цього плану."
   vi: "{plan} trong Google Play sẽ không gia hạn, và số ngày đến {date} được cộng vào gói này."
-  zh: "Google Play 中的 {plan} 不会续订，截至 {date} 的剩余天数会加到此方案中。"
+  zh: "Google Play 中的 {plan} 不会续订，截至 {date} 的剩余天数会加到此套餐中。"
   zh-HK: "Google Play 中的 {plan} 不會續訂，截至 {date} 的剩餘日數會加到此計劃中。"

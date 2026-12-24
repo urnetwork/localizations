@@ -1,7 +1,12 @@
 description: "Account Connected apps (A5): the paid data this site used in the reported UTC month. {bytes} is a formatted size including its unit, and {month} is a localized month and year."
 source: "{bytes} of paid data in {month}"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 placeholders:
   - name: bytes
     type: string
