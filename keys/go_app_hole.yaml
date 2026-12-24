@@ -2,6 +2,7 @@ description: "Android Go apps (T73, T76 in DESIGN-UI.md): small programs a perso
 source: "Built with a Go version that has a known security hole."
 platforms:
   - android
+  - site
 localizations:
   ar: "بُني بإصدار من Go فيه ثغرة أمنية معروفة."
   cs: "Sestaveno verzí Go, která má známou bezpečnostní chybu."

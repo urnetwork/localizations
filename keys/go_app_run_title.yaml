@@ -2,6 +2,7 @@ description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person wri
 source: "Run {name}?"
 platforms:
   - android
+  - site
 placeholders:
   - name: name
     type: string

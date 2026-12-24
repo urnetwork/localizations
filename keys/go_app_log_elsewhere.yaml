@@ -2,6 +2,7 @@ description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person wri
 source: "Its log is on {device}, and this app can’t read it from here yet."
 platforms:
   - android
+  - site
 placeholders:
   - name: device
     type: string

@@ -2,6 +2,7 @@ description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person wri
 source: "The first build here downloads the build tools once: {size}."
 platforms:
   - android
+  - site
 placeholders:
   - name: size
     type: string
