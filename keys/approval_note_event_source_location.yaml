@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. The agent says that the event comes from an email message, and the app looked: a link in the event’s location is nowhere in it, so it may lead somewhere the sender never named."
+source: "The location has a link that isn’t in the message the agent cites."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يحتوي المكان على رابط غير موجود في الرسالة التي يستند إليها الوكيل."
+  cs: "Místo obsahuje odkaz, který není ve zprávě, na kterou se agent odvolává."
+  de: "Der Ort enthält einen Link, der nicht in der Nachricht steht, auf die sich der Agent beruft."
+  el: "Η τοποθεσία έχει έναν σύνδεσμο που δεν υπάρχει στο μήνυμα που επικαλείται ο πράκτορας."
+  en: "The location has a link that isn’t in the message the agent cites."
+  es: "La ubicación tiene un enlace que no está en el mensaje que cita el agente."
+  es-419: "La ubicación tiene un enlace que no está en el mensaje que cita el agente."
+  es-MX: "La ubicación tiene un enlace que no está en el mensaje que cita el agente."
+  fa: "مکان پیوندی دارد که در پیامی که عامل به آن استناد می‌کند نیست."
+  fr: "Le lieu contient un lien qui ne figure pas dans le message que cite l’agent."
+  he: "במיקום יש קישור שלא מופיע בהודעה שהסוכן מסתמך עליה."
+  hi: "स्थान में एक लिंक है जो उस संदेश में नहीं है जिसका एजेंट हवाला देता है।"
+  id: "Lokasinya berisi tautan yang tidak ada dalam pesan yang dikutip agen."
+  it: "Il luogo contiene un link che non è nel messaggio citato dall’agente."
+  ja: "場所に、エージェントが挙げたメッセージにはないリンクがあります。"
+  ko: "장소에 에이전트가 근거로 든 메시지에 없는 링크가 있습니다."
+  nl: "De locatie bevat een link die niet in het bericht staat waarnaar de agent verwijst."
+  pl: "Miejsce zawiera link, którego nie ma w wiadomości, na którą powołuje się agent."
+  pt: "O local tem uma ligação que não está na mensagem que o agente cita."
+  pt-BR: "O local tem um link que não está na mensagem que o agente cita."
+  pt-PT: "O local tem uma ligação que não está na mensagem que o agente cita."
+  ru: "В поле «Место» есть ссылка, которой нет в сообщении, на которое ссылается агент."
+  sv: "Platsen har en länk som inte finns i meddelandet som agenten hänvisar till."
+  sw: "Mahali pana kiungo ambacho hakimo katika ujumbe ambao wakala anautaja."
+  th: "สถานที่มีลิงก์ที่ไม่มีอยู่ในข้อความที่เอเจนต์อ้างถึง"
+  tr: "Konumda, ajanın dayandığı mesajda olmayan bir bağlantı var."
+  uk: "У полі «Місце» є посилання, якого немає в повідомленні, на яке посилається агент."
+  vi: "Địa điểm có một liên kết không có trong tin nhắn mà tác nhân viện dẫn."
+  zh: "地点中含有代理所引用的消息中没有的链接。"
+  zh-HK: "地點中含有代理所引用的訊息中沒有的連結。"

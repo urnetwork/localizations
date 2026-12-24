@@ -1,0 +1,33 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d vaults of saved logins"
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} خزنة لبيانات الدخول المحفوظة"
+    one: "خزنة واحدة لبيانات الدخول المحفوظة"
+    two: "خزنتان لبيانات الدخول المحفوظة"
+    few: "{count} خزائن لبيانات الدخول المحفوظة"
+    many: "{count} خزنة لبيانات الدخول المحفوظة"
+    other: "{count} خزنة لبيانات الدخول المحفوظة"
+  de:
+    one: "{count} Tresor mit gespeicherten Anmeldungen"
+    other: "{count} Tresore mit gespeicherten Anmeldungen"
+  en:
+    one: "{count} vault of saved logins"
+    other: "{count} vaults of saved logins"
+  es:
+    one: "{count} bóveda de inicios de sesión guardados"
+    other: "{count} bóvedas de inicios de sesión guardados"
+  ru:
+    one: "{count} сейф с сохранёнными логинами"
+    few: "{count} сейфа с сохранёнными логинами"
+    many: "{count} сейфов с сохранёнными логинами"
+    other: "{count} сейфа с сохранёнными логинами"
+  zh:
+    other: "{count} 个已保存登录信息的保险库"

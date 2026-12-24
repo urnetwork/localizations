@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name: what approving does, for a repository on a git host outside URnetwork that isn’t on the person’s list yet."
+source: "Your agents can read this repository from now on, until you remove it from your list. Each push still asks you."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يمكن لوكلائك من الآن قراءة هذا المستودع إلى أن تزيله من قائمتك. وسيُطلب منك الإذن عند كل دفع."
+  cs: "Vaši agenti mohou od této chvíle číst tento repozitář, dokud ho neodeberete ze svého seznamu. Na každý push se vás dál zeptáme."
+  de: "Deine Agenten können dieses Repository ab jetzt lesen, bis du es aus deiner Liste entfernst. Bei jedem Push wirst du weiterhin gefragt."
+  el: "Οι πράκτορές σας μπορούν από τώρα να διαβάζουν αυτό το αποθετήριο, μέχρι να το αφαιρέσετε από τη λίστα σας. Θα ερωτάστε ακόμη για κάθε push."
+  en: "Your agents can read this repository from now on, until you remove it from your list. Each push still asks you."
+  es: "Tus agentes pueden leer este repositorio desde ahora, hasta que lo quites de tu lista. Cada push te lo seguirá preguntando."
+  es-419: "Tus agentes pueden leer este repositorio desde ahora, hasta que lo quites de tu lista. Cada push te lo seguirá preguntando."
+  es-MX: "Tus agentes pueden leer este repositorio desde ahora, hasta que lo quites de tu lista. Cada push te lo seguirá preguntando."
+  fa: "از این پس عامل‌های شما می‌توانند این مخزن را بخوانند، تا وقتی آن را از فهرستتان بردارید. برای هر push همچنان از شما پرسیده می‌شود."
+  fr: "Vos agents peuvent désormais lire ce dépôt, jusqu’à ce que vous le retiriez de votre liste. Chaque push vous est toujours demandé."
+  he: "מעכשיו הסוכנים שלך יכולים לקרוא את המאגר הזה, עד להסרתו מהרשימה שלך. כל דחיפה עדיין תחכה לאישור שלך."
+  hi: "अब से आपके एजेंट इस रिपॉज़िटरी को पढ़ सकते हैं, जब तक आप इसे अपनी सूची से न हटाएँ। हर push के लिए आपसे फिर भी पूछा जाएगा।"
+  id: "Mulai sekarang agen Anda dapat membaca repositori ini, sampai Anda menghapusnya dari daftar. Setiap push tetap ditanyakan kepada Anda."
+  it: "D’ora in poi i tuoi agenti possono leggere questo repository, finché non lo togli dal tuo elenco. Ogni push ti viene comunque chiesto."
+  ja: "今後、あなたがリストから外すまで、エージェントはこのリポジトリを読めます。プッシュのたびに確認は続きます。"
+  ko: "이제부터 목록에서 제거할 때까지 에이전트가 이 저장소를 읽을 수 있습니다. 푸시할 때마다 계속 묻습니다."
+  nl: "Je agenten kunnen deze repository vanaf nu lezen, tot je hem van je lijst haalt. Bij elke push wordt het je nog steeds gevraagd."
+  pl: "Od teraz Twoi agenci mogą czytać to repozytorium, dopóki nie usuniesz go ze swojej listy. O każdy push nadal zapytamy."
+  pt: "A partir de agora, os seus agentes podem ler este repositório, até o remover da sua lista. Cada push continua a ser-lhe perguntado."
+  pt-BR: "A partir de agora, seus agentes podem ler este repositório, até você removê-lo da sua lista. Cada push continua sendo perguntado a você."
+  pt-PT: "A partir de agora, os seus agentes podem ler este repositório, até o remover da sua lista. Cada push continua a ser-lhe perguntado."
+  ru: "С этого момента ваши агенты могут читать этот репозиторий, пока вы не уберёте его из списка. О каждом push вас по-прежнему спросят."
+  sv: "Dina agenter kan läsa det här kodförrådet från och med nu, tills du tar bort det från din lista. Du får fortfarande frågan vid varje push."
+  sw: "Kuanzia sasa mawakala wako wanaweza kusoma hazina hii, hadi uiondoe kwenye orodha yako. Bado utaulizwa kwa kila push."
+  th: "นับจากนี้เอเจนต์ของคุณอ่านที่เก็บนี้ได้จนกว่าคุณจะนำออกจากรายการ และจะยังถามคุณทุกครั้งที่พุช"
+  tr: "Ajanların, sen listenden çıkarana kadar bundan sonra bu depoyu okuyabilir. Her push yine sana sorulur."
+  uk: "Відтепер ваші агенти можуть читати цей репозиторій, доки ви не приберете його зі свого списку. Про кожен push вас і далі питатимуть."
+  vi: "Từ giờ các tác nhân của bạn có thể đọc kho này, cho đến khi bạn xóa nó khỏi danh sách. Mỗi lần push vẫn sẽ hỏi bạn."
+  zh: "从现在起，你的代理可以读取此仓库，直到你将其从列表中移除。每次推送仍会询问你。"
+  zh-HK: "由現在起，你的代理可以讀取此儲存庫，直到你將它從清單中移除。每次推送仍會詢問你。"

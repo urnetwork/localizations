@@ -1,0 +1,33 @@
+description: "Part of the line that counts what is in a network's storage before it is deleted: \"12 folders, 2 mailboxes, 1 vault of saved logins · 3.4 GB\""
+source: "%1$d folders"
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} مجلد"
+    one: "مجلد واحد"
+    two: "مجلدان"
+    few: "{count} مجلدات"
+    many: "{count} مجلدًا"
+    other: "{count} مجلد"
+  de:
+    one: "{count} Ordner"
+    other: "{count} Ordner"
+  en:
+    one: "{count} folder"
+    other: "{count} folders"
+  es:
+    one: "{count} carpeta"
+    other: "{count} carpetas"
+  ru:
+    one: "{count} папка"
+    few: "{count} папки"
+    many: "{count} папок"
+    other: "{count} папки"
+  zh:
+    other: "{count} 个文件夹"
