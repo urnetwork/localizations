@@ -2,6 +2,7 @@ description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approva
 source: "Answer on {first}, {second} or another of your devices"
 platforms:
   - android
+  - windows
 placeholders:
   - name: first
     type: string
