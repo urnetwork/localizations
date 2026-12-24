@@ -1,0 +1,41 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). One line beside the Approve button, before the person presses it. The system's own prompt, which appears after the press, holds the same short code, so the person can see that it asks for this request and not for another one. code is four to eight letters and digits."
+source: "Your system’s prompt will show this code: {code}. Unlock only if it matches."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: code
+    type: string
+localizations:
+  ar: "ستعرض نافذة النظام هذا الرمز: {code}. لا تفتح القفل إلا إذا تطابق."
+  cs: "Systémová výzva ukáže tento kód: {code}. Odemkněte, jen pokud souhlasí."
+  de: "Die Abfrage deines Systems zeigt diesen Code: {code}. Entsperre nur, wenn er übereinstimmt."
+  el: "Το μήνυμα του συστήματος θα δείξει αυτόν τον κωδικό: {code}. Ξεκλειδώστε μόνο αν ταιριάζει."
+  en: "Your system’s prompt will show this code: {code}. Unlock only if it matches."
+  es: "El aviso del sistema mostrará este código: {code}. Desbloquea solo si coincide."
+  es-419: "El aviso del sistema mostrará este código: {code}. Desbloquea solo si coincide."
+  es-MX: "El aviso del sistema mostrará este código: {code}. Desbloquea solo si coincide."
+  fa: "پنجرهٔ سیستم این کد را نشان می‌دهد: {code}. فقط اگر یکی بود قفل را باز کنید."
+  fr: "La demande de votre système affichera ce code : {code}. Déverrouillez seulement s’il correspond."
+  he: "חלון המערכת יציג את הקוד הזה: {code}. יש לבטל את הנעילה רק אם הוא זהה."
+  hi: "आपके सिस्टम का अनुरोध यह कोड दिखाएगा: {code}। मेल खाने पर ही अनलॉक करें।"
+  id: "Permintaan dari sistem akan menampilkan kode ini: {code}. Buka kunci hanya jika cocok."
+  it: "La richiesta del sistema mostrerà questo codice: {code}. Sblocca solo se corrisponde."
+  ja: "システムの確認画面に次のコードが表示されます: {code}。一致する場合のみロックを解除してください。"
+  ko: "시스템 창에 다음 코드가 표시됩니다: {code}. 일치할 때만 잠금을 해제하세요."
+  nl: "De vraag van je systeem toont deze code: {code}. Ontgrendel alleen als hij overeenkomt."
+  pl: "Prośba systemu pokaże ten kod: {code}. Odblokuj tylko, jeśli się zgadza."
+  pt: "O pedido do sistema vai mostrar este código: {code}. Desbloqueie apenas se coincidir."
+  pt-BR: "O pedido do sistema mostrará este código: {code}. Desbloqueie somente se for igual."
+  pt-PT: "O pedido do sistema vai mostrar este código: {code}. Desbloqueie apenas se coincidir."
+  ru: "Системный запрос покажет этот код: {code}. Разблокируйте, только если он совпадает."
+  sv: "Systemets fråga visar den här koden: {code}. Lås bara upp om den stämmer."
+  sw: "Ombi la mfumo wako litaonyesha msimbo huu: {code}. Fungua tu ikiwa unalingana."
+  th: "หน้าต่างของระบบจะแสดงรหัสนี้: {code} ปลดล็อกเฉพาะเมื่อรหัสตรงกัน"
+  tr: "Sisteminizin isteği şu kodu gösterecek: {code}. Yalnızca eşleşiyorsa kilidi açın."
+  uk: "Системний запит покаже цей код: {code}. Розблоковуйте, лише якщо він збігається."
+  vi: "Yêu cầu của hệ thống sẽ hiện mã này: {code}. Chỉ mở khóa nếu mã trùng khớp."
+  zh: "系统提示会显示此代码：{code}。仅在一致时解锁。"
+  zh-HK: "系統提示會顯示此代碼：{code}。僅在一致時解鎖。"

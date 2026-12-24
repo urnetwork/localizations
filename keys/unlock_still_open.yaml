@@ -1,6 +1,10 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. The system's prompt of an earlier request is still open, and only the person can close it (UNLOCK_STILL_OPEN)."
 source: "An earlier unlock prompt is still on the screen. Close it, then try again."
-platforms: []
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "لا تزال نافذة فتح قفل سابقة معروضة على الشاشة. أغلقها ثم حاول مرة أخرى."
   cs: "Na obrazovce je pořád dřívější výzva k odemknutí. Zavřete ji a zkuste to znovu."

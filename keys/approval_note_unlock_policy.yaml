@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). Why there is no Approve button: the rules of the person's network, which its Admins set, take no unlock for a request like this one. It stands where the button would be."
+source: "Your network’s rules don’t accept an unlock on this computer for this request."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "قواعد شبكتك لا تقبل فتح القفل على هذا الكمبيوتر لهذا الطلب."
+  cs: "Pravidla vaší sítě pro tuto žádost neuznávají odemknutí tohoto počítače."
+  de: "Nach den Regeln deines Netzwerks reicht für diese Anfrage das Entsperren an diesem Computer nicht aus."
+  el: "Οι κανόνες του δικτύου σας δεν δέχονται ξεκλείδωμα σε αυτόν τον υπολογιστή για αυτό το αίτημα."
+  en: "Your network’s rules don’t accept an unlock on this computer for this request."
+  es: "Las reglas de tu red no aceptan el desbloqueo de este ordenador para esta solicitud."
+  es-419: "Las reglas de tu red no aceptan el desbloqueo de esta computadora para esta solicitud."
+  es-MX: "Las reglas de tu red no aceptan el desbloqueo de esta computadora para esta solicitud."
+  fa: "قوانین شبکهٔ شما برای این درخواست باز کردن قفل این رایانه را نمی‌پذیرند."
+  fr: "Les règles de votre réseau n’acceptent pas le déverrouillage de cet ordinateur pour cette demande."
+  he: "הכללים של הרשת שלך לא מקבלים ביטול נעילה במחשב הזה עבור הבקשה הזו."
+  hi: "आपके नेटवर्क के नियम इस अनुरोध के लिए इस कंप्यूटर को अनलॉक करना काफ़ी नहीं मानते।"
+  id: "Aturan jaringan Anda tidak menerima pembukaan kunci di komputer ini untuk permintaan ini."
+  it: "Le regole della tua rete non accettano lo sblocco di questo computer per questa richiesta."
+  ja: "ネットワークのルールでは、このリクエストをこのコンピューターのロック解除で承認することはできません。"
+  ko: "네트워크 규칙상 이 요청은 이 컴퓨터의 잠금 해제로 승인할 수 없습니다."
+  nl: "De regels van je netwerk accepteren voor dit verzoek geen ontgrendeling op deze computer."
+  pl: "Zasady Twojej sieci nie uznają odblokowania na tym komputerze dla tej prośby."
+  pt: "As regras da sua rede não aceitam o desbloqueio neste computador para este pedido."
+  pt-BR: "As regras da sua rede não aceitam o desbloqueio neste computador para esta solicitação."
+  pt-PT: "As regras da sua rede não aceitam o desbloqueio neste computador para este pedido."
+  ru: "Правила вашей сети не принимают разблокировку на этом компьютере для этого запроса."
+  sv: "Ditt nätverks regler godtar inte upplåsning på den här datorn för den här begäran."
+  sw: "Kanuni za mtandao wako hazikubali kufungua kwenye kompyuta hii kwa ombi hili."
+  th: "กฎของเครือข่ายของคุณไม่ยอมรับการปลดล็อกบนคอมพิวเตอร์เครื่องนี้สำหรับคำขอนี้"
+  tr: "Ağınızın kuralları bu istek için bu bilgisayarda kilit açmayı kabul etmiyor."
+  uk: "Правила вашої мережі не приймають розблокування на цьому комп’ютері для цього запиту."
+  vi: "Quy tắc của mạng của bạn không chấp nhận việc mở khóa trên máy tính này cho yêu cầu này."
+  zh: "你的网络规则不接受以解锁此电脑的方式批准此请求。"
+  zh-HK: "你的網絡規則不接受以解鎖此電腦的方式批准此請求。"
