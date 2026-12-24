@@ -1,6 +1,8 @@
 description: "A program is a set of AI agents that work on a goal. Under a schedule the person just gave it, on Windows, Linux and the Mac, while the setting \"Keep running in the background\" is off. A link to that setting follows."
 source: "This runs only while URnetwork is open."
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يعمل هذا إلا أثناء فتح URnetwork."
   cs: "Běží jen tehdy, když je URnetwork otevřený."
