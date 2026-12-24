@@ -1,0 +1,111 @@
+description: "A list of mail in the Burner tab (B4 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. A note in the Trash folder, whose messages are erased for good after 30 days there. This many messages were deleted, and are in no list any more, but some of what the network stores of them could not be erased, or not provably. The app keeps trying."
+source: "{count} deleted messages couldn’t be erased completely. The app tries again every day."
+platforms:
+  - android
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "مُحيت كل الرسائل المحذوفة بالكامل."
+    one: "تعذّر محو رسالة محذوفة واحدة بالكامل. يعيد التطبيق المحاولة كل يوم."
+    two: "تعذّر محو رسالتين محذوفتين بالكامل. يعيد التطبيق المحاولة كل يوم."
+    few: "تعذّر محو {count} رسائل محذوفة بالكامل. يعيد التطبيق المحاولة كل يوم."
+    many: "تعذّر محو {count} رسالة محذوفة بالكامل. يعيد التطبيق المحاولة كل يوم."
+    other: "تعذّر محو {count} رسالة محذوفة بالكامل. يعيد التطبيق المحاولة كل يوم."
+  cs:
+    one: "{count} smazanou zprávu se nepodařilo úplně vymazat. Aplikace to zkouší každý den."
+    few: "{count} smazané zprávy se nepodařilo úplně vymazat. Aplikace to zkouší každý den."
+    many: "{count} smazané zprávy se nepodařilo úplně vymazat. Aplikace to zkouší každý den."
+    other: "{count} smazaných zpráv se nepodařilo úplně vymazat. Aplikace to zkouší každý den."
+  de:
+    one: "{count} gelöschte Nachricht konnte nicht vollständig gelöscht werden. Die App versucht es jeden Tag wieder."
+    other: "{count} gelöschte Nachrichten konnten nicht vollständig gelöscht werden. Die App versucht es jeden Tag wieder."
+  el:
+    one: "{count} διαγραμμένο μήνυμα δεν διαγράφηκε πλήρως. Η εφαρμογή ξαναδοκιμάζει κάθε μέρα."
+    other: "{count} διαγραμμένα μηνύματα δεν διαγράφηκαν πλήρως. Η εφαρμογή ξαναδοκιμάζει κάθε μέρα."
+  en:
+    one: "{count} deleted message couldn’t be erased completely. The app tries again every day."
+    other: "{count} deleted messages couldn’t be erased completely. The app tries again every day."
+  es:
+    one: "{count} mensaje eliminado no se ha podido borrar por completo. La app lo intenta de nuevo cada día."
+    other: "{count} mensajes eliminados no se han podido borrar por completo. La app lo intenta de nuevo cada día."
+  es-419:
+    one: "{count} mensaje eliminado no se ha podido borrar por completo. La app lo intenta de nuevo cada día."
+    other: "{count} mensajes eliminados no se han podido borrar por completo. La app lo intenta de nuevo cada día."
+  es-MX:
+    one: "{count} mensaje eliminado no se ha podido borrar por completo. La app lo intenta de nuevo cada día."
+    other: "{count} mensajes eliminados no se han podido borrar por completo. La app lo intenta de nuevo cada día."
+  fa:
+    one: "{count} پیام حذف‌شده کاملاً پاک نشد. برنامه هر روز دوباره تلاش می‌کند."
+    other: "{count} پیام حذف‌شده کاملاً پاک نشدند. برنامه هر روز دوباره تلاش می‌کند."
+  fr:
+    one: "{count} message supprimé n’a pas pu être entièrement effacé. L’application réessaie chaque jour."
+    other: "{count} messages supprimés n’ont pas pu être entièrement effacés. L’application réessaie chaque jour."
+  he:
+    one: "הודעה אחת שנמחקה לא נמחקה לגמרי. האפליקציה מנסה שוב בכל יום."
+    two: "שתי הודעות שנמחקו לא נמחקו לגמרי. האפליקציה מנסה שוב בכל יום."
+    many: "{count} הודעות שנמחקו לא נמחקו לגמרי. האפליקציה מנסה שוב בכל יום."
+    other: "{count} הודעות שנמחקו לא נמחקו לגמרי. האפליקציה מנסה שוב בכל יום."
+  hi:
+    one: "हटाया गया {count} संदेश पूरी तरह मिटाया नहीं जा सका। ऐप हर दिन फिर कोशिश करता है।"
+    other: "हटाए गए {count} संदेश पूरी तरह मिटाए नहीं जा सके। ऐप हर दिन फिर कोशिश करता है।"
+  id:
+    other: "{count} pesan yang dihapus belum bisa dihapus sepenuhnya. Aplikasi mencoba lagi setiap hari."
+  it:
+    one: "{count} messaggio eliminato non è stato cancellato del tutto. L’app riprova ogni giorno."
+    other: "{count} messaggi eliminati non sono stati cancellati del tutto. L’app riprova ogni giorno."
+  ja:
+    other: "削除したメール{count}件を完全に消去できませんでした。アプリが毎日再試行します。"
+  ko:
+    other: "삭제한 메시지 {count}개를 완전히 지우지 못했습니다. 앱이 매일 다시 시도합니다."
+  nl:
+    one: "{count} verwijderd bericht kon niet volledig worden gewist. De app probeert het elke dag opnieuw."
+    other: "{count} verwijderde berichten konden niet volledig worden gewist. De app probeert het elke dag opnieuw."
+  pl:
+    one: "Nie udało się całkowicie usunąć {count} skasowanej wiadomości. Aplikacja próbuje ponownie codziennie."
+    few: "Nie udało się całkowicie usunąć {count} skasowanych wiadomości. Aplikacja próbuje ponownie codziennie."
+    many: "Nie udało się całkowicie usunąć {count} skasowanych wiadomości. Aplikacja próbuje ponownie codziennie."
+    other: "Nie udało się całkowicie usunąć {count} skasowanej wiadomości. Aplikacja próbuje ponownie codziennie."
+  pt:
+    one: "Não foi possível apagar por completo {count} mensagem eliminada. A aplicação tenta de novo todos os dias."
+    other: "Não foi possível apagar por completo {count} mensagens eliminadas. A aplicação tenta de novo todos os dias."
+  pt-BR:
+    one: "Não foi possível apagar por completo {count} mensagem excluída. O app tenta de novo todos os dias."
+    other: "Não foi possível apagar por completo {count} mensagens excluídas. O app tenta de novo todos os dias."
+  pt-PT:
+    one: "Não foi possível apagar por completo {count} mensagem eliminada. A aplicação tenta de novo todos os dias."
+    other: "Não foi possível apagar por completo {count} mensagens eliminadas. A aplicação tenta de novo todos os dias."
+  ru:
+    one: "Не удалось полностью стереть {count} удалённое письмо. Приложение пробует снова каждый день."
+    few: "Не удалось полностью стереть {count} удалённых письма. Приложение пробует снова каждый день."
+    many: "Не удалось полностью стереть {count} удалённых писем. Приложение пробует снова каждый день."
+    other: "Не удалось полностью стереть {count} удалённого письма. Приложение пробует снова каждый день."
+  sv:
+    one: "{count} borttaget meddelande gick inte att radera helt. Appen försöker igen varje dag."
+    other: "{count} borttagna meddelanden gick inte att radera helt. Appen försöker igen varje dag."
+  sw:
+    one: "Ujumbe {count} uliofutwa haukuweza kuondolewa kabisa. Programu inajaribu tena kila siku."
+    other: "Jumbe {count} zilizofutwa hazikuweza kuondolewa kabisa. Programu inajaribu tena kila siku."
+  th:
+    other: "ลบข้อความที่ทิ้งไปแล้ว {count} ข้อความได้ไม่หมด แอปจะลองใหม่ทุกวัน"
+  tr:
+    one: "Sildiğiniz {count} ileti tamamen yok edilemedi. Uygulama her gün yeniden dener."
+    other: "Sildiğiniz {count} ileti tamamen yok edilemedi. Uygulama her gün yeniden dener."
+  uk:
+    one: "Не вдалося повністю стерти {count} видалений лист. Застосунок пробує знову щодня."
+    few: "Не вдалося повністю стерти {count} видалені листи. Застосунок пробує знову щодня."
+    many: "Не вдалося повністю стерти {count} видалених листів. Застосунок пробує знову щодня."
+    other: "Не вдалося повністю стерти {count} видаленого листа. Застосунок пробує знову щодня."
+  vi:
+    other: "Không xóa hết được {count} thư đã xóa. Ứng dụng sẽ thử lại mỗi ngày."
+  zh:
+    other: "有 {count} 封已删除的邮件未能彻底清除。应用会每天重试。"
+  zh-HK:
+    other: "有 {count} 封已刪除的郵件未能徹底清除。應用程式會每日再試。"
