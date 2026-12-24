@@ -2,6 +2,8 @@ description: "In place of a provider's list of models, over a field that takes a
 source: "{provider} gave no list of models. Add them by name."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يقدّم {provider} قائمة بالنماذج. أضفها بالاسم."
   cs: "{provider} neposlal seznam modelů. Přidejte je podle názvu."

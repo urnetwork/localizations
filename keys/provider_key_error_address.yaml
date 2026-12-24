@@ -2,6 +2,8 @@ description: "When a web address the person entered can't be read as one, or is 
 source: "Enter a full address with a name, such as {example}."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "أدخل عنوانًا كاملاً باسم، مثل {example}."
   cs: "Zadejte úplnou adresu s názvem, například {example}."

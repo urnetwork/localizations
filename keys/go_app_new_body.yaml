@@ -3,6 +3,8 @@ source: "You get a folder with a main.go and a go.mod, ready to build."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "ستحصل على مجلد فيه main.go وgo.mod جاهز للبناء."
   cs: "Dostanete složku se soubory main.go a go.mod, připravenou k sestavení."

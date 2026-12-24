@@ -2,6 +2,8 @@ description: "A row under the field for a key. It opens the provider's own page 
 source: "Make a key at {provider}"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إنشاء مفتاح لدى {provider}"
   cs: "Vytvořit klíč u {provider}"

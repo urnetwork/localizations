@@ -2,6 +2,9 @@ description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line
 source: "There is no screen here to ask you to unlock on. Sign in at the computer itself, then try again."
 platforms:
   - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "لا توجد شاشة هنا لطلب فتح القفل منك. سجّل الدخول على الكمبيوتر نفسه ثم حاول مرة أخرى."
   cs: "Není tu obrazovka, na které by vás šlo požádat o odemknutí. Přihlaste se přímo u počítače a zkuste to znovu."

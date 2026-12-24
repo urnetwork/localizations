@@ -4,6 +4,8 @@ translatable: false
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: id
     type: string

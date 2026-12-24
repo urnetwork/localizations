@@ -3,6 +3,8 @@ source: "Its name says {named}, but it’s really {format}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: named
     type: string

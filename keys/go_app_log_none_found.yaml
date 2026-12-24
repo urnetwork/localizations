@@ -3,6 +3,8 @@ source: "No lines match “{query}”."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: query
     type: string

@@ -2,6 +2,8 @@ description: "Under a model in a key's usage: how many calls ended without the p
 source: "Not reported: {count}"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُبلَّغ عنها: {count}"
   cs: "Nenahlášeno: {count}"

@@ -2,6 +2,8 @@ description: "Android Account and Team deletion, A3. Deleting {team} removes its
 source: "Deleting {team} removes its data and ends access for every member. Everyone keeps their own account."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: team
     type: string

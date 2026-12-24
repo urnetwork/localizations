@@ -3,6 +3,8 @@ source: "{agent} built this. It may do no more than that agent’s run until you
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: agent
     type: string

@@ -3,6 +3,8 @@ source: "Only {device} can send files."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

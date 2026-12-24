@@ -3,6 +3,8 @@ source: "It asks on {device}."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

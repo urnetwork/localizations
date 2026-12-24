@@ -2,6 +2,8 @@ description: "In place of the person's provider keys, when they couldn't be read
 source: "Your provider keys couldn’t be read."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة مفاتيح المزوّدين الخاصة بك."
   cs: "Vaše klíče poskytovatelů se nepodařilo načíst."

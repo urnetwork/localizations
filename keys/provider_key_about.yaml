@@ -2,6 +2,8 @@ description: "What calls on a provider key cost, which is worked out on the devi
 source: "About {amount}"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "نحو {amount}"
   cs: "Přibližně {amount}"

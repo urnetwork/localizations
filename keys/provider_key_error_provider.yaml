@@ -2,6 +2,8 @@ description: "When the provider answered, but neither took nor refused the key. 
 source: "{provider} couldn’t check the key. Try again later."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يتمكن {provider} من التحقق من المفتاح. أعد المحاولة لاحقًا."
   cs: "{provider} nemohl klíč ověřit. Zkuste to později."

@@ -3,6 +3,8 @@ source: "Attach files (up to {size})"
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string

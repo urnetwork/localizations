@@ -3,6 +3,8 @@ source: "Ask this person which number their new device shows. Approve only if it
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "اسأل هذا الشخص عن الرقم الظاهر على جهازه الجديد. وافق فقط إذا كان الرقم نفسه."
   cs: "Zeptejte se této osoby, jaké číslo ukazuje její nové zařízení. Schvalte ho, jen když je stejné."

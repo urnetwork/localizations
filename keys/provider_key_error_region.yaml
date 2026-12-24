@@ -2,6 +2,8 @@ description: "The provider refused a call because of the country it came from. {
 source: "{provider} doesn’t serve the country your calls leave from."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يقدّم {provider} خدمته في البلد الذي تخرج منه استدعاءاتك."
   cs: "{provider} neposkytuje služby v zemi, odkud vaše volání odcházejí."

@@ -3,6 +3,8 @@ source: "{name} wants to send mail to {thing}."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

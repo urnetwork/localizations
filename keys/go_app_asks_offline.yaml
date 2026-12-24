@@ -3,6 +3,8 @@ source: "You can answer once {device} is on."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

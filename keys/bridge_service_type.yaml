@@ -3,6 +3,8 @@ source: "DNS-SD service type"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "نوع خدمة DNS-SD"
   cs: "Typ služby DNS-SD"

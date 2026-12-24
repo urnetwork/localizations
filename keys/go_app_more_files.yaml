@@ -3,6 +3,8 @@ source: "{count} more files are in this folder."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

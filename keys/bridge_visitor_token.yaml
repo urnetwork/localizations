@@ -4,6 +4,8 @@ platforms:
   - android
   - site
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يتلقى التطبيق رمز JWT للحامل يضم معرّف المستخدم الزائر ومعرّف شبكته واسمها ومعرّف العميل إن وُجد."
   cs: "Aplikace obdrží JWT typu bearer s ID uživatele návštěvníka, ID a názvem sítě a případně ID klienta."

@@ -2,6 +2,8 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "About {value}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: value
     type: string

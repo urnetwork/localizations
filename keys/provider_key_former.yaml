@@ -2,6 +2,8 @@ description: "On a key's page, with buttons to replace the key and to keep it. {
 source: "A device you removed had this key. Make a new one at {provider}, and replace it here."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "كان هذا المفتاح على جهاز أزلته. أنشئ مفتاحًا جديدًا لدى {provider} واستبدله هنا."
   cs: "Tento klíč byl na zařízení, které jste odebrali. Vytvořte u {provider} nový a nahraďte ho zde."

@@ -3,6 +3,8 @@ source: "This adds the modules that have these packages to go.mod, and builds ag
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: packages
     type: string

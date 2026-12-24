@@ -3,6 +3,8 @@ source: "This is only the message’s text. This device can’t show it as it wa
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "هذا نص الرسالة فقط. لا يستطيع هذا الجهاز عرضها كما أُرسلت."
   cs: "Toto je jen text zprávy. Zařízení ji neumí zobrazit tak, jak byla odeslána."

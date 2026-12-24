@@ -3,6 +3,8 @@ source: "This adds the module that has {package} to go.mod, and builds again."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: package
     type: string

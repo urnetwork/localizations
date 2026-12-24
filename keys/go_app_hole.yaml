@@ -3,6 +3,8 @@ source: "Built with a Go version that has a known security hole."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "بُني بإصدار من Go فيه ثغرة أمنية معروفة."
   cs: "Sestaveno verzí Go, která má známou bezpečnostní chybu."

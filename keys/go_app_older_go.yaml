@@ -3,6 +3,8 @@ source: "This app builds with a newer Go version now."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يبني هذا التطبيق الآن بإصدار أحدث من Go."
   cs: "Tato aplikace teď sestavuje novější verzí Go."
