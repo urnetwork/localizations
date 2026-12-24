@@ -3,6 +3,10 @@ source: "They read each agent’s full instructions. The file is shared as writt
 platforms:
   - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يمكنهم قراءة التعليمات الكاملة لكل وكيل. يُشارَك الملف كما كُتب: لا تُزال منه الأسماء والعناوين وأسماء المجلدات والملاحظات."
   cs: "Přečtou si úplné pokyny každého agenta. Soubor se sdílí tak, jak je napsaný: jména, adresy, názvy složek a poznámky se z něj neodstraňují."
