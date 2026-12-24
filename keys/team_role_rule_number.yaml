@@ -1,0 +1,42 @@
+description: "One role of a team (TM6 in DESIGN-UI.md), a page that only shows. A group (people) and a tag (devices) of the policy have a page like it, but are never called a role. The name of an access rule that nobody gave a name. The number is its place in the policy."
+source: "Rule {number}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: number
+    type: string
+localizations:
+  ar: "القاعدة {number}"
+  cs: "Pravidlo {number}"
+  de: "Regel {number}"
+  el: "Κανόνας {number}"
+  en: "Rule {number}"
+  es: "Regla {number}"
+  es-419: "Regla {number}"
+  es-MX: "Regla {number}"
+  fa: "قانون {number}"
+  fr: "Règle {number}"
+  he: "כלל {number}"
+  hi: "नियम {number}"
+  id: "Aturan {number}"
+  it: "Regola {number}"
+  ja: "ルール {number}"
+  ko: "규칙 {number}"
+  nl: "Regel {number}"
+  pl: "Reguła {number}"
+  pt: "Regra {number}"
+  pt-BR: "Regra {number}"
+  pt-PT: "Regra {number}"
+  ru: "Правило {number}"
+  sv: "Regel {number}"
+  sw: "Kanuni {number}"
+  th: "กฎ {number}"
+  tr: "Kural {number}"
+  uk: "Правило {number}"
+  vi: "Quy tắc {number}"
+  zh: "规则 {number}"
+  zh-HK: "規則 {number}"
