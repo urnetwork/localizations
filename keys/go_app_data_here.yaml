@@ -3,6 +3,7 @@ source: "Its data is stored on this device. While this app is closed, what it sa
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: devices
     type: string

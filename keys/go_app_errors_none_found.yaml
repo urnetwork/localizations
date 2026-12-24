@@ -3,6 +3,7 @@ source: "No errors match “{query}”."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: query
     type: string

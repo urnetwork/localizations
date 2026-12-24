@@ -3,6 +3,7 @@ source: "{name} stops now. It asks again the next time it needs this."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: name
     type: string

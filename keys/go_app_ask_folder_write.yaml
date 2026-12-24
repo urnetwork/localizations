@@ -3,6 +3,7 @@ source: "{name} wants to read and write the folder {thing}."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: name
     type: string

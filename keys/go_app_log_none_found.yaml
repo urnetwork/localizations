@@ -3,6 +3,7 @@ source: "No lines match “{query}”."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: query
     type: string

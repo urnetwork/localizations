@@ -3,6 +3,7 @@ source: "{count} more files are in this folder."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: count
     type: int

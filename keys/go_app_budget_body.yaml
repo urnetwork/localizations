@@ -3,6 +3,7 @@ source: "What {name} may spend in a day on AI models, web search and enclaves. I
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: name
     type: string

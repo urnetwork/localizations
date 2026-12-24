@@ -3,6 +3,7 @@ source: "{agent} built this. It may do no more than that agent’s run until you
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: agent
     type: string

@@ -3,6 +3,7 @@ source: "This adds the modules that have these packages to go.mod, and builds ag
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: packages
     type: string

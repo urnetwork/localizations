@@ -3,6 +3,7 @@ source: "Fetching {count} modules"
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: count
     type: int

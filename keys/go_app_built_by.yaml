@@ -3,6 +3,7 @@ source: "Built by {agent}"
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: agent
     type: string

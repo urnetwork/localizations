@@ -3,6 +3,7 @@ source: "Uses “{name}”, which this app doesn’t know."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: name
     type: string

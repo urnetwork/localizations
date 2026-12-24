@@ -3,6 +3,7 @@ source: "It runs on {devices} too. You can close this app."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: devices
     type: string

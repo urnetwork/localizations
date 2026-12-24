@@ -3,6 +3,7 @@ source: "As of {time}"
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: time
     type: string

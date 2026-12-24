@@ -3,6 +3,7 @@ source: "Until {time}"
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: time
     type: string

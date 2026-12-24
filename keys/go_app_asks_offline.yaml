@@ -3,6 +3,7 @@ source: "You can answer once {device} is on."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: device
     type: string

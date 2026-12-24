@@ -3,6 +3,7 @@ source: "Run {name}?"
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: name
     type: string

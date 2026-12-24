@@ -3,6 +3,7 @@ source: "It asks on {device}."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: device
     type: string

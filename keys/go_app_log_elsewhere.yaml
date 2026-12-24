@@ -3,6 +3,7 @@ source: "Its log is on {device}, and this app can’t read it from here yet."
 platforms:
   - android
   - windows
+  - site
 placeholders:
   - name: device
     type: string
