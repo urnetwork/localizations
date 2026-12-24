@@ -1,7 +1,11 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. This device's harness is not open (the run screen opens it)."
 source: "Not ready"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "غير جاهز"
   cs: "Nepřipraveno"

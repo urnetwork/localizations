@@ -1,0 +1,42 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "{repository} finishes without asking."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: repository
+    type: string
+localizations:
+  ar: "يُنهي {repository} دون سؤال."
+  cs: "{repository} dokončuje bez ptaní."
+  de: "{repository} schließt ohne Nachfrage ab."
+  el: "Το {repository} ολοκληρώνει χωρίς να ρωτά."
+  en: "{repository} finishes without asking."
+  es: "{repository} termina sin preguntar."
+  es-419: "{repository} termina sin preguntar."
+  es-MX: "{repository} termina sin preguntar."
+  fa: "{repository} بدون پرسیدن پایان می‌دهد."
+  fr: "{repository} se termine sans demander."
+  he: "{repository} מסתיים בלי לשאול."
+  hi: "{repository} बिना पूछे पूरा करता है।"
+  id: "{repository} diselesaikan tanpa bertanya."
+  it: "{repository} si completa senza chiedere."
+  ja: "{repository} は確認なしで完了します。"
+  ko: "{repository}은(는) 묻지 않고 마무리합니다."
+  nl: "{repository} rondt af zonder te vragen."
+  pl: "{repository} kończy bez pytania."
+  pt: "{repository} termina sem perguntar."
+  pt-BR: "{repository} termina sem perguntar."
+  pt-PT: "{repository} termina sem perguntar."
+  ru: "{repository} завершается без вопросов."
+  sv: "{repository} slutförs utan att fråga."
+  sw: "{repository} inamaliza bila kuuliza."
+  th: "{repository} ทำให้เสร็จโดยไม่ถาม"
+  tr: "{repository} sormadan bitirir."
+  uk: "{repository} завершується без запиту."
+  vi: "{repository} hoàn tất mà không hỏi."
+  zh: "{repository} 无需询问即可完成。"
+  zh-HK: "{repository} 會直接完成而不詢問。"

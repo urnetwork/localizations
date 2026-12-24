@@ -1,19 +1,22 @@
 description: "Account › Storage (ST3 in DESIGN-UI.md), under the line naming the person's Google Cloud VM that holds their data: what Google Cloud can and cannot see. Google Cloud is a product name."
-source: "Google Cloud can read that VM's memory, as any rented server's, while what it stores stays sealed."
+source: "Google Cloud can read that VM’s memory, as any rented server’s, while what it stores stays sealed."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يمكن لـ Google Cloud قراءة ذاكرة ذلك الجهاز الافتراضي، كأي خادم مستأجر، بينما يبقى ما يخزّنه مختومًا."
   cs: "Google Cloud může číst paměť tohoto virtuálního počítače jako u každého pronajatého serveru, ale co ukládá, zůstává zapečetěné."
   de: "Google Cloud kann den Arbeitsspeicher dieser VM lesen, wie bei jedem gemieteten Server, während das, was sie speichert, versiegelt bleibt."
   el: "Το Google Cloud μπορεί να διαβάσει τη μνήμη αυτού του VM, όπως κάθε μισθωμένου διακομιστή, ενώ όσα αποθηκεύει παραμένουν σφραγισμένα."
-  en: "Google Cloud can read that VM's memory, as any rented server's, while what it stores stays sealed."
+  en: "Google Cloud can read that VM’s memory, as any rented server’s, while what it stores stays sealed."
   es: "Google Cloud puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   es-419: "Google Cloud puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   es-MX: "Google Cloud puede leer la memoria de esa VM, como la de cualquier servidor alquilado, mientras lo que almacena sigue sellado."
   fa: "Google Cloud می‌تواند حافظهٔ آن ماشین مجازی را بخواند، مثل هر سرور اجاره‌ای، اما آنچه ذخیره می‌کند مهروموم می‌ماند."
-  fr: "Google Cloud peut lire la mémoire de cette VM, comme celle de tout serveur loué, tandis que ce qu'elle stocke reste scellé."
+  fr: "Google Cloud peut lire la mémoire de cette VM, comme celle de tout serveur loué, tandis que ce qu’elle stocke reste scellé."
   he: "Google Cloud יכול לקרוא את הזיכרון של המכונה הזו, כמו של כל שרת שכור, בעוד מה שהיא מאחסנת נשאר חתום."
   hi: "Google Cloud उस VM की मेमोरी पढ़ सकता है, किसी भी किराए के सर्वर की तरह, जबकि उसमें स्टोर किया गया डेटा सील रहता है।"
   id: "Google Cloud dapat membaca memori VM itu, seperti server sewaan mana pun, sementara yang disimpannya tetap tersegel."
@@ -29,8 +32,8 @@ localizations:
   sv: "Google Cloud kan läsa den VM:ns minne, som för alla hyrda servrar, medan det den lagrar förblir förseglat."
   sw: "Google Cloud inaweza kusoma kumbukumbu ya VM hiyo, kama ya seva yoyote ya kukodi, huku inachohifadhi kikibaki kimefungwa."
   th: "Google Cloud อ่านหน่วยความจำของ VM นั้นได้ เช่นเดียวกับเซิร์ฟเวอร์เช่าทั่วไป แต่สิ่งที่จัดเก็บไว้ยังคงถูกปิดผนึก"
-  tr: "Google Cloud, kiralık her sunucuda olduğu gibi o VM'nin belleğini okuyabilir; ancak depoladıkları mühürlü kalır."
-  uk: "Google Cloud може читати пам'ять цієї ВМ, як будь-якого орендованого сервера, але те, що вона зберігає, лишається запечатаним."
+  tr: "Google Cloud, kiralık her sunucuda olduğu gibi o VM’nin belleğini okuyabilir; ancak depoladıkları mühürlü kalır."
+  uk: "Google Cloud може читати пам’ять цієї ВМ, як будь-якого орендованого сервера, але те, що вона зберігає, лишається запечатаним."
   vi: "Google Cloud có thể đọc bộ nhớ của VM đó, như mọi máy chủ thuê, còn dữ liệu nó lưu vẫn được niêm phong."
   zh: "与任何租用的服务器一样，Google Cloud 可以读取该虚拟机的内存，而它存储的内容仍保持密封。"
   zh-HK: "與任何租用的伺服器一樣，Google Cloud 可以讀取該虛擬機的記憶體，而它儲存的內容仍保持密封。"

@@ -1,0 +1,42 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for the place where the network’s files are kept. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for storage"
+platforms:
+  - android
+  - apple
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر التخزين {time}"
+  cs: "Čekání na úložiště: {time}"
+  de: "{time} auf den Speicher gewartet"
+  el: "Αναμονή {time} για τον αποθηκευτικό χώρο"
+  en: "Waited {time} for storage"
+  es: "Esperó {time} por el almacenamiento"
+  es-419: "Esperó {time} por el almacenamiento"
+  es-MX: "Esperó {time} por el almacenamiento"
+  fa: "{time} منتظر فضای ذخیره‌سازی ماند"
+  fr: "A attendu {time} le stockage"
+  he: "המתין {time} לאחסון"
+  hi: "{time} स्टोरेज का इंतज़ार किया"
+  id: "Menunggu penyimpanan selama {time}"
+  it: "Ha atteso lo spazio di archiviazione per {time}"
+  ja: "ストレージを{time}待機"
+  ko: "저장 공간을 {time} 동안 기다림"
+  nl: "{time} op opslag gewacht"
+  pl: "Czekanie na magazyn danych: {time}"
+  pt: "Aguardou {time} pelo armazenamento"
+  pt-BR: "Aguardou {time} pelo armazenamento"
+  pt-PT: "Aguardou {time} pelo armazenamento"
+  ru: "Ожидание хранилища: {time}"
+  sv: "Väntade {time} på lagringen"
+  sw: "Ilisubiri hifadhi kwa {time}"
+  th: "รอพื้นที่จัดเก็บเป็นเวลา {time}"
+  tr: "Depolamayı {time} bekledi"
+  uk: "Очікування сховища: {time}"
+  vi: "Đã chờ kho lưu trữ trong {time}"
+  zh: "等待存储用了{time}"
+  zh-HK: "等候儲存空間用了{time}"

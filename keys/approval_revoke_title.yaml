@@ -1,8 +1,11 @@
 description: "Pending approvals: asks before the device that was just added is revoked"
 source: "Revoke this device?"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد إبطال وصول هذا الجهاز؟"
   cs: "Odebrat tomuto zařízení přístup?"

@@ -1,7 +1,11 @@
 description: "Android Programs gallery and install review. Branch."
 source: "Branch"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الفرع"
   cs: "Větev"

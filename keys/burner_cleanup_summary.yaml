@@ -2,6 +2,7 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "{blocked} blocked · {kept} kept · {later} later"
 platforms:
   - android
+  - windows
   - site
   - apple
 table: Sidecar
@@ -13,7 +14,7 @@ placeholders:
   - name: later
     type: string
 localizations:
-  ar: "حظر {blocked} · إبقاء {kept} · لاحقًا {later}"
+  ar: "حظر {blocked}، إبقاء {kept}، لاحقًا {later}"
   cs: "Blokováno {blocked} · ponecháno {kept} · později {later}"
   de: "{blocked} blockiert · {kept} behalten · {later} später"
   el: "{blocked} αποκλείστηκαν · {kept} διατηρήθηκαν · {later} αργότερα"
@@ -21,7 +22,7 @@ localizations:
   es: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
   es-419: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
   es-MX: "{blocked} bloqueados · {kept} conservados · {later} para más tarde"
-  fa: "{blocked} مسدود · {kept} نگه داشته · {later} بعداً"
+  fa: "{blocked} مسدود، {kept} نگه داشته، {later} بعداً"
   fr: "{blocked} bloqués · {kept} conservés · {later} pour plus tard"
   he: "{blocked} נחסמו · {kept} נשמרו · {later} אחר כך"
   hi: "{blocked} ब्लॉक · {kept} रखे · {later} बाद में"

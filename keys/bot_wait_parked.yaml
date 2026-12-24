@@ -1,7 +1,11 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. An action is parked until the person answers."
 source: "Parked"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "معلّق"
   cs: "Pozastaveno"

@@ -1,10 +1,12 @@
 description: "Preference mode which asks the person each time."
 source: "Ask every time"
 platforms:
+  - linux
   - android
   - site
   - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "السؤال في كل مرة"

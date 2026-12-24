@@ -1,0 +1,44 @@
+description: "The page that sets up Burner, Bot and Storage on the first device of an account, in every app. Burner is a product's name, its email and password manager; Bot is a product's name, its coding agents. Under \"Another of your devices started first.\" {device} is the name of that device, such as Pixel 9."
+source: "Started by {device}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "بدأه {device}."
+  cs: "Začalo zařízení {device}."
+  de: "Gestartet von {device}."
+  el: "Ξεκίνησε από: {device}."
+  en: "Started by {device}."
+  es: "Iniciado por {device}."
+  es-419: "Iniciado por {device}."
+  es-MX: "Iniciado por {device}."
+  fa: "آغازشده با {device}."
+  fr: "Démarré par {device}."
+  he: "ההגדרה התחילה ב-{device}."
+  hi: "{device} ने शुरू किया।"
+  id: "Dimulai oleh {device}."
+  it: "Avviato da {device}."
+  ja: "開始したデバイス: {device}。"
+  ko: "시작한 기기: {device}."
+  nl: "Gestart door {device}."
+  pl: "Rozpoczęte przez: {device}."
+  pt: "Iniciado por {device}."
+  pt-BR: "Iniciado por {device}."
+  pt-PT: "Iniciado por {device}."
+  ru: "Начало устройство {device}."
+  sv: "Startades av {device}."
+  sw: "Ilianzishwa na {device}."
+  th: "เริ่มโดย {device}"
+  tr: "Başlatan cihaz: {device}."
+  uk: "Почав пристрій {device}."
+  vi: "Được bắt đầu bởi {device}."
+  zh: "由 {device} 开始。"
+  zh-HK: "由 {device} 開始。"

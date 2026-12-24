@@ -1,7 +1,11 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Number of additional running runs besides the selected newest run."
 source: "+{count} runs"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

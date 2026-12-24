@@ -1,7 +1,11 @@
 description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. A choice's button: the run carries on with the paid model {model}, at {input} for input and {output} for output per million tokens (amounts such as \"$0.60\")."
 source: "Carry on with {model}: {input} in, {output} out per million tokens"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

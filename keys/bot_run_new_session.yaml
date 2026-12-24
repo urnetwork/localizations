@@ -1,7 +1,11 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. The session pill before the person's first message: the next message starts a new session with an agent."
 source: "New session"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "جلسة جديدة"
   cs: "Nová relace"

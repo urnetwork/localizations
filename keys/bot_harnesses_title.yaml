@@ -1,7 +1,11 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. The screen's title."
 source: "Harnesses"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أدوات التشغيل"
   cs: "Harnessy"
@@ -28,7 +32,7 @@ localizations:
   sv: "Harnesses"
   sw: "Harness"
   th: "Harness"
-  tr: "Harness'ler"
+  tr: "Harness’ler"
   uk: "Оболонки"
   vi: "Harness"
   zh: "Harness"

@@ -1,7 +1,11 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Read aloud for the agents pill when a dot shows on it: how many agents are active, and that one of them waits for the person's answer. {count} is the number."
 source: "Active agents: {count}. One is waiting for you."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

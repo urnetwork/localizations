@@ -1,17 +1,17 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the prices of the sellers of machines couldn't be read."
-source: "The sellers' prices couldn't be read."
+source: "The sellers’ prices couldn’t be read."
 platforms:
+  - linux
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة أسعار البائعين."
   cs: "Ceny prodejců se nepodařilo načíst."
   de: "Die Preise der Anbieter konnten nicht gelesen werden."
   el: "Δεν ήταν δυνατή η ανάγνωση των τιμών των πωλητών."
-  en: "The sellers' prices couldn't be read."
+  en: "The sellers’ prices couldn’t be read."
   es: "No se pudieron leer los precios de los vendedores."
   es-419: "No se pudieron leer los precios de los vendedores."
   es-MX: "No se pudieron leer los precios de los vendedores."

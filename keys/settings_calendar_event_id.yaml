@@ -1,8 +1,11 @@
 description: "Account Settings, native calendar write approval card. Event ID"
 source: "Event ID"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "معرّف الحدث"
   cs: "ID události"

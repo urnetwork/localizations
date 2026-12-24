@@ -1,8 +1,11 @@
 description: "Pending approvals: the sign-in that can recover this account was changed"
 source: "Recovery sign-in changed"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تغير تسجيل دخول الاسترداد"
   cs: "Změnilo se přihlášení pro obnovu"

@@ -1,0 +1,42 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Restored: {title}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: title
+    type: string
+localizations:
+  ar: "تمت الاستعادة: {title}"
+  cs: "Obnoveno: {title}"
+  de: "Wiederhergestellt: {title}"
+  el: "Επαναφέρθηκε: {title}"
+  en: "Restored: {title}"
+  es: "Restaurado: {title}"
+  es-419: "Restaurado: {title}"
+  es-MX: "Restaurado: {title}"
+  fa: "بازیابی شد: {title}"
+  fr: "Restauré : {title}"
+  he: "שוחזר: {title}"
+  hi: "वापस लाया गया: {title}"
+  id: "Dipulihkan: {title}"
+  it: "Ripristinato: {title}"
+  ja: "復元: {title}"
+  ko: "복원함: {title}"
+  nl: "Hersteld: {title}"
+  pl: "Przywrócono: {title}"
+  pt: "Restaurado: {title}"
+  pt-BR: "Restaurado: {title}"
+  pt-PT: "Restaurado: {title}"
+  ru: "Восстановлено: {title}"
+  sv: "Återställt: {title}"
+  sw: "Imerejeshwa: {title}"
+  th: "กู้คืนแล้ว: {title}"
+  tr: "Geri yüklendi: {title}"
+  uk: "Відновлено: {title}"
+  vi: "Đã khôi phục: {title}"
+  zh: "已恢复：{title}"
+  zh-HK: "已還原：{title}"

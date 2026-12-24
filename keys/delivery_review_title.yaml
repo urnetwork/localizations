@@ -1,7 +1,11 @@
 description: "Models settings for the default independent review of unattended deliveries. The reviewer and mentor are different AI models."
 source: "Independent review before delivery"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مراجعة مستقلة قبل التسليم"
   cs: "Nezávislá kontrola před předáním"

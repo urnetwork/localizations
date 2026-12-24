@@ -1,7 +1,11 @@
 description: "A task sent from Bot to an attached session on a device. Switch queue."
 source: "Queue instead"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الإضافة إلى الطابور بدلًا من ذلك"
   cs: "Raději do fronty"

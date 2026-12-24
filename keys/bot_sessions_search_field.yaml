@@ -1,7 +1,11 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). Label of the field for searching locally held bot session text."
 source: "Search sessions"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البحث في الجلسات"
   cs: "Hledat relace"

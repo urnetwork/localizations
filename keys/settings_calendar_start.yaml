@@ -1,8 +1,11 @@
 description: "Account Settings, native calendar write approval card. Start"
 source: "Start"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البداية"
   cs: "Začátek"

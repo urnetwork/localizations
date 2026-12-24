@@ -1,10 +1,10 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the label of a search field over the sellers of machines."
 source: "Search sellers"
 platforms:
+  - linux
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 localizations:
   ar: "البحث عن بائعين"

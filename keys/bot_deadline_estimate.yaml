@@ -1,7 +1,11 @@
 description: "The Bot tab shows the run's deadline. Estimated time to the first pass."
 source: "First pass in about {time}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -1,10 +1,9 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: this version of the app has no way to sell the plan."
-source: "This plan isn't sold on this device."
+source: "This plan isn’t sold on this device."
 platforms:
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 localizations:
@@ -12,7 +11,7 @@ localizations:
   cs: "Tento plán se na tomto zařízení neprodává."
   de: "Dieser Plan wird auf diesem Gerät nicht verkauft."
   el: "Αυτό το πρόγραμμα δεν πωλείται σε αυτή τη συσκευή."
-  en: "This plan isn't sold on this device."
+  en: "This plan isn’t sold on this device."
   es: "Este plan no se vende en este dispositivo."
   es-419: "Este plan no se vende en este dispositivo."
   es-MX: "Este plan no se vende en este dispositivo."

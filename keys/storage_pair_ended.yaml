@@ -1,8 +1,11 @@
 description: "Account › Storage › Paired devices (ST18). Pairing ended"
 source: "Pairing ended"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتهى الإقران"
   cs: "Párování skončilo"

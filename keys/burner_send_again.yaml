@@ -1,10 +1,12 @@
 description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The button that sends an email once more: after another device approved it, or after a try that may not have worked."
 source: "Send again"
 platforms:
+  - linux
   - android
   - site
   - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "أعد الإرسال"

@@ -1,0 +1,42 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for somebody’s approval of an action. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for an approval"
+platforms:
+  - android
+  - apple
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر موافقة {time}"
+  cs: "Čekání na schválení: {time}"
+  de: "{time} auf eine Genehmigung gewartet"
+  el: "Αναμονή {time} για έγκριση"
+  en: "Waited {time} for an approval"
+  es: "Esperó {time} por una aprobación"
+  es-419: "Esperó {time} por una aprobación"
+  es-MX: "Esperó {time} por una aprobación"
+  fa: "{time} منتظر تأیید ماند"
+  fr: "A attendu {time} une approbation"
+  he: "המתין {time} לאישור"
+  hi: "{time} मंज़ूरी का इंतज़ार किया"
+  id: "Menunggu persetujuan selama {time}"
+  it: "Ha atteso un’approvazione per {time}"
+  ja: "承認を{time}待機"
+  ko: "승인을 {time} 동안 기다림"
+  nl: "{time} op goedkeuring gewacht"
+  pl: "Czekanie na zatwierdzenie: {time}"
+  pt: "Aguardou {time} por uma aprovação"
+  pt-BR: "Aguardou {time} por uma aprovação"
+  pt-PT: "Aguardou {time} por uma aprovação"
+  ru: "Ожидание одобрения: {time}"
+  sv: "Väntade {time} på ett godkännande"
+  sw: "Ilisubiri idhini kwa {time}"
+  th: "รอการอนุมัติเป็นเวลา {time}"
+  tr: "Onayı {time} bekledi"
+  uk: "Очікування схвалення: {time}"
+  vi: "Đã chờ phê duyệt trong {time}"
+  zh: "等待批准用了{time}"
+  zh-HK: "等候批准用了{time}"

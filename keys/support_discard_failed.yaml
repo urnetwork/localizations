@@ -1,9 +1,12 @@
 description: "The Support tab (S1). An error line: a message that was never sent could not be taken off this device."
 source: "Couldn’t discard the message"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر تجاهل الرسالة"
   cs: "Zprávu se nepodařilo zahodit"

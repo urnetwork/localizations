@@ -1,8 +1,11 @@
 description: "Pending approvals, old browser devices near the network's cap: the title over the devices to remove"
 source: "Devices to remove"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أجهزة يمكن إزالتها"
   cs: "Zařízení k odebrání"

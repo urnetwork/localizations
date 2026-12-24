@@ -1,7 +1,11 @@
 description: "Shown when the agent service explicitly withholds the most recent summary."
 source: "Summary withheld"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الملخص محجوب"
   cs: "Souhrn je skrytý"

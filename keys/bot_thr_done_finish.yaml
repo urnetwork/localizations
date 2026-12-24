@@ -1,0 +1,42 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Finished: {title}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: title
+    type: string
+localizations:
+  ar: "تم الإنهاء: {title}"
+  cs: "Dokončeno: {title}"
+  de: "Abgeschlossen: {title}"
+  el: "Ολοκληρώθηκε: {title}"
+  en: "Finished: {title}"
+  es: "Terminado: {title}"
+  es-419: "Terminado: {title}"
+  es-MX: "Terminado: {title}"
+  fa: "پایان یافت: {title}"
+  fr: "Terminé : {title}"
+  he: "הסתיים: {title}"
+  hi: "पूरा हुआ: {title}"
+  id: "Selesai: {title}"
+  it: "Completato: {title}"
+  ja: "完了: {title}"
+  ko: "마무리함: {title}"
+  nl: "Afgerond: {title}"
+  pl: "Zakończono: {title}"
+  pt: "Terminado: {title}"
+  pt-BR: "Terminado: {title}"
+  pt-PT: "Terminado: {title}"
+  ru: "Завершено: {title}"
+  sv: "Slutfört: {title}"
+  sw: "Imemalizwa: {title}"
+  th: "เสร็จแล้ว: {title}"
+  tr: "Bitti: {title}"
+  uk: "Завершено: {title}"
+  vi: "Đã hoàn tất: {title}"
+  zh: "已完成：{title}"
+  zh-HK: "已完成：{title}"

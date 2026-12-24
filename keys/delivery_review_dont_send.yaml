@@ -1,13 +1,17 @@
 description: "Deny one delivery held after a failed independent review."
-source: "Don't send"
+source: "Don’t send"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "عدم الإرسال"
   cs: "Neodesílat"
   de: "Nicht senden"
   el: "Μη αποστολή"
-  en: "Don't send"
+  en: "Don’t send"
   es: "No enviar"
   es-419: "No enviar"
   es-MX: "No enviar"

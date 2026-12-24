@@ -1,7 +1,11 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line at the end of the run: the app went to the background, which ends the agents on this device, so the session ended there. The person's next message starts a new session."
 source: "This session ended when the app went to the background. A new message starts a new one."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتهت هذه الجلسة عندما انتقل التطبيق إلى الخلفية. تبدأ رسالة جديدة جلسة جديدة."
   cs: "Tato relace skončila, když aplikace přešla do pozadí. Nová zpráva zahájí novou."

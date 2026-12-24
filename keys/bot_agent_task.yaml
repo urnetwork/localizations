@@ -1,7 +1,11 @@
 description: "Label for the selected agent's stated task."
 source: "Task"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المهمة"
   cs: "Úloha"

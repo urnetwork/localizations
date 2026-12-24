@@ -1,8 +1,12 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A promotion code was refused: too many tries in a short time."
 source: "Too many tries. Wait a moment and try again."
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "محاولات كثيرة جدًا. انتظر قليلًا وحاول مرة أخرى."
   cs: "Příliš mnoho pokusů. Chvíli počkejte a zkuste to znovu."

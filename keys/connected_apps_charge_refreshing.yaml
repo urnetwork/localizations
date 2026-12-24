@@ -1,8 +1,12 @@
 description: "Status within a site row in Account Connected apps (A5), while its remembered payment choice and usage are being refreshed."
 source: "Refreshing payment and usage details"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
   - site
+table: Sidecar
 localizations:
   ar: "جارٍ تحديث تفاصيل الدفع والاستخدام"
   cs: "Aktualizují se údaje o platbě a využití dat"

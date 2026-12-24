@@ -1,10 +1,9 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the answer to a payment was lost, so it isn't known whether money was taken."
-source: "We can't tell yet whether you were charged. If you were, it shows here by itself, so wait before you pay again."
+source: "We can’t tell yet whether you were charged. If you were, it shows here by itself, so wait before you pay again."
 platforms:
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 localizations:
@@ -12,7 +11,7 @@ localizations:
   cs: "Zatím nevíme, zda byla částka stržena. Pokud ano, objeví se to tu samo, proto před další platbou počkejte."
   de: "Wir wissen noch nicht, ob etwas abgebucht wurde. Falls ja, erscheint es hier von selbst. Warte also, bevor du noch einmal bezahlst."
   el: "Δεν γνωρίζουμε ακόμη αν χρεωθήκατε. Αν ναι, θα εμφανιστεί εδώ από μόνο του, γι’ αυτό περιμένετε πριν πληρώσετε ξανά."
-  en: "We can't tell yet whether you were charged. If you were, it shows here by itself, so wait before you pay again."
+  en: "We can’t tell yet whether you were charged. If you were, it shows here by itself, so wait before you pay again."
   es: "Aún no sabemos si se te ha cobrado. Si es así, aparecerá aquí solo, así que espera antes de volver a pagar."
   es-419: "Aún no sabemos si se te cobró. Si es así, aparecerá aquí solo, así que espera antes de volver a pagar."
   es-MX: "Aún no sabemos si se te cobró. Si es así, aparecerá aquí solo, así que espera antes de volver a pagar."

@@ -1,9 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The screen's line under its title, and the name above each of support's replies: who the person is talking with. URnetwork is the product's name and stays as is."
 source: "URnetwork support"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "دعم URnetwork"
   cs: "Podpora URnetwork"

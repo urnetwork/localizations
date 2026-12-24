@@ -1,0 +1,42 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for the person who reads this: an answer, a choice or a sign-in. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for you"
+platforms:
+  - android
+  - apple
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر ردك {time}"
+  cs: "Čekání na vás: {time}"
+  de: "{time} auf dich gewartet"
+  el: "Αναμονή {time} για εσάς"
+  en: "Waited {time} for you"
+  es: "Esperó {time} por ti"
+  es-419: "Esperó {time} por ti"
+  es-MX: "Esperó {time} por ti"
+  fa: "{time} منتظر شما ماند"
+  fr: "A attendu {time} après vous"
+  he: "המתין {time} לך"
+  hi: "{time} आपका इंतज़ार किया"
+  id: "Menunggu Anda selama {time}"
+  it: "Ha atteso te per {time}"
+  ja: "あなたの対応を{time}待機"
+  ko: "사용자를 {time} 동안 기다림"
+  nl: "{time} op jou gewacht"
+  pl: "Czekanie na Ciebie: {time}"
+  pt: "Aguardou {time} por si"
+  pt-BR: "Aguardou {time} por você"
+  pt-PT: "Aguardou {time} por si"
+  ru: "Ожидание вас: {time}"
+  sv: "Väntade {time} på dig"
+  sw: "Ilikusubiri kwa {time}"
+  th: "รอคุณเป็นเวลา {time}"
+  tr: "Sizi {time} bekledi"
+  uk: "Очікування вас: {time}"
+  vi: "Đã chờ bạn trong {time}"
+  zh: "等待你用了{time}"
+  zh-HK: "等候你用了{time}"

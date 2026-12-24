@@ -1,8 +1,11 @@
 description: "Android Settings L18 other-device revocation review. Registered key"
 source: "Registered key"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مفتاح مسجّل"
   cs: "Registrovaný klíč"

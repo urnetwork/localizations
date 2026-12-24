@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. The search in the list of programs found nothing. The words that were searched."
-source: "No programs match \"{query}\"."
+source: "No programs match “{query}”."
 platforms:
+  - linux
   - android
 placeholders:
   - name: query
@@ -10,7 +11,7 @@ localizations:
   cs: "Hledanému výrazu „{query}“ neodpovídá žádný program."
   de: "Kein Programm passt zu „{query}“."
   el: "Κανένα πρόγραμμα δεν ταιριάζει με «{query}»."
-  en: "No programs match \"{query}\"."
+  en: "No programs match “{query}”."
   es: "Ningún programa coincide con «{query}»."
   es-419: "Ningún programa coincide con «{query}»."
   es-MX: "Ningún programa coincide con «{query}»."
@@ -22,7 +23,7 @@ localizations:
   it: "Nessun programma corrisponde a «{query}»."
   ja: "「{query}」に一致するプログラムはありません。"
   ko: "‘{query}’에 해당하는 프로그램이 없습니다."
-  nl: "Geen programma's voor \"{query}\"."
+  nl: "Geen programma’s voor “{query}”."
   pl: "Żaden program nie pasuje do „{query}”."
   pt: "Nenhum programa corresponde a “{query}”."
   pt-BR: "Nenhum programa corresponde a “{query}”."

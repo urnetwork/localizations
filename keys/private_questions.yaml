@@ -1,7 +1,11 @@
 description: "Android privacy settings and secure prompts. The questions text."
 source: "Review new secrets ({count})"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

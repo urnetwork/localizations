@@ -1,7 +1,11 @@
 description: "Android Bot T9 and T2. Identify the active session owner. {holder} is a verified device identifier."
 source: "In use on {holder}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string

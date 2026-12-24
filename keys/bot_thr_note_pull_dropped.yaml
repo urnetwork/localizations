@@ -1,0 +1,42 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Drops only this entry, no branch or file. You can restore it for {days} days."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: days
+    type: int
+localizations:
+  ar: "يتخلى عن هذا الإدخال فقط، لا عن فرع أو ملف. يمكنك استعادته خلال {days} يومًا."
+  cs: "Zahodí jen tuto položku, žádnou větev ani soubor. Obnovit ji můžete po dobu {days} dní."
+  de: "Verwirft nur diesen Eintrag, keinen Branch und keine Datei. Du kannst ihn {days} Tage lang wiederherstellen."
+  el: "Απορρίπτει μόνο αυτή την εγγραφή, κανέναν κλάδο ή αρχείο. Μπορείτε να την επαναφέρετε για {days} ημέρες."
+  en: "Drops only this entry, no branch or file. You can restore it for {days} days."
+  es: "Descarta solo esta entrada, ninguna rama ni archivo. Puedes restaurarla durante {days} días."
+  es-419: "Descarta solo esta entrada, ninguna rama ni archivo. Puedes restaurarla durante {days} días."
+  es-MX: "Descarta solo esta entrada, ninguna rama ni archivo. Puedes restaurarla durante {days} días."
+  fa: "تنها این مورد را کنار می‌گذارد، نه شاخه یا پرونده‌ای. تا {days} روز می‌توانید بازیابی کنید."
+  fr: "Abandonne seulement cette entrée, aucune branche ni aucun fichier. Vous pouvez la restaurer pendant {days} jours."
+  he: "מוותר רק על הפריט הזה, לא על ענף או קובץ. אפשר לשחזר אותו במשך {days} ימים."
+  hi: "सिर्फ़ यह प्रविष्टि छोड़ता है, कोई ब्रांच या फ़ाइल नहीं। आप इसे {days} दिन तक वापस ला सकते हैं।"
+  id: "Hanya membuang entri ini, bukan cabang atau file. Anda dapat memulihkannya selama {days} hari."
+  it: "Scarta solo questa voce, nessun branch o file. Puoi ripristinarla per {days} giorni."
+  ja: "この項目だけを破棄し、ブランチやファイルは破棄しません。{days} 日以内なら復元できます。"
+  ko: "이 항목만 버리며 브랜치나 파일은 버리지 않습니다. {days}일 동안 복원할 수 있습니다."
+  nl: "Verwerpt alleen dit item, geen branch of bestand. Je kunt het {days} dagen lang herstellen."
+  pl: "Porzuca tylko ten wpis, żadnej gałęzi ani pliku. Możesz go przywrócić przez {days} dni."
+  pt: "Descarta só esta entrada, nenhum ramo nem ficheiro. Pode restaurá-la durante {days} dias."
+  pt-BR: "Descarta só esta entrada, nenhum branch ou arquivo. Você pode restaurá-la por {days} dias."
+  pt-PT: "Descarta só esta entrada, nenhum ramo nem ficheiro. Pode restaurá-la durante {days} dias."
+  ru: "Отбрасывает только эту запись, а не ветку или файл. Восстановить можно в течение {days} дн."
+  sv: "Kasserar bara den här posten, ingen gren eller fil. Du kan återställa den i {days} dagar."
+  sw: "Inaacha ingizo hili tu, si tawi wala faili. Unaweza kulirejesha kwa siku {days}."
+  th: "ทิ้งเฉพาะรายการนี้ ไม่ทิ้งสาขาหรือไฟล์ใด คุณกู้คืนได้ภายใน {days} วัน"
+  tr: "Yalnızca bu kaydı bırakır, hiçbir dalı veya dosyayı değil. {days} gün boyunca geri yükleyebilirsiniz."
+  uk: "Відкидає лише цей запис, а не гілку чи файл. Відновити можна протягом {days} дн."
+  vi: "Chỉ bỏ mục này, không bỏ nhánh hay tệp nào. Bạn có thể khôi phục trong {days} ngày."
+  zh: "只放弃这一条目，不影响任何分支或文件。{days} 天内可以恢复。"
+  zh-HK: "只捨棄這個項目，不涉及分支或檔案。你可以在 {days} 天內還原。"

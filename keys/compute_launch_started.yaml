@@ -1,10 +1,10 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: an enclave was started. {name} is its name."
 source: "{name} is starting."
 platforms:
+  - linux
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 placeholders:
   - name: name

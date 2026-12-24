@@ -1,7 +1,11 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). the first value a month more than the cheapest"
 source: "{amount} a month more than the cheapest"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

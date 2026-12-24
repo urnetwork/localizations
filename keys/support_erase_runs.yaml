@@ -1,9 +1,12 @@
 description: "The Support tab (S1). The person's own record of a deleted item is being erased from their devices. {entry} is the item's number."
 source: "Erasing your record of #{entry}…"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: entry
     type: string

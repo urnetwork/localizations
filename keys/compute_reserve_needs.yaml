@@ -4,7 +4,6 @@ platforms:
   - android
   - apple
   - windows
-  - web
 table: Sidecar
 placeholders:
   - name: amount
@@ -18,7 +17,7 @@ localizations:
   es: "Faltan {amount} para los próximos 30 días."
   es-419: "Faltan {amount} para los próximos 30 días."
   es-MX: "Faltan {amount} para los próximos 30 días."
-  fa: "برای ۳۰ روز آینده {amount} دیگر لازم است."
+  fa: "برای سی روز آینده {amount} دیگر لازم است."
   fr: "Il manque {amount} pour les 30 prochains jours."
   he: "חסרים {amount} ל-30 הימים הבאים."
   hi: "अगले 30 दिनों के लिए {amount} और चाहिए।"

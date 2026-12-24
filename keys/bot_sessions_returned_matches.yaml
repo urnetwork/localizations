@@ -1,7 +1,8 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). The returned session result count, even when the search was incomplete."
 source: "Returned matches: {count}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: count
     type: int

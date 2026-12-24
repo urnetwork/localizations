@@ -1,7 +1,11 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. The heading over the person's other devices that run ur, listed by the sdk's RemoteHarnesses()."
 source: "Your other devices"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أجهزتك الأخرى"
   cs: "Vaše další zařízení"

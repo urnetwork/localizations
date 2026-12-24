@@ -1,7 +1,11 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md), opened from the session pill of the Bot's run screen: every session newest first, each naming its agent and where it last ran, with Switch, Compact on the current one and New session. Shown when the sessions could not be read, beside Retry."
 source: "Sessions couldn’t be read."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة الجلسات."
   cs: "Relace se nepodařilo načíst."

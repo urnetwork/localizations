@@ -1,7 +1,11 @@
 description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Switch is refused because whether the session's agent is at work could not be read."
 source: "Whether its agent is still at work couldn’t be read, so it can’t be switched into now."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت معرفة ما إذا كان وكيلها ما زال يعمل، لذا لا يمكن التبديل إليها الآن."
   cs: "Nepodařilo se zjistit, zda její agent ještě pracuje, takže na ni teď nelze přepnout."

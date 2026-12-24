@@ -1,9 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. Read by a screen reader for the menu button beside an item's number. {entry} is the item's number, such as 100171."
 source: "Actions for #{entry}"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: entry
     type: string

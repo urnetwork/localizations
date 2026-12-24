@@ -1,9 +1,12 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The support bundle's preview: how many events it holds. {count} is the number."
 source: "{count} events"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

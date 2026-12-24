@@ -1,9 +1,12 @@
 description: "The Support tab (S1). The button that erases the person's own record of a deleted item."
 source: "Erase my record"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مسح سجلي"
   cs: "Vymazat můj záznam"

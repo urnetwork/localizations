@@ -1,0 +1,42 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Already going on with: {answer}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: answer
+    type: string
+localizations:
+  ar: "يستمر بالفعل مع: {answer}"
+  cs: "Už pokračuje s: {answer}"
+  de: "Geht schon weiter mit: {answer}"
+  el: "Συνεχίζει ήδη με: {answer}"
+  en: "Already going on with: {answer}"
+  es: "Ya sigue con: {answer}"
+  es-419: "Ya sigue con: {answer}"
+  es-MX: "Ya sigue con: {answer}"
+  fa: "هم‌اکنون ادامه دارد با: {answer}"
+  fr: "Continue déjà avec : {answer}"
+  he: "כבר ממשיך עם: {answer}"
+  hi: "पहले से इसके साथ जारी: {answer}"
+  id: "Sudah dilanjutkan dengan: {answer}"
+  it: "Continua già con: {answer}"
+  ja: "すでに次の内容で続行中: {answer}"
+  ko: "이미 다음으로 계속하는 중: {answer}"
+  nl: "Gaat al door met: {answer}"
+  pl: "Już idzie dalej z: {answer}"
+  pt: "Já continua com: {answer}"
+  pt-BR: "Já continua com: {answer}"
+  pt-PT: "Já continua com: {answer}"
+  ru: "Уже продолжается с: {answer}"
+  sv: "Fortsätter redan med: {answer}"
+  sw: "Tayari unaendelea na: {answer}"
+  th: "กำลังทำต่ออยู่แล้วด้วย: {answer}"
+  tr: "Zaten şununla sürüyor: {answer}"
+  uk: "Уже продовжує з: {answer}"
+  vi: "Đã tiếp tục với: {answer}"
+  zh: "已在继续使用：{answer}"
+  zh-HK: "已經以此繼續：{answer}"

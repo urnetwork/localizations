@@ -1,7 +1,11 @@
 description: "A task sent from Bot to an attached session on a device. No session."
 source: "No session is open for this model."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا توجد جلسة مفتوحة لهذا النموذج."
   cs: "Pro tento model není otevřená relace."

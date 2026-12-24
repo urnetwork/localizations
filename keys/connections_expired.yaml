@@ -1,8 +1,11 @@
 description: "Settings > Connected services: the sign-in took too long"
 source: "The sign-in expired. Try again."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتهت مهلة تسجيل الدخول. حاول مجددًا."
   cs: "Platnost přihlášení vypršela. Zkuste to znovu."

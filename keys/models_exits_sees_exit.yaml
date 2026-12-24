@@ -1,13 +1,17 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. Under URnetwork or an exit: what the AI company sees."
-source: "The company sees an exit's address, not this device's"
+source: "The company sees an exit’s address, not this device’s"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ترى الشركة عنوان مخرج، لا عنوان هذا الجهاز"
   cs: "Společnost vidí adresu výstupu, ne tohoto zařízení"
   de: "Das Unternehmen sieht die Adresse eines Ausgangs, nicht die dieses Geräts"
   el: "Η εταιρεία βλέπει τη διεύθυνση μιας εξόδου, όχι αυτής της συσκευής"
-  en: "The company sees an exit's address, not this device's"
+  en: "The company sees an exit’s address, not this device’s"
   es: "La empresa ve la dirección de una salida, no la de este dispositivo"
   es-419: "La empresa ve la dirección de una salida, no la de este dispositivo"
   es-MX: "La empresa ve la dirección de una salida, no la de este dispositivo"

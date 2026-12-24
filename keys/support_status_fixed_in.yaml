@@ -1,9 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The status chip beside an item's number: the problem is fixed in a version of the app; {version} is its number, such as 2.31."
 source: "Fixed in {version}"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: version
     type: string

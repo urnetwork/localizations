@@ -1,8 +1,11 @@
 description: "Moving storage, done: agents and servers that only the old storage let in"
 source: "Agents and servers that only the old storage let in need to be admitted again."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الوكلاء والخوادم التي كان يقبلها التخزين القديم وحده تحتاج إلى قبول جديد."
   cs: "Agenty a servery, které pouštělo jen staré úložiště, je třeba znovu povolit."

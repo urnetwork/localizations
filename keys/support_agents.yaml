@@ -1,9 +1,12 @@
 description: "The Support tab's settings for the person's AI agents, which may write to support under their own names. The sheet's title, and what a screen reader says for the button that opens it."
 source: "Your agents"
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "وكلاؤك"
   cs: "Vaši agenti"

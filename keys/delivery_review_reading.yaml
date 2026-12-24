@@ -1,13 +1,17 @@
 description: "Independent AI review of a result before delivery, in a private run. The cost line is for one check."
-source: "The reviewer's reading of the result"
+source: "The reviewer’s reading of the result"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قراءة المراجع للنتيجة"
   cs: "Jak výsledek chápe kontrolor"
   de: "So beurteilt die Prüfinstanz das Ergebnis"
   el: "Η εκτίμηση του ελεγκτή για το αποτέλεσμα"
-  en: "The reviewer's reading of the result"
+  en: "The reviewer’s reading of the result"
   es: "Interpretación del resultado por el revisor"
   es-419: "Interpretación del resultado por el revisor"
   es-MX: "Interpretación del resultado por el revisor"

@@ -1,7 +1,8 @@
 description: "Team waiting for approval (TM3): deny this device admission."
 source: "Refuse"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "رفض"
   cs: "Odmítnout"

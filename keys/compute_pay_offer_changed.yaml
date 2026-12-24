@@ -1,10 +1,10 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: why nothing was charged: the price or the plan is not the one that was shown. The new one is shown now."
 source: "The price or the plan changed. Check it, then continue."
 platforms:
+  - linux
   - android
   - apple
   - windows
-  - web
   - site
 table: Sidecar
 localizations:

@@ -1,0 +1,42 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits because the computer it should run on is busy. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for a busy computer"
+platforms:
+  - android
+  - apple
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر حاسوبًا مشغولًا {time}"
+  cs: "Čekání na zaneprázdněný počítač: {time}"
+  de: "{time} auf einen ausgelasteten Computer gewartet"
+  el: "Αναμονή {time} για απασχολημένο υπολογιστή"
+  en: "Waited {time} for a busy computer"
+  es: "Esperó {time} por un ordenador ocupado"
+  es-419: "Esperó {time} por una computadora ocupada"
+  es-MX: "Esperó {time} por una computadora ocupada"
+  fa: "{time} منتظر یک رایانهٔ مشغول ماند"
+  fr: "A attendu {time} un ordinateur occupé"
+  he: "המתין {time} למחשב עמוס"
+  hi: "{time} एक व्यस्त कंप्यूटर का इंतज़ार किया"
+  id: "Menunggu komputer yang sibuk selama {time}"
+  it: "Ha atteso un computer occupato per {time}"
+  ja: "使用中のコンピューターを{time}待機"
+  ko: "사용 중인 컴퓨터를 {time} 동안 기다림"
+  nl: "{time} op een bezette computer gewacht"
+  pl: "Czekanie na zajęty komputer: {time}"
+  pt: "Aguardou {time} por um computador ocupado"
+  pt-BR: "Aguardou {time} por um computador ocupado"
+  pt-PT: "Aguardou {time} por um computador ocupado"
+  ru: "Ожидание занятого компьютера: {time}"
+  sv: "Väntade {time} på en upptagen dator"
+  sw: "Ilisubiri kompyuta yenye shughuli kwa {time}"
+  th: "รอคอมพิวเตอร์ที่ไม่ว่างเป็นเวลา {time}"
+  tr: "Meşgul bir bilgisayarı {time} bekledi"
+  uk: "Очікування зайнятого комп’ютера: {time}"
+  vi: "Đã chờ một máy tính đang bận trong {time}"
+  zh: "等待繁忙的计算机用了{time}"
+  zh-HK: "等候繁忙的電腦用了{time}"

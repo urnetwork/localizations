@@ -1,0 +1,44 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Archived for {days} days, except ignored files. Only {device} can restore it."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: days
+    type: int
+  - name: device
+    type: string
+localizations:
+  ar: "يُؤرشَف لمدة {days} يومًا ما عدا الملفات المتجاهَلة. لا يستعيده إلا {device}."
+  cs: "Archivuje se na {days} dní, kromě ignorovaných souborů. Obnovit to může jen {device}."
+  de: "{days} Tage lang archiviert, außer ignorierten Dateien. Nur {device} kann es wiederherstellen."
+  el: "Αρχειοθετείται για {days} ημέρες, εκτός από τα αρχεία που αγνοούνται. Μόνο το {device} μπορεί να το επαναφέρει."
+  en: "Archived for {days} days, except ignored files. Only {device} can restore it."
+  es: "Se archiva {days} días, salvo los archivos ignorados. Solo {device} puede restaurarlo."
+  es-419: "Se archiva {days} días, salvo los archivos ignorados. Solo {device} puede restaurarlo."
+  es-MX: "Se archiva {days} días, salvo los archivos ignorados. Solo {device} puede restaurarlo."
+  fa: "به‌جز پرونده‌های نادیده‌گرفته، {days} روز بایگانی می‌شود. تنها {device} می‌تواند آن را بازیابی کند."
+  fr: "Archivé pendant {days} jours, sauf les fichiers ignorés. Seul {device} peut le restaurer."
+  he: "נשמר בארכיון למשך {days} ימים, חוץ מקבצים שמתעלמים מהם. רק {device} יכול לשחזר."
+  hi: "अनदेखी फ़ाइलों को छोड़कर {days} दिन तक संग्रहित। इसे सिर्फ़ {device} वापस ला सकता है।"
+  id: "Diarsipkan selama {days} hari, kecuali file yang diabaikan. Hanya {device} yang dapat memulihkannya."
+  it: "Archiviato per {days} giorni, tranne i file ignorati. Solo {device} può ripristinarlo."
+  ja: "無視されたファイルを除き、{days} 日間アーカイブします。復元できるのは {device} だけです。"
+  ko: "무시된 파일을 빼고 {days}일 동안 보관합니다. {device}에서만 복원할 수 있습니다."
+  nl: "{days} dagen gearchiveerd, behalve genegeerde bestanden. Alleen {device} kan het herstellen."
+  pl: "Archiwizowane przez {days} dni, oprócz ignorowanych plików. Przywrócić to może tylko {device}."
+  pt: "Arquivado durante {days} dias, exceto os ficheiros ignorados. Só {device} o pode restaurar."
+  pt-BR: "Arquivado por {days} dias, exceto os arquivos ignorados. Só {device} pode restaurar."
+  pt-PT: "Arquivado durante {days} dias, exceto os ficheiros ignorados. Só {device} o pode restaurar."
+  ru: "Хранится в архиве {days} дн., кроме игнорируемых файлов. Восстановить может только {device}."
+  sv: "Arkiveras i {days} dagar, utom ignorerade filer. Bara {device} kan återställa det."
+  sw: "Inahifadhiwa kwa siku {days}, isipokuwa faili zilizopuuzwa. Ni {device} pekee inayoweza kuirejesha."
+  th: "เก็บถาวรไว้ {days} วัน ยกเว้นไฟล์ที่ถูกละเว้น มีเพียง {device} ที่กู้คืนได้"
+  tr: "Yok sayılan dosyalar dışında {days} gün arşivlenir. Yalnızca {device} geri yükleyebilir."
+  uk: "Архівується на {days} дн., крім ігнорованих файлів. Відновити може лише {device}."
+  vi: "Lưu trữ trong {days} ngày, trừ tệp bị bỏ qua. Chỉ {device} mới khôi phục được."
+  zh: "存档 {days} 天，被忽略的文件除外。只有 {device} 可以恢复。"
+  zh-HK: "封存 {days} 天，已忽略的檔案除外。只有 {device} 可以還原。"

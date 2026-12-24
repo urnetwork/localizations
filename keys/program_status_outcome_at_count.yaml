@@ -1,7 +1,11 @@
 description: "Android Programs (T13 in DESIGN-UI.md). The confirmed final outcome, alongside the count where that run ended. {outcome} and {progress} are already formatted."
 source: "{outcome} at {progress}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: outcome
     type: string

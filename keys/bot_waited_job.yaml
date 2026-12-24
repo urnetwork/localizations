@@ -1,0 +1,42 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for a command or a check to end. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for a command"
+platforms:
+  - android
+  - apple
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر أمرًا {time}"
+  cs: "Čekání na příkaz: {time}"
+  de: "{time} auf einen Befehl gewartet"
+  el: "Αναμονή {time} για εντολή"
+  en: "Waited {time} for a command"
+  es: "Esperó {time} por un comando"
+  es-419: "Esperó {time} por un comando"
+  es-MX: "Esperó {time} por un comando"
+  fa: "{time} منتظر یک فرمان ماند"
+  fr: "A attendu {time} une commande"
+  he: "המתין {time} לפקודה"
+  hi: "{time} एक कमांड का इंतज़ार किया"
+  id: "Menunggu perintah selama {time}"
+  it: "Ha atteso un comando per {time}"
+  ja: "コマンドを{time}待機"
+  ko: "명령을 {time} 동안 기다림"
+  nl: "{time} op een opdracht gewacht"
+  pl: "Czekanie na polecenie: {time}"
+  pt: "Aguardou {time} por um comando"
+  pt-BR: "Aguardou {time} por um comando"
+  pt-PT: "Aguardou {time} por um comando"
+  ru: "Ожидание команды: {time}"
+  sv: "Väntade {time} på ett kommando"
+  sw: "Ilisubiri amri kwa {time}"
+  th: "รอคำสั่งเป็นเวลา {time}"
+  tr: "Komutu {time} bekledi"
+  uk: "Очікування команди: {time}"
+  vi: "Đã chờ một lệnh trong {time}"
+  zh: "等待命令用了{time}"
+  zh-HK: "等候指令用了{time}"

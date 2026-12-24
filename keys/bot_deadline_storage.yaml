@@ -1,7 +1,11 @@
 description: "The Bot tab shows the run's deadline. Used and total storage on a host volume."
 source: "Storage {used} / {total}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: string

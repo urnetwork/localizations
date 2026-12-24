@@ -1,8 +1,11 @@
 description: "What an agent asks to do: invite a person to the network"
 source: "Invite a person"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "دعوة شخص"
   cs: "Pozvat osobu"

@@ -1,22 +1,26 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. A line on a cloud's card naming what it can make here: an enclave where this person's AI agents run (keep enclave as in bot_harnesses_enclaves)."
-source: "An agents' enclave for you"
+source: "An agents’ enclave for you"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "جيب آمن لوكلائك"
   cs: "Enkláva pro vaše agenty"
   de: "Eine Agenten-Enklave für dich"
   el: "Ένας θύλακας πρακτόρων για εσάς"
-  en: "An agents' enclave for you"
+  en: "An agents’ enclave for you"
   es: "Un enclave de agentes para ti"
   es-419: "Un enclave de agentes para ti"
   es-MX: "Un enclave de agentes para ti"
   fa: "یک محفظهٔ عامل‌ها برای شما"
-  fr: "Une enclave d'agents pour vous"
+  fr: "Une enclave d’agents pour vous"
   he: "מובלעת סוכנים בשבילך"
   hi: "आपके लिए एजेंट एन्क्लेव"
   id: "Enclave agen untuk Anda"
-  it: "Un'enclave di agenti per te"
+  it: "Un’enclave di agenti per te"
   ja: "あなた用のエージェント エンクレーブ"
   ko: "나를 위한 에이전트 엔클레이브"
   nl: "Een agent-enclave voor jou"

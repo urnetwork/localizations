@@ -1,7 +1,11 @@
 description: "A task sent from Bot to an attached session on a device. Wait."
 source: "Waiting at the prompt on {device}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string
