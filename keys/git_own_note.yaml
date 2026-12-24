@@ -1,0 +1,38 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. Its text: the device would connect to the host without URnetwork in between."
+source: "Only this device’s own connection reaches git at {host}. The host may then see this device’s own internet address."
+platforms:
+  - android
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "لا يصل إلى Git على {host} إلا اتصال هذا الجهاز نفسه. وقد يرى الخادم عندئذ عنوان هذا الجهاز نفسه على الإنترنت."
+  cs: "Git na serveru {host} je dostupný jen přes vlastní připojení tohoto zařízení. Server pak může vidět vlastní internetovou adresu tohoto zařízení."
+  de: "Nur die eigene Verbindung dieses Geräts erreicht Git auf {host}. Der Server kann dann die eigene Internetadresse dieses Geräts sehen."
+  el: "Μόνο η σύνδεση αυτής της ίδιας της συσκευής φτάνει στο Git στον διακομιστή {host}. Ο διακομιστής μπορεί τότε να δει τη διεύθυνση διαδικτύου αυτής της ίδιας της συσκευής."
+  en: "Only this device’s own connection reaches git at {host}. The host may then see this device’s own internet address."
+  es: "Solo la conexión propia de este dispositivo llega a Git en {host}. El servidor puede ver entonces la dirección de internet propia de este dispositivo."
+  es-419: "Solo la conexión propia de este dispositivo llega a Git en {host}. El servidor puede ver entonces la dirección de internet propia de este dispositivo."
+  es-MX: "Solo la conexión propia de este dispositivo llega a Git en {host}. El servidor puede ver entonces la dirección de internet propia de este dispositivo."
+  fa: "فقط اتصال خود این دستگاه به Git در {host} می‌رسد. در این صورت میزبان ممکن است نشانی اینترنتی خود این دستگاه را ببیند."
+  fr: "Seule la propre connexion de cet appareil atteint Git sur {host}. Le serveur peut alors voir la propre adresse Internet de cet appareil."
+  he: "רק החיבור של המכשיר הזה עצמו מגיע ל-Git ב-{host}. במקרה כזה השרת עשוי לראות את כתובת האינטרנט של המכשיר הזה עצמו."
+  hi: "{host} पर Git तक सिर्फ़ इस डिवाइस का अपना कनेक्शन पहुँचता है। तब हो सकता है कि होस्ट को इस डिवाइस का अपना इंटरनेट पता दिखे।"
+  id: "Hanya koneksi perangkat ini sendiri yang dapat mencapai Git di {host}. Host itu kemudian mungkin melihat alamat internet perangkat ini sendiri."
+  it: "Solo la connessione propria di questo dispositivo raggiunge Git su {host}. Il server può allora vedere l’indirizzo Internet proprio di questo dispositivo."
+  ja: "{host} の Git に到達できるのは、このデバイス自体の接続だけです。その場合、このデバイス自体のインターネットアドレスがホストに見える可能性があります。"
+  ko: "이 기기의 자체 연결로만 {host}의 Git에 연결할 수 있습니다. 그러면 호스트가 이 기기의 자체 인터넷 주소를 볼 수도 있습니다."
+  nl: "Alleen de eigen verbinding van dit apparaat bereikt Git op {host}. De server kan dan het eigen internetadres van dit apparaat zien."
+  pl: "Tylko własne połączenie tego urządzenia dociera do Git na serwerze {host}. Serwer może wtedy zobaczyć własny adres internetowy tego urządzenia."
+  pt: "Só a ligação própria deste dispositivo chega ao Git em {host}. O servidor pode então ver o endereço de internet próprio deste dispositivo."
+  pt-BR: "Só a conexão própria deste dispositivo chega ao Git em {host}. O servidor pode então ver o endereço de internet próprio deste dispositivo."
+  pt-PT: "Só a ligação própria deste dispositivo chega ao Git em {host}. O servidor pode então ver o endereço de internet próprio deste dispositivo."
+  ru: "До Git на сервере {host} доходит только собственное подключение этого устройства. Сервер тогда может увидеть собственный интернет-адрес этого устройства."
+  sv: "Bara den här enhetens egen anslutning når Git på {host}. Servern kan då se den här enhetens egen internetadress."
+  sw: "Ni muunganisho wa kifaa hiki chenyewe pekee unaofikia Git kwenye {host}. Hapo huenda seva ikaona anwani ya intaneti ya kifaa hiki chenyewe."
+  th: "มีเพียงการเชื่อมต่อของอุปกรณ์นี้เองที่เข้าถึง Git ที่ {host} ได้ โฮสต์จึงอาจเห็นที่อยู่อินเทอร์เน็ตของอุปกรณ์นี้เอง"
+  tr: "{host} sunucusundaki Git’e yalnızca bu cihazın kendi bağlantısı ulaşıyor. O zaman sunucu, bu cihazın kendi internet adresini görebilir."
+  uk: "До Git на сервері {host} доходить лише власне підключення цього пристрою. Сервер тоді може побачити власну інтернет-адресу цього пристрою."
+  vi: "Chỉ kết nối của chính thiết bị này mới đến được Git tại {host}. Khi đó, máy chủ có thể thấy địa chỉ internet của chính thiết bị này."
+  zh: "只有此设备自己的连接能访问 {host} 上的 Git。这时，主机可能会看到此设备自己的互联网地址。"
+  zh-HK: "只有此裝置自己的連線能連到 {host} 上的 Git。這時，主機可能會看到此裝置自己的互聯網地址。"
