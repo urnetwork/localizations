@@ -2,6 +2,8 @@ description: "Settings on Windows, Linux and the Mac, in the System group under 
 source: "This computer is your network's indexer, so it has to keep running."
 platforms:
   - apple
+deprecated:
+  - apple
 table: Sidecar
 localizations:
   ar: "هذا الكمبيوتر هو مُفهرِس شبكتك، لذا يجب أن يستمر في العمل."

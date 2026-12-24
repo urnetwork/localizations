@@ -2,6 +2,8 @@ description: "Settings on Windows, Linux and the Mac, in the System group under 
 source: "The ur you installed yourself keeps it running."
 platforms:
   - apple
+deprecated:
+  - apple
 table: Sidecar
 localizations:
   ar: "برنامج ur الذي ثبّته بنفسك يبقيه قيد التشغيل."
