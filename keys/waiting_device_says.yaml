@@ -1,0 +1,46 @@
+description: "The page Other devices: why a waiting device can't be opened, a sentence of its own ({message}), after the name of the device it is about ({device}). For example: \"Mara’s laptop: This device is no longer waiting.\""
+source: "{device}: {message}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+  - web
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: message
+    type: string
+localizations:
+  ar: "{device}: {message}"
+  cs: "{device}: {message}"
+  de: "{device}: {message}"
+  el: "{device}: {message}"
+  en: "{device}: {message}"
+  es: "{device}: {message}"
+  es-419: "{device}: {message}"
+  es-MX: "{device}: {message}"
+  fa: "{device}: {message}"
+  fr: "{device} : {message}"
+  he: "{device}: {message}"
+  hi: "{device}: {message}"
+  id: "{device}: {message}"
+  it: "{device}: {message}"
+  ja: "{device}：{message}"
+  ko: "{device}: {message}"
+  nl: "{device}: {message}"
+  pl: "{device}: {message}"
+  pt: "{device}: {message}"
+  pt-BR: "{device}: {message}"
+  pt-PT: "{device}: {message}"
+  ru: "{device}: {message}"
+  sv: "{device}: {message}"
+  sw: "{device}: {message}"
+  th: "{device}: {message}"
+  tr: "{device}: {message}"
+  uk: "{device}: {message}"
+  vi: "{device}: {message}"
+  zh: "{device}：{message}"
+  zh-HK: "{device}：{message}"

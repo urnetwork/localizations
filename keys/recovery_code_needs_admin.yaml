@@ -1,0 +1,41 @@
+description: "The page that sets up Burner, Bot and Storage on the first device of an account, in every app. Burner is a product's name, its email and password manager; Bot is a product's name, its coding agents. In a team with several admins: the new recovery code counts only once another one of them approved it."
+source: "Another admin must approve this code. Until then it isn’t active."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+  - web
+table: Sidecar
+localizations:
+  ar: "يجب أن يوافق مسؤول آخر على هذا الرمز. حتى ذلك الحين لن يكون مفعّلًا."
+  cs: "Tento kód musí schválit jiný správce. Do té doby není aktivní."
+  de: "Ein anderer Admin muss diesen Code genehmigen. Bis dahin ist er nicht aktiv."
+  el: "Ένας άλλος διαχειριστής πρέπει να εγκρίνει αυτόν τον κωδικό. Μέχρι τότε δεν είναι ενεργός."
+  en: "Another admin must approve this code. Until then it isn’t active."
+  es: "Otro administrador debe aprobar este código. Hasta entonces no está activo."
+  es-419: "Otro administrador debe aprobar este código. Hasta entonces no está activo."
+  es-MX: "Otro administrador debe aprobar este código. Hasta entonces no está activo."
+  fa: "مدیر دیگری باید این کد را تأیید کند. تا آن زمان فعال نیست."
+  fr: "Un autre administrateur doit approuver ce code. D’ici là, il n’est pas actif."
+  he: "מנהל נוסף צריך לאשר את הקוד הזה. עד אז הוא לא פעיל."
+  hi: "किसी दूसरे एडमिन को इस कोड को मंज़ूरी देनी होगी। तब तक यह चालू नहीं है।"
+  id: "Admin lain harus menyetujui kode ini. Sampai saat itu, kode ini belum aktif."
+  it: "Un altro amministratore deve approvare questo codice. Fino ad allora non è attivo."
+  ja: "別の管理者がこのコードを承認する必要があります。それまでは有効になりません。"
+  ko: "다른 관리자가 이 코드를 승인해야 합니다. 그때까지는 활성화되지 않습니다."
+  nl: "Een andere beheerder moet deze code goedkeuren. Tot dan is hij niet actief."
+  pl: "Inny administrator musi zatwierdzić ten kod. Do tego czasu nie jest aktywny."
+  pt: "Outro administrador tem de aprovar este código. Até lá, não está ativo."
+  pt-BR: "Outro administrador precisa aprovar este código. Até lá, ele não está ativo."
+  pt-PT: "Outro administrador tem de aprovar este código. Até lá, não está ativo."
+  ru: "Этот код должен одобрить другой администратор. До этого он не действует."
+  sv: "En annan administratör måste godkänna den här koden. Tills dess är den inte aktiv."
+  sw: "Msimamizi mwingine lazima aidhinishe msimbo huu. Hadi wakati huo haufanyi kazi."
+  th: "ผู้ดูแลระบบอีกคนต้องอนุมัติรหัสนี้ จนกว่าจะถึงตอนนั้นรหัสยังใช้งานไม่ได้"
+  tr: "Bu kodu başka bir yönetici onaylamalıdır. O zamana kadar etkin değildir."
+  uk: "Цей код має схвалити інший адміністратор. До того часу він не діє."
+  vi: "Một quản trị viên khác phải phê duyệt mã này. Cho đến lúc đó, mã chưa hoạt động."
+  zh: "必须由另一位管理员批准此代码。在此之前，它不会生效。"
+  zh-HK: "必須由另一位管理員批准此代碼。在此之前，它不會生效。"
