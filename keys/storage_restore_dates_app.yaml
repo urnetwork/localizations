@@ -1,0 +1,44 @@
+description: "The page \"Restore from an export\", for a person whose only device is this one: before it starts, and while it waits for three days. {from} is a date with its time, {until} the last day, a date alone. Reading and writing work only once the words were entered again"
+source: "Open the app between {from} and {until} and enter your 12 words again. After that you can read and write. Keep the words at hand."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: from
+    type: string
+  - name: until
+    type: string
+localizations:
+  ar: "افتح التطبيق بين {from} و{until} وأدخل كلماتك الـ 12 مرة أخرى. بعد ذلك يمكنك القراءة والكتابة. أبقِ الكلمات في متناول يدك."
+  cs: "Otevřete aplikaci mezi {from} a {until} a zadejte svých 12 slov znovu. Potom můžete číst i psát. Mějte slova po ruce."
+  de: "Öffne die App zwischen {from} und {until} und gib deine 12 Wörter noch einmal ein. Danach kannst du lesen und schreiben. Halte die Wörter bereit."
+  el: "Ανοίξτε την εφαρμογή μεταξύ {from} και {until} και εισαγάγετε ξανά τις 12 λέξεις σας. Μετά μπορείτε να διαβάζετε και να γράφετε. Έχετε τις λέξεις πρόχειρες."
+  en: "Open the app between {from} and {until} and enter your 12 words again. After that you can read and write. Keep the words at hand."
+  es: "Abre la app entre el {from} y el {until} e introduce de nuevo tus 12 palabras. Después podrás leer y escribir. Ten las palabras a mano."
+  es-419: "Abre la app entre el {from} y el {until} e introduce de nuevo tus 12 palabras. Después podrás leer y escribir. Ten las palabras a mano."
+  es-MX: "Abre la app entre el {from} y el {until} e introduce de nuevo tus 12 palabras. Después podrás leer y escribir. Ten las palabras a mano."
+  fa: "برنامه را بین {from} و {until} باز کنید و 12 واژهٔ خود را دوباره وارد کنید. پس از آن می‌توانید بخوانید و بنویسید. واژه‌ها را دم دست نگه دارید."
+  fr: "Ouvrez l’app entre le {from} et le {until} et saisissez de nouveau vos 12 mots. Vous pourrez ensuite lire et écrire. Gardez les mots sous la main."
+  he: "יש לפתוח את האפליקציה בין {from} ל-{until} ולהזין שוב את 12 המילים שלך. אחרי זה אפשר לקרוא ולכתוב. כדאי לשמור את המילים בהישג יד."
+  hi: "{from} और {until} के बीच ऐप खोलें और अपने 12 शब्द फिर से डालें। उसके बाद आप पढ़ और लिख सकते हैं। शब्द अपने पास रखें।"
+  id: "Buka aplikasi antara {from} dan {until}, lalu masukkan lagi 12 kata Anda. Setelah itu Anda bisa membaca dan menulis. Simpan kata-kata itu di dekat Anda."
+  it: "Apri l’app tra il {from} e il {until} e inserisci di nuovo le tue 12 parole. Dopo potrai leggere e scrivere. Tieni le parole a portata di mano."
+  ja: "{from} から {until} までの間にアプリを開き、12 個の単語をもう一度入力してください。その後、読み書きできるようになります。単語は手元に用意しておいてください。"
+  ko: "{from}부터 {until}까지 사이에 앱을 열고 12개 단어를 다시 입력하세요. 그다음부터 읽고 쓸 수 있습니다. 단어를 가까이에 두세요."
+  nl: "Open de app tussen {from} en {until} en voer je 12 woorden opnieuw in. Daarna kun je lezen en schrijven. Houd de woorden bij de hand."
+  pl: "Otwórz aplikację między {from} a {until} i wpisz ponownie swoje 12 słów. Potem możesz czytać i pisać. Miej te słowa pod ręką."
+  pt: "Abra o app entre {from} e {until} e digite suas 12 palavras de novo. Depois disso você pode ler e escrever. Tenha as palavras à mão."
+  pt-BR: "Abra o app entre {from} e {until} e digite suas 12 palavras de novo. Depois disso você pode ler e escrever. Tenha as palavras à mão."
+  pt-PT: "Abra a app entre {from} e {until} e introduza novamente as suas 12 palavras. Depois disso, pode ler e escrever. Tenha as palavras à mão."
+  ru: "Откройте приложение в период с {from} по {until} и ещё раз введите свои 12 слов. После этого можно будет читать и писать. Держите слова под рукой."
+  sv: "Öppna appen mellan {from} och {until} och ange dina 12 ord igen. Efter det kan du läsa och skriva. Ha orden till hands."
+  sw: "Fungua programu kati ya {from} na {until} na uweke maneno yako 12 tena. Baada ya hapo unaweza kusoma na kuandika. Weka maneno hayo karibu."
+  th: "เปิดแอประหว่าง {from} ถึง {until} แล้วป้อนคำ 12 คำของคุณอีกครั้ง หลังจากนั้นคุณจะอ่านและเขียนได้ เก็บคำเหล่านี้ไว้ใกล้ตัว"
+  tr: "Uygulamayı {from} ile {until} arasında açın ve 12 kelimenizi yeniden girin. Ondan sonra okuyup yazabilirsiniz. Kelimeleri elinizin altında tutun."
+  uk: "Відкрийте застосунок між {from} і {until} та ще раз введіть свої 12 слів. Після цього можна буде читати й писати. Тримайте слова під рукою."
+  vi: "Hãy mở ứng dụng trong khoảng từ {from} đến {until} và nhập lại 12 từ của bạn. Sau đó bạn có thể đọc và ghi. Hãy để sẵn các từ này bên mình."
+  zh: "请在 {from} 至 {until} 之间打开应用，并再次输入你的 12 个词。之后你就可以阅读和写入。请把这些词放在手边。"
+  zh-HK: "請在 {from} 至 {until} 之間開啟應用程式，並再次輸入你的 12 個單字。之後你便可以閱讀和寫入。請把這些單字放在手邊。"

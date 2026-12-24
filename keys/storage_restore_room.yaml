@@ -1,0 +1,44 @@
+description: "The page \"Restore from an export\", for a person whose only device is this one: under the size of the export. {need} and {free} are sizes, such as 2.1 GB"
+source: "It needs {need}. This device has {free} free."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: need
+    type: string
+  - name: free
+    type: string
+localizations:
+  ar: "تحتاج إلى {need}. المساحة الخالية على هذا الجهاز {free}."
+  cs: "Potřebuje {need}. Na tomto zařízení je volných {free}."
+  de: "Er braucht {need}. Auf diesem Gerät sind {free} frei."
+  el: "Χρειάζεται {need}. Αυτή η συσκευή έχει {free} ελεύθερα."
+  en: "It needs {need}. This device has {free} free."
+  es: "Necesita {need}. Este dispositivo tiene {free} libres."
+  es-419: "Necesita {need}. Este dispositivo tiene {free} libres."
+  es-MX: "Necesita {need}. Este dispositivo tiene {free} libres."
+  fa: "به {need} جا نیاز دارد. این دستگاه {free} جای خالی دارد."
+  fr: "Il lui faut {need}. Cet appareil a {free} de libre."
+  he: "דרושים {need}. במכשיר הזה פנויים {free}."
+  hi: "इसे {need} चाहिए। इस डिवाइस पर {free} खाली है।"
+  id: "Butuh {need}. Perangkat ini punya ruang kosong {free}."
+  it: "Servono {need}. Questo dispositivo ha {free} liberi."
+  ja: "{need} 必要です。このデバイスの空きは {free} です。"
+  ko: "{need}이(가) 필요합니다. 이 기기의 여유 공간은 {free}입니다."
+  nl: "Er is {need} nodig. Dit apparaat heeft {free} vrij."
+  pl: "Potrzeba {need}. Na tym urządzeniu wolne jest {free}."
+  pt: "São necessários {need}. Este dispositivo tem {free} livres."
+  pt-BR: "São necessários {need}. Este dispositivo tem {free} livres."
+  pt-PT: "São necessários {need}. Este dispositivo tem {free} livres."
+  ru: "Нужно {need}. На этом устройстве свободно {free}."
+  sv: "Den behöver {need}. Den här enheten har {free} ledigt."
+  sw: "Inahitaji {need}. Kifaa hiki kina {free} zilizo wazi."
+  th: "ต้องใช้ {need} อุปกรณ์นี้มีที่ว่าง {free}"
+  tr: "{need} gerekiyor. Bu cihazda {free} boş yer var."
+  uk: "Потрібно {need}. На цьому пристрої вільно {free}."
+  vi: "Cần {need}. Thiết bị này còn trống {free}."
+  zh: "需要 {need}。此设备可用空间为 {free}。"
+  zh-HK: "需要 {need}。此裝置可用空間為 {free}。"
