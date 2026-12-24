@@ -2,8 +2,9 @@ description: "Draft Android Burner consent text for email owners. Preserve all p
 source: "Include the MX record for incoming mail"
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "تضمين سجل MX للبريد الوارد"

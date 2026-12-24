@@ -3,7 +3,10 @@ source: "{count} failed"
 platforms:
   - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: count
     type: string

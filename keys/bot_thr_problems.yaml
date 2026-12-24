@@ -3,7 +3,10 @@ source: "{count} problems"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: count
     type: int

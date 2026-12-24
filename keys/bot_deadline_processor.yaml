@@ -2,7 +2,10 @@ description: "The Bot tab shows the run's deadline. Processor use on one authori
 source: "CPU {load}%"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: load
     type: int

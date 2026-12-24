@@ -2,7 +2,10 @@ description: "Recoverable list error on Account's Connected apps screen (A5), wi
 source: "Couldn’t load connected apps"
 platforms:
   - android
+  - apple
+  - windows
   - site
+table: Sidecar
 localizations:
   ar: "تعذّر تحميل التطبيقات المتصلة"
   cs: "Připojené aplikace se nepodařilo načíst"

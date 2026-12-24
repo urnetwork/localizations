@@ -2,7 +2,10 @@ description: "Agent status when an impediment prevents it from continuing its ta
 source: "Blocked"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "يتعذّر المتابعة"
   cs: "Nemůže pokračovat"

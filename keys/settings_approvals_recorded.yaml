@@ -1,8 +1,12 @@
 description: "Account Settings, pending approvals for the enrolled device. Decision recorded"
 source: "Decision recorded"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "تم تسجيل القرار"
   cs: "Rozhodnutí zaznamenáno"

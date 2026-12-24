@@ -2,7 +2,10 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Instructions"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "التعليمات"
   cs: "Pokyny"

@@ -1,7 +1,11 @@
 description: "Settings > Other devices: what revoking a device means"
 source: "This can’t be undone. To use the device again, it has to be added anew."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يمكن التراجع عن ذلك. لاستخدام الجهاز مجددًا، يجب إضافته من جديد."
   cs: "Tuto akci nelze vrátit. Chcete-li zařízení znovu používat, musíte ho přidat znovu."

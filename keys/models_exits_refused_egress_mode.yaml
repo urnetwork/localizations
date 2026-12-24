@@ -2,11 +2,14 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from 
 source: "Your network offers no automatic exit"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "شبكتك لا توفر مخرجًا تلقائيًا"
   cs: "Vaše síť nenabízí automatický výstup"
-  de: "Ihr Netzwerk bietet keinen automatischen Ausgang"
+  de: "Dein Netzwerk bietet keinen automatischen Ausgang"
   el: "Το δίκτυό σας δεν προσφέρει αυτόματη έξοδο"
   en: "Your network offers no automatic exit"
   es: "Tu red no ofrece una salida automática"

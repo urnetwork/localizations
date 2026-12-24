@@ -1,8 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The dialog that asks before an item is deleted: what goes, at support, and what stays, the person's own sealed record of what they sent. The vault is where the person's devices keep it."
 source: "Support deletes its copy of the messages, files and logs. The record in your vault stays."
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يحذف الدعم نسخته من الرسائل والملفات والسجلات. يبقى السجل المحفوظ في خزنتك."
   cs: "Podpora smaže svou kopii zpráv, souborů a logů. Záznam ve vašem trezoru zůstane."

@@ -1,0 +1,38 @@
+description: "The dialog in which an AI agent asks the person for a secret, such as a password (T42 in DESIGN-UI.md): a quiet line under the exact command or request that the agent wants to run, when it is too long to be seen whole and scrolls. {count} is how many characters it has, so the person knows there is more to read."
+source: "Characters: {count}"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "عدد الأحرف: {count}"
+  cs: "Počet znaků: {count}"
+  de: "Zeichen: {count}"
+  el: "Χαρακτήρες: {count}"
+  en: "Characters: {count}"
+  es: "Caracteres: {count}"
+  es-419: "Caracteres: {count}"
+  es-MX: "Caracteres: {count}"
+  fa: "تعداد نویسه‌ها: {count}"
+  fr: "Caractères : {count}"
+  he: "תווים: {count}"
+  hi: "वर्ण: {count}"
+  id: "Karakter: {count}"
+  it: "Caratteri: {count}"
+  ja: "文字数: {count}"
+  ko: "글자 수: {count}"
+  nl: "Tekens: {count}"
+  pl: "Liczba znaków: {count}"
+  pt: "Carateres: {count}"
+  pt-BR: "Caracteres: {count}"
+  pt-PT: "Carateres: {count}"
+  ru: "Символов: {count}"
+  sv: "Tecken: {count}"
+  sw: "Herufi: {count}"
+  th: "จำนวนอักขระ: {count}"
+  tr: "Karakter sayısı: {count}"
+  uk: "Символів: {count}"
+  vi: "Số ký tự: {count}"
+  zh: "字符数：{count}"
+  zh-HK: "字元數：{count}"

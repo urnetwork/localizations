@@ -2,8 +2,9 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "If {domain}’s mail server is an older kind, it accepts only up to {cap}, and this message is {size}."
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 placeholders:
   - name: domain

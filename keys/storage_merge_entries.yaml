@@ -1,7 +1,11 @@
 description: "Moving storage, under \"Merge\" for a history or a list"
 source: "Every entry from both, in time order."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "كل المدخلات من الاثنين، بترتيب زمني."
   cs: "Všechny záznamy z obou, podle času."

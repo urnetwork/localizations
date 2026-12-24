@@ -1,9 +1,11 @@
 description: "Delete button label. Apple: Main/Account/BlockedLocations/BlockedLocationsView.swift. Android: the swipe-to-reveal delete button label (SwipeToRevealRow)."
 source: "Delete"
 platforms:
+  - linux
   - apple
   - android
   - site
+  - windows
 localizations:
   ar: "حذف"
   cs: "Odstranit"

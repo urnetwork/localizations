@@ -1,12 +1,16 @@
 description: "Account > Storage, Export: it is done; {size} is how much was written"
 source: "Exported · {size}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string
 localizations:
-  ar: "تم التصدير · {size}"
+  ar: "تم التصدير: {size}"
   cs: "Exportováno · {size}"
   de: "Exportiert · {size}"
   el: "Έγινε εξαγωγή · {size}"
@@ -14,7 +18,7 @@ localizations:
   es: "Exportado · {size}"
   es-419: "Exportado · {size}"
   es-MX: "Exportado · {size}"
-  fa: "برون‌بری شد · {size}"
+  fa: "برون‌بری شد: {size}"
   fr: "Exporté · {size}"
   he: "יוצא · {size}"
   hi: "एक्सपोर्ट हुआ · {size}"

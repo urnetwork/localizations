@@ -2,8 +2,9 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Replace the CNAME at _dmarc with this record"
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "استبدل CNAME في _dmarc بهذا السجل"

@@ -2,7 +2,10 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "This device picks it up from its last message, and its history stays as it was."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "يتابعها هذا الجهاز من آخر رسالة فيها، ويبقى سجلها كما كان."
   cs: "Toto zařízení v ní pokračuje od poslední zprávy a její historie zůstane, jak byla."

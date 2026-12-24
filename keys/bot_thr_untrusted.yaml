@@ -3,7 +3,10 @@ source: "Untrusted content"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "محتوى غير موثوق"
   cs: "Nedůvěryhodný obsah"

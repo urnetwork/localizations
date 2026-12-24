@@ -2,7 +2,10 @@ description: "The Bot’s run (T1)."
 source: "The agent is carrying on meanwhile."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "يواصل الوكيل العمل في هذه الأثناء."
   cs: "Agent mezitím pokračuje."

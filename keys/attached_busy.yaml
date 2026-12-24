@@ -2,7 +2,10 @@ description: "A task sent from Bot to an attached session on a device. Busy."
 source: "Busy"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "مشغول"
   cs: "Zaneprázdněno"

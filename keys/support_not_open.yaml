@@ -1,8 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The service is not switched on for this app yet. Shown in place of the conversation, above the app's own message and a button to the feedback form."
 source: "Support isn’t open yet"
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الدعم غير متاح بعد"
   cs: "Podpora zatím není otevřená"

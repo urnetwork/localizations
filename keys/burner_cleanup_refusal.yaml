@@ -2,8 +2,9 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Blocked mail will be refused. The sender will know it wasn’t delivered."
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "سيُرفض البريد المحظور. وسيعلم المرسل أنه لم يصل."

@@ -2,7 +2,10 @@ description: "Android Programs (T13 in DESIGN-UI.md). Last activity of an idle r
 source: "active {time}"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: time
     type: string

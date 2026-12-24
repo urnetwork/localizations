@@ -2,7 +2,10 @@ description: "A task sent from Bot to an attached session on a device. Position.
 source: "Position {count}"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: count
     type: int

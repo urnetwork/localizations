@@ -2,7 +2,10 @@ description: "Android Bot T2. Label for the SHA-256 fingerprint of the device SS
 source: "SHA-256 fingerprint"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "بصمة SHA-256"
   cs: "Otisk SHA-256"

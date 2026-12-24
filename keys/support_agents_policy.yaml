@@ -1,8 +1,12 @@
 description: "The Support tab (S1), under a switch that lets the person's agents write to support: the network's own policy, which its admin set, keeps it off."
 source: "Your network’s policy keeps this off."
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "سياسة شبكتك تبقي هذا متوقفًا."
   cs: "Zásady vaší sítě to nechávají vypnuté."

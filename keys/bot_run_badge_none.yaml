@@ -2,7 +2,11 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "not in a TEE: the provider can read this"
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
 localizations:
   ar: "ليس داخل TEE: يمكن للمزوّد قراءة هذا"
   cs: "není v TEE: poskytovatel to může číst"

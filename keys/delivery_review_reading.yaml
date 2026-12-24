@@ -2,7 +2,10 @@ description: "Independent AI review of a result before delivery, in a private ru
 source: "The reviewer’s reading of the result"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "قراءة المراجع للنتيجة"
   cs: "Jak výsledek chápe kontrolor"

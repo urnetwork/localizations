@@ -2,7 +2,10 @@ description: "The Bot’s run (T1): reads the output from its start."
 source: "From the start"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "من البداية"
   cs: "Od začátku"

@@ -3,7 +3,10 @@ source: "Stopped"
 platforms:
   - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "متوقف"
   cs: "Zastaveno"

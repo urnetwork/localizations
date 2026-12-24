@@ -2,14 +2,15 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Mail records to fix · {count}"
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 placeholders:
   - name: count
     type: string
 localizations:
-  ar: "سجلات تحتاج إلى إصلاح · {count}"
+  ar: "سجلات تحتاج إلى إصلاح: {count}"
   cs: "Záznamy k opravě · {count}"
   de: "Zu korrigierende Einträge · {count}"
   el: "Εγγραφές για διόρθωση · {count}"
@@ -17,7 +18,7 @@ localizations:
   es: "Registros por corregir · {count}"
   es-419: "Registros por corregir · {count}"
   es-MX: "Registros por corregir · {count}"
-  fa: "رکوردهای نیازمند اصلاح · {count}"
+  fa: "رکوردهای نیازمند اصلاح: {count}"
   fr: "Enregistrements à corriger · {count}"
   he: "רשומות לתיקון · {count}"
   hi: "ठीक करने वाले रिकॉर्ड · {count}"

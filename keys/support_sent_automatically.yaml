@@ -1,8 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A small label above a message on the person's side, beside the name of what sent it: a fixed report the app made by itself, with no words in it."
 source: "automatic report"
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تقرير تلقائي"
   cs: "automatické hlášení"

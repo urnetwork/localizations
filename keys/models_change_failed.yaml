@@ -1,14 +1,17 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. Where a change to the default model, TEE only or the allowed models didn't take."
-source: "The change wasn't saved. Try again."
+source: "The change wasn’t saved. Try again."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "لم يُحفظ التغيير. حاول مرة أخرى."
   cs: "Změna nebyla uložena. Zkuste to znovu."
   de: "Die Änderung wurde nicht gespeichert. Versuche es erneut."
   el: "Η αλλαγή δεν αποθηκεύτηκε. Δοκιμάστε ξανά."
-  en: "The change wasn't saved. Try again."
+  en: "The change wasn’t saved. Try again."
   es: "No se guardó el cambio. Inténtalo de nuevo."
   es-419: "No se guardó el cambio. Inténtalo de nuevo."
   es-MX: "No se guardó el cambio. Inténtalo de nuevo."

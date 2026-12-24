@@ -2,7 +2,10 @@ description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harnes
 source: "{count} agents"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: count
     type: int

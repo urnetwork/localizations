@@ -3,7 +3,10 @@ source: "Waiting"
 platforms:
   - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "قيد الانتظار"
   cs: "Čeká se"

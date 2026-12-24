@@ -1,0 +1,42 @@
+description: "Moving storage: {name} was checked at its destination and is now being removed from the device the app runs on; storage_move_freeing is the same with a name"
+source: "Freeing {name} on this device"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تفريغ {name} على هذا الجهاز"
+  cs: "Uvolňuje se {name} na tomto zařízení"
+  de: "{name} wird auf diesem Gerät freigegeben"
+  el: "Αποδέσμευση {name} σε αυτή τη συσκευή"
+  en: "Freeing {name} on this device"
+  es: "Liberando {name} en este dispositivo"
+  es-419: "Liberando {name} en este dispositivo"
+  es-MX: "Liberando {name} en este dispositivo"
+  fa: "آزادسازی {name} در این دستگاه"
+  fr: "Libération de {name} sur cet appareil"
+  he: "מפנה את {name} במכשיר הזה"
+  hi: "इस डिवाइस पर {name} खाली हो रहा है"
+  id: "Mengosongkan {name} di perangkat ini"
+  it: "Liberazione di {name} su questo dispositivo"
+  ja: "このデバイスの {name} を解放しています"
+  ko: "이 기기에서 {name} 비우는 중"
+  nl: "{name} vrijmaken op dit apparaat"
+  pl: "Zwalnianie {name} na tym urządzeniu"
+  pt: "Liberando {name} neste dispositivo"
+  pt-BR: "Liberando {name} neste dispositivo"
+  pt-PT: "A libertar {name} neste dispositivo"
+  ru: "Освобождение {name} на этом устройстве"
+  sv: "Frigör {name} på den här enheten"
+  sw: "Inaachilia {name} kwenye kifaa hiki"
+  th: "กำลังคืนพื้นที่ของ {name} บนอุปกรณ์นี้"
+  tr: "Bu cihazda {name} boşaltılıyor"
+  uk: "Звільнення {name} на цьому пристрої"
+  vi: "Đang giải phóng {name} trên thiết bị này"
+  zh: "正在释放这台设备上的 {name}"
+  zh-HK: "正在釋放這部裝置上的 {name}"

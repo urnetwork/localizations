@@ -1,8 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The status chip beside an item's number: the fix is done and comes with the next version of the app."
 source: "Fixed, in the next version"
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تم الإصلاح، في الإصدار القادم"
   cs: "Opraveno, v příští verzi"

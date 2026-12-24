@@ -1,8 +1,12 @@
 description: "Call to action"
 source: "Dismiss"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "تجاهل"
   cs: "Odmítnout"

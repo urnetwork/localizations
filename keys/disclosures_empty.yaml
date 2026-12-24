@@ -1,7 +1,11 @@
 description: "Settings > Disclosures: the network's policy has none"
 source: "No disclosures."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا توجد إفصاحات."
   cs: "Žádná oznámení."

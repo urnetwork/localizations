@@ -2,7 +2,10 @@ description: "The Bot tab shows the run's deadline. The initial limit on a new r
 source: "Default deadline"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "الموعد الافتراضي"
   cs: "Výchozí termín"

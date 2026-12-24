@@ -3,7 +3,10 @@ source: "Drop"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "إسقاط"
   cs: "Zahodit"

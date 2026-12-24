@@ -1,8 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the message did not go, and stays there to send again. The message is longer than support takes."
 source: "Your message is too long. Make it shorter."
 platforms:
+  - linux
   - android
   - site
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رسالتك طويلة جدًا. اختصرها."
   cs: "Zpráva je příliš dlouhá. Zkraťte ji."

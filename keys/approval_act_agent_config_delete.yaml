@@ -1,7 +1,11 @@
 description: "What an agent asks to do: delete an agent's settings"
 source: "Delete agent settings"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "حذف إعدادات وكيل"
   cs: "Smazat nastavení agenta"

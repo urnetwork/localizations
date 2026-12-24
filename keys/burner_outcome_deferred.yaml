@@ -2,8 +2,9 @@ description: "What became of an email the person sent from the Burner tab, in th
 source: "Sending again at {time}."
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 placeholders:
   - name: time

@@ -2,7 +2,10 @@ description: "The Bot tab's outgoing messages (T71 in DESIGN-UI.md): an email or
 source: "It changed before your answer reached it. Read it again."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "تغيّر المحتوى قبل وصول ردك. اقرأه مجددًا."
   cs: "Obsah se změnil dřív, než dorazila vaše odpověď. Přečtěte si ho znovu."

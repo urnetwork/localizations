@@ -2,7 +2,10 @@ description: "Agent status reported as offline by the agent service."
 source: "Offline"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "غير متصل"
   cs: "Offline"

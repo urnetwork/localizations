@@ -1,0 +1,38 @@
+description: "The dialog in which an AI agent asks the person for a secret, such as a password (T42 in DESIGN-UI.md): a quiet line at its end while other requests like it wait their turn. {count} is how many wait behind the one that is shown."
+source: "{count} more waiting"
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "طلبات أخرى في الانتظار: {count}"
+  cs: "Další čekající: {count}"
+  de: "Weitere warten: {count}"
+  el: "Ακόμη σε αναμονή: {count}"
+  en: "{count} more waiting"
+  es: "En espera: {count} más"
+  es-419: "En espera: {count} más"
+  es-MX: "En espera: {count} más"
+  fa: "{count} درخواست دیگر در انتظار"
+  fr: "Encore en attente : {count}"
+  he: "ממתינות עוד: {count}"
+  hi: "{count} और इंतज़ार में"
+  id: "{count} lagi menunggu"
+  it: "Altre in attesa: {count}"
+  ja: "ほかに {count} 件が待機中"
+  ko: "{count}개 더 대기 중"
+  nl: "Nog {count} in de wacht"
+  pl: "Jeszcze czekają: {count}"
+  pt: "Mais {count} em espera"
+  pt-BR: "Mais {count} aguardando"
+  pt-PT: "Mais {count} em espera"
+  ru: "Ещё ожидают: {count}"
+  sv: "{count} till väntar"
+  sw: "Zingine zinazosubiri: {count}"
+  th: "รออยู่อีก {count} รายการ"
+  tr: "{count} istek daha bekliyor"
+  uk: "Ще очікують: {count}"
+  vi: "Còn {count} yêu cầu đang chờ"
+  zh: "还有 {count} 个在等待"
+  zh-HK: "還有 {count} 個在等待"

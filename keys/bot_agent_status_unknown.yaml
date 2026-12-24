@@ -2,7 +2,10 @@ description: "Agent status when the service has no recognized status to show."
 source: "Unknown"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "غير معروف"
   cs: "Neznámý"

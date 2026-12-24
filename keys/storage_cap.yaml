@@ -1,7 +1,11 @@
 description: "Account > Storage: the title of the page that sets the most this device may hold"
 source: "Storage cap"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "حد التخزين"
   cs: "Limit úložiště"

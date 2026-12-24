@@ -2,7 +2,10 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "It holds private data, so it goes on marked private."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "تحتوي على بيانات خاصة، لذا تستمر موسومة بأنها خاصة."
   cs: "Obsahuje soukromá data, a proto pokračuje s označením soukromá."

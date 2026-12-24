@@ -2,8 +2,9 @@ description: "Android mail settings. The administrator can approve copying a sug
 source: "Move from monitoring to quarantine? Messages that fail DMARC may go to spam."
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "هل تريد الانتقال من المراقبة إلى العزل؟ قد تصل الرسائل التي لا تجتاز فحص DMARC إلى البريد العشوائي."

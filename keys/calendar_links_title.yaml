@@ -1,9 +1,11 @@
 description: "Title of the member’s Calendar Links screen and its Account Settings entry (Android B18)."
 source: "Calendars"
 platforms:
+  - linux
   - android
   - apple
   - site
+  - windows
 table: Sidecar
 localizations:
   ar: "التقويمات"

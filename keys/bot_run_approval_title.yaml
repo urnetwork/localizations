@@ -1,8 +1,12 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. The title of a card in the run when the agent wants to do something outside this device (send a message, pay, publish) that a person must approve first."
 source: "Approval needed"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "مطلوب الموافقة"
   cs: "Vyžaduje schválení"

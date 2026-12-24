@@ -2,7 +2,10 @@ description: "Harnesses (T2)."
 source: "The SSH key wasn’t registered. Try again."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "لم يُسجَّل مفتاح SSH. حاول مرة أخرى."
   cs: "Klíč SSH se nezaregistroval. Zkuste to znovu."

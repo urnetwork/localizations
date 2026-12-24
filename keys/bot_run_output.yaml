@@ -2,7 +2,10 @@ description: "The Bot’s run (T1): the title of a tool’s whole output."
 source: "Output"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "المخرجات"
   cs: "Výstup"

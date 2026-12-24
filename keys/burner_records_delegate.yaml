@@ -2,8 +2,9 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Your DNS host needs one change. We’ll maintain DKIM, MTA-STS and TLS reports. MX and DMARC stay yours."
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "يلزم تغيير واحد لدى موفر DNS. سنتولى DKIM وMTA-STS وتقارير TLS. يبقى MX وDMARC تحت إدارتك."

@@ -1,5 +1,5 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. A warning at the top: the saved settings could not be read, and the sdk then refuses every model."
-source: "These settings couldn't be read, so no model is allowed."
+source: "These settings couldn’t be read, so no model is allowed."
 platforms:
   - android
   - site
@@ -8,7 +8,7 @@ localizations:
   cs: "Tato nastavení nejdou přečíst, takže není povolen žádný model."
   de: "Diese Einstellungen sind nicht lesbar, daher ist kein Modell erlaubt."
   el: "Αυτές οι ρυθμίσεις δεν διαβάζονται, οπότε δεν επιτρέπεται κανένα μοντέλο."
-  en: "These settings couldn't be read, so no model is allowed."
+  en: "These settings couldn’t be read, so no model is allowed."
   es: "No se pudieron leer estos ajustes, así que no se permite ningún modelo."
   es-419: "No se pudieron leer estos ajustes, así que no se permite ningún modelo."
   es-MX: "No se pudieron leer estos ajustes, así que no se permite ningún modelo."

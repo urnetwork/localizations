@@ -2,7 +2,10 @@ description: "A task sent from Bot to an attached session on a device. Title."
 source: "Attached sessions"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "الجلسات المتصلة"
   cs: "Připojené relace"

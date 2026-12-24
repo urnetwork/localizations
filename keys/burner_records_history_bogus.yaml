@@ -2,8 +2,9 @@ description: "Android mail history. A previous DNS check result shown with the p
 source: "DNSSEC validation failed"
 platforms:
   - android
-  - apple
+  - windows
   - site
+  - apple
 table: Sidecar
 localizations:
   ar: "فشل التحقق باستخدام DNSSEC"

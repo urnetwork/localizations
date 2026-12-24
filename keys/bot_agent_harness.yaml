@@ -2,7 +2,10 @@ description: "Label for the software environment that runs the selected agent, s
 source: "Harness"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "بيئة التشغيل"
   cs: "Běhové prostředí"

@@ -2,7 +2,10 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "Context compacted from {before} to about {after} tokens"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: before
     type: int

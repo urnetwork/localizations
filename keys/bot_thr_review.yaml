@@ -3,7 +3,10 @@ source: "Review"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "مراجعة"
   cs: "Zkontrolovat"

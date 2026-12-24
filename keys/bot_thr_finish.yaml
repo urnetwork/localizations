@@ -3,7 +3,10 @@ source: "Finish"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "إنهاء"
   cs: "Dokončit"

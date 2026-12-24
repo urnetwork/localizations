@@ -1,8 +1,12 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A button on the approval card: refuses what the card describes."
 source: "Deny"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "رفض"
   cs: "Zamítnout"

@@ -2,7 +2,10 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). Marks the run and agent
 source: "Current"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "الحالية"
   cs: "Aktuální"

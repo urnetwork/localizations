@@ -2,7 +2,10 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "The run ended on an error"
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "انتهى التشغيل بخطأ"
   cs: "Běh skončil chybou"

@@ -1,7 +1,11 @@
 description: "Account > Storage: the row for the device that keeps one storage for all the person's devices, a feature name"
 source: "Store indexer"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مفهرس التخزين"
   cs: "Indexer úložiště"

@@ -1,7 +1,11 @@
 description: "Account Settings, native calendar write approval card. Who can see these events"
 source: "Who can see these events"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "من يمكنه رؤية هذه الأحداث"
   cs: "Kdo tyto události uvidí"

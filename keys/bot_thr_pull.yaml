@@ -3,7 +3,10 @@ source: "Open a pull request"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "فتح طلب سحب"
   cs: "Otevřít pull request"

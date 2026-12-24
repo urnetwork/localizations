@@ -2,7 +2,10 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "It used {model}, which this device can’t run. Choose a model this device may use."
 platforms:
   - android
+  - windows
+  - apple
   - site
+table: Sidecar
 placeholders:
   - name: model
     type: string

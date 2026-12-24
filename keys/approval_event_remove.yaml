@@ -1,7 +1,11 @@
 description: "Pending approvals, a calendar change: the line under an event that is removed"
 source: "Remove"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إزالة"
   cs: "Odebrat"

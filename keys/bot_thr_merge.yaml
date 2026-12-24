@@ -3,7 +3,10 @@ source: "Merge and push"
 platforms:
   - android
   - linux
+  - windows
+  - apple
   - site
+table: Sidecar
 localizations:
   ar: "دمج ودفع"
   cs: "Sloučit a odeslat"
