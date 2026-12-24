@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": the export doesn't know the words"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": the export doesn't know the words"
 source: "These words don’t belong to this export. They are another person’s, or you got them after this export was made. Try an export made after you got these words."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "هذه الكلمات لا تخص هذه النسخة. إما أنها لشخص آخر، أو أنك حصلت عليها بعد إنشائها. جرّب نسخة أُنشئت بعد حصولك على هذه الكلمات."
+  cs: "Tato slova k tomuto exportu nepatří. Jsou někoho jiného, nebo jste je dostali až po jeho vytvoření. Zkuste export vytvořený až poté, co jste tato slova dostali."
   de: "Diese Wörter gehören nicht zu diesem Export. Sie sind von jemand anderem, oder du hast sie erst nach diesem Export bekommen. Versuch es mit einem Export, der danach entstanden ist."
+  el: "Αυτές οι λέξεις δεν ανήκουν σε αυτή την εξαγωγή. Είναι κάποιου άλλου ή τις αποκτήσατε αφού έγινε. Δοκιμάστε μια εξαγωγή που έγινε αφού αποκτήσατε αυτές τις λέξεις."
   en: "These words don’t belong to this export. They are another person’s, or you got them after this export was made. Try an export made after you got these words."
   es: "Estas palabras no corresponden a esta exportación. Son de otra persona o las obtuviste después de hacerla. Prueba con una exportación posterior a esas palabras."
+  es-419: "Estas palabras no corresponden a esta exportación. Son de otra persona o las obtuviste después de hacerla. Prueba con una exportación posterior a esas palabras."
+  es-MX: "Estas palabras no corresponden a esta exportación. Son de otra persona o las obtuviste después de hacerla. Prueba con una exportación posterior a esas palabras."
+  fa: "این واژه‌ها به این برون‌بری تعلق ندارند. از آنِ فرد دیگری‌اند یا پس از ساخته‌شدن آن گرفته‌اید. برون‌بری‌ای را امتحان کنید که پس از گرفتن این واژه‌ها ساخته شده است."
+  fr: "Ces mots ne correspondent pas à cette exportation. Ils sont à quelqu’un d’autre, ou vous les avez obtenus après. Essayez une exportation faite après avoir obtenu ces mots."
+  he: "המילים האלה לא שייכות לייצוא הזה. הן של אדם אחר, או שקיבלת אותן אחרי שנוצר. כדאי לנסות ייצוא שנוצר אחרי שקיבלת את המילים האלה."
+  hi: "ये शब्द इस एक्सपोर्ट के नहीं हैं। ये किसी और के हैं, या आपको इसके बनने के बाद मिले। कोई ऐसा एक्सपोर्ट आज़माएँ जो ये शब्द मिलने के बाद बना हो।"
+  id: "Kata-kata ini bukan milik ekspor ini. Kata-kata ini milik orang lain, atau Anda mendapatkannya setelah ekspor dibuat. Coba ekspor yang dibuat setelah Anda mendapatkan kata-kata ini."
+  it: "Queste parole non appartengono a questa esportazione. Sono di un’altra persona, oppure le hai ottenute dopo. Prova con un’esportazione fatta dopo aver ottenuto queste parole."
+  ja: "この単語はこの書き出しのものではありません。ほかの人のものか、書き出しの作成後に受け取ったものです。この単語を受け取った後に作成した書き出しをお試しください。"
+  ko: "이 단어는 이 내보내기의 것이 아닙니다. 다른 사람의 단어이거나, 내보내기를 만든 뒤에 받은 단어입니다. 이 단어를 받은 뒤에 만든 내보내기로 시도해 보세요."
+  nl: "Deze woorden horen niet bij deze export. Ze zijn van iemand anders, of je kreeg ze pas na deze export. Probeer een export die is gemaakt nadat je deze woorden kreeg."
+  pl: "Te słowa nie należą do tego eksportu. Są czyjeś inne albo masz je dopiero od czasu po jego utworzeniu. Spróbuj eksportu, który powstał, gdy te słowa już były Twoje."
+  pt: "Estas palavras não são desta exportação. São de outra pessoa, ou você as recebeu depois que ela foi feita. Tente uma exportação feita depois que você recebeu estas palavras."
+  pt-BR: "Estas palavras não são desta exportação. São de outra pessoa, ou você as recebeu depois que ela foi feita. Tente uma exportação feita depois que você recebeu estas palavras."
+  pt-PT: "Estas palavras não pertencem a esta exportação. São de outra pessoa, ou recebeu-as depois de ela ser feita. Tente uma exportação feita depois de ter recebido estas palavras."
   ru: "Эти слова не относятся к этому экспорту. Они чужие, или вы получили их уже после него. Попробуйте экспорт, сделанный после получения этих слов."
+  sv: "De här orden hör inte till den här exporten. De är någon annans, eller så fick du dem efter att den gjordes. Prova en export som gjordes efter att du fick de här orden."
+  sw: "Maneno haya si ya uhamishaji huu. Ni ya mtu mwingine, au uliyapata baada ya kufanywa kwake. Jaribu uhamishaji uliofanywa baada ya kupata maneno haya."
+  th: "คำเหล่านี้ไม่ใช่ของข้อมูลที่ส่งออกชุดนี้ อาจเป็นของคนอื่น หรือคุณได้มาหลังจากส่งออกแล้ว ลองใช้ข้อมูลที่ส่งออกหลังจากที่คุณได้คำเหล่านี้"
+  tr: "Bu kelimeler bu dışa aktarıma ait değil. Başka birine aitler ya da onları dışa aktarımdan sonra aldınız. Bu kelimeleri aldıktan sonra yapılmış bir dışa aktarımı deneyin."
+  uk: "Ці слова не належать до цього експорту. Вони чужі, або ви отримали їх уже після нього. Спробуйте експорт, створений після того, як ви отримали ці слова."
+  vi: "Những từ này không thuộc về bản xuất này. Chúng là của người khác, hoặc bạn nhận được chúng sau khi tạo bản xuất. Hãy thử một bản xuất được tạo sau khi bạn có những từ này."
   zh: "这些词不属于此导出。它们是别人的，或是你在创建此导出之后才得到的。请尝试在得到这些词之后创建的导出。"
+  zh-HK: "這些單字不屬於此匯出。它們是別人的，或是你在建立此匯出之後才取得的。請嘗試在取得這些單字之後建立的匯出。"

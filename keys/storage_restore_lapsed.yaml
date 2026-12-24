@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": the page was not opened in the days it had to be. Under it the button \"Enter your 12 words\""
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": the page was not opened in the days it had to be. Under it the button \"Enter your 12 words\""
 source: "This request ran out. Enter your 12 words to ask again. The three days start over."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "انتهت صلاحية هذا الطلب. أدخل كلماتك الـ 12 لتقديم الطلب من جديد. وتبدأ الأيام الثلاثة من البداية."
+  cs: "Platnost této žádosti vypršela. Zadáním svých 12 slov požádáte znovu. Tři dny začnou běžet od začátku."
   de: "Diese Anfrage ist abgelaufen. Gib deine 12 Wörter ein, um erneut anzufragen. Die drei Tage beginnen von vorn."
+  el: "Αυτό το αίτημα έληξε. Εισαγάγετε τις 12 λέξεις σας για να ζητήσετε ξανά. Οι τρεις ημέρες ξεκινούν από την αρχή."
   en: "This request ran out. Enter your 12 words to ask again. The three days start over."
   es: "Esta solicitud ha caducado. Introduce tus 12 palabras para volver a pedirlo. Los tres días empiezan de nuevo."
+  es-419: "Esta solicitud ha caducado. Introduce tus 12 palabras para volver a pedirlo. Los tres días empiezan de nuevo."
+  es-MX: "Esta solicitud ha caducado. Introduce tus 12 palabras para volver a pedirlo. Los tres días empiezan de nuevo."
+  fa: "مهلت این درخواست تمام شد. برای درخواست دوباره 12 واژهٔ خود را وارد کنید. سه روز از نو آغاز می‌شود."
+  fr: "Cette demande a expiré. Saisissez vos 12 mots pour refaire la demande. Les trois jours repartent de zéro."
+  he: "תוקף הבקשה הזאת פג. יש להזין את 12 המילים שלך כדי לבקש שוב. שלושת הימים מתחילים מחדש."
+  hi: "इस अनुरोध का समय निकल गया। फिर से अनुरोध करने के लिए अपने 12 शब्द डालें। तीन दिन नए सिरे से शुरू होंगे।"
+  id: "Permintaan ini sudah kedaluwarsa. Masukkan 12 kata Anda untuk meminta lagi. Tiga hari dihitung dari awal."
+  it: "Questa richiesta è scaduta. Inserisci le tue 12 parole per chiedere di nuovo. I tre giorni ripartono da capo."
+  ja: "このリクエストは期限切れです。もう一度リクエストするには 12 個の単語を入力してください。3 日間は最初から数え直します。"
+  ko: "이 요청은 만료되었습니다. 다시 요청하려면 12개 단어를 입력하세요. 3일이 처음부터 다시 시작됩니다."
+  nl: "Dit verzoek is verlopen. Voer je 12 woorden in om het opnieuw te vragen. De drie dagen beginnen opnieuw."
+  pl: "Ta prośba wygasła. Wpisz swoje 12 słów, aby poprosić ponownie. Trzy dni liczą się od nowa."
+  pt: "Este pedido expirou. Digite suas 12 palavras para pedir de novo. Os três dias recomeçam."
+  pt-BR: "Este pedido expirou. Digite suas 12 palavras para pedir de novo. Os três dias recomeçam."
+  pt-PT: "Este pedido expirou. Introduza as suas 12 palavras para pedir de novo. Os três dias recomeçam."
   ru: "Срок этого запроса истёк. Введите свои 12 слов, чтобы отправить его снова. Три дня начнутся заново."
+  sv: "Den här begäran har gått ut. Ange dina 12 ord för att begära igen. De tre dagarna börjar om."
+  sw: "Muda wa ombi hili umekwisha. Weka maneno yako 12 ili kuomba tena. Siku tatu zinaanza upya."
+  th: "คำขอนี้หมดอายุแล้ว ป้อนคำ 12 คำของคุณเพื่อขออีกครั้ง โดยจะเริ่มนับสามวันใหม่"
+  tr: "Bu isteğin süresi doldu. Yeniden istemek için 12 kelimenizi girin. Üç gün baştan başlar."
+  uk: "Термін цього запиту минув. Введіть свої 12 слів, щоб надіслати його знову. Три дні почнуться заново."
+  vi: "Yêu cầu này đã hết hạn. Hãy nhập 12 từ của bạn để yêu cầu lại. Ba ngày sẽ tính lại từ đầu."
   zh: "此请求已过期。请输入你的 12 个词再次请求。三天将重新计算。"
+  zh-HK: "此要求已過期。請輸入你的 12 個單字再次要求。三天會重新計算。"
