@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). Why there is no Approve button: this computer has not read the rules of the person's network that say what this request takes, as while it has not synced yet. It stands where the button would be."
+source: "This computer couldn’t read your network’s rules for this request."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "تعذّر على هذا الكمبيوتر قراءة قواعد شبكتك الخاصة بهذا الطلب."
+  cs: "Tento počítač nemohl načíst pravidla vaší sítě pro tuto žádost."
+  de: "Dieser Computer konnte die Regeln deines Netzwerks für diese Anfrage nicht lesen."
+  el: "Αυτός ο υπολογιστής δεν μπόρεσε να διαβάσει τους κανόνες του δικτύου σας για αυτό το αίτημα."
+  en: "This computer couldn’t read your network’s rules for this request."
+  es: "Este ordenador no pudo leer las reglas de tu red para esta solicitud."
+  es-419: "Esta computadora no pudo leer las reglas de tu red para esta solicitud."
+  es-MX: "Esta computadora no pudo leer las reglas de tu red para esta solicitud."
+  fa: "این رایانه نتوانست قوانین شبکهٔ شما برای این درخواست را بخواند."
+  fr: "Cet ordinateur n’a pas pu lire les règles de votre réseau pour cette demande."
+  he: "המחשב הזה לא הצליח לקרוא את הכללים של הרשת שלך עבור הבקשה הזו."
+  hi: "यह कंप्यूटर इस अनुरोध के लिए आपके नेटवर्क के नियम नहीं पढ़ सका।"
+  id: "Komputer ini tidak dapat membaca aturan jaringan Anda untuk permintaan ini."
+  it: "Questo computer non è riuscito a leggere le regole della tua rete per questa richiesta."
+  ja: "このコンピューターでは、このリクエストに関するネットワークのルールを読み取れませんでした。"
+  ko: "이 컴퓨터에서 이 요청에 대한 네트워크 규칙을 읽을 수 없었습니다."
+  nl: "Deze computer kon de regels van je netwerk voor dit verzoek niet lezen."
+  pl: "Ten komputer nie mógł odczytać zasad Twojej sieci dla tej prośby."
+  pt: "Este computador não conseguiu ler as regras da sua rede para este pedido."
+  pt-BR: "Este computador não conseguiu ler as regras da sua rede para esta solicitação."
+  pt-PT: "Este computador não conseguiu ler as regras da sua rede para este pedido."
+  ru: "Этому компьютеру не удалось прочитать правила вашей сети для этого запроса."
+  sv: "Den här datorn kunde inte läsa ditt nätverks regler för den här begäran."
+  sw: "Kompyuta hii haikuweza kusoma kanuni za mtandao wako kwa ombi hili."
+  th: "คอมพิวเตอร์เครื่องนี้อ่านกฎของเครือข่ายของคุณสำหรับคำขอนี้ไม่ได้"
+  tr: "Bu bilgisayar, ağınızın bu istekle ilgili kurallarını okuyamadı."
+  uk: "Цьому комп’ютеру не вдалося прочитати правила вашої мережі для цього запиту."
+  vi: "Máy tính này không đọc được quy tắc của mạng của bạn cho yêu cầu này."
+  zh: "此电脑无法读取你的网络针对此请求的规则。"
+  zh-HK: "此電腦無法讀取你的網絡針對此請求的規則。"

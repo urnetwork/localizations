@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). A line under the request after the person pressed Approve and no unlock came, so nothing was approved and the request still waits. Another program on the computer asked for an unlock while this one was open, so both were closed (UNLOCK_OTHER_ASKED)."
+source: "Another program on this computer asked for an unlock at the same moment, so nothing was approved. Try again."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "طلب برنامج آخر على هذا الكمبيوتر فتح القفل في اللحظة نفسها، لذلك لم تتم الموافقة على شيء. حاول مرة أخرى."
+  cs: "Ve stejnou chvíli žádal o odemknutí jiný program v tomto počítači, takže se nic neschválilo. Zkuste to znovu."
+  de: "Ein anderes Programm auf diesem Computer wollte im selben Moment eine Entsperrung, daher wurde nichts genehmigt. Versuche es noch einmal."
+  el: "Άλλο πρόγραμμα σε αυτόν τον υπολογιστή ζήτησε ξεκλείδωμα την ίδια στιγμή, οπότε δεν εγκρίθηκε τίποτα. Δοκιμάστε ξανά."
+  en: "Another program on this computer asked for an unlock at the same moment, so nothing was approved. Try again."
+  es: "Otro programa de este ordenador pidió desbloquear en el mismo momento, así que no se aprobó nada. Inténtalo de nuevo."
+  es-419: "Otro programa de esta computadora pidió desbloquear en el mismo momento, así que no se aprobó nada. Inténtalo de nuevo."
+  es-MX: "Otro programa de esta computadora pidió desbloquear en el mismo momento, así que no se aprobó nada. Inténtalo de nuevo."
+  fa: "برنامهٔ دیگری در این رایانه همان لحظه باز کردن قفل را خواست، برای همین چیزی تأیید نشد. دوباره امتحان کنید."
+  fr: "Un autre programme de cet ordinateur a demandé un déverrouillage au même moment, donc rien n’a été approuvé. Réessayez."
+  he: "תוכנית אחרת במחשב הזה ביקשה ביטול נעילה באותו רגע, ולכן לא אושר דבר. יש לנסות שוב."
+  hi: "इस कंप्यूटर के किसी दूसरे प्रोग्राम ने उसी समय अनलॉक माँगा, इसलिए कुछ भी मंज़ूर नहीं हुआ। फिर से कोशिश करें।"
+  id: "Program lain di komputer ini meminta pembukaan kunci pada saat yang sama, jadi tidak ada yang disetujui. Coba lagi."
+  it: "Un altro programma su questo computer ha chiesto uno sblocco nello stesso momento, quindi non è stato approvato nulla. Riprova."
+  ja: "このコンピューターの別のプログラムが同時にロック解除を求めたため、何も承認されませんでした。もう一度お試しください。"
+  ko: "이 컴퓨터의 다른 프로그램이 같은 순간에 잠금 해제를 요청하여 아무것도 승인되지 않았습니다. 다시 시도하세요."
+  nl: "Een ander programma op deze computer vroeg op hetzelfde moment om ontgrendeling, dus er is niets goedgekeurd. Probeer het opnieuw."
+  pl: "Inny program na tym komputerze poprosił o odblokowanie w tej samej chwili, więc nic nie zatwierdzono. Spróbuj ponownie."
+  pt: "Outro programa neste computador pediu o desbloqueio no mesmo momento, por isso nada foi aprovado. Tente novamente."
+  pt-BR: "Outro programa neste computador pediu o desbloqueio no mesmo momento, então nada foi aprovado. Tente novamente."
+  pt-PT: "Outro programa neste computador pediu o desbloqueio no mesmo momento, por isso nada foi aprovado. Tente novamente."
+  ru: "Другая программа на этом компьютере запросила разблокировку в тот же момент, поэтому ничего не одобрено. Попробуйте ещё раз."
+  sv: "Ett annat program på den här datorn bad om upplåsning i samma ögonblick, så inget godkändes. Försök igen."
+  sw: "Programu nyingine kwenye kompyuta hii iliomba kufungua wakati huo huo, kwa hiyo hakuna kilichoidhinishwa. Jaribu tena."
+  th: "โปรแกรมอื่นในคอมพิวเตอร์เครื่องนี้ขอปลดล็อกในเวลาเดียวกัน จึงไม่ได้อนุมัติอะไร ลองอีกครั้ง"
+  tr: "Bu bilgisayardaki başka bir program aynı anda kilit açma istedi, bu yüzden hiçbir şey onaylanmadı. Tekrar deneyin."
+  uk: "Інша програма на цьому комп’ютері в ту ж мить попросила розблокування, тому нічого не схвалено. Спробуйте ще раз."
+  vi: "Một chương trình khác trên máy tính này đã yêu cầu mở khóa cùng lúc nên không có gì được phê duyệt. Hãy thử lại."
+  zh: "此电脑上的另一个程序同时请求了解锁，因此未批准任何内容。请重试。"
+  zh-HK: "此電腦上的另一個程式同時要求解鎖，因此沒有批准任何內容。請再試一次。"
