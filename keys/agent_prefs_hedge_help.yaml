@@ -2,6 +2,7 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "When a model’s first words are slow, the call is also sent to another copy of the model, and the first to answer is kept. You pay for both. Auto does this only while you’re watching the run."
 platforms:
   - android
+  - site
 localizations:
   ar: "إذا تأخرت الكلمات الأولى، يُرسل الطلب أيضًا إلى نسخة أخرى من النموذج وتُعتمد أول إجابة. تدفع للنسختين. يقتصر الوضع التلقائي على وقت متابعتك للعملية."
   cs: "Pokud se první slova zpozdí, požadavek dostane i druhá kopie modelu. Použije se první odpověď. Platíte za obě. Automaticky jen při sledování běhu."

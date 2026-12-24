@@ -2,6 +2,7 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Auto starts a new session only for separate work in another folder, or work that only reads, and queues everything else. At most 2 extra sessions run on a device."
 platforms:
   - android
+  - site
 localizations:
   ar: "يفتح الوضع التلقائي جلسة جديدة فقط لعمل مستقل في مجلد آخر أو للقراءة فقط، ويضع الباقي في الطابور. جلستان إضافيتان كحد أقصى لكل جهاز."
   cs: "Automaticky se otevře nová relace jen pro oddělenou práci v jiné složce nebo pro čtení. Zbytek čeká ve frontě. Nejvýše 2 další relace na zařízení."
