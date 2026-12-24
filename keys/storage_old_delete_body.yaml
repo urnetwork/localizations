@@ -1,0 +1,42 @@
+description: "Under \"Delete this storage for good?\". The storage is what the device {device} kept here before it lost its keys and started over. {device} is a device's name."
+source: "It holds what {device} stored before it started over: files, mail, saved logins and sessions."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تحتوي على ما خزّنه {device} قبل أن يبدأ من جديد: الملفات والبريد وبيانات الدخول المحفوظة والجلسات."
+  cs: "Je v něm to, co zařízení {device} uložilo, než začalo znovu: soubory, pošta, uložená přihlášení i relace."
+  de: "Darin ist, was {device} vor dem Neubeginn gespeichert hat: Dateien, E-Mails, gespeicherte Anmeldungen und Sitzungen."
+  el: "Περιέχει όσα αποθήκευσε η συσκευή {device} πριν ξεκινήσει από την αρχή: αρχεία, αλληλογραφία, αποθηκευμένα στοιχεία σύνδεσης και συνεδρίες."
+  en: "It holds what {device} stored before it started over: files, mail, saved logins and sessions."
+  es: "Contiene lo que {device} guardó antes de empezar de nuevo: archivos, correo, inicios de sesión guardados y sesiones."
+  es-419: "Contiene lo que {device} guardó antes de empezar de nuevo: archivos, correo, inicios de sesión guardados y sesiones."
+  es-MX: "Contiene lo que {device} guardó antes de empezar de nuevo: archivos, correo, inicios de sesión guardados y sesiones."
+  fa: "آنچه {device} پیش از شروع دوباره ذخیره کرده بود در آن است: فایل‌ها، ایمیل‌ها، اطلاعات ورود ذخیره‌شده و نشست‌ها."
+  fr: "Il contient ce que {device} avait enregistré avant de repartir de zéro : fichiers, e-mails, identifiants enregistrés et sessions."
+  he: "יש בו מה ש-{device} שמר לפני שהתחיל מחדש: קבצים, דואר, פרטי כניסה שמורים וסשנים."
+  hi: "इसमें वह सब है जो {device} ने नए सिरे से शुरू करने से पहले सहेजा था: फ़ाइलें, मेल, सहेजे गए लॉगिन और सत्र।"
+  id: "Isinya adalah yang disimpan {device} sebelum memulai dari awal: file, email, info masuk tersimpan, dan sesi."
+  it: "Contiene ciò che {device} aveva salvato prima di ricominciare da capo: file, posta, accessi salvati e sessioni."
+  ja: "{device} が最初からやり直す前に保存した、ファイル、メール、保存したログイン情報、セッションが入っています。"
+  ko: "{device}이(가) 새로 시작하기 전에 저장한 파일, 메일, 저장된 로그인 정보, 세션이 들어 있습니다."
+  nl: "Hierin staat wat {device} heeft opgeslagen voordat het opnieuw begon: bestanden, e-mail, opgeslagen inloggegevens en sessies."
+  pl: "Zawiera to, co urządzenie {device} zapisało, zanim zaczęło od nowa: pliki, pocztę, zapisane loginy i sesje."
+  pt: "Contém o que {device} guardou antes de recomeçar: ficheiros, correio, inícios de sessão guardados e sessões."
+  pt-BR: "Ele contém o que {device} armazenou antes de recomeçar: arquivos, e-mails, logins salvos e sessões."
+  pt-PT: "Contém o que {device} guardou antes de recomeçar: ficheiros, correio, inícios de sessão guardados e sessões."
+  ru: "В нём то, что устройство {device} сохранило до того, как начало заново: файлы, почта, сохранённые логины и сеансы."
+  sv: "Den innehåller det som {device} sparade innan enheten började om: filer, e-post, sparade inloggningar och sessioner."
+  sw: "Ina kile ambacho {device} kilihifadhi kabla ya kuanza upya: faili, barua pepe, taarifa za kuingia zilizohifadhiwa na vipindi."
+  th: "ในนี้มีสิ่งที่ {device} จัดเก็บไว้ก่อนเริ่มต้นใหม่ ได้แก่ ไฟล์ อีเมล ข้อมูลเข้าสู่ระบบที่บันทึกไว้ และเซสชัน"
+  tr: "{device} cihazının baştan başlamadan önce depoladıkları burada: dosyalar, e-postalar, kayıtlı girişler ve oturumlar."
+  uk: "У ньому те, що пристрій {device} зберіг до того, як почав заново: файли, пошта, збережені логіни та сеанси."
+  vi: "Bộ nhớ này chứa những gì {device} đã lưu trước khi bắt đầu lại: tệp, thư, thông tin đăng nhập đã lưu và phiên."
+  zh: "其中是 {device} 重新开始之前存储的内容：文件、邮件、已保存的登录信息和会话。"
+  zh-HK: "其中是 {device} 重新開始之前儲存的內容：檔案、郵件、已儲存的登入資料和工作階段。"
