@@ -1,6 +1,7 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. The result of an evaluation of a rule: the measurement can't tell whether it helps. The number is the largest effect that can't be ruled out, in percentage points."
 source: "No detectable difference: it may help or hurt by up to {points} points"
 platforms:
+  - linux
   - android
   - site
 placeholders:

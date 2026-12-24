@@ -1,6 +1,7 @@
 description: "Program refinement, T14. Each run is tried in copies that act on nothing, then once for real."
 source: "Each run is tried in copies that act on nothing, then once for real."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تُجرّب كل عملية أولًا على نسخ لا تُحدث أي أثر خارجي، ثم تُنفّذ مرة واحدة فعليًا."

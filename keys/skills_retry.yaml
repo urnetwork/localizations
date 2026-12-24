@@ -1,6 +1,7 @@
 description: "Android personal skill review, retry."
 source: "Retry the failed step with a fresh check of permissions and costs."
 platforms:
+  - linux
   - android
   - site
 localizations:

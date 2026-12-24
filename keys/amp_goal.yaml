@@ -1,6 +1,7 @@
 description: "The Bot shows how these amplifiers affect a run. Goal."
 source: "Says what it understood before it starts, asks only when a choice is yours, and checks the result against your goal."
 platforms:
+  - linux
   - android
   - site
 localizations:

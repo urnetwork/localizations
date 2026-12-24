@@ -1,6 +1,7 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A price for each hour of use, for example \"$0.12 an hour\"."
 source: "{amount} an hour"
 platforms:
+  - linux
   - android
   - site
 placeholders:

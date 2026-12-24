@@ -1,6 +1,7 @@
 description: "The Bot shows how these amplifiers affect a run. Guardrails."
 source: "Catches wrong tool calls and loops before they cost you."
 platforms:
+  - linux
   - android
   - site
 localizations:

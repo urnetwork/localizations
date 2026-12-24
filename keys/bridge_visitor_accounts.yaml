@@ -1,8 +1,12 @@
-description: "Android Bridge BR5. Anyone with a URnetwork account"
+description: "One of the choices of who may open something: everyone who signs in with a URnetwork account, in any network. For a website that the person's own computer serves (BR5 in DESIGN-UI.md), and for the link to a program, a saved set of AI agents (T16, under programs_audience)."
 source: "Anyone with a URnetwork account"
 platforms:
+  - linux
   - android
   - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "أي شخص لديه حساب URnetwork"
   cs: "Kdokoli s účtem URnetwork"
