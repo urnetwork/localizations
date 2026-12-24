@@ -1,0 +1,42 @@
+description: "Sign another admin’s change of a team (Team, Access rules, Waiting): some changes of the admins need the signatures of several admins. To sign is an admin’s device signing the change, not signing in. Over the button. {count} is a number of 1 or more."
+source: "Signatures still missing after yours: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "التوقيعات المتبقية بعد توقيعك: {count}"
+  cs: "Podpisy, které budou po vašem ještě chybět: {count}"
+  de: "Signaturen, die nach deiner noch fehlen: {count}"
+  el: "Υπογραφές που θα λείπουν μετά τη δική σας: {count}"
+  en: "Signatures still missing after yours: {count}"
+  es: "Firmas que faltarán después de la tuya: {count}"
+  es-419: "Firmas que faltarán después de la tuya: {count}"
+  es-MX: "Firmas que faltarán después de la tuya: {count}"
+  fa: "امضاهایی که پس از امضای شما هنوز لازم است: {count}"
+  fr: "Signatures qui manqueront après la vôtre : {count}"
+  he: "חתימות שיחסרו אחרי שלכם: {count}"
+  hi: "आपके बाद बाकी रहने वाले हस्ताक्षर: {count}"
+  id: "Tanda tangan yang masih kurang setelah Anda: {count}"
+  it: "Firme che mancheranno dopo la tua: {count}"
+  ja: "あなたの署名後に残る署名数: {count}"
+  ko: "내가 서명한 뒤 남는 서명 수: {count}"
+  nl: "Handtekeningen die na de jouwe nog ontbreken: {count}"
+  pl: "Podpisy, których będzie brakować po Twoim: {count}"
+  pt: "Assinaturas em falta depois da sua: {count}"
+  pt-BR: "Assinaturas que faltarão depois da sua: {count}"
+  pt-PT: "Assinaturas em falta depois da sua: {count}"
+  ru: "Подписей, которых не хватит после вашей: {count}"
+  sv: "Signaturer som saknas efter din: {count}"
+  sw: "Sahihi zitakazokosekana baada ya yako: {count}"
+  th: "จำนวนลายเซ็นที่ยังขาดหลังจากของคุณ: {count}"
+  tr: "Sizin imzanızdan sonra eksik kalacak imza sayısı: {count}"
+  uk: "Підписів, яких бракуватиме після вашого: {count}"
+  vi: "Số chữ ký còn thiếu sau khi bạn ký: {count}"
+  zh: "你签名后还缺的签名数：{count}"
+  zh-HK: "你簽署後仍欠的簽署數目：{count}"
