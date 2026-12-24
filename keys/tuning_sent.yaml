@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): a tuning's result went to support. {day} is a day."
+source: "Sent {day}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: day
+    type: string
+localizations:
+  ar: "أُرسلت في {day}"
+  cs: "Odesláno {day}"
+  de: "Gesendet am {day}"
+  el: "Στάλθηκε {day}"
+  en: "Sent {day}"
+  es: "Enviado el {day}"
+  es-419: "Enviado el {day}"
+  es-MX: "Enviado el {day}"
+  fa: "ارسال‌شده در {day}"
+  fr: "Envoyé le {day}"
+  he: "נשלח ב־{day}"
+  hi: "{day} को भेजा गया"
+  id: "Terkirim {day}"
+  it: "Inviato il {day}"
+  ja: "{day} に送信"
+  ko: "{day}에 보냄"
+  nl: "Verstuurd op {day}"
+  pl: "Wysłano {day}"
+  pt: "Enviado a {day}"
+  pt-BR: "Enviado em {day}"
+  pt-PT: "Enviado a {day}"
+  ru: "Отправлено {day}"
+  sv: "Skickat {day}"
+  sw: "Ilitumwa {day}"
+  th: "ส่งแล้วเมื่อ {day}"
+  tr: "Gönderildi: {day}"
+  uk: "Надіслано {day}"
+  vi: "Đã gửi {day}"
+  zh: "已于 {day} 发送"
+  zh-HK: "已於 {day} 傳送"

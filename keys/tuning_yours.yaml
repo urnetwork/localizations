@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): the person's own settings for a model are in use. {day} is the day they were measured."
+source: "Your settings from {day}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: day
+    type: string
+localizations:
+  ar: "إعداداتك بتاريخ {day}"
+  cs: "Vaše nastavení z {day}"
+  de: "Deine Einstellungen vom {day}"
+  el: "Οι ρυθμίσεις σας από {day}"
+  en: "Your settings from {day}"
+  es: "Tus ajustes del {day}"
+  es-419: "Tus ajustes del {day}"
+  es-MX: "Tus ajustes del {day}"
+  fa: "تنظیمات شما از {day}"
+  fr: "Vos réglages du {day}"
+  he: "ההגדרות שלך מ־{day}"
+  hi: "{day} की आपकी सेटिंग"
+  id: "Setelan Anda dari {day}"
+  it: "Le tue impostazioni del {day}"
+  ja: "{day} の自分の設定"
+  ko: "{day}의 내 설정"
+  nl: "Je instellingen van {day}"
+  pl: "Twoje ustawienia z {day}"
+  pt: "As suas definições de {day}"
+  pt-BR: "Suas configurações de {day}"
+  pt-PT: "As suas definições de {day}"
+  ru: "Ваши настройки от {day}"
+  sv: "Dina inställningar från {day}"
+  sw: "Mipangilio yako ya {day}"
+  th: "การตั้งค่าของคุณเมื่อ {day}"
+  tr: "{day} tarihli ayarlarınız"
+  uk: "Ваші налаштування від {day}"
+  vi: "Cài đặt của bạn từ {day}"
+  zh: "你在 {day} 的设置"
+  zh-HK: "你在 {day} 的設定"
