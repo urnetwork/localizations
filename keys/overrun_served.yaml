@@ -3,6 +3,9 @@ source: "Served {model} · Declared {declared}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

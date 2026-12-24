@@ -3,6 +3,9 @@ source: "Signing in needs a browser, and this device has none."
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يحتاج تسجيل الدخول إلى متصفح، ولا يوجد متصفح على هذا الجهاز."
   cs: "K přihlášení je potřeba prohlížeč a toto zařízení žádný nemá."

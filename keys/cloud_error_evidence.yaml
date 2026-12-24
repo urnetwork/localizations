@@ -3,6 +3,9 @@ source: "The machine didn’t pass this device’s check of what it runs. It won
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يجتز هذا الجهاز فحص جهازك لما يشغّله، ولن تتم الموافقة عليه."
   cs: "Stroj neprošel kontrolou toho, co na něm běží, a nebude schválen."

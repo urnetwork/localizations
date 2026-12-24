@@ -1,6 +1,7 @@
 description: "Bridge (BR2), one endpoint. Label of what it is, such as a port map and the program's own words."
 source: "Service"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الخدمة"

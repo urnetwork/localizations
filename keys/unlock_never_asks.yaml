@@ -1,6 +1,7 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. Linux: the computer's own rules say yes to such requests without asking anyone, which proves nothing, so URnetwork refuses (UNLOCK_NEVER_ASKS)."
 source: "This computer is set to allow this without asking you, so nothing was shown. Its administrator can change that."
-platforms: []
+platforms:
+  - linux
 localizations:
   ar: "هذا الكمبيوتر مضبوط على السماح بذلك دون أن يسألك، لذلك لم يُعرض شيء. يمكن لمسؤول الكمبيوتر تغيير ذلك."
   cs: "Tento počítač je nastavený tak, že to povolí, aniž by se vás zeptal, takže se nic nezobrazilo. Změnit to může jeho správce."

@@ -3,6 +3,9 @@ source: "Find in this file ({number})"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: number
     type: int

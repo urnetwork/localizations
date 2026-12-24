@@ -3,6 +3,9 @@ source: "Cached {share} · {writes} tokens written to cache"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: share
     type: string

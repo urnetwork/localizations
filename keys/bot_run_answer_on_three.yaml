@@ -3,6 +3,9 @@ source: "Answer on {first}, {second} or {third}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: first
     type: string

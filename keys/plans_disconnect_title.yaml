@@ -3,6 +3,9 @@ source: "Disconnect {name}?"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

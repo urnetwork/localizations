@@ -3,6 +3,7 @@ source: "{device} isn’t answering."
 platforms:
   - android
   - windows
+  - linux
 placeholders:
   - name: device
     type: string

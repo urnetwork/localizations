@@ -3,6 +3,9 @@ source: "Stop this machine?"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد إيقاف هذا الجهاز؟"
   cs: "Zastavit tento stroj?"

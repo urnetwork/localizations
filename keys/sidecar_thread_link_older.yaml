@@ -3,6 +3,7 @@ source: "Update URnetwork on {device} to open this session here."
 platforms:
   - android
   - windows
+  - linux
 placeholders:
   - name: device
     type: string

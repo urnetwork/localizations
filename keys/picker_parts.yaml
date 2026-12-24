@@ -3,6 +3,9 @@ source: "{price} per finished task · {success} success · {time} min"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: price
     type: string

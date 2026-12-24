@@ -3,6 +3,9 @@ source: "Recommended for {task}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: task
     type: string

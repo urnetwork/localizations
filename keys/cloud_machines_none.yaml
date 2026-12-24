@@ -3,6 +3,9 @@ source: "This device manages no cloud machines."
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يدير هذا الجهاز أي جهاز سحابي."
   cs: "Toto zařízení nespravuje žádné cloudové stroje."

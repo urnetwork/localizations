@@ -1,6 +1,7 @@
 description: "Team, inviting someone (TM2), under the form. No email is sent: the app gives the invitation to the person who makes it."
 source: "You send the invitation yourself. Their first device waits for approval."
 platforms:
+  - linux
   - android
 localizations:
   ar: "سترسل الدعوة بنفسك. ينتظر أول جهاز لهذا الشخص الموافقة."

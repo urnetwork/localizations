@@ -1,6 +1,7 @@
 description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: under a rule for where models may run: whose models it turns off, because no company is named as holding the machines. {providers} is one or more company names."
 source: "Turns off models from {providers}: no company is named as holding their machines."
 platforms:
+  - linux
   - android
   - apple
   - windows

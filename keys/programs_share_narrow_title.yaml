@@ -1,7 +1,10 @@
 description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of the links the program is shared at. The question before a link that anyone with a URnetwork account may open is left to the network’s own members alone."
 source: "Leave this link to your network’s members only?"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد قصر هذا الرابط على أعضاء شبكتك فقط؟"
   cs: "Ponechat tento odkaz jen členům vaší sítě?"

@@ -3,6 +3,9 @@ source: "Sandbox {status}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: status
     type: string

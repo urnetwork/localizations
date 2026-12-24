@@ -1,6 +1,7 @@
 description: "Team, a new auth key. A device added with the key is not trusted by itself."
 source: "A device added with this key still waits for approval."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يظل الجهاز المضاف بهذا المفتاح في انتظار الموافقة."

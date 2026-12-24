@@ -3,6 +3,9 @@ source: "Check what it runs"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "التحقق مما يشغّله"
   cs: "Kontrola toho, co na něm běží"

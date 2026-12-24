@@ -3,6 +3,9 @@ source: "Start URnetwork’s image"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "بدء تشغيل صورة URnetwork"
   cs: "Spuštění obrazu URnetwork"

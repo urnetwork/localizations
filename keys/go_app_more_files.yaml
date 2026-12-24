@@ -1,0 +1,107 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Under a list of files that is cut."
+source: "{count} more files are in this folder."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا ملفات أخرى في هذا المجلد."
+    one: "ملف آخر واحد في هذا المجلد."
+    two: "ملفان آخران في هذا المجلد."
+    few: "{count} ملفات أخرى في هذا المجلد."
+    many: "{count} ملفًا آخر في هذا المجلد."
+    other: "{count} ملف آخر في هذا المجلد."
+  cs:
+    one: "V této složce je ještě {count} soubor."
+    few: "V této složce jsou ještě {count} soubory."
+    many: "V této složce je ještě {count} souboru."
+    other: "V této složce je ještě {count} souborů."
+  de:
+    one: "{count} weitere Datei ist in diesem Ordner."
+    other: "{count} weitere Dateien sind in diesem Ordner."
+  el:
+    one: "Υπάρχει {count} ακόμα αρχείο σε αυτόν τον φάκελο."
+    other: "Υπάρχουν {count} ακόμα αρχεία σε αυτόν τον φάκελο."
+  en:
+    one: "{count} more file is in this folder."
+    other: "{count} more files are in this folder."
+  es:
+    one: "Hay {count} archivo más en esta carpeta."
+    other: "Hay {count} archivos más en esta carpeta."
+  es-419:
+    one: "Hay {count} archivo más en esta carpeta."
+    other: "Hay {count} archivos más en esta carpeta."
+  es-MX:
+    one: "Hay {count} archivo más en esta carpeta."
+    other: "Hay {count} archivos más en esta carpeta."
+  fa:
+    one: "{count} فایل دیگر در این پوشه است."
+    other: "{count} فایل دیگر در این پوشه است."
+  fr:
+    one: "{count} autre fichier se trouve dans ce dossier."
+    other: "{count} autres fichiers se trouvent dans ce dossier."
+  he:
+    one: "בתיקייה הזאת יש עוד קובץ אחד."
+    two: "בתיקייה הזאת יש עוד שני קבצים."
+    many: "בתיקייה הזאת יש עוד {count} קבצים."
+    other: "בתיקייה הזאת יש עוד {count} קבצים."
+  hi:
+    one: "इस फ़ोल्डर में {count} और फ़ाइल है।"
+    other: "इस फ़ोल्डर में {count} और फ़ाइलें हैं।"
+  id:
+    other: "Ada {count} file lagi di folder ini."
+  it:
+    one: "In questa cartella c’è {count} altro file."
+    other: "In questa cartella ci sono altri {count} file."
+  ja:
+    other: "このフォルダにはほかに {count} 個のファイルがあります。"
+  ko:
+    other: "이 폴더에 파일이 {count}개 더 있습니다."
+  nl:
+    one: "Er staat nog {count} bestand in deze map."
+    other: "Er staan nog {count} bestanden in deze map."
+  pl:
+    one: "W tym folderze jest jeszcze {count} plik."
+    few: "W tym folderze są jeszcze {count} pliki."
+    many: "W tym folderze jest jeszcze {count} plików."
+    other: "W tym folderze jest jeszcze {count} pliku."
+  pt:
+    one: "Há mais {count} arquivo nesta pasta."
+    other: "Há mais {count} arquivos nesta pasta."
+  pt-BR:
+    one: "Há mais {count} arquivo nesta pasta."
+    other: "Há mais {count} arquivos nesta pasta."
+  pt-PT:
+    one: "Há mais {count} ficheiro nesta pasta."
+    other: "Há mais {count} ficheiros nesta pasta."
+  ru:
+    one: "В этой папке ещё {count} файл."
+    few: "В этой папке ещё {count} файла."
+    many: "В этой папке ещё {count} файлов."
+    other: "В этой папке ещё {count} файла."
+  sv:
+    one: "{count} fil till finns i den här mappen."
+    other: "{count} filer till finns i den här mappen."
+  sw:
+    one: "Kuna faili {count} zaidi kwenye folda hii."
+    other: "Kuna faili {count} zaidi kwenye folda hii."
+  th:
+    other: "มีไฟล์อีก {count} ไฟล์ในโฟลเดอร์นี้"
+  tr:
+    one: "Bu klasörde {count} dosya daha var."
+    other: "Bu klasörde {count} dosya daha var."
+  uk:
+    one: "У цій папці ще {count} файл."
+    few: "У цій папці ще {count} файли."
+    many: "У цій папці ще {count} файлів."
+    other: "У цій папці ще {count} файлу."
+  vi:
+    other: "Còn {count} tệp nữa trong thư mục này."
+  zh:
+    other: "此文件夹中还有 {count} 个文件。"
+  zh-HK:
+    other: "此資料夾還有 {count} 個檔案。"

@@ -3,6 +3,7 @@ source: "{device} is stopped."
 platforms:
   - android
   - windows
+  - linux
 placeholders:
   - name: device
     type: string

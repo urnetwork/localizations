@@ -3,6 +3,9 @@ source: "In {input} · Out {output} per million tokens"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: input
     type: string

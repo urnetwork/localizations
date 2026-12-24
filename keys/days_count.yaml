@@ -1,0 +1,107 @@
+description: "How long an invitation or a key of a team is good for, as the options of a choice named \"Expires\" (TM2, TM4): 1 day, 7 days, 30 days, 90 days. A number of days alone, short enough for a segment."
+source: "{count} days"
+platforms:
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} يوم"
+    one: "يوم واحد"
+    two: "يومان"
+    few: "{count} أيام"
+    many: "{count} يومًا"
+    other: "{count} يوم"
+  cs:
+    one: "{count} den"
+    few: "{count} dny"
+    many: "{count} dne"
+    other: "{count} dní"
+  de:
+    one: "{count} Tag"
+    other: "{count} Tage"
+  el:
+    one: "{count} ημέρα"
+    other: "{count} ημέρες"
+  en:
+    one: "{count} day"
+    other: "{count} days"
+  es:
+    one: "{count} día"
+    other: "{count} días"
+  es-419:
+    one: "{count} día"
+    other: "{count} días"
+  es-MX:
+    one: "{count} día"
+    other: "{count} días"
+  fa:
+    one: "{count} روز"
+    other: "{count} روز"
+  fr:
+    one: "{count} jour"
+    other: "{count} jours"
+  he:
+    one: "יום אחד"
+    two: "יומיים"
+    many: "{count} ימים"
+    other: "{count} ימים"
+  hi:
+    one: "{count} दिन"
+    other: "{count} दिन"
+  id:
+    other: "{count} hari"
+  it:
+    one: "{count} giorno"
+    other: "{count} giorni"
+  ja:
+    other: "{count} 日"
+  ko:
+    other: "{count}일"
+  nl:
+    one: "{count} dag"
+    other: "{count} dagen"
+  pl:
+    one: "{count} dzień"
+    few: "{count} dni"
+    many: "{count} dni"
+    other: "{count} dnia"
+  pt:
+    one: "{count} dia"
+    other: "{count} dias"
+  pt-BR:
+    one: "{count} dia"
+    other: "{count} dias"
+  pt-PT:
+    one: "{count} dia"
+    other: "{count} dias"
+  ru:
+    one: "{count} день"
+    few: "{count} дня"
+    many: "{count} дней"
+    other: "{count} дня"
+  sv:
+    one: "{count} dag"
+    other: "{count} dagar"
+  sw:
+    one: "siku {count}"
+    other: "siku {count}"
+  th:
+    other: "{count} วัน"
+  tr:
+    one: "{count} gün"
+    other: "{count} gün"
+  uk:
+    one: "{count} день"
+    few: "{count} дні"
+    many: "{count} днів"
+    other: "{count} дня"
+  vi:
+    other: "{count} ngày"
+  zh:
+    other: "{count} 天"
+  zh-HK:
+    other: "{count} 天"

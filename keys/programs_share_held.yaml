@@ -1,7 +1,10 @@
 description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of the links the program is shared at. Beside a link that was shared with anyone with a URnetwork account, while the network’s own setting lets only its members open shared programs. The link opens to everyone again if the setting changes back."
 source: "Your network’s setting lets only its members open it now"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إعداد شبكتك يسمح الآن لأعضائها فقط بفتحه"
   cs: "Nastavení vaší sítě ho teď dovoluje otevřít jen jejím členům"

@@ -1,8 +1,11 @@
 description: "Bot thread review (T35 through T37). Open editor. Open a preview before changing the selected work, answering a question or resolving a reported problem."
 source: "Open editor"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "فتح المحرر"
   cs: "Otevřít editor"

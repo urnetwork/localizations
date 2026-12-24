@@ -3,6 +3,9 @@ source: "Answer on {device}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

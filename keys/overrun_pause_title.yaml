@@ -3,6 +3,9 @@ source: "{provider} is paused for your network"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

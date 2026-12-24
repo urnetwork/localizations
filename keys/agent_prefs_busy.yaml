@@ -3,6 +3,9 @@ source: "When a harness session is busy"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "عندما تكون جلسة التشغيل مشغولة"
   cs: "Když je relace agenta zaneprázdněná"

@@ -3,6 +3,9 @@ source: "The price couldn’t be read."
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة السعر."
   cs: "Cenu se nepodařilo načíst."

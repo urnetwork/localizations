@@ -3,6 +3,9 @@ source: "{harness} on {device}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: harness
     type: string

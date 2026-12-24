@@ -3,6 +3,9 @@ source: "{cloud} stopped it: {reason}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: cloud
     type: string

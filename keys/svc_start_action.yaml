@@ -1,8 +1,11 @@
 description: "Windows banner button that starts the stopped VPN service."
 source: "Start"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تشغيل"
   cs: "Spustit"

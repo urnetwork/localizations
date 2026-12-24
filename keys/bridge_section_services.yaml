@@ -1,6 +1,7 @@
 description: "Bridge (BR2, BR3). The group of ports a device listens on."
 source: "Services"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الخدمات"

@@ -2,8 +2,11 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "Enclaves"
 platforms:
   - android
+  - linux
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الإنكليفات"
   cs: "Enklávy"

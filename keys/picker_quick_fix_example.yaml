@@ -3,6 +3,9 @@ source: "Fix a routine software issue"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "إصلاح مشكلة برمجية معتادة"
   cs: "Oprava běžné chyby programu"

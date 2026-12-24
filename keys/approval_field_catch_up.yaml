@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. program = a saved set of AI agents with a goal and a schedule. Before a number of minutes: a run missed while the device was off still starts within this time."
+source: "Late start at most (minutes)"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "أقصى تأخر للبدء (دقائق)"
+  cs: "Nejpozdější spuštění po (minutách)"
+  de: "Verspäteter Start höchstens (Minuten)"
+  el: "Μέγιστη καθυστέρηση έναρξης (λεπτά)"
+  en: "Late start at most (minutes)"
+  es: "Retraso máximo al empezar (minutos)"
+  es-419: "Retraso máximo al empezar (minutos)"
+  es-MX: "Retraso máximo al empezar (minutos)"
+  fa: "بیشترین تأخیر شروع (دقیقه)"
+  fr: "Retard maximal au départ (minutes)"
+  he: "איחור מרבי בהתחלה (דקות)"
+  hi: "शुरू होने में अधिकतम देरी (मिनट)"
+  id: "Terlambat mulai paling lama (menit)"
+  it: "Ritardo massimo di avvio (minuti)"
+  ja: "開始の遅れの上限(分)"
+  ko: "최대 시작 지연(분)"
+  nl: "Uiterlijk later starten (minuten)"
+  pl: "Najpóźniejszy start po (minutach)"
+  pt: "Atraso máximo no início (minutos)"
+  pt-BR: "Atraso máximo no início (minutos)"
+  pt-PT: "Atraso máximo no início (minutos)"
+  ru: "Самое позднее начало через (минуты)"
+  sv: "Startar senast efter (minuter)"
+  sw: "Kuchelewa kuanza kwa muda wa juu (dakika)"
+  th: "เริ่มช้าได้ไม่เกิน (นาที)"
+  tr: "En geç başlama (dakika)"
+  uk: "Найпізніший початок через (хвилини)"
+  vi: "Bắt đầu trễ tối đa (phút)"
+  zh: "最多延迟开始(分钟)"
+  zh-HK: "最多延遲開始(分鐘)"

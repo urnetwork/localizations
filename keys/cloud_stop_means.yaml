@@ -3,6 +3,9 @@ source: "It stops serving your network until you start it again. {cloud} still b
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: cloud
     type: string

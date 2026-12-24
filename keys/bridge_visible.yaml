@@ -1,6 +1,7 @@
 description: "Bridge (BR2), this device. The switch of the device or of one port."
 source: "Visible to other devices"
 platforms:
+  - linux
   - android
 localizations:
   ar: "مرئي للأجهزة الأخرى"

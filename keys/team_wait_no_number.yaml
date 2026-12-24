@@ -1,6 +1,7 @@
 description: "Team, waiting devices (TM3). A device whose safety number is not known here cannot be approved."
 source: "No safety number yet, so there’s nothing to compare."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا يوجد رقم أمان بعد، لذلك لا يوجد ما يمكن مقارنته."

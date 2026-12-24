@@ -3,6 +3,9 @@ source: "Resize"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيير الحجم"
   cs: "Změnit velikost"

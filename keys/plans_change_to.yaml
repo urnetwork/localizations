@@ -3,6 +3,9 @@ source: "New account · {account}"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

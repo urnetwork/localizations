@@ -1,9 +1,12 @@
 description: "The compute balance shows billing contacts how many days remain before a suspended network loses its hosted files. The SDK rounds up. The exact local deletion date and time follow."
 source: "Hosted files will be deleted in {count} days."
 platforms:
+  - linux
   - android
   - windows
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

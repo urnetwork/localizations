@@ -3,6 +3,9 @@ source: "That device can’t be reached."
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يتعذّر الوصول إلى ذلك الجهاز."
   cs: "K tomuto zařízení se nelze připojit."

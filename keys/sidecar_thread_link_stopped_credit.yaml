@@ -3,6 +3,7 @@ source: "{device} is stopped until credit is added."
 platforms:
   - android
   - windows
+  - linux
 placeholders:
   - name: device
     type: string

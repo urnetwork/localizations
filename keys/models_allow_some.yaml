@@ -3,6 +3,9 @@ source: "{count} models"
 platforms:
   - android
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int
