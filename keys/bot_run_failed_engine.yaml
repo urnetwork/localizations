@@ -1,0 +1,39 @@
+description: "The Bot’s run (T1): the line under “The run ended on an error”, in place of the system’s own reason. The model’s own side failed, or no way to it was found in time."
+source: "The model stopped or couldn’t be reached. Try again."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "توقّف النموذج أو تعذّر الوصول إليه. حاول مجددًا."
+  cs: "Model se zastavil nebo nebyl dostupný. Zkuste to znovu."
+  de: "Das Modell hat angehalten oder war nicht erreichbar. Versuche es noch einmal."
+  el: "Το μοντέλο σταμάτησε ή δεν ήταν προσβάσιμο. Δοκιμάστε ξανά."
+  en: "The model stopped or couldn’t be reached. Try again."
+  es: "El modelo se detuvo o no se pudo acceder a él. Inténtalo de nuevo."
+  es-419: "El modelo se detuvo o no se pudo acceder a él. Inténtalo de nuevo."
+  es-MX: "El modelo se detuvo o no se pudo acceder a él. Inténtalo de nuevo."
+  fa: "مدل متوقف شد یا در دسترس نبود. دوباره امتحان کنید."
+  fr: "Le modèle s’est arrêté ou n’a pas pu être joint. Réessayez."
+  he: "המודל נעצר או שלא ניתן היה להגיע אליו. יש לנסות שוב."
+  hi: "मॉडल रुक गया या उस तक पहुँचा नहीं जा सका। फिर कोशिश करें।"
+  id: "Model berhenti atau tidak dapat dijangkau. Coba lagi."
+  it: "Il modello si è fermato o non era raggiungibile. Riprova."
+  ja: "モデルが停止したか、接続できませんでした。もう一度お試しください。"
+  ko: "모델이 멈췄거나 연결할 수 없었습니다. 다시 시도하세요."
+  nl: "Het model is gestopt of was niet bereikbaar. Probeer het opnieuw."
+  pl: "Model się zatrzymał lub był nieosiągalny. Spróbuj ponownie."
+  pt: "O modelo parou ou não foi possível contactá-lo. Tente novamente."
+  pt-BR: "O modelo parou ou não foi possível acessá-lo. Tente novamente."
+  pt-PT: "O modelo parou ou não foi possível contactá-lo. Tente novamente."
+  ru: "Модель остановилась или была недоступна. Повторите попытку."
+  sv: "Modellen stannade eller kunde inte nås. Försök igen."
+  sw: "Modeli ilisimama au haikuweza kufikiwa. Jaribu tena."
+  th: "โมเดลหยุดทำงานหรือเข้าถึงไม่ได้ ลองอีกครั้ง"
+  tr: "Model durdu veya ona ulaşılamadı. Yeniden deneyin."
+  uk: "Модель зупинилася або була недоступна. Спробуйте ще раз."
+  vi: "Mô hình đã dừng hoặc không thể kết nối. Hãy thử lại."
+  zh: "模型已停止或无法连接。请重试。"
+  zh-HK: "模型已停止或無法連線。請再試一次。"
