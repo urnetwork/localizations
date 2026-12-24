@@ -1,7 +1,9 @@
 description: "Settings > Connected services, one connection: it was made on another device"
 source: "Connected on another device. Sign in here to use it on this device too."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

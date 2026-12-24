@@ -1,7 +1,9 @@
 description: "Account > Storage: where it is, a sealed cloud machine that keeps it"
 source: "On your storage enclave"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

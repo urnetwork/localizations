@@ -1,0 +1,39 @@
+description: "The dialog in which a person types a password that an AI agent asked for (T42 in DESIGN-UI.md), one of the facts about the cloud machine it goes to, in a line such as “Example provider · in a TEE · reaches the internet directly”. The machine reaches the internet directly, without URnetwork, so the sites it talks to see the machine’s own address. Lower case where the language allows it, no full stop."
+source: "reaches the internet directly"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "يتصل بالإنترنت مباشرة"
+  cs: "k internetu se připojuje přímo"
+  de: "direkt mit dem Internet verbunden"
+  el: "συνδέεται απευθείας στο διαδίκτυο"
+  en: "reaches the internet directly"
+  es: "accede a internet directamente"
+  es-419: "accede a internet directamente"
+  es-MX: "accede a internet directamente"
+  fa: "مستقیم به اینترنت وصل می‌شود"
+  fr: "accède directement à Internet"
+  he: "מתחבר לאינטרנט ישירות"
+  hi: "सीधे इंटरनेट से जुड़ता है"
+  id: "terhubung langsung ke internet"
+  it: "raggiunge Internet direttamente"
+  ja: "インターネットに直接接続"
+  ko: "인터넷에 직접 연결"
+  nl: "rechtstreeks verbonden met internet"
+  pl: "łączy się z internetem bezpośrednio"
+  pt: "acede à Internet diretamente"
+  pt-BR: "acessa a internet diretamente"
+  pt-PT: "acede à Internet diretamente"
+  ru: "выходит в интернет напрямую"
+  sv: "når internet direkt"
+  sw: "hufikia intaneti moja kwa moja"
+  th: "เชื่อมต่ออินเทอร์เน็ตโดยตรง"
+  tr: "internete doğrudan bağlanır"
+  uk: "виходить в інтернет напряму"
+  vi: "kết nối internet trực tiếp"
+  zh: "直接连接互联网"
+  zh-HK: "直接連接互聯網"

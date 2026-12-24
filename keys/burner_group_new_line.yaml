@@ -2,6 +2,8 @@ description: "Burner groups (B15 and B16 in DESIGN-UI.md). The label or status r
 source: "One address for several people. Everyone in the group can read its mail on their own devices."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "عنوان واحد لعدة أشخاص. يمكن لكل فرد في المجموعة قراءة بريدها على أجهزته."
   cs: "Jedna adresa pro více lidí. Každý ve skupině může číst její poštu na svých zařízeních."

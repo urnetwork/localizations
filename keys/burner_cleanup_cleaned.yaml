@@ -2,6 +2,8 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Cleaned up {count} senders"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

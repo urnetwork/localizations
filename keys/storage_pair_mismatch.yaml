@@ -1,7 +1,9 @@
 description: "Account › Storage › Paired devices (ST18). Doesn’t match"
 source: "Doesn’t match"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

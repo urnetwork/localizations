@@ -2,11 +2,13 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Block Wizard · {count} senders to review"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string
 localizations:
-  ar: "معالج الحظر · {count} من المرسلين للمراجعة"
+  ar: "معالج الحظر، {count} من المرسلين للمراجعة"
   cs: "Průvodce blokováním · {count} odesílatelů ke kontrole"
   de: "Blockierassistent · {count} Absender prüfen"
   el: "Οδηγός αποκλεισμού · {count} αποστολείς για έλεγχο"
@@ -14,7 +16,7 @@ localizations:
   es: "Asistente de bloqueo · {count} remitentes por revisar"
   es-419: "Asistente de bloqueo · {count} remitentes por revisar"
   es-MX: "Asistente de bloqueo · {count} remitentes por revisar"
-  fa: "راهنمای مسدودسازی · {count} فرستنده برای بررسی"
+  fa: "راهنمای مسدودسازی، {count} فرستنده برای بررسی"
   fr: "Assistant de blocage · {count} expéditeurs à examiner"
   he: "אשף החסימה · {count} שולחים לבדיקה"
   hi: "ब्लॉक सहायक · {count} भेजने वालों की समीक्षा करें"

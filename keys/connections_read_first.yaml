@@ -1,7 +1,9 @@
 description: "Settings > Connected services: the title of the question before a sign-in whose disclosure the person has not read"
 source: "Read first what the service sees"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

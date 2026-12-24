@@ -1,7 +1,9 @@
 description: "What an agent asks to do: create an email address"
 source: "Create an email address"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

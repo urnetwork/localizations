@@ -1,7 +1,9 @@
 description: "Moving storage: {name} is what is being copied now"
 source: "Moving {name}"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

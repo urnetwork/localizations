@@ -1,7 +1,9 @@
 description: "Moving storage: this item is being copied now"
 source: "Moving"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

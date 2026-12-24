@@ -2,13 +2,16 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from 
 source: "{name}, your enclave"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string
 localizations:
   ar: "{name}، بيئتك المعزولة"
   cs: "{name}, vaše enkláva"
-  de: "{name}, Ihre Enklave"
+  de: "{name}, deine Enklave"
   el: "{name}, ο θύλακάς σας"
   en: "{name}, your enclave"
   es: "{name}, tu enclave"

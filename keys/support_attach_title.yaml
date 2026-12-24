@@ -1,7 +1,9 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The sheet's title, and what a screen reader says for the paperclip button that opens it."
 source: "Add to your message"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

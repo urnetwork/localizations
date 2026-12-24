@@ -1,7 +1,9 @@
 description: "What an agent asks to do: change an agent's settings"
 source: "Change agent settings"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

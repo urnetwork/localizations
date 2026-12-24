@@ -2,8 +2,10 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Changes in the last 30 days"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
-  ar: "تغييرات آخر 30 يومًا"
+  ar: "تغييرات آخر ثلاثين يومًا"
   cs: "Změny za posledních 30 dní"
   de: "Änderungen der letzten 30 Tage"
   el: "Αλλαγές τελευταίων 30 ημερών"
@@ -11,7 +13,7 @@ localizations:
   es: "Cambios de los últimos 30 días"
   es-419: "Cambios de los últimos 30 días"
   es-MX: "Cambios de los últimos 30 días"
-  fa: "تغییرات ۳۰ روز گذشته"
+  fa: "تغییرات سی روز گذشته"
   fr: "Modifications des 30 derniers jours"
   he: "שינויים ב־30 הימים האחרונים"
   hi: "पिछले 30 दिनों के बदलाव"

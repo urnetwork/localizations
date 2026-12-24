@@ -1,7 +1,9 @@
 description: "Settings > Connected services, one connection: the label before the service's name"
 source: "Service"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

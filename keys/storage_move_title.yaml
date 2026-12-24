@@ -1,7 +1,9 @@
 description: "The page that moves storage from one device or plan to another: its title"
 source: "Move storage"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

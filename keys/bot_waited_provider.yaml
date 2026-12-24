@@ -1,0 +1,43 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits for an AI model or an online service. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for a model or service"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر نموذجًا أو خدمة {time}"
+  cs: "Čekání na model nebo službu: {time}"
+  de: "{time} auf ein Modell oder einen Dienst gewartet"
+  el: "Αναμονή {time} για μοντέλο ή υπηρεσία"
+  en: "Waited {time} for a model or service"
+  es: "Esperó {time} por un modelo o servicio"
+  es-419: "Esperó {time} por un modelo o servicio"
+  es-MX: "Esperó {time} por un modelo o servicio"
+  fa: "{time} منتظر یک مدل یا سرویس ماند"
+  fr: "A attendu {time} un modèle ou un service"
+  he: "המתין {time} למודל או לשירות"
+  hi: "{time} किसी मॉडल या सेवा का इंतज़ार किया"
+  id: "Menunggu model atau layanan selama {time}"
+  it: "Ha atteso un modello o un servizio per {time}"
+  ja: "モデルまたはサービスを{time}待機"
+  ko: "모델 또는 서비스를 {time} 동안 기다림"
+  nl: "{time} op een model of dienst gewacht"
+  pl: "Czekanie na model lub usługę: {time}"
+  pt: "Aguardou {time} por um modelo ou serviço"
+  pt-BR: "Aguardou {time} por um modelo ou serviço"
+  pt-PT: "Aguardou {time} por um modelo ou serviço"
+  ru: "Ожидание модели или сервиса: {time}"
+  sv: "Väntade {time} på en modell eller tjänst"
+  sw: "Ilisubiri modeli au huduma kwa {time}"
+  th: "รอโมเดลหรือบริการเป็นเวลา {time}"
+  tr: "Bir modeli veya hizmeti {time} bekledi"
+  uk: "Очікування моделі або сервісу: {time}"
+  vi: "Đã chờ một mô hình hoặc dịch vụ trong {time}"
+  zh: "等待模型或服务用了{time}"
+  zh-HK: "等候模型或服務用了{time}"

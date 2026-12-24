@@ -1,7 +1,9 @@
 description: "Moving storage, under \"Keep both\": {name} is the name the moved repo gets"
 source: "It comes over as {name}"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

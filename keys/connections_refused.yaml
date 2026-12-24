@@ -1,7 +1,9 @@
 description: "Settings > Connected services: the act was refused and nothing says why"
 source: "That didn’t go through."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

@@ -2,6 +2,8 @@ description: "Draft for Android Burner password and passkey provider. The design
 source: "Store indexer designated. Review pending moves in Storage."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تم تعيين مفهرس التخزين. راجع عمليات النقل المعلّقة في قسم التخزين."
   cs: "Indexer úložiště nastaven. Zkontrolujte čekající přesuny v Úložišti."

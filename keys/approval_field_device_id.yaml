@@ -1,7 +1,9 @@
 description: "Pending approvals, one item: the id of the device, for support"
 source: "Device ID"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

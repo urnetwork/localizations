@@ -1,7 +1,9 @@
 description: "Android Settings L18. Presence requirement on the read-only selection summary."
 source: "Presence check required"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

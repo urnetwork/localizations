@@ -1,7 +1,9 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The person chose more screenshots than one message takes. {count} is the number."
 source: "At most {count} screenshots in one message"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 placeholders:

@@ -1,7 +1,9 @@
 description: "Paired devices: asks a device to pair, or accepts that it asked"
 source: "Pair"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

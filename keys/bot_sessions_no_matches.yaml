@@ -2,6 +2,9 @@ description: "Android Bot Sessions (T9 in DESIGN-UI.md). Complete local search r
 source: "No matching sessions on this device."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا توجد جلسات مطابقة على هذا الجهاز."
   cs: "Na tomto zařízení nejsou žádné odpovídající relace."

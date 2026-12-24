@@ -1,5 +1,5 @@
 description: "DRAFT (G13, owner approval pending). The Burner and Bot beta (mmm/SIDECAR-BETA.md): a signed-in account asks to join, waits on one waitlist, and a daily job lets people in; Burner and Bot are product names, never translated. The beta card, under How people get in: the rule for who gets in. {count} is how many people the daily job lets in each day, from the server's configuration, never typed into the copy."
-source: "We add people from the waitlist every day, %lld a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn't depend on your plan, a payment or inviting anyone."
+source: "We add people from the waitlist every day, %lld a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn’t depend on your plan, a payment or inviting anyone."
 platforms:
   - android
   - apple
@@ -11,5 +11,5 @@ plurals:
   select: count
 localizations:
   en:
-    one: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn't depend on your plan, a payment or inviting anyone."
-    other: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn't depend on your plan, a payment or inviting anyone."
+    one: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn’t depend on your plan, a payment or inviting anyone."
+    other: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn’t depend on your plan, a payment or inviting anyone."

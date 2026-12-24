@@ -1,7 +1,9 @@
 description: "Account > Storage: a change was sent and no answer came; what is shown is read again"
 source: "No answer came for that change. Check what’s shown here."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

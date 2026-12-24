@@ -1,7 +1,9 @@
 description: "Settings > Connected services: nothing is connected"
 source: "No connected services."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

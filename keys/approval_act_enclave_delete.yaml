@@ -1,7 +1,9 @@
 description: "What an agent asks to do: delete an enclave"
 source: "Delete an enclave"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

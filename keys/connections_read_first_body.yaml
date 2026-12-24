@@ -1,7 +1,9 @@
 description: "Settings > Connected services: what the person does before the sign-in goes on"
 source: "Acknowledge this service’s disclosure, then continue to the sign-in."
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

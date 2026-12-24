@@ -1,7 +1,9 @@
 description: "Moving storage, a clash: the same repo has changed on both sides"
 source: "It changed in both places"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

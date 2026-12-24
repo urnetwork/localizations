@@ -1,7 +1,9 @@
 description: "What an agent asks to do: send something out after it read content from outside, which may have misled it"
 source: "Send after reading outside content"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

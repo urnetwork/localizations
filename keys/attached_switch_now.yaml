@@ -2,6 +2,9 @@ description: "A task sent from Bot to an attached session on a device. Switch no
 source: "Start now instead"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البدء الآن بدلًا من ذلك"
   cs: "Spustit raději hned"

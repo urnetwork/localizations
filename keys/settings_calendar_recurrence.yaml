@@ -1,7 +1,9 @@
 description: "Account Settings, native calendar write approval card. Recurrence"
 source: "Recurrence"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

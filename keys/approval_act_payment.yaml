@@ -1,7 +1,9 @@
 description: "What an agent asks to do: make a payment"
 source: "Make a payment"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

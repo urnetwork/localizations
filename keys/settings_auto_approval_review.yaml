@@ -1,7 +1,9 @@
 description: "Opens the personal disclosure list where the person can review the approvals disclosure."
 source: "Review disclosures"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

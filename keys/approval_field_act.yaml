@@ -1,7 +1,9 @@
 description: "Pending approvals, one item: the name of an act this version of the app has no words for"
 source: "Action"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

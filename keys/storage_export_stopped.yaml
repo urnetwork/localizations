@@ -1,7 +1,9 @@
 description: "Account > Storage, Export: it stopped before its end and can go on"
 source: "The export stopped"
 platforms:
+  - linux
   - android
+  - windows
   - apple
 table: Sidecar
 localizations:

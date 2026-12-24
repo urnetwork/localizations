@@ -1,0 +1,40 @@
+description: "Burner, a product name, is the app's private email and password manager. The question before one of the person's email addresses is deleted. The placeholder is that address."
+source: "New mail to {address} will be refused. The mail you already have stays."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "سيُرفض البريد الجديد المرسل إلى {address}. يبقى البريد الذي لديك بالفعل."
+  cs: "Nová pošta na {address} bude odmítnuta. Pošta, kterou už máte, zůstane."
+  de: "Neue E-Mails an {address} werden abgelehnt. Bereits erhaltene E-Mails bleiben."
+  el: "Τα νέα email προς {address} θα απορρίπτονται. Όσα έχετε ήδη παραμένουν."
+  en: "New mail to {address} will be refused. The mail you already have stays."
+  es: "El correo nuevo a {address} se rechazará. El que ya tienes se conserva."
+  es-419: "El correo nuevo a {address} se rechazará. El que ya tienes se conserva."
+  es-MX: "El correo nuevo a {address} se rechazará. El que ya tienes se conserva."
+  fa: "نامه‌های تازه به {address} رد می‌شوند. نامه‌هایی که دارید می‌مانند."
+  fr: "Les nouveaux messages envoyés à {address} seront refusés. Ceux que vous avez déjà restent."
+  he: "דואר חדש אל {address} יידחה. הדואר שכבר יש לך נשאר."
+  hi: "{address} पर नए मेल अस्वीकार किए जाएँगे। आपके पास पहले से मौजूद मेल बने रहेंगे।"
+  id: "Email baru ke {address} akan ditolak. Email yang sudah Anda miliki tetap ada."
+  it: "La nuova posta per {address} verrà rifiutata. Quella che hai già resta."
+  ja: "{address} 宛ての新しいメールは拒否されます。すでに届いているメールは残ります。"
+  ko: "{address}(으)로 오는 새 메일은 거부됩니다. 이미 받은 메일은 그대로 남습니다."
+  nl: "Nieuwe mail aan {address} wordt geweigerd. De mail die je al hebt, blijft."
+  pl: "Nowa poczta na {address} będzie odrzucana. Poczta, którą już masz, zostanie."
+  pt: "O correio novo para {address} será recusado. O que já tem mantém-se."
+  pt-BR: "Novos e-mails para {address} serão recusados. Os que você já tem continuam."
+  pt-PT: "O correio novo para {address} será recusado. O que já tem mantém-se."
+  ru: "Новые письма на {address} будут отклоняться. Уже полученные останутся."
+  sv: "Ny post till {address} avvisas. Posten du redan har blir kvar."
+  sw: "Barua mpya kwa {address} zitakataliwa. Barua ulizo nazo zitabaki."
+  th: "เมลใหม่ที่ส่งถึง {address} จะถูกปฏิเสธ เมลที่คุณมีอยู่แล้วจะยังอยู่"
+  tr: "{address} adresine gelen yeni postalar reddedilir. Elinizdeki postalar kalır."
+  uk: "Нові листи на {address} відхилятимуться. Уже отримані залишаться."
+  vi: "Thư mới gửi đến {address} sẽ bị từ chối. Thư bạn đã có vẫn còn."
+  zh: "发送到 {address} 的新邮件将被拒收。您已有的邮件会保留。"
+  zh-HK: "傳送至 {address} 的新郵件將被拒收。你已有的郵件會保留。"

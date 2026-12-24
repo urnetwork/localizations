@@ -2,13 +2,15 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "{count} unsigned emails from {prefix} in the last 30 days"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string
   - name: prefix
     type: string
 localizations:
-  ar: "{count} رسالة غير موقعة من {prefix} في آخر 30 يومًا"
+  ar: "{count} رسالة غير موقعة من {prefix} في آخر ثلاثين يومًا"
   cs: "{count} nepodepsaných zpráv z {prefix} za posledních 30 dní"
   de: "{count} unsignierte E-Mails von {prefix} in den letzten 30 Tagen"
   el: "{count} ανυπόγραφα μηνύματα από {prefix} τις τελευταίες 30 ημέρες"
@@ -16,7 +18,7 @@ localizations:
   es: "{count} correos sin firmar de {prefix} en los últimos 30 días"
   es-419: "{count} correos sin firmar de {prefix} en los últimos 30 días"
   es-MX: "{count} correos sin firmar de {prefix} en los últimos 30 días"
-  fa: "{count} ایمیل بدون امضا از {prefix} در ۳۰ روز گذشته"
+  fa: "{count} ایمیل بدون امضا از {prefix} در سی روز گذشته"
   fr: "{count} courriels non signés de {prefix} en 30 jours"
   he: "{count} הודעות לא חתומות מ־{prefix} ב־30 הימים האחרונים"
   hi: "पिछले 30 दिनों में {prefix} से {count} बिना हस्ताक्षर वाले ईमेल"
