@@ -2,6 +2,8 @@ description: "The Bot tab’s sheet before a session that ran on another device 
 source: "Working on {device}. You can switch once it’s idle."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

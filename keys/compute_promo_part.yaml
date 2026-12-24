@@ -3,6 +3,8 @@ source: "Includes {amount} of promotional credit, not for web search."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string
