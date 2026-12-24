@@ -1,10 +1,7 @@
 description: "On \"Go back to the old device\", in place of the field for the recovery code: going back would delete what was stored since, so the app refuses it for now. {date} is a day and a time."
 source: "This device has stored new things since {date}. Going back isn’t possible yet without losing them."
 platforms:
-  - android
   - apple
-  - windows
-  - linux
 table: Sidecar
 placeholders:
   - name: date
