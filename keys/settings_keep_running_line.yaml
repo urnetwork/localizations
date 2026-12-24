@@ -1,6 +1,8 @@
 description: "Settings on Windows, Linux and the Mac, in the System group under \"Launch URnetwork on system startup\". A switch that keeps the sidecar, the part that runs programs and receives mail on this computer, running while the app is closed. The line under the label: what it is good for."
 source: "Scheduled programs and new mail don't wait for the app."
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تنتظر البرامج المجدولة والبريد الجديد فتح التطبيق."
   cs: "Naplánované programy a nová pošta nečekají na otevření aplikace."
