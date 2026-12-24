@@ -2,6 +2,8 @@ description: "Desktop Devices menu suffix for a device paired with this island."
 source: "paired"
 platforms:
   - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "مقترن"
   cs: "spárováno"
