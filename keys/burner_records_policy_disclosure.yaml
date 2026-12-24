@@ -5,7 +5,6 @@ platforms:
   - windows
   - site
   - apple
-  - site
 table: Sidecar
 localizations:
   ar: "يوجّه الوضع الضعيف هذا المضيف إلى نطاق URnetwork عبر سجل CNAME. يتبع البحث عن CAA سجل CNAME، لذا يمكن أن تنشر URnetwork هناك سجل CAA يسمح بحسابها لدى جهة إصدار الشهادات وتحصل على شهادات لهذا المضيف."
