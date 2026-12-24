@@ -2,6 +2,7 @@ description: "A session of an agent on another device or in an enclave (T9 in DE
 source: "This session has ended on {device}."
 platforms:
   - android
+  - windows
 placeholders:
   - name: device
     type: string
