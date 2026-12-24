@@ -2,7 +2,6 @@ description: "The card of a request in a run: the sentence beside the button bot
 source: "If {device} has done it already, it may happen twice."
 platforms:
   - site
-table: Sidecar
 placeholders:
   - name: device
     type: string
