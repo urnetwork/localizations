@@ -1,0 +1,42 @@
+description: "Access rules (TM7): one rule in the list, after whom it lets reach what. Port numbers of a network, separated by commas."
+source: "Ports {ports}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: ports
+    type: string
+localizations:
+  ar: "المنافذ {ports}"
+  cs: "Porty {ports}"
+  de: "Ports {ports}"
+  el: "Θύρες {ports}"
+  en: "Ports {ports}"
+  es: "Puertos {ports}"
+  es-419: "Puertos {ports}"
+  es-MX: "Puertos {ports}"
+  fa: "درگاه‌های {ports}"
+  fr: "Ports {ports}"
+  he: "פורטים {ports}"
+  hi: "पोर्ट {ports}"
+  id: "Port {ports}"
+  it: "Porte {ports}"
+  ja: "ポート {ports}"
+  ko: "포트 {ports}"
+  nl: "Poorten {ports}"
+  pl: "Porty {ports}"
+  pt: "Portas {ports}"
+  pt-BR: "Portas {ports}"
+  pt-PT: "Portas {ports}"
+  ru: "Порты {ports}"
+  sv: "Portar {ports}"
+  sw: "Malango {ports}"
+  th: "พอร์ต {ports}"
+  tr: "Bağlantı noktaları: {ports}"
+  uk: "Порти {ports}"
+  vi: "Cổng {ports}"
+  zh: "端口 {ports}"
+  zh-HK: "連接埠 {ports}"
