@@ -1,7 +1,8 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. Under the cloud cards: the wizard's next steps are not in the app yet."
 source: "Signing in and making the machine from this app are coming soon."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تسجيل الدخول وإنشاء الجهاز من هذا التطبيق قادمان قريبًا."
   cs: "Přihlášení a vytvoření stroje z této aplikace připravujeme."
@@ -16,7 +17,7 @@ localizations:
   he: "התחברות ויצירת המכונה מהאפליקציה הזו יגיעו בקרוב."
   hi: "इस ऐप से साइन इन करना और मशीन बनाना जल्द आ रहा है।"
   id: "Masuk dan membuat mesin dari aplikasi ini akan segera hadir."
-  it: "L'accesso e la creazione della macchina da questa app arriveranno presto."
+  it: "L’accesso e la creazione della macchina da questa app arriveranno presto."
   ja: "このアプリからのサインインとマシンの作成は近日対応予定です。"
   ko: "이 앱에서 로그인하고 머신을 만드는 기능이 곧 제공됩니다."
   nl: "Aanmelden en de machine maken vanuit deze app komt binnenkort."
@@ -29,7 +30,7 @@ localizations:
   sw: "Kuingia na kutengeneza mashine kutoka programu hii kunakuja hivi karibuni."
   th: "การลงชื่อเข้าใช้และการสร้างเครื่องจากแอปนี้จะมาเร็วๆ นี้"
   tr: "Bu uygulamadan oturum açma ve makineyi oluşturma yakında geliyor."
-  uk: "Вхід і створення машини з цього застосунку з'являться незабаром."
+  uk: "Вхід і створення машини з цього застосунку з’являться незабаром."
   vi: "Đăng nhập và tạo máy từ ứng dụng này sẽ sớm có."
   zh: "从此应用登录并创建机器的功能即将推出。"
   zh-HK: "從此應用程式登入並建立機器的功能即將推出。"

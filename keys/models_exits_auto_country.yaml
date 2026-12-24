@@ -2,6 +2,9 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from 
 source: "URnetwork in {country}"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: country
     type: string

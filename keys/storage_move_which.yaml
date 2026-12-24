@@ -1,7 +1,11 @@
 description: "Moving storage: the title over several moves, one of which is shown"
 source: "Which move"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أيّ نقل"
   cs: "Který přesun"

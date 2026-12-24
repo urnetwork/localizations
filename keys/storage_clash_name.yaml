@@ -1,7 +1,11 @@
 description: "Moving storage, a clash: a repo of this name is at the destination already"
 source: "The name is taken where it goes"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يوجد اسم مماثل في الوجهة"
   cs: "Stejný název už v cíli je"

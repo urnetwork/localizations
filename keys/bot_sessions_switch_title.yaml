@@ -2,6 +2,9 @@ description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions be
 source: "Switch to {session}"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: session
     type: string

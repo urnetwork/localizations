@@ -2,6 +2,9 @@ description: "Status of a search indexer on Burner’s Indexer status screen (B1
 source: "Indexer busy"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المُفهرِس مشغول"
   cs: "Indexer je zaneprázdněný"

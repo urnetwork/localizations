@@ -1,7 +1,8 @@
 description: "Android account plans and the Google AI connection screen. This removes the plan’s login from the enclave."
 source: "This removes the plan’s login from the enclave."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "يزيل تسجيل دخول الخطة من الحاوية المعزولة."
   cs: "Odebere přihlášení k tarifu z enklávy."

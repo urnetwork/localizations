@@ -1,7 +1,11 @@
 description: "Paired devices: under the name of the device that receives the network's mail"
 source: "Receives your mail"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يستقبل بريدك"
   cs: "Přijímá vaši poštu"

@@ -1,7 +1,11 @@
 description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. How many screenshots go with the message, under the Screenshot row and above the message field. {count} is the number."
 source: "{count} screenshots"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

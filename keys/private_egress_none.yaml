@@ -1,0 +1,39 @@
+description: "The dialog in which a person types a password that an AI agent asked for (T42 in DESIGN-UI.md), one of the facts about the cloud machine it goes to, in a line such as “Example provider · in a TEE · no internet access”. The machine can’t reach the internet at all, only the person’s own devices. Lower case where the language allows it, no full stop."
+source: "no internet access"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "بلا اتصال بالإنترنت"
+  cs: "bez přístupu k internetu"
+  de: "kein Internetzugang"
+  el: "χωρίς πρόσβαση στο διαδίκτυο"
+  en: "no internet access"
+  es: "sin acceso a internet"
+  es-419: "sin acceso a internet"
+  es-MX: "sin acceso a internet"
+  fa: "بدون دسترسی به اینترنت"
+  fr: "sans accès à Internet"
+  he: "ללא גישה לאינטרנט"
+  hi: "इंटरनेट की पहुँच नहीं"
+  id: "tanpa akses internet"
+  it: "nessun accesso a Internet"
+  ja: "インターネット接続なし"
+  ko: "인터넷 접근 없음"
+  nl: "geen internettoegang"
+  pl: "bez dostępu do internetu"
+  pt: "sem acesso à Internet"
+  pt-BR: "sem acesso à internet"
+  pt-PT: "sem acesso à Internet"
+  ru: "без доступа в интернет"
+  sv: "ingen internetåtkomst"
+  sw: "haina ufikiaji wa intaneti"
+  th: "ไม่มีการเข้าถึงอินเทอร์เน็ต"
+  tr: "internet erişimi yok"
+  uk: "без доступу до інтернету"
+  vi: "không truy cập được internet"
+  zh: "无互联网访问权限"
+  zh-HK: "無法存取互聯網"

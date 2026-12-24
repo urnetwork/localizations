@@ -1,9 +1,13 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A small label above a message on the person's side, beside the name of what sent it: one of the person's AI agents wrote it, and the person approved sending it."
 source: "sent by agent · approved by you"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
-  ar: "أرسله وكيل · وافقت عليه"
+  ar: "أرسله وكيل، وافقت عليه"
   cs: "odeslal agent · schváleno vámi"
   de: "vom Agenten gesendet · von dir freigegeben"
   el: "στάλθηκε από πράκτορα · εγκρίθηκε από εσάς"
@@ -11,7 +15,7 @@ localizations:
   es: "enviado por un agente · aprobado por ti"
   es-419: "enviado por un agente · aprobado por ti"
   es-MX: "enviado por un agente · aprobado por ti"
-  fa: "ارسال‌شده توسط عامل · با تأیید شما"
+  fa: "ارسال‌شده توسط عامل، با تأیید شما"
   fr: "envoyé par un agent · approuvé par vous"
   he: "נשלח על ידי סוכן · באישורך"
   hi: "एजेंट ने भेजा · आपने मंज़ूरी दी"

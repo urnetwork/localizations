@@ -1,0 +1,41 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "Comes back on {device}, over no other work."
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يعود على {device} دون أن يغطي عملًا آخر."
+  cs: "Vrátí se na {device} a nepřepíše jinou práci."
+  de: "Kommt auf {device} zurück, ohne andere Arbeit zu überschreiben."
+  el: "Επιστρέφει στο {device}, χωρίς να καλύψει άλλη εργασία."
+  en: "Comes back on {device}, over no other work."
+  es: "Vuelve a {device}, sin tapar otro trabajo."
+  es-419: "Vuelve a {device}, sin tapar otro trabajo."
+  es-MX: "Vuelve a {device}, sin tapar otro trabajo."
+  fa: "به {device} برمی‌گردد، بدون بازنویسی کار دیگر."
+  fr: "Revient sur {device}, sans recouvrir d’autre travail."
+  he: "חוזר ל-{device}, בלי לדרוס עבודה אחרת."
+  hi: "{device} पर लौटता है, किसी और काम को बदले बिना।"
+  id: "Kembali di {device}, tanpa menimpa pekerjaan lain."
+  it: "Torna su {device}, senza sovrascrivere altro lavoro."
+  ja: "ほかの作業を上書きせずに {device} に戻ります。"
+  ko: "다른 작업을 덮어쓰지 않고 {device}에 돌아옵니다."
+  nl: "Komt terug op {device}, over geen ander werk heen."
+  pl: "Wraca na {device}, nie zastępując innej pracy."
+  pt: "Volta a {device}, sem tapar outro trabalho."
+  pt-BR: "Volta para {device}, sem cobrir outro trabalho."
+  pt-PT: "Volta a {device}, sem tapar outro trabalho."
+  ru: "Вернётся на {device}, не затронув другую работу."
+  sv: "Kommer tillbaka på {device}, utan att skriva över annat arbete."
+  sw: "Inarudi kwenye {device} bila kufunika kazi nyingine."
+  th: "กลับมาบน {device} โดยไม่ทับงานอื่น"
+  tr: "{device} üzerine, başka bir işin üstüne yazmadan döner."
+  uk: "Повертається на {device}, не зачіпаючи іншої роботи."
+  vi: "Trở lại trên {device}, không đè lên việc khác."
+  zh: "恢复到 {device}，不会覆盖其他工作。"
+  zh-HK: "會在 {device} 還原，不會覆蓋其他工作。"

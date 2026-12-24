@@ -2,6 +2,9 @@ description: "The Bot run's card when the person's ChatGPT or Grok plan reached 
 source: "Wait until it resets"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتظر حتى إعادة الضبط"
   cs: "Počkat na obnovení"

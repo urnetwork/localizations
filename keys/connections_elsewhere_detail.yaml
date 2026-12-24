@@ -1,7 +1,11 @@
 description: "Settings > Connected services, one connection: it was made on another device"
 source: "Connected on another device. Sign in here to use it on this device too."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رُبطت على جهاز آخر. سجّل الدخول هنا لاستخدامها على هذا الجهاز أيضًا."
   cs: "Připojeno na jiném zařízení. Chcete-li ji používat i zde, přihlaste se."

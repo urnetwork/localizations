@@ -1,13 +1,16 @@
 description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Shown with Retry when the list of the person's other devices couldn't be read."
-source: "Couldn't load your other devices."
+source: "Couldn’t load your other devices."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر تحميل أجهزتك الأخرى."
   cs: "Vaše další zařízení se nepodařilo načíst."
   de: "Deine anderen Geräte konnten nicht geladen werden."
   el: "Δεν ήταν δυνατή η φόρτωση των άλλων συσκευών σας."
-  en: "Couldn't load your other devices."
+  en: "Couldn’t load your other devices."
   es: "No se pudieron cargar tus otros dispositivos."
   es-419: "No se pudieron cargar tus otros dispositivos."
   es-MX: "No se pudieron cargar tus otros dispositivos."

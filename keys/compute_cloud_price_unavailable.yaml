@@ -1,7 +1,8 @@
 description: "The verified prices for a person's connected cloud accounts cannot be displayed. This does not block opening the cloud setup wizard."
 source: "Prices for your connected clouds are unavailable."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "أسعار خدماتك السحابية المتصلة غير متاحة."
   cs: "Ceny vašich připojených cloudů nejsou k dispozici."

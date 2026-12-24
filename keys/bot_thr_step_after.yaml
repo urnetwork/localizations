@@ -1,0 +1,41 @@
+description: "What the Bot left open, and finishing or dropping it (T35 to T37)."
+source: "After {branch} is merged"
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: branch
+    type: string
+localizations:
+  ar: "بعد دمج {branch}"
+  cs: "Po sloučení {branch}"
+  de: "Nachdem {branch} gemergt ist"
+  el: "Μετά τη συγχώνευση του {branch}"
+  en: "After {branch} is merged"
+  es: "Después de fusionar {branch}"
+  es-419: "Después de fusionar {branch}"
+  es-MX: "Después de fusionar {branch}"
+  fa: "پس از ادغام {branch}"
+  fr: "Après la fusion de {branch}"
+  he: "אחרי ש-{branch} ימוזג"
+  hi: "{branch} के मर्ज होने के बाद"
+  id: "Setelah {branch} digabungkan"
+  it: "Dopo l’unione di {branch}"
+  ja: "{branch} のマージ後"
+  ko: "{branch} 병합 후"
+  nl: "Nadat {branch} is gemerged"
+  pl: "Po scaleniu {branch}"
+  pt: "Depois de {branch} ser fundido"
+  pt-BR: "Depois do merge de {branch}"
+  pt-PT: "Depois de {branch} ser fundido"
+  ru: "После слияния {branch}"
+  sv: "När {branch} har slagits samman"
+  sw: "Baada ya {branch} kuunganishwa"
+  th: "หลังจากผสาน {branch} แล้ว"
+  tr: "{branch} birleştirildikten sonra"
+  uk: "Після злиття {branch}"
+  vi: "Sau khi {branch} được hợp nhất"
+  zh: "在 {branch} 合并之后"
+  zh-HK: "{branch} 合併後"

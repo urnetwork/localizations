@@ -2,6 +2,9 @@ description: "Draft for Android Burner password and passkey provider. Open the p
 source: "Pair with the receiver"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الاقتران بجهاز الاستقبال"
   cs: "Spárovat s přijímačem"

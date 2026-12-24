@@ -3,6 +3,9 @@ source: "Restore"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "استعادة"
   cs: "Obnovit"

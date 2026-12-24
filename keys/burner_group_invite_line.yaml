@@ -2,6 +2,9 @@ description: "Burner groups (B17 in DESIGN-UI.md). The label or status reads The
 source: "They join the network first. Then you can add them to this group."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ينضم الشخص إلى الشبكة أولًا. بعد ذلك يمكنك إضافته إلى هذه المجموعة."
   cs: "Pozvaný se nejprve připojí k síti. Pak ho můžete přidat do této skupiny."

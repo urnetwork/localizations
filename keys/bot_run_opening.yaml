@@ -1,7 +1,8 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. While the screen first opens: the app gets this device ready to run agents."
 source: "Getting this device ready…"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جارٍ تجهيز هذا الجهاز…"
   cs: "Připravuje se toto zařízení…"

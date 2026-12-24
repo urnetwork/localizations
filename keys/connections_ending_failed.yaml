@@ -1,7 +1,11 @@
 description: "Settings > Connected services: what goes with the connection could not be read, so it cannot be ended now"
 source: "Couldn’t check what goes with it. Try again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر التحقق مما سيُزال معه. حاول مجددًا."
   cs: "Nepodařilo se zjistit, co se s ní odebere. Zkuste to znovu."

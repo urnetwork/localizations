@@ -2,6 +2,9 @@ description: "The network's model policy overrides personal preferences. TEE mea
 source: "Your team allows models in a TEE or on your device"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يسمح فريقك بالنماذج التي تعمل في بيئة تنفيذ موثوقة (TEE) أو على جهازك"
   cs: "Váš tým povoluje modely v TEE nebo na vašem zařízení"

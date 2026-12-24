@@ -1,7 +1,11 @@
 description: "Settings > Other devices: under the reason \"Someone may have used it\""
 source: "What the device did since you last had it is undone too."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يُلغى أيضًا ما فعله الجهاز منذ آخر مرة كان معك."
   cs: "Zruší se i to, co zařízení udělalo od chvíle, kdy jste ho měli naposledy."

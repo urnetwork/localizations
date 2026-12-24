@@ -1,0 +1,39 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: under the line that says we can't tell yet whether the person was charged. Until then the store or the bank may still be sending the first payment, so another can't be made. {time} is a time of the day, already formatted."
+source: "You can pay again from {time}."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكنك الدفع مرة أخرى بدءًا من {time}."
+  cs: "Znovu zaplatit můžete od {time}."
+  de: "Ab {time} kannst du noch einmal bezahlen."
+  el: "Μπορείτε να πληρώσετε ξανά από {time}."
+  en: "You can pay again from {time}."
+  es: "Podrás volver a pagar a partir de {time}."
+  es-419: "Podrás volver a pagar a partir de {time}."
+  es-MX: "Podrás volver a pagar a partir de {time}."
+  fa: "از {time} می‌توانید دوباره پرداخت کنید."
+  fr: "Vous pourrez payer à nouveau à partir de {time}."
+  he: "אפשר יהיה לשלם שוב החל מ-{time}."
+  hi: "आप {time} से दोबारा भुगतान कर सकते हैं।"
+  id: "Anda dapat membayar lagi mulai {time}."
+  it: "Potrai pagare di nuovo da {time}."
+  ja: "{time} からもう一度支払えます。"
+  ko: "{time}부터 다시 결제할 수 있습니다."
+  nl: "Je kunt vanaf {time} opnieuw betalen."
+  pl: "Ponownie zapłacisz od {time}."
+  pt: "Pode pagar de novo a partir de {time}."
+  pt-BR: "Você pode pagar de novo a partir de {time}."
+  pt-PT: "Pode pagar de novo a partir de {time}."
+  ru: "Оплатить ещё раз можно с {time}."
+  sv: "Du kan betala igen från {time}."
+  sw: "Unaweza kulipa tena kuanzia {time}."
+  th: "คุณชำระอีกครั้งได้ตั้งแต่ {time}"
+  tr: "{time} itibarıyla yeniden ödeyebilirsiniz."
+  uk: "Сплатити ще раз можна з {time}."
+  vi: "Bạn có thể thanh toán lại từ {time}."
+  zh: "{time} 起可以再次付款。"
+  zh-HK: "{time} 起可以再次付款。"

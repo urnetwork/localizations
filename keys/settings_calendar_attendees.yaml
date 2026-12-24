@@ -1,7 +1,11 @@
 description: "Account Settings, native calendar write approval card. Attendees"
 source: "Attendees"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المشاركون"
   cs: "Účastníci"
