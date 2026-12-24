@@ -1,6 +1,7 @@
 description: "Cloud setup was refused: this kind of machine is not offered to this network there."
 source: "This isn’t offered there for your network."
 platforms:
+  - linux
   - android
 localizations:
   ar: "هذا غير متاح هناك لشبكتك."

@@ -1,6 +1,7 @@
 description: "A cloud region's list price for the machine. price is a formatted amount of money."
 source: "{price} an hour"
 platforms:
+  - linux
   - android
 placeholders:
   - name: price

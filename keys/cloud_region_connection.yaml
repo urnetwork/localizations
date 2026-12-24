@@ -1,6 +1,7 @@
 description: "Cloud region costs and local compute savings on the device. AP is the platform assurance label."
 source: "AWS will see this device connect to each region to measure the round trip."
 platforms:
+  - linux
   - android
 localizations:
   ar: "سترى AWS اتصال هذا الجهاز بكل منطقة لقياس زمن الذهاب والعودة."

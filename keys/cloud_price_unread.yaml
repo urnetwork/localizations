@@ -1,6 +1,7 @@
 description: "Cloud setup and a machine's resize: the cloud's price could not be read, so nothing can be agreed to."
 source: "The price couldn’t be read."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّرت قراءة السعر."
