@@ -1,7 +1,8 @@
-description: "Windows banner text under 'Start the VPN service'."
+description: "Windows and Linux banner text under 'Start the VPN service'."
 source: "The service is installed but not running."
 platforms:
   - windows
+  - linux
 localizations:
   ar: "الخدمة مثبتة لكنها لا تعمل."
   cs: "Služba je nainstalovaná, ale neběží."
