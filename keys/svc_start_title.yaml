@@ -1,7 +1,8 @@
-description: "Windows banner title when the VPN service is installed but stopped."
+description: "Windows and Linux banner title when the VPN service is installed but stopped."
 source: "Start the VPN service"
 platforms:
   - windows
+  - linux
 localizations:
   ar: "تشغيل خدمة VPN"
   cs: "Spusťte službu VPN"
