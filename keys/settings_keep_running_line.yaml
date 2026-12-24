@@ -2,6 +2,8 @@ description: "Settings on Windows, Linux and the Mac, in the System group under 
 source: "Scheduled programs and new mail don't wait for the app."
 platforms:
   - apple
+deprecated:
+  - apple
 table: Sidecar
 localizations:
   ar: "لا تنتظر البرامج المجدولة والبريد الجديد فتح التطبيق."
