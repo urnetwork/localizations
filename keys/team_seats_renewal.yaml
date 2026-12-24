@@ -3,6 +3,7 @@ source: "From {date} on, they’re billed with the plan."
 platforms:
   - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: date

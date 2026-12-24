@@ -3,6 +3,7 @@ source: "Confirmed {when}"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: when

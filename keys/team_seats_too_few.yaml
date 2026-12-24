@@ -3,6 +3,7 @@ source: "Fewest seats you need: {count}"
 platforms:
   - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

@@ -3,7 +3,11 @@ source: "This is a key from {provider}. It wasn’t sent."
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "هذا مفتاح من {provider}. لم يُرسل."
   cs: "Tohle je klíč od {provider}. Nebyl odeslán."

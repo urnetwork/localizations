@@ -3,6 +3,7 @@ source: "Turning one off stops it at once, but not a call that is already under 
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "يوقف إيقافُ أحدها عمله فورًا، لكن ليس استدعاءً جاريًا بالفعل."

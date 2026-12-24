@@ -3,6 +3,7 @@ source: "Seats after this: {count}"
 platforms:
   - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

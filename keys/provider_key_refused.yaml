@@ -5,7 +5,11 @@ platforms:
   - apple
   - windows
   - site
+  - linux
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "رفض {provider} هذا المفتاح."
   cs: "{provider} tento klíč odmítl."

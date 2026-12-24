@@ -3,6 +3,7 @@ source: "Added {name}"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: name

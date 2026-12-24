@@ -3,6 +3,7 @@ source: "Git hosts are reached by SSH only. Write the address as git@host:owner/
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "لا يمكن الوصول إلى خوادم Git إلا عبر SSH. اكتب العنوان بالشكل git@host:owner/name."

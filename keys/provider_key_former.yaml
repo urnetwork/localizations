@@ -3,7 +3,11 @@ source: "A device you removed had this key. Make a new one at {provider}, and re
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "كان هذا المفتاح على جهاز أزلته. أنشئ مفتاحًا جديدًا لدى {provider} واستبدله هنا."
   cs: "Tento klíč byl na zařízení, které jste odebrali. Vytvořte u {provider} nový a nahraďte ho zde."

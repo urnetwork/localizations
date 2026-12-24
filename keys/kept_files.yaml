@@ -3,6 +3,7 @@ source: "{count} changed files"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

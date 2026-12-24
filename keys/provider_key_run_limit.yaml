@@ -5,7 +5,11 @@ platforms:
   - apple
   - windows
   - site
+  - linux
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "استُنفد حد هذا الشهر لمفتاح {provider} الخاص بك."
   cs: "Limit vašeho klíče {provider} na tento měsíc je vyčerpaný."

@@ -3,6 +3,7 @@ source: "This device hasn’t read the network’s settings yet. Try again in a 
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "لم يقرأ هذا الجهاز إعدادات الشبكة بعد. حاول مرة أخرى بعد قليل."

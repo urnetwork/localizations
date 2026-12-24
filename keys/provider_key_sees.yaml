@@ -3,7 +3,11 @@ source: "What {provider} sees"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "ما يراه {provider}"
   cs: "Co vidí {provider}"

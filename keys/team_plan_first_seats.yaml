@@ -3,6 +3,7 @@ source: "The first {count} seats together"
 platforms:
   - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

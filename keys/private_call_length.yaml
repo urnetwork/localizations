@@ -3,6 +3,7 @@ source: "Characters: {count}"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

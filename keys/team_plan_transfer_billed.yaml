@@ -3,6 +3,7 @@ source: "When the team’s data for the month is used up, transfer goes on at {p
 platforms:
   - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: price

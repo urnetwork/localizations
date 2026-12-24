@@ -3,7 +3,11 @@ source: "About {amount}"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
+placeholders:
+  - name: amount
+    type: string
 localizations:
   ar: "نحو {amount}"
   cs: "Přibližně {amount}"

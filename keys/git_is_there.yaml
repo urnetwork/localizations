@@ -3,6 +3,7 @@ source: "{name} is already on the list"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: name

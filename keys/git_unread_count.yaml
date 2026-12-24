@@ -3,6 +3,7 @@ source: "This version can’t read {count} entries. Update URnetwork."
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: count

@@ -3,7 +3,11 @@ source: "About {amount} this month"
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
+placeholders:
+  - name: amount
+    type: string
 localizations:
   ar: "نحو {amount} هذا الشهر"
   cs: "Přibližně {amount} tento měsíc"
