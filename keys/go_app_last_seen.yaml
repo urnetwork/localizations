@@ -1,0 +1,39 @@
+description: "Android Go apps (T13, T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. It ran on a device that is off now, whose state is from time, a date or “9 min. ago”."
+source: "As of {time}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "الحالة حتى {time}"
+  cs: "Stav: {time}"
+  de: "Stand: {time}"
+  el: "Κατάσταση: {time}"
+  en: "As of {time}"
+  es: "Datos de {time}"
+  es-419: "Datos de {time}"
+  es-MX: "Datos de {time}"
+  fa: "وضعیت تا {time}"
+  fr: "État : {time}"
+  he: "המצב נכון ל-{time}"
+  hi: "{time} तक की स्थिति"
+  id: "Keadaan per {time}"
+  it: "Stato: {time}"
+  ja: "{time} 時点"
+  ko: "{time} 기준"
+  nl: "Stand: {time}"
+  pl: "Stan: {time}"
+  pt: "Situação: {time}"
+  pt-BR: "Situação: {time}"
+  pt-PT: "Estado: {time}"
+  ru: "Данные: {time}"
+  sv: "Läget: {time}"
+  sw: "Hali kufikia {time}"
+  th: "ข้อมูล ณ {time}"
+  tr: "Durum: {time}"
+  uk: "Дані: {time}"
+  vi: "Tính đến {time}"
+  zh: "截至 {time}"
+  zh-HK: "截至 {time}"

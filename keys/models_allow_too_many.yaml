@@ -3,6 +3,8 @@ source: "The models checked take {count} names (one for each effort), but the li
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

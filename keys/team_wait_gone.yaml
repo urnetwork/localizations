@@ -2,7 +2,12 @@ description: "Team waiting for approval (TM3): the device whose request is open 
 source: "This device is no longer waiting."
 platforms:
   - android
+  - apple
   - windows
+  - linux
+  - web
+  - site
+table: Sidecar
 localizations:
   ar: "لم يعد هذا الجهاز في الانتظار."
   cs: "Toto zařízení už nečeká."

@@ -3,6 +3,8 @@ source: "Files {files} · Repositories {repositories}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: files
     type: string

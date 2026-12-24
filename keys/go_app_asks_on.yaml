@@ -1,0 +1,39 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Under a question: the Go app that asks runs on another device."
+source: "It asks on {device}."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "السؤال من {device}."
+  cs: "Ptá se ze zařízení {device}."
+  de: "Die Frage kommt von {device}."
+  el: "Η ερώτηση προέρχεται από {device}."
+  en: "It asks on {device}."
+  es: "Pregunta desde {device}."
+  es-419: "Pregunta desde {device}."
+  es-MX: "Pregunta desde {device}."
+  fa: "پرسش از {device} است."
+  fr: "La demande vient de {device}."
+  he: "השאלה מגיעה מ-{device}."
+  hi: "यह {device} से पूछ रहा है।"
+  id: "Pertanyaan ini dari {device}."
+  it: "Lo chiede da {device}."
+  ja: "{device} からの確認です。"
+  ko: "{device}에서 묻고 있습니다."
+  nl: "De vraag komt van {device}."
+  pl: "Pytanie pochodzi z {device}."
+  pt: "O pedido vem de {device}."
+  pt-BR: "O pedido vem de {device}."
+  pt-PT: "O pedido vem de {device}."
+  ru: "Запрос с устройства {device}."
+  sv: "Frågan kommer från {device}."
+  sw: "Swali linatoka kwenye {device}."
+  th: "คำถามมาจาก {device}"
+  tr: "Soru {device} cihazından geliyor."
+  uk: "Запит із пристрою {device}."
+  vi: "Câu hỏi đến từ {device}."
+  zh: "询问来自 {device}。"
+  zh-HK: "詢問來自 {device}。"

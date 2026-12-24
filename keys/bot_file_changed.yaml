@@ -3,6 +3,8 @@ source: "Changed {time}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

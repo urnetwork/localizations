@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. enclave = a computer in the cloud whose memory its host can’t read. import = skills for agents, taken from a repository on the internet into an enclave. Before a number of minutes: the enclave stops by itself after so long without work."
+source: "Stops after idle time (minutes)"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يتوقف بعد الخمول (دقائق)"
+  cs: "Zastaví se po nečinnosti (minut)"
+  de: "Stoppt nach Leerlauf (Minuten)"
+  el: "Σταματά μετά από αδράνεια (λεπτά)"
+  en: "Stops after idle time (minutes)"
+  es: "Se detiene tras inactividad (minutos)"
+  es-419: "Se detiene tras inactividad (minutos)"
+  es-MX: "Se detiene tras inactividad (minutos)"
+  fa: "توقف پس از بیکاری (دقیقه)"
+  fr: "S’arrête après inactivité (minutes)"
+  he: "נעצר אחרי חוסר פעילות (דקות)"
+  hi: "खाली रहने पर रुकता है (मिनट)"
+  id: "Berhenti setelah menganggur (menit)"
+  it: "Si ferma dopo inattività (minuti)"
+  ja: "待機後に停止するまで(分)"
+  ko: "유휴 후 중지까지(분)"
+  nl: "Stopt na inactiviteit (minuten)"
+  pl: "Zatrzymuje się po bezczynności (minuty)"
+  pt: "Para após inatividade (minutos)"
+  pt-BR: "Para após inatividade (minutos)"
+  pt-PT: "Para após inatividade (minutos)"
+  ru: "Остановка после простоя (минуты)"
+  sv: "Stannar efter inaktivitet (minuter)"
+  sw: "Husimama baada ya kutotumika (dakika)"
+  th: "หยุดหลังไม่มีงาน (นาที)"
+  tr: "Boşta kalınca durur (dakika)"
+  uk: "Зупинка після простою (хвилини)"
+  vi: "Dừng sau khi rảnh (phút)"
+  zh: "空闲后停止(分钟)"
+  zh-HK: "閒置後停止(分鐘)"

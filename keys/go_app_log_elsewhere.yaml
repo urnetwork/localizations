@@ -1,0 +1,39 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. In the place of the log: it ran on another device."
+source: "Its log is on {device}, and this app can’t read it from here yet."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "سجله على {device}، ولا يمكن لهذا التطبيق قراءته من هنا بعد."
+  cs: "Protokol je na zařízení {device} a tato aplikace ho odsud zatím nemůže číst."
+  de: "Das Protokoll liegt auf {device}, und diese App kann es von hier noch nicht lesen."
+  el: "Το αρχείο καταγραφής είναι στη συσκευή {device} και αυτή η εφαρμογή δεν μπορεί ακόμα να το διαβάσει από εδώ."
+  en: "Its log is on {device}, and this app can’t read it from here yet."
+  es: "Su registro está en {device}, y esta app todavía no puede leerlo desde aquí."
+  es-419: "Su registro está en {device}, y esta app todavía no puede leerlo desde aquí."
+  es-MX: "Su registro está en {device}, y esta app todavía no puede leerlo desde aquí."
+  fa: "گزارش آن روی {device} است و این برنامه هنوز نمی‌تواند از اینجا آن را بخواند."
+  fr: "Son journal est sur {device}, et cette appli ne peut pas encore le lire d’ici."
+  he: "היומן שלה נמצא ב-{device}, והאפליקציה הזאת עוד לא יכולה לקרוא אותו מכאן."
+  hi: "इसका लॉग {device} पर है, और यह ऐप उसे अभी यहाँ से नहीं पढ़ सकता।"
+  id: "Lognya ada di {device}, dan aplikasi ini belum dapat membacanya dari sini."
+  it: "Il suo log è su {device}, e questa app non può ancora leggerlo da qui."
+  ja: "ログは {device} にあり、このアプリはまだここから読み込めません。"
+  ko: "로그는 {device}에 있으며 이 앱은 아직 여기서 읽을 수 없습니다."
+  nl: "Het logboek staat op {device}, en deze app kan het hier nog niet lezen."
+  pl: "Dziennik jest na {device}, a ta aplikacja nie może go jeszcze stąd odczytać."
+  pt: "O log dele está em {device}, e este app ainda não consegue lê-lo daqui."
+  pt-BR: "O log dele está em {device}, e este app ainda não consegue lê-lo daqui."
+  pt-PT: "O registo está em {device}, e esta app ainda não o consegue ler a partir daqui."
+  ru: "Логи находятся на {device}, и это приложение пока не может читать их отсюда."
+  sv: "Loggen finns på {device}, och den här appen kan inte läsa den härifrån än."
+  sw: "Kumbukumbu yake iko kwenye {device}, na programu hii bado haiwezi kuisoma kutoka hapa."
+  th: "บันทึกอยู่บน {device} และแอปนี้ยังอ่านจากที่นี่ไม่ได้"
+  tr: "Günlüğü {device} cihazında ve bu uygulama onu henüz buradan okuyamıyor."
+  uk: "Журнал зберігається на {device}, і цей застосунок поки не може читати його звідси."
+  vi: "Nhật ký nằm trên {device}, và ứng dụng này chưa thể đọc từ đây."
+  zh: "它的日志在 {device} 上，此应用目前还无法从这里读取。"
+  zh-HK: "它的記錄檔在 {device} 上，此應用程式暫時無法從這裡讀取。"

@@ -1,0 +1,45 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve, before every other. The device did it, and this one learned of it only after it went on with the Bot session. The device did this same action, to the last character. {device} is the name of another device of the person’s, or of this one, and {time} the date and time when that device began, as the app writes them."
+source: "{device} already did exactly this action ({time}), before the session went on here. If you approve, it happens again."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "نفّذ {device} هذا الإجراء بعينه من قبل ({time})، قبل متابعة الجلسة هنا. إذا وافقت، فسيحدث مرة أخرى."
+  cs: "Zařízení {device} už přesně tuto akci provedlo ({time}), než relace pokračovala zde. Pokud ji schválíte, proběhne znovu."
+  de: "{device} hat genau diese Aktion schon ausgeführt ({time}), bevor die Sitzung hier weiterging. Wenn du sie freigibst, passiert sie noch einmal."
+  el: "Η συσκευή {device} έχει ήδη κάνει ακριβώς αυτή την ενέργεια ({time}), πριν συνεχιστεί η συνεδρία εδώ. Αν την εγκρίνετε, θα γίνει ξανά."
+  en: "{device} already did exactly this action ({time}), before the session went on here. If you approve, it happens again."
+  es: "{device} ya hizo exactamente esta acción ({time}), antes de que la sesión continuara aquí. Si la apruebas, ocurrirá otra vez."
+  es-419: "{device} ya hizo exactamente esta acción ({time}), antes de que la sesión continuara aquí. Si la apruebas, ocurrirá otra vez."
+  es-MX: "{device} ya hizo exactamente esta acción ({time}), antes de que la sesión continuara aquí. Si la apruebas, ocurrirá otra vez."
+  fa: "{device} دقیقاً همین کار را پیش از ادامهٔ نشست در اینجا انجام داده است ({time}). اگر تأیید کنید، دوباره انجام می‌شود."
+  fr: "{device} a déjà effectué exactement cette action ({time}), avant que la session se poursuive ici. Si vous l’approuvez, elle aura lieu de nouveau."
+  he: "המכשיר {device} כבר ביצע בדיוק את הפעולה הזאת ({time}), לפני שההפעלה המשיכה כאן. אישור יגרום לכך שהיא תתבצע שוב."
+  hi: "सत्र के यहाँ जारी होने से पहले {device} ठीक यही कार्रवाई कर चुका है ({time})। मंज़ूरी देने पर यह फिर से होगी।"
+  id: "{device} sudah melakukan tindakan yang persis sama ({time}), sebelum sesi dilanjutkan di sini. Jika Anda menyetujuinya, tindakan ini terjadi lagi."
+  it: "{device} ha già eseguito esattamente questa azione ({time}), prima che la sessione continuasse qui. Se la approvi, avviene di nuovo."
+  ja: "セッションがここで続けられる前に、{device} がまったく同じ操作をすでに行っています（{time}）。承認すると、もう一度行われます。"
+  ko: "세션이 여기서 계속되기 전에 {device}에서 이미 정확히 같은 작업을 실행했습니다({time}). 승인하면 다시 실행됩니다."
+  nl: "{device} heeft precies deze actie al uitgevoerd ({time}), voordat de sessie hier verderging. Als je goedkeurt, gebeurt het nog een keer."
+  pl: "Urządzenie {device} już wykonało dokładnie tę czynność ({time}), zanim sesja była kontynuowana tutaj. Jeśli ją zatwierdzisz, zostanie wykonana ponownie."
+  pt: "{device} já fez exatamente esta ação ({time}), antes de a sessão continuar aqui. Se a aprovar, acontece de novo."
+  pt-BR: "{device} já fez exatamente esta ação ({time}), antes de a sessão continuar aqui. Se você a aprovar, ela acontece de novo."
+  pt-PT: "{device} já fez exatamente esta ação ({time}), antes de a sessão continuar aqui. Se a aprovar, acontece de novo."
+  ru: "Устройство {device} уже выполнило именно это действие ({time}), прежде чем сеанс продолжился здесь. Если одобрить его, оно произойдёт снова."
+  sv: "{device} har redan utfört exakt den här åtgärden ({time}), innan sessionen fortsatte här. Om du godkänner sker den igen."
+  sw: "Kifaa {device} tayari kilifanya kitendo hiki hasa ({time}), kabla ya kipindi kuendelea hapa. Ukiidhinisha, kitafanyika tena."
+  th: "{device} ดำเนินการเดียวกันนี้ทุกประการไปแล้ว ({time}) ก่อนที่เซสชันจะดำเนินต่อที่นี่ หากคุณอนุมัติ การดำเนินการนี้จะเกิดขึ้นอีกครั้ง"
+  tr: "{device} cihazı, oturum burada devam etmeden önce tam olarak bu işlemi yaptı ({time}). Onaylarsan yeniden gerçekleşir."
+  uk: "Пристрій {device} уже виконав саме цю дію ({time}), перш ніж сеанс продовжився тут. Якщо схвалити її, вона відбудеться знову."
+  vi: "{device} đã thực hiện đúng thao tác này ({time}), trước khi phiên tiếp tục tại đây. Nếu bạn phê duyệt, thao tác này sẽ diễn ra lần nữa."
+  zh: "在会话转到这里继续之前，{device} 已执行过完全相同的操作（{time}）。如果你批准，它会再次发生。"
+  zh-HK: "在工作階段轉到這裏繼續之前，{device} 已執行過完全相同的操作（{time}）。如果你批准，它會再次發生。"
