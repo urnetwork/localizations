@@ -1,0 +1,109 @@
+description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. Under its text, before the button: how many bot sessions on this device have files or commits that are saved nowhere else. They are erased with the rest."
+source: "{count} sessions here have work that isn’t saved anywhere else. It goes too."
+platforms:
+  - android
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا توجد جلسات هنا فيها عمل غير محفوظ في مكان آخر."
+    one: "جلسة واحدة هنا فيها عمل غير محفوظ في أي مكان آخر. سيُمسح أيضًا."
+    two: "جلستان هنا فيهما عمل غير محفوظ في أي مكان آخر. سيُمسح أيضًا."
+    few: "{count} جلسات هنا فيها عمل غير محفوظ في أي مكان آخر. سيُمسح أيضًا."
+    many: "{count} جلسة هنا فيها عمل غير محفوظ في أي مكان آخر. سيُمسح أيضًا."
+    other: "{count} جلسة هنا فيها عمل غير محفوظ في أي مكان آخر. سيُمسح أيضًا."
+  cs:
+    one: "{count} relace tady má práci, která není uložená nikde jinde. Vymaže se také."
+    few: "{count} relace tady mají práci, která není uložená nikde jinde. Vymaže se také."
+    many: "{count} relace tady má práci, která není uložená nikde jinde. Vymaže se také."
+    other: "{count} relací tady má práci, která není uložená nikde jinde. Vymaže se také."
+  de:
+    one: "{count} Sitzung hier hat Arbeit, die sonst nirgends gespeichert ist. Sie wird auch gelöscht."
+    other: "{count} Sitzungen hier haben Arbeit, die sonst nirgends gespeichert ist. Sie wird auch gelöscht."
+  el:
+    one: "{count} συνεδρία εδώ έχει εργασία που δεν είναι αποθηκευμένη πουθενά αλλού. Θα διαγραφεί κι αυτή."
+    other: "{count} συνεδρίες εδώ έχουν εργασία που δεν είναι αποθηκευμένη πουθενά αλλού. Θα διαγραφεί κι αυτή."
+  en:
+    one: "{count} session here has work that isn’t saved anywhere else. It goes too."
+    other: "{count} sessions here have work that isn’t saved anywhere else. It goes too."
+  es:
+    one: "{count} sesión de aquí tiene trabajo que no está guardado en ningún otro lugar. También se borrará."
+    other: "{count} sesiones de aquí tienen trabajo que no está guardado en ningún otro lugar. También se borrará."
+  es-419:
+    one: "{count} sesión de aquí tiene trabajo que no está guardado en ningún otro lugar. También se borrará."
+    other: "{count} sesiones de aquí tienen trabajo que no está guardado en ningún otro lugar. También se borrará."
+  es-MX:
+    one: "{count} sesión de aquí tiene trabajo que no está guardado en ningún otro lugar. También se borrará."
+    other: "{count} sesiones de aquí tienen trabajo que no está guardado en ningún otro lugar. También se borrará."
+  fa:
+    one: "{count} نشست اینجا کاری دارد که جای دیگری ذخیره نشده است. آن هم پاک می‌شود."
+    other: "{count} نشست اینجا کاری دارند که جای دیگری ذخیره نشده است. آن هم پاک می‌شود."
+  fr:
+    one: "{count} session ici contient du travail qui n’est enregistré nulle part ailleurs. Il sera effacé aussi."
+    other: "{count} sessions ici contiennent du travail qui n’est enregistré nulle part ailleurs. Il sera effacé aussi."
+  he:
+    one: "בהפעלה אחת כאן יש עבודה שלא נשמרה בשום מקום אחר. גם היא תימחק."
+    two: "ב־{count} הפעלות כאן יש עבודה שלא נשמרה בשום מקום אחר. גם היא תימחק."
+    many: "ב־{count} הפעלות כאן יש עבודה שלא נשמרה בשום מקום אחר. גם היא תימחק."
+    other: "ב־{count} הפעלות כאן יש עבודה שלא נשמרה בשום מקום אחר. גם היא תימחק."
+  hi:
+    one: "यहाँ {count} सत्र में ऐसा काम है जो कहीं और सेव नहीं है। वह भी मिट जाएगा।"
+    other: "यहाँ {count} सत्रों में ऐसा काम है जो कहीं और सेव नहीं है। वह भी मिट जाएगा।"
+  id:
+    other: "{count} sesi di sini memiliki pekerjaan yang tidak disimpan di tempat lain. Pekerjaan itu ikut terhapus."
+  it:
+    one: "{count} sessione qui contiene lavoro che non è salvato da nessun’altra parte. Verrà cancellato anche quello."
+    other: "{count} sessioni qui contengono lavoro che non è salvato da nessun’altra parte. Verrà cancellato anche quello."
+  ja:
+    other: "ここにある {count} 件のセッションに、ほかのどこにも保存されていない作業があります。それも消去されます。"
+  ko:
+    other: "여기에 있는 세션 {count}개에 다른 곳에 저장되지 않은 작업이 있습니다. 함께 지워집니다."
+  nl:
+    one: "{count} sessie hier heeft werk dat nergens anders is opgeslagen. Dat wordt ook gewist."
+    other: "{count} sessies hier hebben werk dat nergens anders is opgeslagen. Dat wordt ook gewist."
+  pl:
+    one: "{count} sesja tutaj ma pracę, która nie jest zapisana nigdzie indziej. Też zostanie usunięta."
+    few: "{count} sesje tutaj mają pracę, która nie jest zapisana nigdzie indziej. Też zostanie usunięta."
+    many: "{count} sesji tutaj ma pracę, która nie jest zapisana nigdzie indziej. Też zostanie usunięta."
+    other: "{count} sesji tutaj ma pracę, która nie jest zapisana nigdzie indziej. Też zostanie usunięta."
+  pt:
+    one: "{count} sessão aqui tem trabalho que não está guardado em mais lado nenhum. Também será apagado."
+    other: "{count} sessões aqui têm trabalho que não está guardado em mais lado nenhum. Também será apagado."
+  pt-BR:
+    one: "{count} sessão aqui tem trabalho que não está salvo em nenhum outro lugar. Ele também será apagado."
+    other: "{count} sessões aqui têm trabalho que não está salvo em nenhum outro lugar. Ele também será apagado."
+  pt-PT:
+    one: "{count} sessão aqui tem trabalho que não está guardado em mais lado nenhum. Também será apagado."
+    other: "{count} sessões aqui têm trabalho que não está guardado em mais lado nenhum. Também será apagado."
+  ru:
+    one: "В {count} сеансе здесь есть работа, которая больше нигде не сохранена. Она тоже будет стёрта."
+    few: "В {count} сеансах здесь есть работа, которая больше нигде не сохранена. Она тоже будет стёрта."
+    many: "В {count} сеансах здесь есть работа, которая больше нигде не сохранена. Она тоже будет стёрта."
+    other: "В {count} сеанса здесь есть работа, которая больше нигде не сохранена. Она тоже будет стёрта."
+  sv:
+    one: "{count} session här har arbete som inte är sparat någon annanstans. Det raderas också."
+    other: "{count} sessioner här har arbete som inte är sparat någon annanstans. Det raderas också."
+  sw:
+    one: "Kipindi {count} hapa kina kazi ambayo haijahifadhiwa mahali pengine. Nayo itafutwa."
+    other: "Vipindi {count} hapa vina kazi ambayo haijahifadhiwa mahali pengine. Nayo itafutwa."
+  th:
+    other: "มี {count} เซสชันที่นี่ที่มีงานซึ่งไม่ได้บันทึกไว้ที่อื่น งานนั้นจะถูกลบไปด้วย"
+  tr:
+    one: "Buradaki {count} oturumda başka hiçbir yerde kayıtlı olmayan çalışma var. O da silinir."
+    other: "Buradaki {count} oturumda başka hiçbir yerde kayıtlı olmayan çalışma var. O da silinir."
+  uk:
+    one: "У {count} сеансі тут є робота, яку більше ніде не збережено. Її теж буде стерто."
+    few: "У {count} сеансах тут є робота, яку більше ніде не збережено. Її теж буде стерто."
+    many: "У {count} сеансах тут є робота, яку більше ніде не збережено. Її теж буде стерто."
+    other: "У {count} сеансу тут є робота, яку більше ніде не збережено. Її теж буде стерто."
+  vi:
+    other: "{count} phiên ở đây có công việc chưa được lưu ở nơi nào khác. Công việc đó cũng bị xóa."
+  zh:
+    other: "这里有 {count} 个会话包含未在其他地方保存的工作。这些工作也会一并清除。"
+  zh-HK:
+    other: "這裏有 {count} 個工作階段包含未在其他地方儲存的工作。這些工作也會一併清除。"

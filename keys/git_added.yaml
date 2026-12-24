@@ -1,0 +1,39 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. {name} is a repository or a host."
+source: "Added {name}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تمت إضافة {name}"
+  cs: "Přidáno: {name}"
+  de: "{name} hinzugefügt"
+  el: "Προστέθηκε: {name}"
+  en: "Added {name}"
+  es: "Se añadió {name}"
+  es-419: "Se agregó {name}"
+  es-MX: "Se agregó {name}"
+  fa: "{name} اضافه شد"
+  fr: "{name} ajouté"
+  he: "נוסף: {name}"
+  hi: "जोड़ा गया: {name}"
+  id: "{name} ditambahkan"
+  it: "{name} aggiunto"
+  ja: "{name} を追加しました"
+  ko: "{name} 추가됨"
+  nl: "{name} toegevoegd"
+  pl: "Dodano: {name}"
+  pt: "{name} adicionado"
+  pt-BR: "{name} adicionado"
+  pt-PT: "{name} adicionado"
+  ru: "Добавлено: {name}"
+  sv: "{name} har lagts till"
+  sw: "{name} imeongezwa"
+  th: "เพิ่ม {name} แล้ว"
+  tr: "{name} eklendi"
+  uk: "Додано: {name}"
+  vi: "Đã thêm {name}"
+  zh: "已添加 {name}"
+  zh-HK: "已新增 {name}"

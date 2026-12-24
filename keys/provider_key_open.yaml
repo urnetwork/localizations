@@ -1,0 +1,39 @@
+description: "A button that opens the provider's own page of keys in the browser, after a key was removed here. {provider} is a company such as Anthropic."
+source: "Open {provider}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "فتح {provider}"
+  cs: "Otevřít {provider}"
+  de: "{provider} öffnen"
+  el: "Άνοιγμα {provider}"
+  en: "Open {provider}"
+  es: "Abrir {provider}"
+  es-419: "Abrir {provider}"
+  es-MX: "Abrir {provider}"
+  fa: "باز کردن {provider}"
+  fr: "Ouvrir {provider}"
+  he: "פתיחת {provider}"
+  hi: "{provider} खोलें"
+  id: "Buka {provider}"
+  it: "Apri {provider}"
+  ja: "{provider} を開く"
+  ko: "{provider} 열기"
+  nl: "{provider} openen"
+  pl: "Otwórz {provider}"
+  pt: "Abrir {provider}"
+  pt-BR: "Abrir {provider}"
+  pt-PT: "Abrir {provider}"
+  ru: "Открыть {provider}"
+  sv: "Öppna {provider}"
+  sw: "Fungua {provider}"
+  th: "เปิด {provider}"
+  tr: "{provider} aç"
+  uk: "Відкрити {provider}"
+  vi: "Mở {provider}"
+  zh: "打开 {provider}"
+  zh-HK: "開啟 {provider}"

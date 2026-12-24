@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): the title of the form that starts a tuning. {model} is the model's name."
+source: "Tune {model}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "ضبط {model}"
+  cs: "Ladit {model}"
+  de: "Tuning für {model}"
+  el: "Βελτιστοποίηση: {model}"
+  en: "Tune {model}"
+  es: "Ajustar {model}"
+  es-419: "Ajustar {model}"
+  es-MX: "Ajustar {model}"
+  fa: "تنظیم {model}"
+  fr: "Optimiser {model}"
+  he: "כוונון {model}"
+  hi: "{model} को ट्यून करें"
+  id: "Setel {model}"
+  it: "Ottimizza {model}"
+  ja: "{model} をチューニング"
+  ko: "{model} 튜닝"
+  nl: "{model} afstemmen"
+  pl: "Dostrój {model}"
+  pt: "Afinar {model}"
+  pt-BR: "Ajustar {model}"
+  pt-PT: "Afinar {model}"
+  ru: "Подстроить {model}"
+  sv: "Finjustera {model}"
+  sw: "Rekebisha {model}"
+  th: "ปรับแต่ง {model}"
+  tr: "İnce ayar: {model}"
+  uk: "Підбір для {model}"
+  vi: "Tinh chỉnh {model}"
+  zh: "调优 {model}"
+  zh-HK: "調校 {model}"

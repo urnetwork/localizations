@@ -1,0 +1,39 @@
+description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this device keeps of agents' sessions because work in them is not saved anywhere else. {name} is a session's name."
+source: "Deleted {name}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تم حذف {name}"
+  cs: "Smazáno: {name}"
+  de: "{name} gelöscht"
+  el: "Διαγράφηκε: {name}"
+  en: "Deleted {name}"
+  es: "Se eliminó {name}"
+  es-419: "Se eliminó {name}"
+  es-MX: "Se eliminó {name}"
+  fa: "{name} حذف شد"
+  fr: "Supprimé : {name}"
+  he: "נמחק: {name}"
+  hi: "मिटाया गया: {name}"
+  id: "{name} dihapus"
+  it: "Eliminato: {name}"
+  ja: "{name} を削除しました"
+  ko: "{name} 삭제됨"
+  nl: "{name} verwijderd"
+  pl: "Usunięto: {name}"
+  pt: "Eliminado: {name}"
+  pt-BR: "Excluído: {name}"
+  pt-PT: "Eliminado: {name}"
+  ru: "Удалено: {name}"
+  sv: "{name} har raderats"
+  sw: "{name} imefutwa"
+  th: "ลบ {name} แล้ว"
+  tr: "{name} silindi"
+  uk: "Видалено: {name}"
+  vi: "Đã xóa {name}"
+  zh: "已删除 {name}"
+  zh-HK: "已刪除 {name}"

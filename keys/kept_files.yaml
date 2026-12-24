@@ -1,0 +1,108 @@
+description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this device keeps of agents' sessions because work in them is not saved anywhere else. Beside a repository: files that are changed and not committed."
+source: "{count} changed files"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا ملفات متغيرة"
+    one: "ملف متغير واحد"
+    two: "ملفان متغيران"
+    few: "{count} ملفات متغيرة"
+    many: "{count} ملفًا متغيرًا"
+    other: "{count} ملف متغير"
+  cs:
+    one: "{count} změněný soubor"
+    few: "{count} změněné soubory"
+    many: "{count} změněného souboru"
+    other: "{count} změněných souborů"
+  de:
+    one: "{count} geänderte Datei"
+    other: "{count} geänderte Dateien"
+  el:
+    one: "{count} αλλαγμένο αρχείο"
+    other: "{count} αλλαγμένα αρχεία"
+  en:
+    one: "{count} changed file"
+    other: "{count} changed files"
+  es:
+    one: "{count} archivo modificado"
+    other: "{count} archivos modificados"
+  es-419:
+    one: "{count} archivo modificado"
+    other: "{count} archivos modificados"
+  es-MX:
+    one: "{count} archivo modificado"
+    other: "{count} archivos modificados"
+  fa:
+    one: "{count} فایل تغییرکرده"
+    other: "{count} فایل تغییرکرده"
+  fr:
+    one: "{count} fichier modifié"
+    other: "{count} fichiers modifiés"
+  he:
+    one: "קובץ אחד ששונה"
+    two: "{count} קבצים ששונו"
+    many: "{count} קבצים ששונו"
+    other: "{count} קבצים ששונו"
+  hi:
+    one: "{count} बदली हुई फ़ाइल"
+    other: "{count} बदली हुई फ़ाइलें"
+  id:
+    other: "{count} file yang diubah"
+  it:
+    one: "{count} file modificato"
+    other: "{count} file modificati"
+  ja:
+    other: "変更されたファイル {count} 件"
+  ko:
+    other: "변경된 파일 {count}개"
+  nl:
+    one: "{count} gewijzigd bestand"
+    other: "{count} gewijzigde bestanden"
+  pl:
+    one: "{count} zmieniony plik"
+    few: "{count} zmienione pliki"
+    many: "{count} zmienionych plików"
+    other: "{count} zmienionego pliku"
+  pt:
+    one: "{count} ficheiro alterado"
+    other: "{count} ficheiros alterados"
+  pt-BR:
+    one: "{count} arquivo alterado"
+    other: "{count} arquivos alterados"
+  pt-PT:
+    one: "{count} ficheiro alterado"
+    other: "{count} ficheiros alterados"
+  ru:
+    one: "{count} изменённый файл"
+    few: "{count} изменённых файла"
+    many: "{count} изменённых файлов"
+    other: "{count} изменённого файла"
+  sv:
+    one: "{count} ändrad fil"
+    other: "{count} ändrade filer"
+  sw:
+    one: "faili {count} iliyobadilishwa"
+    other: "faili {count} zilizobadilishwa"
+  th:
+    other: "ไฟล์ที่เปลี่ยน {count} ไฟล์"
+  tr:
+    one: "{count} değişen dosya"
+    other: "{count} değişen dosya"
+  uk:
+    one: "{count} змінений файл"
+    few: "{count} змінені файли"
+    many: "{count} змінених файлів"
+    other: "{count} зміненого файлу"
+  vi:
+    other: "{count} tệp đã thay đổi"
+  zh:
+    other: "{count} 个已更改的文件"
+  zh-HK:
+    other: "{count} 個已更改的檔案"

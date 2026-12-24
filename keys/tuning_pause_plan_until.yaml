@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): as tuning_pause_plan, where the end is known. {time} is a day and a time."
+source: "Waiting for your plan’s limit until {time}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "بانتظار حد باقتك حتى {time}"
+  cs: "Čeká na limit vašeho tarifu do {time}"
+  de: "Wartet auf das Limit deines Tarifs bis {time}"
+  el: "Αναμονή για το όριο του προγράμματός σας έως {time}"
+  en: "Waiting for your plan’s limit until {time}"
+  es: "Esperando el límite de tu plan hasta {time}"
+  es-419: "Esperando el límite de tu plan hasta {time}"
+  es-MX: "Esperando el límite de tu plan hasta {time}"
+  fa: "در انتظار سقف طرح شما تا {time}"
+  fr: "En attente de la limite de votre forfait jusqu’au {time}"
+  he: "בהמתנה למגבלת התוכנית שלך עד {time}"
+  hi: "{time} तक आपके प्लान की सीमा का इंतज़ार"
+  id: "Menunggu batas paket Anda hingga {time}"
+  it: "In attesa del limite del tuo piano fino a {time}"
+  ja: "プランの上限の解除待ち：{time} まで"
+  ko: "{time}까지 요금제 한도를 기다리는 중"
+  nl: "Wacht op de limiet van je abonnement tot {time}"
+  pl: "Oczekiwanie na limit planu do {time}"
+  pt: "À espera do limite do seu plano até {time}"
+  pt-BR: "Aguardando o limite do seu plano até {time}"
+  pt-PT: "À espera do limite do seu plano até {time}"
+  ru: "Ожидание лимита вашего тарифа до {time}"
+  sv: "Väntar på abonnemangets gräns till {time}"
+  sw: "Inasubiri kikomo cha mpango wako hadi {time}"
+  th: "กำลังรอขีดจำกัดของแพ็กเกจจนถึง {time}"
+  tr: "Planınızın sınırı bekleniyor: {time}"
+  uk: "Очікування ліміту вашого тарифу до {time}"
+  vi: "Đang chờ giới hạn của gói đến {time}"
+  zh: "正在等待套餐限额恢复，直到 {time}"
+  zh-HK: "正在等待計劃限額恢復，直至 {time}"

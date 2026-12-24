@@ -1,0 +1,39 @@
+description: "Under what a key cost this month: calls whose cost this device couldn't work out are counted at the most they could be. {amount} is a price."
+source: "Includes up to {amount} for calls whose cost isn’t known yet."
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يشمل ما يصل إلى {amount} لاستدعاءات لم تُعرف تكلفتها بعد."
+  cs: "Zahrnuje až {amount} za volání, jejichž cena zatím není známa."
+  de: "Enthält bis zu {amount} für Aufrufe, deren Kosten noch nicht bekannt sind."
+  el: "Περιλαμβάνει έως {amount} για κλήσεις με κόστος που δεν είναι ακόμα γνωστό."
+  en: "Includes up to {amount} for calls whose cost isn’t known yet."
+  es: "Incluye hasta {amount} por llamadas cuyo coste aún no se conoce."
+  es-419: "Incluye hasta {amount} por llamadas cuyo coste aún no se conoce."
+  es-MX: "Incluye hasta {amount} por llamadas cuyo coste aún no se conoce."
+  fa: "تا {amount} برای فراخوانی‌هایی را هم در بر دارد که هزینه‌شان هنوز معلوم نیست."
+  fr: "Comprend jusqu’à {amount} pour des appels dont le coût n’est pas encore connu."
+  he: "כולל עד {amount} עבור קריאות שעלותן עדיין לא ידועה."
+  hi: "इसमें उन कॉल के लिए {amount} तक शामिल है जिनकी लागत अभी पता नहीं।"
+  id: "Termasuk hingga {amount} untuk panggilan yang biayanya belum diketahui."
+  it: "Include fino a {amount} per chiamate il cui costo non è ancora noto."
+  ja: "費用がまだわからない呼び出しの分として、最大 {amount} を含みます。"
+  ko: "비용을 아직 알 수 없는 호출에 대해 최대 {amount}이 포함됩니다."
+  nl: "Bevat maximaal {amount} voor aanroepen waarvan de kosten nog niet bekend zijn."
+  pl: "Obejmuje do {amount} za wywołania, których koszt nie jest jeszcze znany."
+  pt: "Inclui até {amount} por chamadas cujo custo ainda não é conhecido."
+  pt-BR: "Inclui até {amount} por chamadas cujo custo ainda não é conhecido."
+  pt-PT: "Inclui até {amount} por chamadas cujo custo ainda não é conhecido."
+  ru: "Включает до {amount} за вызовы, стоимость которых пока неизвестна."
+  sv: "Inkluderar upp till {amount} för anrop vars kostnad inte är känd än."
+  sw: "Inajumuisha hadi {amount} kwa miito ambayo gharama yake bado haijulikani."
+  th: "รวมสูงสุด {amount} สำหรับการเรียกที่ยังไม่ทราบค่าใช้จ่าย"
+  tr: "Maliyeti henüz bilinmeyen çağrılar için en fazla {amount} içerir."
+  uk: "Містить до {amount} за виклики, вартість яких ще невідома."
+  vi: "Gồm tối đa {amount} cho các lượt gọi chưa rõ chi phí."
+  zh: "包含最多 {amount}，用于费用尚不清楚的调用。"
+  zh-HK: "包含最多 {amount}，用於費用尚未得知的呼叫。"

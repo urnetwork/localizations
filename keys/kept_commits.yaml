@@ -1,0 +1,108 @@
+description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this device keeps of agents' sessions because work in them is not saved anywhere else. Beside a repository: commits that are only here."
+source: "{count} commits"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا إيداعات"
+    one: "إيداع واحد"
+    two: "إيداعان"
+    few: "{count} إيداعات"
+    many: "{count} إيداعًا"
+    other: "{count} إيداع"
+  cs:
+    one: "{count} commit"
+    few: "{count} commity"
+    many: "{count} commitu"
+    other: "{count} commitů"
+  de:
+    one: "{count} Commit"
+    other: "{count} Commits"
+  el:
+    one: "{count} commit"
+    other: "{count} commits"
+  en:
+    one: "{count} commit"
+    other: "{count} commits"
+  es:
+    one: "{count} commit"
+    other: "{count} commits"
+  es-419:
+    one: "{count} commit"
+    other: "{count} commits"
+  es-MX:
+    one: "{count} commit"
+    other: "{count} commits"
+  fa:
+    one: "{count} کامیت"
+    other: "{count} کامیت"
+  fr:
+    one: "{count} commit"
+    other: "{count} commits"
+  he:
+    one: "קומיט אחד"
+    two: "{count} קומיטים"
+    many: "{count} קומיטים"
+    other: "{count} קומיטים"
+  hi:
+    one: "{count} कमिट"
+    other: "{count} कमिट"
+  id:
+    other: "{count} commit"
+  it:
+    one: "{count} commit"
+    other: "{count} commit"
+  ja:
+    other: "コミット {count} 件"
+  ko:
+    other: "커밋 {count}개"
+  nl:
+    one: "{count} commit"
+    other: "{count} commits"
+  pl:
+    one: "{count} commit"
+    few: "{count} commity"
+    many: "{count} commitów"
+    other: "{count} commita"
+  pt:
+    one: "{count} commit"
+    other: "{count} commits"
+  pt-BR:
+    one: "{count} commit"
+    other: "{count} commits"
+  pt-PT:
+    one: "{count} commit"
+    other: "{count} commits"
+  ru:
+    one: "{count} коммит"
+    few: "{count} коммита"
+    many: "{count} коммитов"
+    other: "{count} коммита"
+  sv:
+    one: "{count} commit"
+    other: "{count} commits"
+  sw:
+    one: "commit {count}"
+    other: "commit {count}"
+  th:
+    other: "{count} คอมมิต"
+  tr:
+    one: "{count} commit"
+    other: "{count} commit"
+  uk:
+    one: "{count} коміт"
+    few: "{count} коміти"
+    many: "{count} комітів"
+    other: "{count} коміту"
+  vi:
+    other: "{count} commit"
+  zh:
+    other: "{count} 个提交"
+  zh-HK:
+    other: "{count} 個提交"

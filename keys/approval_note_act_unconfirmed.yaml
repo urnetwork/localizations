@@ -1,0 +1,45 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve, before every other. The Bot session went on after that device stopped, or was stopped, before the result was written down. The device did this same action, to the last character. {device} is the name of another device of the person’s, or of this one, and {time} the date and time when that device began, as the app writes them."
+source: "{device} already started exactly this action ({time}), and its result isn’t known. It may already have happened. If you approve, it can happen twice."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "بدأ {device} هذا الإجراء بعينه من قبل ({time})، ونتيجته غير معروفة. ربما حدث بالفعل. إذا وافقت، فقد يحدث مرتين."
+  cs: "Zařízení {device} už přesně tuto akci zahájilo ({time}) a její výsledek není známý. Možná už proběhla. Pokud ji schválíte, může proběhnout dvakrát."
+  de: "{device} hat genau diese Aktion schon begonnen ({time}), und ihr Ergebnis ist nicht bekannt. Vielleicht ist sie schon passiert. Wenn du sie freigibst, kann sie zweimal passieren."
+  el: "Η συσκευή {device} έχει ήδη ξεκινήσει ακριβώς αυτή την ενέργεια ({time}) και το αποτέλεσμά της δεν είναι γνωστό. Μπορεί να έχει ήδη γίνει. Αν την εγκρίνετε, μπορεί να γίνει δύο φορές."
+  en: "{device} already started exactly this action ({time}), and its result isn’t known. It may already have happened. If you approve, it can happen twice."
+  es: "{device} ya inició exactamente esta acción ({time}) y no se conoce su resultado. Puede que ya haya ocurrido. Si la apruebas, puede ocurrir dos veces."
+  es-419: "{device} ya inició exactamente esta acción ({time}) y no se conoce su resultado. Puede que ya haya ocurrido. Si la apruebas, puede ocurrir dos veces."
+  es-MX: "{device} ya inició exactamente esta acción ({time}) y no se conoce su resultado. Puede que ya haya ocurrido. Si la apruebas, puede ocurrir dos veces."
+  fa: "{device} دقیقاً همین کار را پیش‌تر آغاز کرده است ({time}) و نتیجهٔ آن معلوم نیست. شاید انجام شده باشد. اگر تأیید کنید، ممکن است دو بار انجام شود."
+  fr: "{device} a déjà lancé exactement cette action ({time}), et son résultat n’est pas connu. Elle a peut-être déjà eu lieu. Si vous l’approuvez, elle peut avoir lieu deux fois."
+  he: "המכשיר {device} כבר התחיל בדיוק את הפעולה הזאת ({time}), והתוצאה שלה לא ידועה. ייתכן שהיא כבר בוצעה. אישור עלול לגרום לכך שהיא תתבצע פעמיים."
+  hi: "{device} ने ठीक यही कार्रवाई पहले ही शुरू की थी ({time}) और उसका नतीजा पता नहीं है। हो सकता है यह हो चुकी हो। मंज़ूरी देने पर यह दो बार हो सकती है।"
+  id: "{device} sudah memulai tindakan yang persis sama ({time}), dan hasilnya tidak diketahui. Tindakan itu mungkin sudah terjadi. Jika Anda menyetujuinya, tindakan ini bisa terjadi dua kali."
+  it: "{device} ha già avviato esattamente questa azione ({time}) e il risultato non è noto. Potrebbe essere già avvenuta. Se la approvi, può avvenire due volte."
+  ja: "{device} はまったく同じ操作をすでに開始していますが（{time}）、結果がわかっていません。すでに行われた可能性があります。承認すると、2 回行われる可能性があります。"
+  ko: "{device}에서 이미 정확히 같은 작업을 시작했지만({time}) 결과를 알 수 없습니다. 이미 실행되었을 수 있습니다. 승인하면 두 번 실행될 수 있습니다."
+  nl: "{device} is al met precies deze actie begonnen ({time}), en het resultaat is niet bekend. Misschien is ze al uitgevoerd. Als je goedkeurt, kan het twee keer gebeuren."
+  pl: "Urządzenie {device} już rozpoczęło dokładnie tę czynność ({time}), a jej wynik nie jest znany. Mogła już zostać wykonana. Jeśli ją zatwierdzisz, może zostać wykonana dwa razy."
+  pt: "{device} já iniciou exatamente esta ação ({time}) e o resultado não é conhecido. Pode já ter acontecido. Se a aprovar, pode acontecer duas vezes."
+  pt-BR: "{device} já iniciou exatamente esta ação ({time}) e o resultado não é conhecido. Ela pode já ter acontecido. Se você a aprovar, ela pode acontecer duas vezes."
+  pt-PT: "{device} já iniciou exatamente esta ação ({time}) e o resultado não é conhecido. Pode já ter acontecido. Se a aprovar, pode acontecer duas vezes."
+  ru: "Устройство {device} уже начало именно это действие ({time}), и его результат неизвестен. Возможно, оно уже выполнено. Если одобрить его, оно может произойти дважды."
+  sv: "{device} har redan påbörjat exakt den här åtgärden ({time}), och resultatet är inte känt. Den kan redan ha utförts. Om du godkänner kan den ske två gånger."
+  sw: "Kifaa {device} tayari kilianza kitendo hiki hasa ({time}), na matokeo yake hayajulikani. Huenda tayari kimefanyika. Ukiidhinisha, kinaweza kufanyika mara mbili."
+  th: "{device} เริ่มการดำเนินการเดียวกันนี้ทุกประการไปแล้ว ({time}) และยังไม่ทราบผล การดำเนินการนี้อาจเกิดขึ้นแล้ว หากคุณอนุมัติ การดำเนินการนี้อาจเกิดขึ้นสองครั้ง"
+  tr: "{device} cihazı tam olarak bu işlemi daha önce başlattı ({time}) ve sonucu bilinmiyor. İşlem zaten gerçekleşmiş olabilir. Onaylarsan iki kez gerçekleşebilir."
+  uk: "Пристрій {device} уже почав саме цю дію ({time}), і її результат невідомий. Можливо, її вже виконано. Якщо схвалити її, вона може відбутися двічі."
+  vi: "{device} đã bắt đầu đúng thao tác này ({time}) và chưa rõ kết quả. Thao tác có thể đã diễn ra. Nếu bạn phê duyệt, thao tác này có thể diễn ra hai lần."
+  zh: "{device} 已开始过完全相同的操作（{time}），但结果未知。该操作可能已经完成。如果你批准，它可能会发生两次。"
+  zh-HK: "{device} 已開始過完全相同的操作（{time}），但結果未知。該操作可能已經完成。如果你批准，它可能會發生兩次。"

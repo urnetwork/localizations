@@ -1,0 +1,39 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. The same."
+source: "Removed {name}"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تمت إزالة {name}"
+  cs: "Odebráno: {name}"
+  de: "{name} entfernt"
+  el: "Αφαιρέθηκε: {name}"
+  en: "Removed {name}"
+  es: "Se quitó {name}"
+  es-419: "Se quitó {name}"
+  es-MX: "Se quitó {name}"
+  fa: "{name} از فهرست برداشته شد"
+  fr: "{name} retiré"
+  he: "הוסר: {name}"
+  hi: "हटाया गया: {name}"
+  id: "{name} dihapus dari daftar"
+  it: "{name} rimosso"
+  ja: "{name} をリストから外しました"
+  ko: "{name} 제거됨"
+  nl: "{name} verwijderd"
+  pl: "Usunięto: {name}"
+  pt: "{name} removido"
+  pt-BR: "{name} removido"
+  pt-PT: "{name} removido"
+  ru: "Удалено: {name}"
+  sv: "{name} har tagits bort"
+  sw: "{name} imeondolewa"
+  th: "นำ {name} ออกแล้ว"
+  tr: "{name} kaldırıldı"
+  uk: "Видалено: {name}"
+  vi: "Đã xóa {name} khỏi danh sách"
+  zh: "已移除 {name}"
+  zh-HK: "已移除 {name}"
