@@ -1,11 +1,39 @@
-description: "Pay page (/app/pay-sheet) and the Pro upgrade sheet on ur.io: Stripe or URnetwork's server could not be reached (offline, timed out, or blocked by the network)."
+description: "A call that got no answer (offline, timed out, or blocked by the network). ur.io: the pay page (/app/pay-sheet), the Pro upgrade sheet, and the sign-in verify step. Apps: the sign-in verify step, when the code was not checked because the call got no answer (the sdk's VerifyRefusalKindForError unreachable)."
 source: "Could not connect. Check your internet connection and try again."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
 localizations:
   ar: "تعذّر الاتصال. تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+  cs: "Nelze se připojit. Zkontrolujte své internetové připojení a zkuste to znovu."
   de: "Keine Verbindung möglich. Prüfe deine Internetverbindung und versuche es erneut."
+  el: "Δεν είναι δυνατή η σύνδεση. Ελέγξτε τη σύνδεση στο διαδίκτυο και δοκιμάστε ξανά."
   en: "Could not connect. Check your internet connection and try again."
   es: "No se pudo conectar. Comprueba tu conexión a internet e inténtalo de nuevo."
+  es-419: "No se pudo conectar. Revisa tu conexión a internet e inténtalo de nuevo."
+  es-MX: "No se pudo conectar. Revisa tu conexión a internet e inténtalo de nuevo."
+  fa: "اتصال برقرار نشد. اتصال اینترنت خود را بررسی کنید و دوباره امتحان کنید."
+  fr: "Connexion impossible. Vérifiez votre connexion Internet et réessayez."
+  he: "לא ניתן להתחבר. בדקו את חיבור האינטרנט ונסו שוב."
+  hi: "कनेक्ट नहीं हो सका। अपना इंटरनेट कनेक्शन जांचें और फिर से कोशिश करें।"
+  id: "Tidak dapat terhubung. Periksa koneksi internet Anda dan coba lagi."
+  it: "Impossibile connettersi. Controlla la tua connessione internet e riprova."
+  ja: "接続できません。インターネット接続を確認して、もう一度お試しください。"
+  ko: "연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
+  nl: "Kan geen verbinding maken. Controleer je internetverbinding en probeer het opnieuw."
+  pl: "Nie można się połączyć. Sprawdź połączenie internetowe i spróbuj ponownie."
+  pt: "Não foi possível estabelecer ligação. Verifique a sua ligação à internet e tente novamente."
+  pt-BR: "Não foi possível conectar. Verifique sua conexão de internet e tente novamente."
+  pt-PT: "Não foi possível estabelecer ligação. Verifique a sua ligação à internet e tente novamente."
   ru: "Не удалось подключиться. Проверьте подключение к интернету и попробуйте снова."
+  sv: "Det går inte att ansluta. Kontrollera din internetanslutning och försök igen."
+  sw: "Imeshindwa kuunganisha. Angalia muunganisho wako wa intaneti kisha ujaribu tena."
+  th: "เชื่อมต่อไม่ได้ เช็คการเชื่อมต่ออินเทอร์เน็ตของคุณแล้วลองอีกครั้ง"
+  tr: "Bağlanılamıyor. İnternet bağlantınızı kontrol edip tekrar deneyin."
+  uk: "Не вдалося підключитися. Перевірте з'єднання з інтернетом і спробуйте ще раз."
+  vi: "Không thể kết nối. Kiểm tra kết nối internet của bạn rồi thử lại."
   zh: "无法连接。请检查您的网络连接后重试。"
+  zh-HK: "無法連線。請檢查您的網絡連線後重試。"

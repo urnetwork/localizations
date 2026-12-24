@@ -1,0 +1,41 @@
+description: "Top 200 screen of the one-tap claim, under top200_claim_funds_title, above the address and its copy button. The amount is a number, like 0.0006. The button is Try again."
+source: "Your payout key needs about %@ TAO more to register. Send it to the address below, then try again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يحتاج مفتاح الدفع الخاص بك إلى نحو {amount} TAO إضافية للتسجيل. أرسلها إلى العنوان أدناه، ثم حاول مرة أخرى."
+  cs: "Váš výplatní klíč potřebuje k registraci ještě asi {amount} TAO. Pošlete je na adresu níže a zkuste to znovu."
+  de: "Dein Auszahlungsschlüssel braucht für die Registrierung noch etwa {amount} TAO. Sende sie an die Adresse unten und versuche es dann erneut."
+  el: "Το κλειδί πληρωμής σας χρειάζεται περίπου {amount} TAO ακόμη για την εγγραφή. Στείλτε το στην παρακάτω διεύθυνση και δοκιμάστε ξανά."
+  en: "Your payout key needs about {amount} TAO more to register. Send it to the address below, then try again."
+  es: "A tu clave de pago le faltan unos {amount} TAO para el registro. Envíalos a la dirección de abajo y vuelve a intentarlo."
+  es-419: "A tu clave de pago le faltan unos {amount} TAO para el registro. Envíalos a la dirección de abajo y vuelve a intentarlo."
+  es-MX: "A tu clave de pago le faltan unos {amount} TAO para el registro. Envíalos a la dirección de abajo y vuelve a intentarlo."
+  fa: "کلید دریافت پرداخت شما برای ثبت‌نام حدود {amount} TAO دیگر نیاز دارد. آن را به نشانی زیر بفرستید و دوباره امتحان کنید."
+  fr: "Il manque environ {amount} TAO à votre clé de paiement pour l’enregistrement. Envoyez-les à l’adresse ci-dessous, puis réessayez."
+  he: "למפתח התשלום שלכם חסרים בערך {amount} TAO לרישום. שלחו אותם לכתובת שלמטה ונסו שוב."
+  hi: "रजिस्टर करने के लिए आपकी पेआउट कुंजी को लगभग {amount} TAO और चाहिए। इसे नीचे दिए गए पते पर भेजें, फिर दोबारा कोशिश करें।"
+  id: "Kunci pembayaran Anda memerlukan sekitar {amount} TAO lagi untuk mendaftar. Kirim ke alamat di bawah, lalu coba lagi."
+  it: "Alla tua chiave di pagamento mancano circa {amount} TAO per la registrazione. Inviali all’indirizzo qui sotto, poi riprova."
+  ja: "登録するには、支払いキーにあと約 {amount} TAO が必要です。下のアドレスに送ってから、もう一度お試しください。"
+  ko: "등록하려면 지급 키에 약 {amount} TAO가 더 필요합니다. 아래 주소로 보낸 다음 다시 시도하세요."
+  nl: "Je uitbetalingssleutel heeft nog ongeveer {amount} TAO nodig om te registreren. Stuur dit naar het onderstaande adres en probeer het opnieuw."
+  pl: "Twój klucz wypłat potrzebuje jeszcze około {amount} TAO do rejestracji. Wyślij je na poniższy adres i spróbuj ponownie."
+  pt: "Faltam à sua chave de pagamento cerca de {amount} TAO para o registo. Envie-os para o endereço abaixo e tente novamente."
+  pt-BR: "Faltam cerca de {amount} TAO na sua chave de pagamento para o registro. Envie para o endereço abaixo e tente novamente."
+  pt-PT: "Faltam à sua chave de pagamento cerca de {amount} TAO para o registo. Envie-os para o endereço abaixo e tente novamente."
+  ru: "Вашему ключу для выплат не хватает для регистрации около {amount} TAO. Отправьте их на адрес ниже и повторите попытку."
+  sv: "Din utbetalningsnyckel behöver ungefär {amount} TAO till för registreringen. Skicka det till adressen nedan och försök igen."
+  sw: "Ufunguo wako wa malipo unahitaji takriban TAO {amount} zaidi ili kusajili. Zitume kwa anwani iliyo hapa chini, kisha ujaribu tena."
+  th: "คีย์รับยอดจ่ายของคุณต้องมี TAO เพิ่มอีกประมาณ {amount} TAO เพื่อลงทะเบียน ส่งไปยังที่อยู่ด้านล่าง แล้วลองอีกครั้ง"
+  tr: "Ödeme anahtarınızın kayıt için yaklaşık {amount} TAO'ya daha ihtiyacı var. Aşağıdaki adrese gönderin, ardından tekrar deneyin."
+  uk: "Вашому ключу для виплат бракує для реєстрації приблизно {amount} TAO. Надішліть їх на адресу нижче й спробуйте ще раз."
+  vi: "Khóa thanh toán của bạn cần thêm khoảng {amount} TAO để đăng ký. Hãy gửi đến địa chỉ bên dưới rồi thử lại."
+  zh: "您的支付密钥还需要约 {amount} TAO 才能注册。请将其发送到下面的地址，然后重试。"
+  zh-HK: "你的支付金鑰還需要約 {amount} TAO 才能註冊。請將其發送到下面的地址，然後再試一次。"

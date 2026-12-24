@@ -1,6 +1,7 @@
 description: "Split rule editor: description of the Keep on one provider mode."
 source: "Selected hosts hold their provider longer instead of being moved at the first sign of trouble, so the site changes IP addresses less often mid-session."
 platforms:
+  - android
   - apple
 localizations:
   ar: "يحتفظ المضيفون المحددون بمزودهم مدة أطول بدلًا من نقلهم عند أول بادرة مشكلة، فيقل تغيّر عنوان IP للموقع أثناء الجلسة."
