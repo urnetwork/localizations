@@ -3,6 +3,10 @@ source: "Sign-in only"
 platforms:
   - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "تسجيل الدخول فقط"
   cs: "Jen přihlášení"

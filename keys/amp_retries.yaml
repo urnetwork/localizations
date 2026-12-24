@@ -4,7 +4,7 @@ platforms:
   - linux
   - android
 localizations:
-  ar: "عند فشل الفحص يحاول الوكيل من جديد مع سبب الفشل، حتى 3 مرات."
+  ar: "عند فشل الفحص يحاول الوكيل من جديد مع سبب الفشل، حتى ثلاث مرات."
   cs: "Po neúspěšné kontrole agent využije zjištěnou chybu a zkusí to znovu až třikrát."
   de: "Schlägt eine Prüfung fehl, versucht es der Agent mit dem Fehlerhinweis bis zu dreimal erneut."
   el: "Αν αποτύχει έλεγχος, ο πράκτορας ξαναδοκιμάζει με βάση το σφάλμα έως 3 φορές."
@@ -12,7 +12,7 @@ localizations:
   es: "Si falla una comprobación, el agente usa el error para reintentarlo hasta 3 veces."
   es-419: "Si falla una comprobación, el agente usa el error para reintentarlo hasta 3 veces."
   es-MX: "Si falla una comprobación, el agente usa el error para reintentarlo hasta 3 veces."
-  fa: "اگر بررسی ناموفق باشد عامل با توجه به خطا تا ۳ بار دیگر تلاش می‌کند."
+  fa: "اگر بررسی ناموفق باشد عامل با توجه به خطا تا سه بار دیگر تلاش می‌کند."
   fr: "En cas d’échec du contrôle, l’agent réessaie jusqu’à 3 fois en tenant compte de l’erreur."
   he: "אם בדיקה נכשלת, הסוכן משתמש במידע על התקלה ומנסה שוב עד 3 פעמים."
   hi: "जाँच विफल होने पर एजेंट गलती के आधार पर 3 बार तक फिर कोशिश करता है।"

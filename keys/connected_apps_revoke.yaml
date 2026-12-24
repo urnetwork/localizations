@@ -3,6 +3,10 @@ source: "Revoke data payment"
 platforms:
   - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "إلغاء تفويض دفع البيانات"
   cs: "Odvolat platbu za data"

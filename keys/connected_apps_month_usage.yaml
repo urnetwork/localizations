@@ -3,6 +3,10 @@ source: "{bytes} of paid data in {month}"
 platforms:
   - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 placeholders:
   - name: bytes
     type: string

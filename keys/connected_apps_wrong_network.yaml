@@ -3,6 +3,10 @@ source: "The sign-in is for another network"
 platforms:
   - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "تسجيل الدخول يخص شبكة أخرى"
   cs: "Přihlášení patří k jiné síti"
