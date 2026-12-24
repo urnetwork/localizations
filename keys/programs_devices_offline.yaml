@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Under a program's name in the list: how many of the devices that can run it are offline now."
 source: "{count} devices offline"
 platforms:
+  - linux
   - android
 placeholders:
   - name: count

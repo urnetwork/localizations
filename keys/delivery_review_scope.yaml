@@ -1,6 +1,7 @@
 description: "Models settings for the default independent review of unattended deliveries. The reviewer and mentor are different AI models."
 source: "The reviewer sees only the task, the result and the evidence. It never sees the conversation. While this is on, the mentor skips delivery review."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يرى المراجع المهمة والنتيجة والأدلة فقط. لا يرى المحادثة. عند تفعيل المراجعة، لا يراجع المرشد التسليم."
