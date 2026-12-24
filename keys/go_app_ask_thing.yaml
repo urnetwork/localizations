@@ -1,0 +1,42 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. A question to the person, for anything else. name is the Go app, thing what it wants to use. What that is stands under it."
+source: "{name} wants to use {thing}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  ar: "يريد {name} استخدام {thing}."
+  cs: "{name} chce použít {thing}."
+  de: "{name} möchte {thing} nutzen."
+  el: "{name}: ζητά χρήση του {thing}."
+  en: "{name} wants to use {thing}."
+  es: "{name} quiere usar {thing}."
+  es-419: "{name} quiere usar {thing}."
+  es-MX: "{name} quiere usar {thing}."
+  fa: "{name} می‌خواهد از {thing} استفاده کند."
+  fr: "{name} veut utiliser {thing}."
+  he: "{name} מבקשת להשתמש ב-{thing}."
+  hi: "{name} {thing} का इस्तेमाल करना चाहता है।"
+  id: "{name} ingin menggunakan {thing}."
+  it: "{name} vuole usare {thing}."
+  ja: "{name} が {thing} の使用を求めています。"
+  ko: "{name}이(가) {thing}을(를) 사용하려고 합니다."
+  nl: "{name} wil {thing} gebruiken."
+  pl: "{name} chce użyć {thing}."
+  pt: "{name} quer usar {thing}."
+  pt-BR: "{name} quer usar {thing}."
+  pt-PT: "{name} quer usar {thing}."
+  ru: "{name} хочет использовать {thing}."
+  sv: "{name} vill använda {thing}."
+  sw: "{name} inataka kutumia {thing}."
+  th: "{name} ต้องการใช้ {thing}"
+  tr: "{name}, {thing} öğesini kullanmak istiyor."
+  uk: "{name} хоче використовувати {thing}."
+  vi: "{name} muốn sử dụng {thing}."
+  zh: "{name} 想要使用 {thing}。"
+  zh-HK: "{name} 想使用 {thing}。"

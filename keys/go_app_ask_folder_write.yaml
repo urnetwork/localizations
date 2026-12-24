@@ -1,0 +1,42 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. A question to the person. name is the Go app, thing a folder."
+source: "{name} wants to read and write the folder {thing}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  ar: "يريد {name} قراءة المجلد {thing} والكتابة فيه."
+  cs: "{name} chce číst a měnit složku {thing}."
+  de: "{name} möchte den Ordner {thing} lesen und beschreiben."
+  el: "{name}: ζητά ανάγνωση και εγγραφή στον φάκελο {thing}."
+  en: "{name} wants to read and write the folder {thing}."
+  es: "{name} quiere leer y escribir en la carpeta {thing}."
+  es-419: "{name} quiere leer y escribir en la carpeta {thing}."
+  es-MX: "{name} quiere leer y escribir en la carpeta {thing}."
+  fa: "{name} می‌خواهد پوشهٔ {thing} را بخواند و در آن بنویسد."
+  fr: "{name} veut lire et modifier le dossier {thing}."
+  he: "{name} מבקשת לקרוא ולכתוב בתיקייה {thing}."
+  hi: "{name} फ़ोल्डर {thing} को पढ़ना और उसमें लिखना चाहता है।"
+  id: "{name} ingin membaca dan menulis folder {thing}."
+  it: "{name} vuole leggere e scrivere nella cartella {thing}."
+  ja: "{name} がフォルダ {thing} の読み書きを求めています。"
+  ko: "{name}이(가) {thing} 폴더를 읽고 쓰려고 합니다."
+  nl: "{name} wil de map {thing} lezen en beschrijven."
+  pl: "{name} chce czytać i zmieniać folder {thing}."
+  pt: "{name} quer ler e gravar na pasta {thing}."
+  pt-BR: "{name} quer ler e gravar na pasta {thing}."
+  pt-PT: "{name} quer ler e escrever na pasta {thing}."
+  ru: "{name} хочет читать и изменять папку {thing}."
+  sv: "{name} vill läsa och skriva i mappen {thing}."
+  sw: "{name} inataka kusoma na kuandika folda {thing}."
+  th: "{name} ต้องการอ่านและเขียนโฟลเดอร์ {thing}"
+  tr: "{name}, {thing} klasörünü okumak ve değiştirmek istiyor."
+  uk: "{name} хоче читати й змінювати папку {thing}."
+  vi: "{name} muốn đọc và ghi thư mục {thing}."
+  zh: "{name} 想要读写文件夹 {thing}。"
+  zh-HK: "{name} 想讀寫資料夾 {thing}。"

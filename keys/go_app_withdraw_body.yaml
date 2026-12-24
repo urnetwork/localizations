@@ -1,0 +1,40 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What that does, while name does not run."
+source: "{name} asks again the next time it needs this."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "سيسأل {name} مجددًا في المرة القادمة التي يحتاج فيها إلى هذا."
+  cs: "{name} se zeptá znovu, až to bude potřeba."
+  de: "{name} fragt wieder, wenn das nächste Mal etwas davon gebraucht wird."
+  el: "{name}: θα ρωτήσει ξανά την επόμενη φορά που θα το χρειαστεί."
+  en: "{name} asks again the next time it needs this."
+  es: "{name} volverá a preguntar la próxima vez que lo necesite."
+  es-419: "{name} volverá a preguntar la próxima vez que lo necesite."
+  es-MX: "{name} volverá a preguntar la próxima vez que lo necesite."
+  fa: "{name} دفعهٔ بعد که به این نیاز داشته باشد دوباره می‌پرسد."
+  fr: "{name} redemandera la prochaine fois que ce sera nécessaire."
+  he: "{name} תשאל שוב בפעם הבאה שזה יידרש."
+  hi: "{name} अगली बार ज़रूरत होने पर फिर पूछता है।"
+  id: "{name} akan bertanya lagi saat berikutnya memerlukan ini."
+  it: "{name} lo chiederà di nuovo la prossima volta che serve."
+  ja: "{name} は次に必要になると、また確認を求めます。"
+  ko: "{name}이(가) 다음에 필요할 때 다시 묻습니다."
+  nl: "{name} vraagt het opnieuw als het weer nodig is."
+  pl: "{name} zapyta ponownie, gdy będzie to potrzebne."
+  pt: "{name} pergunta de novo na próxima vez que isto for necessário."
+  pt-BR: "{name} pergunta de novo na próxima vez que isto for necessário."
+  pt-PT: "{name} pergunta de novo da próxima vez que isto for necessário."
+  ru: "{name} спросит снова, когда это понадобится."
+  sv: "{name} frågar igen nästa gång det behövs."
+  sw: "{name} itauliza tena itakapohitaji hii."
+  th: "{name} จะถามอีกครั้งเมื่อต้องใช้ครั้งต่อไป"
+  tr: "{name} buna tekrar ihtiyaç duyduğunda yeniden sorar."
+  uk: "{name} запитає знову, коли це знадобиться."
+  vi: "{name} sẽ hỏi lại vào lần tới khi cần."
+  zh: "{name} 下次需要时会再次询问。"
+  zh-HK: "{name} 下次需要時會再次詢問。"
