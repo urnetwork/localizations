@@ -1,4 +1,4 @@
-description: "App top200: status headline for a network whose Top 200 binding is on record and starts later than the next settlement epoch. {epoch} is the epoch's number, {date} an estimated local date without a time. 'Spot' is the word of claim_your_spot"
+description: "App top200: status headline for a network whose Top 200 binding is on record and starts later than the next settlement epoch. {epoch} is the epoch's number, {date} an estimated local date without a time; a Russian date ends in a period itself, so it can't end the sentence. 'Spot' is the word of claim_your_spot"
 source: "Your spot starts with epoch {epoch}, around {date}."
 platforms:
   - site
@@ -12,5 +12,5 @@ localizations:
   de: "Dein Platz beginnt mit Epoche {epoch}, etwa am {date}."
   en: "Your spot starts with epoch {epoch}, around {date}."
   es: "Tu puesto empieza con la época {epoch}, aproximadamente el {date}."
-  ru: "Ваше место начнёт действовать с эпохи {epoch}, примерно {date}."
+  ru: "Ваше место начнёт действовать примерно {date}, с эпохи {epoch}."
   zh: "您的席位从第 {epoch} 个纪元开始生效，大约在 {date}。"

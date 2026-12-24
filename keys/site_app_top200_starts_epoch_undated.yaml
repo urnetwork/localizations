@@ -1,0 +1,14 @@
+description: "App top200: site_app_top200_starts_epoch while the epoch's date isn't known. {epoch} is the epoch's number"
+source: "Your spot starts with epoch {epoch}."
+platforms:
+  - site
+placeholders:
+  - name: epoch
+    type: string
+localizations:
+  ar: "يبدأ مكانك مع الحقبة {epoch}."
+  de: "Dein Platz beginnt mit Epoche {epoch}."
+  en: "Your spot starts with epoch {epoch}."
+  es: "Tu puesto empieza con la época {epoch}."
+  ru: "Ваше место начнёт действовать с эпохи {epoch}."
+  zh: "您的席位从第 {epoch} 个纪元开始生效。"
