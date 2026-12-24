@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: what the plan that a member asks an admin for is needed for, under the plan's name: enclaves, private servers the network runs for its agents."
 source: "For enclaves"
 platforms:
+  - linux
   - android
   - site
 localizations:

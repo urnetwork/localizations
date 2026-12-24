@@ -1,6 +1,7 @@
 description: "The suspended storage notice offers the existing local storage migration wizard. The command placeholder is a literal command to run on the user's computer."
 source: "These files are read-only. To move them to local storage islands, run {command} on your computer."
 platforms:
+  - linux
   - android
   - site
 placeholders:

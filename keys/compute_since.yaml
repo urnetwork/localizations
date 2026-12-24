@@ -1,6 +1,7 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the all-time total: the day of the network's first charge, {day} (the phone's words for a date)."
 source: "Since {day}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: day

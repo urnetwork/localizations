@@ -1,6 +1,7 @@
 description: "Price per decimal gigabyte, used within the existing monthly price label. The amount includes the currency."
 source: "{amount}/GB"
 platforms:
+  - linux
   - android
   - site
 placeholders:
