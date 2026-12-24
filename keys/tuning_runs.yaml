@@ -2,6 +2,7 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Runs: {done} of about {total}"
 platforms:
   - android
+  - site
 placeholders:
   - name: done
     type: string
