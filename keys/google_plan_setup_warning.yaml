@@ -2,6 +2,8 @@ description: "Android account plans and the Google AI connection screen. Runs Go
 source: "Runs Google’s install command in your enclave."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "ينفذ أمر تثبيت Google في حاويتك المعزولة."
   cs: "Spustí instalační příkaz Googlu ve vaší enklávě."

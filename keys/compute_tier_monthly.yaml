@@ -3,6 +3,8 @@ source: "{amount} compute credits each month"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

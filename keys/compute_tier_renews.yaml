@@ -3,6 +3,8 @@ source: "Renews {date}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

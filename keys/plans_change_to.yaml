@@ -2,6 +2,8 @@ description: "Android account plans replacement confirmation. New account · {ac
 source: "New account · {account}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

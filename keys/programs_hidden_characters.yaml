@@ -3,6 +3,8 @@ source: "{count} characters you can’t see"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

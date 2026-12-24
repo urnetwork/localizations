@@ -2,6 +2,8 @@ description: "The confirm before a cloud machine is deleted, and a refusal: the 
 source: "Your network’s storage is on it. Move or export the storage first."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يوجد تخزين شبكتك على هذا الجهاز. انقله أو صدّره أولًا."
   cs: "Je na něm úložiště vaší sítě. Nejprve je přesuňte nebo exportujte."
