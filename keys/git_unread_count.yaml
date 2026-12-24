@@ -1,0 +1,107 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. Under the lists: entries a newer version wrote, {count} of them."
+source: "This version can’t read {count} entries. Update URnetwork."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا توجد إدخالات لا يستطيع هذا الإصدار قراءتها."
+    one: "يوجد إدخال واحد لا يستطيع هذا الإصدار قراءته. حدّث URnetwork."
+    two: "يوجد إدخالان لا يستطيع هذا الإصدار قراءتهما. حدّث URnetwork."
+    few: "توجد {count} إدخالات لا يستطيع هذا الإصدار قراءتها. حدّث URnetwork."
+    many: "يوجد {count} إدخالًا لا يستطيع هذا الإصدار قراءتها. حدّث URnetwork."
+    other: "يوجد {count} إدخال لا يستطيع هذا الإصدار قراءتها. حدّث URnetwork."
+  cs:
+    one: "Tato verze neumí přečíst {count} záznam. Aktualizujte URnetwork."
+    few: "Tato verze neumí přečíst {count} záznamy. Aktualizujte URnetwork."
+    many: "Tato verze neumí přečíst {count} záznamu. Aktualizujte URnetwork."
+    other: "Tato verze neumí přečíst {count} záznamů. Aktualizujte URnetwork."
+  de:
+    one: "Diese Version kann {count} Eintrag nicht lesen. Aktualisiere URnetwork."
+    other: "Diese Version kann {count} Einträge nicht lesen. Aktualisiere URnetwork."
+  el:
+    one: "Αυτή η έκδοση δεν μπορεί να διαβάσει {count} καταχώριση. Ενημερώστε το URnetwork."
+    other: "Αυτή η έκδοση δεν μπορεί να διαβάσει {count} καταχωρίσεις. Ενημερώστε το URnetwork."
+  en:
+    one: "This version can’t read {count} entry. Update URnetwork."
+    other: "This version can’t read {count} entries. Update URnetwork."
+  es:
+    one: "Esta versión no puede leer {count} entrada. Actualiza URnetwork."
+    other: "Esta versión no puede leer {count} entradas. Actualiza URnetwork."
+  es-419:
+    one: "Esta versión no puede leer {count} entrada. Actualiza URnetwork."
+    other: "Esta versión no puede leer {count} entradas. Actualiza URnetwork."
+  es-MX:
+    one: "Esta versión no puede leer {count} entrada. Actualiza URnetwork."
+    other: "Esta versión no puede leer {count} entradas. Actualiza URnetwork."
+  fa:
+    one: "این نسخه نمی‌تواند {count} مورد را بخواند. URnetwork را به‌روزرسانی کنید."
+    other: "این نسخه نمی‌تواند {count} مورد را بخواند. URnetwork را به‌روزرسانی کنید."
+  fr:
+    one: "Cette version ne peut pas lire {count} entrée. Mettez URnetwork à jour."
+    other: "Cette version ne peut pas lire {count} entrées. Mettez URnetwork à jour."
+  he:
+    one: "יש רשומה אחת שהגרסה הזאת לא יכולה לקרוא. יש לעדכן את URnetwork."
+    two: "יש {count} רשומות שהגרסה הזאת לא יכולה לקרוא. יש לעדכן את URnetwork."
+    many: "יש {count} רשומות שהגרסה הזאת לא יכולה לקרוא. יש לעדכן את URnetwork."
+    other: "יש {count} רשומות שהגרסה הזאת לא יכולה לקרוא. יש לעדכן את URnetwork."
+  hi:
+    one: "यह संस्करण {count} एंट्री नहीं पढ़ सकता। URnetwork अपडेट करें।"
+    other: "यह संस्करण {count} एंट्री नहीं पढ़ सकता। URnetwork अपडेट करें।"
+  id:
+    other: "Versi ini tidak dapat membaca {count} entri. Perbarui URnetwork."
+  it:
+    one: "Questa versione non può leggere {count} voce. Aggiorna URnetwork."
+    other: "Questa versione non può leggere {count} voci. Aggiorna URnetwork."
+  ja:
+    other: "このバージョンでは {count} 件の項目を読み取れません。URnetwork を更新してください。"
+  ko:
+    other: "이 버전에서는 항목 {count}개를 읽을 수 없습니다. URnetwork를 업데이트하세요."
+  nl:
+    one: "Deze versie kan {count} item niet lezen. Werk URnetwork bij."
+    other: "Deze versie kan {count} items niet lezen. Werk URnetwork bij."
+  pl:
+    one: "Ta wersja nie może odczytać {count} wpisu. Zaktualizuj URnetwork."
+    few: "Ta wersja nie może odczytać {count} wpisów. Zaktualizuj URnetwork."
+    many: "Ta wersja nie może odczytać {count} wpisów. Zaktualizuj URnetwork."
+    other: "Ta wersja nie może odczytać {count} wpisu. Zaktualizuj URnetwork."
+  pt:
+    one: "Esta versão não consegue ler {count} entrada. Atualize o URnetwork."
+    other: "Esta versão não consegue ler {count} entradas. Atualize o URnetwork."
+  pt-BR:
+    one: "Esta versão não consegue ler {count} entrada. Atualize o URnetwork."
+    other: "Esta versão não consegue ler {count} entradas. Atualize o URnetwork."
+  pt-PT:
+    one: "Esta versão não consegue ler {count} entrada. Atualize o URnetwork."
+    other: "Esta versão não consegue ler {count} entradas. Atualize o URnetwork."
+  ru:
+    one: "Эта версия не может прочитать {count} запись. Обновите URnetwork."
+    few: "Эта версия не может прочитать {count} записи. Обновите URnetwork."
+    many: "Эта версия не может прочитать {count} записей. Обновите URnetwork."
+    other: "Эта версия не может прочитать {count} записи. Обновите URnetwork."
+  sv:
+    one: "Den här versionen kan inte läsa {count} post. Uppdatera URnetwork."
+    other: "Den här versionen kan inte läsa {count} poster. Uppdatera URnetwork."
+  sw:
+    one: "Toleo hili haliwezi kusoma ingizo {count}. Sasisha URnetwork."
+    other: "Toleo hili haliwezi kusoma maingizo {count}. Sasisha URnetwork."
+  th:
+    other: "เวอร์ชันนี้อ่าน {count} รายการไม่ได้ อัปเดต URnetwork"
+  tr:
+    one: "Bu sürüm {count} kaydı okuyamıyor. URnetwork’ü güncelle."
+    other: "Bu sürüm {count} kaydı okuyamıyor. URnetwork’ü güncelle."
+  uk:
+    one: "Ця версія не може прочитати {count} запис. Оновіть URnetwork."
+    few: "Ця версія не може прочитати {count} записи. Оновіть URnetwork."
+    many: "Ця версія не може прочитати {count} записів. Оновіть URnetwork."
+    other: "Ця версія не може прочитати {count} запису. Оновіть URnetwork."
+  vi:
+    other: "Phiên bản này không đọc được {count} mục. Hãy cập nhật URnetwork."
+  zh:
+    other: "此版本无法读取 {count} 个条目。请更新 URnetwork。"
+  zh-HK:
+    other: "此版本無法讀取 {count} 個項目。請更新 URnetwork。"
