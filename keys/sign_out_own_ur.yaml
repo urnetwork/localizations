@@ -3,6 +3,9 @@ source: "The ur you installed on this computer runs Burner and Bot, so this comp
 platforms:
   - windows
   - linux
+placeholders:
+  - name: command
+    type: string
 localizations:
   ar: "يُشغّل ur الذي ثبّتَّه على هذا الكمبيوتر Burner وBot، لذا يبقى هذا الكمبيوتر أحد أجهزتك. وتبقى مفاتيحه وما يخزّنه هنا، ويستمر ur في العمل. لإخراج هذا الكمبيوتر من شبكتك، شغّل {command}."
   cs: "Burner a Bot na tomto počítači spouští ur, které jste si sem nainstalovali, takže tento počítač zůstává jedním z vašich zařízení. Jeho klíče a to, co ukládá, zůstanou zde a ur poběží dál. Chcete-li tento počítač odebrat ze své sítě, spusťte {command}."
