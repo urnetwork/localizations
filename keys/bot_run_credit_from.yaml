@@ -2,6 +2,7 @@ description: "Under bot_run_model_stopped, where the network's credit ran out an
 source: "{person} can add credit."
 platforms:
   - android
+  - windows
 placeholders:
   - name: person
     type: string

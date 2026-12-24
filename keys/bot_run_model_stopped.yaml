@@ -2,6 +2,7 @@ description: "Title of the question that a run asks when a call to its AI model 
 source: "{model} couldn’t answer"
 platforms:
   - android
+  - windows
 placeholders:
   - name: model
     type: string
