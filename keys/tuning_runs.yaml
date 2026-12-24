@@ -3,6 +3,7 @@ source: "Runs: {done} of about {total}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: done
     type: string

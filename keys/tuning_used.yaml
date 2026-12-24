@@ -3,6 +3,7 @@ source: "Used {used} of {limit}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: used
     type: string

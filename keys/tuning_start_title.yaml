@@ -3,6 +3,7 @@ source: "Tune {model}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: model
     type: string

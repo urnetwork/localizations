@@ -2,6 +2,10 @@ description: "What calls on a provider key cost, which is worked out on the devi
 source: "About {amount}"
 platforms:
   - android
+  - windows
+placeholders:
+  - name: amount
+    type: string
 localizations:
   ar: "نحو {amount}"
   cs: "Přibližně {amount}"

@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "Git hosts send a check to this address, so it must receive mail."
 platforms:
   - android
+  - windows
 localizations:
   ar: "ترسل خوادم Git رسالة تحقق إلى هذا العنوان، لذا يجب أن يستقبل البريد."
   cs: "Servery Git na tuto adresu posílají ověřovací zprávu, takže musí přijímat poštu."

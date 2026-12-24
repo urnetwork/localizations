@@ -3,6 +3,7 @@ source: "Sent {day}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: day
     type: string

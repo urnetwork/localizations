@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "Git hosts are reached by SSH only. Write the address as git@host:owner/name."
 platforms:
   - android
+  - windows
 localizations:
   ar: "لا يمكن الوصول إلى خوادم Git إلا عبر SSH. اكتب العنوان بالشكل git@host:owner/name."
   cs: "K serverům Git se připojuje jen přes SSH. Napište adresu jako git@host:owner/name."

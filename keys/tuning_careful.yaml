@@ -3,6 +3,7 @@ source: "{solved} of {runs}, before {before}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: solved
     type: string

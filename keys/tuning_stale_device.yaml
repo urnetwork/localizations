@@ -3,6 +3,7 @@ source: "Your settings for {model} were last changed on a device you removed, so
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: model
     type: string

@@ -3,6 +3,7 @@ source: "About {value}, at most {most}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: value
     type: string

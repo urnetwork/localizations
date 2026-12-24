@@ -3,6 +3,7 @@ source: "Each call counts toward the limits of {plan}."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: plan
     type: string

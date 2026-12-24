@@ -3,6 +3,7 @@ source: "Your settings from {day}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: day
     type: string

@@ -2,6 +2,7 @@ description: "The page a device shows in place of the sign-in screen after the p
 source: "{count} sessions here have work that isn’t saved anywhere else. It goes too."
 platforms:
   - android
+  - windows
 placeholders:
   - name: count
     type: int

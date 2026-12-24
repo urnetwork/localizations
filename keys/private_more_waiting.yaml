@@ -3,6 +3,7 @@ source: "{count} more waiting"
 platforms:
   - android
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: count
