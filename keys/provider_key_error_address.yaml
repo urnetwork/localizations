@@ -3,6 +3,9 @@ source: "Enter a full address with a name, such as {example}."
 platforms:
   - android
   - windows
+placeholders:
+  - name: example
+    type: string
 localizations:
   ar: "أدخل عنوانًا كاملاً باسم، مثل {example}."
   cs: "Zadejte úplnou adresu s názvem, například {example}."

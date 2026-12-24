@@ -3,6 +3,9 @@ source: "{provider} gave no list of models. Add them by name."
 platforms:
   - android
   - windows
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "لم يقدّم {provider} قائمة بالنماذج. أضفها بالاسم."
   cs: "{provider} neposlal seznam modelů. Přidejte je podle názvu."

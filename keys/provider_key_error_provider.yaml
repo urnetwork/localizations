@@ -3,6 +3,9 @@ source: "{provider} couldn’t check the key. Try again later."
 platforms:
   - android
   - windows
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "لم يتمكن {provider} من التحقق من المفتاح. أعد المحاولة لاحقًا."
   cs: "{provider} nemohl klíč ověřit. Zkuste to později."

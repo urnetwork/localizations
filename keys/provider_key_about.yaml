@@ -3,6 +3,9 @@ source: "About {amount}"
 platforms:
   - android
   - windows
+placeholders:
+  - name: amount
+    type: string
 localizations:
   ar: "نحو {amount}"
   cs: "Přibližně {amount}"

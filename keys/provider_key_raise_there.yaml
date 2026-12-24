@@ -3,6 +3,9 @@ source: "Raise it at {provider}"
 platforms:
   - android
   - windows
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "ارفعه لدى {provider}"
   cs: "Zvýšit ho u {provider}"

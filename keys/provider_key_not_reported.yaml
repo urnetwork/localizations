@@ -3,6 +3,9 @@ source: "Not reported: {count}"
 platforms:
   - android
   - windows
+placeholders:
+  - name: count
+    type: string
 localizations:
   ar: "لم يُبلَّغ عنها: {count}"
   cs: "Nenahlášeno: {count}"
