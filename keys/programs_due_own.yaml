@@ -1,7 +1,11 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A choice: the time limit that the program itself sets."
 source: "The program’s own"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "المهلة المحددة في البرنامج"
   cs: "Termín z programu"

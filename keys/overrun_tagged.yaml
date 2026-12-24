@@ -2,6 +2,9 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Tagged device"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جهاز بعلامة"
   cs: "Označené zařízení"

@@ -2,6 +2,9 @@ description: "Android account plans and the Google AI connection screen. Sandbox
 source: "Sandbox {status}"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: status
     type: string

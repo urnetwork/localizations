@@ -1,7 +1,11 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. About a problem a program found: it stops a git branch from being merged."
 source: "Holds a branch back"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تمنع دمج أحد الفروع"
   cs: "Blokuje větev"

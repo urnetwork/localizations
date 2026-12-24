@@ -1,7 +1,11 @@
 description: "Android Programs gallery and install review. Unsupported."
 source: "Unsupported"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "غير مدعوم"
   cs: "Nepodporováno"

@@ -1,7 +1,11 @@
 description: "Android Programs, T13 through T18. USD per run"
 source: "USD per run"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "دولار لكل تشغيل"
   cs: "USD za spuštění"

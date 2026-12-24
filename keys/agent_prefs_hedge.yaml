@@ -2,6 +2,9 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Hedge slow first tokens"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "طلب موازٍ عند بطء الكلمات الأولى"
   cs: "Souběžný dotaz při pomalém začátku"

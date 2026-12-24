@@ -2,6 +2,9 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Device ceiling"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "سقف الجهاز"
   cs: "Strop zařízení"

@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Passing."
 source: "Passing"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "ناجح"
   cs: "Prochází"

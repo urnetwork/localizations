@@ -1,7 +1,11 @@
 description: "Android Programs gallery and install review. Checks."
 source: "Checks"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "الفحوصات"
   cs: "Kontroly"

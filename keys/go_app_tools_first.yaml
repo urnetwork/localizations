@@ -1,0 +1,39 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Before the first build here: how much is downloaded once. size is such as “62 MB”."
+source: "The first build here downloads the build tools once: {size}."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يُنزّل البناء الأول هنا أدوات البناء مرة واحدة: {size}."
+  cs: "První sestavení tady jednorázově stáhne nástroje: {size}."
+  de: "Der erste Build hier lädt die Build-Werkzeuge einmal herunter: {size}."
+  el: "Η πρώτη δημιουργία εδώ κατεβάζει τα εργαλεία μία φορά: {size}."
+  en: "The first build here downloads the build tools once: {size}."
+  es: "La primera compilación aquí descarga las herramientas una sola vez: {size}."
+  es-419: "La primera compilación aquí descarga las herramientas una sola vez: {size}."
+  es-MX: "La primera compilación aquí descarga las herramientas una sola vez: {size}."
+  fa: "نخستین ساخت در اینجا ابزارهای ساخت را یک بار بارگیری می‌کند: {size}."
+  fr: "La première compilation ici télécharge les outils une seule fois : {size}."
+  he: "הבנייה הראשונה כאן מורידה את כלי הבנייה פעם אחת: {size}."
+  hi: "यहाँ पहला बिल्ड, बिल्ड टूल एक बार डाउनलोड करता है: {size}।"
+  id: "Pembangunan pertama di sini mengunduh alat pembangun satu kali: {size}."
+  it: "La prima compilazione qui scarica gli strumenti una volta sola: {size}."
+  ja: "最初のビルドでは、ビルドツールを一度だけダウンロードします: {size}。"
+  ko: "여기서 처음 빌드할 때 빌드 도구를 한 번 다운로드합니다: {size}."
+  nl: "De eerste keer bouwen worden hier eenmalig de bouwtools gedownload: {size}."
+  pl: "Pierwsze budowanie jednorazowo pobiera tu narzędzia: {size}."
+  pt: "A primeira compilação aqui baixa as ferramentas uma única vez: {size}."
+  pt-BR: "A primeira compilação aqui baixa as ferramentas uma única vez: {size}."
+  pt-PT: "A primeira compilação aqui transfere as ferramentas uma única vez: {size}."
+  ru: "Первая сборка здесь один раз загружает инструменты: {size}."
+  sv: "Det första bygget här hämtar byggverktygen en gång: {size}."
+  sw: "Ujenzi wa kwanza hapa hupakua zana za kujenga mara moja: {size}."
+  th: "การบิลด์ครั้งแรกที่นี่จะดาวน์โหลดเครื่องมือบิลด์หนึ่งครั้ง: {size}"
+  tr: "Buradaki ilk derleme, derleme araçlarını bir kez indirir: {size}."
+  uk: "Перше збирання тут один раз завантажує інструменти: {size}."
+  vi: "Lần dựng đầu tiên ở đây tải xuống công cụ dựng một lần: {size}."
+  zh: "首次在这里构建时会下载一次构建工具：{size}。"
+  zh-HK: "首次在這裡建置時會下載一次建置工具：{size}。"

@@ -1,7 +1,11 @@
 description: "Android Programs, T13 through T18. Add to programs"
 source: "Add to programs"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "إضافة إلى البرامج"
   cs: "Přidat mezi programy"

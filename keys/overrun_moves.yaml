@@ -2,6 +2,9 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{model} moves to {target}"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

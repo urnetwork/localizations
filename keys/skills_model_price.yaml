@@ -1,7 +1,11 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A model's price: the amount for a million tokens sent to it, then for a million it writes, for example \"$3 in, $15 out per million tokens\"."
 source: "{input} in, {output} out per million tokens"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: input
     type: string

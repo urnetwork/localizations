@@ -1,7 +1,11 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Explains the function \"A smaller program for a goal\" before the member uses it."
 source: "A model picks the agents and the instructions the goal needs. You review it first."
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يختار نموذج الوكلاء والتعليمات التي يحتاج إليها الهدف. وتراجعه أنت أولًا."
   cs: "Model vybere agenty a pokyny, které cíl potřebuje. Nejdřív to zkontrolujete vy."

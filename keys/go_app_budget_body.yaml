@@ -1,0 +1,39 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. On the sheet where the amount is typed."
+source: "What {name} may spend in a day on AI models, web search and enclaves. It comes out of your balance."
+platforms:
+  - android
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "ما يمكن أن ينفقه {name} في اليوم على نماذج الذكاء الاصطناعي والبحث في الويب والبيئات المعزولة. يُخصم من رصيدك."
+  cs: "Kolik smí {name} za den utratit za modely AI, hledání na webu a enklávy. Hradí se z vašeho zůstatku."
+  de: "Was {name} an einem Tag für KI-Modelle, Websuche und Enklaven ausgeben darf. Es kommt aus deinem Guthaben."
+  el: "Πόσα μπορεί να ξοδεύει {name} την ημέρα σε μοντέλα AI, αναζήτηση στον ιστό και enclave. Αφαιρούνται από το υπόλοιπό σας."
+  en: "What {name} may spend in a day on AI models, web search and enclaves. It comes out of your balance."
+  es: "Lo que {name} puede gastar al día en modelos de IA, búsqueda web y enclaves. Sale de tu saldo."
+  es-419: "Lo que {name} puede gastar al día en modelos de IA, búsqueda web y enclaves. Sale de tu saldo."
+  es-MX: "Lo que {name} puede gastar al día en modelos de IA, búsqueda web y enclaves. Sale de tu saldo."
+  fa: "مبلغی که {name} می‌تواند در روز برای مدل‌های هوش مصنوعی، جستجوی وب و محفظه‌های امن خرج کند. از موجودی شما برداشته می‌شود."
+  fr: "Ce que {name} peut dépenser par jour en modèles d’IA, recherche web et enclaves. C’est prélevé sur votre solde."
+  he: "כמה {name} יכולה להוציא ביום על מודלים של AI, חיפוש באינטרנט ומובלעות. זה יורד מהיתרה שלך."
+  hi: "{name} एक दिन में AI मॉडल, वेब खोज और एन्क्लेव पर कितना खर्च कर सकता है। यह आपके बैलेंस से जाता है।"
+  id: "Jumlah yang boleh dibelanjakan {name} dalam sehari untuk model AI, pencarian web, dan enklave. Diambil dari saldo Anda."
+  it: "Quanto {name} può spendere al giorno in modelli di IA, ricerca web ed enclave. Viene dal tuo saldo."
+  ja: "{name} が AI モデル、Web 検索、エンクレーブに 1 日に使える額です。あなたの残高から支払われます。"
+  ko: "{name}이(가) 하루에 AI 모델, 웹 검색, 엔클레이브에 쓸 수 있는 금액입니다. 잔액에서 사용됩니다."
+  nl: "Wat {name} per dag mag uitgeven aan AI-modellen, zoeken op het web en enclaves. Het gaat van je saldo af."
+  pl: "Ile {name} może wydać dziennie na modele AI, wyszukiwanie w internecie i enklawy. Kwota pochodzi z Twojego salda."
+  pt: "Quanto {name} pode gastar por dia com modelos de IA, busca na web e enclaves. Sai do seu saldo."
+  pt-BR: "Quanto {name} pode gastar por dia com modelos de IA, busca na web e enclaves. Sai do seu saldo."
+  pt-PT: "Quanto {name} pode gastar por dia em modelos de IA, pesquisa web e enclaves. Sai do seu saldo."
+  ru: "Сколько {name} может тратить в день на модели ИИ, поиск в интернете и анклавы. Списывается с вашего баланса."
+  sv: "Vad {name} får spendera per dag på AI-modeller, webbsökning och enklaver. Det tas från ditt saldo."
+  sw: "Kiasi ambacho {name} inaweza kutumia kwa siku kwenye miundo ya AI, utafutaji wa wavuti na enclave. Hutoka kwenye salio lako."
+  th: "จำนวนเงินที่ {name} ใช้ได้ต่อวันสำหรับโมเดล AI การค้นหาเว็บ และเอนเคลฟ โดยหักจากยอดคงเหลือของคุณ"
+  tr: "{name} uygulamasının yapay zekâ modellerine, web aramasına ve enclave’lere bir günde harcayabileceği tutar. Bakiyenizden alınır."
+  uk: "Скільки {name} може витрачати на день на моделі ШІ, пошук в інтернеті й анклави. Списується з вашого балансу."
+  vi: "Số tiền {name} được chi mỗi ngày cho mô hình AI, tìm kiếm web và vùng bảo mật. Tiền được trừ từ số dư của bạn."
+  zh: "{name} 每天可以在 AI 模型、网络搜索和飞地上花费的金额。费用从你的余额中扣除。"
+  zh-HK: "{name} 每天可以在 AI 模型、網絡搜尋和安全飛地上花費的金額。費用從你的餘額扣除。"

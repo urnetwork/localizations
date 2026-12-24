@@ -1,7 +1,11 @@
 description: "Android Programs T18, standing thread approval. Update the pull request"
 source: "Update the pull request"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تحديث طلب السحب"
   cs: "Aktualizovat žádost o začlenění"

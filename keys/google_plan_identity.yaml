@@ -2,6 +2,9 @@ description: "Android account plans and the Google AI connection screen. Signed 
 source: "Signed in as {account}"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

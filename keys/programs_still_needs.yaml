@@ -1,7 +1,11 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Why a program can't start yet: what is still missing, for example \"Still needed: GitHub, a repository\"."
 source: "Still needed: {text}"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: text
     type: string

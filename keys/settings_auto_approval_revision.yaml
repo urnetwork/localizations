@@ -3,9 +3,9 @@ source: "{locale}, revision {revision}"
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: locale

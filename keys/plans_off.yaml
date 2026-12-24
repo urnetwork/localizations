@@ -2,6 +2,9 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "Your network’s policy turned this plan off."
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "أوقفت سياسة شبكتك هذه الخطة."
   cs: "Zásady vaší sítě tento tarif vypnuly."

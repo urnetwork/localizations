@@ -1,7 +1,11 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A step while a skill is being imported: the machine is prepared for it."
 source: "Setting up"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ الإعداد"
   cs: "Probíhá nastavení"

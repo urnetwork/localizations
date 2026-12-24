@@ -1,7 +1,11 @@
 description: "Program parallel attempts, confirmation. Future runs."
 source: "Saves a new version for future runs. Parallel attempts need a test to choose the result and enough budget for every attempt."
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يُحفظ إصدار جديد للتشغيلات القادمة. تتطلب المحاولات المتوازية اختبارًا لاختيار النتيجة وميزانية تكفي لكل المحاولات."
   cs: "Uloží se nová verze pro příští spuštění. Souběžné pokusy vyžadují test pro výběr výsledku a dostatek prostředků na všechny pokusy."

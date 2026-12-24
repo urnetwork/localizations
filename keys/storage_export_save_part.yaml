@@ -1,0 +1,14 @@
+description: "Account > Storage on ur.io/app, on the free plan, where the browser itself holds the network's storage, Export: saves the export's next file, its {number}th"
+source: "Save part {number}"
+platforms:
+  - site
+placeholders:
+  - name: number
+    type: int
+localizations:
+  ar: "حفظ الجزء {number}"
+  de: "Teil {number} speichern"
+  en: "Save part {number}"
+  es: "Guardar parte {number}"
+  ru: "Сохранить часть {number}"
+  zh: "保存第 {number} 部分"

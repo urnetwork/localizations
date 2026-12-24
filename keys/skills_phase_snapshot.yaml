@@ -1,7 +1,11 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A step while a skill is being imported: the prepared machine's state is saved, so later runs start fast."
 source: "Keeping its setup"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ حفظ الإعداد"
   cs: "Zachování nastavení"

@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Measured on."
 source: "Measured on"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "قيس على"
   cs: "Měřeno na úlohách"

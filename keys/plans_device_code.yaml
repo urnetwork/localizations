@@ -2,6 +2,9 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "Open {address} in any browser and enter this code:"
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: address
     type: string

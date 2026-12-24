@@ -2,6 +2,9 @@ description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of
 source: "Waits until you finish editing {path}."
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: path
     type: string

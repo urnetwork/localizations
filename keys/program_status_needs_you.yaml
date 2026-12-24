@@ -3,6 +3,9 @@ source: "Needs you ({count})"
 platforms:
   - linux
   - android
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: string

@@ -1,7 +1,11 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Sharing a program by link: the heading over the choice between the member's own network and anyone with the link."
 source: "Who can open it"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "من يمكنه فتحه"
   cs: "Kdo ho může otevřít"

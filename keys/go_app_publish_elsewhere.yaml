@@ -1,0 +1,38 @@
+description: "Go apps on the web page ur.io/app (T13 and T73 to T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds and runs. \"Go\" is the name of the language, ur.io the name of the site and URnetwork the name of the app; keep them. A Go app that runs in the page asked to publish a web address, which a browser can't do. devices is one name or more of the person's own devices, already joined with \"or\", such as \"nas or dana-laptop\"."
+source: "A page in a browser can’t publish. {devices} can."
+platforms:
+  - site
+placeholders:
+  - name: devices
+    type: string
+localizations:
+  ar: "لا يمكن النشر من صفحة في متصفح. يمكن ذلك من {devices}."
+  cs: "Stránka v prohlížeči zveřejňovat nemůže. Jde to na zařízení {devices}."
+  de: "Eine Seite in einem Browser kann nicht veröffentlichen. Auf {devices} geht es."
+  el: "Μια σελίδα σε πρόγραμμα περιήγησης δεν μπορεί να δημοσιεύσει. Γίνεται από {devices}."
+  en: "A page in a browser can’t publish. {devices} can."
+  es: "Una página en un navegador no puede publicar. Se puede desde {devices}."
+  es-419: "Una página en un navegador no puede publicar. Se puede desde {devices}."
+  es-MX: "Una página en un navegador no puede publicar. Se puede desde {devices}."
+  fa: "صفحه‌ای در مرورگر نمی‌تواند منتشر کند. این کار از {devices} شدنی است."
+  fr: "Une page dans un navigateur ne peut pas publier. C’est possible depuis {devices}."
+  he: "דף בדפדפן לא יכול לפרסם. אפשר לעשות זאת מ-{devices}."
+  hi: "ब्राउज़र का पेज प्रकाशित नहीं कर सकता। यह {devices} से हो सकता है।"
+  id: "Halaman di browser tidak dapat menerbitkan. Ini bisa dilakukan dari {devices}."
+  it: "Una pagina in un browser non può pubblicare. Si può fare da {devices}."
+  ja: "ブラウザのページからは公開できません。{devices} からは公開できます。"
+  ko: "브라우저의 페이지에서는 게시할 수 없습니다. {devices}에서는 게시할 수 있습니다."
+  nl: "Een pagina in een browser kan niet publiceren. Vanaf {devices} kan het wel."
+  pl: "Strona w przeglądarce nie może publikować. Można to zrobić na urządzeniu {devices}."
+  pt: "Uma página no navegador não pode publicar. Dá para publicar em {devices}."
+  pt-BR: "Uma página no navegador não pode publicar. Dá para publicar em {devices}."
+  pt-PT: "Uma página num navegador não pode publicar. É possível fazê-lo em {devices}."
+  ru: "Страница в браузере не может публиковать. Это можно сделать на устройстве {devices}."
+  sv: "En sida i en webbläsare kan inte publicera. Det går från {devices}."
+  sw: "Ukurasa kwenye kivinjari hauwezi kuchapisha. Inawezekana kutoka {devices}."
+  th: "หน้าในเบราว์เซอร์เผยแพร่ไม่ได้ แต่เผยแพร่จาก {devices} ได้"
+  tr: "Tarayıcıdaki bir sayfa yayınlayamaz. Bu, {devices} üzerinden yapılabilir."
+  uk: "Сторінка в браузері не може публікувати. Це можна зробити на пристрої {devices}."
+  vi: "Trang trong trình duyệt không thể xuất bản. Có thể xuất bản từ {devices}."
+  zh: "浏览器中的页面无法发布。可以在 {devices} 上发布。"
+  zh-HK: "瀏覽器中的頁面無法發佈。可以在 {devices} 上發佈。"

@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Changes checks."
 source: "Changes checks"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يغيّر الفحوصات"
   cs: "Mění kontroly"

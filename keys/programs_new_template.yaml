@@ -1,7 +1,11 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. A button that opens the list of ready made programs to start from."
 source: "New from template"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جديد من قالب"
   cs: "Nový ze šablony"

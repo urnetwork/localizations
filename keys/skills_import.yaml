@@ -1,7 +1,11 @@
 description: "Android personal skill review, import."
 source: "Import"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "استيراد"
   cs: "Importovat"

@@ -1,7 +1,11 @@
 description: "Android personal skill review, size."
 source: "Machine size"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "حجم الجهاز"
   cs: "Velikost stroje"

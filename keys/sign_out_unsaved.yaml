@@ -1,0 +1,111 @@
+description: "Under \"Sign out?\": how many Bot sessions on this device have work that is saved nowhere else. Signing out deletes it for good."
+source: "%1$d sessions have work that isn’t saved. Signing out deletes it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} جلسة فيها عمل غير محفوظ. تسجيل الخروج يحذفه."
+    one: "جلسة واحدة فيها عمل غير محفوظ. تسجيل الخروج يحذفه."
+    two: "جلستان فيهما عمل غير محفوظ. تسجيل الخروج يحذفه."
+    few: "{count} جلسات فيها عمل غير محفوظ. تسجيل الخروج يحذفه."
+    many: "{count} جلسة فيها عمل غير محفوظ. تسجيل الخروج يحذفه."
+    other: "{count} جلسة فيها عمل غير محفوظ. تسجيل الخروج يحذفه."
+  cs:
+    one: "{count} relace má neuloženou práci. Odhlášením ji smažete."
+    few: "{count} relace mají neuloženou práci. Odhlášením ji smažete."
+    many: "{count} relace má neuloženou práci. Odhlášením ji smažete."
+    other: "{count} relací má neuloženou práci. Odhlášením ji smažete."
+  de:
+    one: "{count} Sitzung enthält Arbeit, die nicht gespeichert ist. Beim Abmelden wird sie gelöscht."
+    other: "{count} Sitzungen enthalten Arbeit, die nicht gespeichert ist. Beim Abmelden wird sie gelöscht."
+  el:
+    one: "{count} συνεδρία έχει εργασία που δεν έχει αποθηκευτεί. Με την αποσύνδεση διαγράφεται."
+    other: "{count} συνεδρίες έχουν εργασία που δεν έχει αποθηκευτεί. Με την αποσύνδεση διαγράφεται."
+  en:
+    one: "{count} session has work that isn’t saved. Signing out deletes it."
+    other: "{count} sessions have work that isn’t saved. Signing out deletes it."
+  es:
+    one: "{count} sesión tiene trabajo sin guardar. Al cerrar sesión se borra."
+    other: "{count} sesiones tienen trabajo sin guardar. Al cerrar sesión se borra."
+  es-419:
+    one: "{count} sesión tiene trabajo sin guardar. Al cerrar sesión se borra."
+    other: "{count} sesiones tienen trabajo sin guardar. Al cerrar sesión se borra."
+  es-MX:
+    one: "{count} sesión tiene trabajo sin guardar. Al cerrar sesión se borra."
+    other: "{count} sesiones tienen trabajo sin guardar. Al cerrar sesión se borra."
+  fa:
+    one: "{count} نشست کار ذخیره‌نشده دارد. خروج از حساب آن را حذف می‌کند."
+    other: "{count} نشست کار ذخیره‌نشده دارند. خروج از حساب آن را حذف می‌کند."
+  fr:
+    one: "{count} session contient du travail non enregistré. La déconnexion le supprime."
+    other: "{count} sessions contiennent du travail non enregistré. La déconnexion le supprime."
+  he:
+    one: "בסשן אחד יש עבודה שלא נשמרה. ההתנתקות מוחקת אותה."
+    two: "ב-{count} סשנים יש עבודה שלא נשמרה. ההתנתקות מוחקת אותה."
+    many: "ב-{count} סשנים יש עבודה שלא נשמרה. ההתנתקות מוחקת אותה."
+    other: "ב-{count} סשנים יש עבודה שלא נשמרה. ההתנתקות מוחקת אותה."
+  hi:
+    one: "{count} सत्र में ऐसा काम है जो सहेजा नहीं गया है। साइन आउट करने से वह मिट जाएगा।"
+    other: "{count} सत्रों में ऐसा काम है जो सहेजा नहीं गया है। साइन आउट करने से वह मिट जाएगा।"
+  id:
+    other: "{count} sesi berisi pekerjaan yang belum disimpan. Keluar akan menghapusnya."
+  it:
+    one: "{count} sessione contiene lavoro non salvato. Uscendo lo elimini."
+    other: "{count} sessioni contengono lavoro non salvato. Uscendo lo elimini."
+  ja:
+    other: "{count} 件のセッションに保存されていない作業があります。サインアウトすると削除されます。"
+  ko:
+    other: "세션 {count}개에 저장되지 않은 작업이 있습니다. 로그아웃하면 삭제됩니다."
+  nl:
+    one: "{count} sessie heeft werk dat niet is opgeslagen. Als je uitlogt, wordt het verwijderd."
+    other: "{count} sessies hebben werk dat niet is opgeslagen. Als je uitlogt, wordt het verwijderd."
+  pl:
+    one: "{count} sesja zawiera niezapisaną pracę. Wylogowanie ją usunie."
+    few: "{count} sesje zawierają niezapisaną pracę. Wylogowanie ją usunie."
+    many: "{count} sesji zawiera niezapisaną pracę. Wylogowanie ją usunie."
+    other: "{count} sesji zawiera niezapisaną pracę. Wylogowanie ją usunie."
+  pt:
+    one: "{count} sessão tem trabalho por guardar. Terminar sessão elimina-o."
+    other: "{count} sessões têm trabalho por guardar. Terminar sessão elimina-o."
+  pt-BR:
+    one: "{count} sessão tem trabalho que não foi salvo. Sair o exclui."
+    other: "{count} sessões têm trabalho que não foi salvo. Sair o exclui."
+  pt-PT:
+    one: "{count} sessão tem trabalho por guardar. Terminar sessão elimina-o."
+    other: "{count} sessões têm trabalho por guardar. Terminar sessão elimina-o."
+  ru:
+    one: "В {count} сеансе есть несохранённая работа. При выходе она удалится."
+    few: "В {count} сеансах есть несохранённая работа. При выходе она удалится."
+    many: "В {count} сеансах есть несохранённая работа. При выходе она удалится."
+    other: "В {count} сеанса есть несохранённая работа. При выходе она удалится."
+  sv:
+    one: "{count} session har arbete som inte är sparat. När du loggar ut raderas det."
+    other: "{count} sessioner har arbete som inte är sparat. När du loggar ut raderas det."
+  sw:
+    one: "Kipindi {count} kina kazi ambayo haijahifadhiwa. Ukitoka inafutwa."
+    other: "Vipindi {count} vina kazi ambayo haijahifadhiwa. Ukitoka inafutwa."
+  th:
+    other: "มี {count} เซสชันที่มีงานซึ่งยังไม่ได้บันทึก การออกจากระบบจะลบงานนั้น"
+  tr:
+    one: "{count} oturumda kaydedilmemiş çalışma var. Çıkış yapmak onu siler."
+    other: "{count} oturumda kaydedilmemiş çalışma var. Çıkış yapmak onu siler."
+  uk:
+    one: "У {count} сеансі є незбережена робота. Після виходу її буде видалено."
+    few: "У {count} сеансах є незбережена робота. Після виходу її буде видалено."
+    many: "У {count} сеансах є незбережена робота. Після виходу її буде видалено."
+    other: "У {count} сеансу є незбережена робота. Після виходу її буде видалено."
+  vi:
+    other: "{count} phiên có công việc chưa lưu. Đăng xuất sẽ xóa công việc đó."
+  zh:
+    other: "{count} 个会话中有未保存的工作。退出登录会将其删除。"
+  zh-HK:
+    other: "{count} 個工作階段中有未儲存的工作。登出會將其刪除。"

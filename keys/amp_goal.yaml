@@ -1,7 +1,11 @@
 description: "The Bot shows how these amplifiers affect a run. Goal."
 source: "Says what it understood before it starts, asks only when a choice is yours, and checks the result against your goal."
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يوضح ما فهمه أولًا ويسألك فقط عن خياراتك ويفحص النتيجة وفق هدفك."
   cs: "Nejdřív shrne zadání, ptá se jen na vaše rozhodnutí a výsledek porovná s cílem."

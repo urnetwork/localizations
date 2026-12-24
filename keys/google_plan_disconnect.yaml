@@ -2,7 +2,9 @@ description: "Android account plans and the Google AI connection screen. This co
 source: "This computer stays signed in. To sign out, use Antigravity on the computer."
 deprecated:
   - android
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى هذا الكمبيوتر متصلًا. لتسجيل الخروج استخدم Antigravity عليه."
   cs: "Počítač zůstane přihlášený. Odhlaste se v Antigravity na počítači."

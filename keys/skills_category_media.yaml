@@ -1,7 +1,11 @@
 description: "The Bot tab's skills screens (T54 to T59 in DESIGN-UI.md): a gallery of skills for AI agents, their import with a review first, and the enclaves (private cloud machines) that keep them. A category in the gallery of skills: making apps, pictures, sound and video."
 source: "Apps and media"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "التطبيقات والوسائط"
   cs: "Aplikace a média"

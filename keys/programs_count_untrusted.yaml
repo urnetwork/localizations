@@ -1,7 +1,11 @@
 description: "The Bot tab’s export and share pages (T15 and T16 in DESIGN-UI.md): what leaves with a program, each kind on its row with how many beside it. Those of the messages that hold words from outside, such as a web page or an email, which nobody has checked."
 source: "Messages with outside text"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "رسائل فيها نص خارجي"
   cs: "Zprávy s cizím textem"

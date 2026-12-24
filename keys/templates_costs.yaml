@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Costs more without a benefit."
 source: "Costs more without a benefit"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تكلفة أكبر بلا فائدة"
   cs: "Vyšší náklady bez přínosu"

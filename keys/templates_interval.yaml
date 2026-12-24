@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. 95% interval."
 source: "95% interval"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "فترة خمسة وتسعين بالمئة"
   cs: "95% interval"

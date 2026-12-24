@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Evaluation report."
 source: "Evaluation report"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تقرير التقييم"
   cs: "Zpráva o vyhodnocení"

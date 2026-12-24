@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Findings."
 source: "Findings"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "الملاحظات"
   cs: "Nálezy"

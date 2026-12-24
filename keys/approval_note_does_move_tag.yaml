@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, the first of a push that moves a tag to another commit on the git host."
+source: "This push moves a tag that the git host has now."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "ينقل هذا الدفع وسمًا موجودًا الآن على خادم Git."
+  cs: "Tento push přesouvá tag, který server Git teď má."
+  de: "Dieser Push verschiebt ein Tag, das der Git-Server jetzt hat."
+  el: "Αυτό το push μετακινεί μια ετικέτα που έχει τώρα ο διακομιστής Git."
+  en: "This push moves a tag that the git host has now."
+  es: "Este push mueve una etiqueta que el servidor de Git tiene ahora."
+  es-419: "Este push mueve una etiqueta que el servidor de Git tiene ahora."
+  es-MX: "Este push mueve una etiqueta que el servidor de Git tiene ahora."
+  fa: "این push برچسبی را که اکنون روی سرور Git است جابه‌جا می‌کند."
+  fr: "Ce push déplace un tag que le serveur Git a actuellement."
+  he: "הדחיפה הזאת מזיזה תג שנמצא עכשיו בשרת ה-Git."
+  hi: "यह push एक टैग को हटाकर दूसरी जगह रखता है जो अभी Git सर्वर पर है।"
+  id: "Push ini memindahkan tag yang sekarang ada di server Git."
+  it: "Questo push sposta un tag che il server Git ha adesso."
+  ja: "このプッシュは、Gitサーバーに今あるタグを移動します。"
+  ko: "이 푸시는 Git 서버에 지금 있는 태그를 옮깁니다."
+  nl: "Deze push verplaatst een tag die de Git-server nu heeft."
+  pl: "Ten push przenosi tag, który serwer Git ma teraz."
+  pt: "Este push move uma tag que o servidor Git tem agora."
+  pt-BR: "Este push move uma tag que o servidor Git tem agora."
+  pt-PT: "Este push move uma tag que o servidor Git tem agora."
+  ru: "Этот push перемещает тег, который сейчас есть на сервере Git."
+  sv: "Den här pushen flyttar en tagg som Git-servern har nu."
+  sw: "Push hii inahamisha lebo ambayo seva ya Git inayo sasa."
+  th: "การพุชนี้ย้ายแท็กที่เซิร์ฟเวอร์ Git มีอยู่ตอนนี้"
+  tr: "Bu push, Git sunucusunda şu anda bulunan bir etiketi taşır."
+  uk: "Цей push переміщує тег, який сервер Git має зараз."
+  vi: "Lần push này chuyển một thẻ mà máy chủ Git đang có."
+  zh: "此推送会移动 Git 服务器上现有的一个标签。"
+  zh-HK: "此推送會移動 Git 伺服器上現有的一個標籤。"

@@ -2,6 +2,9 @@ description: "Android account plans and the Google AI connection screen. Sign in
 source: "Sign in again because your enclave restarted."
 platforms:
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "سجّل الدخول مجددًا بعد إعادة تشغيل الحاوية المعزولة."
   cs: "Přihlaste se znovu po restartu enklávy."

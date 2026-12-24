@@ -1,7 +1,11 @@
 description: "Android Programs private checks and evaluation report. Hurts."
 source: "Hurts"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يضر"
   cs: "Škodí"

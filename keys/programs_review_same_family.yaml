@@ -1,7 +1,11 @@
 description: "Android T18. The reviewer uses the same model family because no other family is eligible."
 source: "Same family as the worker: no other is allowed here"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "من عائلة نموذج العامل نفسها. لا يُسمح بعائلة أخرى."
   cs: "Stejná rodina jako u pracovního modelu. Jiná není povolena."

@@ -1,0 +1,43 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. {field} is the name of the line it is about as the page writes it, such as Title or Location: it stands first, so that no language has to bend it. The line holds characters that can’t be seen, or that turn the direction of the text. The page writes each as a code such as \\u{200B}, so that the person sees that they are there. This one is about what stands in the calendar now, which the change replaces."
+source: "{field}, before the change: hidden characters are shown here as codes."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: field
+    type: string
+localizations:
+  ar: "{field}، قبل التغيير: تظهر الأحرف المخفية هنا كرموز."
+  cs: "{field}, před změnou: skryté znaky jsou tu zobrazeny jako kódy."
+  de: "{field}, vor der Änderung: Unsichtbare Zeichen stehen hier als Codes."
+  el: "{field}, πριν από την αλλαγή: οι κρυφοί χαρακτήρες εμφανίζονται εδώ ως κωδικοί."
+  en: "{field}, before the change: hidden characters are shown here as codes."
+  es: "{field}, antes del cambio: los caracteres ocultos se muestran aquí como códigos."
+  es-419: "{field}, antes del cambio: los caracteres ocultos se muestran aquí como códigos."
+  es-MX: "{field}, antes del cambio: los caracteres ocultos se muestran aquí como códigos."
+  fa: "{field}، پیش از تغییر: نویسه‌های پنهان اینجا به‌شکل کد نشان داده می‌شوند."
+  fr: "{field}, avant modification : les caractères invisibles sont affichés ici sous forme de codes."
+  he: "{field}, לפני השינוי: תווים נסתרים מוצגים כאן כקודים."
+  hi: "{field}, बदलाव से पहले: छिपे हुए अक्षर यहाँ कोड के रूप में दिखाए गए हैं।"
+  id: "{field}, sebelum perubahan: karakter tersembunyi ditampilkan di sini sebagai kode."
+  it: "{field}, prima della modifica: i caratteri nascosti sono mostrati qui come codici."
+  ja: "{field}（変更前）：見えない文字はここではコードで表示されます。"
+  ko: "{field}(변경 전): 숨은 문자는 여기에 코드로 표시됩니다."
+  nl: "{field}, vóór de wijziging: verborgen tekens staan hier als codes."
+  pl: "{field}, przed zmianą: ukryte znaki są tu pokazane jako kody."
+  pt: "{field}, antes da alteração: os caracteres ocultos são mostrados aqui como códigos."
+  pt-BR: "{field}, antes da alteração: os caracteres ocultos aparecem aqui como códigos."
+  pt-PT: "{field}, antes da alteração: os caracteres ocultos são mostrados aqui como códigos."
+  ru: "{field}, до изменения: скрытые символы показаны здесь кодами."
+  sv: "{field}, före ändringen: dolda tecken visas här som koder."
+  sw: "{field}, kabla ya mabadiliko: herufi zilizofichwa zinaonyeshwa hapa kama misimbo."
+  th: "{field} ก่อนเปลี่ยน: อักขระที่ซ่อนอยู่แสดงที่นี่เป็นรหัส"
+  tr: "{field}, değişiklikten önce: gizli karakterler burada kod olarak gösterilir."
+  uk: "{field}, до зміни: приховані символи показано тут кодами."
+  vi: "{field}, trước khi thay đổi: ký tự ẩn được hiển thị ở đây dưới dạng mã."
+  zh: "{field}（更改前）：隐藏字符在此显示为代码。"
+  zh-HK: "{field}（變更前）：隱藏字元在此顯示為代碼。"
