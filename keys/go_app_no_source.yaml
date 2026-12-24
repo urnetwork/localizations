@@ -2,6 +2,7 @@ description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person wri
 source: "Add a Go file and a go.mod."
 platforms:
   - android
+  - windows
 localizations:
   ar: "أضف ملف Go وملف go.mod."
   cs: "Přidejte soubor Go a go.mod."
