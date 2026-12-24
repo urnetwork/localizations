@@ -1,0 +1,39 @@
+description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. A button under the address fields that opens the system's own file dialog. {size} is a size with its unit, such as 35 MB: the most that all files of one email can be together."
+source: "Attach files (up to {size})"
+platforms:
+  - android
+  - linux
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "إرفاق ملفات (حتى {size})"
+  cs: "Připojit soubory (max. {size})"
+  de: "Dateien anhängen (bis {size})"
+  el: "Επισύναψη αρχείων (έως {size})"
+  en: "Attach files (up to {size})"
+  es: "Adjuntar archivos (hasta {size})"
+  es-419: "Adjuntar archivos (hasta {size})"
+  es-MX: "Adjuntar archivos (hasta {size})"
+  fa: "پیوست فایل (تا {size})"
+  fr: "Joindre des fichiers ({size} max.)"
+  he: "צירוף קבצים (עד {size})"
+  hi: "फ़ाइलें अटैच करें ({size} तक)"
+  id: "Lampirkan file (hingga {size})"
+  it: "Allega file (fino a {size})"
+  ja: "ファイルを添付（最大 {size}）"
+  ko: "파일 첨부(최대 {size})"
+  nl: "Bestanden bijvoegen (tot {size})"
+  pl: "Dołącz pliki (do {size})"
+  pt: "Anexar ficheiros (até {size})"
+  pt-BR: "Anexar arquivos (até {size})"
+  pt-PT: "Anexar ficheiros (até {size})"
+  ru: "Прикрепить файлы (до {size})"
+  sv: "Bifoga filer (upp till {size})"
+  sw: "Ambatisha faili (hadi {size})"
+  th: "แนบไฟล์ (สูงสุด {size})"
+  tr: "Dosya ekle (en fazla {size})"
+  uk: "Прикріпити файли (до {size})"
+  vi: "Đính kèm tệp (tối đa {size})"
+  zh: "添加附件（最大 {size}）"
+  zh-HK: "附加檔案（最大 {size}）"
