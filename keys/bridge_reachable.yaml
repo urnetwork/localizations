@@ -1,6 +1,7 @@
 description: "Android Account Bridge BR1, a status label for an endpoint reachable from this device."
 source: "Reachable"
 platforms:
+  - linux
   - android
 localizations:
   ar: "يمكن الوصول إليه"

@@ -1,6 +1,7 @@
 description: "Account Bridge endpoint and device controls. This replaces the port label and DNS-SD type. Leave both empty to clear the label and restore the default type."
 source: "This replaces the port label and DNS-SD type. Leave both empty to clear the label and restore the default type."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يستبدل هذا تسمية المنفذ ونوع DNS-SD. اترك الحقلين فارغين لمسح التسمية واستعادة النوع الافتراضي."

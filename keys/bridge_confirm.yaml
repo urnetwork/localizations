@@ -1,6 +1,7 @@
 description: "Bridge (BR2), this device. The button that confirms the ports shown, so the device starts telling others about them."
 source: "Confirm ports"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تأكيد المنافذ"

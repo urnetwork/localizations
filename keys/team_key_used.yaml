@@ -1,6 +1,7 @@
 description: "Team, auth keys. How many devices a key has added, of how many it may."
 source: "Used {uses} of {max}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: uses
