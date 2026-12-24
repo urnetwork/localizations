@@ -1,0 +1,38 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Under a question that can’t be answered now."
+source: "You can answer once {device} is on."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يمكنك الإجابة عندما يعمل {device}."
+  cs: "Odpovědět můžete, až bude {device} zapnuté."
+  de: "Du kannst antworten, sobald {device} eingeschaltet ist."
+  el: "Μπορείτε να απαντήσετε όταν ενεργοποιηθεί η συσκευή {device}."
+  en: "You can answer once {device} is on."
+  es: "Podrás responder cuando {device} esté encendido."
+  es-419: "Podrás responder cuando {device} esté encendido."
+  es-MX: "Podrás responder cuando {device} esté encendido."
+  fa: "وقتی {device} روشن باشد می‌توانید پاسخ دهید."
+  fr: "Vous pourrez répondre quand {device} sera allumé."
+  he: "אפשר יהיה לענות כש-{device} יידלק."
+  hi: "{device} चालू होने पर आप जवाब दे सकते हैं।"
+  id: "Anda dapat menjawab setelah {device} menyala."
+  it: "Potrai rispondere quando {device} sarà acceso."
+  ja: "{device} がオンになると回答できます。"
+  ko: "{device}이(가) 켜지면 답할 수 있습니다."
+  nl: "Je kunt antwoorden zodra {device} aanstaat."
+  pl: "Możesz odpowiedzieć, gdy {device} będzie włączone."
+  pt: "Você poderá responder quando {device} estiver ligado."
+  pt-BR: "Você poderá responder quando {device} estiver ligado."
+  pt-PT: "Pode responder quando {device} estiver ligado."
+  ru: "Ответить можно, когда {device} включится."
+  sv: "Du kan svara när {device} är på."
+  sw: "Unaweza kujibu {device} ikiwashwa."
+  th: "คุณตอบได้เมื่อ {device} เปิดอยู่"
+  tr: "{device} açıldığında yanıtlayabilirsiniz."
+  uk: "Відповісти можна, коли {device} увімкнеться."
+  vi: "Bạn có thể trả lời khi {device} bật."
+  zh: "{device} 开启后，你就可以回答。"
+  zh-HK: "{device} 開啟後，你就可以回答。"

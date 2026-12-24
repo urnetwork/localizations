@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve. This device can approve routine requests by itself (automatic approvals); this one it left to the person. One of the reasons why. “It” is the request. A terminal in which commands can be typed for as long as it is open."
+source: "It opens a session that takes commands until it is closed."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يفتح جلسة تتلقى الأوامر حتى تُغلق."
+  cs: "Otevře relaci, která přijímá příkazy, dokud se nezavře."
+  de: "Es öffnet eine Sitzung, die Befehle annimmt, bis sie geschlossen wird."
+  el: "Ανοίγει συνεδρία που δέχεται εντολές μέχρι να κλείσει."
+  en: "It opens a session that takes commands until it is closed."
+  es: "Abre una sesión que acepta comandos hasta que se cierre."
+  es-419: "Abre una sesión que acepta comandos hasta que se cierre."
+  es-MX: "Abre una sesión que acepta comandos hasta que se cierre."
+  fa: "نشستی باز می‌کند که تا بسته شدن، فرمان می‌پذیرد."
+  fr: "Cela ouvre une session qui accepte des commandes jusqu’à sa fermeture."
+  he: "זה פותח הפעלה שמקבלת פקודות עד שסוגרים אותה."
+  hi: "यह ऐसा सेशन खोलता है जो बंद होने तक कमांड लेता रहता है।"
+  id: "Ini membuka sesi yang menerima perintah sampai ditutup."
+  it: "Apre una sessione che accetta comandi finché non viene chiusa."
+  ja: "閉じるまでコマンドを受け付けるセッションを開きます。"
+  ko: "닫을 때까지 명령을 받는 세션을 엽니다."
+  nl: "Het opent een sessie die opdrachten aanneemt tot ze wordt gesloten."
+  pl: "Otwiera sesję, która przyjmuje polecenia aż do zamknięcia."
+  pt: "Abre uma sessão que aceita comandos até ser fechada."
+  pt-BR: "Abre uma sessão que aceita comandos até ser fechada."
+  pt-PT: "Abre uma sessão que aceita comandos até ser fechada."
+  ru: "Это открывает сеанс, который принимает команды, пока его не закроют."
+  sv: "Det öppnar en session som tar emot kommandon tills den stängs."
+  sw: "Linafungua kipindi kinachopokea amri hadi kifungwe."
+  th: "เปิดเซสชันที่รับคำสั่งจนกว่าจะปิด"
+  tr: "Kapatılana kadar komut alan bir oturum açıyor."
+  uk: "Це відкриває сеанс, який приймає команди, доки його не закриють."
+  vi: "Yêu cầu này mở một phiên nhận lệnh cho đến khi đóng."
+  zh: "它会打开一个会话，在关闭前持续接收命令。"
+  zh-HK: "它會開啟一個工作階段，在關閉前持續接收指令。"

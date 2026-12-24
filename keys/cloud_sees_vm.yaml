@@ -3,6 +3,8 @@ source: "A standard VM. Like any server you rent, {cloud} can read its memory, w
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: cloud
     type: string

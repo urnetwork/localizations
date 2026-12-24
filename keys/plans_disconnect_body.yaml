@@ -3,6 +3,8 @@ source: "This ends the login at {company} on all your devices, and removes it."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: company
     type: string

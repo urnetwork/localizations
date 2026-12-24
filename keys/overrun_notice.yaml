@@ -3,6 +3,8 @@ source: "{amount} for a call · {budget} had {left} left."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a line’s value. After What it is: other apps than a browser may connect, and URnetwork asks nobody to sign in there."
+source: "Any encrypted connection, without URnetwork’s sign-in"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "أي اتصال مشفّر، من دون تسجيل دخول عبر URnetwork"
+  cs: "Jakékoli šifrované spojení bez přihlášení přes URnetwork"
+  de: "Jede verschlüsselte Verbindung, ohne Anmeldung über URnetwork"
+  el: "Οποιαδήποτε κρυπτογραφημένη σύνδεση, χωρίς τη σύνδεση χρήστη του URnetwork"
+  en: "Any encrypted connection, without URnetwork’s sign-in"
+  es: "Cualquier conexión cifrada, sin el inicio de sesión de URnetwork"
+  es-419: "Cualquier conexión cifrada, sin el inicio de sesión de URnetwork"
+  es-MX: "Cualquier conexión cifrada, sin el inicio de sesión de URnetwork"
+  fa: "هر اتصال رمزگذاری‌شده، بدون ورود با URnetwork"
+  fr: "Toute connexion chiffrée, sans l’identification URnetwork"
+  he: "כל חיבור מוצפן, בלי ההתחברות של URnetwork"
+  hi: "कोई भी एन्क्रिप्टेड कनेक्शन, URnetwork साइन-इन के बिना"
+  id: "Koneksi terenkripsi apa pun, tanpa proses masuk URnetwork"
+  it: "Qualsiasi connessione cifrata, senza l’accesso di URnetwork"
+  ja: "暗号化された接続すべて。URnetworkのサインインなし"
+  ko: "모든 암호화 연결, URnetwork 로그인 없음"
+  nl: "Elke versleutelde verbinding, zonder aanmelding via URnetwork"
+  pl: "Dowolne szyfrowane połączenie, bez logowania przez URnetwork"
+  pt: "Qualquer ligação encriptada, sem o início de sessão da URnetwork"
+  pt-BR: "Qualquer conexão criptografada, sem o login do URnetwork"
+  pt-PT: "Qualquer ligação encriptada, sem o início de sessão da URnetwork"
+  ru: "Любое зашифрованное подключение, без входа через URnetwork"
+  sv: "Alla krypterade anslutningar, utan URnetworks inloggning"
+  sw: "Muunganisho wowote uliosimbwa, bila kuingia kwa URnetwork"
+  th: "การเชื่อมต่อที่เข้ารหัสทุกแบบ โดยไม่มีการลงชื่อเข้าใช้ของ URnetwork"
+  tr: "Her şifreli bağlantı, URnetwork oturumu olmadan"
+  uk: "Будь-яке зашифроване підключення, без входу через URnetwork"
+  vi: "Mọi kết nối mã hóa, không cần đăng nhập URnetwork"
+  zh: "任何加密连接，无需 URnetwork 登录"
+  zh-HK: "任何加密連線，無需 URnetwork 登入"

@@ -3,6 +3,8 @@ source: "{model} moves to {target}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string
