@@ -2,6 +2,9 @@ description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line
 source: "An earlier unlock prompt is still on the screen. Close it, then try again."
 platforms:
   - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "لا تزال نافذة فتح قفل سابقة معروضة على الشاشة. أغلقها ثم حاول مرة أخرى."
   cs: "Na obrazovce je pořád dřívější výzva k odemknutí. Zavřete ji a zkuste to znovu."

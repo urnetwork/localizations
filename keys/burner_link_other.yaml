@@ -3,6 +3,8 @@ source: "The text says {named}, but this opens {opens}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: named
     type: string

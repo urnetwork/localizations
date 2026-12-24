@@ -3,6 +3,8 @@ source: "This also lets it publish {hosts} from there."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: hosts
     type: string

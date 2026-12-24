@@ -3,6 +3,8 @@ source: "SSH keys can be changed only in the app on one of your own devices."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا يمكن تغيير مفاتيح SSH إلا في التطبيق على أحد أجهزتك."
   cs: "Klíče SSH lze měnit jen v aplikaci na některém z vašich vlastních zařízení."

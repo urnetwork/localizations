@@ -3,6 +3,8 @@ source: "Checking with {provider}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

@@ -3,6 +3,8 @@ source: "Couldn’t reach {provider}."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

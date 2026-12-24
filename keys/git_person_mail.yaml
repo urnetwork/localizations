@@ -3,6 +3,8 @@ source: "Git hosts send a check to this address, so it must receive mail."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ترسل خوادم Git رسالة تحقق إلى هذا العنوان، لذا يجب أن يستقبل البريد."
   cs: "Servery Git na tuto adresu posílají ověřovací zprávu, takže musí přijímat poštu."

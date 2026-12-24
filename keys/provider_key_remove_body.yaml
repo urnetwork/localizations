@@ -3,6 +3,8 @@ source: "Your agents stop using it. It still works until you delete it at {provi
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

@@ -3,6 +3,8 @@ source: "This is a key from {provider}. It wasn’t sent."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

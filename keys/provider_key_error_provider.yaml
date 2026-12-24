@@ -3,6 +3,8 @@ source: "{provider} couldn’t check the key. Try again later."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

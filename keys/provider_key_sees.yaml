@@ -3,6 +3,8 @@ source: "What {provider} sees"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

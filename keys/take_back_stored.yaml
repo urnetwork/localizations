@@ -1,0 +1,42 @@
+description: "On \"Go back to the old device\", in place of the field for the recovery code: going back would delete what was stored since, so the app refuses it for now. {date} is a day and a time."
+source: "This device has stored new things since {date}. Going back isn’t possible yet without losing them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "خزّن هذا الجهاز أشياء جديدة منذ {date}. ولا يمكن الرجوع بعد دون فقدانها."
+  cs: "Toto zařízení od {date} uložilo nové věci. Vrátit se zatím nejde, aniž byste o ně přišli."
+  de: "Dieses Gerät hat seit {date} Neues gespeichert. Zurückgehen ist noch nicht möglich, ohne es zu verlieren."
+  el: "Αυτή η συσκευή έχει αποθηκεύσει νέα πράγματα από {date}. Δεν είναι ακόμη δυνατή η επιστροφή χωρίς να χαθούν."
+  en: "This device has stored new things since {date}. Going back isn’t possible yet without losing them."
+  es: "Este dispositivo ha guardado cosas nuevas desde {date}. Todavía no es posible volver sin perderlas."
+  es-419: "Este dispositivo ha guardado cosas nuevas desde {date}. Todavía no es posible volver sin perderlas."
+  es-MX: "Este dispositivo ha guardado cosas nuevas desde {date}. Todavía no es posible volver sin perderlas."
+  fa: "این دستگاه از {date} چیزهای تازه‌ای ذخیره کرده است. هنوز نمی‌توان بدون از دست دادن آن‌ها برگشت."
+  fr: "Cet appareil a enregistré de nouvelles choses depuis {date}. Revenir en arrière n’est pas encore possible sans les perdre."
+  he: "המכשיר הזה שמר דברים חדשים מאז {date}. עדיין אי אפשר לחזור בלי לאבד אותם."
+  hi: "इस डिवाइस ने {date} से नई चीज़ें सहेजी हैं। उन्हें खोए बिना लौटना अभी मुमकिन नहीं है।"
+  id: "Perangkat ini telah menyimpan hal baru sejak {date}. Kembali belum bisa dilakukan tanpa kehilangan semua itu."
+  it: "Questo dispositivo ha salvato cose nuove da {date}. Non è ancora possibile tornare indietro senza perderle."
+  ja: "このデバイスは {date} 以降に新しい内容を保存しています。それを失わずに戻ることは、まだできません。"
+  ko: "이 기기는 {date} 이후 새로운 내용을 저장했습니다. 아직은 이를 잃지 않고 돌아갈 수 없습니다."
+  nl: "Dit apparaat heeft sinds {date} nieuwe dingen opgeslagen. Teruggaan kan nog niet zonder ze te verliezen."
+  pl: "To urządzenie zapisało od {date} nowe rzeczy. Powrót nie jest jeszcze możliwy bez ich utraty."
+  pt: "Este dispositivo guardou coisas novas desde {date}. Ainda não é possível voltar sem as perder."
+  pt-BR: "Este dispositivo armazenou coisas novas desde {date}. Ainda não é possível voltar sem perdê-las."
+  pt-PT: "Este dispositivo guardou coisas novas desde {date}. Ainda não é possível voltar sem as perder."
+  ru: "С {date} это устройство сохранило новые данные. Вернуться, не потеряв их, пока нельзя."
+  sv: "Den här enheten har sparat nya saker sedan {date}. Det går ännu inte att gå tillbaka utan att förlora dem."
+  sw: "Kifaa hiki kimehifadhi vitu vipya tangu {date}. Bado haiwezekani kurudi bila kuvipoteza."
+  th: "อุปกรณ์นี้จัดเก็บสิ่งใหม่ไว้ตั้งแต่ {date} ตอนนี้ยังกลับไปโดยไม่สูญเสียสิ่งเหล่านั้นไม่ได้"
+  tr: "Bu cihaz {date} tarihinden beri yeni şeyler depoladı. Bunları kaybetmeden geri dönmek henüz mümkün değil."
+  uk: "Цей пристрій зберіг нові дані з {date}. Повернутися, не втративши їх, поки що не можна."
+  vi: "Thiết bị này đã lưu những thứ mới từ {date}. Chưa thể quay lại mà không làm mất chúng."
+  zh: "此设备自 {date} 以来存储了新内容。目前还无法在不丢失这些内容的情况下返回。"
+  zh-HK: "此裝置自 {date} 以來儲存了新內容。目前仍無法在不遺失這些內容的情況下返回。"

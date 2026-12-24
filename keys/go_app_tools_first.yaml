@@ -3,6 +3,8 @@ source: "The first build here downloads the build tools once: {size}."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string

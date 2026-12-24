@@ -3,6 +3,8 @@ source: "An agent wants to commit. Choose the name and address that your commits
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يريد وكيل إنشاء إيداع. اختر الاسم وعنوان البريد اللذين تحملهما إيداعاتك."
   cs: "Agent chce vytvořit commit. Zvolte jméno a adresu, které vaše commity ponesou."

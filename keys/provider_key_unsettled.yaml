@@ -3,6 +3,8 @@ source: "Includes up to {amount} for calls whose cost isn’t known yet."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

@@ -3,6 +3,8 @@ source: "Confirmed {when}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: when
     type: string

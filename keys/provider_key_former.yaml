@@ -3,6 +3,8 @@ source: "A device you removed had this key. Make a new one at {provider}, and re
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

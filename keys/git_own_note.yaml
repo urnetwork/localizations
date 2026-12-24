@@ -3,6 +3,8 @@ source: "Only this device’s own connection reaches git at {host}. The host may
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: host
     type: string

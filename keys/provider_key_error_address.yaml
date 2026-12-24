@@ -3,6 +3,8 @@ source: "Enter a full address with a name, such as {example}."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: example
     type: string

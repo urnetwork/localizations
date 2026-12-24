@@ -3,6 +3,8 @@ source: "The host refused the push."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رفض الخادم الدفع."
   cs: "Server push odmítl."

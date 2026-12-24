@@ -3,6 +3,8 @@ source: "{host} shows another key than the one you confirmed. Ask who runs it be
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: host
     type: string

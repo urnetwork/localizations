@@ -2,6 +2,9 @@ description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line
 source: "Too many unlock prompts in a short time. Wait a few minutes, then try again."
 platforms:
   - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "ظهرت طلبات كثيرة لفتح القفل خلال وقت قصير. انتظر بضع دقائق ثم حاول مرة أخرى."
   cs: "Příliš mnoho výzev k odemknutí v krátké době. Počkejte pár minut a zkuste to znovu."

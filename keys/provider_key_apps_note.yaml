@@ -3,6 +3,8 @@ source: "Turning one off stops it at once, but not a call that is already under 
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يوقف إيقافُ أحدها عمله فورًا، لكن ليس استدعاءً جاريًا بالفعل."
   cs: "Vypnutí ho hned zastaví, ne však volání, které už probíhá."

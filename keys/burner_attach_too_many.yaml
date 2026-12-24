@@ -3,6 +3,8 @@ source: "{name} isn’t attached. The maximum number of files is {count}."
 platforms:
   - android
   - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string
