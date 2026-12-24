@@ -2,6 +2,8 @@ description: "The page a device shows in place of the sign-in screen after the p
 source: "Something couldn’t be erased yet. It goes the next time URnetwork starts."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر مسح جزء من البيانات حتى الآن. سيُمسح عند تشغيل URnetwork في المرة القادمة."
   cs: "Něco se zatím nepodařilo vymazat. Vymaže se při příštím spuštění URnetwork."

@@ -2,6 +2,8 @@ description: "The page a device shows in place of the sign-in screen after the p
 source: "{count} sessions here couldn’t be checked for unsaved work. If they have any, it goes too."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int
