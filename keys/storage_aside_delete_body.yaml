@@ -3,8 +3,8 @@ source: "It holds what this device stored until {date}: files, mail, saved login
 platforms:
   - android
   - apple
-  - windows
   - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: date
