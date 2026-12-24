@@ -1,0 +1,40 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): what a tuning used of the limit that the person set. {used} and {limit} are both amounts of money or both counts of runs."
+source: "Used {used} of {limit}"
+platforms:
+  - android
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "المستخدَم: {used} من {limit}"
+  cs: "Využito {used} z {limit}"
+  de: "{used} von {limit} verbraucht"
+  el: "Χρησιμοποιήθηκαν {used} από {limit}"
+  en: "Used {used} of {limit}"
+  es: "Usado: {used} de {limit}"
+  es-419: "Usado: {used} de {limit}"
+  es-MX: "Usado: {used} de {limit}"
+  fa: "مصرف‌شده: {used} از {limit}"
+  fr: "{used} utilisés sur {limit}"
+  he: "נוצלו {used} מתוך {limit}"
+  hi: "{limit} में से {used} इस्तेमाल हुआ"
+  id: "Terpakai {used} dari {limit}"
+  it: "Usato: {used} di {limit}"
+  ja: "{limit} 中 {used} を使用"
+  ko: "{limit} 중 {used} 사용"
+  nl: "{used} van {limit} gebruikt"
+  pl: "Wykorzystano {used} z {limit}"
+  pt: "Usado: {used} de {limit}"
+  pt-BR: "Usado: {used} de {limit}"
+  pt-PT: "Usado: {used} de {limit}"
+  ru: "Использовано {used} из {limit}"
+  sv: "Använt: {used} av {limit}"
+  sw: "Imetumika {used} kati ya {limit}"
+  th: "ใช้ไป {used} จาก {limit}"
+  tr: "Kullanılan: {used}/{limit}"
+  uk: "Використано {used} з {limit}"
+  vi: "Đã dùng {used} trong {limit}"
+  zh: "已用 {used}，上限 {limit}"
+  zh-HK: "已用 {used}，上限 {limit}"

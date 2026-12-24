@@ -1,0 +1,40 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): how far a tuning is. A run is one try of the model at one test task. {done} and {total} are counts."
+source: "Runs: {done} of about {total}"
+platforms:
+  - android
+placeholders:
+  - name: done
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "عمليات التشغيل: {done} من نحو {total}"
+  cs: "Běhy: {done} z přibližně {total}"
+  de: "Ausführungen: {done} von etwa {total}"
+  el: "Εκτελέσεις: {done} από περίπου {total}"
+  en: "Runs: {done} of about {total}"
+  es: "Ejecuciones: {done} de unas {total}"
+  es-419: "Ejecuciones: {done} de unas {total}"
+  es-MX: "Ejecuciones: {done} de unas {total}"
+  fa: "اجراها: {done} از حدود {total}"
+  fr: "Exécutions : {done} sur environ {total}"
+  he: "הרצות: {done} מתוך כ־{total}"
+  hi: "रन: लगभग {total} में से {done}"
+  id: "Eksekusi: {done} dari sekitar {total}"
+  it: "Esecuzioni: {done} di circa {total}"
+  ja: "実行：約 {total} 中 {done}"
+  ko: "실행: 약 {total} 중 {done}"
+  nl: "Uitvoeringen: {done} van ongeveer {total}"
+  pl: "Uruchomienia: {done} z około {total}"
+  pt: "Execuções: {done} de cerca de {total}"
+  pt-BR: "Execuções: {done} de cerca de {total}"
+  pt-PT: "Execuções: {done} de cerca de {total}"
+  ru: "Запуски: {done} примерно из {total}"
+  sv: "Körningar: {done} av ungefär {total}"
+  sw: "Mizunguko: {done} kati ya takriban {total}"
+  th: "การรัน: {done} จากประมาณ {total}"
+  tr: "Çalıştırmalar: {done}/yaklaşık {total}"
+  uk: "Запуски: {done} приблизно з {total}"
+  vi: "Lần chạy: {done} trong khoảng {total}"
+  zh: "运行：约 {total} 次中的 {done} 次"
+  zh-HK: "執行：約 {total} 次中的 {done} 次"
