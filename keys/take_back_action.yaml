@@ -1,10 +1,7 @@
 description: "The red button of the page \"Go back to the old device\". It deletes what the new device stored, as the line above says."
 source: "Delete and go back"
 platforms:
-  - android
   - apple
-  - windows
-  - linux
 table: Sidecar
 localizations:
   ar: "حذف وعودة"
