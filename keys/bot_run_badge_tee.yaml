@@ -1,7 +1,6 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. Part of the line under each of the agent's answers, after the AI model's name: the model ran in a TEE (a trusted execution environment, a sealed part of the server's processor) whose proof the app checked. TEE stays as written. Also read aloud for the shield icon on the model pill."
 source: "in a TEE"
 platforms:
-  - linux
   - android
   - apple
   - linux
