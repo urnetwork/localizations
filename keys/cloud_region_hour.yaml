@@ -3,6 +3,8 @@ source: "{price} an hour"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: price
     type: string

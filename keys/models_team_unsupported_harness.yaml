@@ -3,6 +3,8 @@ source: "Your team doesn’t allow {name}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

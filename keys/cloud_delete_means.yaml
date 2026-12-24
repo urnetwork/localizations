@@ -3,6 +3,8 @@ source: "This deletes the machine and its disk in your cloud. It can’t be undo
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يؤدي هذا إلى حذف الجهاز وقرصه في سحابتك. لا يمكن التراجع عن ذلك."
   cs: "Tím smažete stroj i jeho disk ve svém cloudu. Nelze to vrátit zpět."

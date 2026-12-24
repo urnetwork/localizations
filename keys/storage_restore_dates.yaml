@@ -1,0 +1,16 @@
+description: "ur.io/app, on the free plan, \"Restore from an export\": before it starts, and while it waits: from when the person can read and write again, and the days in which the page has to be opened once"
+source: "You can read and write again from {from}. Open Burner between {from} and {until} and enter your 12 words again. Keep them at hand."
+platforms:
+  - site
+placeholders:
+  - name: from
+    type: string
+  - name: until
+    type: string
+localizations:
+  ar: "يمكنك القراءة والكتابة من جديد ابتداءً من {from}. افتح Burner بين {from} و{until} وأدخل كلماتك الـ 12 مرة أخرى. أبقها في متناول يدك."
+  de: "Ab {from} kannst du wieder lesen und schreiben. Öffne Burner zwischen {from} und {until} und gib deine 12 Wörter noch einmal ein. Halte sie bereit."
+  en: "You can read and write again from {from}. Open Burner between {from} and {until} and enter your 12 words again. Keep them at hand."
+  es: "Podrás volver a leer y escribir a partir del {from}. Abre Burner entre el {from} y el {until} e introduce de nuevo tus 12 palabras. Tenlas a mano."
+  ru: "Читать и писать снова можно будет с {from}. Откройте Burner в период с {from} по {until} и ещё раз введите свои 12 слов. Держите их под рукой."
+  zh: "从 {from} 起你可以重新阅读和写入。请在 {from} 至 {until} 之间打开 Burner，并再次输入你的 12 个词。请把它们放在手边。"

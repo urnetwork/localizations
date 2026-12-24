@@ -1,0 +1,45 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve, before every other. The answer said neither that it was done nor that it failed, as when the connection broke. What the device did is of the same kind as this action, such as an email that was sent, and it isn’t known whether it is the same one. {device} is the name of another device of the person’s, or of this one, and {time} the date and time when that device began, as the app writes them."
+source: "{device} already tried an action of this kind ({time}), and it isn’t certain that it failed. This may be the same one. If you approve, it can happen twice."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "حاول {device} تنفيذ إجراء من هذا النوع من قبل ({time})، وليس مؤكدًا أنه فشل. قد يكون هذا هو الإجراء نفسه. إذا وافقت، فقد يحدث مرتين."
+  cs: "Zařízení {device} už akci tohoto druhu zkusilo ({time}) a není jisté, že se nezdařila. Může jít o tutéž akci. Pokud ji schválíte, může proběhnout dvakrát."
+  de: "{device} hat schon eine Aktion dieser Art versucht ({time}), und es ist nicht sicher, dass sie fehlgeschlagen ist. Das hier ist vielleicht dieselbe. Wenn du sie freigibst, kann sie zweimal passieren."
+  el: "Η συσκευή {device} έχει ήδη δοκιμάσει μια ενέργεια αυτού του είδους ({time}) και δεν είναι βέβαιο ότι απέτυχε. Αυτή μπορεί να είναι η ίδια. Αν την εγκρίνετε, μπορεί να γίνει δύο φορές."
+  en: "{device} already tried an action of this kind ({time}), and it isn’t certain that it failed. This may be the same one. If you approve, it can happen twice."
+  es: "{device} ya intentó una acción de este tipo ({time}) y no es seguro que fallara. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  es-419: "{device} ya intentó una acción de este tipo ({time}) y no es seguro que fallara. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  es-MX: "{device} ya intentó una acción de este tipo ({time}) y no es seguro que fallara. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  fa: "{device} پیش‌تر کاری از این نوع را امتحان کرده است ({time}) و ناموفق بودن آن قطعی نیست. شاید این همان کار باشد. اگر تأیید کنید، ممکن است دو بار انجام شود."
+  fr: "{device} a déjà tenté une action de ce type ({time}), et il n’est pas certain qu’elle ait échoué. Il s’agit peut-être de la même. Si vous l’approuvez, elle peut avoir lieu deux fois."
+  he: "המכשיר {device} כבר ניסה פעולה מהסוג הזה ({time}), ולא בטוח שהיא נכשלה. ייתכן שזו אותה פעולה. אישור עלול לגרום לכך שהיא תתבצע פעמיים."
+  hi: "{device} ने इस तरह की एक कार्रवाई करने की कोशिश पहले ही की थी ({time}) और यह पक्का नहीं है कि वह विफल रही। हो सकता है यह वही कार्रवाई हो। मंज़ूरी देने पर यह दो बार हो सकती है।"
+  id: "{device} sudah mencoba tindakan sejenis ini ({time}), dan belum pasti tindakan itu gagal. Ini mungkin tindakan yang sama. Jika Anda menyetujuinya, tindakan ini bisa terjadi dua kali."
+  it: "{device} ha già tentato un’azione di questo tipo ({time}) e non è certo che non sia riuscita. Questa potrebbe essere la stessa. Se la approvi, può avvenire due volte."
+  ja: "{device} は同じ種類の操作をすでに試みていますが（{time}）、失敗したかどうかは確かではありません。これは同じ操作かもしれません。承認すると、2 回行われる可能性があります。"
+  ko: "{device}에서 이미 같은 종류의 작업을 시도했지만({time}) 실패했는지 확실하지 않습니다. 이 작업이 그 작업일 수 있습니다. 승인하면 두 번 실행될 수 있습니다."
+  nl: "{device} heeft al een actie van deze soort geprobeerd ({time}), en het is niet zeker dat ze is mislukt. Dit is misschien dezelfde. Als je goedkeurt, kan het twee keer gebeuren."
+  pl: "Urządzenie {device} już próbowało wykonać czynność tego rodzaju ({time}) i nie ma pewności, że się nie udała. To może być ta sama czynność. Jeśli ją zatwierdzisz, może zostać wykonana dwa razy."
+  pt: "{device} já tentou uma ação deste tipo ({time}) e não é certo que tenha falhado. Esta pode ser a mesma. Se a aprovar, pode acontecer duas vezes."
+  pt-BR: "{device} já tentou uma ação deste tipo ({time}) e não é certo que ela tenha falhado. Esta pode ser a mesma. Se você a aprovar, ela pode acontecer duas vezes."
+  pt-PT: "{device} já tentou uma ação deste tipo ({time}) e não é certo que tenha falhado. Esta pode ser a mesma. Se a aprovar, pode acontecer duas vezes."
+  ru: "Устройство {device} уже пыталось выполнить действие такого рода ({time}), и нет уверенности, что оно не удалось. Возможно, это то же самое действие. Если одобрить его, оно может произойти дважды."
+  sv: "{device} har redan försökt utföra en åtgärd av det här slaget ({time}), och det är inte säkert att den misslyckades. Det här kan vara samma åtgärd. Om du godkänner kan den ske två gånger."
+  sw: "Kifaa {device} tayari kilijaribu kitendo cha aina hii ({time}), na si hakika kwamba kilishindwa. Huenda hiki ndicho kitendo kile kile. Ukiidhinisha, kinaweza kufanyika mara mbili."
+  th: "{device} ลองดำเนินการประเภทนี้ไปแล้ว ({time}) และไม่แน่ใจว่าล้มเหลวหรือไม่ นี่อาจเป็นการดำเนินการเดียวกัน หากคุณอนุมัติ การดำเนินการนี้อาจเกิดขึ้นสองครั้ง"
+  tr: "{device} cihazı daha önce bu türden bir işlem denedi ({time}) ve başarısız olduğu kesin değil. Bu, aynı işlem olabilir. Onaylarsan iki kez gerçekleşebilir."
+  uk: "Пристрій {device} уже намагався виконати дію такого роду ({time}), і немає певності, що вона не вдалася. Можливо, це та сама дія. Якщо схвалити її, вона може відбутися двічі."
+  vi: "{device} đã thử một thao tác thuộc loại này ({time}) và không chắc thao tác đó đã thất bại. Đây có thể là cùng một thao tác. Nếu bạn phê duyệt, thao tác này có thể diễn ra hai lần."
+  zh: "{device} 已尝试过此类操作（{time}），但无法确定它是否失败。这可能是同一项操作。如果你批准，它可能会发生两次。"
+  zh-HK: "{device} 已嘗試過此類操作（{time}），但無法確定它是否失敗。這可能是同一項操作。如果你批准，它可能會發生兩次。"

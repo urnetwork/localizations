@@ -1,0 +1,38 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): the button that agrees to more seats and pays for them. {amount} is money, such as $6.45."
+source: "Pay {amount}"
+platforms:
+  - windows
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "دفع {amount}"
+  cs: "Zaplatit {amount}"
+  de: "{amount} bezahlen"
+  el: "Πληρωμή {amount}"
+  en: "Pay {amount}"
+  es: "Pagar {amount}"
+  es-419: "Pagar {amount}"
+  es-MX: "Pagar {amount}"
+  fa: "پرداخت {amount}"
+  fr: "Payer {amount}"
+  he: "תשלום {amount}"
+  hi: "{amount} चुकाएँ"
+  id: "Bayar {amount}"
+  it: "Paga {amount}"
+  ja: "{amount} を支払う"
+  ko: "{amount} 결제"
+  nl: "{amount} betalen"
+  pl: "Zapłać {amount}"
+  pt: "Pagar {amount}"
+  pt-BR: "Pagar {amount}"
+  pt-PT: "Pagar {amount}"
+  ru: "Оплатить {amount}"
+  sv: "Betala {amount}"
+  sw: "Lipa {amount}"
+  th: "ชำระ {amount}"
+  tr: "{amount} öde"
+  uk: "Сплатити {amount}"
+  vi: "Trả {amount}"
+  zh: "支付 {amount}"
+  zh-HK: "支付 {amount}"

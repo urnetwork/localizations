@@ -3,6 +3,8 @@ source: "Since {day}"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: day
     type: string

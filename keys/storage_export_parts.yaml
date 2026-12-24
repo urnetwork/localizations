@@ -1,0 +1,14 @@
+description: "Account > Storage on ur.io/app, on the free plan, where the browser itself holds the network's storage, Export: the browser cannot write into a folder, so it saves the export as several files. {size} is the most one of them has, such as 256 MB"
+source: "Your browser saves it as files of up to {size}. Keep them all: together they are the export."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يحفظه متصفحك في ملفات يصل حجم كل منها إلى {size}. احتفظ بها كلها: فهي معًا النسخة المُصدَّرة."
+  de: "Dein Browser speichert ihn als Dateien von bis zu {size}. Behalte alle: Zusammen sind sie der Export."
+  en: "Your browser saves it as files of up to {size}. Keep them all: together they are the export."
+  es: "Tu navegador lo guarda en archivos de hasta {size}. Consérvalos todos: juntos forman la exportación."
+  ru: "Браузер сохранит его файлами размером до {size}. Сохраните все: вместе они и есть экспорт."
+  zh: "浏览器会将其保存为多个文件，每个最大 {size}。请全部保留：合在一起才是完整的导出。"

@@ -1,0 +1,41 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. A question to the person. name is the Go app, thing a folder."
+source: "{name} wants to read the folder {thing}."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  ar: "يريد {name} قراءة المجلد {thing}."
+  cs: "{name} chce číst složku {thing}."
+  de: "{name} möchte den Ordner {thing} lesen."
+  el: "{name}: ζητά ανάγνωση του φακέλου {thing}."
+  en: "{name} wants to read the folder {thing}."
+  es: "{name} quiere leer la carpeta {thing}."
+  es-419: "{name} quiere leer la carpeta {thing}."
+  es-MX: "{name} quiere leer la carpeta {thing}."
+  fa: "{name} می‌خواهد پوشهٔ {thing} را بخواند."
+  fr: "{name} veut lire le dossier {thing}."
+  he: "{name} מבקשת לקרוא את התיקייה {thing}."
+  hi: "{name} फ़ोल्डर {thing} को पढ़ना चाहता है।"
+  id: "{name} ingin membaca folder {thing}."
+  it: "{name} vuole leggere la cartella {thing}."
+  ja: "{name} がフォルダ {thing} の読み取りを求めています。"
+  ko: "{name}이(가) {thing} 폴더를 읽으려고 합니다."
+  nl: "{name} wil de map {thing} lezen."
+  pl: "{name} chce czytać folder {thing}."
+  pt: "{name} quer ler a pasta {thing}."
+  pt-BR: "{name} quer ler a pasta {thing}."
+  pt-PT: "{name} quer ler a pasta {thing}."
+  ru: "{name} хочет читать папку {thing}."
+  sv: "{name} vill läsa mappen {thing}."
+  sw: "{name} inataka kusoma folda {thing}."
+  th: "{name} ต้องการอ่านโฟลเดอร์ {thing}"
+  tr: "{name}, {thing} klasörünü okumak istiyor."
+  uk: "{name} хоче читати папку {thing}."
+  vi: "{name} muốn đọc thư mục {thing}."
+  zh: "{name} 想要读取文件夹 {thing}。"
+  zh-HK: "{name} 想讀取資料夾 {thing}。"

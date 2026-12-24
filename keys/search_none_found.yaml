@@ -3,7 +3,9 @@ source: "Nothing matches “{query}”."
 platforms:
   - linux
   - android
+  - apple
   - windows
+table: Sidecar
 placeholders:
   - name: query
     type: string

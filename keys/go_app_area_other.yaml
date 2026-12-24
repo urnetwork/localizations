@@ -1,0 +1,39 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What it is able to do, by a name that this version of the app does not know."
+source: "Uses “{name}”, which this app doesn’t know."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "يستخدم “{name}”، وهو ما لا يعرفه هذا التطبيق."
+  cs: "Používá „{name}“, což tato aplikace nezná."
+  de: "Nutzt „{name}“, das diese App nicht kennt."
+  el: "Χρησιμοποιεί το «{name}», που αυτή η εφαρμογή δεν γνωρίζει."
+  en: "Uses “{name}”, which this app doesn’t know."
+  es: "Usa «{name}», que esta app no conoce."
+  es-419: "Usa «{name}», que esta app no conoce."
+  es-MX: "Usa «{name}», que esta app no conoce."
+  fa: "از «{name}» استفاده می‌کند که این برنامه نمی‌شناسد."
+  fr: "Utilise « {name} », que cette appli ne connaît pas."
+  he: "משתמשת ב-“{name}”, שהאפליקציה הזאת לא מכירה."
+  hi: "“{name}” का इस्तेमाल करता है, जिसे यह ऐप नहीं जानता।"
+  id: "Menggunakan “{name}”, yang tidak dikenal aplikasi ini."
+  it: "Usa “{name}”, che questa app non conosce."
+  ja: "このアプリの知らない「{name}」を使います。"
+  ko: "이 앱이 모르는 “{name}”을(를) 사용합니다."
+  nl: "Gebruikt “{name}”, dat deze app niet kent."
+  pl: "Używa „{name}”, czego ta aplikacja nie zna."
+  pt: "Usa “{name}”, que este app não conhece."
+  pt-BR: "Usa “{name}”, que este app não conhece."
+  pt-PT: "Usa “{name}”, que esta app não conhece."
+  ru: "Использует «{name}», чего это приложение не знает."
+  sv: "Använder ”{name}”, som den här appen inte känner till."
+  sw: "Hutumia “{name}”, ambayo programu hii haiijui."
+  th: "ใช้ “{name}” ซึ่งแอปนี้ไม่รู้จัก"
+  tr: "Bu uygulamanın bilmediği “{name}” öğesini kullanır."
+  uk: "Використовує «{name}», чого цей застосунок не знає."
+  vi: "Sử dụng “{name}”, thứ mà ứng dụng này không biết."
+  zh: "使用此应用不认识的“{name}”。"
+  zh-HK: "使用此應用程式不認識的「{name}」。"
