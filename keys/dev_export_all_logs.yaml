@@ -1,4 +1,4 @@
-description: "Developer tools screen: action for exporting all diagnostic logs without redaction."
+description: "Developer tools screen: action for exporting all diagnostic logs as they were logged, addresses and ids included. Sign-in secrets alone are masked. “Raw” is the opposite of “redacted”."
 source: "Export all logs (raw)"
 platforms:
   - android

@@ -1,0 +1,43 @@
+description: "On the Storage page (ST3 in DESIGN-UI.md), and in place of an error on the pages of a person's saved chats, programs and settings. This device is changing over from its own storage to the network's shared storage, and has waited more than a minute for the device that holds that storage, which is off or away. Nothing is lost, and the move goes on by itself. Storage is where the person's data is kept; it doesn't mean free space on a disk. {device} is the name its owner gave that device; the app shortens it and isolates its direction. Before that minute: storage_moving; where the name isn't known: storage_moving_waits_unnamed."
+source: "Your storage is still moving. It continues when {device} is online."
+platforms:
+  - android
+  - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لا يزال نقل مساحة التخزين الخاصة بك جاريًا. سيُستأنف عندما يكون {device} متصلًا."
+  cs: "Vaše úložiště se stále přesouvá. Přesun bude pokračovat, až bude zařízení {device} online."
+  de: "Dein Speicher wird noch verschoben. Es geht weiter, sobald {device} online ist."
+  el: "Ο χώρος αποθήκευσής σας μετακινείται ακόμη. Η μετακίνηση θα συνεχιστεί όταν η συσκευή {device} είναι συνδεδεμένη."
+  en: "Your storage is still moving. It continues when {device} is online."
+  es: "Tu almacenamiento aún se está moviendo. Continuará cuando {device} esté en línea."
+  es-419: "Tu almacenamiento aún se está moviendo. Continuará cuando {device} esté en línea."
+  es-MX: "Tu almacenamiento aún se está moviendo. Continuará cuando {device} esté en línea."
+  fa: "فضای ذخیره‌سازی شما هنوز در حال انتقال است. وقتی {device} آنلاین باشد، ادامه می‌یابد."
+  fr: "Votre stockage est toujours en cours de déplacement. L’opération reprendra lorsque {device} sera en ligne."
+  he: "האחסון שלכם עדיין נמצא בהעברה. ההעברה תימשך כשהמכשיר {device} יהיה מקוון."
+  hi: "आपका स्टोरेज अभी भी दूसरी जगह ले जाया जा रहा है। {device} के ऑनलाइन होने पर यह जारी रहेगा।"
+  id: "Penyimpanan Anda masih dipindahkan. Pemindahan berlanjut saat {device} online."
+  it: "Il tuo spazio di archiviazione è ancora in fase di spostamento. Lo spostamento continuerà quando {device} sarà online."
+  ja: "ストレージはまだ移動中です。{device} がオンラインになると続行します。"
+  ko: "저장 공간을 아직 옮기는 중입니다. {device} 기기가 온라인 상태가 되면 계속됩니다."
+  nl: "Je opslag wordt nog verplaatst. Het gaat verder zodra {device} online is."
+  pl: "Twoja pamięć jest nadal przenoszona. Przenoszenie będzie kontynuowane, gdy urządzenie {device} będzie online."
+  pt: "O seu armazenamento ainda está a ser movido. Continua quando {device} estiver online."
+  pt-BR: "Seu armazenamento ainda está sendo movido. A transferência continua quando {device} estiver online."
+  pt-PT: "O seu armazenamento ainda está a ser movido. Continua quando {device} estiver online."
+  ru: "Ваше хранилище всё ещё переносится. Перенос продолжится, когда устройство {device} будет в сети."
+  sv: "Din lagring flyttas fortfarande. Flytten fortsätter när {device} är online."
+  sw: "Hifadhi yako bado inahamishwa. Itaendelea wakati {device} kiko mtandaoni."
+  th: "ยังย้ายพื้นที่จัดเก็บของคุณอยู่ การย้ายจะดำเนินต่อเมื่อ {device} ออนไลน์"
+  tr: "Depolamanız hâlâ taşınıyor. {device} çevrimiçi olduğunda devam eder."
+  uk: "Ваше сховище все ще переноситься. Перенесення продовжиться, коли пристрій {device} буде в мережі."
+  vi: "Bộ nhớ của bạn vẫn đang được chuyển. Quá trình sẽ tiếp tục khi {device} trực tuyến."
+  zh: "你的存储仍在移动。{device} 在线时会继续。"
+  zh-HK: "你的儲存空間仍在移動。{device} 在線時會繼續。"

@@ -1,0 +1,38 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. The key that was picked; {name} is a file's name or git_key_pasted."
+source: "Ready: {name}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "جاهز: {name}"
+  cs: "Připraveno: {name}"
+  de: "Bereit: {name}"
+  el: "Έτοιμο: {name}"
+  en: "Ready: {name}"
+  es: "Clave lista: {name}"
+  es-419: "Clave lista: {name}"
+  es-MX: "Clave lista: {name}"
+  fa: "آماده: {name}"
+  fr: "Clé prête : {name}"
+  he: "מוכן: {name}"
+  hi: "तैयार: {name}"
+  id: "Siap: {name}"
+  it: "Chiave pronta: {name}"
+  ja: "準備完了: {name}"
+  ko: "준비됨: {name}"
+  nl: "Klaar: {name}"
+  pl: "Gotowe: {name}"
+  pt: "Chave pronta: {name}"
+  pt-BR: "Chave pronta: {name}"
+  pt-PT: "Chave pronta: {name}"
+  ru: "Готово: {name}"
+  sv: "Klar: {name}"
+  sw: "Tayari: {name}"
+  th: "พร้อม: {name}"
+  tr: "Hazır: {name}"
+  uk: "Готово: {name}"
+  vi: "Sẵn sàng: {name}"
+  zh: "已就绪：{name}"
+  zh-HK: "已就緒：{name}"

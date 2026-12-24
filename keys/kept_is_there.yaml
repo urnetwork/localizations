@@ -1,0 +1,38 @@
+description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this device keeps of agents' sessions because work in them is not saved anywhere else. After Push, where nothing was left to send; {name} is a repository."
+source: "The host already has every commit of {name}."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "كل إيداعات {name} موجودة على الخادم بالفعل."
+  cs: "Server už má všechny commity z {name}."
+  de: "Der Server hat schon jeden Commit von {name}."
+  el: "Ο διακομιστής έχει ήδη όλα τα commits του {name}."
+  en: "The host already has every commit of {name}."
+  es: "El servidor ya tiene todos los commits de {name}."
+  es-419: "El servidor ya tiene todos los commits de {name}."
+  es-MX: "El servidor ya tiene todos los commits de {name}."
+  fa: "میزبان از قبل همهٔ کامیت‌های {name} را دارد."
+  fr: "Le serveur a déjà tous les commits de {name}."
+  he: "כל הקומיטים של {name} כבר נמצאים בשרת."
+  hi: "{name} के सभी कमिट होस्ट पर पहले से हैं।"
+  id: "Host sudah memiliki semua commit {name}."
+  it: "Il server ha già tutti i commit di {name}."
+  ja: "{name} のコミットは、すべてすでにホストにあります。"
+  ko: "{name}의 모든 커밋이 이미 호스트에 있습니다."
+  nl: "De server heeft al elke commit van {name}."
+  pl: "Serwer ma już wszystkie commity z {name}."
+  pt: "O servidor já tem todos os commits de {name}."
+  pt-BR: "O servidor já tem todos os commits de {name}."
+  pt-PT: "O servidor já tem todos os commits de {name}."
+  ru: "На сервере уже есть все коммиты из {name}."
+  sv: "Servern har redan alla commits från {name}."
+  sw: "Seva tayari ina kila commit ya {name}."
+  th: "โฮสต์มีคอมมิตทั้งหมดของ {name} อยู่แล้ว"
+  tr: "Sunucuda {name} deposunun tüm commit’leri zaten var."
+  uk: "На сервері вже є всі коміти з {name}."
+  vi: "Máy chủ đã có mọi commit của {name}."
+  zh: "主机上已有 {name} 的所有提交。"
+  zh-HK: "主機上已有 {name} 的所有提交。"

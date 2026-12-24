@@ -1,0 +1,39 @@
+description: "The Bot’s run (T1): the line under “The run ended on an error”, in place of the system’s own reason. The session holds more than the model can read at once. Compacting replaces old messages with a summary."
+source: "The session is too long for this model. Compact it or choose another model."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "الجلسة أطول مما يستوعبه هذا النموذج. اضغطها أو اختر نموذجًا آخر."
+  cs: "Relace je na tento model příliš dlouhá. Zhustěte ji, nebo vyberte jiný model."
+  de: "Die Sitzung ist zu lang für dieses Modell. Verdichte sie oder wähle ein anderes Modell."
+  el: "Η συνεδρία είναι πολύ μεγάλη για αυτό το μοντέλο. Συμπτύξτε την ή επιλέξτε άλλο μοντέλο."
+  en: "The session is too long for this model. Compact it or choose another model."
+  es: "La sesión es demasiado larga para este modelo. Compáctala o elige otro modelo."
+  es-419: "La sesión es demasiado larga para este modelo. Compáctala o elige otro modelo."
+  es-MX: "La sesión es demasiado larga para este modelo. Compáctala o elige otro modelo."
+  fa: "این نشست برای این مدل بیش از حد طولانی است. آن را فشرده کنید یا مدل دیگری انتخاب کنید."
+  fr: "La session est trop longue pour ce modèle. Compactez-la ou choisissez un autre modèle."
+  he: "ההפעלה ארוכה מדי למודל הזה. יש לדחוס אותה או לבחור מודל אחר."
+  hi: "यह सत्र इस मॉडल के लिए बहुत लंबा है। इसे संक्षिप्त करें या दूसरा मॉडल चुनें।"
+  id: "Sesi ini terlalu panjang untuk model ini. Padatkan atau pilih model lain."
+  it: "La sessione è troppo lunga per questo modello. Compattala o scegli un altro modello."
+  ja: "このセッションはこのモデルには長すぎます。圧縮するか、別のモデルを選んでください。"
+  ko: "이 세션은 이 모델에 비해 너무 깁니다. 압축하거나 다른 모델을 선택하세요."
+  nl: "De sessie is te lang voor dit model. Vat hem samen of kies een ander model."
+  pl: "Sesja jest za długa dla tego modelu. Skompaktuj ją lub wybierz inny model."
+  pt: "A sessão é demasiado longa para este modelo. Compacte-a ou escolha outro modelo."
+  pt-BR: "A sessão é longa demais para este modelo. Compacte-a ou escolha outro modelo."
+  pt-PT: "A sessão é demasiado longa para este modelo. Compacte-a ou escolha outro modelo."
+  ru: "Сеанс слишком длинный для этой модели. Сожмите его или выберите другую модель."
+  sv: "Sessionen är för lång för den här modellen. Komprimera den eller välj en annan modell."
+  sw: "Kipindi ni kirefu mno kwa modeli hii. Kifupishe au chagua modeli nyingine."
+  th: "เซสชันนี้ยาวเกินไปสำหรับโมเดลนี้ ย่อเซสชันหรือเลือกโมเดลอื่น"
+  tr: "Oturum bu model için çok uzun. Sıkıştırın veya başka bir model seçin."
+  uk: "Сеанс задовгий для цієї моделі. Стисніть його або виберіть іншу модель."
+  vi: "Phiên này quá dài đối với mô hình này. Hãy rút gọn hoặc chọn mô hình khác."
+  zh: "此会话对该模型来说过长。请压缩会话或选择其他模型。"
+  zh-HK: "此工作階段對該模型來說太長。請壓縮或選擇其他模型。"
