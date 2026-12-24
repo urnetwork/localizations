@@ -1,6 +1,7 @@
 description: "Hourly cost in the enclave comparison and order review. Keep the currency and precision of the given amount."
 source: "{amount}/h"
 platforms:
+  - linux
   - android
   - windows
   - apple

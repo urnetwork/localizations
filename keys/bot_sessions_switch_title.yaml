@@ -1,6 +1,7 @@
 description: "Android Bot Switch (T10 in DESIGN-UI.md): a sheet over Sessions before this device's harness picks up a session that ran elsewhere or earlier. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. The sheet's title. {session} is the session's name: its agent's name, such as limiter-fix, or Session and a short id."
 source: "Switch to {session}"
 platforms:
+  - linux
   - android
   - windows
   - apple

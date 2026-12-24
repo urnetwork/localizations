@@ -1,6 +1,7 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. When the way the person chose, {way} (such as \"office, an exit of your network\"), is away: calls wait for it and never leave another way; the person picks one, the app never does."
 source: "{way} is away. Calls never leave another way: choose one."
 platforms:
+  - linux
   - android
   - windows
   - apple

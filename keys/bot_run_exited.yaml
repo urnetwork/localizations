@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line in the run when a helper agent the agent started has finished. {name} is the helper's name, written by the agent."
 source: "{name} finished"
 platforms:
+  - linux
   - android
   - windows
   - apple
