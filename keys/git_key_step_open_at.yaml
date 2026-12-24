@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "2. Open the SSH keys page of your account at {host}."
 platforms:
   - android
+  - site
 placeholders:
   - name: host
     type: string
