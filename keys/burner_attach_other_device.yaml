@@ -1,0 +1,38 @@
+description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. In place of the button that attaches files, on a device that reads the email of another of the person's devices. {device} is that device's name, or burner_provider_other_device where it has none."
+source: "Only {device} can send files."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يمكن لـ {device} فقط إرسال الملفات."
+  cs: "Soubory může posílat jen {device}."
+  de: "Nur {device} kann Dateien senden."
+  el: "Μόνο {device} μπορεί να στείλει αρχεία."
+  en: "Only {device} can send files."
+  es: "Solo {device} puede enviar archivos."
+  es-419: "Solo {device} puede enviar archivos."
+  es-MX: "Solo {device} puede enviar archivos."
+  fa: "فقط {device} می‌تواند فایل بفرستد."
+  fr: "Seul {device} peut envoyer des fichiers."
+  he: "רק {device} יכול לשלוח קבצים."
+  hi: "केवल {device} फ़ाइलें भेज सकता है।"
+  id: "Hanya {device} yang dapat mengirim file."
+  it: "Solo {device} può inviare file."
+  ja: "ファイルを送信できるのは {device} だけです。"
+  ko: "{device}에서만 파일을 보낼 수 있습니다."
+  nl: "Alleen {device} kan bestanden verzenden."
+  pl: "Pliki może wysyłać tylko {device}."
+  pt: "Só {device} pode enviar ficheiros."
+  pt-BR: "Só {device} pode enviar arquivos."
+  pt-PT: "Só {device} pode enviar ficheiros."
+  ru: "Отправлять файлы может только {device}."
+  sv: "Bara {device} kan skicka filer."
+  sw: "Ni {device} pekee inayoweza kutuma faili."
+  th: "มีเพียง {device} เท่านั้นที่ส่งไฟล์ได้"
+  tr: "Yalnızca {device} dosya gönderebilir."
+  uk: "Надсилати файли може лише {device}."
+  vi: "Chỉ {device} mới có thể gửi tệp."
+  zh: "只有 {device} 可以发送文件。"
+  zh-HK: "只有 {device} 可以傳送檔案。"

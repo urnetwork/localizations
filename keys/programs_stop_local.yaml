@@ -3,6 +3,8 @@ source: "Stop only the agents running on this device."
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "إيقاف الوكلاء على هذا الجهاز فقط."
   cs: "Zastavit jen agenty na tomto zařízení."

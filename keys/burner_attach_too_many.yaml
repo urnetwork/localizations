@@ -1,0 +1,40 @@
+description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. In red above Send, after the person chose a file: it was not attached, since the email has as many files as it can. {name} is the file's name. {count} is a number, today 50."
+source: "{name} isn’t attached. The maximum number of files is {count}."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "لم يُرفق {name}. الحد الأقصى لعدد الملفات هو {count}."
+  cs: "Soubor {name} není připojen. Nejvyšší počet souborů je {count}."
+  de: "{name} ist nicht angehängt. Die Höchstzahl an Dateien ist {count}."
+  el: "Το {name} δεν επισυνάφθηκε. Ο μέγιστος αριθμός αρχείων είναι {count}."
+  en: "{name} isn’t attached. The maximum number of files is {count}."
+  es: "{name} no se adjuntó. El número máximo de archivos es {count}."
+  es-419: "{name} no se adjuntó. El número máximo de archivos es {count}."
+  es-MX: "{name} no se adjuntó. El número máximo de archivos es {count}."
+  fa: "{name} پیوست نشد. حداکثر تعداد فایل‌ها {count} است."
+  fr: "{name} n’est pas joint. Le nombre maximal de fichiers est {count}."
+  he: "{name} לא צורף. מספר הקבצים המרבי הוא {count}."
+  hi: "{name} अटैच नहीं हुई। फ़ाइलों की अधिकतम संख्या {count} है।"
+  id: "{name} tidak dilampirkan. Jumlah file maksimal adalah {count}."
+  it: "{name} non è allegato. Il numero massimo di file è {count}."
+  ja: "{name} は添付されていません。ファイル数の上限は {count} です。"
+  ko: "{name} 파일이 첨부되지 않았습니다. 최대 파일 수는 {count}개입니다."
+  nl: "{name} is niet bijgevoegd. Het maximale aantal bestanden is {count}."
+  pl: "Plik {name} nie został dołączony. Maksymalna liczba plików to {count}."
+  pt: "{name} não foi anexado. O número máximo de ficheiros é {count}."
+  pt-BR: "{name} não foi anexado. O número máximo de arquivos é {count}."
+  pt-PT: "{name} não foi anexado. O número máximo de ficheiros é {count}."
+  ru: "Файл {name} не прикреплён. Максимальное число файлов: {count}."
+  sv: "{name} är inte bifogad. Högsta antalet filer är {count}."
+  sw: "{name} haijaambatishwa. Idadi ya juu ya faili ni {count}."
+  th: "ไม่ได้แนบ {name} จำนวนไฟล์สูงสุดคือ {count}"
+  tr: "{name} eklenmedi. En fazla dosya sayısı {count}."
+  uk: "Файл {name} не прикріплено. Максимальна кількість файлів: {count}."
+  vi: "{name} chưa được đính kèm. Số tệp tối đa là {count}."
+  zh: "{name} 未添加。文件数量上限为 {count}。"
+  zh-HK: "{name} 未附加。檔案數量上限為 {count}。"

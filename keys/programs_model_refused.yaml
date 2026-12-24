@@ -3,6 +3,8 @@ source: "{model} isn’t allowed here"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string

@@ -3,6 +3,8 @@ source: "{day} at {time}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: day
     type: string

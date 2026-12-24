@@ -3,6 +3,8 @@ source: "lowered from {amount}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

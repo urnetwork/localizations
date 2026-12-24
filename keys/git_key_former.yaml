@@ -1,0 +1,38 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. {device} is a device's name."
+source: "{device} had this key and isn’t yours any more. Replace the key, then remove the old one at each host."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "كان هذا المفتاح على {device}، وهو جهاز لم يعد من أجهزتك. استبدل المفتاح، ثم أزل القديم من كل خادم."
+  cs: "Zařízení {device} mělo tento klíč a už není vaše. Nahraďte klíč a pak odeberte starý na každém serveru."
+  de: "{device} hatte diesen Schlüssel und gehört nicht mehr dir. Ersetze den Schlüssel und entferne dann den alten auf jedem Server."
+  el: "Η συσκευή {device} είχε αυτό το κλειδί και δεν είναι πια δική σας. Αντικαταστήστε το κλειδί και μετά αφαιρέστε το παλιό από κάθε διακομιστή."
+  en: "{device} had this key and isn’t yours any more. Replace the key, then remove the old one at each host."
+  es: "{device} tenía esta clave y ya no es tuyo. Reemplaza la clave y luego quita la antigua en cada servidor."
+  es-419: "{device} tenía esta clave y ya no es tuyo. Reemplaza la clave y luego quita la antigua en cada servidor."
+  es-MX: "{device} tenía esta clave y ya no es tuyo. Reemplaza la clave y luego quita la antigua en cada servidor."
+  fa: "{device} این کلید را داشته و دیگر مال شما نیست. کلید را جایگزین کنید، سپس کلید قدیمی را نزد هر میزبان حذف کنید."
+  fr: "{device} avait cette clé et n’est plus à vous. Remplacez la clé, puis retirez l’ancienne sur chaque serveur."
+  he: "המפתח הזה היה במכשיר {device}, שכבר לא שלך. יש להחליף את המפתח ואז להסיר את הישן בכל שרת."
+  hi: "{device} के पास यह कुंजी थी और वह अब आपका डिवाइस नहीं है। कुंजी बदलें, फिर हर होस्ट से पुरानी कुंजी हटाएँ।"
+  id: "{device} pernah memiliki kunci ini dan bukan milik Anda lagi. Ganti kunci ini, lalu hapus yang lama di setiap host."
+  it: "{device} aveva questa chiave e non è più tuo. Sostituisci la chiave, poi rimuovi la vecchia da ogni server."
+  ja: "{device} はこの鍵を持っていましたが、もうあなたのデバイスではありません。鍵を置き換えてから、各ホストで古い鍵を削除してください。"
+  ko: "더 이상 내 기기가 아닌 {device}에 이 키가 있었습니다. 키를 교체한 다음 각 호스트에서 이전 키를 제거하세요."
+  nl: "{device} had deze sleutel en is niet meer van jou. Vervang de sleutel en verwijder daarna de oude op elke server."
+  pl: "Urządzenie {device} miało ten klucz i nie jest już Twoje. Zastąp klucz, a potem usuń stary na każdym serwerze."
+  pt: "{device} tinha esta chave e já não é seu. Substitua a chave e depois remova a antiga em cada servidor."
+  pt-BR: "{device} tinha esta chave e não é mais seu. Substitua a chave e depois remova a antiga em cada servidor."
+  pt-PT: "{device} tinha esta chave e já não é seu. Substitua a chave e depois remova a antiga em cada servidor."
+  ru: "У устройства {device} был этот ключ, и оно больше не ваше. Замените ключ, затем удалите старый на каждом сервере."
+  sv: "{device} hade den här nyckeln och är inte din längre. Ersätt nyckeln och ta sedan bort den gamla på varje server."
+  sw: "Kifaa {device} kilikuwa na ufunguo huu na si chako tena. Badilisha ufunguo, kisha uondoe wa zamani kwenye kila seva."
+  th: "{device} เคยมีคีย์นี้และไม่ใช่ของคุณแล้ว เปลี่ยนคีย์ แล้วนำคีย์เก่าออกที่โฮสต์แต่ละแห่ง"
+  tr: "{device} cihazında bu anahtar vardı ve o cihaz artık senin değil. Anahtarı değiştir, sonra eskisini her sunucudan kaldır."
+  uk: "Пристрій {device} мав цей ключ і більше не ваш. Замініть ключ, а потім видаліть старий на кожному сервері."
+  vi: "{device} từng có khóa này và không còn là của bạn. Hãy thay khóa, rồi xóa khóa cũ trên từng máy chủ."
+  zh: "{device} 曾有此密钥，但它已不再是你的设备。请更换密钥，然后在每个主机上移除旧密钥。"
+  zh-HK: "{device} 曾有此金鑰，但它已不再是你的裝置。請更換金鑰，然後在每部主機上移除舊金鑰。"

@@ -3,6 +3,8 @@ source: "Still needed: {text}"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: text
     type: string

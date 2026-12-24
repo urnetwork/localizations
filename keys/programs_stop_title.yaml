@@ -3,6 +3,8 @@ source: "Stop {name}?"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

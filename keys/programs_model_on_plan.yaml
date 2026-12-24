@@ -3,6 +3,8 @@ source: "{model} would run on a personal plan"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: model
     type: string
