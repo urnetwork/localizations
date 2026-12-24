@@ -33,8 +33,8 @@ test("every locale of the customer limits carries their numbers", () => {
 		site_app_top200_limit_timing: [/\b3\b/, /\b7\b/],
 		site_app_top200_limit_republish: [/\b14\b/],
 		site_app_top200_limit_commitment_age: [/\b14\b/],
-		// the head channel: 3% before epoch 8, 5% from it (sn CAPTURETHEFLAG.md §2.1)
-		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /\b8\b/],
+		// the head channel: 3% through epoch 12, 5% from epoch 13, capture the flag's first (sn CAPTURETHEFLAG.md §2.1)
+		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /\b12\b/, /\b13\b/],
 	};
 	for (const [id, patterns] of Object.entries(limits)) {
 		assert.ok(all[id], `${id} is in the store`);
