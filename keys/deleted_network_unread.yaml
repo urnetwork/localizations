@@ -1,0 +1,108 @@
+description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. Under its text, before the button: how many bot sessions on this device couldn't be read, so that nobody knows whether they have unsaved work. They are erased with the rest."
+source: "{count} sessions here couldn’t be checked for unsaved work. If they have any, it goes too."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تم التحقق من كل الجلسات هنا."
+    one: "تعذّر التحقق من وجود عمل غير محفوظ في جلسة واحدة هنا. إن وُجد، فسيُمسح أيضًا."
+    two: "تعذّر التحقق من وجود عمل غير محفوظ في جلستين هنا. إن وُجد، فسيُمسح أيضًا."
+    few: "تعذّر التحقق من وجود عمل غير محفوظ في {count} جلسات هنا. إن وُجد، فسيُمسح أيضًا."
+    many: "تعذّر التحقق من وجود عمل غير محفوظ في {count} جلسة هنا. إن وُجد، فسيُمسح أيضًا."
+    other: "تعذّر التحقق من وجود عمل غير محفوظ في {count} جلسة هنا. إن وُجد، فسيُمسح أيضًا."
+  cs:
+    one: "{count} relaci tady se nepodařilo zkontrolovat, jestli v ní není neuložená práce. Pokud ano, vymaže se také."
+    few: "{count} relace tady se nepodařilo zkontrolovat, jestli v nich není neuložená práce. Pokud ano, vymaže se také."
+    many: "{count} relace tady se nepodařilo zkontrolovat, jestli v nich není neuložená práce. Pokud ano, vymaže se také."
+    other: "{count} relací tady se nepodařilo zkontrolovat, jestli v nich není neuložená práce. Pokud ano, vymaže se také."
+  de:
+    one: "{count} Sitzung hier konnte nicht auf ungespeicherte Arbeit geprüft werden. Falls es welche gibt, wird sie auch gelöscht."
+    other: "{count} Sitzungen hier konnten nicht auf ungespeicherte Arbeit geprüft werden. Falls es welche gibt, wird sie auch gelöscht."
+  el:
+    one: "{count} συνεδρία εδώ δεν ήταν δυνατό να ελεγχθεί για μη αποθηκευμένη εργασία. Αν υπάρχει, θα διαγραφεί κι αυτή."
+    other: "{count} συνεδρίες εδώ δεν ήταν δυνατό να ελεγχθούν για μη αποθηκευμένη εργασία. Αν υπάρχει, θα διαγραφεί κι αυτή."
+  en:
+    one: "{count} session here couldn’t be checked for unsaved work. If it has any, it goes too."
+    other: "{count} sessions here couldn’t be checked for unsaved work. If they have any, it goes too."
+  es:
+    one: "No se pudo comprobar si {count} sesión de aquí tiene trabajo sin guardar. Si lo tiene, también se borrará."
+    other: "No se pudo comprobar si {count} sesiones de aquí tienen trabajo sin guardar. Si lo tienen, también se borrará."
+  es-419:
+    one: "No se pudo comprobar si {count} sesión de aquí tiene trabajo sin guardar. Si lo tiene, también se borrará."
+    other: "No se pudo comprobar si {count} sesiones de aquí tienen trabajo sin guardar. Si lo tienen, también se borrará."
+  es-MX:
+    one: "No se pudo comprobar si {count} sesión de aquí tiene trabajo sin guardar. Si lo tiene, también se borrará."
+    other: "No se pudo comprobar si {count} sesiones de aquí tienen trabajo sin guardar. Si lo tienen, también se borrará."
+  fa:
+    one: "نشد بررسی کنیم که {count} نشست اینجا کار ذخیره‌نشده دارد یا نه. اگر داشته باشد، آن هم پاک می‌شود."
+    other: "نشد بررسی کنیم که {count} نشست اینجا کار ذخیره‌نشده دارند یا نه. اگر داشته باشند، آن هم پاک می‌شود."
+  fr:
+    one: "Impossible de vérifier si {count} session ici contient du travail non enregistré. S’il y en a, il sera effacé aussi."
+    other: "Impossible de vérifier si {count} sessions ici contiennent du travail non enregistré. S’il y en a, il sera effacé aussi."
+  he:
+    one: "לא ניתן היה לבדוק אם יש בהפעלה אחת כאן עבודה שלא נשמרה. אם יש, גם היא תימחק."
+    two: "לא ניתן היה לבדוק אם יש ב־{count} הפעלות כאן עבודה שלא נשמרה. אם יש, גם היא תימחק."
+    many: "לא ניתן היה לבדוק אם יש ב־{count} הפעלות כאן עבודה שלא נשמרה. אם יש, גם היא תימחק."
+    other: "לא ניתן היה לבדוק אם יש ב־{count} הפעלות כאן עבודה שלא נשמרה. אם יש, גם היא תימחק."
+  hi:
+    one: "यहाँ {count} सत्र में बिना सेव किए काम की जाँच नहीं हो सकी। अगर कोई है, तो वह भी मिट जाएगा।"
+    other: "यहाँ {count} सत्रों में बिना सेव किए काम की जाँच नहीं हो सकी। अगर कोई है, तो वह भी मिट जाएगा।"
+  id:
+    other: "{count} sesi di sini tidak dapat diperiksa untuk pekerjaan yang belum disimpan. Jika ada, pekerjaan itu ikut terhapus."
+  it:
+    one: "Non è stato possibile controllare se {count} sessione qui contiene lavoro non salvato. Se ce n’è, verrà cancellato anche quello."
+    other: "Non è stato possibile controllare se {count} sessioni qui contengono lavoro non salvato. Se ce n’è, verrà cancellato anche quello."
+  ja:
+    other: "ここにある {count} 件のセッションに未保存の作業があるかどうかを確認できませんでした。ある場合は、それも消去されます。"
+  ko:
+    other: "여기에 있는 세션 {count}개에 저장되지 않은 작업이 있는지 확인하지 못했습니다. 있다면 함께 지워집니다."
+  nl:
+    one: "{count} sessie hier kon niet op niet-opgeslagen werk worden gecontroleerd. Als dat er is, wordt het ook gewist."
+    other: "{count} sessies hier konden niet op niet-opgeslagen werk worden gecontroleerd. Als dat er is, wordt het ook gewist."
+  pl:
+    one: "Nie udało się sprawdzić, czy w {count} sesji tutaj jest niezapisana praca. Jeśli jest, też zostanie usunięta."
+    few: "Nie udało się sprawdzić, czy w {count} sesjach tutaj jest niezapisana praca. Jeśli jest, też zostanie usunięta."
+    many: "Nie udało się sprawdzić, czy w {count} sesjach tutaj jest niezapisana praca. Jeśli jest, też zostanie usunięta."
+    other: "Nie udało się sprawdzić, czy w {count} sesji tutaj jest niezapisana praca. Jeśli jest, też zostanie usunięta."
+  pt:
+    one: "Não foi possível verificar se {count} sessão aqui tem trabalho por guardar. Se tiver, também será apagado."
+    other: "Não foi possível verificar se {count} sessões aqui têm trabalho por guardar. Se tiverem, também será apagado."
+  pt-BR:
+    one: "Não foi possível verificar se {count} sessão aqui tem trabalho não salvo. Se tiver, ele também será apagado."
+    other: "Não foi possível verificar se {count} sessões aqui têm trabalho não salvo. Se tiverem, ele também será apagado."
+  pt-PT:
+    one: "Não foi possível verificar se {count} sessão aqui tem trabalho por guardar. Se tiver, também será apagado."
+    other: "Não foi possível verificar se {count} sessões aqui têm trabalho por guardar. Se tiverem, também será apagado."
+  ru:
+    one: "Не удалось проверить, есть ли в {count} сеансе здесь несохранённая работа. Если есть, она тоже будет стёрта."
+    few: "Не удалось проверить, есть ли в {count} сеансах здесь несохранённая работа. Если есть, она тоже будет стёрта."
+    many: "Не удалось проверить, есть ли в {count} сеансах здесь несохранённая работа. Если есть, она тоже будет стёрта."
+    other: "Не удалось проверить, есть ли в {count} сеанса здесь несохранённая работа. Если есть, она тоже будет стёрта."
+  sv:
+    one: "Det gick inte att kontrollera om {count} session här har osparat arbete. Om det finns något raderas det också."
+    other: "Det gick inte att kontrollera om {count} sessioner här har osparat arbete. Om det finns något raderas det också."
+  sw:
+    one: "Haikuwezekana kukagua kama kipindi {count} hapa kina kazi ambayo haijahifadhiwa. Ikiwa ipo, nayo itafutwa."
+    other: "Haikuwezekana kukagua kama vipindi {count} hapa vina kazi ambayo haijahifadhiwa. Ikiwa ipo, nayo itafutwa."
+  th:
+    other: "ตรวจสอบไม่ได้ว่า {count} เซสชันที่นี่มีงานที่ยังไม่ได้บันทึกหรือไม่ หากมี งานนั้นจะถูกลบไปด้วย"
+  tr:
+    one: "Buradaki {count} oturumda kaydedilmemiş çalışma olup olmadığı denetlenemedi. Varsa o da silinir."
+    other: "Buradaki {count} oturumda kaydedilmemiş çalışma olup olmadığı denetlenemedi. Varsa o da silinir."
+  uk:
+    one: "Не вдалося перевірити, чи є в {count} сеансі тут незбережена робота. Якщо є, її теж буде стерто."
+    few: "Не вдалося перевірити, чи є в {count} сеансах тут незбережена робота. Якщо є, її теж буде стерто."
+    many: "Не вдалося перевірити, чи є в {count} сеансах тут незбережена робота. Якщо є, її теж буде стерто."
+    other: "Не вдалося перевірити, чи є в {count} сеансу тут незбережена робота. Якщо є, її теж буде стерто."
+  vi:
+    other: "Không kiểm tra được {count} phiên ở đây có công việc chưa lưu hay không. Nếu có, công việc đó cũng bị xóa."
+  zh:
+    other: "无法检查这里的 {count} 个会话是否有未保存的工作。如果有，也会一并清除。"
+  zh-HK:
+    other: "無法檢查這裏的 {count} 個工作階段是否有未儲存的工作。如有，也會一併清除。"
