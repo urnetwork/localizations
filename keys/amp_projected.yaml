@@ -2,6 +2,8 @@ description: "The Bot tab's models page and Settings > Memory (T28 to T31 in DES
 source: "{amount}, projected"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string
