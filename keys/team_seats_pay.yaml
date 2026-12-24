@@ -1,6 +1,8 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): the button that agrees to more seats and pays for them. {amount} is money, such as $6.45."
 source: "Pay {amount}"
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

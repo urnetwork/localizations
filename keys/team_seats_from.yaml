@@ -1,6 +1,8 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): how many the team has from the next period on. {date} is a date, such as 24 January."
 source: "Seats from {date}: {count}"
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string
