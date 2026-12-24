@@ -3,6 +3,8 @@ source: "Couldn't restart ur"
 platforms:
   - apple
   - linux
+deprecated:
+  - windows
 table: Sidecar
 localizations:
   ar: "تعذّرت إعادة تشغيل ur"

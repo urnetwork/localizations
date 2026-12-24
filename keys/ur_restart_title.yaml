@@ -3,6 +3,8 @@ source: "Restart ur?"
 platforms:
   - apple
   - linux
+deprecated:
+  - windows
 table: Sidecar
 localizations:
   ar: "هل تريد إعادة تشغيل ur؟"

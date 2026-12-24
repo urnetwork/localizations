@@ -3,6 +3,8 @@ source: "ur needs a restart to work with this app"
 platforms:
   - apple
   - linux
+deprecated:
+  - windows
 table: Sidecar
 localizations:
   ar: "يحتاج ur إلى إعادة التشغيل ليعمل مع هذا التطبيق"
