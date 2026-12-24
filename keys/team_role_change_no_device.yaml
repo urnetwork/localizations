@@ -1,0 +1,39 @@
+description: "Change a person’s role in a team (Team, People, one person): an admin chooses another built-in role and signs the change. Why it can’t be done: an admin signs with a device, and this person has none there."
+source: "They have no device in the team yet, so they can’t be an admin."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "ليس لديه جهاز في الفريق بعد، لذلك لا يمكن أن يكون مشرفًا."
+  cs: "V týmu zatím nemá žádné zařízení, takže nemůže být správcem."
+  de: "Diese Person hat noch kein Gerät im Team und kann daher kein Admin sein."
+  el: "Δεν έχει ακόμη συσκευή στην ομάδα, γι’ αυτό δεν μπορεί να είναι διαχειριστής."
+  en: "They have no device in the team yet, so they can’t be an admin."
+  es: "Todavía no tiene ningún dispositivo en el equipo, así que no puede ser administrador."
+  es-419: "Todavía no tiene ningún dispositivo en el equipo, así que no puede ser administrador."
+  es-MX: "Todavía no tiene ningún dispositivo en el equipo, así que no puede ser administrador."
+  fa: "هنوز دستگاهی در تیم ندارد، پس نمی‌تواند مدیر باشد."
+  fr: "Cette personne n’a pas encore d’appareil dans l’équipe et ne peut donc pas être administrateur."
+  he: "עדיין אין לאדם הזה מכשיר בצוות, ולכן אי אפשר למנות אותו למנהל."
+  hi: "टीम में अभी उनका कोई डिवाइस नहीं है, इसलिए वे व्यवस्थापक नहीं बन सकते।"
+  id: "Orang ini belum punya perangkat di tim, jadi belum bisa menjadi admin."
+  it: "Non ha ancora un dispositivo nel team, quindi non può essere amministratore."
+  ja: "チームにまだデバイスがないため、管理者にできません。"
+  ko: "팀에 아직 기기가 없어서 관리자가 될 수 없습니다."
+  nl: "Deze persoon heeft nog geen apparaat in het team en kan dus geen beheerder zijn."
+  pl: "Ta osoba nie ma jeszcze urządzenia w zespole, więc nie może być administratorem."
+  pt: "Ainda não tem nenhum dispositivo na equipa, por isso não pode ser administrador."
+  pt-BR: "Ainda não tem nenhum dispositivo na equipe, então não pode ser administrador."
+  pt-PT: "Ainda não tem nenhum dispositivo na equipa, por isso não pode ser administrador."
+  ru: "У этого человека ещё нет устройства в команде, поэтому он не может быть администратором."
+  sv: "Personen har ingen enhet i teamet än och kan därför inte vara administratör."
+  sw: "Bado hana kifaa kwenye timu, kwa hiyo hawezi kuwa msimamizi."
+  th: "บุคคลนี้ยังไม่มีอุปกรณ์ในทีม จึงเป็นผู้ดูแลระบบไม่ได้"
+  tr: "Ekipte henüz cihazı yok, bu yüzden yönetici olamaz."
+  uk: "Ця людина ще не має пристрою в команді, тому не може бути адміністратором."
+  vi: "Người này chưa có thiết bị nào trong nhóm nên không thể làm quản trị viên."
+  zh: "对方在团队中还没有设备，因此不能成为管理员。"
+  zh-HK: "對方在團隊中還沒有裝置，因此不能成為管理員。"
