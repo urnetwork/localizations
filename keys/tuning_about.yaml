@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): a guess. {value} is a length of time."
+source: "About {value}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "نحو {value}"
+  cs: "Přibližně {value}"
+  de: "Etwa {value}"
+  el: "Περίπου {value}"
+  en: "About {value}"
+  es: "Aproximadamente {value}"
+  es-419: "Aproximadamente {value}"
+  es-MX: "Aproximadamente {value}"
+  fa: "حدود {value}"
+  fr: "Environ {value}"
+  he: "בערך {value}"
+  hi: "लगभग {value}"
+  id: "Sekitar {value}"
+  it: "Circa {value}"
+  ja: "約 {value}"
+  ko: "약 {value}"
+  nl: "Ongeveer {value}"
+  pl: "Około {value}"
+  pt: "Cerca de {value}"
+  pt-BR: "Cerca de {value}"
+  pt-PT: "Cerca de {value}"
+  ru: "Примерно {value}"
+  sv: "Ungefär {value}"
+  sw: "Takriban {value}"
+  th: "ประมาณ {value}"
+  tr: "Yaklaşık {value}"
+  uk: "Приблизно {value}"
+  vi: "Khoảng {value}"
+  zh: "约 {value}"
+  zh-HK: "約 {value}"

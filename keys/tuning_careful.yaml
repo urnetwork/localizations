@@ -1,0 +1,43 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): the careful tasks solved with the found settings, and with the release's before. All three are counts."
+source: "{solved} of {runs}, before {before}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: solved
+    type: string
+  - name: runs
+    type: string
+  - name: before
+    type: string
+localizations:
+  ar: "{solved} من {runs}، وسابقًا {before}"
+  cs: "{solved} z {runs}, předtím {before}"
+  de: "{solved} von {runs}, vorher {before}"
+  el: "{solved} από {runs}, πριν {before}"
+  en: "{solved} of {runs}, before {before}"
+  es: "{solved} de {runs}, antes {before}"
+  es-419: "{solved} de {runs}, antes {before}"
+  es-MX: "{solved} de {runs}, antes {before}"
+  fa: "{solved} از {runs}، پیش‌تر {before}"
+  fr: "{solved} sur {runs}, avant {before}"
+  he: "{solved} מתוך {runs}, קודם {before}"
+  hi: "{runs} में से {solved}, पहले {before}"
+  id: "{solved} dari {runs}, sebelumnya {before}"
+  it: "{solved} di {runs}, prima {before}"
+  ja: "{runs} 中 {solved}、以前は {before}"
+  ko: "{runs} 중 {solved}, 이전 {before}"
+  nl: "{solved} van {runs}, eerst {before}"
+  pl: "{solved} z {runs}, wcześniej {before}"
+  pt: "{solved} de {runs}, antes {before}"
+  pt-BR: "{solved} de {runs}, antes {before}"
+  pt-PT: "{solved} de {runs}, antes {before}"
+  ru: "{solved} из {runs}, раньше {before}"
+  sv: "{solved} av {runs}, tidigare {before}"
+  sw: "{solved} kati ya {runs}, awali {before}"
+  th: "{solved} จาก {runs} ก่อนหน้านี้ {before}"
+  tr: "{solved}/{runs}, önce {before}"
+  uk: "{solved} з {runs}, раніше {before}"
+  vi: "{solved} trong {runs}, trước đây {before}"
+  zh: "{runs} 次中的 {solved} 次，之前为 {before} 次"
+  zh-HK: "{runs} 次中的 {solved} 次，之前為 {before} 次"

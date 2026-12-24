@@ -1,0 +1,41 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): a guess with its most. {value} and {most} are both amounts of money or both counts."
+source: "About {value}, at most {most}"
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: value
+    type: string
+  - name: most
+    type: string
+localizations:
+  ar: "نحو {value}، وبحد أقصى {most}"
+  cs: "Přibližně {value}, nejvýš {most}"
+  de: "Etwa {value}, höchstens {most}"
+  el: "Περίπου {value}, το πολύ {most}"
+  en: "About {value}, at most {most}"
+  es: "Aproximadamente {value}, como máximo {most}"
+  es-419: "Aproximadamente {value}, como máximo {most}"
+  es-MX: "Aproximadamente {value}, como máximo {most}"
+  fa: "حدود {value}، حداکثر {most}"
+  fr: "Environ {value}, au plus {most}"
+  he: "בערך {value}, לכל היותר {most}"
+  hi: "लगभग {value}, ज़्यादा से ज़्यादा {most}"
+  id: "Sekitar {value}, paling banyak {most}"
+  it: "Circa {value}, al massimo {most}"
+  ja: "約 {value}、最大 {most}"
+  ko: "약 {value}, 최대 {most}"
+  nl: "Ongeveer {value}, hooguit {most}"
+  pl: "Około {value}, najwyżej {most}"
+  pt: "Cerca de {value}, no máximo {most}"
+  pt-BR: "Cerca de {value}, no máximo {most}"
+  pt-PT: "Cerca de {value}, no máximo {most}"
+  ru: "Примерно {value}, не больше {most}"
+  sv: "Ungefär {value}, som mest {most}"
+  sw: "Takriban {value}, isiyozidi {most}"
+  th: "ประมาณ {value} ไม่เกิน {most}"
+  tr: "Yaklaşık {value}, en çok {most}"
+  uk: "Приблизно {value}, щонайбільше {most}"
+  vi: "Khoảng {value}, nhiều nhất {most}"
+  zh: "约 {value}，最多 {most}"
+  zh-HK: "約 {value}，最多 {most}"
