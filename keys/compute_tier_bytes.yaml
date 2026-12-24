@@ -1,7 +1,8 @@
 description: "Exact reserved storage size in bytes. The count already includes localized digit grouping."
 source: "{amount} B"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: amount
     type: string

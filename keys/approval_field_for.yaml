@@ -1,8 +1,11 @@
 description: "Pending approvals, one item: the person or agent that the access is for"
 source: "Who it’s for"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لصالح"
   cs: "Pro koho"

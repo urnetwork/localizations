@@ -1,8 +1,11 @@
 description: "A save returned an error and may have committed. The person must check the preference; Android never automatically retries it."
 source: "Check the current preference to see whether the change was saved."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تحقق من التفضيل الحالي لمعرفة ما إذا كان التغيير قد حُفظ."
   cs: "Zkontrolujte aktuální předvolbu a ověřte, zda byla změna uložena."

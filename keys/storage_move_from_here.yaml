@@ -1,8 +1,11 @@
 description: "Moving storage: one of several moves, from the device the app runs on; {to} is a device or storage; storage_move_from_to is the same with two names"
 source: "This device to {to}"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: to
     type: string

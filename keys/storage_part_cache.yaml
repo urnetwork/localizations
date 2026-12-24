@@ -1,8 +1,11 @@
 description: "Account > Storage: the row for the copies this device keeps of what another device stores"
 source: "Copies on this device"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "النسخ على هذا الجهاز"
   cs: "Kopie na tomto zařízení"

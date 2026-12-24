@@ -1,8 +1,11 @@
 description: "Settings > Automatic approvals: what the check approved could not be read"
 source: "Couldn’t load the history."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذر تحميل السجل."
   cs: "Historii se nepodařilo načíst."

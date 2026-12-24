@@ -1,8 +1,11 @@
 description: "What an agent asks to do: delete a DNS record"
 source: "Delete a DNS record"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "حذف سجل DNS"
   cs: "Smazat záznam DNS"

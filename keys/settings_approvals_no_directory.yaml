@@ -1,7 +1,8 @@
 description: "Pending approvals for the verified member. No active directory in this network."
 source: "No active directory in this network."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا يوجد دليل نشط في هذه الشبكة."
   cs: "V této síti není aktivní adresář."

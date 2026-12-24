@@ -3,6 +3,7 @@ source: "If {domain}’s mail server is an older kind, it accepts only up to {ca
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 placeholders:

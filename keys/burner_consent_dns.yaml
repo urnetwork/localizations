@@ -3,6 +3,7 @@ source: "Your DNS is at {host}"
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 placeholders:

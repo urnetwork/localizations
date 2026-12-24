@@ -1,8 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the message did not go, and stays there to send again. The message holds characters that cannot be seen, which could hide text from the support team."
 source: "Your message holds hidden characters. Type it again without them."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تحتوي رسالتك على أحرف مخفية. اكتبها من جديد بدونها."
   cs: "Zpráva obsahuje skryté znaky. Napište ji znovu bez nich."

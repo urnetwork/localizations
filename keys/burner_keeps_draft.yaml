@@ -3,6 +3,7 @@ source: "If you leave, this waits in the Outbox while the app is open."
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 localizations:

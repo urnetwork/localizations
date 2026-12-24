@@ -3,6 +3,7 @@ source: "Your DNS host needs one change. We’ll maintain DKIM, MTA-STS and TLS 
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 localizations:

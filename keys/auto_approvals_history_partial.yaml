@@ -1,8 +1,11 @@
 description: "Settings > Automatic approvals: this device has not read all of the record, so the list may miss some"
 source: "This device hasn’t read all of the record, so there may be more."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يقرأ هذا الجهاز السجل كاملًا بعد، فقد تنقص القائمة."
   cs: "Toto zařízení ještě nenačetlo celý záznam. Seznam může být neúplný."

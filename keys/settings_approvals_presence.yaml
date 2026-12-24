@@ -1,8 +1,11 @@
 description: "Account Settings, pending approvals for the enrolled device. This request needs a device with a presence key."
 source: "This request needs a device with a presence key."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يتطلب هذا الطلب جهازًا بمفتاح للتحقق من الحضور."
   cs: "Žádost vyžaduje zařízení s klíčem pro ověření přítomnosti."

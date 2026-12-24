@@ -1,7 +1,8 @@
 description: "Android Team TM8 unavailable identity and directory settings"
 source: "OIDC sign-in, SCIM tokens, directory changes and group roles"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تسجيل الدخول عبر OIDC ورموز SCIM وتغييرات الدليل وأدوار المجموعات"
   cs: "Přihlášení OIDC, tokeny SCIM, změny adresáře a role skupin"

@@ -1,8 +1,11 @@
 description: "Android privacy settings and secure prompts. The sent text."
 source: "A recipient may still have a copy. Rotate this secret."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قد يحتفظ المستلم بنسخة. غيّر هذا السر."
   cs: "Příjemce může mít kopii. Změňte tento tajný údaj."

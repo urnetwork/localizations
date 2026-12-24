@@ -3,6 +3,7 @@ source: "Didn’t send to {domain}: its mail server can’t be authenticated, so
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 placeholders:

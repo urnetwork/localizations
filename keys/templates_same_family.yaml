@@ -1,7 +1,8 @@
 description: "Android Programs private checks and evaluation report. The reviewer and worker use the same model family.."
 source: "The reviewer and worker use the same model family."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "يستخدم المراجع والمنفّذ نماذج من العائلة نفسها."
   cs: "Kontrolor i vykonavatel používají stejnou rodinu modelů."

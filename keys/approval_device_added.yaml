@@ -1,8 +1,11 @@
 description: "Pending approvals, an old device: when it was added. {time} is a localized time"
 source: "Added {time}"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -2,6 +2,9 @@ description: "Label for the AI model used by the selected agent."
 source: "Model"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "النموذج"
   cs: "Model"

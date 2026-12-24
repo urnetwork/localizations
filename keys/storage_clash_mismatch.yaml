@@ -1,8 +1,11 @@
 description: "Moving storage, a clash: what arrived is not what was sent, so nothing was freed"
 source: "What arrived isn’t what was sent"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ما وصل ليس ما أُرسل"
   cs: "To, co dorazilo, není to, co bylo odesláno"

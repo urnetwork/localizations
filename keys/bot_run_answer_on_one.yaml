@@ -1,0 +1,38 @@
+description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. {device} is the name of the person’s only other device that can."
+source: "Answer on {device}"
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "أجب على {device}"
+  cs: "Odpovězte na zařízení {device}"
+  de: "Auf {device} antworten"
+  el: "Απαντήστε στη συσκευή {device}"
+  en: "Answer on {device}"
+  es: "Responde en {device}"
+  es-419: "Responde en {device}"
+  es-MX: "Responde en {device}"
+  fa: "در {device} پاسخ دهید"
+  fr: "Répondez sur {device}"
+  he: "ענו במכשיר {device}"
+  hi: "{device} पर जवाब दें"
+  id: "Jawab di {device}"
+  it: "Rispondi su {device}"
+  ja: "{device} で回答してください"
+  ko: "{device}에서 답하세요"
+  nl: "Antwoord op {device}"
+  pl: "Odpowiedz na urządzeniu {device}"
+  pt: "Responda em {device}"
+  pt-BR: "Responda em {device}"
+  pt-PT: "Responda em {device}"
+  ru: "Ответьте на устройстве {device}"
+  sv: "Svara på {device}"
+  sw: "Jibu kwenye {device}"
+  th: "ตอบบน {device}"
+  tr: "{device} cihazında yanıtlayın"
+  uk: "Дайте відповідь на пристрої {device}"
+  vi: "Trả lời trên {device}"
+  zh: "请在 {device} 上回答"
+  zh-HK: "請在 {device} 上回答"

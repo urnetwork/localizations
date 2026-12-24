@@ -3,6 +3,7 @@ source: "Sending to {domain} takes about {delay}."
 platforms:
   - android
   - linux
+  - windows
   - apple
 table: Sidecar
 placeholders:

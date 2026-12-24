@@ -1,8 +1,11 @@
 description: "Settings > Other devices, the plan: a line for the sign-in that can recover the account"
 source: "Recovery sign-in"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تسجيل دخول الاسترداد"
   cs: "Přihlášení pro obnovu"
