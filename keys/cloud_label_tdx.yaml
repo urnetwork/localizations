@@ -1,6 +1,7 @@
 description: "An enclave on Google Cloud with Intel TDX: its label, its holder and what the label means. A1 is the label. A disclosure: keep every part."
 source: "A1 · Google Cloud. Your devices check everything it boots."
 platforms:
+  - linux
   - android
 localizations:
   ar: "A1، Google Cloud. تتحقق أجهزتك من كل ما يقلع به."

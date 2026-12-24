@@ -1,6 +1,7 @@
 description: "A cloud machine this device can no longer manage: its key was removed in the cloud's console. cloud is the cloud's name."
 source: "This device’s access was removed in {cloud}. Sign in here to manage it again."
 platforms:
+  - linux
   - android
 placeholders:
   - name: cloud

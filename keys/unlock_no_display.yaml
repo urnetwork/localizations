@@ -1,6 +1,7 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. ur runs where nobody could see a prompt: started over a remote terminal, as a service, or with the screen locked (UNLOCK_NO_DISPLAY)."
 source: "There is no screen here to ask you to unlock on. Sign in at the computer itself, then try again."
-platforms: []
+platforms:
+  - linux
 localizations:
   ar: "لا توجد شاشة هنا لطلب فتح القفل منك. سجّل الدخول على الكمبيوتر نفسه ثم حاول مرة أخرى."
   cs: "Není tu obrazovka, na které by vás šlo požádat o odemknutí. Přihlaste se přímo u počítače a zkuste to znovu."

@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. Saving a file failed because the device that holds it can't be reached. The edits are still in the editor."
 source: "Not saved: that device can’t be reached. Your changes are kept here."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لم يتم الحفظ: يتعذّر الوصول إلى ذلك الجهاز. تبقى تغييراتك هنا."

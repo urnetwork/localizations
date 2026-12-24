@@ -1,6 +1,7 @@
 description: "The title of the confirm before a cloud machine is deleted."
 source: "Delete this machine?"
 platforms:
+  - linux
   - android
 localizations:
   ar: "هل تريد حذف هذا الجهاز؟"

@@ -1,6 +1,7 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: one line above the Continue button, when the network's current plan is billed by card on ur.io and the person buys another plan in a store. {plan} is the current plan's name and {date} the last day it is paid for, already formatted."
 source: "{plan}, billed by card on ur.io, won’t renew, and its days until {date} are added to this plan."
 platforms:
+  - linux
   - android
   - apple
   - windows

@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. {model} stops {model} is a served model."
 source: "{model} stops"
 platforms:
+  - linux
   - android
 placeholders:
   - name: model

@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. Searching or opening a file failed because the device that holds it is offline or unreachable."
 source: "That device can’t be reached."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يتعذّر الوصول إلى ذلك الجهاز."

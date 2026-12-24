@@ -1,6 +1,7 @@
 description: "T34 Agents settings beside exact counts from a folder that uses periodic scans."
 source: "This folder is rescanned periodically."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يُعاد فحص هذا المجلد دوريًا."

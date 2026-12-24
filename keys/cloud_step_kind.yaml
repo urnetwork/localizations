@@ -1,6 +1,7 @@
 description: "Cloud setup: the title of the step that chooses the kind of machine."
 source: "What to make"
 platforms:
+  - linux
   - android
 localizations:
   ar: "ما الذي تريد إنشاءه"

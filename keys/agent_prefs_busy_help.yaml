@@ -1,6 +1,7 @@
 description: "Android T34, Agents settings for instructions, personal defaults and open work. Auto starts a new session only for separate work in another folder, or work that only reads, and queues everything else. At most 2 extra sessions run on a device."
 source: "Auto starts a new session only for separate work in another folder, or work that only reads, and queues everything else. At most 2 extra sessions run on a device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يفتح الوضع التلقائي جلسة جديدة فقط لعمل مستقل في مجلد آخر أو للقراءة فقط، ويضع الباقي في الطابور. جلستان إضافيتان كحد أقصى لكل جهاز."

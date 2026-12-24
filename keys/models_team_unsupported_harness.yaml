@@ -1,6 +1,7 @@
 description: "The Team has excluded this harness provider. {name} is the name of a supported product such as Codex."
 source: "Your team doesn’t allow {name}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: name

@@ -1,6 +1,7 @@
 description: "Cloud setup, over the Create button: the cloud's list-price estimate. price is money, cloud the cloud's name."
 source: "About {price} a month at {cloud}’s list prices, billed by {cloud}. Traffic comes on top."
 platforms:
+  - linux
   - android
 placeholders:
   - name: price

@@ -1,6 +1,7 @@
 description: "Warning before a compute plan change can create an immediate prorated Stripe invoice."
 source: "Continuing may charge a prorated amount immediately."
 platforms:
+  - linux
   - android
   - site
 localizations:

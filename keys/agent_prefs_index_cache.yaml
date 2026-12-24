@@ -1,6 +1,7 @@
 description: "T34 Agents settings beside exact counts when the folder cache is unavailable."
 source: "The folder cache is unavailable."
 platforms:
+  - linux
   - android
 localizations:
   ar: "ذاكرة التخزين المؤقت للمجلد غير متاحة."

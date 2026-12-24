@@ -1,6 +1,7 @@
 description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after a sign-in that was refused on the company's own page. {company} is the company's name, such as OpenAI."
 source: "The sign-in was declined at {company}."
 platforms:
+  - linux
   - android
   - apple
   - windows

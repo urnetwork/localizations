@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. In a file's details: when it was last changed and which agent changed it, for example \"Changed 5 minutes ago by Reviewer\"."
 source: "Changed {time} by {name}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: time
