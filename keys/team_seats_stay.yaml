@@ -2,6 +2,8 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): before the person agr
 source: "Removed seats stay until {date}. Nothing is refunded."
 platforms:
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

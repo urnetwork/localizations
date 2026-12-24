@@ -2,6 +2,8 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): how many people wait 
 source: "Waiting for a seat: {count}"
 platforms:
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

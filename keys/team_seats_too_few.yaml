@@ -2,6 +2,8 @@ description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): fewer were chosen tha
 source: "Fewest seats you need: {count}"
 platforms:
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int
