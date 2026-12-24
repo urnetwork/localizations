@@ -1,0 +1,14 @@
+description: "ur.io/app, on the free plan, \"Restore from an export\": one device the export knows, by the day it was let in: its name can't be read yet"
+source: "Let in on {date}"
+platforms:
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "قُبل في {date}"
+  de: "Zugelassen am {date}"
+  en: "Let in on {date}"
+  es: "Admitido el {date}"
+  ru: "Допущено {date}"
+  zh: "于 {date} 准入"
