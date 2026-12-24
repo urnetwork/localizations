@@ -1,0 +1,38 @@
+description: "The Team plan (A4 in DESIGN-UI.md): said before the payment by the month, whose transfer goes on past the team's data at a price. {price} is money, such as $3. Keep TiB as it is."
+source: "When the team’s data for the month is used up, transfer goes on at {price} a TiB."
+platforms:
+  - linux
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "عند استهلاك بيانات الفريق لهذا الشهر، يستمر النقل بسعر {price} لكل TiB."
+  cs: "Až tým vyčerpá data na daný měsíc, přenos pokračuje za {price} za TiB."
+  de: "Wenn die Daten des Teams für den Monat aufgebraucht sind, geht die Übertragung für {price} pro TiB weiter."
+  el: "Όταν εξαντληθούν τα δεδομένα της ομάδας για τον μήνα, η μεταφορά συνεχίζεται με {price} ανά TiB."
+  en: "When the team’s data for the month is used up, transfer goes on at {price} a TiB."
+  es: "Cuando se agotan los datos del equipo para el mes, la transferencia continúa a {price} por TiB."
+  es-419: "Cuando se agotan los datos del equipo para el mes, la transferencia continúa a {price} por TiB."
+  es-MX: "Cuando se agotan los datos del equipo para el mes, la transferencia continúa a {price} por TiB."
+  fa: "وقتی دادهٔ ماهانهٔ تیم تمام شود، انتقال با قیمت {price} برای هر TiB ادامه می‌یابد."
+  fr: "Quand les données du mois de l’équipe sont épuisées, le transfert continue à {price} par TiB."
+  he: "כשנתוני הצוות לחודש נגמרים, ההעברה נמשכת במחיר {price} ל־TiB."
+  hi: "महीने का टीम डेटा खत्म होने पर ट्रांसफ़र {price} प्रति TiB पर जारी रहता है।"
+  id: "Jika data tim untuk bulan ini habis, transfer berlanjut seharga {price} per TiB."
+  it: "Quando i dati del team per il mese sono finiti, il trasferimento continua a {price} per TiB."
+  ja: "チームのその月のデータを使い切ると、以降の転送は 1 TiB あたり {price} です。"
+  ko: "팀의 이번 달 데이터를 모두 쓰면 이후 전송은 TiB당 {price}로 계속됩니다."
+  nl: "Als de data van het team voor de maand op is, gaat de overdracht door voor {price} per TiB."
+  pl: "Gdy zespół zużyje dane na dany miesiąc, transfer trwa dalej, po {price} za TiB."
+  pt: "Quando os dados da equipa para o mês se esgotam, a transferência continua a {price} por TiB."
+  pt-BR: "Quando os dados da equipe para o mês acabam, a transferência continua a {price} por TiB."
+  pt-PT: "Quando os dados da equipa para o mês se esgotam, a transferência continua a {price} por TiB."
+  ru: "Когда месячный объём данных команды закончится, передача продолжится: {price} за TiB."
+  sv: "När teamets data för månaden är slut fortsätter överföringen för {price} per TiB."
+  sw: "Data ya timu ya mwezi ikiisha, uhamishaji unaendelea kwa {price} kwa kila TiB."
+  th: "เมื่อใช้ข้อมูลของทีมสำหรับเดือนนั้นหมด การรับส่งข้อมูลจะดำเนินต่อในราคา {price} ต่อ TiB"
+  tr: "Takımın o aya ait verisi bitince aktarım TiB başına {price} karşılığında devam eder."
+  uk: "Коли місячний обсяг даних команди закінчиться, передавання триватиме: {price} за TiB."
+  vi: "Khi dùng hết dữ liệu tháng của nhóm, việc truyền dữ liệu tiếp tục với giá {price} mỗi TiB."
+  zh: "团队当月流量用完后，传输会继续，每 TiB {price}。"
+  zh-HK: "團隊當月的數據用完後，傳輸會繼續，每 TiB {price}。"
