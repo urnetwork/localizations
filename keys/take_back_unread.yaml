@@ -1,10 +1,7 @@
 description: "On \"Go back to the old device\", in place of the field for the recovery code, with a button \"Try again\": the storage made since can't be read, so nobody can say that nothing in it would be lost."
 source: "This device can’t tell whether going back would delete something, so it isn’t possible right now."
 platforms:
-  - android
   - apple
-  - windows
-  - linux
 table: Sidecar
 localizations:
   ar: "لا يمكن لهذا الجهاز معرفة ما إذا كان الرجوع سيحذف شيئًا، لذلك فهو غير ممكن الآن."
