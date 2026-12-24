@@ -3,6 +3,9 @@ source: "Ends on {date}"
 platforms:
   - linux
   - site
+placeholders:
+  - name: date
+    type: string
 localizations:
   en: "Ends on {date}"
   ar: "ينتهي في {date}"

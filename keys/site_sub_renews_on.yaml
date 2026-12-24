@@ -3,6 +3,9 @@ source: "Renews on {date}"
 platforms:
   - linux
   - site
+placeholders:
+  - name: date
+    type: string
 localizations:
   en: "Renews on {date}"
   ar: "يتجدد في {date}"
