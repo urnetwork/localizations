@@ -1,6 +1,7 @@
 description: "The Bot tab’s page that shares a program by link (T16 in DESIGN-UI.md). A program is a saved set of AI agents. Under the switch that puts the program’s history in the file, while the link is for anyone with a URnetwork account. The history is what the agents and the person wrote in past sessions, with the files they used."
 source: "Anyone with a URnetwork account could then read its past sessions and their files."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يمكن عندها لأي شخص لديه حساب URnetwork قراءة جلساته السابقة وملفاتها."
