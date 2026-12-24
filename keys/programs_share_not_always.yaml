@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Sharing a program by link: the listed devices are sometimes offline, and the link doesn't work while all of them are."
 source: "The link answers only while one of these devices is online."
 platforms:
+  - linux
   - android
 localizations:
   ar: "لا يستجيب الرابط إلا عندما يكون أحد هذه الأجهزة متصلًا."

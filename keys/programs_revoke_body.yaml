@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. The body of the question before the link to a shared program stops working. The name of the device that answers the link."
 source: "{name} stops serving it. Copies already imported stay."
 platforms:
+  - linux
   - android
 placeholders:
   - name: name
