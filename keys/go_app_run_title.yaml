@@ -1,0 +1,38 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. The title of the card before the first run of name."
+source: "Run {name}?"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تشغيل {name}؟"
+  cs: "Spustit {name}?"
+  de: "{name} ausführen?"
+  el: "Εκτέλεση {name};"
+  en: "Run {name}?"
+  es: "¿Ejecutar {name}?"
+  es-419: "¿Ejecutar {name}?"
+  es-MX: "¿Ejecutar {name}?"
+  fa: "{name} اجرا شود؟"
+  fr: "Exécuter {name} ?"
+  he: "להפעיל את {name}?"
+  hi: "{name} चलाएँ?"
+  id: "Jalankan {name}?"
+  it: "Eseguire {name}?"
+  ja: "{name} を実行しますか?"
+  ko: "{name}을(를) 실행할까요?"
+  nl: "{name} uitvoeren?"
+  pl: "Uruchomić {name}?"
+  pt: "Executar {name}?"
+  pt-BR: "Executar {name}?"
+  pt-PT: "Executar {name}?"
+  ru: "Запустить {name}?"
+  sv: "Köra {name}?"
+  sw: "Uendeshe {name}?"
+  th: "เรียกใช้ {name} ไหม"
+  tr: "{name} çalıştırılsın mı?"
+  uk: "Запустити {name}?"
+  vi: "Chạy {name}?"
+  zh: "运行 {name}？"
+  zh-HK: "執行 {name}？"
