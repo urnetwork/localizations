@@ -2,6 +2,8 @@ description: "Team (TM1). How many of the team's paid seats are taken, beside th
 source: "{used} of {paid} seats used"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: used
     type: int
