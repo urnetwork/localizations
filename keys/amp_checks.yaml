@@ -1,6 +1,7 @@
 description: "The Bot shows how these amplifiers affect a run. Checks."
 source: "Results are checked before they count: tests run, writes read back, files parsed."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يفحص النتائج بتشغيل الاختبارات وقراءة ما كُتب وتحليل الملفات."

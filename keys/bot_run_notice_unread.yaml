@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the same card when the app could not read that notice's text: the person can only decline for now."
 source: "This notice couldn’t be read here"
 platforms:
+  - linux
   - android
   - windows
   - apple

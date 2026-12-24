@@ -1,6 +1,7 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Under the monthly budget of a schedule: it is smaller than the budget of one run, so the program could never start."
 source: "A month must allow at least one run"
 platforms:
+  - linux
   - android
   - windows
 localizations:

@@ -1,9 +1,11 @@
 description: "Account Connected apps (A5): describes the person's remembered choice to let a site use their URnetwork data balance while connected."
 source: "Your data balance pays for this site’s traffic only while you’re connected."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "يُخصم استهلاك هذا الموقع من رصيد بياناتك ما دمت متصلًا."

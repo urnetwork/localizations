@@ -1,6 +1,7 @@
 description: "The network's model policy overrides personal preferences. TEE means trusted execution environment."
 source: "Your team allows models in a TEE or on your device"
 platforms:
+  - linux
   - android
   - windows
   - apple

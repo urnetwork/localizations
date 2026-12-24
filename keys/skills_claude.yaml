@@ -1,6 +1,7 @@
 description: "Android personal skill review, claude."
 source: "Anthropic does not support this model in Claude Code. Sidecar tests it each release."
 platforms:
+  - linux
   - android
   - windows
 localizations:
