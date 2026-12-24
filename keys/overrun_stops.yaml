@@ -2,6 +2,7 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{model} stops"
 platforms:
   - android
+  - site
 placeholders:
   - name: model
     type: string
