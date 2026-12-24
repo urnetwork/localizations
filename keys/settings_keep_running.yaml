@@ -2,6 +2,8 @@ description: "Settings on Windows, Linux and the Mac, in the System group under 
 source: "Keep running in the background"
 platforms:
   - apple
+deprecated:
+  - apple
 table: Sidecar
 localizations:
   ar: "الاستمرار في العمل في الخلفية"
