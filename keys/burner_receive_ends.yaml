@@ -1,0 +1,38 @@
+description: "ur.io’s Burner page in a browser (B1 in DESIGN-UI.md), on ur.io alone. Burner is a product’s name, its private email and password manager. A card on that page says whether this browser receives the person’s mail while the page is open, and asks for their yes. When the request runs out. {time} is a time of today, such as 14:05, or a date with it."
+source: "This request ends: {time}"
+platforms:
+  - site
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "ينتهي هذا الطلب: {time}"
+  cs: "Tato žádost končí: {time}"
+  de: "Diese Anfrage endet: {time}"
+  el: "Αυτό το αίτημα λήγει: {time}"
+  en: "This request ends: {time}"
+  es: "Esta solicitud termina: {time}"
+  es-419: "Esta solicitud termina: {time}"
+  es-MX: "Esta solicitud termina: {time}"
+  fa: "پایان این درخواست: {time}"
+  fr: "Cette demande expire : {time}"
+  he: "הבקשה הזו מסתיימת: {time}"
+  hi: "यह अनुरोध ख़त्म होगा: {time}"
+  id: "Permintaan ini berakhir: {time}"
+  it: "Questa richiesta scade: {time}"
+  ja: "このリクエストの期限: {time}"
+  ko: "이 요청이 끝나는 시간: {time}"
+  nl: "Dit verzoek verloopt: {time}"
+  pl: "Ta prośba wygasa: {time}"
+  pt: "Este pedido termina: {time}"
+  pt-BR: "Este pedido termina: {time}"
+  pt-PT: "Este pedido termina: {time}"
+  ru: "Этот запрос истекает: {time}"
+  sv: "Förfrågan går ut: {time}"
+  sw: "Ombi hili litaisha: {time}"
+  th: "คำขอนี้สิ้นสุด: {time}"
+  tr: "Bu istek sona eriyor: {time}"
+  uk: "Цей запит завершується: {time}"
+  vi: "Yêu cầu này kết thúc: {time}"
+  zh: "此请求结束于：{time}"
+  zh-HK: "此要求結束於：{time}"
