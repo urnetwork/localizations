@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. The agent says that the event comes from an email message, and the app looked: the event’s title is nowhere in it, so the agent may have made it up or have it from somewhere else."
+source: "The title isn’t in the message the agent cites."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "العنوان غير موجود في الرسالة التي يستند إليها الوكيل."
+  cs: "Název není ve zprávě, na kterou se agent odvolává."
+  de: "Der Titel steht nicht in der Nachricht, auf die sich der Agent beruft."
+  el: "Ο τίτλος δεν υπάρχει στο μήνυμα που επικαλείται ο πράκτορας."
+  en: "The title isn’t in the message the agent cites."
+  es: "El título no está en el mensaje que cita el agente."
+  es-419: "El título no está en el mensaje que cita el agente."
+  es-MX: "El título no está en el mensaje que cita el agente."
+  fa: "عنوان در پیامی که عامل به آن استناد می‌کند نیست."
+  fr: "Le titre ne figure pas dans le message que cite l’agent."
+  he: "הכותרת לא מופיעה בהודעה שהסוכן מסתמך עליה."
+  hi: "शीर्षक उस संदेश में नहीं है जिसका एजेंट हवाला देता है।"
+  id: "Judulnya tidak ada dalam pesan yang dikutip agen."
+  it: "Il titolo non è nel messaggio citato dall’agente."
+  ja: "このタイトルは、エージェントが挙げたメッセージにありません。"
+  ko: "이 제목은 에이전트가 근거로 든 메시지에 없습니다."
+  nl: "De titel staat niet in het bericht waarnaar de agent verwijst."
+  pl: "Tytułu nie ma w wiadomości, na którą powołuje się agent."
+  pt: "O título não está na mensagem que o agente cita."
+  pt-BR: "O título não está na mensagem que o agente cita."
+  pt-PT: "O título não está na mensagem que o agente cita."
+  ru: "Названия нет в сообщении, на которое ссылается агент."
+  sv: "Titeln finns inte i meddelandet som agenten hänvisar till."
+  sw: "Kichwa hakimo katika ujumbe ambao wakala anautaja."
+  th: "ชื่อเรื่องนี้ไม่มีอยู่ในข้อความที่เอเจนต์อ้างถึง"
+  tr: "Başlık, ajanın dayandığı mesajda yok."
+  uk: "Назви немає в повідомленні, на яке посилається агент."
+  vi: "Tiêu đề không có trong tin nhắn mà tác nhân viện dẫn."
+  zh: "该标题不在代理所引用的消息中。"
+  zh-HK: "該標題不在代理所引用的訊息中。"

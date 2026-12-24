@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name: why a scheduled program’s run asks for a repository the person already allowed, and what approving does."
+source: "This repository is on your list, but you didn’t choose it for this scheduled program. Approving allows it for this run. To allow it for every run, change the program’s schedule."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "هذا المستودع في قائمتك، لكنك لم تختره لهذا البرنامج المجدول. الموافقة تسمح به لهذا التشغيل. للسماح به في كل مرة، غيّر جدول البرنامج."
+  cs: "Tento repozitář je na vašem seznamu, ale pro tento plánovaný program jste ho nevybrali. Schválením ho povolíte pro toto spuštění. Chcete-li ho povolit vždy, změňte plán programu."
+  de: "Dieses Repository steht auf deiner Liste, aber du hast es für dieses geplante Programm nicht ausgewählt. Deine Zustimmung gilt für diese Ausführung. Um es für jede zu erlauben, ändere den Zeitplan des Programms."
+  el: "Αυτό το αποθετήριο είναι στη λίστα σας, αλλά δεν το επιλέξατε για αυτό το προγραμματισμένο πρόγραμμα. Με την έγκριση επιτρέπεται για αυτή την εκτέλεση. Για να επιτρέπεται πάντα, αλλάξτε το πρόγραμμα εκτέλεσης."
+  en: "This repository is on your list, but you didn’t choose it for this scheduled program. Approving allows it for this run. To allow it for every run, change the program’s schedule."
+  es: "Este repositorio está en tu lista, pero no lo elegiste para este programa programado. Al aprobar, lo permites para esta ejecución. Para permitirlo siempre, cambia el horario del programa."
+  es-419: "Este repositorio está en tu lista, pero no lo elegiste para este programa programado. Al aprobar, lo permites para esta ejecución. Para permitirlo siempre, cambia el horario del programa."
+  es-MX: "Este repositorio está en tu lista, pero no lo elegiste para este programa programado. Al aprobar, lo permites para esta ejecución. Para permitirlo siempre, cambia el horario del programa."
+  fa: "این مخزن در فهرست شماست، اما آن را برای این برنامهٔ زمان‌بندی‌شده انتخاب نکرده‌اید. تأیید آن را برای این اجرا مجاز می‌کند. برای مجاز کردن همیشگی، زمان‌بندی برنامه را تغییر دهید."
+  fr: "Ce dépôt est dans votre liste, mais vous ne l’avez pas choisi pour ce programme planifié. En approuvant, vous l’autorisez pour cette exécution. Pour l’autoriser à chaque fois, modifiez la planification du programme."
+  he: "המאגר הזה ברשימה שלך, אבל הוא לא נבחר לתוכנית המתוזמנת הזאת. האישור מתיר אותו להרצה הזאת. כדי להתיר אותו תמיד, יש לשנות את לוח הזמנים של התוכנית."
+  hi: "यह रिपॉज़िटरी आपकी सूची में है, लेकिन आपने इसे इस शेड्यूल किए गए प्रोग्राम के लिए नहीं चुना था। मंज़ूरी देने पर इस बार के लिए इसकी अनुमति मिलती है। हर बार के लिए अनुमति देने को प्रोग्राम का शेड्यूल बदलें।"
+  id: "Repositori ini ada di daftar Anda, tetapi Anda tidak memilihnya untuk program terjadwal ini. Menyetujui mengizinkannya untuk eksekusi ini. Untuk selalu mengizinkannya, ubah jadwal program."
+  it: "Questo repository è nel tuo elenco, ma non l’hai scelto per questo programma pianificato. Approvando, lo consenti per questa esecuzione. Per consentirlo sempre, cambia la pianificazione del programma."
+  ja: "このリポジトリはリストにありますが、この予定プログラム用には選ばれていません。承認すると、今回の実行に限り許可されます。毎回許可するには、プログラムのスケジュールを変更してください。"
+  ko: "이 저장소는 목록에 있지만, 이 예약된 프로그램에는 선택하지 않았습니다. 승인하면 이번 실행에서만 허용됩니다. 항상 허용하려면 프로그램의 일정을 변경하세요."
+  nl: "Deze repository staat op je lijst, maar je hebt hem niet gekozen voor dit geplande programma. Als je goedkeurt, mag het voor deze uitvoering. Wijzig het schema van het programma om het altijd toe te staan."
+  pl: "To repozytorium jest na Twojej liście, ale nie zostało wybrane dla tego zaplanowanego programu. Zatwierdzenie zezwala na nie w tym uruchomieniu. Aby zezwolić na stałe, zmień harmonogram programu."
+  pt: "Este repositório está na sua lista, mas não o escolheu para este programa agendado. Ao aprovar, permite-o para esta execução. Para o permitir sempre, altere o agendamento do programa."
+  pt-BR: "Este repositório está na sua lista, mas você não o escolheu para este programa agendado. Ao aprovar, você o permite para esta execução. Para permitir sempre, altere o agendamento do programa."
+  pt-PT: "Este repositório está na sua lista, mas não o escolheu para este programa agendado. Ao aprovar, permite-o para esta execução. Para o permitir sempre, altere o agendamento do programa."
+  ru: "Этот репозиторий есть в вашем списке, но для этой запланированной программы вы его не выбрали. Одобрение разрешает его для этого запуска. Чтобы разрешить его всегда, измените расписание программы."
+  sv: "Kodförrådet finns på din lista, men du valde det inte för det här schemalagda programmet. Om du godkänner tillåts det i den här körningen. Ändra programmets schema om det alltid ska vara tillåtet."
+  sw: "Hazina hii iko kwenye orodha yako, lakini hukuichagua kwa programu hii iliyoratibiwa. Kuidhinisha kunairuhusu kwa uendeshaji huu. Ili kuiruhusu kila mara, badilisha ratiba ya programu."
+  th: "ที่เก็บนี้อยู่ในรายการของคุณ แต่คุณไม่ได้เลือกไว้สำหรับโปรแกรมตามกำหนดเวลานี้ การอนุมัติจะอนุญาตสำหรับการทำงานครั้งนี้ หากต้องการอนุญาตทุกครั้ง ให้เปลี่ยนกำหนดเวลาของโปรแกรม"
+  tr: "Bu depo listende, ancak onu bu zamanlanmış program için seçmedin. Onaylarsan bu çalışma için izin verilir. Her çalışmada izin vermek için programın zamanlamasını değiştir."
+  uk: "Цей репозиторій є у вашому списку, але для цієї запланованої програми ви його не вибрали. Схвалення дозволяє його для цього запуску. Щоб дозволити його завжди, змініть розклад програми."
+  vi: "Kho này có trong danh sách của bạn, nhưng bạn không chọn nó cho chương trình theo lịch này. Nếu bạn duyệt, kho được phép trong lần chạy này. Để luôn cho phép, hãy đổi lịch của chương trình."
+  zh: "此仓库在你的列表中，但你没有为这个定时程序选择它。批准后仅允许本次运行使用。如需每次都允许，请更改程序的日程。"
+  zh-HK: "此儲存庫在你的清單中，但你沒有為這個排程程式選擇它。批准後只允許這次執行使用。如要每次都允許，請更改程式的排程。"
