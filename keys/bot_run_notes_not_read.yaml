@@ -1,0 +1,39 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line at the end of a run: the agent keeps notes of what worked in Memory, the list of what it remembers for later runs (the key amp_memory names it), and some of this run's notes didn't get there because reading that list took too long."
+source: "Some notes from this run weren’t saved. Memory took too long to read."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "لم تُحفظ بعض ملاحظات هذا التشغيل. استغرقت قراءة الذاكرة وقتًا طويلًا."
+  cs: "Některé poznámky z tohoto běhu se neuložily. Čtení paměti trvalo příliš dlouho."
+  de: "Einige Notizen aus diesem Lauf wurden nicht gespeichert. Das Lesen des Gedächtnisses dauerte zu lange."
+  el: "Κάποιες σημειώσεις αυτής της εκτέλεσης δεν αποθηκεύτηκαν. Η ανάγνωση της μνήμης άργησε πολύ."
+  en: "Some notes from this run weren’t saved. Memory took too long to read."
+  es: "Algunas notas de esta ejecución no se guardaron. La memoria tardó demasiado en leerse."
+  es-419: "Algunas notas de esta ejecución no se guardaron. La memoria tardó demasiado en leerse."
+  es-MX: "Algunas notas de esta ejecución no se guardaron. La memoria tardó demasiado en leerse."
+  fa: "برخی یادداشت‌های این اجرا ذخیره نشد. خواندن حافظه بیش از حد طول کشید."
+  fr: "Certaines notes de cette exécution n’ont pas été enregistrées. La lecture de la mémoire a pris trop de temps."
+  he: "חלק מההערות מההרצה הזו לא נשמרו. קריאת הזיכרון ארכה זמן רב מדי."
+  hi: "इस रन के कुछ नोट सहेजे नहीं गए। मेमोरी पढ़ने में बहुत समय लगा।"
+  id: "Beberapa catatan dari proses ini tidak tersimpan. Memori terlalu lama dibaca."
+  it: "Alcune note di questa esecuzione non sono state salvate. La lettura della memoria ha richiesto troppo tempo."
+  ja: "この実行のメモの一部は保存されませんでした。メモリの読み取りに時間がかかりすぎました。"
+  ko: "이 실행의 메모 일부가 저장되지 않았습니다. 메모리를 읽는 데 시간이 너무 오래 걸렸습니다."
+  nl: "Sommige notities van deze uitvoering zijn niet opgeslagen. Het lezen van het geheugen duurde te lang."
+  pl: "Niektóre notatki z tego przebiegu nie zostały zapisane. Odczyt pamięci trwał zbyt długo."
+  pt: "Algumas notas desta execução não foram salvas. A leitura da memória demorou demais."
+  pt-BR: "Algumas notas desta execução não foram salvas. A leitura da memória demorou demais."
+  pt-PT: "Algumas notas desta execução não foram guardadas. A leitura da memória demorou demasiado."
+  ru: "Некоторые заметки этого запуска не сохранены. Чтение памяти заняло слишком много времени."
+  sv: "Vissa anteckningar från den här körningen sparades inte. Det tog för lång tid att läsa minnet."
+  sw: "Baadhi ya maelezo ya kazi hii hayakuhifadhiwa. Kusoma kumbukumbu kulichukua muda mrefu mno."
+  th: "บันทึกบางส่วนจากการทำงานนี้ไม่ได้รับการบันทึก อ่านหน่วยความจำนานเกินไป"
+  tr: "Bu çalıştırmanın bazı notları kaydedilmedi. Belleğin okunması çok uzun sürdü."
+  uk: "Деякі нотатки цього запуску не збережено. Читання пам’яті тривало надто довго."
+  vi: "Một số ghi chú của lần chạy này không được lưu. Đọc bộ nhớ mất quá nhiều thời gian."
+  zh: "此次运行的部分笔记未保存。读取记忆花费的时间过长。"
+  zh-HK: "此次執行的部分筆記未儲存。讀取記憶花費的時間過長。"
