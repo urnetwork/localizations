@@ -3,6 +3,7 @@ source: "{amount} credits"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: amount
     type: string

@@ -3,6 +3,7 @@ source: "You can pay again from {time}."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: time
     type: string

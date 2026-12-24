@@ -3,6 +3,7 @@ source: "For {name}"
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: name
     type: string
