@@ -1,0 +1,43 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. {field} is the name of the line it is about as the page writes it, such as Title or Location: it stands first, so that no language has to bend it. An email address on the line has a domain, the part after the @, that is not a valid internet name, so it may pass for another. The address stands on a line of its own under the sentence, never in it. This one is about what stands in the calendar now, which the change replaces."
+source: "{field}, before the change: the domain of this address isn’t valid."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: field
+    type: string
+localizations:
+  ar: "{field}، قبل التغيير: نطاق هذا العنوان غير صالح."
+  cs: "{field}, před změnou: doména této adresy není platná."
+  de: "{field}, vor der Änderung: Die Domain dieser Adresse ist ungültig."
+  el: "{field}, πριν από την αλλαγή: ο τομέας αυτής της διεύθυνσης δεν είναι έγκυρος."
+  en: "{field}, before the change: the domain of this address isn’t valid."
+  es: "{field}, antes del cambio: el dominio de esta dirección no es válido."
+  es-419: "{field}, antes del cambio: el dominio de esta dirección no es válido."
+  es-MX: "{field}, antes del cambio: el dominio de esta dirección no es válido."
+  fa: "{field}، پیش از تغییر: دامنهٔ این نشانی معتبر نیست."
+  fr: "{field}, avant modification : le domaine de cette adresse n’est pas valide."
+  he: "{field}, לפני השינוי: הדומיין של הכתובת הזו אינו תקין."
+  hi: "{field}, बदलाव से पहले: इस पते का डोमेन मान्य नहीं है।"
+  id: "{field}, sebelum perubahan: domain alamat ini tidak valid."
+  it: "{field}, prima della modifica: il dominio di questo indirizzo non è valido."
+  ja: "{field}（変更前）：このアドレスのドメインは正しくありません。"
+  ko: "{field}(변경 전): 이 주소의 도메인이 올바르지 않습니다."
+  nl: "{field}, vóór de wijziging: het domein van dit adres is ongeldig."
+  pl: "{field}, przed zmianą: domena tego adresu jest nieprawidłowa."
+  pt: "{field}, antes da alteração: o domínio deste endereço não é válido."
+  pt-BR: "{field}, antes da alteração: o domínio deste endereço não é válido."
+  pt-PT: "{field}, antes da alteração: o domínio deste endereço não é válido."
+  ru: "{field}, до изменения: недопустимый домен в этом адресе."
+  sv: "{field}, före ändringen: domänen i den här adressen är ogiltig."
+  sw: "{field}, kabla ya mabadiliko: kikoa cha anwani hii si sahihi."
+  th: "{field} ก่อนเปลี่ยน: โดเมนของที่อยู่นี้ไม่ถูกต้อง"
+  tr: "{field}, değişiklikten önce: bu adresin alan adı geçerli değil."
+  uk: "{field}, до зміни: неприпустимий домен у цій адресі."
+  vi: "{field}, trước khi thay đổi: tên miền của địa chỉ này không hợp lệ."
+  zh: "{field}（更改前）：此地址的域名无效。"
+  zh-HK: "{field}（變更前）：此地址的網域無效。"
