@@ -10,7 +10,7 @@ placeholders:
   - name: size
     type: string
 localizations:
-  ar: "تم التصدير · {size}"
+  ar: "تم التصدير: {size}"
   cs: "Exportováno · {size}"
   de: "Exportiert · {size}"
   el: "Έγινε εξαγωγή · {size}"
@@ -18,7 +18,7 @@ localizations:
   es: "Exportado · {size}"
   es-419: "Exportado · {size}"
   es-MX: "Exportado · {size}"
-  fa: "برون‌بری شد · {size}"
+  fa: "برون‌بری شد: {size}"
   fr: "Exporté · {size}"
   he: "יוצא · {size}"
   hi: "एक्सपोर्ट हुआ · {size}"

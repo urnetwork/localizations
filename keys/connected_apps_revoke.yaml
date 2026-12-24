@@ -2,7 +2,9 @@ description: "Android Connected apps A5. Revoke data payment"
 source: "Revoke data payment"
 platforms:
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "إلغاء تفويض دفع البيانات"
   cs: "Odvolat platbu za data"

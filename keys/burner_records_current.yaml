@@ -9,7 +9,7 @@ placeholders:
   - name: value
     type: string
 localizations:
-  ar: "القيمة الحالية · {value}"
+  ar: "القيمة الحالية: {value}"
   cs: "Aktuální hodnota · {value}"
   de: "Aktueller Wert · {value}"
   el: "Τρέχουσα τιμή · {value}"
@@ -17,7 +17,7 @@ localizations:
   es: "Valor actual · {value}"
   es-419: "Valor actual · {value}"
   es-MX: "Valor actual · {value}"
-  fa: "مقدار کنونی · {value}"
+  fa: "مقدار کنونی: {value}"
   fr: "Valeur actuelle · {value}"
   he: "ערך נוכחי · {value}"
   hi: "मौजूदा मान · {value}"
