@@ -1,0 +1,40 @@
+description: "The card of a request in a run, where its warning is approval_note_act_offline: a second, quiet choice beside Deny and Approve. From then on, the agent’s actions in this Bot session are no longer held for the person because of what the offline device may have done. It doesn’t answer the request on the card. Only the person can choose it."
+source: "Stop asking in this session"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "التوقف عن السؤال في هذه الجلسة"
+  cs: "V této relaci se už neptat"
+  de: "In dieser Sitzung nicht mehr fragen"
+  el: "Να μη γίνεται πια ερώτηση σε αυτή τη συνεδρία"
+  en: "Stop asking in this session"
+  es: "Dejar de preguntar en esta sesión"
+  es-419: "Dejar de preguntar en esta sesión"
+  es-MX: "Dejar de preguntar en esta sesión"
+  fa: "دیگر در این نشست نپرس"
+  fr: "Ne plus demander dans cette session"
+  he: "לא לשאול יותר בהפעלה הזאת"
+  hi: "इस सत्र में आगे न पूछें"
+  id: "Jangan tanya lagi di sesi ini"
+  it: "Non chiedere più in questa sessione"
+  ja: "このセッションでは今後確認しない"
+  ko: "이 세션에서 더 이상 묻지 않기"
+  nl: "Niet meer vragen in deze sessie"
+  pl: "Nie pytaj więcej w tej sesji"
+  pt: "Não perguntar mais nesta sessão"
+  pt-BR: "Não perguntar mais nesta sessão"
+  pt-PT: "Não perguntar mais nesta sessão"
+  ru: "Больше не спрашивать в этом сеансе"
+  sv: "Sluta fråga i den här sessionen"
+  sw: "Usiulize tena katika kipindi hiki"
+  th: "หยุดถามในเซสชันนี้"
+  tr: "Bu oturumda artık sorma"
+  uk: "Більше не запитувати в цьому сеансі"
+  vi: "Không hỏi lại trong phiên này"
+  zh: "在此会话中不再询问"
+  zh-HK: "在此工作階段中不再詢問"

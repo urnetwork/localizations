@@ -3,6 +3,8 @@ source: "Signed in as {account}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

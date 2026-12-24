@@ -3,6 +3,8 @@ source: "Use for {task}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: task
     type: string

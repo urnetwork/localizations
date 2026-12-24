@@ -1,0 +1,39 @@
+description: "Bot, left open (T35). A person dropped an action that waits on another of their devices. The request for its approval is taken back at once; the other device says so itself once it is online."
+source: "The request is taken back. The other device hasn’t confirmed it yet."
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "سُحب الطلب. لم يؤكد الجهاز الآخر ذلك بعد."
+  cs: "Žádost je vzata zpět. Druhé zařízení to zatím nepotvrdilo."
+  de: "Die Anfrage ist zurückgenommen. Das andere Gerät hat es noch nicht bestätigt."
+  el: "Το αίτημα αποσύρθηκε. Η άλλη συσκευή δεν το έχει επιβεβαιώσει ακόμη."
+  en: "The request is taken back. The other device hasn’t confirmed it yet."
+  es: "La solicitud se retiró. El otro dispositivo aún no lo ha confirmado."
+  es-419: "La solicitud se retiró. El otro dispositivo aún no lo ha confirmado."
+  es-MX: "La solicitud se retiró. El otro dispositivo aún no lo ha confirmado."
+  fa: "درخواست پس گرفته شد. دستگاه دیگر هنوز آن را تأیید نکرده است."
+  fr: "La demande est retirée. L’autre appareil ne l’a pas encore confirmé."
+  he: "הבקשה נמשכה. המכשיר האחר עדיין לא אישר זאת."
+  hi: "अनुरोध वापस ले लिया गया है। दूसरे डिवाइस ने अभी इसकी पुष्टि नहीं की है।"
+  id: "Permintaan ditarik kembali. Perangkat lain belum mengonfirmasinya."
+  it: "La richiesta è stata ritirata. L’altro dispositivo non l’ha ancora confermato."
+  ja: "リクエストは取り消されました。もう一方のデバイスはまだ確認していません。"
+  ko: "요청을 취소했습니다. 다른 기기가 아직 확인하지 않았습니다."
+  nl: "Het verzoek is ingetrokken. Het andere apparaat heeft het nog niet bevestigd."
+  pl: "Prośba została wycofana. Drugie urządzenie jeszcze tego nie potwierdziło."
+  pt: "A solicitação foi retirada. O outro dispositivo ainda não confirmou."
+  pt-BR: "A solicitação foi retirada. O outro dispositivo ainda não confirmou."
+  pt-PT: "O pedido foi retirado. O outro dispositivo ainda não o confirmou."
+  ru: "Запрос отозван. Другое устройство ещё не подтвердило это."
+  sv: "Begäran är tillbakadragen. Den andra enheten har inte bekräftat det än."
+  sw: "Ombi limeondolewa. Kifaa kingine bado hakijathibitisha."
+  th: "ถอนคำขอแล้ว อุปกรณ์อีกเครื่องยังไม่ได้ยืนยัน"
+  tr: "İstek geri alındı. Diğer cihaz bunu henüz onaylamadı."
+  uk: "Запит відкликано. Інший пристрій ще не підтвердив це."
+  vi: "Yêu cầu đã được rút lại. Thiết bị kia chưa xác nhận."
+  zh: "请求已撤回。另一台设备尚未确认。"
+  zh-HK: "要求已撤回。另一部裝置尚未確認。"

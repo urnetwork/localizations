@@ -3,6 +3,8 @@ source: "This ends the login at {company} on all your devices. Then you sign in 
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: company
     type: string

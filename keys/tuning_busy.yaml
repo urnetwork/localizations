@@ -1,0 +1,38 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): why no tuning can start now. {model} is the name of the other model."
+source: "{model} is being tuned. Only one runs at a time."
+platforms:
+  - android
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "يجري ضبط {model}. لا يعمل سوى ضبط واحد في كل مرة."
+  cs: "Právě se ladí {model}. Najednou běží jen jedno ladění."
+  de: "Das Tuning für {model} läuft gerade. Es läuft immer nur eines."
+  el: "Το {model} βελτιστοποιείται τώρα. Εκτελείται μόνο μία κάθε φορά."
+  en: "{model} is being tuned. Only one runs at a time."
+  es: "Se está ajustando {model}. Solo se ajusta uno a la vez."
+  es-419: "Se está ajustando {model}. Solo se ajusta uno a la vez."
+  es-MX: "Se está ajustando {model}. Solo se ajusta uno a la vez."
+  fa: "{model} در حال تنظیم است. هر بار فقط یکی اجرا می‌شود."
+  fr: "{model} est en cours d’optimisation. Une seule s’exécute à la fois."
+  he: "{model} בכוונון כעת. רק כוונון אחד פועל בכל פעם."
+  hi: "{model} ट्यून हो रहा है। एक बार में सिर्फ़ एक चलता है।"
+  id: "{model} sedang disetel. Hanya satu yang berjalan dalam satu waktu."
+  it: "{model} è in fase di ottimizzazione. Se ne esegue una sola alla volta."
+  ja: "{model} をチューニング中です。同時に実行できるのは 1 つだけです。"
+  ko: "{model} 모델을 튜닝하고 있습니다. 한 번에 하나만 실행됩니다."
+  nl: "{model} wordt afgestemd. Er loopt er maar één tegelijk."
+  pl: "Trwa dostrajanie {model}. Naraz działa tylko jedno."
+  pt: "{model} está a ser afinado. Só é possível um de cada vez."
+  pt-BR: "{model} está sendo ajustado. Só é possível um por vez."
+  pt-PT: "{model} está a ser afinado. Só é possível um de cada vez."
+  ru: "Сейчас подстраивается {model}. Одновременно работает только одна подстройка."
+  sv: "{model} finjusteras nu. Bara en körs åt gången."
+  sw: "{model} inarekebishwa. Moja tu huendeshwa kwa wakati mmoja."
+  th: "กำลังปรับแต่ง {model} ทำได้ครั้งละหนึ่งรายการเท่านั้น"
+  tr: "{model} için ince ayar yapılıyor. Aynı anda yalnızca biri çalışır."
+  uk: "Зараз триває підбір для {model}. Одночасно працює лише один."
+  vi: "Đang tinh chỉnh {model}. Mỗi lần chỉ chạy một."
+  zh: "正在调优 {model}。一次只能运行一个。"
+  zh-HK: "正在調校 {model}。一次只能執行一個。"

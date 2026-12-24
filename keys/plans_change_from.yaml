@@ -3,6 +3,8 @@ source: "Current account · {account}"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: account
     type: string

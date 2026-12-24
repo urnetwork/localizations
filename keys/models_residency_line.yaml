@@ -3,6 +3,8 @@ source: "Restrictions turn off anonymous holders and providers without a TEE. A 
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تستبعد القيود الأجهزة مجهولة الحائز ومقدّمي الخدمة بلا بيئة تنفيذ موثوقة. لا يكفي قول البائع وحده لإثبات موقع أجهزته."
   cs: "Omezení vyloučí anonymní držitele a poskytovatele bez TEE. Samotné tvrzení prodejce o poloze jeho strojů se nikdy nepočítá."

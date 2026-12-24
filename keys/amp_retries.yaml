@@ -4,6 +4,8 @@ platforms:
   - linux
   - android
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "عند فشل الفحص يحاول الوكيل من جديد مع سبب الفشل، حتى ثلاث مرات."
   cs: "Po neúspěšné kontrole agent využije zjištěnou chybu a zkusí to znovu až třikrát."

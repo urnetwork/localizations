@@ -3,6 +3,8 @@ source: "Working on {device}. You can switch once it’s idle."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string
