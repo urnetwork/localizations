@@ -1,0 +1,38 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The email was handed to the other side, which never said whether it took it, so it is not sent again by itself. The placeholder {domain} is the part of an email address after the @, such as example.com."
+source: "We can’t tell whether {domain} took this mail. Check with the recipient before you send it again."
+platforms:
+  - android
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "لا يمكننا معرفة ما إذا كان {domain} قد استلم هذه الرسالة. تحقّق مع المستلم قبل إرسالها مرة أخرى."
+  cs: "Nevíme, jestli byla tato zpráva na {domain} přijata. Než ji pošlete znovu, ověřte si to u příjemce."
+  de: "Wir wissen nicht, ob {domain} diese E-Mail angenommen hat. Frag beim Empfänger nach, bevor du sie noch einmal sendest."
+  el: "Δεν ξέρουμε αν το {domain} παρέλαβε αυτό το μήνυμα. Ρωτήστε τον παραλήπτη πριν το στείλετε ξανά."
+  en: "We can’t tell whether {domain} took this mail. Check with the recipient before you send it again."
+  es: "No sabemos si {domain} ha recibido este correo. Consulta al destinatario antes de volver a enviarlo."
+  es-419: "No sabemos si {domain} recibió este correo. Consulta al destinatario antes de volver a enviarlo."
+  es-MX: "No sabemos si {domain} recibió este correo. Consulta al destinatario antes de volver a enviarlo."
+  fa: "نمی‌دانیم {domain} این ایمیل را پذیرفته است یا نه. پیش از ارسال دوباره، از گیرنده بپرسید."
+  fr: "Nous ne savons pas si {domain} a accepté cet e-mail. Vérifiez auprès du destinataire avant de le renvoyer."
+  he: "איננו יודעים אם {domain} קיבל את ההודעה הזאת. כדאי לבדוק עם הנמען לפני ששולחים אותה שוב."
+  hi: "हमें नहीं पता कि {domain} ने यह ईमेल लिया या नहीं। दोबारा भेजने से पहले पाने वाले से पूछ लें।"
+  id: "Kami tidak tahu apakah {domain} menerima email ini. Tanyakan kepada penerima sebelum Anda mengirimnya lagi."
+  it: "Non sappiamo se {domain} ha accettato questo messaggio. Chiedi al destinatario prima di inviarlo di nuovo."
+  ja: "{domain} がこのメールを受け取ったかどうかわかりません。もう一度送信する前に、受信者に確認してください。"
+  ko: "{domain}에서 이 메일을 받았는지 알 수 없습니다. 다시 보내기 전에 받는 사람에게 확인하세요."
+  nl: "We weten niet of {domain} dit bericht heeft aangenomen. Vraag het de ontvanger voordat je het opnieuw verzendt."
+  pl: "Nie wiemy, czy ta wiadomość została przyjęta przez {domain}. Zanim wyślesz ją ponownie, zapytaj odbiorcę."
+  pt: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de enviá-la novamente."
+  pt-BR: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de enviá-la novamente."
+  pt-PT: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de a enviar novamente."
+  ru: "Неизвестно, принято ли это письмо на {domain}. Прежде чем отправлять его снова, уточните у получателя."
+  sv: "Vi vet inte om {domain} tog emot det här mejlet. Fråga mottagaren innan du skickar det igen."
+  sw: "Hatujui kama {domain} ilipokea ujumbe huu. Muulize mpokeaji kabla ya kuutuma tena."
+  th: "เราไม่ทราบว่า {domain} รับอีเมลนี้แล้วหรือไม่ โปรดถามผู้รับก่อนส่งอีกครั้ง"
+  tr: "{domain} bu e-postayı aldı mı bilmiyoruz. Yeniden göndermeden önce alıcıya sorun."
+  uk: "Невідомо, чи прийнято цей лист на {domain}. Перш ніж надсилати його знову, запитайте в одержувача."
+  vi: "Chúng tôi không biết {domain} đã nhận thư này hay chưa. Hãy hỏi người nhận trước khi gửi lại."
+  zh: "我们无法确定 {domain} 是否收到了这封邮件。再次发送前，请先向收件人确认。"
+  zh-HK: "我們無法確定 {domain} 是否收到這封電郵。再次傳送前，請先向收件人確認。"
