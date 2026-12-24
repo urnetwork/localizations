@@ -3,6 +3,7 @@ source: "Seats in use: {count}. Remove a person first."
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: count
     type: int

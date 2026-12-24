@@ -1,0 +1,39 @@
+description: "Open thread indicator beside the balance (T1 in DESIGN-UI.md), in the place of “Nothing left behind” or beside the counts: the app could not find out whether this device still keeps folders of agents' sessions with work that isn't saved anywhere else (kept_title). It must not read as if there were none, since the person may wipe the device on it. Keep it short."
+source: "Couldn’t check for unsaved work"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "تعذّر التحقق من وجود عمل غير محفوظ"
+  cs: "Nepodařilo se ověřit, zda tu je neuložená práce"
+  de: "Ungespeicherte Arbeit konnte nicht geprüft werden"
+  el: "Δεν ήταν δυνατός ο έλεγχος για μη αποθηκευμένη εργασία"
+  en: "Couldn’t check for unsaved work"
+  es: "No se pudo comprobar si hay trabajo sin guardar"
+  es-419: "No se pudo comprobar si hay trabajo sin guardar"
+  es-MX: "No se pudo comprobar si hay trabajo sin guardar"
+  fa: "بررسی کار ذخیره‌نشده ممکن نشد"
+  fr: "Impossible de vérifier s’il reste du travail non enregistré"
+  he: "לא ניתן לבדוק אם יש עבודה שלא נשמרה"
+  hi: "बिना सेव किए काम की जाँच नहीं हो सकी"
+  id: "Pekerjaan yang belum disimpan tidak dapat diperiksa"
+  it: "Impossibile verificare se c’è lavoro non salvato"
+  ja: "未保存の作業があるか確認できませんでした"
+  ko: "저장되지 않은 작업이 있는지 확인할 수 없음"
+  nl: "Kon niet controleren op niet-opgeslagen werk"
+  pl: "Nie udało się sprawdzić, czy jest niezapisana praca"
+  pt: "Não foi possível verificar se há trabalho por guardar"
+  pt-BR: "Não foi possível verificar se há trabalho não salvo"
+  pt-PT: "Não foi possível verificar se há trabalho por guardar"
+  ru: "Не удалось проверить, есть ли несохранённая работа"
+  sv: "Kunde inte kontrollera om det finns osparat arbete"
+  sw: "Imeshindwa kukagua kama kuna kazi ambayo haijahifadhiwa"
+  th: "ตรวจสอบไม่ได้ว่ามีงานที่ยังไม่ได้บันทึกหรือไม่"
+  tr: "Kaydedilmemiş çalışma olup olmadığı denetlenemedi"
+  uk: "Не вдалося перевірити, чи є незбережена робота"
+  vi: "Không kiểm tra được có công việc chưa lưu hay không"
+  zh: "无法检查是否有未保存的工作"
+  zh-HK: "無法檢查是否有未儲存的工作"

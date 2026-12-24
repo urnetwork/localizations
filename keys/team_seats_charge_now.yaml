@@ -3,6 +3,7 @@ source: "Charged now: {amount}"
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: amount
     type: string

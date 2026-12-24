@@ -3,6 +3,7 @@ source: "Fewest seats you need: {count}"
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: count
     type: int

@@ -3,6 +3,7 @@ source: "The unused time of your UR Pro, {amount}, comes off your next Team bill
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: amount
     type: string

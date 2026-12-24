@@ -3,6 +3,7 @@ source: "Removed seats stay until {date}. Nothing is refunded."
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: date
     type: string
