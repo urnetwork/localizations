@@ -1,0 +1,40 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. {when} is a time as in \"9 min. ago\" or a date: when the person confirmed the host's key."
+source: "Confirmed {when}"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  ar: "تم التأكيد: {when}"
+  cs: "Potvrzeno: {when}"
+  de: "Bestätigt: {when}"
+  el: "Επιβεβαιώθηκε: {when}"
+  en: "Confirmed {when}"
+  es: "Confirmado: {when}"
+  es-419: "Confirmado: {when}"
+  es-MX: "Confirmado: {when}"
+  fa: "تأییدشده: {when}"
+  fr: "Confirmé : {when}"
+  he: "אושר: {when}"
+  hi: "पुष्टि की गई: {when}"
+  id: "Dikonfirmasi: {when}"
+  it: "Confermato: {when}"
+  ja: "確認済み: {when}"
+  ko: "확인함: {when}"
+  nl: "Bevestigd: {when}"
+  pl: "Potwierdzono: {when}"
+  pt: "Confirmado: {when}"
+  pt-BR: "Confirmado: {when}"
+  pt-PT: "Confirmado: {when}"
+  ru: "Подтверждено: {when}"
+  sv: "Bekräftad: {when}"
+  sw: "Imethibitishwa: {when}"
+  th: "ยืนยันเมื่อ {when}"
+  tr: "Onaylandı: {when}"
+  uk: "Підтверджено: {when}"
+  vi: "Đã xác nhận: {when}"
+  zh: "已确认：{when}"
+  zh-HK: "已確認：{when}"

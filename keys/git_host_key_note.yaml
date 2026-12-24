@@ -1,0 +1,40 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. Its text."
+source: "{host} shows this key for the first time. Compare it with the one on the host’s own page, or ask who runs the host."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "يُظهر {host} هذا المفتاح لأول مرة. قارنه بالمفتاح المنشور على صفحة الخادم نفسه، أو اسأل من يدير الخادم."
+  cs: "Server {host} ukazuje tento klíč poprvé. Porovnejte ho s klíčem na vlastní stránce serveru nebo se zeptejte toho, kdo server provozuje."
+  de: "{host} zeigt diesen Schlüssel zum ersten Mal. Vergleiche ihn mit dem auf der eigenen Seite des Servers oder frag beim Betreiber des Servers nach."
+  el: "Ο διακομιστής {host} δείχνει αυτό το κλειδί για πρώτη φορά. Συγκρίνετέ το με εκείνο στη σελίδα του ίδιου του διακομιστή ή ρωτήστε όποιον τον διαχειρίζεται."
+  en: "{host} shows this key for the first time. Compare it with the one on the host’s own page, or ask who runs the host."
+  es: "{host} muestra esta clave por primera vez. Compárala con la de la propia página del servidor o pregunta a quien lo gestiona."
+  es-419: "{host} muestra esta clave por primera vez. Compárala con la de la propia página del servidor o pregúntale a quien lo administra."
+  es-MX: "{host} muestra esta clave por primera vez. Compárala con la de la propia página del servidor o pregúntale a quien lo administra."
+  fa: "{host} این کلید را برای نخستین بار نشان می‌دهد. آن را با کلیدی که در صفحهٔ خود میزبان آمده مقایسه کنید، یا از گردانندهٔ میزبان بپرسید."
+  fr: "{host} présente cette clé pour la première fois. Comparez-la à celle affichée sur la propre page du serveur, ou demandez à la personne qui le gère."
+  he: "{host} מציג את המפתח הזה בפעם הראשונה. יש להשוות אותו למפתח שבדף של השרת עצמו, או לשאול את מי שמפעיל את השרת."
+  hi: "{host} यह कुंजी पहली बार दिखा रहा है। इसका मिलान होस्ट के अपने पेज पर दी गई कुंजी से करें, या होस्ट चलाने वाले से पूछें।"
+  id: "{host} menunjukkan kunci ini untuk pertama kali. Cocokkan dengan kunci di halaman milik host itu sendiri, atau tanyakan kepada pengelola host."
+  it: "{host} mostra questa chiave per la prima volta. Confrontala con quella sulla pagina del server stesso o chiedi a chi lo gestisce."
+  ja: "{host} がこの鍵を示すのは初めてです。ホスト自身のページにある鍵と照合するか、ホストの管理者に確認してください。"
+  ko: "{host}에서 이 키를 처음 보여 줍니다. 호스트의 자체 페이지에 있는 키와 비교하거나, 호스트를 운영하는 사람에게 물어보세요."
+  nl: "{host} toont deze sleutel voor het eerst. Vergelijk hem met die op de eigen pagina van de server, of vraag het aan wie de server beheert."
+  pl: "Serwer {host} pokazuje ten klucz pierwszy raz. Porównaj go z kluczem na własnej stronie serwera albo zapytaj osobę, która go prowadzi."
+  pt: "{host} mostra esta chave pela primeira vez. Compare-a com a da página do próprio servidor ou pergunte a quem o gere."
+  pt-BR: "{host} mostra esta chave pela primeira vez. Compare-a com a da página do próprio servidor ou pergunte a quem o administra."
+  pt-PT: "{host} mostra esta chave pela primeira vez. Compare-a com a da página do próprio servidor ou pergunte a quem o gere."
+  ru: "Сервер {host} показывает этот ключ впервые. Сверьте его с ключом на собственной странице сервера или спросите того, кто им управляет."
+  sv: "{host} visar den här nyckeln för första gången. Jämför den med nyckeln på serverns egen sida, eller fråga den som driver servern."
+  sw: "{host} inaonyesha ufunguo huu kwa mara ya kwanza. Ulinganishe na ule ulio kwenye ukurasa wa seva yenyewe, au muulize anayeendesha seva."
+  th: "{host} แสดงคีย์นี้เป็นครั้งแรก เทียบกับคีย์ในหน้าเว็บของโฮสต์เอง หรือถามผู้ดูแลโฮสต์"
+  tr: "{host} bu anahtarı ilk kez gösteriyor. Onu sunucunun kendi sayfasındaki anahtarla karşılaştır ya da sunucuyu yöneten kişiye sor."
+  uk: "Сервер {host} показує цей ключ уперше. Звірте його з ключем на власній сторінці сервера або запитайте того, хто ним керує."
+  vi: "{host} đưa ra khóa này lần đầu tiên. Hãy đối chiếu với khóa trên trang của chính máy chủ, hoặc hỏi người vận hành máy chủ."
+  zh: "{host} 首次出示此密钥。请与主机自己页面上的密钥核对，或询问主机的管理者。"
+  zh-HK: "{host} 首次出示此金鑰。請與主機自己頁面上的金鑰核對，或詢問主機的管理者。"

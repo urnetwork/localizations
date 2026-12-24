@@ -1,0 +1,40 @@
+description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.9): who pays for the calls of a tuning: a plan at an AI provider. {plan} is its name."
+source: "Each call counts toward the limits of {plan}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+localizations:
+  ar: "يُحتسب كل استدعاء ضمن حدود {plan}."
+  cs: "Každé volání se počítá do limitů {plan}."
+  de: "Jeder Aufruf zählt zu den Limits von {plan}."
+  el: "Κάθε κλήση μετράει στα όρια του {plan}."
+  en: "Each call counts toward the limits of {plan}."
+  es: "Cada llamada cuenta para los límites de {plan}."
+  es-419: "Cada llamada cuenta para los límites de {plan}."
+  es-MX: "Cada llamada cuenta para los límites de {plan}."
+  fa: "هر فراخوانی در سقف‌های {plan} حساب می‌شود."
+  fr: "Chaque appel compte dans les limites de {plan}."
+  he: "כל קריאה נספרת במגבלות של {plan}."
+  hi: "हर कॉल {plan} की सीमाओं में गिना जाता है।"
+  id: "Setiap panggilan dihitung ke batas {plan}."
+  it: "Ogni chiamata conta per i limiti di {plan}."
+  ja: "呼び出しは {plan} の上限に加算されます。"
+  ko: "호출마다 {plan} 한도에 포함됩니다."
+  nl: "Elke aanroep telt mee voor de limieten van {plan}."
+  pl: "Każde wywołanie wlicza się do limitów {plan}."
+  pt: "Cada chamada conta para os limites de {plan}."
+  pt-BR: "Cada chamada conta para os limites de {plan}."
+  pt-PT: "Cada chamada conta para os limites de {plan}."
+  ru: "Каждый вызов учитывается в лимитах {plan}."
+  sv: "Varje anrop räknas mot gränserna i {plan}."
+  sw: "Kila mwito huhesabiwa kwenye vikomo vya {plan}."
+  th: "การเรียกใช้แต่ละครั้งนับรวมในขีดจำกัดของ {plan}"
+  tr: "Her çağrı {plan} sınırlarına sayılır."
+  uk: "Кожен виклик зараховується до лімітів {plan}."
+  vi: "Mỗi lệnh gọi được tính vào giới hạn của {plan}."
+  zh: "每次调用都计入 {plan} 的限额。"
+  zh-HK: "每次呼叫都計入 {plan} 的限額。"

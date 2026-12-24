@@ -1,0 +1,40 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. A warning: somebody may be pretending to be the host."
+source: "{host} shows another key than the one you confirmed. Ask who runs it before you remove the old one."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "يُظهر {host} مفتاحًا غير الذي أكّدته. اسأل من يديره قبل إزالة المفتاح القديم."
+  cs: "Server {host} ukazuje jiný klíč než ten, který jste potvrdili. Než starý odeberete, zeptejte se toho, kdo server provozuje."
+  de: "{host} zeigt einen anderen Schlüssel als den, den du bestätigt hast. Frag beim Betreiber nach, bevor du den alten entfernst."
+  el: "Ο διακομιστής {host} δείχνει άλλο κλειδί από αυτό που επιβεβαιώσατε. Ρωτήστε όποιον τον διαχειρίζεται πριν αφαιρέσετε το παλιό."
+  en: "{host} shows another key than the one you confirmed. Ask who runs it before you remove the old one."
+  es: "{host} muestra una clave distinta de la que confirmaste. Pregunta a quien lo gestiona antes de quitar la antigua."
+  es-419: "{host} muestra una clave distinta de la que confirmaste. Pregúntale a quien lo administra antes de quitar la antigua."
+  es-MX: "{host} muestra una clave distinta de la que confirmaste. Pregúntale a quien lo administra antes de quitar la antigua."
+  fa: "{host} کلیدی غیر از کلید تأییدشدهٔ شما نشان می‌دهد. پیش از حذف کلید قدیمی، از گردانندهٔ آن بپرسید."
+  fr: "{host} présente une autre clé que celle que vous avez confirmée. Demandez à la personne qui le gère avant de retirer l’ancienne."
+  he: "{host} מציג מפתח אחר מזה שאישרת. יש לשאול את מי שמפעיל אותו לפני הסרת המפתח הישן."
+  hi: "{host} आपकी पुष्टि की हुई कुंजी से अलग कुंजी दिखा रहा है। पुरानी कुंजी हटाने से पहले इसे चलाने वाले से पूछें।"
+  id: "{host} menunjukkan kunci yang berbeda dari yang Anda konfirmasi. Tanyakan kepada pengelolanya sebelum menghapus kunci yang lama."
+  it: "{host} mostra una chiave diversa da quella che hai confermato. Chiedi a chi lo gestisce prima di rimuovere la vecchia."
+  ja: "{host} が、あなたが確認した鍵とは別の鍵を示しています。古い鍵を削除する前に、ホストの管理者に確認してください。"
+  ko: "{host}에서 내가 확인한 키와 다른 키를 보여 줍니다. 이전 키를 제거하기 전에 호스트를 운영하는 사람에게 물어보세요."
+  nl: "{host} toont een andere sleutel dan die je hebt bevestigd. Vraag het aan wie de server beheert voordat je de oude verwijdert."
+  pl: "Serwer {host} pokazuje inny klucz niż ten potwierdzony przez Ciebie. Zapytaj osobę, która go prowadzi, zanim usuniesz stary."
+  pt: "{host} mostra uma chave diferente da que confirmou. Pergunte a quem o gere antes de remover a antiga."
+  pt-BR: "{host} mostra uma chave diferente da que você confirmou. Pergunte a quem o administra antes de remover a antiga."
+  pt-PT: "{host} mostra uma chave diferente da que confirmou. Pergunte a quem o gere antes de remover a antiga."
+  ru: "Сервер {host} показывает не тот ключ, который вы подтвердили. Спросите того, кто им управляет, прежде чем удалять старый."
+  sv: "{host} visar en annan nyckel än den du bekräftade. Fråga den som driver servern innan du tar bort den gamla."
+  sw: "{host} inaonyesha ufunguo tofauti na ule uliouthibitisha. Muulize anayeiendesha kabla ya kuondoa wa zamani."
+  th: "{host} แสดงคีย์อื่นที่ไม่ใช่คีย์ที่คุณยืนยันไว้ ถามผู้ดูแลโฮสต์ก่อนนำคีย์เก่าออก"
+  tr: "{host}, onayladığından başka bir anahtar gösteriyor. Eskisini kaldırmadan önce sunucuyu yöneten kişiye sor."
+  uk: "Сервер {host} показує не той ключ, який ви підтвердили. Запитайте того, хто ним керує, перш ніж видаляти старий."
+  vi: "{host} đưa ra khóa khác với khóa bạn đã xác nhận. Hãy hỏi người vận hành máy chủ trước khi xóa khóa cũ."
+  zh: "{host} 出示的密钥与你确认过的不同。移除旧密钥前，请先询问主机的管理者。"
+  zh-HK: "{host} 出示的金鑰與你確認過的不同。移除舊金鑰前，請先詢問主機的管理者。"
