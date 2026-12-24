@@ -1,0 +1,38 @@
+description: "The Team plan (A4 in DESIGN-UI.md): what the plan's first price is for: the seats that are sold together. {count} is 3."
+source: "The first {count} seats together"
+platforms:
+  - linux
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "المقاعد الأولى معًا: {count}"
+  cs: "První místa dohromady: {count}"
+  de: "Die ersten Plätze zusammen: {count}"
+  el: "Οι πρώτες θέσεις μαζί: {count}"
+  en: "The first {count} seats together"
+  es: "Las primeras {count} plazas juntas"
+  es-419: "Las primeras {count} plazas juntas"
+  es-MX: "Las primeras {count} plazas juntas"
+  fa: "{count} جایگاه نخست با هم"
+  fr: "Les {count} premières places ensemble"
+  he: "{count} המקומות הראשונים יחד"
+  hi: "पहली {count} सीटें एक साथ"
+  id: "{count} kursi pertama sekaligus"
+  it: "I primi {count} posti insieme"
+  ja: "最初の{count}席をまとめて"
+  ko: "첫 {count}석 묶음"
+  nl: "De eerste {count} plaatsen samen"
+  pl: "Pierwsze miejsca razem: {count}"
+  pt: "Os primeiros {count} lugares em conjunto"
+  pt-BR: "Os primeiros {count} lugares juntos"
+  pt-PT: "Os primeiros {count} lugares em conjunto"
+  ru: "Первые места вместе: {count}"
+  sv: "De första {count} platserna tillsammans"
+  sw: "Nafasi {count} za kwanza kwa pamoja"
+  th: "{count} ที่นั่งแรกรวมกัน"
+  tr: "İlk {count} koltuk birlikte"
+  uk: "Перші місця разом: {count}"
+  vi: "{count} chỗ đầu tiên, tính chung"
+  zh: "前 {count} 个席位合计"
+  zh-HK: "首 {count} 個席位合計"

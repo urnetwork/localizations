@@ -1,0 +1,38 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): before the person agrees to a change: how many the team has with it."
+source: "Seats after this: {count}"
+platforms:
+  - linux
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "المقاعد بعد التغيير: {count}"
+  cs: "Místa po změně: {count}"
+  de: "Plätze danach: {count}"
+  el: "Θέσεις μετά την αλλαγή: {count}"
+  en: "Seats after this: {count}"
+  es: "Plazas después del cambio: {count}"
+  es-419: "Plazas después del cambio: {count}"
+  es-MX: "Plazas después del cambio: {count}"
+  fa: "جایگاه‌ها پس از تغییر: {count}"
+  fr: "Places après la modification : {count}"
+  he: "מקומות אחרי השינוי: {count}"
+  hi: "इसके बाद सीटें: {count}"
+  id: "Kursi setelah ini: {count}"
+  it: "Posti dopo la modifica: {count}"
+  ja: "変更後の席数: {count}"
+  ko: "변경 후 좌석: {count}"
+  nl: "Plaatsen hierna: {count}"
+  pl: "Miejsca po zmianie: {count}"
+  pt: "Lugares após a alteração: {count}"
+  pt-BR: "Lugares depois da mudança: {count}"
+  pt-PT: "Lugares após a alteração: {count}"
+  ru: "Мест после изменения: {count}"
+  sv: "Platser efter ändringen: {count}"
+  sw: "Nafasi baada ya badiliko: {count}"
+  th: "ที่นั่งหลังเปลี่ยน: {count}"
+  tr: "Bundan sonra koltuk: {count}"
+  uk: "Місць після зміни: {count}"
+  vi: "Số chỗ sau thay đổi: {count}"
+  zh: "更改后的席位：{count}"
+  zh-HK: "更改後的席位：{count}"

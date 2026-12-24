@@ -1,0 +1,38 @@
+description: "The Team plan (A4 in DESIGN-UI.md): said before the payment to a person whose UR Pro ends with it: the credit lowers the bill after this payment. {amount} is money, such as $3.20. Keep UR Pro and Team as they are."
+source: "Your UR Pro ends. Its unused time, {amount}, comes off your next Team bill."
+platforms:
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "ينتهي اشتراك UR Pro لديك. تُخصم قيمة مدته غير المستخدمة، {amount}، من فاتورة Team التالية."
+  cs: "Vaše UR Pro skončí. Nevyužitý čas v hodnotě {amount} se odečte z příštího účtu za Team."
+  de: "Dein UR Pro endet. Die ungenutzte Zeit, {amount}, wird von deiner nächsten Team-Rechnung abgezogen."
+  el: "Το UR Pro σας λήγει. Ο αχρησιμοποίητος χρόνος του, {amount}, αφαιρείται από τον επόμενο λογαριασμό του Team."
+  en: "Your UR Pro ends. Its unused time, {amount}, comes off your next Team bill."
+  es: "Tu UR Pro termina. Su tiempo sin usar, {amount}, se descuenta de tu próxima factura de Team."
+  es-419: "Tu UR Pro termina. Su tiempo sin usar, {amount}, se descuenta de tu próxima factura de Team."
+  es-MX: "Tu UR Pro termina. Su tiempo sin usar, {amount}, se descuenta de tu próxima factura de Team."
+  fa: "UR Pro شما پایان می‌یابد. زمان استفاده‌نشدهٔ آن، {amount}، از صورت‌حساب بعدی Team کم می‌شود."
+  fr: "Votre UR Pro prend fin. Le temps non utilisé, {amount}, est déduit de votre prochaine facture Team."
+  he: "מנוי ה־UR Pro מסתיים. הזמן שלא נוצל, {amount}, יקוזז מהחשבון הבא של Team."
+  hi: "आपका UR Pro खत्म हो जाता है। उसका बचा हुआ समय, {amount}, आपके अगले Team बिल से घटाया जाता है।"
+  id: "UR Pro Anda berakhir. Sisa waktunya, {amount}, dipotong dari tagihan Team berikutnya."
+  it: "Il tuo UR Pro finisce. Il tempo non usato, {amount}, viene scalato dalla prossima fattura Team."
+  ja: "UR Pro は終了します。未使用分の {amount} は、次回の Team の請求から差し引かれます。"
+  ko: "UR Pro가 종료됩니다. 남은 기간의 금액 {amount}은 다음 Team 청구서에서 차감됩니다."
+  nl: "Je UR Pro stopt. De ongebruikte tijd, {amount}, gaat van je volgende Team-rekening af."
+  pl: "Twój UR Pro się skończy. Niewykorzystany czas, {amount}, zostanie odliczony od następnego rachunku za Team."
+  pt: "O seu UR Pro termina. O tempo não utilizado, {amount}, é descontado na sua próxima fatura do Team."
+  pt-BR: "Seu UR Pro termina. O tempo não usado, {amount}, é descontado da sua próxima fatura do Team."
+  pt-PT: "O seu UR Pro termina. O tempo não utilizado, {amount}, é descontado na sua próxima fatura do Team."
+  ru: "Ваш UR Pro закончится. Неиспользованное время, {amount}, вычтут из следующего счёта за Team."
+  sv: "Ditt UR Pro upphör. Den oanvända tiden, {amount}, dras av från din nästa Team-faktura."
+  sw: "UR Pro yako inaisha. Muda ambao haujatumika, {amount}, unapunguzwa kwenye bili yako ijayo ya Team."
+  th: "UR Pro ของคุณจะสิ้นสุดลง มูลค่าเวลาที่ยังไม่ได้ใช้ {amount} จะหักจากบิล Team ครั้งถัดไป"
+  tr: "UR Pro’n sona erer. Kullanılmayan süresi, {amount}, bir sonraki Team faturandan düşülür."
+  uk: "Ваш UR Pro закінчиться. Невикористаний час, {amount}, віднімуть від наступного рахунку за Team."
+  vi: "UR Pro của bạn sẽ kết thúc. Thời gian chưa dùng, {amount}, được trừ vào hóa đơn Team tiếp theo."
+  zh: "你的 UR Pro 将结束。未使用的时间折合 {amount}，会从下一次 Team 账单中扣除。"
+  zh-HK: "你的 UR Pro 將結束。未使用的時間折合 {amount}，會從下一張 Team 帳單扣除。"
