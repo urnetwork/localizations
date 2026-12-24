@@ -1,7 +1,9 @@
-description: "Settings on Windows, in the General section, the line under the switch \"Launch URnetwork on system startup\", shown while the app has its Burner and Bot tabs. The app itself receives the mail and runs Bot on this computer: with the window closed it goes on in the notification area, and after Quit it does neither until it is started again. The switch starts it hidden when the person signs in to Windows. \"Bot\" is the name of a tab and stays as it is."
+description: "Settings on Windows, in the General section, and on a Mac, in the System section, the line under the switch \"Launch URnetwork on system startup\", shown while the app has its Burner and Bot tabs. The app itself receives the mail and runs Bot on this computer: with the window closed it goes on in the notification area, and after Quit it does neither until it is started again. The switch starts it hidden when the person signs in to Windows. \"Bot\" is the name of a tab and stays as it is."
 source: "Mail arrives and Bot works on this computer only while URnetwork is running."
 platforms:
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "لا يصل البريد ولا يعمل Bot على هذا الكمبيوتر إلا أثناء تشغيل URnetwork."
   cs: "Pošta na tento počítač přichází a Bot na něm pracuje, jen když je URnetwork spuštěný."
