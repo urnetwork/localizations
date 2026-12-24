@@ -2,6 +2,7 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "{solved} of {runs}, before {before}"
 platforms:
   - android
+  - site
 placeholders:
   - name: solved
     type: string

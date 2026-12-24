@@ -3,6 +3,7 @@ source: "Keep using {provider}?"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: provider

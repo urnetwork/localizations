@@ -3,6 +3,7 @@ source: "{used} of {paid} seats used"
 platforms:
   - linux
   - android
+  - site
 placeholders:
   - name: used
     type: int

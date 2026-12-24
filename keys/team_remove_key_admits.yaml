@@ -3,6 +3,7 @@ source: "A copy of an auth key can still add a device until the key expires."
 platforms:
   - linux
   - android
+  - site
 localizations:
   ar: "لا يزال بإمكان نسخة من مفتاح المصادقة إضافة جهاز حتى انتهاء صلاحية المفتاح."
   cs: "Kopie ověřovacího klíče může přidat zařízení, dokud klíč nevyprší."

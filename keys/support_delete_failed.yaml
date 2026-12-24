@@ -3,9 +3,9 @@ source: "Couldn’t delete #{entry}"
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: entry

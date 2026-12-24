@@ -2,6 +2,7 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Used {used} of {limit}"
 platforms:
   - android
+  - site
 placeholders:
   - name: used
     type: string
