@@ -1,0 +1,44 @@
+description: "Change a person’s role in a team (Team, People, one person): an admin chooses another built-in role and signs the change. Before the person agrees: how many admins must sign each later change of the admins. Both are numbers."
+source: "Signatures needed to change admins: {before} now, {after} after this."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: before
+    type: string
+  - name: after
+    type: string
+localizations:
+  ar: "التوقيعات اللازمة لتغيير المشرفين: {before} الآن، و{after} بعد هذا التغيير."
+  cs: "Podpisy potřebné ke změně správců: teď {before}, po této změně {after}."
+  de: "Nötige Signaturen, um Admins zu ändern: jetzt {before}, danach {after}."
+  el: "Υπογραφές που χρειάζονται για αλλαγή διαχειριστών: τώρα {before}, μετά από αυτήν {after}."
+  en: "Signatures needed to change admins: {before} now, {after} after this."
+  es: "Firmas necesarias para cambiar administradores: {before} ahora, {after} después de esto."
+  es-419: "Firmas necesarias para cambiar administradores: {before} ahora, {after} después de esto."
+  es-MX: "Firmas necesarias para cambiar administradores: {before} ahora, {after} después de esto."
+  fa: "امضاهای لازم برای تغییر مدیران: اکنون {before}، پس از این {after}."
+  fr: "Signatures nécessaires pour changer les administrateurs : {before} maintenant, {after} ensuite."
+  he: "חתימות שנדרשות לשינוי מנהלים: {before} עכשיו, {after} אחרי השינוי הזה."
+  hi: "व्यवस्थापक बदलने के लिए ज़रूरी हस्ताक्षर: अभी {before}, इसके बाद {after}।"
+  id: "Tanda tangan yang diperlukan untuk mengubah admin: {before} sekarang, {after} setelah ini."
+  it: "Firme necessarie per cambiare gli amministratori: {before} ora, {after} dopo questa modifica."
+  ja: "管理者の変更に必要な署名数: 現在 {before}、この変更後 {after}。"
+  ko: "관리자 변경에 필요한 서명 수: 지금 {before}, 이 변경 후 {after}."
+  nl: "Handtekeningen die nodig zijn om beheerders te wijzigen: nu {before}, hierna {after}."
+  pl: "Podpisy potrzebne do zmiany administratorów: teraz {before}, po tej zmianie {after}."
+  pt: "Assinaturas necessárias para alterar administradores: {before} agora, {after} depois desta."
+  pt-BR: "Assinaturas necessárias para alterar administradores: {before} agora, {after} depois desta."
+  pt-PT: "Assinaturas necessárias para alterar administradores: {before} agora, {after} depois desta."
+  ru: "Подписей для изменения администраторов: сейчас {before}, после этого {after}."
+  sv: "Signaturer som krävs för att ändra administratörer: {before} nu, {after} efter detta."
+  sw: "Sahihi zinazohitajika kubadilisha wasimamizi: {before} sasa, {after} baada ya hili."
+  th: "จำนวนลายเซ็นที่ต้องใช้เพื่อเปลี่ยนผู้ดูแลระบบ: ตอนนี้ {before} หลังจากนี้ {after}"
+  tr: "Yöneticileri değiştirmek için gereken imza sayısı: şimdi {before}, bundan sonra {after}."
+  uk: "Підписів для зміни адміністраторів: зараз {before}, після цього {after}."
+  vi: "Số chữ ký cần có để thay đổi quản trị viên: hiện tại {before}, sau thay đổi này {after}."
+  zh: "更改管理员所需的签名数：现在 {before}，此次更改后 {after}。"
+  zh-HK: "變更管理員所需的簽署數目：現在 {before}，此變更後 {after}。"
