@@ -2,6 +2,7 @@ description: "How long an invitation or a key of a team is good for, as the opti
 source: "{count} days"
 platforms:
   - linux
+  - windows
 placeholders:
   - name: count
     type: int
