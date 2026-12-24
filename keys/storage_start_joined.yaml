@@ -1,0 +1,42 @@
+description: "On Storage, after this device lost its keys and started over: the network's storage was on another device of the person's all along, and this device now uses that one. {device} is that device's name."
+source: "Your network’s storage is on {device}. This device uses it from now on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "مساحة تخزين شبكتك موجودة على {device}. يستخدمها هذا الجهاز من الآن فصاعدًا."
+  cs: "Úložiště vaší sítě je na zařízení {device}. Toto zařízení ho odteď používá."
+  de: "Der Speicher deines Netzwerks ist auf {device}. Dieses Gerät nutzt ihn ab jetzt."
+  el: "Ο χώρος αποθήκευσης του δικτύου σας βρίσκεται στη συσκευή {device}. Αυτή η συσκευή τον χρησιμοποιεί από εδώ και πέρα."
+  en: "Your network’s storage is on {device}. This device uses it from now on."
+  es: "El almacenamiento de tu red está en {device}. Este dispositivo lo usa a partir de ahora."
+  es-419: "El almacenamiento de tu red está en {device}. Este dispositivo lo usa a partir de ahora."
+  es-MX: "El almacenamiento de tu red está en {device}. Este dispositivo lo usa a partir de ahora."
+  fa: "فضای ذخیره‌سازی شبکهٔ شما روی {device} است. این دستگاه از این پس از آن استفاده می‌کند."
+  fr: "Le stockage de votre réseau se trouve sur {device}. Cet appareil l’utilise désormais."
+  he: "האחסון של הרשת שלך נמצא ב-{device}. מעכשיו המכשיר הזה משתמש בו."
+  hi: "आपके नेटवर्क का स्टोरेज {device} पर है। अब से यह डिवाइस उसी का इस्तेमाल करता है।"
+  id: "Penyimpanan jaringan Anda ada di {device}. Mulai sekarang perangkat ini memakainya."
+  it: "Lo spazio di archiviazione della tua rete è su {device}. D’ora in poi questo dispositivo usa quello."
+  ja: "ネットワークのストレージは {device} にあります。このデバイスは今後それを使用します。"
+  ko: "네트워크의 저장소는 {device}에 있습니다. 이제부터 이 기기가 그 저장소를 사용합니다."
+  nl: "De opslag van je netwerk staat op {device}. Dit apparaat gebruikt die vanaf nu."
+  pl: "Pamięć Twojej sieci jest na urządzeniu {device}. To urządzenie od teraz z niej korzysta."
+  pt: "O armazenamento da sua rede está em {device}. A partir de agora, este dispositivo usa-o."
+  pt-BR: "O armazenamento da sua rede está em {device}. A partir de agora, este dispositivo o usa."
+  pt-PT: "O armazenamento da sua rede está em {device}. A partir de agora, este dispositivo usa-o."
+  ru: "Хранилище вашей сети находится на устройстве {device}. Теперь это устройство использует его."
+  sv: "Ditt nätverks lagring finns på {device}. Den här enheten använder den från och med nu."
+  sw: "Hifadhi ya mtandao wako iko kwenye {device}. Kuanzia sasa kifaa hiki kinaitumia."
+  th: "พื้นที่จัดเก็บของเครือข่ายคุณอยู่บน {device} อุปกรณ์นี้จะใช้พื้นที่นั้นตั้งแต่นี้ไป"
+  tr: "Ağınızın depolama alanı {device} üzerinde. Bu cihaz bundan sonra onu kullanır."
+  uk: "Сховище вашої мережі розташоване на пристрої {device}. Відтепер цей пристрій користується ним."
+  vi: "Bộ nhớ của mạng bạn nằm trên {device}. Từ giờ thiết bị này dùng bộ nhớ đó."
+  zh: "你的网络存储在 {device} 上。此设备从现在起使用该存储。"
+  zh-HK: "你的網絡儲存空間在 {device} 上。此裝置由現在起使用該儲存空間。"

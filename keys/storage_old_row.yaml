@@ -1,0 +1,42 @@
+description: "A row on Storage: what the device {device} stored here before it lost its keys and started over. {device} is a device's name."
+source: "Storage of {device}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "مساحة تخزين {device}"
+  cs: "Úložiště zařízení {device}"
+  de: "Speicher von {device}"
+  el: "Χώρος αποθήκευσης της συσκευής {device}"
+  en: "Storage of {device}"
+  es: "Almacenamiento de {device}"
+  es-419: "Almacenamiento de {device}"
+  es-MX: "Almacenamiento de {device}"
+  fa: "فضای ذخیره‌سازی {device}"
+  fr: "Stockage de {device}"
+  he: "האחסון של {device}"
+  hi: "{device} का स्टोरेज"
+  id: "Penyimpanan {device}"
+  it: "Spazio di archiviazione di {device}"
+  ja: "{device} のストレージ"
+  ko: "{device}의 저장소"
+  nl: "Opslag van {device}"
+  pl: "Pamięć urządzenia {device}"
+  pt: "Armazenamento de {device}"
+  pt-BR: "Armazenamento de {device}"
+  pt-PT: "Armazenamento de {device}"
+  ru: "Хранилище устройства {device}"
+  sv: "Lagring från {device}"
+  sw: "Hifadhi ya {device}"
+  th: "พื้นที่จัดเก็บของ {device}"
+  tr: "{device} cihazının depolama alanı"
+  uk: "Сховище пристрою {device}"
+  vi: "Bộ nhớ của {device}"
+  zh: "{device} 的存储"
+  zh-HK: "{device} 的儲存空間"
