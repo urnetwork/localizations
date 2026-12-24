@@ -1,0 +1,38 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. Over the fingerprint; {type} is a kind of key such as Ed25519."
+source: "{type} fingerprint"
+platforms:
+  - android
+placeholders:
+  - name: type
+    type: string
+localizations:
+  ar: "بصمة {type}"
+  cs: "Otisk {type}"
+  de: "{type}-Fingerabdruck"
+  el: "Αποτύπωμα {type}"
+  en: "{type} fingerprint"
+  es: "Huella {type}"
+  es-419: "Huella {type}"
+  es-MX: "Huella {type}"
+  fa: "اثر انگشت {type}"
+  fr: "Empreinte {type}"
+  he: "טביעת אצבע {type}"
+  hi: "{type} फ़िंगरप्रिंट"
+  id: "Sidik jari {type}"
+  it: "Impronta {type}"
+  ja: "{type} フィンガープリント"
+  ko: "{type} 지문"
+  nl: "{type}-vingerafdruk"
+  pl: "Odcisk {type}"
+  pt: "Impressão digital {type}"
+  pt-BR: "Impressão digital {type}"
+  pt-PT: "Impressão digital {type}"
+  ru: "Отпечаток {type}"
+  sv: "{type}-fingeravtryck"
+  sw: "Alama ya {type}"
+  th: "ลายนิ้วมือ {type}"
+  tr: "{type} parmak izi"
+  uk: "Відбиток {type}"
+  vi: "Vân tay {type}"
+  zh: "{type} 指纹"
+  zh-HK: "{type} 指紋"

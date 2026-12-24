@@ -2,6 +2,8 @@ description: "T34 Agents settings after a completed scan. {files} and {repositor
 source: "Files {files} · Repositories {repositories}"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: files
     type: string

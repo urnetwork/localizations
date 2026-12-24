@@ -3,6 +3,8 @@ source: "{amount} added. It lapses on {date}."
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

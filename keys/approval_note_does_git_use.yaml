@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, for a repository whose request this device can’t read whole."
+source: "An agent asks to use the git repository named here."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يطلب وكيل استخدام مستودع Git المذكور هنا."
+  cs: "Agent žádá o použití zde uvedeného repozitáře Git."
+  de: "Ein Agent möchte das hier genannte Git-Repository verwenden."
+  el: "Ένας πράκτορας ζητά να χρησιμοποιήσει το αποθετήριο Git που αναφέρεται εδώ."
+  en: "An agent asks to use the git repository named here."
+  es: "Un agente pide usar el repositorio de Git indicado aquí."
+  es-419: "Un agente pide usar el repositorio de Git indicado aquí."
+  es-MX: "Un agente pide usar el repositorio de Git indicado aquí."
+  fa: "یک عامل می‌خواهد از مخزن Git ذکرشده در اینجا استفاده کند."
+  fr: "Un agent demande à utiliser le dépôt Git indiqué ici."
+  he: "סוכן מבקש להשתמש במאגר ה-Git הרשום כאן."
+  hi: "एक एजेंट यहाँ बताई गई Git रिपॉज़िटरी इस्तेमाल करना चाहता है।"
+  id: "Sebuah agen meminta memakai repositori Git yang disebutkan di sini."
+  it: "Un agente chiede di usare il repository Git indicato qui."
+  ja: "エージェントが、ここに示すGitリポジトリの使用を求めています。"
+  ko: "에이전트가 여기에 적힌 Git 저장소를 사용하려고 합니다."
+  nl: "Een agent vraagt om de Git-repository te gebruiken die hier staat."
+  pl: "Agent prosi o użycie podanego tu repozytorium Git."
+  pt: "Um agente pede para usar o repositório Git indicado aqui."
+  pt-BR: "Um agente pede para usar o repositório Git indicado aqui."
+  pt-PT: "Um agente pede para usar o repositório Git indicado aqui."
+  ru: "Агент просит разрешения использовать указанный здесь репозиторий Git."
+  sv: "En agent ber om att få använda Git-förrådet som anges här."
+  sw: "Wakala anaomba kutumia hazina ya Git iliyotajwa hapa."
+  th: "เอเจนต์ขอใช้ที่เก็บ Git ที่ระบุไว้ที่นี่"
+  tr: "Bir ajan burada adı geçen Git deposunu kullanmak istiyor."
+  uk: "Агент просить дозволу використати вказаний тут репозиторій Git."
+  vi: "Một tác nhân xin dùng kho Git nêu ở đây."
+  zh: "有代理请求使用此处所列的 Git 仓库。"
+  zh-HK: "有代理要求使用此處所列的 Git 儲存庫。"

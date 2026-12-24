@@ -2,6 +2,8 @@ description: "Cloud setup: what the app keeps on this device afterwards. A discl
 source: "A key that can start, stop, resize and delete what this app makes, read the machine’s startup messages, and add or remove your devices’ access to it, and nothing else, not even make a new machine. It stays in this device’s keychain."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "مفتاح يمكنه تشغيل ما ينشئه هذا التطبيق وإيقافه وتغيير حجمه وحذفه، وقراءة رسائل بدء تشغيل الجهاز، وإضافة وصول أجهزتك إليه أو إزالته، ولا شيء غير ذلك، ولا حتى إنشاء جهاز جديد. يبقى في سلسلة مفاتيح هذا الجهاز."
   cs: "Klíč, který umí spustit, zastavit, změnit velikost a smazat to, co tato aplikace vytvoří, číst zprávy při spouštění stroje a přidávat či odebírat přístup vašich zařízení k němu, a nic jiného, ani vytvořit nový stroj. Zůstává v klíčence tohoto zařízení."

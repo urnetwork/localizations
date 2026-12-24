@@ -1,0 +1,38 @@
+description: "Android Go apps (T75 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. A question: host is a whole web address such as api.example.ur.network."
+source: "Publish {host}?"
+platforms:
+  - android
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "نشر {host}؟"
+  cs: "Zveřejnit {host}?"
+  de: "{host} veröffentlichen?"
+  el: "Δημοσίευση {host};"
+  en: "Publish {host}?"
+  es: "¿Publicar {host}?"
+  es-419: "¿Publicar {host}?"
+  es-MX: "¿Publicar {host}?"
+  fa: "{host} منتشر شود؟"
+  fr: "Publier {host} ?"
+  he: "לפרסם את {host}?"
+  hi: "{host} प्रकाशित करें?"
+  id: "Terbitkan {host}?"
+  it: "Pubblicare {host}?"
+  ja: "{host} を公開しますか?"
+  ko: "{host}을(를) 게시할까요?"
+  nl: "{host} publiceren?"
+  pl: "Opublikować {host}?"
+  pt: "Publicar {host}?"
+  pt-BR: "Publicar {host}?"
+  pt-PT: "Publicar {host}?"
+  ru: "Опубликовать {host}?"
+  sv: "Publicera {host}?"
+  sw: "Uchapishe {host}?"
+  th: "เผยแพร่ {host} ไหม"
+  tr: "{host} yayınlansın mı?"
+  uk: "Опублікувати {host}?"
+  vi: "Xuất bản {host}?"
+  zh: "发布 {host}？"
+  zh-HK: "發佈 {host}？"

@@ -3,6 +3,8 @@ source: "{running} of {total} agents running"
 platforms:
   - linux
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: running
     type: int
