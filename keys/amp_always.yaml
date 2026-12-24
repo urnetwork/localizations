@@ -1,6 +1,7 @@
 description: "The Bot tab's models page and Settings > Memory (T28 to T31 in DESIGN-UI.md): a stronger mentor model for hard steps, and the notes the bot keeps about the member. On the model page (Mentor): the mentor is asked for every hard step, not only when the agent asks. The value of a setting."
 source: "Always on"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

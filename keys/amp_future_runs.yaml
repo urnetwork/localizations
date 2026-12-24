@@ -1,6 +1,7 @@
 description: "Program parallel attempts, confirmation. Future runs."
 source: "Saves a new version for future runs. Parallel attempts need a test to choose the result and enough budget for every attempt."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

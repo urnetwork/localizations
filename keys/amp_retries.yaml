@@ -1,6 +1,7 @@
 description: "The Bot shows how these amplifiers affect a run. Retries."
 source: "When a check fails, the agent tries again with what went wrong, up to 3 times."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar
