@@ -1,8 +1,10 @@
 description: "The page that sets up Burner, Bot and Storage on the first device of an account, on a computer. It can't ask for the person's password, fingerprint or face there, which making a recovery code needs. \"The words\" are the 12 words of that code, and the button is set_up_without_words."
 source: "This computer can’t check that it’s you, and a recovery code needs that. Continue without the words for now, and make a code later on another device."
 platforms:
+  - apple
   - windows
   - linux
+table: Sidecar
 localizations:
   ar: "لا يستطيع هذا الكمبيوتر التأكد من هويتك، ورمز الاسترداد يتطلب ذلك. تابع الآن من دون الكلمات، وأنشئ رمزًا لاحقًا على جهاز آخر."
   cs: "Tento počítač nedokáže ověřit, že jste to vy, a kód pro obnovu to vyžaduje. Pokračujte zatím bez slov a kód si vytvořte později na jiném zařízení."
