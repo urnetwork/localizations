@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a line’s value. program = a saved set of AI agents with a goal and a schedule. After the name of an AI model."
+source: "not in a TEE: the provider can read this"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "ليس داخل TEE: يمكن للمزوّد قراءة هذا"
+  cs: "není v TEE: poskytovatel to může číst"
+  de: "nicht in einer TEE: der Anbieter kann dies lesen"
+  el: "όχι σε TEE: ο πάροχος μπορεί να το διαβάσει"
+  en: "not in a TEE: the provider can read this"
+  es: "no está en un TEE: el proveedor puede leer esto"
+  es-419: "no está en un TEE: el proveedor puede leer esto"
+  es-MX: "no está en un TEE: el proveedor puede leer esto"
+  fa: "خارج از TEE: ارائه‌دهنده می‌تواند این را بخواند"
+  fr: "pas dans un TEE : le fournisseur peut lire ceci"
+  he: "לא בתוך TEE: הספק יכול לקרוא את זה"
+  hi: "TEE में नहीं: प्रदाता इसे पढ़ सकता है"
+  id: "tidak di dalam TEE: penyedia dapat membaca ini"
+  it: "non in un TEE: il fornitore può leggerlo"
+  ja: "TEE 外: プロバイダーが読み取れます"
+  ko: "TEE 외부: 제공업체가 읽을 수 있음"
+  nl: "niet in een TEE: de provider kan dit lezen"
+  pl: "poza TEE: dostawca może to odczytać"
+  pt: "fora de um TEE: o fornecedor pode ler isto"
+  pt-BR: "fora de um TEE: o provedor pode ler isto"
+  pt-PT: "fora de um TEE: o fornecedor pode ler isto"
+  ru: "не в TEE: поставщик может это прочитать"
+  sv: "inte i en TEE: leverantören kan läsa detta"
+  sw: "si ndani ya TEE: mtoa huduma anaweza kusoma hili"
+  th: "ไม่ได้อยู่ใน TEE: ผู้ให้บริการอ่านข้อมูลนี้ได้"
+  tr: "TEE içinde değil: sağlayıcı bunu okuyabilir"
+  uk: "не в TEE: постачальник може це прочитати"
+  vi: "không trong TEE: nhà cung cấp có thể đọc nội dung này"
+  zh: "不在 TEE 中：提供商可以读取此内容"
+  zh-HK: "不在 TEE 中：供應商可以讀取此內容"

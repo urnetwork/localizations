@@ -3,6 +3,8 @@ source: "{amount} credits"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

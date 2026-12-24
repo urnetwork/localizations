@@ -1,0 +1,39 @@
+description: "The Bot’s run (T1): the line under “The run ended on an error”, in place of the system’s own reason. A private model runs on a machine that proves its software before anything is sent. This one failed the check."
+source: "The model’s machine couldn’t prove what it runs, so nothing was sent."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "تعذّر على جهاز النموذج إثبات ما يشغّله، لذلك لم يُرسَل شيء."
+  cs: "Stroj modelu nedokázal prokázat, co na něm běží, takže nebylo nic odesláno."
+  de: "Der Rechner des Modells konnte nicht nachweisen, was auf ihm läuft. Es wurde nichts gesendet."
+  el: "Το μηχάνημα του μοντέλου δεν μπόρεσε να αποδείξει τι εκτελεί, οπότε δεν στάλθηκε τίποτα."
+  en: "The model’s machine couldn’t prove what it runs, so nothing was sent."
+  es: "La máquina del modelo no pudo demostrar qué ejecuta, así que no se envió nada."
+  es-419: "La máquina del modelo no pudo demostrar qué ejecuta, así que no se envió nada."
+  es-MX: "La máquina del modelo no pudo demostrar qué ejecuta, así que no se envió nada."
+  fa: "دستگاه مدل نتوانست ثابت کند چه چیزی اجرا می‌کند، بنابراین چیزی فرستاده نشد."
+  fr: "La machine du modèle n’a pas pu prouver ce qu’elle exécute, donc rien n’a été envoyé."
+  he: "המחשב של המודל לא הצליח להוכיח מה הוא מריץ, ולכן לא נשלח דבר."
+  hi: "मॉडल की मशीन साबित नहीं कर सकी कि वह क्या चलाती है, इसलिए कुछ नहीं भेजा गया।"
+  id: "Mesin model tidak dapat membuktikan apa yang dijalankannya, jadi tidak ada yang dikirim."
+  it: "La macchina del modello non ha potuto dimostrare che cosa esegue, quindi non è stato inviato nulla."
+  ja: "モデルのマシンが実行内容を証明できなかったため、何も送信されませんでした。"
+  ko: "모델의 컴퓨터가 무엇을 실행하는지 증명하지 못해 아무것도 보내지 않았습니다."
+  nl: "De machine van het model kon niet bewijzen wat erop draait, dus er is niets verzonden."
+  pl: "Maszyna modelu nie potrafiła udowodnić, co uruchamia, więc nic nie zostało wysłane."
+  pt: "A máquina do modelo não conseguiu provar o que executa, por isso nada foi enviado."
+  pt-BR: "A máquina do modelo não conseguiu provar o que executa, então nada foi enviado."
+  pt-PT: "A máquina do modelo não conseguiu provar o que executa, por isso nada foi enviado."
+  ru: "Компьютер модели не смог подтвердить, что на нём работает, поэтому ничего не отправлено."
+  sv: "Modellens maskin kunde inte bevisa vad den kör, så inget skickades."
+  sw: "Mashine ya modeli haikuweza kuthibitisha inachoendesha, kwa hiyo hakuna kilichotumwa."
+  th: "เครื่องของโมเดลพิสูจน์ไม่ได้ว่ากำลังทำงานอะไรอยู่ จึงไม่ได้ส่งอะไรไป"
+  tr: "Modelin makinesi ne çalıştırdığını kanıtlayamadı, bu yüzden hiçbir şey gönderilmedi."
+  uk: "Комп’ютер моделі не зміг підтвердити, що на ньому працює, тому нічого не надіслано."
+  vi: "Máy của mô hình không chứng minh được nó đang chạy gì, nên không có gì được gửi."
+  zh: "该模型的机器无法证明自己运行的内容，因此未发送任何内容。"
+  zh-HK: "該模型的機器無法證明自己執行的內容，因此未傳送任何內容。"

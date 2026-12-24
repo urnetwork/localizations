@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before the time of the last entry of the app’s log."
+source: "Log ends"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "نهاية السجل"
+  cs: "Konec protokolu"
+  de: "Protokoll bis"
+  el: "Λήξη καταγραφής"
+  en: "Log ends"
+  es: "Fin del registro"
+  es-419: "Fin del registro"
+  es-MX: "Fin del registro"
+  fa: "پایان گزارش"
+  fr: "Fin du journal"
+  he: "סוף היומן"
+  hi: "लॉग का अंत"
+  id: "Akhir log"
+  it: "Fine del log"
+  ja: "ログの終了"
+  ko: "로그 끝"
+  nl: "Einde van het logboek"
+  pl: "Koniec dziennika"
+  pt: "Fim do registo"
+  pt-BR: "Fim do log"
+  pt-PT: "Fim do registo"
+  ru: "Конец логов"
+  sv: "Loggen slutar"
+  sw: "Mwisho wa kumbukumbu"
+  th: "บันทึกสิ้นสุด"
+  tr: "Günlük bitişi"
+  uk: "Кінець журналу"
+  vi: "Nhật ký kết thúc"
+  zh: "日志结束"
+  zh-HK: "記錄結束"

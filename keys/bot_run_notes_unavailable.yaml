@@ -1,0 +1,39 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line at the end of a run: the agent keeps notes of what worked in Memory, the list of what it remembers for later runs (the key amp_memory names it), and some of this run's notes didn't get there because that list couldn't be reached."
+source: "Some notes from this run weren’t saved. Memory couldn’t be reached."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "لم تُحفظ بعض ملاحظات هذا التشغيل. تعذّر الوصول إلى الذاكرة."
+  cs: "Některé poznámky z tohoto běhu se neuložily. Paměť nebyla dostupná."
+  de: "Einige Notizen aus diesem Lauf wurden nicht gespeichert. Das Gedächtnis war nicht erreichbar."
+  el: "Κάποιες σημειώσεις αυτής της εκτέλεσης δεν αποθηκεύτηκαν. Η μνήμη δεν ήταν διαθέσιμη."
+  en: "Some notes from this run weren’t saved. Memory couldn’t be reached."
+  es: "Algunas notas de esta ejecución no se guardaron. No se pudo acceder a la memoria."
+  es-419: "Algunas notas de esta ejecución no se guardaron. No se pudo acceder a la memoria."
+  es-MX: "Algunas notas de esta ejecución no se guardaron. No se pudo acceder a la memoria."
+  fa: "برخی یادداشت‌های این اجرا ذخیره نشد. حافظه در دسترس نبود."
+  fr: "Certaines notes de cette exécution n’ont pas été enregistrées. La mémoire n’était pas accessible."
+  he: "חלק מההערות מההרצה הזו לא נשמרו. לא הייתה גישה לזיכרון."
+  hi: "इस रन के कुछ नोट सहेजे नहीं गए। मेमोरी तक पहुँचा नहीं जा सका।"
+  id: "Beberapa catatan dari proses ini tidak tersimpan. Memori tidak dapat dijangkau."
+  it: "Alcune note di questa esecuzione non sono state salvate. La memoria non era raggiungibile."
+  ja: "この実行のメモの一部は保存されませんでした。メモリにアクセスできませんでした。"
+  ko: "이 실행의 메모 일부가 저장되지 않았습니다. 메모리에 연결할 수 없었습니다."
+  nl: "Sommige notities van deze uitvoering zijn niet opgeslagen. Het geheugen was niet bereikbaar."
+  pl: "Niektóre notatki z tego przebiegu nie zostały zapisane. Pamięć była niedostępna."
+  pt: "Algumas notas desta execução não foram salvas. Não foi possível acessar a memória."
+  pt-BR: "Algumas notas desta execução não foram salvas. Não foi possível acessar a memória."
+  pt-PT: "Algumas notas desta execução não foram guardadas. Não foi possível aceder à memória."
+  ru: "Некоторые заметки этого запуска не сохранены. Память была недоступна."
+  sv: "Vissa anteckningar från den här körningen sparades inte. Minnet gick inte att nå."
+  sw: "Baadhi ya maelezo ya kazi hii hayakuhifadhiwa. Kumbukumbu haikuweza kufikiwa."
+  th: "บันทึกบางส่วนจากการทำงานนี้ไม่ได้รับการบันทึก เข้าถึงหน่วยความจำไม่ได้"
+  tr: "Bu çalıştırmanın bazı notları kaydedilmedi. Belleğe ulaşılamadı."
+  uk: "Деякі нотатки цього запуску не збережено. Пам’ять була недоступна."
+  vi: "Một số ghi chú của lần chạy này không được lưu. Không truy cập được bộ nhớ."
+  zh: "此次运行的部分笔记未保存。无法访问记忆。"
+  zh-HK: "此次執行的部分筆記未儲存。無法存取記憶。"

@@ -3,6 +3,8 @@ source: "{amount}/GB"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

@@ -1,7 +1,10 @@
 description: "Android personal skill review, hour."
 source: "Per hour while running. Nothing while stopped."
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لكل ساعة تشغيل. لا رسوم عند التوقف."
   cs: "Za hodinu běhu. Po zastavení zdarma."

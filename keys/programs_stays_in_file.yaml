@@ -1,7 +1,10 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. In a review of an imported program: this text is kept in its file and is not used by any agent."
 source: "Stays in the file"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يبقى في الملف"
   cs: "Zůstává v souboru"
