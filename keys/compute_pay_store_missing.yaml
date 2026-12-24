@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the app store doesn't have the plan for the signed-in store account, for example in this country."
 source: "The store doesn’t offer this plan to your account."
 platforms:
+  - linux
   - android
   - apple
   - windows

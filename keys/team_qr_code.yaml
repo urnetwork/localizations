@@ -1,8 +1,12 @@
 description: "Android Team TM2 device QR enrollment"
 source: "QR code"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "رمز QR"
   cs: "QR kód"

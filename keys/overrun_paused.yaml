@@ -3,7 +3,9 @@ source: "Paused after two overruns before anyone answered"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "توقف مؤقتًا بعد تجاوزين قبل الرد"

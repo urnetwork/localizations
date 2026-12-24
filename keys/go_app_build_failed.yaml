@@ -3,6 +3,10 @@ source: "The build didn’t finish."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "لم يكتمل البناء."
   cs: "Sestavení se nedokončilo."

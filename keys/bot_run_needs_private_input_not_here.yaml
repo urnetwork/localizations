@@ -3,7 +3,9 @@ source: "The agent needed something private from you, and the device it runs on 
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "احتاج الوكيل إلى شيء سري منك، والجهاز الذي يعمل عليه لا يستطيع طلبه بأمان."

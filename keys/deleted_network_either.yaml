@@ -1,8 +1,11 @@
-description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. Its title where this device can't tell whether it was the person's own account or a Team."
+description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. Its title where this device can't tell whether it was the person's own account or a Team. On a computer it is also said once on the sign-in screen."
 source: "Your account or team was deleted"
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تم حذف حسابك أو فريقك"
   cs: "Váš účet nebo tým byl smazán"

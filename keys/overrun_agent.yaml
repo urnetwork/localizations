@@ -3,7 +3,9 @@ source: "Agent"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "الوكيل"

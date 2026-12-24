@@ -3,7 +3,9 @@ source: "Waits until you connect a service."
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "في انتظار أن تربط خدمة."

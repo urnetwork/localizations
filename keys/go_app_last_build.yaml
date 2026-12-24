@@ -3,6 +3,10 @@ source: "Last build"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "آخر بناء"
   cs: "Poslední sestavení"

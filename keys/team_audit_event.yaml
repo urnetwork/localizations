@@ -1,8 +1,12 @@
 description: "Team, the audit log. In an event's details: the server's own word for it, such as auth_key.create."
 source: "Event"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الحدث"
   cs: "Událost"

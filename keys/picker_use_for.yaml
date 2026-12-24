@@ -3,7 +3,9 @@ source: "Use for {task}"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: task

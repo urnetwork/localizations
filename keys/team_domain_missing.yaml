@@ -1,8 +1,12 @@
 description: "Team, domains (TM9). The domain's DNS records were not found yet."
 source: "DNS records not found yet"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُعثر على سجلات DNS بعد"
   cs: "Záznamy DNS zatím nenalezeny"

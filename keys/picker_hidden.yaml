@@ -1,9 +1,11 @@
 description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: the row at the end of the list that shows the rest of the models. {count} is how many."
 source: "%1$d more models"
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 placeholders:
   - name: count

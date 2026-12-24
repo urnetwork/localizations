@@ -3,7 +3,9 @@ source: "Open {address} in any browser and enter this code:"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: address

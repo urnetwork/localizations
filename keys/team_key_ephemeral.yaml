@@ -1,8 +1,12 @@
 description: "Team, auth keys. A key whose devices are removed by themselves when they go offline; the switch's title."
 source: "Temporary devices"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أجهزة مؤقتة"
   cs: "Dočasná zařízení"

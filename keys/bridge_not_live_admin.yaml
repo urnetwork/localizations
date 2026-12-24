@@ -1,8 +1,11 @@
 description: "Bridge (BR1). Under “This list isn’t live”, where only an Owner or Admin can agree."
 source: "Changes don’t show here until an Owner or Admin agrees to share the devices’ lists."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تظهر التغييرات هنا حتى يوافق مالك أو مشرف على مشاركة قوائم الأجهزة."
   cs: "Změny se tu neukážou, dokud vlastník nebo správce nebude souhlasit se sdílením seznamů zařízení."

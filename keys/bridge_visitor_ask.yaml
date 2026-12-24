@@ -1,8 +1,12 @@
 description: "Android Bridge BR5. Ask"
 source: "Ask"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "اسأل"
   cs: "Zeptat se"

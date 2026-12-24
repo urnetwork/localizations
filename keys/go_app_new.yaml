@@ -3,6 +3,10 @@ source: "New Go app"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تطبيق Go جديد"
   cs: "Nová aplikace v Go"

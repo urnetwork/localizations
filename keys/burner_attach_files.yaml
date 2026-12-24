@@ -2,6 +2,9 @@ description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the f
 source: "Attach files (up to {size})"
 platforms:
   - android
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: size
     type: string

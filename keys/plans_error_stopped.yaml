@@ -1,9 +1,11 @@
 description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: for an enclave (a private server) that is stopped, so nothing can be done on it."
 source: "This enclave is stopped."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "هذه الحاوية المعزولة متوقفة."

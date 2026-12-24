@@ -1,8 +1,12 @@
 description: "Team, directory sync (TM8). The row that ends it."
 source: "Turn off sync"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إيقاف المزامنة"
   cs: "Vypnout synchronizaci"

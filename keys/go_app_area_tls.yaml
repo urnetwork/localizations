@@ -3,6 +3,10 @@ source: "Publishes web addresses."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "ينشر عناوين ويب."
   cs: "Zveřejňuje webové adresy."

@@ -1,8 +1,12 @@
 description: "Account Bridge endpoint and device controls. No matching published endpoints."
 source: "No matching published endpoints."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا توجد نقاط نهاية منشورة مطابقة."
   cs: "Žádné odpovídající zveřejněné koncové body."

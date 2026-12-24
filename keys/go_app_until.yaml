@@ -3,6 +3,10 @@ source: "Until {time}"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: time
     type: string

@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "{solved} of {runs}, before {before}"
 platforms:
   - android
+  - apple
+  - linux
+  - site
   - windows
+table: Sidecar
 placeholders:
   - name: solved
     type: string

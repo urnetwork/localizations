@@ -1,8 +1,12 @@
 description: "Team, audit log (TM7). The web addresses the log is sent to. Webhook is the technical term."
 source: "Webhooks"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الويب هوك"
   cs: "Webhooky"

@@ -3,6 +3,9 @@ source: "Your devices couldn’t be read."
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة أجهزتك."
   cs: "Vaše zařízení se nepodařilo načíst."

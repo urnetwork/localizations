@@ -1,8 +1,12 @@
 description: "Android Account Bridge BR1 ownership label for one of the person's other devices."
 source: "Your other device"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أحد أجهزتك الأخرى"
   cs: "Vaše další zařízení"

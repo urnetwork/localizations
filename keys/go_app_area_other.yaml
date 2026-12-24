@@ -3,6 +3,10 @@ source: "Uses “{name}”, which this app doesn’t know."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: name
     type: string

@@ -3,6 +3,10 @@ source: "{device} is stopped."
 platforms:
   - android
   - windows
+  - linux
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

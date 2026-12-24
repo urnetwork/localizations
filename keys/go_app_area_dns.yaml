@@ -3,6 +3,10 @@ source: "Reads and changes DNS records."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يقرأ سجلات DNS ويغيّرها."
   cs: "Čte a mění záznamy DNS."

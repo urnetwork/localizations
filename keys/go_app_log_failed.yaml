@@ -3,6 +3,10 @@ source: "The log couldn’t be read."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة السجل."
   cs: "Protokol se nepodařilo načíst."

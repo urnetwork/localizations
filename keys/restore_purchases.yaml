@@ -1,6 +1,7 @@
-description: "Action label that resyncs App Store purchases (AppStore.sync + entitlement scan). Shown in Settings and in the upgrade flow's failure states (Main/Account/Settings/SettingsForm-iOS.swift, SettingsForm-macOS.swift, Shared/Views/UpgradeSubscriptionSheet.swift, Shared/Views/PurchaseSuccessView.swift, Shared/Views/Introduction/IntroductionView.swift)."
+description: "Action label that reads the store's purchases again and reports them to the server: the App Store on apple (AppStore.sync + entitlement scan), Google Play on android (settings/RestorePurchasesRow.kt). Shown in Settings and on apple in the upgrade flow's failure states (Main/Account/Settings/SettingsForm-iOS.swift, SettingsForm-macOS.swift, Shared/Views/UpgradeSubscriptionSheet.swift, Shared/Views/PurchaseSuccessView.swift, Shared/Views/Introduction/IntroductionView.swift)."
 source: "Restore purchases"
 platforms:
+  - android
   - apple
 localizations:
   ar: "استعادة المشتريات"

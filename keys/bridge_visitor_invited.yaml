@@ -1,8 +1,12 @@
 description: "Android Bridge BR5. Invited accounts"
 source: "Invited accounts"
 platforms:
+  - linux
   - android
   - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "الحسابات المدعوة"
   cs: "Pozvané účty"

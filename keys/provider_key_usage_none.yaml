@@ -2,7 +2,10 @@ description: "In place of a key's usage by model, before any call was made with 
 source: "Not used yet"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "لم يُستخدم بعد"
   cs: "Zatím nepoužito"

@@ -3,6 +3,10 @@ source: "This key has reached its limit at {provider}."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: provider
     type: string

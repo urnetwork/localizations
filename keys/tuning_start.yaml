@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Tune this model"
 platforms:
   - android
+  - apple
+  - linux
+  - site
   - windows
+table: Sidecar
 localizations:
   ar: "ضبط هذا النموذج"
   cs: "Ladit tento model"

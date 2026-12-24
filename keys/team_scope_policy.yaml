@@ -1,8 +1,12 @@
 description: "Team, a new OAuth client. What it may change: the team's access rules."
 source: "Access rules"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قواعد الوصول"
   cs: "Pravidla přístupu"

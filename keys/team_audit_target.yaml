@@ -1,8 +1,12 @@
 description: "Team, the audit log. In an event's details: the person, device or key it was done to."
 source: "Applies to"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ينطبق على"
   cs: "Týká se"

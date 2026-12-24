@@ -1,9 +1,11 @@
 description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: the title over the types of task, such as Chat and Big builds, each with the model that runs it."
 source: "For each type of task"
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "لكل نوع من المهام"

@@ -3,6 +3,9 @@ source: "Ends on {date}"
 platforms:
   - site
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string

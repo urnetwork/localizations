@@ -1,8 +1,12 @@
 description: "Team, the audit log. What an event was, as the title of its row."
 source: "Change signed"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "وُقّع التغيير"
   cs: "Změna podepsána"

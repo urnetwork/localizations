@@ -3,6 +3,10 @@ source: "Built"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "وقت البناء"
   cs: "Sestaveno"

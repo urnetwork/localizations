@@ -1,8 +1,10 @@
 description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of the links the program is shared at. The button beside a link that anyone with a URnetwork account may open: from then on only the network’s own members can. Also the button of the question that follows (programs_share_narrow_title)."
 source: "Members only"
 platforms:
+  - linux
   - android
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "للأعضاء فقط"

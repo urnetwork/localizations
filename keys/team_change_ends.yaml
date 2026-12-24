@@ -1,0 +1,42 @@
+description: "A change by the team’s admins that waits for another admin (TM7): the day and the time when it is dropped if too few signed."
+source: "Ends by itself: {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "ينتهي من تلقاء نفسه: {time}"
+  cs: "Skončí samo: {time}"
+  de: "Endet von selbst: {time}"
+  el: "Λήγει μόνη της: {time}"
+  en: "Ends by itself: {time}"
+  es: "Termina por sí solo: {time}"
+  es-419: "Termina por sí solo: {time}"
+  es-MX: "Termina por sí solo: {time}"
+  fa: "خودبه‌خود پایان می‌یابد: {time}"
+  fr: "Se termine tout seul : {time}"
+  he: "מסתיים מעצמו: {time}"
+  hi: "अपने आप खत्म होगा: {time}"
+  id: "Berakhir sendiri: {time}"
+  it: "Termina da sola: {time}"
+  ja: "自動的に終了: {time}"
+  ko: "자동 종료: {time}"
+  nl: "Eindigt vanzelf: {time}"
+  pl: "Kończy się samo: {time}"
+  pt: "Termina por si: {time}"
+  pt-BR: "Termina sozinha: {time}"
+  pt-PT: "Termina por si: {time}"
+  ru: "Закончится само: {time}"
+  sv: "Upphör av sig själv: {time}"
+  sw: "Itaisha yenyewe: {time}"
+  th: "สิ้นสุดเอง: {time}"
+  tr: "Kendiliğinden biter: {time}"
+  uk: "Закінчиться само: {time}"
+  vi: "Tự kết thúc: {time}"
+  zh: "自动结束：{time}"
+  zh-HK: "自動結束：{time}"

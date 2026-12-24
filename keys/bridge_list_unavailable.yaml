@@ -1,8 +1,12 @@
 description: "Android Account Bridge BR1, this device's endpoint list is withheld."
 source: "Device list unavailable"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قائمة هذا الجهاز غير متاحة"
   cs: "Seznam tohoto zařízení není k dispozici"

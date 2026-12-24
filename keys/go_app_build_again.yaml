@@ -3,6 +3,10 @@ source: "Build again"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "البناء مرة أخرى"
   cs: "Sestavit znovu"

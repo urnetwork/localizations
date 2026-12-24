@@ -1,8 +1,12 @@
 description: "Team, inviting someone (TM2). Shown when no paid seat is free."
 source: "Every seat is taken. Whoever accepts the invitation waits until one is free or added."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "كل المقاعد مشغولة. من يقبل الدعوة ينتظر حتى يتوفر مقعد أو يُضاف."
   cs: "Všechna místa jsou obsazená. Kdo pozvánku přijme, čeká, až se některé uvolní nebo přibude."

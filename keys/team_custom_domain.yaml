@@ -1,8 +1,12 @@
 description: "Android Team TM1 and TM9 team domain"
 source: "Custom domain"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "نطاق مخصّص"
   cs: "Vlastní doména"

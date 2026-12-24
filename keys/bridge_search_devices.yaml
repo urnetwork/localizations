@@ -1,8 +1,12 @@
 description: "Bridge (BR1). The words in the empty search field over the devices."
 source: "Search devices"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البحث عن أجهزة"
   cs: "Hledat zařízení"

@@ -1,8 +1,12 @@
 description: "Team, People. The words in the empty search field."
 source: "Search people"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البحث عن أشخاص"
   cs: "Hledat lidi"

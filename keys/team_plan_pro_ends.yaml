@@ -1,7 +1,11 @@
 description: "The Team plan (A4 in DESIGN-UI.md): said before the payment to a person whose UR Pro ends with it: the credit lowers the bill after this payment. {amount} is money, such as $3.20. Keep UR Pro and Team as they are."
 source: "Your UR Pro ends. Its unused time, {amount}, comes off your next Team bill."
 platforms:
+  - site
   - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

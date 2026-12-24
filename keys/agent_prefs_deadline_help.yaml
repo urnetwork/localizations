@@ -3,7 +3,9 @@ source: "A run with no deadline of its own takes this one. An agent may propose 
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "تُطبق هذه المهلة عند غياب مهلة خاصة. قد يقترح الوكيل مهلة أقصر بناءً على تقديره."

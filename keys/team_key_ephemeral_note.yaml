@@ -1,8 +1,12 @@
 description: "Team, auth keys. Under the switch Temporary devices."
 source: "They leave the team when they go offline."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تغادر الفريق عندما تصبح غير متصلة."
   cs: "Opustí tým, jakmile budou offline."

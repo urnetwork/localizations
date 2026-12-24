@@ -1,8 +1,12 @@
 description: "Android Bridge BR5. Public"
 source: "Public"
 platforms:
+  - linux
   - android
   - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "عام"
   cs: "Veřejné"

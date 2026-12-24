@@ -1,8 +1,12 @@
 description: "Team People (TM1): label indicating that the member role displayed on this Team directory row comes from the verified signed network configuration."
 source: "Signed role"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "دور موقَّع"
   cs: "Podepsaná role"

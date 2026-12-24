@@ -3,7 +3,9 @@ source: "{model} moves to {target}"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: model

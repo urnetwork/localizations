@@ -3,6 +3,10 @@ source: "Built by {agent}"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: agent
     type: string

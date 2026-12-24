@@ -2,8 +2,10 @@ description: "The sentence under the title Restart ur? on the desktop apps. Open
 source: "Whatever ur has open on this computer will end."
 platforms:
   - apple
-  - windows
   - linux
+deprecated:
+  - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "سينتهي كل ما فتحه ur على هذا الكمبيوتر."

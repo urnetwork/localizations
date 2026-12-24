@@ -1,8 +1,12 @@
 description: "Team. Under the question whether to revoke an OAuth client."
 source: "Programs that use it stop working with this team."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تتوقف البرامج التي تستخدمه عن العمل مع هذا الفريق."
   cs: "Programy, které ho používají, přestanou s tímto týmem fungovat."

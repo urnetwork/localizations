@@ -3,6 +3,10 @@ source: "Reads and changes calendars."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يقرأ التقاويم ويغيّرها."
   cs: "Čte a mění kalendáře."

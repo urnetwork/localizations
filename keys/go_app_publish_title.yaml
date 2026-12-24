@@ -3,6 +3,10 @@ source: "Publish {host}?"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: host
     type: string

@@ -1,8 +1,12 @@
 description: "Team, domains (TM9). What a DNS record is for: proving the team owns the domain."
 source: "Proves you own it"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يثبت أنك المالك"
   cs: "Dokazuje vlastnictví"

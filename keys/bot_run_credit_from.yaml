@@ -3,6 +3,8 @@ source: "{person} can add credit."
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: person
     type: string

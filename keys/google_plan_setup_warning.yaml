@@ -3,7 +3,9 @@ source: "Runs Google’s install command in your enclave."
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "ينفذ أمر تثبيت Google في حاويتك المعزولة."

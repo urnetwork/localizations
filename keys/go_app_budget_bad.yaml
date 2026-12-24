@@ -3,6 +3,10 @@ source: "Enter an amount, such as 2.50."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "أدخل مبلغًا، مثل 2.50."
   cs: "Zadejte částku, například 2.50."

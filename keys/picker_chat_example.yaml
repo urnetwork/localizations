@@ -3,7 +3,9 @@ source: "Answer a short question"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "الإجابة عن سؤال قصير"

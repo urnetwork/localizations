@@ -3,6 +3,10 @@ source: "Build"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "بناء"
   cs: "Sestavit"

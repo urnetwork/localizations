@@ -1,0 +1,39 @@
+description: "Access rules (TM7), one rule that gives access only once somebody approved a request: the label before the longest time the access lasts, such as 8 hours."
+source: "For at most"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "لمدة أقصاها"
+  cs: "Nejdéle na"
+  de: "Für höchstens"
+  el: "Το πολύ για"
+  en: "For at most"
+  es: "Como máximo"
+  es-419: "Como máximo"
+  es-MX: "Como máximo"
+  fa: "حداکثر به مدت"
+  fr: "Pendant au plus"
+  he: "לכל היותר למשך"
+  hi: "ज़्यादा से ज़्यादा इतने समय के लिए"
+  id: "Paling lama"
+  it: "Per al massimo"
+  ja: "最長期間"
+  ko: "최대 기간"
+  nl: "Voor maximaal"
+  pl: "Najwyżej na"
+  pt: "No máximo"
+  pt-BR: "Por no máximo"
+  pt-PT: "No máximo"
+  ru: "Не дольше чем на"
+  sv: "I högst"
+  sw: "Kwa muda usiozidi"
+  th: "นานที่สุด"
+  tr: "En fazla"
+  uk: "Не довше ніж на"
+  vi: "Tối đa trong"
+  zh: "最长时间"
+  zh-HK: "最長時間"

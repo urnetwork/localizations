@@ -1,8 +1,12 @@
 description: "Android Account Bridge BR1 ownership label for a device belonging to another network member."
 source: "Member’s device"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "جهاز أحد الأعضاء"
   cs: "Zařízení člena"

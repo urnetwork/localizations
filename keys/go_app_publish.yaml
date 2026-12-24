@@ -3,6 +3,10 @@ source: "Publish"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "نشر"
   cs: "Zveřejnit"

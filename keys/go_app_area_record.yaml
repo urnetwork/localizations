@@ -3,6 +3,10 @@ source: "Reads the record of what was done."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يقرأ سجل ما تم فعله."
   cs: "Čte záznam o tom, co se udělalo."

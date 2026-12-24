@@ -3,6 +3,10 @@ source: "Don’t publish"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "عدم النشر"
   cs: "Nezveřejňovat"

@@ -1,8 +1,11 @@
 description: "Team (TM3) and Other devices. The name of the person's own device that waits to be approved."
 source: "Your new device"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "جهازك الجديد"
   cs: "Vaše nové zařízení"

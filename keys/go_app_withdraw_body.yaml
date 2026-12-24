@@ -3,6 +3,10 @@ source: "{name} asks again the next time it needs this."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: name
     type: string

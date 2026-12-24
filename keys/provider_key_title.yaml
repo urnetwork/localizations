@@ -3,6 +3,9 @@ source: "{provider} key"
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: provider
     type: string

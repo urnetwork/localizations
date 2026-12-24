@@ -1,8 +1,10 @@
 description: "A label on a screen whose part of the app is not built yet (the Bot tab, screens inside the Burner tab, and Account's Compute balance, Team, Bridge, Connected apps and Storage), above one line on what it will do. Also beside or beneath a row that is not built yet, such as This phone's logs on the Support tab's sheet for adding to a message, or Sync status on the Burner tab."
 source: "Coming soon"
 platforms:
+  - linux
   - android
   - apple
+  - site
   - windows
 table: Sidecar
 localizations:

@@ -3,6 +3,10 @@ source: "Errors"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "الأخطاء"
   cs: "Chyby"

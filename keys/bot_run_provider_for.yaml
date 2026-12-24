@@ -3,6 +3,8 @@ source: "Use {provider} for {model}?"
 platforms:
   - android
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: provider
     type: string

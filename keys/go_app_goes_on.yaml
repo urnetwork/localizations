@@ -3,6 +3,10 @@ source: "It runs on {devices} too. You can close this app."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: devices
     type: string

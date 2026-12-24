@@ -3,6 +3,10 @@ source: "That device is off."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "ذلك الجهاز مغلق."
   cs: "To zařízení je vypnuté."

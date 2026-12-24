@@ -3,6 +3,10 @@ source: "Sends mail."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يرسل البريد."
   cs: "Odesílá poštu."

@@ -1,8 +1,12 @@
 description: "Team People (TM1): status for a Team member who is still pending admission."
 source: "Pending"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "قيد الانتظار"
   cs: "Čeká na schválení"

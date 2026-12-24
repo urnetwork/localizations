@@ -1,9 +1,12 @@
 description: "Join a team (TM2): for a sign-in with no email address, such as a wallet or a guest."
 source: "An invitation is for an email address, and this sign-in has none. Add one to your account first."
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تكون الدعوة لعنوان بريد إلكتروني، وتسجيل الدخول هذا بلا عنوان. أضف بريدًا إلكترونيًا إلى حسابك أولًا."
   cs: "Pozvánka je vždy pro e-mailovou adresu a toto přihlášení žádnou nemá. Nejdřív si ji přidejte k účtu."

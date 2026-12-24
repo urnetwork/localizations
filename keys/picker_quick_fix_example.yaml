@@ -3,7 +3,9 @@ source: "Fix a routine software issue"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "إصلاح مشكلة برمجية معتادة"

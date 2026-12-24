@@ -1,0 +1,42 @@
+description: "The first line of the screen Change to yearly (title: buy_pro_change_to_yearly). {amount} is what the card is charged today, with its currency (for example $36.67)."
+source: "To pay today: %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "المبلغ المستحق اليوم: {amount}"
+  cs: "Dnes k úhradě: {amount}"
+  de: "Heute zu zahlen: {amount}"
+  el: "Πληρωτέο σήμερα: {amount}"
+  en: "To pay today: {amount}"
+  es: "A pagar hoy: {amount}"
+  es-419: "A pagar hoy: {amount}"
+  es-MX: "A pagar hoy: {amount}"
+  fa: "مبلغ قابل پرداخت امروز: {amount}"
+  fr: "À payer aujourd’hui : {amount}"
+  he: "לתשלום היום: {amount}"
+  hi: "आज देय राशि: {amount}"
+  id: "Dibayar hari ini: {amount}"
+  it: "Da pagare oggi: {amount}"
+  ja: "本日のお支払い額: {amount}"
+  ko: "오늘 결제할 금액: {amount}"
+  nl: "Vandaag te betalen: {amount}"
+  pl: "Do zapłaty dziś: {amount}"
+  pt: "A pagar hoje: {amount}"
+  pt-BR: "A pagar hoje: {amount}"
+  pt-PT: "A pagar hoje: {amount}"
+  ru: "К оплате сегодня: {amount}"
+  sv: "Att betala i dag: {amount}"
+  sw: "Ya kulipa leo: {amount}"
+  th: "ยอดที่ต้องชำระวันนี้: {amount}"
+  tr: "Bugün ödenecek: {amount}"
+  uk: "До сплати сьогодні: {amount}"
+  vi: "Số tiền trả hôm nay: {amount}"
+  zh: "今日应付：{amount}"
+  zh-HK: "今天應付：{amount}"

@@ -3,6 +3,10 @@ source: "For an hour it has printed nothing on {device}, and nobody has opened i
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: device
     type: string

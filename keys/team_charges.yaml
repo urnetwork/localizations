@@ -1,8 +1,12 @@
 description: "Team (TM1). A switch: the team pays for its members' data on sites of other networks that ask visitors to pay. On by default."
 source: "Pay for data on other people’s sites"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الدفع مقابل البيانات على مواقع الآخرين"
   cs: "Platit za data na cizích webech"

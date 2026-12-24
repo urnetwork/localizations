@@ -3,6 +3,10 @@ source: "Compiling"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "جارٍ الترجمة البرمجية"
   cs: "Kompiluje se"

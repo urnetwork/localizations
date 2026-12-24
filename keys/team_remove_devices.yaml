@@ -1,8 +1,11 @@
 description: "Team, removing a person. Label of a count."
 source: "Devices that lose access"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الأجهزة التي تفقد الوصول"
   cs: "Zařízení, která ztratí přístup"

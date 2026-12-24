@@ -3,7 +3,9 @@ source: "{company} gives this login to one app, and may block your account for u
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: company

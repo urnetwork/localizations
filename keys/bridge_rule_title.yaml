@@ -1,8 +1,12 @@
 description: "Bridge, a blocked endpoint (BR4). Title over the one access rule that would let this device in, and whom else it would let in."
 source: "What would open it"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "ما الذي يفتحه"
   cs: "Co by ho otevřelo"

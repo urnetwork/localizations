@@ -2,7 +2,10 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "{host} shows this key for the first time. Compare it with the one on the host’s own page, or ask who runs the host."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: host
     type: string

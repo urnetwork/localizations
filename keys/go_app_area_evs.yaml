@@ -3,6 +3,10 @@ source: "Reads and writes files in EVS."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يقرأ الملفات ويكتبها في EVS."
   cs: "Čte a zapisuje soubory v EVS."

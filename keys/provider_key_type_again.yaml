@@ -2,7 +2,10 @@ description: "On a key's page, with a button to replace the key. A removed devic
 source: "This key was typed on a device you removed. Enter a key again."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "أُدخل هذا المفتاح على جهاز أزلته. أدخل مفتاحًا من جديد."
   cs: "Tento klíč byl zadán na zařízení, které jste odebrali. Zadejte klíč znovu."

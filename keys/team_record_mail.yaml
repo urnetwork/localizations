@@ -1,8 +1,12 @@
 description: "Team, domains (TM9). What a DNS record is for: the domain's mail."
 source: "Mail"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "البريد"
   cs: "Pošta"

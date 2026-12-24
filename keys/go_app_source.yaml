@@ -3,6 +3,10 @@ source: "Source"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "المصدر"
   cs: "Zdrojový kód"

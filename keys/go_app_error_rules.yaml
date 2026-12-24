@@ -3,6 +3,10 @@ source: "Your network’s rules don’t allow this."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "لا تسمح قواعد شبكتك بهذا."
   cs: "Pravidla vaší sítě to nedovolují."

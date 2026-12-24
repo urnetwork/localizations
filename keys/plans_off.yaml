@@ -3,7 +3,9 @@ source: "Your network’s policy turned this plan off."
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "أوقفت سياسة شبكتك هذه الخطة."

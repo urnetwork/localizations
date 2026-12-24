@@ -1,8 +1,12 @@
 description: "Team (TM1). Title over the people whose removal waits for this admin's signature."
 source: "Removals to sign"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "عمليات إزالة تنتظر التوقيع"
   cs: "Odebrání k podpisu"

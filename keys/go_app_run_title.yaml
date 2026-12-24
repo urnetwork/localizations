@@ -3,6 +3,10 @@ source: "Run {name}?"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: name
     type: string

@@ -1,9 +1,11 @@
 description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: under a rule for where models may run: whose models it turns off, because they don't run in a trusted execution environment (TEE). {providers} is one or more company names."
 source: "Turns off models from {providers}: they don’t run in a TEE."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 placeholders:
   - name: providers

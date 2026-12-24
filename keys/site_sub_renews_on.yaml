@@ -3,6 +3,7 @@ source: "Renews on {date}"
 platforms:
   - site
   - windows
+  - linux
 placeholders:
   - name: date
     type: string

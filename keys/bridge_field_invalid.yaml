@@ -1,8 +1,12 @@
 description: "Bridge, a public name's sign-in (BR5). Under the field that adds a path or an invited address: what was typed is neither."
 source: "Check what you typed."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تحقّق مما كتبته."
   cs: "Zkontrolujte, co jste zadali."

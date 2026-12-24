@@ -2,7 +2,10 @@ description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this devic
 source: "The host refused the push."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "رفض الخادم الدفع."
   cs: "Server push odmítl."

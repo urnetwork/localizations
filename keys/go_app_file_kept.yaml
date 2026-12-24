@@ -3,6 +3,10 @@ source: "The file you built before is still here."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "الملف الذي بنيته من قبل لا يزال هنا."
   cs: "Soubor, který jste sestavili dříve, tu stále je."

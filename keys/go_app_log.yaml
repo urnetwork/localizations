@@ -3,6 +3,10 @@ source: "Log"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "السجل"
   cs: "Protokol"

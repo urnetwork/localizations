@@ -1,8 +1,11 @@
 description: "Billing period name on the yearly subscription product card in the upgrade flow."
 source: "Yearly"
 platforms:
+  - linux
   - windows
   - site
+  - apple
+table: Sidecar
 localizations:
   ar: "سنوي"
   cs: "Ročně"

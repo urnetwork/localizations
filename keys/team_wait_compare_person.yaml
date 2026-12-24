@@ -1,8 +1,11 @@
 description: "Team waiting for approval (TM3), a colleague's waiting device, under that person's name and the device's safety number. The person must reach the colleague some other way: the server's word for whose device it is isn't trusted."
 source: "Ask this person which number their new device shows. Approve only if it’s the same."
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "اسأل هذا الشخص عن الرقم الظاهر على جهازه الجديد. وافق فقط إذا كان الرقم نفسه."
   cs: "Zeptejte se této osoby, jaké číslo ukazuje její nové zařízení. Schvalte ho, jen když je stejné."

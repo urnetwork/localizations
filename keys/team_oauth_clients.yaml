@@ -1,8 +1,12 @@
 description: "Android Account and Team: OAuth clients section; status appears on the next line."
 source: "OAuth clients"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "عملاء OAuth"
   cs: "Klienti OAuth"

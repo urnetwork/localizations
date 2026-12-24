@@ -1,8 +1,12 @@
 description: "Bridge (BR2, BR3). The group of names reachable from the internet."
 source: "Public names"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "أسماء عامة"
   cs: "Veřejné názvy"

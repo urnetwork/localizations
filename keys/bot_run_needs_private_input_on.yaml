@@ -3,6 +3,7 @@ source: "Waits until you enter something private on {device}."
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: device

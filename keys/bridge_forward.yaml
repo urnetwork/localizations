@@ -1,8 +1,12 @@
 description: "Android Account Bridge BR1, a noun labeling an endpoint that forwards a port."
 source: "Forward"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إعادة توجيه المنفذ"
   cs: "Přesměrování portu"

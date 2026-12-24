@@ -1,8 +1,12 @@
 description: "Android Bridge BR5. Network members"
 source: "Network members"
 platforms:
+  - linux
   - android
   - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "أعضاء الشبكة"
   cs: "Členové sítě"

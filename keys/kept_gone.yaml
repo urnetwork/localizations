@@ -2,7 +2,10 @@ description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this devic
 source: "The folder is gone too, as everything in it is saved."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "أُزيل المجلد أيضًا، لأن كل ما فيه محفوظ."
   cs: "Složka je také pryč, protože všechno v ní je uložené."

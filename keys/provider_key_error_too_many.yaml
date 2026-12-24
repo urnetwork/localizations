@@ -3,6 +3,9 @@ source: "You can have up to {count} addresses."
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: count
     type: string

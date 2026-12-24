@@ -1,9 +1,11 @@
 description: "The model providers page (T60 in DESIGN-UI.md), about companies that sell answers of AI models and sometimes charge more than the budget allowed: in place of the list of providers, which couldn't be read. A Retry button is beside it."
 source: "The providers couldn’t be read."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة الموفرين."

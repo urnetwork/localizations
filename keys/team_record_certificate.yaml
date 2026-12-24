@@ -1,8 +1,12 @@
 description: "Team, domains (TM9). What a DNS record is for: the certificate of its sites."
 source: "Certificate"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الشهادة"
   cs: "Certifikát"

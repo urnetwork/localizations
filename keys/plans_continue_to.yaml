@@ -3,7 +3,9 @@ source: "Continue to {company}"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: company

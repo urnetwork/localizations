@@ -1,8 +1,12 @@
 description: "Team, the audit log. What an event was, as the title of its row."
 source: "Person’s access ended"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "انتهى وصول شخص"
   cs: "Přístup osoby ukončen"

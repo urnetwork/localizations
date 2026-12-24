@@ -3,7 +3,9 @@ source: "Weak harness"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "نمط النماذج الضعيفة"

@@ -3,6 +3,10 @@ source: "Go apps"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تطبيقات Go"
   cs: "Aplikace v Go"

@@ -3,6 +3,10 @@ source: "Runs agents."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يشغّل الوكلاء."
   cs: "Spouští agenty."

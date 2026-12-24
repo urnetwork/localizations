@@ -3,7 +3,9 @@ source: "TEE only"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "TEE فقط"

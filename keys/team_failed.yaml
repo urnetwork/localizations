@@ -1,8 +1,12 @@
 description: "Team. A page of the team could not be read; Retry stands beside it."
 source: "The team couldn’t be read."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة بيانات الفريق."
   cs: "Tým se nepodařilo načíst."

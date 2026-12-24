@@ -3,6 +3,10 @@ source: "No Go apps match “{query}”."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: query
     type: string

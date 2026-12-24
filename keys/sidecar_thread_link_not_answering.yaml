@@ -3,6 +3,10 @@ source: "{device} isn’t answering."
 platforms:
   - android
   - windows
+  - linux
+  - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

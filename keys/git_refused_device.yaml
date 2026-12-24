@@ -2,7 +2,10 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "SSH keys can be changed only in the app on one of your own devices."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "لا يمكن تغيير مفاتيح SSH إلا في التطبيق على أحد أجهزتك."
   cs: "Klíče SSH lze měnit jen v aplikaci na některém z vašich vlastních zařízení."

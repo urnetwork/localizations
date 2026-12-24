@@ -3,7 +3,9 @@ source: "Only on machines a named company holds"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "فقط على أجهزة تحتفظ بها شركة معلومة الاسم"

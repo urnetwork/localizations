@@ -1,8 +1,12 @@
 description: "Team People (TM1): Team directory role: person who performs audits."
 source: "Auditor"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المدقّق"
   cs: "Auditor"

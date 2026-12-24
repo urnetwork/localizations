@@ -3,7 +3,9 @@ source: "{amount} for a call · {budget} had {left} left."
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: amount

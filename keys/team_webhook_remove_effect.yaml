@@ -1,8 +1,12 @@
 description: "Team, audit log (TM7). Under the question whether to remove a webhook."
 source: "The audit log is no longer sent there."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لن يُرسل سجل التدقيق إلى هناك بعد الآن."
   cs: "Protokol auditu se tam už nebude odesílat."

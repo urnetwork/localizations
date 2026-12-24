@@ -1,9 +1,12 @@
 description: "Team (A3): what going to another of the person’s networks does here. {network} is the name of the one that is open now."
 source: "This signs you out of {network} on this device. You can switch back."
 platforms:
+  - linux
   - android
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: network
     type: string

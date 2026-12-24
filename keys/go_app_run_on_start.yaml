@@ -3,6 +3,9 @@ source: "Run on {device}"
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: device
     type: string

@@ -3,7 +3,9 @@ source: "These settings couldn’t be read, so no model is allowed."
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة هذه الإعدادات، لذا لا يُسمح بأي نموذج."

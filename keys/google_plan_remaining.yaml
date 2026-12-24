@@ -3,7 +3,9 @@ source: "{share} left · Resets {reset}"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: share

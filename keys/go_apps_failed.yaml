@@ -3,6 +3,10 @@ source: "The Go apps couldn’t be read."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة تطبيقات Go."
   cs: "Aplikace v Go se nepodařilo načíst."

@@ -3,6 +3,9 @@ source: "{provider} doesn’t serve the country your calls leave from."
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: provider
     type: string

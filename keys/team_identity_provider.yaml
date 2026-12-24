@@ -1,8 +1,12 @@
 description: "Android Team TM2 and TM8 identity provider"
 source: "Identity provider"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "موفّر الهوية"
   cs: "Poskytovatel identity"

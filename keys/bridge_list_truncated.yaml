@@ -1,8 +1,12 @@
 description: "Android Account Bridge BR1, this device's list contains more endpoints than are displayed."
 source: "Some endpoints aren’t shown"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "بعض نقاط النهاية غير معروضة"
   cs: "Některé koncové body se nezobrazují"

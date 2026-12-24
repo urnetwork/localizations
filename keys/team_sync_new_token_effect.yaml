@@ -1,8 +1,12 @@
 description: "Team, directory sync (TM8). Under the question whether to make a new token while one is in use."
 source: "The current token stops working. You’ll see the new one once."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "يتوقف الرمز الحالي عن العمل. سترى الرمز الجديد مرة واحدة."
   cs: "Stávající token přestane fungovat. Nový uvidíte jen jednou."

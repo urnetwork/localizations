@@ -1,9 +1,11 @@
 description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: in place of the list, when a search or a filter matches no model."
 source: "No matching models."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "لا توجد نماذج مطابقة."

@@ -1,8 +1,10 @@
 description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of the links the program is shared at. Beside a link that opens for nobody at the moment: the network’s own setting has turned the sharing of programs off, or this device has not read that setting yet."
 source: "Nobody can open it now: your network has turned sharing off, or this device hasn’t read its setting yet"
 platforms:
+  - linux
   - android
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "لا يمكن لأحد فتحه الآن: أوقفت شبكتك المشاركة، أو لم يقرأ هذا الجهاز إعدادها بعد"

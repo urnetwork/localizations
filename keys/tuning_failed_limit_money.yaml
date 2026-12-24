@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Enter an amount like 8.50, above what is already used."
 platforms:
   - android
+  - apple
+  - linux
+  - site
   - windows
+table: Sidecar
 localizations:
   ar: "أدخل مبلغًا مثل 8.50 أعلى مما استُخدم بالفعل."
   cs: "Zadejte částku, například 8.50, vyšší než už využitou."

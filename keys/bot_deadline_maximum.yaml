@@ -3,7 +3,9 @@ source: "Longest deadline an agent may propose"
 platforms:
   - android
   - windows
+  - linux
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "أطول مهلة يمكن للوكيل اقتراحها"

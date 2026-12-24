@@ -1,8 +1,12 @@
 description: "Team, domains (TM9). The button, and the title of its sheet."
 source: "Add a domain"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إضافة نطاق"
   cs: "Přidat doménu"

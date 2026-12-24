@@ -1,8 +1,12 @@
 description: "Team, a new OAuth client. What it may change: everything the team's admin API has."
 source: "Everything"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "كل شيء"
   cs: "Vše"

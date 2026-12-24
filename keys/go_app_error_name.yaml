@@ -3,6 +3,10 @@ source: "Another device or service has this address."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "لدى جهاز آخر أو خدمة أخرى هذا العنوان."
   cs: "Tuto adresu má jiné zařízení nebo služba."

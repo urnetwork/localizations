@@ -3,6 +3,10 @@ source: "Add a Go file and a go.mod."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "أضف ملف Go وملف go.mod."
   cs: "Přidejte soubor Go a go.mod."

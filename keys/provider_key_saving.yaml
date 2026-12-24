@@ -2,7 +2,10 @@ description: "While a key, its limit or its models are being saved."
 source: "Saving"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "جارٍ الحفظ"
   cs: "Ukládá se"

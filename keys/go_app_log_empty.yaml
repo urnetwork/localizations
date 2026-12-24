@@ -3,6 +3,10 @@ source: "It has printed nothing yet."
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "لم يُخرج شيئًا بعد."
   cs: "Zatím nic nevypsala."

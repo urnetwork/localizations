@@ -1,8 +1,12 @@
 description: "Bridge (BR1). This device holds the lists of the person's own devices, not those of the whole team."
 source: "Only your own devices are listed here."
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تظهر هنا أجهزتك فقط."
   cs: "Jsou tu jen vaše vlastní zařízení."

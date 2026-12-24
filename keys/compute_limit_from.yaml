@@ -1,6 +1,7 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after an amount of credit was refused because the network bought the most it may in a day; {time} is a date and time, already formatted."
 source: "You can add more credit from {time}."
 platforms:
+  - linux
   - android
   - apple
   - windows

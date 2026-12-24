@@ -1,8 +1,12 @@
 description: "Team, identity provider (TM8). The company directory that adds and removes people by itself (SCIM)."
 source: "Directory sync"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مزامنة الدليل"
   cs: "Synchronizace adresáře"

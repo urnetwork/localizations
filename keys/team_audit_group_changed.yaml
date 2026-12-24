@@ -1,8 +1,12 @@
 description: "Team, the audit log. What an event was, as the title of its row."
 source: "Directory group changed"
 platforms:
+  - linux
   - android
+  - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيّرت مجموعة في الدليل"
   cs: "Skupina adresáře změněna"

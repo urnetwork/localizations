@@ -1,9 +1,11 @@
 description: "The model providers page (T60 in DESIGN-UI.md), about companies that sell answers of AI models and sometimes charge more than the budget allowed: in place of one provider's calls that cost more than their budget, when there were none."
 source: "No call went past a budget in the last 30 days."
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "لم تتجاوز أي مكالمة ميزانيتها في آخر ثلاثين يومًا."

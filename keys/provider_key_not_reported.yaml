@@ -3,6 +3,9 @@ source: "Not reported: {count}"
 platforms:
   - android
   - windows
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: count
     type: string

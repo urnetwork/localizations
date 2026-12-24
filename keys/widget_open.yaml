@@ -1,9 +1,11 @@
 description: "Button on the Home Screen widget that opens the app when the tunnel is not configured yet."
 source: "Open"
 platforms:
+  - linux
   - apple
   - android
   - windows
+  - site
 localizations:
   ar: "فتح"
   cs: "Otevřít"

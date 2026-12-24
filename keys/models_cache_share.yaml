@@ -1,9 +1,11 @@
 description: "Settings > Models (T49 and T62 in DESIGN-UI.md), where a person sets which AI models do their work and where those may run: under a model's name, beside a percentage: the part of what it read in the last 30 days that came from the provider's cache."
 source: "Read from cache in the last 30 days"
 platforms:
+  - linux
   - android
   - apple
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "المقروء من الذاكرة المؤقتة في آخر ثلاثين يومًا"
