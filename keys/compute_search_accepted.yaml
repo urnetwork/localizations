@@ -3,6 +3,7 @@ source: "Accepted on {date}."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: date
     type: string

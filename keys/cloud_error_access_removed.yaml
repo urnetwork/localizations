@@ -2,6 +2,7 @@ description: "A cloud machine this device can no longer manage: its key was remo
 source: "This device’s access was removed in {cloud}. Sign in here to manage it again."
 platforms:
   - android
+  - windows
 placeholders:
   - name: cloud
     type: string

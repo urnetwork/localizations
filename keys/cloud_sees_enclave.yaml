@@ -2,6 +2,7 @@ description: "Cloud setup, what to make: what the cloud can see of a confidentia
 source: "A confidential VM. Its memory is encrypted, and your devices check its chip’s evidence before they let it in. Its disk holds only sealed data."
 platforms:
   - android
+  - windows
 localizations:
   ar: "جهاز افتراضي سري. ذاكرته مشفّرة، وتتحقق أجهزتك من دليل شريحته قبل السماح له بالدخول. لا يحتوي قرصه إلا على بيانات مختومة."
   cs: "Důvěrný virtuální stroj. Jeho paměť je šifrovaná a vaše zařízení ověří důkaz jeho čipu, než ho pustí dovnitř. Na disku jsou jen zapečetěná data."
