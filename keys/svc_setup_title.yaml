@@ -1,7 +1,8 @@
-description: "Windows banner title when the URnetwork Windows service that carries traffic is not installed yet."
+description: "Windows and Linux banner title when the URnetwork Windows service that carries traffic is not installed yet."
 source: "Set up the VPN service"
 platforms:
   - windows
+  - linux
 localizations:
   ar: "إعداد خدمة VPN"
   cs: "Nastavte službu VPN"
