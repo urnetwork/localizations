@@ -1,0 +1,40 @@
+description: "Title of the question that a run asks when a call to its AI model failed; the cause stands under it and the answers below, such as Retry or Another model. model is the model's name."
+source: "{model} couldn’t answer"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: model
+    type: string
+localizations:
+  ar: "لم يتمكّن {model} من الرد"
+  cs: "{model}: odpověď se nepodařila"
+  de: "{model} konnte nicht antworten"
+  el: "Το {model} δεν μπόρεσε να απαντήσει"
+  en: "{model} couldn’t answer"
+  es: "{model} no pudo responder"
+  es-419: "{model} no pudo responder"
+  es-MX: "{model} no pudo responder"
+  fa: "{model} نتوانست پاسخ دهد"
+  fr: "{model} n’a pas pu répondre"
+  he: "{model} לא הצליח להשיב"
+  hi: "{model} जवाब नहीं दे सका"
+  id: "{model} tidak dapat menjawab"
+  it: "{model} non è riuscito a rispondere"
+  ja: "{model} は応答できませんでした"
+  ko: "{model}이(가) 답하지 못했습니다"
+  nl: "{model} kon niet antwoorden"
+  pl: "{model}: nie udało się uzyskać odpowiedzi"
+  pt: "{model} não conseguiu responder"
+  pt-BR: "{model} não conseguiu responder"
+  pt-PT: "{model} não conseguiu responder"
+  ru: "{model}: ответ не получен"
+  sv: "{model} kunde inte svara"
+  sw: "{model} haikuweza kujibu"
+  th: "{model} ตอบไม่ได้"
+  tr: "{model} yanıt veremedi"
+  uk: "{model}: відповіді немає"
+  vi: "{model} không thể trả lời"
+  zh: "{model} 未能回答"
+  zh-HK: "{model} 未能回答"
