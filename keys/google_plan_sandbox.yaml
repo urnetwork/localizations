@@ -1,6 +1,7 @@
 description: "Android account plans and the Google AI connection screen. Sandbox {status} {status} is the localized On or Off value."
 source: "Sandbox {status}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

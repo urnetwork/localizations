@@ -1,6 +1,7 @@
 description: "A step of making a cloud machine: the machine, its disk and its network are made in the person's account."
 source: "Machine, disk and network"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

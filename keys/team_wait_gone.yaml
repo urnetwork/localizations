@@ -1,6 +1,7 @@
 description: "Team waiting for approval (TM3): the device whose request is open no longer waits. Someone may have approved it elsewhere."
 source: "This device is no longer waiting."
 platforms:
+  - linux
   - android
   - apple
   - windows

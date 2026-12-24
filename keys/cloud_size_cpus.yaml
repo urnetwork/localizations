@@ -1,6 +1,7 @@
 description: "A cloud machine's size by its number of virtual processors."
 source: "{count} vCPU"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

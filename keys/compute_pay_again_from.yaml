@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: under the line that says we can't tell yet whether the person was charged. Until then the store or the bank may still be sending the first payment, so another can't be made. {time} is a time of the day, already formatted."
 source: "You can pay again from {time}."
 platforms:
+  - linux
   - android
   - site
   - apple

@@ -1,6 +1,7 @@
 description: "Android account plans and the Google AI connection screen. Runs Google’s install command in your enclave."
 source: "Runs Google’s install command in your enclave."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

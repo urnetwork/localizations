@@ -1,6 +1,7 @@
 description: "Android Team TM2 device QR enrollment"
 source: "QR code"
 platforms:
+  - linux
   - android
 localizations:
   ar: "رمز QR"

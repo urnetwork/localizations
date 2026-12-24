@@ -1,0 +1,41 @@
+description: "Top 200 screen of the one-tap claim, the row about this device: it signed, and joins the spot when the next epoch starts. The date has a time too. Don't promise earnings."
+source: "This device joins the spot on %@. Until then it stays in the pool."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "ينضم هذا الجهاز إلى المكان في هذا الموعد: {date}. وحتى ذلك الحين يبقى في المجمّع."
+  cs: "Toto zařízení se připojí k místu v tomto termínu: {date}. Do té doby zůstává v poolu."
+  de: "Dieses Gerät kommt zu diesem Zeitpunkt in den Platz: {date}. Bis dahin bleibt es im Pool."
+  el: "Αυτή η συσκευή μπαίνει στη θέση αυτή την ώρα: {date}. Μέχρι τότε μένει στο pool."
+  en: "This device joins the spot on {date}. Until then it stays in the pool."
+  es: "Este dispositivo se une al puesto en esta fecha: {date}. Hasta entonces sigue en el pool."
+  es-419: "Este dispositivo se une al lugar en esta fecha: {date}. Hasta entonces sigue en el pool."
+  es-MX: "Este dispositivo se une al lugar en esta fecha: {date}. Hasta entonces sigue en el pool."
+  fa: "این دستگاه در این زمان به جایگاه می‌پیوندد: {date}. تا آن زمان در استخر می‌ماند."
+  fr: "Cet appareil rejoint la place à cette date : {date}. D’ici là, il reste dans le pool."
+  he: "המכשיר הזה מצטרף למקום במועד הזה: {date}. עד אז הוא נשאר במאגר."
+  hi: "यह डिवाइस इस समय जगह में शामिल होगा: {date}। तब तक यह पूल में रहेगा।"
+  id: "Perangkat ini bergabung dengan tempat pada waktu ini: {date}. Sampai saat itu, perangkat tetap di pool."
+  it: "Questo dispositivo entra nel posto in questa data: {date}. Fino ad allora resta nel pool."
+  ja: "このデバイスはこの日時に枠に入ります: {date}。それまではプールに残ります。"
+  ko: "이 기기는 이 시각에 자리에 들어갑니다: {date}. 그때까지는 풀에 남아 있습니다."
+  nl: "Dit apparaat komt op deze datum bij de plek: {date}. Tot dan blijft het in de pool."
+  pl: "To urządzenie dołączy do miejsca w tym terminie: {date}. Do tego czasu zostaje w puli."
+  pt: "Este dispositivo entra no lugar nesta data: {date}. Até lá, fica no pool."
+  pt-BR: "Este dispositivo entra na vaga nesta data: {date}. Até lá, ele fica no pool."
+  pt-PT: "Este dispositivo entra no lugar nesta data: {date}. Até lá, fica no pool."
+  ru: "Это устройство войдёт в место в это время: {date}. До этого оно остаётся в пуле."
+  sv: "Den här enheten går med i platsen vid den här tiden: {date}. Till dess stannar den i poolen."
+  sw: "Kifaa hiki kitajiunga na nafasi wakati huu: {date}. Hadi wakati huo kitabaki kwenye kundi."
+  th: "อุปกรณ์นี้จะเข้าที่ในเวลานี้: {date} จนถึงเวลานั้นอุปกรณ์จะยังอยู่ในพูล"
+  tr: "Bu cihaz yere şu tarihte katılır: {date}. O zamana kadar havuzda kalır."
+  uk: "Цей пристрій увійде до місця в цей час: {date}. До того він залишається в пулі."
+  vi: "Thiết bị này vào chỗ vào thời điểm này: {date}. Cho đến lúc đó, thiết bị vẫn ở trong pool."
+  zh: "这台设备将在此时间加入席位：{date}。在此之前，它会留在池中。"
+  zh-HK: "這部裝置將在此時間加入席位：{date}。在此之前，它會留在池中。"

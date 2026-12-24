@@ -1,6 +1,7 @@
 description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar while the other device or the enclave cannot be reached; Try again stands beside it. {device} is the name of that device or enclave."
 source: "{device} isn’t answering."
 platforms:
+  - linux
   - android
 placeholders:
   - name: device

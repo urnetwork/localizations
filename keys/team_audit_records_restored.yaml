@@ -1,6 +1,7 @@
 description: "Team, the audit log. What an event was, as the title of its row."
 source: "DNS records changed by a restore"
 platforms:
+  - linux
   - android
 localizations:
   ar: "غيّرت استعادةٌ سجلات DNS"

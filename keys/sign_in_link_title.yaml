@@ -1,0 +1,39 @@
+description: "Title of the prompt shown when a link from outside the app (an auth code link, or a wallet sign-in the app did not start) would sign a signed-out app or browser in to a network. {network_name} is the network the link signs in to, shown as typed. Its buttons are Sign in and Cancel."
+source: "Sign in to %1$s?"
+platforms:
+  - android
+  - site
+placeholders:
+  - name: network_name
+    type: string
+localizations:
+  ar: "تسجيل الدخول إلى {network_name}؟"
+  cs: "Přihlásit se do {network_name}?"
+  de: "Bei {network_name} anmelden?"
+  el: "Σύνδεση στο {network_name};"
+  en: "Sign in to {network_name}?"
+  es: "¿Iniciar sesión en {network_name}?"
+  es-419: "¿Iniciar sesión en {network_name}?"
+  es-MX: "¿Iniciar sesión en {network_name}?"
+  fa: "ورود به {network_name}؟"
+  fr: "Se connecter à {network_name} ?"
+  he: "להתחבר אל {network_name}?"
+  hi: "{network_name} में साइन इन करें?"
+  id: "Masuk ke {network_name}?"
+  it: "Accedere a {network_name}?"
+  ja: "{network_name} にサインインしますか？"
+  ko: "{network_name}에 로그인하시겠습니까?"
+  nl: "Aanmelden bij {network_name}?"
+  pl: "Zalogować się do {network_name}?"
+  pt: "Entrar em {network_name}?"
+  pt-BR: "Entrar em {network_name}?"
+  pt-PT: "Iniciar sessão em {network_name}?"
+  ru: "Войти в {network_name}?"
+  sv: "Logga in på {network_name}?"
+  sw: "Ungependa kuingia kwenye {network_name}?"
+  th: "ลงชื่อเข้าใช้ {network_name} หรือไม่?"
+  tr: "{network_name} ağında oturum açılsın mı?"
+  uk: "Увійти в {network_name}?"
+  vi: "Đăng nhập vào {network_name}?"
+  zh: "登录到 {network_name}？"
+  zh-HK: "登入 {network_name}？"

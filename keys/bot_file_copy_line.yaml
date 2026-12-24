@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. Under the choice \"Keep both\" when a file was changed by an agent while the member edited it: the member's text is saved as a second file. \"Theirs\" is the other version."
 source: "Yours goes in a new file beside it. Theirs stays."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

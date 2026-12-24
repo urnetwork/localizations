@@ -1,6 +1,7 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. The 7 days the spend covers, counted as UTC days: {first} and {last} are the phone's own words for two dates."
 source: "{first} – {last}, UTC days"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

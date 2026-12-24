@@ -1,6 +1,7 @@
 description: "A step of making a cloud machine: the person approves it as a device."
 source: "Your approval"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

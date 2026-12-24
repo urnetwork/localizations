@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. A copy of the file could not be saved to the place the member chose."
 source: "The copy wasn’t made."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

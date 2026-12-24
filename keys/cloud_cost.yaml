@@ -1,6 +1,7 @@
 description: "A cloud machine's facts: the name beside its estimated cost."
 source: "Cost"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

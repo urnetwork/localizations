@@ -1,6 +1,7 @@
 description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time the balance runs low. {block} is that amount, {added} is what was charged so this month, and {cap} is the most it may charge in a month, each a dollar amount such as \"$5.00\"."
 source: "Adding {block} as you use it · {added} of {cap} this month"
 platforms:
+  - linux
   - android
   - apple
   - windows

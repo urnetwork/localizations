@@ -1,6 +1,7 @@
 description: "Android Account and Team: Switch network section; status appears on the next line."
 source: "Switch network"
 platforms:
+  - linux
   - android
 localizations:
   ar: "تبديل الشبكة"

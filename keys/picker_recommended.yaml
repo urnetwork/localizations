@@ -1,6 +1,7 @@
 description: "The Bot model picker, T4, T47 to T49. Heading above up to three recommended combinations. {task} is a localized task type."
 source: "Recommended for {task}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,0 +1,43 @@
+description: "Top 200 screen of the one-tap claim, under top200_claim_devices_title. Two counts: devices that signed, and devices that were picked. Written so that neither count needs a plural form."
+source: "Signed: %lld of %lld. Each device signs by itself while it's online."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: ready
+    type: int
+  - name: chosen
+    type: int
+localizations:
+  ar: "تم التوقيع: {ready} من {chosen}. يوقّع كل جهاز تلقائيًا ما دام متصلًا بالإنترنت."
+  cs: "Podepsáno: {ready} z {chosen}. Každé zařízení podepisuje samo, když je online."
+  de: "Signiert: {ready} von {chosen}. Jedes Gerät signiert von selbst, solange es online ist."
+  el: "Υπέγραψαν: {ready} από {chosen}. Κάθε συσκευή υπογράφει μόνη της όσο είναι συνδεδεμένη."
+  en: "Signed: {ready} of {chosen}. Each device signs by itself while it's online."
+  es: "Firmados: {ready} de {chosen}. Cada dispositivo firma solo mientras esté en línea."
+  es-419: "Firmados: {ready} de {chosen}. Cada dispositivo firma solo mientras esté en línea."
+  es-MX: "Firmados: {ready} de {chosen}. Cada dispositivo firma solo mientras esté en línea."
+  fa: "امضاشده: {ready} از {chosen}. هر دستگاه تا وقتی آنلاین است خودش امضا می‌کند."
+  fr: "Signés : {ready} sur {chosen}. Chaque appareil signe tout seul tant qu’il est en ligne."
+  he: "חתמו: {ready} מתוך {chosen}. כל מכשיר חותם בעצמו כל עוד הוא מחובר."
+  hi: "साइन हुए: {chosen} में से {ready}। हर डिवाइस ऑनलाइन रहने पर अपने आप साइन करता है।"
+  id: "Ditandatangani: {ready} dari {chosen}. Setiap perangkat menandatangani sendiri selama online."
+  it: "Firmati: {ready} di {chosen}. Ogni dispositivo firma da solo mentre è online."
+  ja: "署名済み: {ready} / {chosen}。各デバイスは、オンラインの間に自動で署名します。"
+  ko: "서명됨: {chosen}개 중 {ready}개. 각 기기는 온라인인 동안 자동으로 서명합니다."
+  nl: "Ondertekend: {ready} van {chosen}. Elk apparaat ondertekent vanzelf zolang het online is."
+  pl: "Podpisano: {ready} z {chosen}. Każde urządzenie podpisuje samo, gdy jest online."
+  pt: "Assinados: {ready} de {chosen}. Cada dispositivo assina sozinho enquanto estiver online."
+  pt-BR: "Assinados: {ready} de {chosen}. Cada dispositivo assina sozinho enquanto estiver online."
+  pt-PT: "Assinados: {ready} de {chosen}. Cada dispositivo assina sozinho enquanto estiver online."
+  ru: "Подписано: {ready} из {chosen}. Каждое устройство подписывает само, пока оно в сети."
+  sv: "Signerat: {ready} av {chosen}. Varje enhet signerar av sig själv medan den är online."
+  sw: "Vimetia sahihi: {ready} kati ya {chosen}. Kila kifaa hutia sahihi chenyewe kikiwa mtandaoni."
+  th: "ลงนามแล้ว: {ready} จาก {chosen} อุปกรณ์แต่ละเครื่องจะลงนามเองขณะออนไลน์"
+  tr: "İmzalayan: {ready} / {chosen}. Her cihaz çevrimiçiyken kendiliğinden imzalar."
+  uk: "Підписано: {ready} з {chosen}. Кожен пристрій підписує сам, доки він у мережі."
+  vi: "Đã ký: {ready} trên {chosen}. Mỗi thiết bị tự ký khi đang trực tuyến."
+  zh: "已签名：{ready}/{chosen}。每台设备在线时会自动签名。"
+  zh-HK: "已簽署：{ready}/{chosen}。每部裝置在線時會自動簽署。"

@@ -1,6 +1,7 @@
 description: "The confirm before a cloud machine is deleted, and a refusal: the network's storage is on it."
 source: "Your network’s storage is on it. Move the storage first."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

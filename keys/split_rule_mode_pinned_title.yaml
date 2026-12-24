@@ -1,7 +1,9 @@
 description: "Split rule editor: title of the mode that keeps the selected hosts on the same VPN provider longer."
 source: "Keep on one provider"
 platforms:
+  - android
   - apple
+  - linux
 localizations:
   ar: "الإبقاء على مزود واحد"
   cs: "Držet u jednoho poskytovatele"

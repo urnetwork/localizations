@@ -1,6 +1,7 @@
 description: "The Bot tab’s sheet before a session that ran on another device goes on here (T10 in DESIGN-UI.md): Switch is off, because the session’s AI agent is at work now on that device. {device} is its name, as the person gave it. Idle means that the agent has finished what it does."
 source: "Working on {device}. You can switch once it’s idle."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. {model} moves to {target} {model} is a served model. {target} is a replacement provider."
 source: "{model} moves to {target}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

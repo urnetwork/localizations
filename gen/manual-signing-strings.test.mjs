@@ -44,6 +44,9 @@ const SHARED_WITH_APPS = ["bittensor_manual_choice", "bittensor_manual_no_popup"
 const PHONE_ROUTE = "If your wallet can't sign a pasted message, go back and choose WalletConnect (Nova and others), or sign at ur.io/app/account/earnings in a computer's browser.";
 const SHARED_TAGS = ["android", "apple", "site"];
 const PHONE_ROUTE_TAGS = ["android", "apple"];
+// the copy button is also on the apps' Top 200 screen, under the btcli command that registers a spot
+const COPY_COMMAND = "bittensor_manual_copy_command";
+const COPY_COMMAND_TAGS = ["android", "apple", "windows", "linux", "site"];
 
 test("the form's strings carry their English, are tagged for the site, and have the site's locales", () => {
 	for (const [id, en] of Object.entries(FORM)) {
@@ -51,8 +54,8 @@ test("the form's strings carry their English, are tagged for the site, and have 
 		assert.ok(k, `${id} is in the store`);
 		assert.equal(k.localizations.en, en, id);
 		assert.equal(k.source, en, `${id}: source is the English`);
-		const shared = SHARED_WITH_APPS.includes(id);
-		assert.deepEqual(k.platforms, shared ? SHARED_TAGS : ["site"], id);
+		const shared = SHARED_WITH_APPS.includes(id) || id === COPY_COMMAND;
+		assert.deepEqual(k.platforms, id === COPY_COMMAND ? COPY_COMMAND_TAGS : shared ? SHARED_TAGS : ["site"], id);
 		assert.deepEqual(Object.keys(k.localizations).sort(), [...(shared ? LOCALES : SITE_LOCALES)].sort(), id);
 	}
 });

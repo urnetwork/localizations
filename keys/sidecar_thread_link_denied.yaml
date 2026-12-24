@@ -1,6 +1,7 @@
 description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where this device has no permission to attach to agents there. {device} is the name of that device or enclave."
 source: "This device may not open sessions on {device}."
 platforms:
+  - linux
   - android
 placeholders:
   - name: device

@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. {provider} charged {amount}. {over} over budget · {budget} {provider} is a direct model provider name. {amount} is a USD amount already formatted. {over} is the excess in USD. {budget} is a budget description."
 source: "{provider} charged {amount}. {over} over budget · {budget}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

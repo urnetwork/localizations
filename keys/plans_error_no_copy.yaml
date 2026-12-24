@@ -1,6 +1,7 @@
 description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after Disconnect on a device that never had the login itself, so it can't tell the company to end it."
 source: "Only a device that holds this login can end it."
 platforms:
+  - linux
   - android
   - apple
   - windows

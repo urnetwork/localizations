@@ -1,6 +1,7 @@
 description: "Account Bridge endpoint and device controls. This changes which endpoints other devices can see."
 source: "This changes which endpoints other devices can see."
 platforms:
+  - linux
   - android
 localizations:
   ar: "يغيّر هذا نقاط النهاية التي تستطيع الأجهزة الأخرى رؤيتها."

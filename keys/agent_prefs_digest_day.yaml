@@ -1,6 +1,7 @@
 description: "Settings › Agents (T72 in DESIGN-UI.md): the label of the day of the week on which the weekly digest is sent, with the day (Monday) as its value."
 source: "Day"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Cloud setup on AWS: the app waits for the stack the person approves in the AWS console."
 source: "Waiting for your stack"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

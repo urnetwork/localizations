@@ -1,6 +1,7 @@
 description: "Android T34, Agents settings for instructions, personal defaults and open work. When a model’s first words are slow, the call is also sent to another copy of the model, and the first to answer is kept. You pay for both. Auto does this only while you’re watching the run."
 source: "When a model’s first words are slow, the call is also sent to another copy of the model, and the first to answer is kept. You pay for both. Auto does this only while you’re watching the run."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

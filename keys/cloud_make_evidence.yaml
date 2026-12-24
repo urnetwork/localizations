@@ -1,6 +1,7 @@
 description: "A step of making a cloud enclave: this device checks the chip's evidence of what it runs."
 source: "Check what it runs"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

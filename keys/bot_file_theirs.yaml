@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The heading over the version of a file that an agent or another device wrote, beside \"Yours\"."
 source: "Theirs"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

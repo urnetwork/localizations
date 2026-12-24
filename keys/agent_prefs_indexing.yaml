@@ -1,6 +1,7 @@
 description: "T34 Agents settings while the first authenticated folder scan runs. Do not imply a percentage or completion."
 source: "Indexing folder…"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Cached the first value · the second value tokens written to cache"
 source: "Cached {share} · {writes} tokens written to cache"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

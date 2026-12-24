@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The body of the question before the member's unsaved edits of a file are thrown away."
 source: "Your unsaved changes to this file are deleted."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member reads and edits a file that an AI agent works on. The heading of one of several drafts of a file the member saved, by number."
 source: "Your draft {number}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. Shown, with Try again, when this device's signed-in member cannot read the clouds right now (the app is signed in to another network, or this device's enrollment changed)."
 source: "Setting up your own cloud isn’t available on this device right now."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

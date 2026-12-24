@@ -1,6 +1,7 @@
 description: "An enclave on Google Cloud with AMD SEV-SNP: its label, its holder and what the label means. AP is the label. A disclosure: keep every part."
 source: "AP · Google Cloud. Your devices check its chip’s report and its firmware; Google vouches for the rest of what it boots."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

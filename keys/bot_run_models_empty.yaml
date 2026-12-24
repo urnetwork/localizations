@@ -1,6 +1,7 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the models sheet when no model can be chosen now."
 source: "No model can be chosen now"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

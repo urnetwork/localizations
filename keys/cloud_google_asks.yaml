@@ -1,6 +1,7 @@
 description: "Cloud setup, before Google's own sign-in opens: what Google will ask, and what the app does with it. A disclosure: keep every part."
 source: "Google will ask to let this app manage your Google Cloud. It uses that only on this device, only until setup ends, and keeps none of it. Afterwards the app holds only a narrow key to start, stop, resize or delete what it set up."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

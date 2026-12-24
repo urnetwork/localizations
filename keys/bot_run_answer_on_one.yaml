@@ -1,6 +1,7 @@
 description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approval that an AI agent waits for and that this device may not give: where the person can give it. It must not suggest that those devices are switched on. {device} is the name of the person’s only other device that can."
 source: "Answer on {device}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Compute balance (T7 and T63 in DESIGN-UI.md), after a compute plan is paid for while an older subscription still renews in another store: under a line that says which store still renews the older Pro subscription and when. {plan} is the compute plan's name, such as Compute Mini. Tapping opens that store's page."
 source: "{plan} includes Pro, so you can cancel it there."
 platforms:
+  - linux
   - android
   - apple
   - windows

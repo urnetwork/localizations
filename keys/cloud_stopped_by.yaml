@@ -1,6 +1,7 @@
 description: "A cloud machine the cloud itself stopped, for the reason the cloud gives. cloud is the cloud's name, reason its words."
 source: "{cloud} stopped it: {reason}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Bridge, a blocked endpoint (BR4). The rule could not be worked out; Retry stands beside it."
 source: "The access rules couldn’t be read."
 platforms:
+  - linux
   - android
 localizations:
   ar: "تعذّرت قراءة قواعد الوصول."

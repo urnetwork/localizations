@@ -1,6 +1,7 @@
 description: "A cloud machine: the button that lets this device manage it, by signing in to the cloud on this device."
 source: "Sign in here"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

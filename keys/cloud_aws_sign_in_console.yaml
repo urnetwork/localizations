@@ -1,6 +1,7 @@
 description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choose a cloud, which makes an indexer or an enclave (a sealed, confidential machine) in the person's own Google Cloud project or AWS account, billed by that cloud and never through URnetwork. Google Cloud, Google, AWS and URnetwork are product and company names. On AWS's card: on AWS the person signs in only in AWS's own web console, never in the app (CL3)."
 source: "You sign in to AWS in its own console, never in this app."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

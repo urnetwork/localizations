@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. Served {model} · Declared {declared} {model} is a served model. {declared} is the declared model."
 source: "Served {model} · Declared {declared}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

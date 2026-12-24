@@ -1,6 +1,7 @@
 description: "Team (TM1). How many of the team's paid seats are taken, beside the role and the plan."
 source: "{used} of {paid} seats used"
 platforms:
+  - linux
   - android
 placeholders:
   - name: used

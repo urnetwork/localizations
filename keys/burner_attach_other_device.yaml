@@ -2,6 +2,7 @@ description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the f
 source: "Only {device} can send files."
 platforms:
   - android
+  - linux
 placeholders:
   - name: device
     type: string

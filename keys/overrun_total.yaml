@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. Last 30 days · {count} over budget · {amount} total excess {count} is the overrun count. {amount} is a USD amount already formatted."
 source: "Last 30 days · {count} over budget · {amount} total excess"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

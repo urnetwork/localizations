@@ -1,6 +1,7 @@
 description: "A step of making a cloud machine: URnetwork's published image starts on it."
 source: "Start URnetwork’s image"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

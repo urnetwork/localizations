@@ -1,6 +1,7 @@
 description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the other side has the session no more; what this device has of it is shown below. {device} is the name of that device or enclave."
 source: "This session has ended on {device}."
 platforms:
+  - linux
   - android
 placeholders:
   - name: device

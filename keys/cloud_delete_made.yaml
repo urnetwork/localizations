@@ -1,6 +1,7 @@
 description: "After a cloud setup step failed: the button that deletes the machine, disk and network it had made."
 source: "Delete what was made"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

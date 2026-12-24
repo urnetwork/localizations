@@ -1,6 +1,7 @@
 description: "Team, identity provider (TM8). How the team's sign-in proves itself to the provider: a signed token (private_key_jwt), so no secret is kept."
 source: "Private key"
 platforms:
+  - linux
   - android
 localizations:
   ar: "مفتاح خاص"

@@ -1,6 +1,7 @@
 description: "The compute balance page and the compute plan sheets (T7 and T63 to T67 in DESIGN-UI.md): under the balance's amounts: how much of the balance shown is free credit from a promotion code, which can't pay for web search. It is a part of the balance, not an amount beside it."
 source: "Includes {amount} of promotional credit, not for web search."
 platforms:
+  - linux
   - android
   - site
   - apple

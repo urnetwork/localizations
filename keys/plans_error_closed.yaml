@@ -1,6 +1,7 @@
 description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after a sign-in whose page was closed before it was done. {company} is the company's name, such as OpenAI."
 source: "The {company} page was closed before the sign-in finished."
 platforms:
+  - linux
   - android
   - apple
   - windows

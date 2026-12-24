@@ -1,6 +1,7 @@
 description: "Settings for the model picker and where computing is permitted. TEE means trusted execution environment. Holder means the organization in physical possession of a machine."
 source: "Longer cache where it pays"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

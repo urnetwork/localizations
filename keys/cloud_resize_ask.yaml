@@ -1,6 +1,7 @@
 description: "The title of the confirm before a cloud machine is resized."
 source: "Resize this machine?"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that has not been carried out yet, while the agent goes on with other work: what the step waits for: the person has to connect one of their accounts at a service, such as a calendar."
 source: "Waits until you connect a service."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

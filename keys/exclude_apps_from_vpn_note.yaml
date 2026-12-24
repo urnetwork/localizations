@@ -1,7 +1,8 @@
 description: "Settings, Connections: note under the Exclude apps from the VPN row."
 source: "Adds a launcher to your app menu that opens the app outside the VPN."
-platforms:
+deprecated:
   - linux
+platforms: []
 localizations:
   ar: "يضيف مشغّلًا إلى قائمة التطبيقات يفتح التطبيق خارج VPN."
   cs: "Přidá do nabídky aplikací spouštěč, který aplikaci otevře mimo VPN."

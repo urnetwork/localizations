@@ -1,6 +1,7 @@
 description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of an AI agent’s work that has not been carried out yet, while the agent goes on with other work: what the step waits for: the person has that file open and is editing it. {path} is the file’s path."
 source: "Waits until you finish editing {path}."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

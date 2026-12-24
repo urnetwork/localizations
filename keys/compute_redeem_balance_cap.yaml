@@ -1,6 +1,7 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A promotion code was refused: the balance is at the most it may hold."
 source: "The balance is at its limit, so no more credit can be added."
 platforms:
+  - linux
   - android
   - site
   - windows

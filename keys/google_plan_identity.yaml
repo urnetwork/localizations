@@ -1,6 +1,7 @@
 description: "Android account plans and the Google AI connection screen. Signed in as {account} {account} is the connected account name."
 source: "Signed in as {account}"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

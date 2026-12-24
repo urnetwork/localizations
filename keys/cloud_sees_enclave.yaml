@@ -1,6 +1,7 @@
 description: "Cloud setup, what to make: what the cloud can see of a confidential machine. A disclosure: keep every part."
 source: "A confidential VM. Its memory is encrypted, and your devices check its chip’s evidence before they let it in. Its disk holds only sealed data."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

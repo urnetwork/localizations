@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. {amount} for a call · {budget} had {left} left. {amount} is a USD amount already formatted. {budget} is a budget description. {left} is the reserved USD amount."
 source: "{amount} for a call · {budget} had {left} left."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

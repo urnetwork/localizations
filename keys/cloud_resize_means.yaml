@@ -1,6 +1,7 @@
 description: "The body of the confirm before a cloud machine is resized. price is the new monthly estimate, cloud the cloud's name."
 source: "The machine restarts. It will cost about {price} a month, billed by {cloud}."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

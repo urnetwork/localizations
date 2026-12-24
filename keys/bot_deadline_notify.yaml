@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. An optional notification when a checked result is available."
 source: "Tell me when the first pass is ready"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

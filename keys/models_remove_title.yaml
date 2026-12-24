@@ -1,6 +1,7 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. A dialog's title: remove the local model {name} (a model's name such as \"Gemma 3 4B\") from the phone."
 source: "Remove {name}?"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

@@ -1,6 +1,7 @@
 description: "Team People (TM1): fallback on a Team directory row whose member role is missing or unrecognized."
 source: "Role unavailable"
 platforms:
+  - linux
   - android
 localizations:
   ar: "الدور غير متاح"

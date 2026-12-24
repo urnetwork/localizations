@@ -1,6 +1,7 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. After a promotion code worked: {amount} of credit (as \"$5.00\") was added, and it expires on {date} (the phone's own words for a date)."
 source: "{amount} added. It lapses on {date}."
 platforms:
+  - linux
   - android
   - site
   - apple

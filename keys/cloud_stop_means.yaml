@@ -1,6 +1,7 @@
 description: "The body of the confirm before a cloud machine is stopped. cloud is the cloud's name."
 source: "It stops serving your network until you start it again. {cloud} still bills for its disk."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

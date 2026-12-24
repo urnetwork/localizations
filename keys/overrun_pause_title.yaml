@@ -1,6 +1,7 @@
 description: "Android Model providers and the charge summary on Compute balance. {provider} is paused for your network {provider} is a direct model provider name."
 source: "{provider} is paused for your network"
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

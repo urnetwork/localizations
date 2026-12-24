@@ -1,6 +1,7 @@
 description: "Bridge (BR2 in DESIGN-UI.md), one endpoint. Two devices may hold the same address."
 source: "This address may belong to another device."
 platforms:
+  - linux
   - android
 localizations:
   ar: "قد يكون هذا العنوان لجهاز آخر."
