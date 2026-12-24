@@ -1,0 +1,39 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): git repositories on hosts outside URnetwork, opened with an SSH key. Step 2 where the host is known; {host} is its name."
+source: "2. Open the SSH keys page of your account at {host}."
+platforms:
+  - android
+  - windows
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "2. افتح صفحة مفاتيح SSH في حسابك على {host}."
+  cs: "2. Na serveru {host} otevřete ve svém účtu stránku s klíči SSH."
+  de: "2. Öffne auf {host} in deinem Konto die Seite für SSH-Schlüssel."
+  el: "2. Ανοίξτε τη σελίδα κλειδιών SSH του λογαριασμού σας στο {host}."
+  en: "2. Open the SSH keys page of your account at {host}."
+  es: "2. Abre la página de claves SSH de tu cuenta en {host}."
+  es-419: "2. Abre la página de claves SSH de tu cuenta en {host}."
+  es-MX: "2. Abre la página de claves SSH de tu cuenta en {host}."
+  fa: "2. صفحهٔ کلیدهای SSH حسابتان را در {host} باز کنید."
+  fr: "2. Ouvrez la page des clés SSH de votre compte sur {host}."
+  he: "2. יש לפתוח את דף מפתחות ה-SSH של החשבון שלך ב-{host}."
+  hi: "2. {host} पर अपने खाते का SSH कुंजियों वाला पेज खोलें।"
+  id: "2. Buka halaman kunci SSH akun Anda di {host}."
+  it: "2. Apri la pagina delle chiavi SSH del tuo account su {host}."
+  ja: "2. {host} のアカウントで、SSH 鍵のページを開きます。"
+  ko: "2. {host}의 내 계정에서 SSH 키 페이지를 여세요."
+  nl: "2. Open de pagina met SSH-sleutels van je account op {host}."
+  pl: "2. Otwórz stronę kluczy SSH swojego konta na serwerze {host}."
+  pt: "2. Abra a página de chaves SSH da sua conta em {host}."
+  pt-BR: "2. Abra a página de chaves SSH da sua conta em {host}."
+  pt-PT: "2. Abra a página de chaves SSH da sua conta em {host}."
+  ru: "2. Откройте на сервере {host} страницу ключей SSH своей учётной записи."
+  sv: "2. Öppna sidan för SSH-nycklar i ditt konto på {host}."
+  sw: "2. Fungua ukurasa wa funguo za SSH wa akaunti yako kwenye {host}."
+  th: "2. เปิดหน้าคีย์ SSH ของบัญชีคุณที่ {host}"
+  tr: "2. {host} sunucusundaki hesabının SSH anahtarları sayfasını aç."
+  uk: "2. Відкрийте на сервері {host} сторінку ключів SSH свого облікового запису."
+  vi: "2. Mở trang khóa SSH của tài khoản của bạn trên {host}."
+  zh: "2. 在 {host} 上打开你账户的 SSH 密钥页面。"
+  zh-HK: "2. 在 {host} 上開啟你帳戶的 SSH 金鑰頁面。"
