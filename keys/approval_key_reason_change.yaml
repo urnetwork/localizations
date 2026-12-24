@@ -1,6 +1,7 @@
 description: "What the phone’s own prompt (Face ID, Touch ID or passcode) says the person confirms. An act with no words of its own."
 source: "Confirm a change to your network"
 platforms:
+  - android
   - apple
 table: Sidecar
 localizations:

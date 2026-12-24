@@ -1,6 +1,7 @@
 description: "Settings > Privacy, the approval key: a key in the phone itself that confirms what the person approves, after their face, finger or passcode. The network still counts on the key, and the phone no longer has it, as after its passcode was turned off."
 source: "The approval key is gone from this device, so it can’t approve. Remove it on another device of yours that has an approval key, then add a new one here."
 platforms:
+  - android
   - apple
 table: Sidecar
 localizations:

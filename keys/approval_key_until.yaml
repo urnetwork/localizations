@@ -1,6 +1,7 @@
 description: "Settings > Privacy, the approval key: a key in the phone itself that confirms what the person approves, after their face, finger or passcode. How long a key signs. {date} is a date."
 source: "Works until {date}."
 platforms:
+  - android
   - apple
 table: Sidecar
 placeholders:

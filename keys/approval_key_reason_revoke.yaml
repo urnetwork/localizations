@@ -1,6 +1,7 @@
 description: "What the phone’s own prompt (Face ID, Touch ID or passcode) says the person confirms. Ending the access of another of their devices."
 source: "Revoke another device"
 platforms:
+  - android
   - apple
 table: Sidecar
 localizations:

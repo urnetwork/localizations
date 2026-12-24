@@ -1,6 +1,7 @@
 description: "What the phone’s own prompt (Face ID, Touch ID or passcode) says the person confirms. Sending what they typed, such as a password, to the site and the agent that the page named."
 source: "Send what you typed"
 platforms:
+  - android
   - apple
 table: Sidecar
 localizations:
