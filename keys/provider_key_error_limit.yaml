@@ -2,6 +2,8 @@ description: "The provider says that the limit the person set there, or their cr
 source: "This key has reached its limit at {provider}."
 platforms:
   - android
+  - windows
+  - site
 localizations:
   ar: "بلغ هذا المفتاح حدّه لدى {provider}."
   cs: "Tento klíč dosáhl svého limitu u {provider}."

@@ -2,6 +2,8 @@ description: "Over a provider's own words about why it refused something, which 
 source: "{provider} said"
 platforms:
   - android
+  - windows
+  - site
 localizations:
   ar: "قال {provider}"
   cs: "{provider} uvádí"
