@@ -2,6 +2,8 @@ description: "When a key that the person pasted is another company's. {provider}
 source: "This is a key from {provider}. It wasn’t sent."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "هذا مفتاح من {provider}. لم يُرسل."
   cs: "Tohle je klíč od {provider}. Nebyl odeslán."

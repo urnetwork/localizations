@@ -2,6 +2,8 @@ description: "Under the switches that let other programs on a computer spend fro
 source: "Turning one off stops it at once, but not a call that is already under way."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يوقف إيقافُ أحدها عمله فورًا، لكن ليس استدعاءً جاريًا بالفعل."
   cs: "Vypnutí ho hned zastaví, ne však volání, které už probíhá."

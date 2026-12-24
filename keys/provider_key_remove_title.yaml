@@ -2,6 +2,8 @@ description: "The question before a key is removed. {provider} is a company such
 source: "Remove your {provider} key from all your devices?"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "هل تريد إزالة مفتاح {provider} من جميع أجهزتك؟"
   cs: "Odebrat klíč {provider} ze všech vašich zařízení?"

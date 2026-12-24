@@ -2,6 +2,8 @@ description: "An answer of a run whose model can't go on: use a model that runs 
 source: "Use a local model"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "استخدام نموذج محلي"
   cs: "Použít místní model"
