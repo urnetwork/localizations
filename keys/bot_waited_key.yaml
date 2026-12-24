@@ -1,0 +1,43 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits because other work changes the same thing. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time} for other work"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر عملًا آخر {time}"
+  cs: "Čekání na jinou práci: {time}"
+  de: "{time} auf andere Arbeit gewartet"
+  el: "Αναμονή {time} για άλλη εργασία"
+  en: "Waited {time} for other work"
+  es: "Esperó {time} por otro trabajo"
+  es-419: "Esperó {time} por otro trabajo"
+  es-MX: "Esperó {time} por otro trabajo"
+  fa: "{time} منتظر کار دیگری ماند"
+  fr: "A attendu {time} un autre travail"
+  he: "המתין {time} לעבודה אחרת"
+  hi: "{time} दूसरे काम का इंतज़ार किया"
+  id: "Menunggu pekerjaan lain selama {time}"
+  it: "Ha atteso un altro lavoro per {time}"
+  ja: "ほかの作業を{time}待機"
+  ko: "다른 작업을 {time} 동안 기다림"
+  nl: "{time} op ander werk gewacht"
+  pl: "Czekanie na inną pracę: {time}"
+  pt: "Aguardou {time} por outro trabalho"
+  pt-BR: "Aguardou {time} por outro trabalho"
+  pt-PT: "Aguardou {time} por outro trabalho"
+  ru: "Ожидание другой работы: {time}"
+  sv: "Väntade {time} på annat arbete"
+  sw: "Ilisubiri kazi nyingine kwa {time}"
+  th: "รองานอื่นเป็นเวลา {time}"
+  tr: "Başka bir işi {time} bekledi"
+  uk: "Очікування іншої роботи: {time}"
+  vi: "Đã chờ công việc khác trong {time}"
+  zh: "等待其他工作用了{time}"
+  zh-HK: "等候其他工作用了{time}"

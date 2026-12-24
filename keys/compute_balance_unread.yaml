@@ -1,17 +1,17 @@
 description: "The compute balance page (T7 in DESIGN-UI.md): in place of the balance, which couldn't be read. A Retry button is beside it."
-source: "The balance couldn't be read."
+source: "The balance couldn’t be read."
 platforms:
   - android
   - apple
   - windows
-  - linux
-  - web
+  - site
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة الرصيد."
   cs: "Zůstatek se nepodařilo načíst."
   de: "Das Guthaben konnte nicht gelesen werden."
   el: "Δεν ήταν δυνατή η ανάγνωση του υπολοίπου."
-  en: "The balance couldn't be read."
+  en: "The balance couldn’t be read."
   es: "No se ha podido leer el saldo."
   es-419: "No se pudo leer el saldo."
   es-MX: "No se pudo leer el saldo."

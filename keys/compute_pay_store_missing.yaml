@@ -1,17 +1,16 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the app store doesn't have the plan for the signed-in store account, for example in this country."
-source: "The store doesn't offer this plan to your account."
+source: "The store doesn’t offer this plan to your account."
 platforms:
   - android
   - apple
   - windows
-  - linux
-  - web
+table: Sidecar
 localizations:
   ar: "لا يعرض المتجر هذه الخطة لحسابك."
   cs: "Obchod tento plán vašemu účtu nenabízí."
   de: "Der Store bietet deinem Konto diesen Plan nicht an."
   el: "Το κατάστημα δεν προσφέρει αυτό το πρόγραμμα στον λογαριασμό σας."
-  en: "The store doesn't offer this plan to your account."
+  en: "The store doesn’t offer this plan to your account."
   es: "La tienda no ofrece este plan a tu cuenta."
   es-419: "La tienda no ofrece este plan a tu cuenta."
   es-MX: "La tienda no ofrece este plan a tu cuenta."

@@ -1,0 +1,43 @@
+description: "Burner, a product name, is the app's private email and password manager. Fix, which repairs the network's email records, asks about signing keys one at a time, before the other changes. Which key this is, and how many there are."
+source: "Key {number} of {count}"
+platforms:
+  - android
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: number
+    type: string
+  - name: count
+    type: string
+localizations:
+  ar: "المفتاح {number} من {count}"
+  cs: "Klíč {number} z {count}"
+  de: "Schlüssel {number} von {count}"
+  el: "Κλειδί {number} από {count}"
+  en: "Key {number} of {count}"
+  es: "Clave {number} de {count}"
+  es-419: "Clave {number} de {count}"
+  es-MX: "Clave {number} de {count}"
+  fa: "کلید {number} از {count}"
+  fr: "Clé {number} sur {count}"
+  he: "מפתח {number} מתוך {count}"
+  hi: "{count} में से कुंजी {number}"
+  id: "Kunci {number} dari {count}"
+  it: "Chiave {number} di {count}"
+  ja: "鍵 {number}/{count}"
+  ko: "키 {number}/{count}"
+  nl: "Sleutel {number} van {count}"
+  pl: "Klucz {number} z {count}"
+  pt: "Chave {number} de {count}"
+  pt-BR: "Chave {number} de {count}"
+  pt-PT: "Chave {number} de {count}"
+  ru: "Ключ {number} из {count}"
+  sv: "Nyckel {number} av {count}"
+  sw: "Ufunguo {number} kati ya {count}"
+  th: "คีย์ {number} จาก {count}"
+  tr: "Anahtar {number}/{count}"
+  uk: "Ключ {number} з {count}"
+  vi: "Khóa {number}/{count}"
+  zh: "密钥 {number}/{count}"
+  zh-HK: "密鑰 {number}/{count}"

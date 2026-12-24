@@ -1,13 +1,16 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. Under the way in force: the person has not chosen one, so the default holds."
-source: "The default, since you haven't chosen"
+source: "The default, since you haven’t chosen"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "الإعداد الافتراضي، لأنك لم تختر بعد"
   cs: "Výchozí, protože jste nevybrali"
-  de: "Die Standardeinstellung, da Sie nichts gewählt haben"
+  de: "Die Standardeinstellung, da du nichts gewählt hast"
   el: "Η προεπιλογή, αφού δεν έχετε επιλέξει"
-  en: "The default, since you haven't chosen"
+  en: "The default, since you haven’t chosen"
   es: "La opción predeterminada, porque no has elegido"
   es-419: "La opción predeterminada, porque no has elegido"
   es-MX: "La opción predeterminada, porque no has elegido"

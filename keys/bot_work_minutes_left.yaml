@@ -3,6 +3,7 @@ source: "about {count} min left"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: count
     type: int

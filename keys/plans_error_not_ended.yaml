@@ -1,0 +1,41 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after Disconnect, when the company still has the login on record. {company} is the company's name, such as OpenAI."
+source: "{company} still has this login. Disconnect again."
+platforms:
+  - android
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "لا يزال تسجيل الدخول هذا لدى {company}. افصله مرة أخرى."
+  cs: "{company} toto přihlášení stále má. Odpojte ho znovu."
+  de: "{company} hat diese Anmeldung noch. Trenne sie erneut."
+  el: "Η {company} έχει ακόμη αυτή τη σύνδεση. Αποσυνδέστε ξανά."
+  en: "{company} still has this login. Disconnect again."
+  es: "{company} aún conserva este inicio de sesión. Desconecta de nuevo."
+  es-419: "{company} aún conserva este inicio de sesión. Desconecta de nuevo."
+  es-MX: "{company} aún conserva este inicio de sesión. Desconecta de nuevo."
+  fa: "{company} هنوز این ورود را دارد. دوباره قطع کنید."
+  fr: "{company} a toujours cette connexion. Déconnectez à nouveau."
+  he: "ההתחברות הזו עדיין קיימת אצל {company}. יש לנתק שוב."
+  hi: "{company} के पास यह लॉगिन अब भी है। फिर से डिस्कनेक्ट करें।"
+  id: "{company} masih menyimpan login ini. Putuskan lagi."
+  it: "{company} ha ancora questo accesso. Scollega di nuovo."
+  ja: "このログインはまだ {company} に残っています。もう一度接続を解除してください。"
+  ko: "{company}에 이 로그인이 아직 남아 있습니다. 다시 연결 해제하세요."
+  nl: "{company} heeft deze aanmelding nog. Verbreek de verbinding opnieuw."
+  pl: "{company} nadal ma to logowanie. Rozłącz ponownie."
+  pt: "A {company} ainda tem este início de sessão. Desligue novamente."
+  pt-BR: "A {company} ainda tem este login. Desconecte de novo."
+  pt-PT: "A {company} ainda tem este início de sessão. Desligue novamente."
+  ru: "У {company} этот вход ещё есть. Отключите снова."
+  sv: "{company} har fortfarande den här inloggningen. Koppla från igen."
+  sw: "{company} bado ina kuingia huku. Tenganisha tena."
+  th: "{company} ยังมีการเข้าสู่ระบบนี้อยู่ ยกเลิกการเชื่อมต่ออีกครั้ง"
+  tr: "Bu oturum {company} tarafında hâlâ açık. Bağlantıyı yeniden kesin."
+  uk: "У {company} цей вхід ще є. Від’єднайте знову."
+  vi: "{company} vẫn còn phiên đăng nhập này. Hãy ngắt kết nối lại."
+  zh: "{company} 仍保留此登录。请再次断开。"
+  zh-HK: "{company} 仍保留此登入。請再次中斷連接。"

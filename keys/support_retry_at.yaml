@@ -1,7 +1,11 @@
 description: "The Support tab (S1), under \"You’ve sent a lot of messages. Try again later.\". {time} is a time of day in the person's own form, such as 3:20 PM."
 source: "You can send again at {time}."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

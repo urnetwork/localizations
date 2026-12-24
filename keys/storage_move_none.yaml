@@ -1,7 +1,11 @@
 description: "Moving storage: there is nothing outside the network's storage"
 source: "Nothing to move"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لا شيء لنقله"
   cs: "Není co přesouvat"

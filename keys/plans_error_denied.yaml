@@ -1,0 +1,41 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: after a sign-in that was refused on the company's own page. {company} is the company's name, such as OpenAI."
+source: "The sign-in was declined at {company}."
+platforms:
+  - android
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "رُفض تسجيل الدخول لدى {company}."
+  cs: "Přihlášení bylo u {company} odmítnuto."
+  de: "Die Anmeldung wurde bei {company} abgelehnt."
+  el: "Η σύνδεση απορρίφθηκε στην {company}."
+  en: "The sign-in was declined at {company}."
+  es: "El inicio de sesión se ha rechazado en {company}."
+  es-419: "El inicio de sesión se rechazó en {company}."
+  es-MX: "El inicio de sesión se rechazó en {company}."
+  fa: "ورود در {company} رد شد."
+  fr: "La connexion a été refusée chez {company}."
+  he: "ההתחברות נדחתה אצל {company}."
+  hi: "{company} पर साइन इन अस्वीकार किया गया।"
+  id: "Proses masuk ditolak di {company}."
+  it: "L’accesso è stato rifiutato da {company}."
+  ja: "{company} でサインインが拒否されました。"
+  ko: "{company}에서 로그인이 거부되었습니다."
+  nl: "De aanmelding is geweigerd bij {company}."
+  pl: "Logowanie zostało odrzucone w {company}."
+  pt: "O início de sessão foi recusado em {company}."
+  pt-BR: "O login foi recusado em {company}."
+  pt-PT: "O início de sessão foi recusado em {company}."
+  ru: "Во входе отказано на странице {company}."
+  sv: "Inloggningen nekades hos {company}."
+  sw: "Kuingia kulikataliwa na {company}."
+  th: "การลงชื่อเข้าใช้ถูกปฏิเสธที่ {company}"
+  tr: "{company} oturum açmayı reddetti."
+  uk: "Вхід відхилено на сторінці {company}."
+  vi: "Đăng nhập bị từ chối tại {company}."
+  zh: "{company} 拒绝了登录。"
+  zh-HK: "{company} 拒絕了登入。"

@@ -2,6 +2,9 @@ description: "Account Connected apps (A5): the paid data this site used in the r
 source: "{bytes} of paid data in {month}"
 platforms:
   - android
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: bytes
     type: string

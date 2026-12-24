@@ -1,7 +1,11 @@
 description: "Android Settings L18 device review guidance. Something changed. Check the device list again."
 source: "Something changed. Check the device list again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "حدث تغيير. راجع قائمة الأجهزة مجددًا."
   cs: "Něco se změnilo. Zkontrolujte seznam zařízení znovu."

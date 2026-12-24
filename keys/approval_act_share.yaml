@@ -1,7 +1,11 @@
 description: "What an agent asks to do: share access to something"
 source: "Share access"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "مشاركة الوصول"
   cs: "Sdílet přístup"

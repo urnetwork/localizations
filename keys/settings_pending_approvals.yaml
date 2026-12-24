@@ -1,8 +1,10 @@
 description: "Account Settings, pending approvals for the enrolled device. Pending approvals"
 source: "Pending approvals"
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "الموافقات المعلقة"

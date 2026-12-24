@@ -2,6 +2,9 @@ description: "What became of an email the person sent from the Burner tab, in th
 source: "from {address}"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: address
     type: string

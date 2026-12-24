@@ -1,13 +1,16 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md), its Leaves from row and sheet (T24): where the phone's calls to a remote AI model leave from, for every remote model or one provider, and what the AI company would see. The ways: This device (its own address, or its VPN's while the VPN is on), URnetwork (the network picks an exit, or one in a country), an exit of the person's network by its name, or one of their enclaves (an isolated machine they run in a cloud) by its name. Under a way that cannot be picked: the Team's compute policy does not allow it."
-source: "Your Team's policy doesn't allow this"
+source: "Your Team’s policy doesn’t allow this"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "سياسة فريقك لا تسمح بهذا"
   cs: "Zásady vašeho týmu tohle nepovolují"
-  de: "Die Richtlinie Ihres Teams erlaubt das nicht"
+  de: "Die Richtlinie deines Teams erlaubt das nicht"
   el: "Η πολιτική της ομάδας σας δεν το επιτρέπει"
-  en: "Your Team's policy doesn't allow this"
+  en: "Your Team’s policy doesn’t allow this"
   es: "La política de tu equipo no lo permite"
   es-419: "La política de tu equipo no lo permite"
   es-MX: "La política de tu equipo no lo permite"

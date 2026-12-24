@@ -1,7 +1,11 @@
 description: "Settings > Connected services: asks before a connection is ended. {name} is its label"
 source: "Disconnect {name}?"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

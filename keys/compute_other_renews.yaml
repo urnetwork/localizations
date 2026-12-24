@@ -1,0 +1,44 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after a new plan was paid for, a row for the older plan that another store will still bill. {plan} is the older plan's name and {date} the day it bills again, already formatted. The line under it says which store. Tapping opens that store's page."
+source: "{plan} still renews on {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "لا يزال {plan} يتجدد في {date}"
+  cs: "{plan} se stále obnoví {date}"
+  de: "{plan} verlängert sich weiterhin am {date}"
+  el: "Το {plan} ανανεώνεται ακόμα στις {date}"
+  en: "{plan} still renews on {date}"
+  es: "{plan} todavía se renueva el {date}"
+  es-419: "{plan} todavía se renueva el {date}"
+  es-MX: "{plan} todavía se renueva el {date}"
+  fa: "{plan} هنوز در {date} تمدید می‌شود"
+  fr: "{plan} se renouvelle encore le {date}"
+  he: "{plan} עדיין מתחדש ב-{date}"
+  hi: "{plan} अब भी {date} को नवीनीकृत होगा"
+  id: "{plan} masih diperpanjang pada {date}"
+  it: "{plan} si rinnova ancora il {date}"
+  ja: "{plan} は {date} に引き続き更新されます"
+  ko: "{plan}은(는) 여전히 {date}에 갱신됩니다"
+  nl: "{plan} wordt nog verlengd op {date}"
+  pl: "{plan} nadal odnowi się {date}"
+  pt: "{plan} ainda será renovado em {date}"
+  pt-BR: "{plan} ainda será renovado em {date}"
+  pt-PT: "O {plan} ainda será renovado em {date}"
+  ru: "{plan} всё ещё продлится {date}"
+  sv: "{plan} förnyas fortfarande den {date}"
+  sw: "{plan} bado itajisasisha tarehe {date}"
+  th: "{plan} ยังคงต่ออายุในวันที่ {date}"
+  tr: "{plan} hâlâ {date} tarihinde yenilenecek"
+  uk: "{plan} усе ще поновиться {date}"
+  vi: "{plan} vẫn gia hạn vào {date}"
+  zh: "{plan} 仍会在 {date} 续订"
+  zh-HK: "{plan} 仍會在 {date} 續訂"

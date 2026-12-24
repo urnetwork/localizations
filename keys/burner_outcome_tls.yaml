@@ -2,6 +2,9 @@ description: "What became of an email the person sent from the Burner tab, in th
 source: "Didn’t send to {domain}: its mail server can’t be authenticated, so an active URnetwork edge could read the message."
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: domain
     type: string

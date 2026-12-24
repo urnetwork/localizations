@@ -1,7 +1,11 @@
 description: "What an agent asks to do: mark conversations as finished"
 source: "Finish threads"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "إنهاء محادثات"
   cs: "Dokončit konverzace"

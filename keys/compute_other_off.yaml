@@ -1,0 +1,44 @@
+description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after a new plan was paid for, a line for the older plan of another store. {plan} is the older plan's name and {current} the new one's."
+source: "{plan} won’t renew. Its paid days are added to {current}."
+platforms:
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+  - name: current
+    type: string
+localizations:
+  ar: "لن يتجدد {plan}. تُضاف أيامه المدفوعة إلى {current}."
+  cs: "{plan} se neobnoví. Jeho zaplacené dny se přičtou k tarifu {current}."
+  de: "{plan} verlängert sich nicht. Die bezahlten Tage werden {current} gutgeschrieben."
+  el: "Το {plan} δεν θα ανανεωθεί. Οι πληρωμένες ημέρες του προστίθενται στο {current}."
+  en: "{plan} won’t renew. Its paid days are added to {current}."
+  es: "{plan} no se renovará. Sus días pagados se añaden a {current}."
+  es-419: "{plan} no se renovará. Sus días pagados se agregan a {current}."
+  es-MX: "{plan} no se renovará. Sus días pagados se agregan a {current}."
+  fa: "{plan} تمدید نمی‌شود. روزهای پرداخت‌شده آن به {current} اضافه می‌شود."
+  fr: "{plan} ne sera pas renouvelé. Ses jours payés s’ajoutent à {current}."
+  he: "{plan} לא יתחדש. הימים ששולמו מתווספים ל-{current}."
+  hi: "{plan} का नवीनीकरण नहीं होगा। उसके भुगतान किए गए दिन {current} में जोड़े जाते हैं।"
+  id: "{plan} tidak akan diperpanjang. Hari yang sudah dibayar ditambahkan ke {current}."
+  it: "{plan} non si rinnoverà. I giorni pagati si aggiungono a {current}."
+  ja: "{plan} は更新されません。支払い済みの日数は {current} に加算されます。"
+  ko: "{plan}은(는) 갱신되지 않습니다. 결제한 날은 {current}에 추가됩니다."
+  nl: "{plan} wordt niet verlengd. De betaalde dagen komen bij {current}."
+  pl: "{plan} nie odnowi się. Jego opłacone dni zostaną dodane do planu {current}."
+  pt: "{plan} não será renovado. Seus dias pagos são adicionados ao {current}."
+  pt-BR: "{plan} não será renovado. Seus dias pagos são adicionados ao {current}."
+  pt-PT: "O {plan} não será renovado. Os seus dias pagos são adicionados ao {current}."
+  ru: "{plan} не продлится. Его оплаченные дни добавятся к {current}."
+  sv: "{plan} förnyas inte. De betalda dagarna läggs till i {current}."
+  sw: "{plan} haitajisasisha. Siku zake zilizolipiwa zinaongezwa kwenye {current}."
+  th: "{plan} จะไม่ต่ออายุ วันที่ชำระแล้วจะเพิ่มเข้าใน {current}"
+  tr: "{plan} yenilenmeyecek. Ödenmiş günleri {current} planına eklenir."
+  uk: "{plan} не поновиться. Його оплачені дні додадуться до {current}."
+  vi: "{plan} sẽ không gia hạn. Số ngày đã trả tiền được cộng vào {current}."
+  zh: "{plan} 不会续订。已付费的天数会加到 {current} 中。"
+  zh-HK: "{plan} 不會續訂。已付費的日數會加到 {current} 中。"

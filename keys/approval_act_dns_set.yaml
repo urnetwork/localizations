@@ -1,7 +1,11 @@
 description: "What an agent asks to do: set a DNS record"
 source: "Change a DNS record"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تغيير سجل DNS"
   cs: "Změnit záznam DNS"

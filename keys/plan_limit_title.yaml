@@ -2,13 +2,16 @@ description: "The Bot run's card when the person's ChatGPT or Grok plan reached 
 source: "Your {name} plan reached its limit"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string
 localizations:
   ar: "بلغت خطة {name} الخاصة بك حدّها"
   cs: "Váš tarif {name} dosáhl limitu"
-  de: "Ihr {name}-Abo hat sein Limit erreicht"
+  de: "Dein {name}-Abo hat sein Limit erreicht"
   el: "Το πρόγραμμά σας {name} έφτασε στο όριό του"
   en: "Your {name} plan reached its limit"
   es: "Tu plan de {name} llegó a su límite"

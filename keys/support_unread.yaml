@@ -3,6 +3,9 @@ source: "{count} unread replies from support"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

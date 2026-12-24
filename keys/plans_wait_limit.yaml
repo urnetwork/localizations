@@ -1,0 +1,38 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT, Grok and Google AI: a switch: when the plan's limit is reached, runs wait until it resets, and the person isn't asked each time."
+source: "Wait for the limit to reset"
+platforms:
+  - android
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  ar: "انتظار إعادة ضبط الحد"
+  cs: "Počkat na obnovení limitu"
+  de: "Warten, bis das Limit zurückgesetzt wird"
+  el: "Αναμονή μέχρι την επαναφορά του ορίου"
+  en: "Wait for the limit to reset"
+  es: "Esperar a que se restablezca el límite"
+  es-419: "Esperar a que se restablezca el límite"
+  es-MX: "Esperar a que se restablezca el límite"
+  fa: "صبر تا بازنشانی سقف"
+  fr: "Attendre la réinitialisation de la limite"
+  he: "המתנה עד לאיפוס המגבלה"
+  hi: "सीमा रीसेट होने तक रुकें"
+  id: "Tunggu sampai batas direset"
+  it: "Attendi il ripristino del limite"
+  ja: "上限がリセットされるまで待つ"
+  ko: "한도가 재설정될 때까지 대기"
+  nl: "Wachten tot de limiet wordt gereset"
+  pl: "Poczekaj na odnowienie limitu"
+  pt: "Esperar que o limite seja reposto"
+  pt-BR: "Esperar o limite ser redefinido"
+  pt-PT: "Esperar que o limite seja reposto"
+  ru: "Ждать сброса лимита"
+  sv: "Vänta tills gränsen återställs"
+  sw: "Subiri kikomo kiwekwe upya"
+  th: "รอจนกว่าขีดจำกัดจะรีเซ็ต"
+  tr: "Sınırın sıfırlanmasını bekle"
+  uk: "Чекати скидання ліміту"
+  vi: "Chờ đến khi giới hạn được đặt lại"
+  zh: "等待限额重置"
+  zh-HK: "等待限額重設"

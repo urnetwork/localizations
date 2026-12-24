@@ -2,13 +2,17 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Reserved un
 source: "Reserved until {date} · {amount}"
 platforms:
   - android
+  - site
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: date
     type: string
   - name: amount
     type: string
 localizations:
-  ar: "محجوز حتى {date} · {amount}"
+  ar: "محجوز حتى {date}: {amount}"
   cs: "Rezervováno do {date} · {amount}"
   de: "Reserviert bis {date} · {amount}"
   el: "Δέσμευση έως {date} · {amount}"
@@ -16,7 +20,7 @@ localizations:
   es: "Reservado hasta el {date} · {amount}"
   es-419: "Reservado hasta el {date} · {amount}"
   es-MX: "Reservado hasta el {date} · {amount}"
-  fa: "رزرو تا {date} · {amount}"
+  fa: "رزرو تا {date}: {amount}"
   fr: "Réservé jusqu’au {date} · {amount}"
   he: "שמור עד {date} · {amount}"
   hi: "{date} तक आरक्षित · {amount}"

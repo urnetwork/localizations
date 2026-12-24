@@ -2,6 +2,9 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "{name} finished"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

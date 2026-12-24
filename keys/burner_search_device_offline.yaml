@@ -2,6 +2,9 @@ description: "Burner search (B5 in DESIGN-UI.md). The named indexer device is of
 source: "{device} is offline"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string

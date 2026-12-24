@@ -1,17 +1,17 @@
 description: "The compute balance page (T7 in DESIGN-UI.md): in place of the list of single charges, which couldn't be read. A Retry button is beside it."
-source: "The charges couldn't be read."
+source: "The charges couldn’t be read."
 platforms:
   - android
   - apple
   - windows
-  - linux
-  - web
+  - site
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة الرسوم."
   cs: "Platby se nepodařilo načíst."
   de: "Die Abbuchungen konnten nicht gelesen werden."
   el: "Δεν ήταν δυνατή η ανάγνωση των χρεώσεων."
-  en: "The charges couldn't be read."
+  en: "The charges couldn’t be read."
   es: "No se han podido leer los cargos."
   es-419: "No se pudieron leer los cargos."
   es-MX: "No se pudieron leer los cargos."

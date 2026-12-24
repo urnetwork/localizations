@@ -1,0 +1,38 @@
+description: "A session of an agent on another device or in an enclave (T9 in DESIGN-UI.md), opened as the full conversation: the sentence under its bar where the other side has the session no more; what this device has of it is shown below. {device} is the name of that device or enclave."
+source: "This session has ended on {device}."
+platforms:
+  - android
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "انتهت هذه الجلسة على {device}."
+  cs: "Tato relace na zařízení {device} skončila."
+  de: "Diese Sitzung auf {device} ist beendet."
+  el: "Αυτή η συνεδρία στη συσκευή {device} έχει τελειώσει."
+  en: "This session has ended on {device}."
+  es: "Esta sesión ha terminado en {device}."
+  es-419: "Esta sesión terminó en {device}."
+  es-MX: "Esta sesión terminó en {device}."
+  fa: "این نشست در {device} پایان یافته است."
+  fr: "Cette session est terminée sur {device}."
+  he: "הסשן הזה הסתיים במכשיר {device}."
+  hi: "यह सत्र {device} पर समाप्त हो गया है।"
+  id: "Sesi ini telah berakhir di {device}."
+  it: "Questa sessione è terminata su {device}."
+  ja: "このセッションは {device} で終了しました。"
+  ko: "이 세션은 {device}에서 종료되었습니다."
+  nl: "Deze sessie is beëindigd op {device}."
+  pl: "Ta sesja na urządzeniu {device} została zakończona."
+  pt: "Esta sessão terminou em {device}."
+  pt-BR: "Esta sessão terminou em {device}."
+  pt-PT: "Esta sessão terminou em {device}."
+  ru: "Этот сеанс на устройстве {device} завершён."
+  sv: "Den här sessionen har avslutats på {device}."
+  sw: "Kipindi hiki kimekwisha kwenye {device}."
+  th: "เซสชันนี้สิ้นสุดแล้วบน {device}"
+  tr: "Bu oturum {device} cihazında sona erdi."
+  uk: "Цей сеанс на пристрої {device} завершено."
+  vi: "Phiên này đã kết thúc trên {device}."
+  zh: "此会话已在 {device} 上结束。"
+  zh-HK: "此工作階段已在 {device} 上結束。"

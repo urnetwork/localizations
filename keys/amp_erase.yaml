@@ -1,7 +1,11 @@
 description: "Bot amplifier controls and checked run results. Erase."
 source: "Erase"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "محو"
   cs: "Vymazat"

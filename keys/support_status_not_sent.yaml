@@ -1,7 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. The status chip beside an item's number: the message could not be sent, and will not be unless the person sends it again."
 source: "Not sent"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُرسل"
   cs: "Neodesláno"

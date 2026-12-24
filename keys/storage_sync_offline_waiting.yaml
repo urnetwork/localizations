@@ -4,6 +4,9 @@ platforms:
   - android
   - linux
   - site
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: holder
     type: string
@@ -13,12 +16,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "{holder} غير متصل · {count} تغييرات في الانتظار"
-    one: "{holder} غير متصل · {count} تغيير في الانتظار"
-    two: "{holder} غير متصل · تغييران ({count}) في الانتظار"
-    few: "{holder} غير متصل · {count} تغييرات في الانتظار"
-    many: "{holder} غير متصل · {count} تغييرًا في الانتظار"
-    other: "{holder} غير متصل · {count} تغيير في الانتظار"
+    zero: "{holder} غير متصل، {count} تغييرات في الانتظار"
+    one: "{holder} غير متصل، {count} تغيير في الانتظار"
+    two: "{holder} غير متصل، تغييران ({count}) في الانتظار"
+    few: "{holder} غير متصل، {count} تغييرات في الانتظار"
+    many: "{holder} غير متصل، {count} تغييرًا في الانتظار"
+    other: "{holder} غير متصل، {count} تغيير في الانتظار"
   cs:
     one: "{holder} je offline · {count} změna čeká"
     few: "{holder} je offline · {count} změny čekají"
@@ -43,8 +46,8 @@ localizations:
     one: "{holder} está sin conexión · {count} cambio en espera"
     other: "{holder} está sin conexión · {count} cambios en espera"
   fa:
-    one: "{holder} آفلاین است · {count} تغییر در انتظار"
-    other: "{holder} آفلاین است · {count} تغییر در انتظار"
+    one: "{holder} آفلاین است، {count} تغییر در انتظار"
+    other: "{holder} آفلاین است، {count} تغییر در انتظار"
   fr:
     one: "{holder} est hors ligne · {count} modification en attente"
     other: "{holder} est hors ligne · {count} modifications en attente"

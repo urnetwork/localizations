@@ -2,6 +2,9 @@ description: "Draft for Android Burner password and passkey provider. A human-re
 source: "{space} available"
 platforms:
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: space
     type: string

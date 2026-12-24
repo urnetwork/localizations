@@ -1,7 +1,11 @@
 description: "Account > Storage, storage cap of a device that only keeps copies: what the cap does"
 source: "Copies used longest ago leave first. What waits to sync or is kept offline never does."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تُزال النسخ الأقدم استخدامًا أولًا. لا يُزال أبدًا ما ينتظر المزامنة أو ما أبقيته متاحًا دون اتصال."
   cs: "Nejdřív se odstraní nejdéle nepoužité kopie. Co čeká na synchronizaci nebo je ponecháno offline, se neodstraní nikdy."

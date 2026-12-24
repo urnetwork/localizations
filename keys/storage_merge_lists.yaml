@@ -1,7 +1,11 @@
 description: "Moving storage, under \"Merge\" for the network's shared services"
 source: "Both lists, together."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "القائمتان معًا."
   cs: "Oba seznamy dohromady."

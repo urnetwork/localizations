@@ -1,7 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. A line above the message field: the app could not tell whether the message was sent."
 source: "The answer couldn’t be read. Check the conversation before you send again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة الرد. راجع المحادثة قبل الإرسال مرة أخرى."
   cs: "Odpověď nešlo přečíst. Než zprávu pošlete znovu, zkontrolujte konverzaci."

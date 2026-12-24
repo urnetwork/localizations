@@ -1,7 +1,8 @@
 description: "Account Bridge. End live updates for the visible Bridge screen."
 source: "Stop live updates"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "إيقاف التحديثات المباشرة"
   cs: "Zastavit živé aktualizace"

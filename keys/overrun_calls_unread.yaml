@@ -1,17 +1,16 @@
 description: "The model providers page (T60 in DESIGN-UI.md), about companies that sell answers of AI models and sometimes charge more than the budget allowed: in place of one provider's calls that cost more than their budget, when they couldn't be read. A Retry button is beside it."
-source: "The calls couldn't be read."
+source: "The calls couldn’t be read."
 platforms:
   - android
   - apple
   - windows
-  - linux
-  - web
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة المكالمات."
   cs: "Volání se nepodařilo načíst."
   de: "Die Aufrufe konnten nicht gelesen werden."
   el: "Δεν ήταν δυνατή η ανάγνωση των κλήσεων."
-  en: "The calls couldn't be read."
+  en: "The calls couldn’t be read."
   es: "No se han podido leer las llamadas."
   es-419: "No se pudieron leer las llamadas."
   es-MX: "No se pudieron leer las llamadas."
