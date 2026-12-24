@@ -2,6 +2,7 @@ description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this devic
 source: "{count} changed files"
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int
