@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "You compare a host’s key once. After that, a host that shows another key is refused."
 platforms:
   - android
+  - linux
 localizations:
   ar: "تقارن مفتاح الخادم مرة واحدة. بعد ذلك يُرفض أي خادم يُظهر مفتاحًا آخر."
   cs: "Klíč serveru porovnáte jednou. Server, který potom ukáže jiný klíč, bude odmítnut."

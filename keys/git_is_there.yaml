@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "{name} is already on the list"
 platforms:
   - android
+  - linux
 placeholders:
   - name: name
     type: string

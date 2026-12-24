@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "{repository} opens with an SSH key, and you have none yet."
 platforms:
   - android
+  - linux
 placeholders:
   - name: repository
     type: string

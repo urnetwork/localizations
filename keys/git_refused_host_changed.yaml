@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "{host} shows another key than the one you confirmed. Ask who runs it before you remove the old one."
 platforms:
   - android
+  - linux
 placeholders:
   - name: host
     type: string

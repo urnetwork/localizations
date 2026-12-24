@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "That isn’t a git address. Write it as git@host:owner/name."
 platforms:
   - android
+  - linux
 localizations:
   ar: "هذا ليس عنوان Git. اكتبه بالشكل git@host:owner/name."
   cs: "Toto není adresa Git. Napište ji jako git@host:owner/name."

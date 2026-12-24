@@ -2,6 +2,7 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "This version can’t read {count} entries. Update URnetwork."
 platforms:
   - android
+  - linux
 placeholders:
   - name: count
     type: int
