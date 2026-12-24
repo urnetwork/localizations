@@ -3,6 +3,7 @@ source: "Next run {time}"
 platforms:
   - linux
   - android
+  - windows
 placeholders:
   - name: time
     type: string
