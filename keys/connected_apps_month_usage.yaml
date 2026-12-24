@@ -3,6 +3,7 @@ source: "{bytes} of paid data in {month}"
 platforms:
   - android
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: bytes
