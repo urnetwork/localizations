@@ -3,6 +3,7 @@ source: "Tune {model}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: model

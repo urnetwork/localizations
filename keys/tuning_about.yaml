@@ -3,6 +3,7 @@ source: "About {value}"
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: value

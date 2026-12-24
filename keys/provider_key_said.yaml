@@ -3,6 +3,8 @@ source: "{provider} said"
 platforms:
   - android
   - apple
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "قال {provider}"

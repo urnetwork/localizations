@@ -3,6 +3,8 @@ source: "This month’s limit of your {provider} key is used up."
 platforms:
   - android
   - apple
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "استُنفد حد هذا الشهر لمفتاح {provider} الخاص بك."

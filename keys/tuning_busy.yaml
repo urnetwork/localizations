@@ -3,6 +3,7 @@ source: "{model} is being tuned. Only one runs at a time."
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: model

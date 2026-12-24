@@ -3,6 +3,8 @@ source: "{provider} refused this key."
 platforms:
   - android
   - apple
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "رفض {provider} هذا المفتاح."

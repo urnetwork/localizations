@@ -3,6 +3,8 @@ source: "This key has reached its limit at {provider}."
 platforms:
   - android
   - apple
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "بلغ هذا المفتاح حدّه لدى {provider}."

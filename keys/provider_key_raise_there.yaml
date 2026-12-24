@@ -3,6 +3,8 @@ source: "Raise it at {provider}"
 platforms:
   - android
   - apple
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "ارفعه لدى {provider}"

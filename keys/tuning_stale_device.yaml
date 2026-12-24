@@ -3,6 +3,7 @@ source: "Your settings for {model} were last changed on a device you removed, so
 platforms:
   - android
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: model
