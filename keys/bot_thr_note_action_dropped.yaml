@@ -1,0 +1,39 @@
+description: "Bot, left open (T37). Said before a person drops an action of an agent that still waits for an approval: approving it afterwards has no effect, and the agent has to ask for it once more."
+source: "An approval given later does nothing. The agent has to ask again."
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  ar: "أي موافقة تُمنح لاحقًا لا تفعل شيئًا. على الوكيل أن يطلب من جديد."
+  cs: "Pozdější schválení nic neudělá. Agent musí požádat znovu."
+  de: "Eine spätere Genehmigung bewirkt nichts. Der Agent muss erneut fragen."
+  el: "Μια μεταγενέστερη έγκριση δεν κάνει τίποτα. Ο πράκτορας πρέπει να ζητήσει ξανά."
+  en: "An approval given later does nothing. The agent has to ask again."
+  es: "Una aprobación posterior no hace nada. El agente tiene que volver a pedirlo."
+  es-419: "Una aprobación posterior no hace nada. El agente tiene que volver a pedirlo."
+  es-MX: "Una aprobación posterior no hace nada. El agente tiene que volver a pedirlo."
+  fa: "تأییدی که بعداً داده شود کاری نمی‌کند. عامل باید دوباره درخواست کند."
+  fr: "Une approbation donnée plus tard ne fait rien. L’agent doit redemander."
+  he: "אישור שיינתן מאוחר יותר לא יעשה דבר. הסוכן צריך לבקש שוב."
+  hi: "बाद में दी गई मंज़ूरी से कुछ नहीं होता। एजेंट को फिर से पूछना होगा।"
+  id: "Persetujuan yang diberikan nanti tidak berpengaruh. Agen harus meminta lagi."
+  it: "Un’approvazione data più tardi non ha effetto. L’agente deve chiedere di nuovo."
+  ja: "後から承認しても何も起こりません。エージェントはもう一度求める必要があります。"
+  ko: "나중에 승인해도 아무 일도 일어나지 않습니다. 에이전트가 다시 요청해야 합니다."
+  nl: "Een latere goedkeuring doet niets. De agent moet het opnieuw vragen."
+  pl: "Późniejsza zgoda nic nie zrobi. Agent musi zapytać ponownie."
+  pt: "Uma aprovação dada depois não faz nada. O agente precisa pedir de novo."
+  pt-BR: "Uma aprovação dada depois não faz nada. O agente precisa pedir de novo."
+  pt-PT: "Uma aprovação dada mais tarde não faz nada. O agente tem de pedir novamente."
+  ru: "Одобрение, данное позже, ничего не сделает. Агент должен запросить снова."
+  sv: "Ett senare godkännande gör ingenting. Agenten måste fråga igen."
+  sw: "Idhini itakayotolewa baadaye haifanyi chochote. Wakala lazima aombe tena."
+  th: "การอนุมัติภายหลังจะไม่มีผลใดๆ เอเจนต์ต้องขอใหม่"
+  tr: "Daha sonra verilen onay hiçbir şey yapmaz. Ajanın yeniden istemesi gerekir."
+  uk: "Схвалення, надане пізніше, нічого не зробить. Агент має попросити знову."
+  vi: "Phê duyệt sau đó sẽ không có tác dụng. Tác tử phải yêu cầu lại."
+  zh: "之后再批准不会有任何作用。智能体必须重新请求。"
+  zh-HK: "之後再批准不會有任何作用。智能體必須重新要求。"
