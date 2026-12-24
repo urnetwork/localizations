@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before what happens with the task when the agent is already working."
+source: "If the agent is busy"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "إذا كان الوكيل مشغولًا"
+  cs: "Když má agent práci"
+  de: "Wenn der Agent beschäftigt ist"
+  el: "Αν ο πράκτορας είναι απασχολημένος"
+  en: "If the agent is busy"
+  es: "Si el agente está ocupado"
+  es-419: "Si el agente está ocupado"
+  es-MX: "Si el agente está ocupado"
+  fa: "اگر عامل مشغول باشد"
+  fr: "Si l’agent est occupé"
+  he: "אם הסוכן עסוק"
+  hi: "अगर एजेंट व्यस्त हो"
+  id: "Jika agen sibuk"
+  it: "Se l’agente è occupato"
+  ja: "エージェントが作業中の場合"
+  ko: "에이전트가 작업 중이면"
+  nl: "Als de agent bezig is"
+  pl: "Gdy agent jest zajęty"
+  pt: "Se o agente estiver ocupado"
+  pt-BR: "Se o agente estiver ocupado"
+  pt-PT: "Se o agente estiver ocupado"
+  ru: "Если агент занят"
+  sv: "Om agenten är upptagen"
+  sw: "Wakala akiwa na kazi"
+  th: "หากเอเจนต์ไม่ว่าง"
+  tr: "Aracı meşgulse"
+  uk: "Якщо агент зайнятий"
+  vi: "Nếu tác nhân đang bận"
+  zh: "智能体忙碌时"
+  zh-HK: "智能代理忙碌時"

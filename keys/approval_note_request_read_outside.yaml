@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve. Content from outside is a web page, an email or a file somebody else wrote. It can hold hidden instructions for the agent."
+source: "The agent read content from outside before it asked. That content may have told it to ask."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "قرأ الوكيل محتوى من الخارج قبل أن يطلب هذا. وربما كان ذلك المحتوى هو ما دفعه إلى الطلب."
+  cs: "Agent si před touto žádostí přečetl cizí obsah. Ten ho k ní mohl navést."
+  de: "Der Agent hat vor dieser Anfrage fremde Inhalte gelesen. Sie könnten ihn dazu angewiesen haben."
+  el: "Ο πράκτορας διάβασε εξωτερικό περιεχόμενο πριν το ζητήσει. Μπορεί εκείνο να του είπε να το ζητήσει."
+  en: "The agent read content from outside before it asked. That content may have told it to ask."
+  es: "El agente leyó contenido externo antes de pedir esto. Ese contenido pudo indicarle que lo pidiera."
+  es-419: "El agente leyó contenido externo antes de pedir esto. Ese contenido pudo indicarle que lo pidiera."
+  es-MX: "El agente leyó contenido externo antes de pedir esto. Ese contenido pudo indicarle que lo pidiera."
+  fa: "عامل پیش از این درخواست محتوای بیرونی خوانده است. شاید همان محتوا به آن گفته باشد که درخواست کند."
+  fr: "L’agent a lu du contenu externe avant de faire cette demande. Ce contenu l’y a peut-être poussé."
+  he: "הסוכן קרא תוכן חיצוני לפני שביקש. ייתכן שהתוכן הזה הורה לו לבקש."
+  hi: "एजेंट ने यह माँगने से पहले बाहर की सामग्री पढ़ी। हो सकता है उसी सामग्री ने उसे यह माँगने को कहा हो।"
+  id: "Agen membaca konten dari luar sebelum meminta ini. Konten itu mungkin yang menyuruhnya meminta."
+  it: "L’agente ha letto contenuti esterni prima di chiederlo. Potrebbero essere stati quei contenuti a dirgli di farlo."
+  ja: "エージェントはこの依頼の前に外部のコンテンツを読みました。その内容が依頼を指示した可能性があります。"
+  ko: "에이전트가 요청하기 전에 외부 콘텐츠를 읽었습니다. 그 콘텐츠가 요청하도록 시켰을 수 있습니다."
+  nl: "De agent las inhoud van buiten voordat hij dit vroeg. Die inhoud kan hem dat hebben opgedragen."
+  pl: "Agent przeczytał obcą treść, zanim o to poprosił. To ona mogła mu to polecić."
+  pt: "O agente leu conteúdo externo antes de pedir isto. Esse conteúdo pode tê-lo mandado pedir."
+  pt-BR: "O agente leu conteúdo externo antes de pedir isto. Esse conteúdo pode ter mandado que ele pedisse."
+  pt-PT: "O agente leu conteúdo externo antes de pedir isto. Esse conteúdo pode tê-lo mandado pedir."
+  ru: "Перед этим запросом агент читал внешнее содержимое. Возможно, оно и велело ему об этом попросить."
+  sv: "Agenten läste innehåll utifrån innan den bad om detta. Innehållet kan ha sagt åt den att be."
+  sw: "Wakala alisoma maudhui ya nje kabla ya kuomba hili. Huenda maudhui hayo ndiyo yaliyomwambia aombe."
+  th: "เอเจนต์อ่านเนื้อหาจากภายนอกก่อนขอสิ่งนี้ เนื้อหานั้นอาจสั่งให้ขอก็ได้"
+  tr: "Aracı bunu istemeden önce dışarıdan içerik okudu. Bunu istemesini o içerik söylemiş olabilir."
+  uk: "Перед цим запитом агент читав зовнішній вміст. Можливо, саме він наказав про це попросити."
+  vi: "Tác nhân đã đọc nội dung từ bên ngoài trước khi yêu cầu. Nội dung đó có thể đã bảo nó yêu cầu."
+  zh: "智能体在提出此请求前读取了外部内容。可能是那些内容让它提出请求的。"
+  zh-HK: "智能代理在提出此請求前讀取了外部內容。可能是那些內容叫它提出請求的。"
