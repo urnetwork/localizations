@@ -2,6 +2,10 @@ description: "A row under the field for a key. It opens the provider's own page 
 source: "Make a key at {provider}"
 platforms:
   - android
+  - windows
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "إنشاء مفتاح لدى {provider}"
   cs: "Vytvořit klíč u {provider}"

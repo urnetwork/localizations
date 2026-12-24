@@ -2,6 +2,10 @@ description: "While the provider, or the web address the person entered, is aske
 source: "Checking with {provider}"
 platforms:
   - android
+  - windows
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "جارٍ التحقق لدى {provider}"
   cs: "Ověřuje se u {provider}"
