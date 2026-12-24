@@ -1,10 +1,11 @@
 description: "Burner's indexer setup (B10 in DESIGN-UI.md): the row that opens the cloud setup wizard (CL1), to make an indexer or an enclave in the person's own Google Cloud or AWS account."
 source: "In your own cloud"
 platforms:
-  - android
   - linux
-  - windows
+  - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "في سحابتك الخاصة"

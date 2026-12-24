@@ -1,9 +1,11 @@
 description: "Android Bot T9 and T2. Join the exact active session shown."
 source: "Join"
 platforms:
+  - linux
   - android
   - windows
   - apple
+  - site
 table: Sidecar
 localizations:
   ar: "انضمام"

@@ -1,6 +1,7 @@
 description: "Agent status reported as offline by the agent service."
 source: "Offline"
 platforms:
+  - linux
   - android
   - windows
   - apple

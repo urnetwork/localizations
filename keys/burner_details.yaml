@@ -1,10 +1,11 @@
 description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. A row that opens the email's technical lines, such as From and To."
 source: "Details"
 platforms:
-  - android
   - linux
-  - windows
+  - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "التفاصيل"
