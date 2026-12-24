@@ -1,7 +1,10 @@
 description: "A button in the Bot tab (DESIGN-UI.md). A button that switches the thing above it on."
 source: "Turn on"
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "تشغيل"
   cs: "Zapnout"

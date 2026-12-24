@@ -1,7 +1,10 @@
 description: "The Bot tab's programs screens (T13 to T18, T25 and T27 in DESIGN-UI.md): saved sets of AI agents, tools and limits that the member starts, schedules, reviews and shares. Sharing a program publicly: today the link answers only while one of the member's devices is online. This says when that ends: once a public list of programs has its own copy."
 source: "Once a public index has a copy, the link works without your devices."
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "بمجرد أن تصبح لدى فهرس عام نسخة، يعمل الرابط من دون أجهزتك."
   cs: "Jakmile bude mít kopii veřejný index, odkaz bude fungovat i bez vašich zařízení."

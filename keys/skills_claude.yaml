@@ -1,7 +1,10 @@
 description: "Android personal skill review, claude."
 source: "Anthropic does not support this model in Claude Code. Sidecar tests it each release."
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا تدعم Anthropic هذا النموذج في Claude Code. يختبره Sidecar في كل إصدار."
   cs: "Anthropic tento model v Claude Code nepodporuje. Sidecar jej testuje při každém vydání."

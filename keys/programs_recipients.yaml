@@ -1,8 +1,11 @@
 description: "Android Programs, T13 through T18. Recipients"
 source: "Recipients"
 platforms:
+  - linux
   - android
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "المستلمون"
   cs: "Příjemci"

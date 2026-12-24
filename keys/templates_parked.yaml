@@ -1,7 +1,10 @@
 description: "The Bot tab's program templates (T50 to T53 in DESIGN-UI.md): ready made programs, their reviewed start, their updates and their measured results. A fix a program made is not merged by itself, because something changed while it worked. The member has to read it."
 source: "Its branch waits to be read: the program or a file changed meanwhile."
 platforms:
+  - linux
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "فرعه في انتظار أن تقرأه: تغيّر البرنامج أو أحد الملفات في هذه الأثناء."
   cs: "Jeho větev čeká na přečtení: program nebo některý soubor se mezitím změnil."

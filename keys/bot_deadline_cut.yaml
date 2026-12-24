@@ -1,6 +1,7 @@
 description: "The Bot tab shows the run's deadline. A step moved out of the first pass because it did not fit."
 source: "{step} moved to later"
 platforms:
+  - linux
   - android
   - windows
   - apple
