@@ -2,6 +2,8 @@ description: "Team, domains (TM9). A verified domain whose DNS records are gone;
 source: "DNS records missing. Dropped {time}."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: time
     type: string

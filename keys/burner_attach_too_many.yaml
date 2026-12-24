@@ -2,6 +2,8 @@ description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the f
 source: "{name} isn’t attached. The maximum number of files is {count}."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: name
     type: string

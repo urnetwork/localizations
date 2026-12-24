@@ -2,6 +2,8 @@ description: "The approval of the person's own new device, in a network of their
 source: "Whoever has that device can then read your mail, passwords and bot sessions."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "عندها يستطيع من يملك ذلك الجهاز قراءة بريدك وكلمات مرورك وجلسات البوت."
   cs: "Kdo má to zařízení, bude pak moct číst vaši poštu, hesla a relace bota."

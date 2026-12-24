@@ -2,6 +2,8 @@ description: "Bridge (BR2), this device. Title over its ports before the person 
 source: "Other devices don’t see these ports until you confirm them."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "لا ترى الأجهزة الأخرى هذه المنافذ حتى تؤكدها."
   cs: "Ostatní zařízení tyto porty neuvidí, dokud je nepotvrdíte."
