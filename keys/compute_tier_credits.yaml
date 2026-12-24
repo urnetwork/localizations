@@ -8,9 +8,9 @@ placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "{amount} وحدة رصيد"
+  ar: "وحدات الحوسبة: {amount}"
   cs: "Kredity · {amount}"
-  de: "{amount} Guthabenpunkte"
+  de: "{amount} Rechenpunkte"
   el: "{amount} μονάδες"
   en: "{amount} credits"
   es: "{amount} créditos"
@@ -31,7 +31,7 @@ localizations:
   pt-PT: "{amount} créditos"
   ru: "Кредитов · {amount}"
   sv: "{amount} krediter"
-  sw: "Salio la vitengo {amount}"
+  sw: "Vitengo {amount} vya ukokotoaji"
   th: "{amount} เครดิต"
   tr: "{amount} kredi"
   uk: "Кредитів · {amount}"
