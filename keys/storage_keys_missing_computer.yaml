@@ -2,7 +2,6 @@ description: "Account, Storage, on a computer whose files were restored from a b
 source: "This computer’s storage came back from its backup, but its keys didn’t. Your recovery brings them back; without it, this storage can’t be read."
 platforms:
   - apple
-  - windows
   - linux
 table: Sidecar
 localizations:
