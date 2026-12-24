@@ -1,6 +1,7 @@
 description: "Android account plans and the Google AI connection screen. Antigravity {version} {version} is the version of Antigravity."
 source: "Antigravity {version}"
 platforms:
+  - linux
   - android
 placeholders:
   - name: version
