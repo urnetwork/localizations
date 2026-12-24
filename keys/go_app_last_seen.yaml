@@ -2,6 +2,7 @@ description: "Android Go apps (T13, T76 in DESIGN-UI.md): small programs a perso
 source: "As of {time}"
 platforms:
   - android
+  - windows
 placeholders:
   - name: time
     type: string

@@ -2,6 +2,7 @@ description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person wri
 source: "{name} asks again the next time it needs this."
 platforms:
   - android
+  - windows
 placeholders:
   - name: name
     type: string
