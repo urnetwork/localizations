@@ -1,0 +1,42 @@
+description: "A list of mail in the Burner tab (B4 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. A note in the Trash folder, whose messages are erased for good after 30 days there. They are not erased now, because the clock of the named device, which receives the mail, is set to a time in the future. The person can set it right on that device."
+source: "Messages stay in Trash longer than 30 days: the clock of {device} is ahead. Set it to the right time there."
+platforms:
+  - android
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تبقى الرسائل في المهملات أكثر من 30 يومًا: ساعة {device} متقدمة. اضبطها هناك على الوقت الصحيح."
+  cs: "Zprávy zůstávají v koši déle než 30 dní: hodiny zařízení {device} jdou napřed. Nastavte na něm správný čas."
+  de: "Nachrichten bleiben länger als 30 Tage im Papierkorb: Die Uhr von {device} geht vor. Stelle sie dort auf die richtige Zeit."
+  el: "Τα μηνύματα μένουν στον Κάδο πάνω από 30 ημέρες: το ρολόι της συσκευής {device} πηγαίνει μπροστά. Ρυθμίστε εκεί τη σωστή ώρα."
+  en: "Messages stay in Trash longer than 30 days: the clock of {device} is ahead. Set it to the right time there."
+  es: "Los mensajes siguen en la papelera más de 30 días: el reloj de {device} está adelantado. Ponlo en hora allí."
+  es-419: "Los mensajes siguen en la papelera más de 30 días: el reloj de {device} está adelantado. Ponlo en hora allí."
+  es-MX: "Los mensajes siguen en la papelera más de 30 días: el reloj de {device} está adelantado. Ponlo en hora allí."
+  fa: "پیام‌ها بیش از ۳۰ روز در زباله‌دان می‌مانند: ساعت {device} جلو است. آن را در همان دستگاه روی زمان درست تنظیم کنید."
+  fr: "Des messages restent dans la corbeille plus de 30 jours : l’horloge de {device} avance. Réglez-la à la bonne heure sur cet appareil."
+  he: "הודעות נשארות באשפה יותר מ-30 יום: השעון של {device} מקדים. יש לכוון אותו שם לשעה הנכונה."
+  hi: "संदेश 30 दिनों से ज़्यादा ट्रैश में रह रहे हैं: {device} की घड़ी आगे है। उसे वहाँ सही समय पर सेट करें।"
+  id: "Pesan tetap di Sampah lebih dari 30 hari: jam {device} terlalu cepat. Atur ke waktu yang benar di sana."
+  it: "I messaggi restano nel cestino più di 30 giorni: l’orologio di {device} è avanti. Impostalo lì sull’ora giusta."
+  ja: "メールが30日を過ぎてもゴミ箱に残っています。{device}の時計が進んでいます。そのデバイスで正しい時刻に合わせてください。"
+  ko: "메시지가 30일이 지나도 휴지통에 남아 있습니다. {device}의 시계가 앞서 있습니다. 해당 기기에서 올바른 시간으로 맞추세요."
+  nl: "Berichten blijven langer dan 30 dagen in de prullenbak: de klok van {device} loopt voor. Zet hem daar op de juiste tijd."
+  pl: "Wiadomości zostają w koszu dłużej niż 30 dni: zegar urządzenia {device} się spieszy. Ustaw na nim właściwą godzinę."
+  pt: "As mensagens ficam no lixo mais de 30 dias: o relógio de {device} está adiantado. Acerte-o nesse dispositivo."
+  pt-BR: "As mensagens ficam na lixeira por mais de 30 dias: o relógio de {device} está adiantado. Ajuste para a hora certa nesse dispositivo."
+  pt-PT: "As mensagens ficam no lixo mais de 30 dias: o relógio de {device} está adiantado. Acerte-o nesse dispositivo."
+  ru: "Письма остаются в корзине дольше 30 дней: часы устройства {device} спешат. Установите на нём правильное время."
+  sv: "Meddelanden ligger kvar i papperskorgen längre än 30 dagar: klockan på {device} går före. Ställ den rätt där."
+  sw: "Ujumbe unabaki kwenye Tupio zaidi ya siku 30: saa ya {device} iko mbele. Iweke huko kwenye wakati sahihi."
+  th: "ข้อความอยู่ในถังขยะนานกว่า 30 วัน เพราะนาฬิกาของ {device} เดินเร็วไป โปรดตั้งเวลาบนอุปกรณ์นั้นให้ถูกต้อง"
+  tr: "İletiler 30 günden uzun süre çöp kutusunda kalıyor: {device} cihazının saati ileri. O cihazda doğru saate ayarlayın."
+  uk: "Листи лишаються в кошику довше ніж 30 днів: годинник пристрою {device} поспішає. Установіть на ньому правильний час."
+  vi: "Thư nằm trong Thùng rác quá 30 ngày: đồng hồ của {device} chạy nhanh. Hãy đặt lại đúng giờ trên thiết bị đó."
+  zh: "邮件在回收站中停留超过 30 天：{device} 的时钟快了。请在该设备上将其调到正确时间。"
+  zh-HK: "郵件在垃圾桶停留超過 30 日：{device} 的時鐘快了。請在該裝置調校至正確時間。"
