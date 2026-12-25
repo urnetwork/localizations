@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours."
+source: "Not in the team: {value}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "ليس في الفريق: {value}"
+  cs: "Není v týmu: {value}"
+  de: "Nicht im Team: {value}"
+  el: "Δεν είναι στην ομάδα: {value}"
+  en: "Not in the team: {value}"
+  es: "No está en el equipo: {value}"
+  es-419: "No está en el equipo: {value}"
+  es-MX: "No está en el equipo: {value}"
+  fa: "در تیم نیست: {value}"
+  fr: "Pas dans l’équipe : {value}"
+  he: "לא בצוות: {value}"
+  hi: "टीम में नहीं: {value}"
+  id: "Tidak ada di tim: {value}"
+  it: "Non è nel team: {value}"
+  ja: "チームにいません: {value}"
+  ko: "팀에 없는 사람: {value}"
+  nl: "Niet in het team: {value}"
+  pl: "Nie w zespole: {value}"
+  pt: "Não está na equipa: {value}"
+  pt-BR: "Não está na equipe: {value}"
+  pt-PT: "Não está na equipa: {value}"
+  ru: "Не в команде: {value}"
+  sv: "Inte i teamet: {value}"
+  sw: "Hayuko katika timu: {value}"
+  th: "ไม่อยู่ในทีม: {value}"
+  tr: "Ekipte değil: {value}"
+  uk: "Не в команді: {value}"
+  vi: "Không có trong nhóm: {value}"
+  zh: "不在团队中：{value}"
+  zh-HK: "不在團隊中：{value}"
