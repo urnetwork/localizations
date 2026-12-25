@@ -1,0 +1,43 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. In place of Take back, where another device of the person's is the only one that can end the approval."
+source: "Take this back on {device}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "اسحبها من {device}."
+  cs: "Odvolejte to na zařízení {device}."
+  de: "Nimm das auf {device} zurück."
+  el: "Ανακαλέστε την από τη συσκευή {device}."
+  en: "Take this back on {device}."
+  es: "Retírala en {device}."
+  es-419: "Retírala en {device}."
+  es-MX: "Retírala en {device}."
+  fa: "این را در {device} پس بگیرید."
+  fr: "Retirez-la sur {device}."
+  he: "אפשר לבטל את זה במכשיר {device}."
+  hi: "इसे {device} पर वापस लें।"
+  id: "Tarik kembali ini di {device}."
+  it: "Revocala su {device}."
+  ja: "{device}で取り消してください。"
+  ko: "{device}에서 철회하세요."
+  nl: "Trek dit in op {device}."
+  pl: "Cofnij to na urządzeniu {device}."
+  pt: "Retire-a em {device}."
+  pt-BR: "Retire-a em {device}."
+  pt-PT: "Retire-a em {device}."
+  ru: "Отзовите это на устройстве {device}."
+  sv: "Ta tillbaka det på {device}."
+  sw: "Iondoe kwenye {device}."
+  th: "เพิกถอนรายการนี้บน {device}"
+  tr: "Bunu {device} üzerinde geri al."
+  uk: "Відкличте це на пристрої {device}."
+  vi: "Hãy thu hồi mục này trên {device}."
+  zh: "请在 {device} 上收回。"
+  zh-HK: "請在 {device} 上收回。"
