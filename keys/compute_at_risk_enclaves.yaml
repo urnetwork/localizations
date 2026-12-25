@@ -14,12 +14,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "سيتوقف {count} إنكليف إذا نفد الرصيد"
-    one: "سيتوقف إنكليف واحد إذا نفد الرصيد"
-    two: "سيتوقف إنكليفان إذا نفد الرصيد"
-    few: "ستتوقف {count} إنكليفات إذا نفد الرصيد"
-    many: "سيتوقف {count} إنكليفًا إذا نفد الرصيد"
-    other: "سيتوقف {count} إنكليف إذا نفد الرصيد"
+    zero: "ستتوقف {count} بيئة معزولة إذا نفد الرصيد"
+    one: "ستتوقف بيئة معزولة واحدة إذا نفد الرصيد"
+    two: "ستتوقف بيئتان معزولتان إذا نفد الرصيد"
+    few: "ستتوقف {count} بيئات معزولة إذا نفد الرصيد"
+    many: "ستتوقف {count} بيئة معزولة إذا نفد الرصيد"
+    other: "ستتوقف {count} بيئة معزولة إذا نفد الرصيد"
   cs:
     one: "Když dojde zůstatek, zastaví se {count} enkláva"
     few: "Když dojde zůstatek, zastaví se {count} enklávy"
@@ -29,8 +29,8 @@ localizations:
     one: "{count} Enklave würde anhalten, wenn das Guthaben aufgebraucht ist"
     other: "{count} Enklaven würden anhalten, wenn das Guthaben aufgebraucht ist"
   el:
-    one: "{count} enclave θα σταματούσε αν εξαντληθεί το υπόλοιπο"
-    other: "{count} enclaves θα σταματούσαν αν εξαντληθεί το υπόλοιπο"
+    one: "{count} θύλακας θα σταματούσε αν εξαντληθεί το υπόλοιπο"
+    other: "{count} θύλακες θα σταματούσαν αν εξαντληθεί το υπόλοιπο"
   en:
     one: "{count} enclave would stop if the balance runs out"
     other: "{count} enclaves would stop if the balance runs out"
@@ -58,7 +58,7 @@ localizations:
     one: "बैलेंस खत्म होने पर {count} एन्क्लेव रुक जाएगा"
     other: "बैलेंस खत्म होने पर {count} एन्क्लेव रुक जाएंगे"
   id:
-    other: "{count} enclave akan berhenti jika saldo habis"
+    other: "{count} enklave akan berhenti jika saldo habis"
   it:
     one: "{count} enclave si fermerebbe se il saldo si esaurisce"
     other: "{count} enclave si fermerebbero se il saldo si esaurisce"
@@ -95,17 +95,17 @@ localizations:
     one: "Enclave {count} ingesimama salio likiisha"
     other: "Enclave {count} zingesimama salio likiisha"
   th:
-    other: "enclave {count} รายการจะหยุดทำงานหากยอดคงเหลือหมด"
+    other: "เอนเคลฟ {count} รายการจะหยุดทำงานหากยอดคงเหลือหมด"
   tr:
-    one: "Bakiye biterse {count} enclave durur"
-    other: "Bakiye biterse {count} enclave durur"
+    one: "Bakiye biterse {count} enklav durur"
+    other: "Bakiye biterse {count} enklav durur"
   uk:
     one: "{count} анклав зупиниться, якщо баланс закінчиться"
     few: "{count} анклави зупиняться, якщо баланс закінчиться"
     many: "{count} анклавів зупиняться, якщо баланс закінчиться"
     other: "{count} анклава зупиняться, якщо баланс закінчиться"
   vi:
-    other: "{count} enclave sẽ dừng nếu hết số dư"
+    other: "{count} vùng bảo mật sẽ dừng nếu hết số dư"
   zh:
     other: "余额用尽时将停止 {count} 个飞地"
   zh-HK:
