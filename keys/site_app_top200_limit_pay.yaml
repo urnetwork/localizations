@@ -1,11 +1,11 @@
-description: "App top200 limits: a spot pays only while the validator steers, in proportion to EMA score and not rank; the head channel is 3% of miner emission through epoch 12 and 5% from epoch 13, capture the flag's first, when the providers' tenth is split pool 4/10, CTF 1/10, head 5/10 (sn CAPTURETHEFLAG.md §2.1)"
-source: "A spot pays only while the SN25 validator steers its weights, and in proportion to your score, not your rank. All selected fleets share one channel: 3% of miner emission through epoch 12, and 5% from epoch 13."
+description: "App top200 limits: a spot pays only while the validator steers, in proportion to EMA score and not rank; the head channel is 3% of miner emission until capture the flag's first epoch (fixed by its signed settlement amendment) and 5% from it, when the providers' tenth is split pool 4/10, CTF 1/10, head 5/10 (sn CAPTURETHEFLAG.md §2.1)"
+source: "A spot pays only while the SN25 validator steers its weights, and in proportion to your score, not your rank. All selected fleets share one channel: 3% of miner emission until capture the flag starts, and 5% from then on."
 platforms:
   - site
 localizations:
-  ar: "لا يدرّ المقعد أرباحًا إلا ما دام مدقِّق SN25 يوجّه أوزانه، وبما يتناسب مع نتيجتك لا مع ترتيبك. تتقاسم جميع الأساطيل المختارة قناة واحدة: 3% من إصدار المعدِّنين حتى الحقبة 12 ضمنًا، و5% بدءًا من الحقبة 13."
-  de: "Ein Platz zahlt nur, solange der SN25-Validator seine Gewichte steuert, und zwar im Verhältnis zu deinem Score, nicht zu deinem Rang. Alle ausgewählten Flotten teilen sich einen Kanal: 3 % der Miner-Emission bis einschließlich Epoche 12 und 5 % ab Epoche 13."
-  en: "A spot pays only while the SN25 validator steers its weights, and in proportion to your score, not your rank. All selected fleets share one channel: 3% of miner emission through epoch 12, and 5% from epoch 13."
-  es: "Un puesto solo paga mientras el validador de SN25 dirige sus pesos, y lo hace en proporción a tu puntuación, no a tu posición. Todas las flotas seleccionadas comparten un canal: el 3 % de la emisión de mineros hasta la época 12 incluida, y el 5 % a partir de la época 13."
-  ru: "Место приносит выплаты, только пока валидатор SN25 управляет своими весами, и пропорционально вашему баллу, а не месту в рейтинге. Все выбранные парки делят один канал: 3 % эмиссии майнеров по эпоху 12 включительно и 5 % начиная с эпохи 13."
-  zh: "席位只有在 SN25 验证者调整权重时才有收益，并按您的分数而非排名分配。所有入选的设备群共享一个通道：截至第 12 个纪元（含）为矿工释放量的 3%，从第 13 个纪元起为 5%。"
+  ar: "لا يدرّ المقعد أرباحًا إلا ما دام مدقِّق SN25 يوجّه أوزانه، وبما يتناسب مع نتيجتك لا مع ترتيبك. تتقاسم جميع الأساطيل المختارة قناة واحدة: 3% من إصدار المعدِّنين حتى انطلاق «الاستيلاء على العلم»، و5% منذ ذلك الحين."
+  de: "Ein Platz zahlt nur, solange der SN25-Validator seine Gewichte steuert, und zwar im Verhältnis zu deinem Score, nicht zu deinem Rang. Alle ausgewählten Flotten teilen sich einen Kanal: 3 % der Miner-Emission bis zum Start von Capture the Flag und 5 % ab dann."
+  en: "A spot pays only while the SN25 validator steers its weights, and in proportion to your score, not your rank. All selected fleets share one channel: 3% of miner emission until capture the flag starts, and 5% from then on."
+  es: "Un puesto solo paga mientras el validador de SN25 dirige sus pesos, y lo hace en proporción a tu puntuación, no a tu posición. Todas las flotas seleccionadas comparten un canal: el 3 % de la emisión de mineros hasta que empiece Captura la bandera, y el 5 % a partir de entonces."
+  ru: "Место приносит выплаты, только пока валидатор SN25 управляет своими весами, и пропорционально вашему баллу, а не месту в рейтинге. Все выбранные парки делят один канал: 3 % эмиссии майнеров до запуска «Захвата флага» и 5 % с этого момента."
+  zh: "席位只有在 SN25 验证者调整权重时才有收益，并按您的分数而非排名分配。所有入选的设备群共享一个通道：夺旗启动之前为矿工释放量的 3%，启动后为 5%。"

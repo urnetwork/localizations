@@ -33,8 +33,8 @@ test("every locale of the customer limits carries their numbers", () => {
 		site_app_top200_limit_timing: [/\b3\b/, /\b7\b/],
 		site_app_top200_limit_republish: [/\b14\b/],
 		site_app_top200_limit_commitment_age: [/\b14\b/],
-		// the head channel: 3% through epoch 12, 5% from epoch 13, capture the flag's first (sn CAPTURETHEFLAG.md §2.1)
-		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /\b12\b/, /\b13\b/],
+		// the head channel: 3% until capture the flag starts, 5% from then on (sn CAPTURETHEFLAG.md §2.1)
+		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /capture the flag|captura la bandera|захват\S* флага|夺旗|الاستيلاء على العلم/i],
 	};
 	for (const [id, patterns] of Object.entries(limits)) {
 		assert.ok(all[id], `${id} is in the store`);
@@ -49,6 +49,13 @@ test("no locale of the pay limit names an α amount, which goes stale", () => {
 	const key = all.site_app_top200_limit_pay;
 	for (const locale of SITE_LOCALES) assert.doesNotMatch(key.localizations[locale], /α/, locale);
 	assert.doesNotMatch(key.source, /α/);
+});
+
+test("no locale of the pay limit names an epoch: the start has moved before", () => {
+	const key = all.site_app_top200_limit_pay;
+	for (const text of [key.source, ...SITE_LOCALES.map((locale) => key.localizations[locale])]) {
+		assert.deepEqual(text.match(/\d+/g), ["25", "3", "5"], text); // SN25, 3% and 5%
+	}
 });
 
 test("every locale of the authority line names both flags verbatim", () => {
