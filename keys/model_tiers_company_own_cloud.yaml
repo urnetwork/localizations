@@ -1,0 +1,14 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. In the list of who a tier covers: a machine in the person's own account with a cloud. {company} is its name, as in 'Your own Google Cloud'."
+source: "Your own %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  en: "Your own {company}"

@@ -1,0 +1,14 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. Why a company of a tier that is on isn't used: the network is billed in the European Economic Area or the United Kingdom. {company} is its name."
+source: "%@ is off in the EEA and the UK, because we don't know who owns its machines. Your network's owner can allow it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  en: "{company} is off in the EEA and the UK, because we don't know who owns its machines. Your network's owner can allow it."

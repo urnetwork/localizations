@@ -1,0 +1,14 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. In the list of who a tier covers: the company that answers web searches. {company} is its name, as in 'Web search by Parallel'."
+source: "Web search by %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  en: "Web search by {company}"
