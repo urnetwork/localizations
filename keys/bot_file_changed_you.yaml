@@ -1,0 +1,43 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. The person changed it on this device. {time} is an age or a day, such as \"5 minutes ago\"."
+source: "Changed {time} by you"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "غيّرته {time}"
+  cs: "Změněno vámi {time}"
+  de: "{time} von dir geändert"
+  el: "Άλλαξε {time} από εσάς"
+  en: "Changed {time} by you"
+  es: "Lo modificaste {time}"
+  es-419: "Lo modificaste {time}"
+  es-MX: "Lo modificaste {time}"
+  fa: "شما آن را {time} تغییر دادید"
+  fr: "Modifié {time} par vous"
+  he: "שונה {time} על ידך"
+  hi: "{time} आपने बदला"
+  id: "Diubah {time} oleh Anda"
+  it: "Modificato {time} da te"
+  ja: "{time} にあなたが変更"
+  ko: "{time} 내가 변경함"
+  nl: "{time} door jou gewijzigd"
+  pl: "Zmieniono przez ciebie {time}"
+  pt: "Alterado {time} por você"
+  pt-BR: "Alterado {time} por você"
+  pt-PT: "Alterado {time} por si"
+  ru: "Изменено вами {time}"
+  sv: "Ändrad {time} av dig"
+  sw: "Ulibadilisha {time}"
+  th: "คุณเปลี่ยนเมื่อ {time}"
+  tr: "Siz değiştirdiniz: {time}"
+  uk: "Змінено вами {time}"
+  vi: "Bạn thay đổi {time}"
+  zh: "你更改于 {time}"
+  zh-HK: "你更改於 {time}"
