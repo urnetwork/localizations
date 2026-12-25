@@ -1,0 +1,14 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under storage_move_turn_on_title and over the list of devices. Nobody could say yet whether one of them has the key of a folder that the lost device brought. {device} is the name of the lost device."
+source: "Each of these may have the key to folders from {device}. Turn each one on for a few minutes, or remove those that won’t come back. Then try again."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Each of these may have the key to folders from {device}. Turn each one on for a few minutes, or remove those that won’t come back. Then try again."
