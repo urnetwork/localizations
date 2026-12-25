@@ -1,0 +1,16 @@
+description: "Go apps (T74 in DESIGN-UI.md): the question before a Go app takes connections from the network’s devices. {name} is the Go app, {thing} a name in the person’s network, like tcp/5000/notes."
+source: "{name} wants to take connections at {thing}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  en: "{name} wants to take connections at {thing}."

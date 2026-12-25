@@ -1,0 +1,14 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under what the move waits for, while a repo is closed on this device meanwhile. \"Then\" is when the move goes on. {name} is the repo’s name."
+source: "Changes to {name} wait until then. You can read it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Changes to {name} wait until then. You can read it."
