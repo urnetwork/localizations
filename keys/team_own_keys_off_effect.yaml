@@ -1,0 +1,39 @@
+description: "Team (TM1), the switch that lets the people of a team run AI agents on a key from their own account at an AI provider, such as OpenAI. What turning it off does. An agent's request to a model that is already running isn't cut off."
+source: "An agent that runs on a member’s own key stops before its next request to a model. Members keep their keys, and can use them again once you turn this on."
+platforms:
+  - android
+  - windows
+  - apple
+  - linux
+table: Sidecar
+localizations:
+  ar: "يتوقف الوكيل الذي يعمل بمفتاح عضو قبل طلبه التالي إلى نموذج. يحتفظ الأعضاء بمفاتيحهم، ويمكنهم استخدامها مجددًا عندما تشغّل هذا الإعداد."
+  cs: "Agent, který běží s klíčem člena, se zastaví před dalším požadavkem na model. Klíče členům zůstanou a můžou je znovu použít, až to zapnete."
+  de: "Ein Agent, der mit dem Schlüssel eines Mitglieds läuft, hält vor seiner nächsten Anfrage an ein Modell an. Die Mitglieder behalten ihre Schlüssel und können sie wieder nutzen, sobald du das einschaltest."
+  el: "Ένας πράκτορας που εκτελείται με κλειδί μέλους σταματά πριν από το επόμενο αίτημά του σε μοντέλο. Τα μέλη κρατούν τα κλειδιά τους και μπορούν να τα χρησιμοποιήσουν ξανά μόλις το ενεργοποιήσετε."
+  en: "An agent that runs on a member’s own key stops before its next request to a model. Members keep their keys, and can use them again once you turn this on."
+  es: "Un agente que funciona con la clave de un miembro se detiene antes de su siguiente solicitud a un modelo. Los miembros conservan sus claves y pueden volver a usarlas cuando actives esto."
+  es-419: "Un agente que funciona con la clave de un miembro se detiene antes de su siguiente solicitud a un modelo. Los miembros conservan sus claves y pueden volver a usarlas cuando actives esto."
+  es-MX: "Un agente que funciona con la clave de un miembro se detiene antes de su siguiente solicitud a un modelo. Los miembros conservan sus claves y pueden volver a usarlas cuando actives esto."
+  fa: "عاملی که با کلید یک عضو اجرا می‌شود، پیش از درخواست بعدی‌اش به مدل متوقف می‌شود. کلیدها نزد اعضا می‌مانند و وقتی این را روشن کنید دوباره می‌توانند از آن‌ها استفاده کنند."
+  fr: "Un agent qui utilise la clé d’un membre s’arrête avant sa prochaine requête à un modèle. Les membres gardent leurs clés et pourront les réutiliser quand vous réactiverez ce réglage."
+  he: "סוכן שפועל עם מפתח של חבר נעצר לפני הבקשה הבאה שלו למודל. המפתחות נשארים אצל החברים, ואפשר יהיה להשתמש בהם שוב אחרי הפעלת ההגדרה."
+  hi: "किसी सदस्य की कुंजी से चलने वाला एजेंट मॉडल को अपने अगले अनुरोध से पहले रुक जाता है। सदस्यों की कुंजियाँ उनके पास रहती हैं और इसे चालू करने पर वे उन्हें फिर इस्तेमाल कर सकते हैं।"
+  id: "Agen yang berjalan dengan kunci anggota berhenti sebelum permintaan berikutnya ke model. Anggota tetap memiliki kunci mereka dan dapat memakainya lagi setelah Anda mengaktifkan ini."
+  it: "Un agente che usa la chiave di un membro si ferma prima della sua prossima richiesta a un modello. I membri conservano le chiavi e potranno usarle di nuovo quando riattiverai questa opzione."
+  ja: "メンバーのキーで動いているエージェントは、モデルへの次のリクエストの前に停止します。キーはメンバーの手元に残り、これをオンにすればまた使えます。"
+  ko: "구성원의 키로 실행 중인 에이전트는 모델에 다음 요청을 보내기 전에 중지됩니다. 키는 구성원에게 그대로 남으며, 이 설정을 켜면 다시 사용할 수 있습니다."
+  nl: "Een agent die op de sleutel van een lid draait, stopt vóór zijn volgende verzoek aan een model. Leden houden hun sleutels en kunnen ze weer gebruiken zodra je dit aanzet."
+  pl: "Agent działający na kluczu członka zatrzyma się przed następnym zapytaniem do modelu. Członkowie zachowują klucze i mogą ich znów używać, gdy to włączysz."
+  pt: "Um agente que usa a chave de um membro para antes do seu próximo pedido a um modelo. Os membros mantêm as suas chaves e podem voltar a usá-las quando ativar esta opção."
+  pt-BR: "Um agente que usa a chave de um membro para antes da próxima solicitação a um modelo. Os membros continuam com suas chaves e podem usá-las de novo quando você ativar esta opção."
+  pt-PT: "Um agente que usa a chave de um membro para antes do seu próximo pedido a um modelo. Os membros mantêm as suas chaves e podem voltar a usá-las quando ativar esta opção."
+  ru: "Агент, который работает с ключом участника, остановится перед следующим запросом к модели. Ключи остаются у участников, и ими снова можно будет пользоваться, когда вы это включите."
+  sv: "En agent som körs med en medlems nyckel stannar före sin nästa förfrågan till en modell. Medlemmarna behåller sina nycklar och kan använda dem igen när du slår på detta."
+  sw: "Wakala anayetumia ufunguo wa mwanachama husimama kabla ya ombi lake linalofuata kwa modeli. Wanachama hubaki na funguo zao na wanaweza kuzitumia tena ukiwasha hili."
+  th: "เอเจนต์ที่ทำงานด้วยคีย์ของสมาชิกจะหยุดก่อนส่งคำขอถัดไปไปยังโมเดล สมาชิกยังมีคีย์ของตัวเองและใช้ได้อีกเมื่อคุณเปิดการตั้งค่านี้"
+  tr: "Bir üyenin anahtarıyla çalışan ajan, modele göndereceği bir sonraki istekten önce durur. Anahtarlar üyelerde kalır ve bunu açtığınızda yeniden kullanılabilir."
+  uk: "Агент, який працює з ключем учасника, зупиниться перед наступним запитом до моделі. Ключі залишаються в учасників, і ними знову можна буде користуватися, коли ви це ввімкнете."
+  vi: "Tác tử chạy bằng khóa của thành viên sẽ dừng trước yêu cầu tiếp theo tới mô hình. Thành viên vẫn giữ khóa của họ và dùng lại được khi bạn bật mục này."
+  zh: "使用成员密钥运行的智能体会在向模型发出下一次请求之前停止。成员仍保留自己的密钥，重新开启后可以继续使用。"
+  zh-HK: "使用成員金鑰執行的智能體會在向模型發出下一次請求之前停止。成員仍保留自己的金鑰，重新開啟後可以繼續使用。"

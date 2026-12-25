@@ -1,0 +1,44 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. This device is sending it now, and uploads about this much to do it. {size} is an amount of data such as 12 MB."
+source: "Sending… About {size} to upload."
+deprecated:
+  - windows
+platforms:
+  - android
+  - linux
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "جارٍ الإرسال… سيُرفع نحو {size}."
+  cs: "Odesílání… Nahraje se asi {size}."
+  de: "Wird gesendet … Etwa {size} werden hochgeladen."
+  el: "Γίνεται αποστολή… Θα μεταφορτωθούν περίπου {size}."
+  en: "Sending… About {size} to upload."
+  es: "Enviando… Se subirán unos {size}."
+  es-419: "Enviando… Se subirán unos {size}."
+  es-MX: "Enviando… Se subirán unos {size}."
+  fa: "در حال ارسال… حدود {size} بارگذاری می‌شود."
+  fr: "Envoi en cours… Environ {size} à transférer."
+  he: "בשליחה… יועלו בערך {size}."
+  hi: "भेजा जा रहा है… लगभग {size} अपलोड होगा।"
+  id: "Mengirim… Sekitar {size} akan diunggah."
+  it: "Invio in corso… Circa {size} da caricare."
+  ja: "送信中… 約 {size} をアップロードします。"
+  ko: "보내는 중… 약 {size}를 업로드합니다."
+  nl: "Wordt verzonden… Ongeveer {size} te uploaden."
+  pl: "Wysyłanie… Do przesłania około {size}."
+  pt: "A enviar… Cerca de {size} para carregar."
+  pt-BR: "Enviando… Cerca de {size} de upload."
+  pt-PT: "A enviar… Cerca de {size} para carregar."
+  ru: "Отправляется… Будет выгружено около {size}."
+  sv: "Skickas… Ungefär {size} att ladda upp."
+  sw: "Inatumwa… Takriban {size} za kupakia."
+  th: "กำลังส่ง… จะอัปโหลดประมาณ {size}"
+  tr: "Gönderiliyor… Yaklaşık {size} yüklenecek."
+  uk: "Надсилається… Буде вивантажено близько {size}."
+  vi: "Đang gửi… Sẽ tải lên khoảng {size}."
+  zh: "正在发送… 需上传约 {size}。"
+  zh-HK: "正在傳送… 需上載約 {size}。"

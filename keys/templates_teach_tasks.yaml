@@ -1,0 +1,45 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: how many tasks were found for the library: from pull requests that were merged and use it, and the person's own files. Two numbers."
+source: "{count} tasks from merged pull requests that use it, {count2} of your own"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: count2
+    type: int
+localizations:
+  ar: "المهام: {count} من طلبات سحب مدمجة تستخدمها، و{count2} من مهامك"
+  cs: "Úlohy: {count} ze začleněných žádostí, které ji používají, {count2} vašich"
+  de: "{count} Aufgaben aus übernommenen Pull-Requests, die sie nutzen, {count2} eigene"
+  el: "Εργασίες: {count} από συγχωνευμένα αιτήματα έλξης που τη χρησιμοποιούν, {count2} δικές σας"
+  en: "{count} tasks from merged pull requests that use it, {count2} of your own"
+  es: "{count} tareas de solicitudes de incorporación fusionadas que la usan y {count2} tuyas"
+  es-419: "{count} tareas de solicitudes de incorporación fusionadas que la usan y {count2} tuyas"
+  es-MX: "{count} tareas de solicitudes de incorporación fusionadas que la usan y {count2} tuyas"
+  fa: "{count} وظیفه از درخواست‌های ادغام پذیرفته‌شده که از آن استفاده می‌کنند، {count2} وظیفه از خودتان"
+  fr: "Tâches : {count} issues de demandes de fusion acceptées qui l’utilisent, {count2} de vous"
+  he: "משימות: {count} מבקשות משיכה שמוזגו ומשתמשות בה, {count2} משלך"
+  hi: "इसका उपयोग करने वाले मर्ज किए गए पुल अनुरोधों से {count} कार्य, आपके अपने {count2}"
+  id: "{count} tugas dari pull request yang sudah digabung dan memakainya, {count2} dari Anda"
+  it: "Attività: {count} da pull request unite che la usano, {count2} tue"
+  ja: "これを使うマージ済みプルリクエストから {count} 件、自分で追加したタスク {count2} 件"
+  ko: "이를 사용하는 병합된 풀 리퀘스트의 작업 {count}개, 직접 추가한 작업 {count2}개"
+  nl: "{count} taken uit samengevoegde pull-requests die ze gebruiken, {count2} van jezelf"
+  pl: "Zadania: {count} ze scalonych próśb, które jej używają, {count2} własnych"
+  pt: "Tarefas: {count} de pedidos de integração aceites que a usam, {count2} suas"
+  pt-BR: "Tarefas: {count} de pedidos de integração mesclados que a usam, {count2} suas"
+  pt-PT: "Tarefas: {count} de pedidos de integração aceites que a usam, {count2} suas"
+  ru: "Задачи: {count} из принятых запросов на слияние, где она используется, {count2} ваших"
+  sv: "{count} uppgifter från sammanslagna pull requests som använder det, {count2} egna"
+  sw: "Kazi {count} kutoka maombi ya kuunganisha yaliyokubaliwa yanayoitumia, {count2} zako"
+  th: "{count} งานจากคำขอดึงที่ผสานแล้วซึ่งใช้ไลบรารีนี้ และ {count2} งานของคุณเอง"
+  tr: "Onu kullanan birleştirilmiş çekme isteklerinden {count} görev, kendi eklediğiniz {count2} görev"
+  uk: "Завдання: {count} з прийнятих запитів на злиття, де вона використовується, {count2} ваших"
+  vi: "{count} tác vụ từ các yêu cầu kéo đã hợp nhất có dùng thư viện này, {count2} tác vụ của bạn"
+  zh: "{count} 个任务来自使用它的已合并拉取请求，{count2} 个由你添加"
+  zh-HK: "{count} 項工作來自使用它的已合併提取要求，{count2} 項由你加入"
