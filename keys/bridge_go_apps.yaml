@@ -1,0 +1,43 @@
+description: "Bridge (BR1 and BR2 in DESIGN-UI.md), the person's own private network: their devices and what runs on them. A line under a device: the apps written in Go that run there now. Go is the programming language, keep the name. {names} are their names with commas, and at the end bridge_holds_more where some are left out."
+source: "Go apps: {names}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  ar: "تطبيقات Go: {names}"
+  cs: "Aplikace v Go: {names}"
+  de: "Go-Apps: {names}"
+  el: "Εφαρμογές Go: {names}"
+  en: "Go apps: {names}"
+  es: "Apps de Go: {names}"
+  es-419: "Apps de Go: {names}"
+  es-MX: "Apps de Go: {names}"
+  fa: "برنامه‌های Go: {names}"
+  fr: "Applis Go : {names}"
+  he: "אפליקציות Go: {names}"
+  hi: "Go ऐप्स: {names}"
+  id: "Aplikasi Go: {names}"
+  it: "App Go: {names}"
+  ja: "Go アプリ: {names}"
+  ko: "Go 앱: {names}"
+  nl: "Go-apps: {names}"
+  pl: "Aplikacje Go: {names}"
+  pt: "Apps em Go: {names}"
+  pt-BR: "Apps em Go: {names}"
+  pt-PT: "Apps em Go: {names}"
+  ru: "Приложения на Go: {names}"
+  sv: "Go-appar: {names}"
+  sw: "Programu za Go: {names}"
+  th: "แอป Go: {names}"
+  tr: "Go uygulamaları: {names}"
+  uk: "Застосунки на Go: {names}"
+  vi: "Ứng dụng Go: {names}"
+  zh: "Go 应用：{names}"
+  zh-HK: "Go 應用程式：{names}"
