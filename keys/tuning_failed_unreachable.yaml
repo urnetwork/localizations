@@ -1,0 +1,41 @@
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.9 and 55.16), showing another computer of the person: that computer didn't answer an action (Start, Continue, Stop, Use these settings), so nobody knows yet whether it was done. {device} is its name."
+source: "{device} isn’t answering. It may have been done anyway. Look at it again before you try once more."
+platforms:
+  - android
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "{device} لا يستجيب. ربما نُفّذ الإجراء رغم ذلك، فراجعه مرة أخرى قبل إعادة المحاولة."
+  cs: "{device} neodpovídá. Možná se to přesto provedlo. Než to zkusíte znovu, podívejte se na to."
+  de: "{device} antwortet nicht. Vielleicht wurde es trotzdem ausgeführt. Sieh es dir noch einmal an, bevor du es wieder versuchst."
+  el: "Η συσκευή {device} δεν απαντά. Μπορεί να έγινε παρ’ όλα αυτά. Δείτε το ξανά πριν δοκιμάσετε πάλι."
+  en: "{device} isn’t answering. It may have been done anyway. Look at it again before you try once more."
+  es: "{device} no responde. Puede que se haya hecho de todos modos. Míralo de nuevo antes de volver a intentarlo."
+  es-419: "{device} no responde. Es posible que se haya hecho de todos modos. Revísalo de nuevo antes de volver a intentarlo."
+  es-MX: "{device} no responde. Es posible que se haya hecho de todos modos. Revísalo de nuevo antes de volver a intentarlo."
+  fa: "{device} پاسخ نمی‌دهد. شاید با این حال انجام شده باشد. پیش از تلاش دوباره، نگاهش کنید."
+  fr: "{device} ne répond pas. L’action a peut-être été effectuée malgré tout. Vérifiez avant de réessayer."
+  he: "אין מענה מהמכשיר {device}. ייתכן שהפעולה בוצעה בכל זאת. יש לבדוק שוב לפני ניסיון נוסף."
+  hi: "{device} जवाब नहीं दे रहा है। हो सकता है यह फिर भी हो गया हो। दोबारा कोशिश करने से पहले इसे फिर से देखें।"
+  id: "{device} tidak merespons. Mungkin tetap sudah dilakukan. Lihat lagi sebelum mencoba sekali lagi."
+  it: "{device} non risponde. Potrebbe essere stato fatto comunque. Ricontrolla prima di riprovare."
+  ja: "{device} が応答していません。それでも実行された可能性があります。もう一度試す前に、確認してください。"
+  ko: "{device}에서 응답이 없습니다. 그래도 실행되었을 수 있습니다. 다시 시도하기 전에 확인하세요."
+  nl: "{device} reageert niet. Misschien is het toch gebeurd. Bekijk het opnieuw voordat je het nog eens probeert."
+  pl: "{device} nie odpowiada. Mimo to mogło zostać to wykonane. Sprawdź, zanim spróbujesz ponownie."
+  pt: "{device} não está a responder. Pode ter sido feito mesmo assim. Veja novamente antes de voltar a tentar."
+  pt-BR: "{device} não está respondendo. Pode ter sido feito mesmo assim. Veja novamente antes de tentar outra vez."
+  pt-PT: "{device} não está a responder. Pode ter sido feito mesmo assim. Veja novamente antes de voltar a tentar."
+  ru: "{device} не отвечает. Возможно, действие всё же выполнено. Проверьте, прежде чем пробовать снова."
+  sv: "{device} svarar inte. Det kan ha gjorts ändå. Titta på det igen innan du försöker på nytt."
+  sw: "{device} haijibu. Huenda imefanyika hata hivyo. Iangalie tena kabla ya kujaribu tena."
+  th: "{device} ไม่ตอบสนอง อาจดำเนินการไปแล้วก็ได้ โปรดดูอีกครั้งก่อนลองใหม่"
+  tr: "{device} yanıt vermiyor. Yine de yapılmış olabilir. Yeniden denemeden önce bir daha bakın."
+  uk: "{device} не відповідає. Можливо, дію все ж виконано. Перевірте, перш ніж пробувати знову."
+  vi: "{device} không phản hồi. Có thể việc này vẫn đã được thực hiện. Hãy xem lại trước khi thử lần nữa."
+  zh: "{device} 无响应。操作可能仍已执行。请先重新查看，再重试。"
+  zh-HK: "{device} 沒有回應。操作可能仍已執行。請先重新查看，再重試。"

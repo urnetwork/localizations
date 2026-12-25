@@ -1,0 +1,41 @@
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.9 and 55.16), showing another computer of the person: it runs a version that is too old to be asked for its tunings from here. {device} is its name."
+source: "Update URnetwork on {device} to tune models there."
+platforms:
+  - android
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "حدّث URnetwork على {device} لضبط النماذج عليه."
+  cs: "Chcete-li tam ladit modely, aktualizujte URnetwork na zařízení {device}."
+  de: "Aktualisiere URnetwork auf {device}, um dort Modelle abzustimmen."
+  el: "Ενημερώστε το URnetwork στη συσκευή {device} για να βελτιστοποιείτε μοντέλα εκεί."
+  en: "Update URnetwork on {device} to tune models there."
+  es: "Actualiza URnetwork en {device} para ajustar modelos allí."
+  es-419: "Actualiza URnetwork en {device} para ajustar modelos allí."
+  es-MX: "Actualiza URnetwork en {device} para ajustar modelos allí."
+  fa: "برای تنظیم مدل‌ها در {device}، URnetwork را در آن به‌روزرسانی کنید."
+  fr: "Mettez URnetwork à jour sur {device} pour y optimiser des modèles."
+  he: "כדי לכוונן שם מודלים, עדכנו את URnetwork במכשיר {device}."
+  hi: "वहाँ मॉडल ट्यून करने के लिए {device} पर URnetwork अपडेट करें।"
+  id: "Perbarui URnetwork di {device} untuk menyetel model di sana."
+  it: "Aggiorna URnetwork su {device} per ottimizzare i modelli lì."
+  ja: "{device} でモデルをチューニングするには、そのデバイスの URnetwork を更新してください。"
+  ko: "모델을 튜닝하려면 {device}에서 URnetwork를 업데이트하세요."
+  nl: "Werk URnetwork op {device} bij om daar modellen af te stemmen."
+  pl: "Zaktualizuj URnetwork na urządzeniu {device}, aby dostrajać na nim modele."
+  pt: "Atualize o URnetwork em {device} para afinar modelos lá."
+  pt-BR: "Atualize o URnetwork em {device} para ajustar modelos lá."
+  pt-PT: "Atualize o URnetwork em {device} para afinar modelos lá."
+  ru: "Обновите URnetwork на устройстве {device}, чтобы подстраивать там модели."
+  sv: "Uppdatera URnetwork på {device} för att finjustera modeller där."
+  sw: "Sasisha URnetwork kwenye {device} ili kurekebisha modeli huko."
+  th: "อัปเดต URnetwork บน {device} เพื่อปรับแต่งโมเดลที่นั่น"
+  tr: "Orada modellere ince ayar yapmak için {device} cihazında URnetwork’ü güncelleyin."
+  uk: "Оновіть URnetwork на пристрої {device}, щоб підбирати там налаштування моделей."
+  vi: "Hãy cập nhật URnetwork trên {device} để tinh chỉnh mô hình tại đó."
+  zh: "请更新 {device} 上的 URnetwork，以便在其上调优模型。"
+  zh-HK: "請更新 {device} 上的 URnetwork，以便在其上調校模型。"

@@ -1,0 +1,41 @@
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.9 and 55.16), showing another computer of the person: who pays for the calls of a tuning: nobody. {device} is that computer's name."
+source: "The model runs on {device}, so its calls cost nothing."
+platforms:
+  - android
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يعمل النموذج على {device}، لذلك لا تكلّف استدعاءاته شيئًا."
+  cs: "Model běží na zařízení {device}, takže jeho volání nic nestojí."
+  de: "Das Modell läuft auf {device}, daher kosten seine Aufrufe nichts."
+  el: "Το μοντέλο εκτελείται στη συσκευή {device}, άρα οι κλήσεις του δεν κοστίζουν τίποτα."
+  en: "The model runs on {device}, so its calls cost nothing."
+  es: "El modelo funciona en {device}, así que sus llamadas no cuestan nada."
+  es-419: "El modelo funciona en {device}, así que sus llamadas no cuestan nada."
+  es-MX: "El modelo funciona en {device}, así que sus llamadas no cuestan nada."
+  fa: "مدل روی {device} اجرا می‌شود، پس فراخوانی‌هایش هزینه‌ای ندارد."
+  fr: "Le modèle s’exécute sur {device}, ses appels ne coûtent donc rien."
+  he: "המודל פועל במכשיר {device}, ולכן הקריאות שלו לא עולות דבר."
+  hi: "मॉडल {device} पर चलता है, इसलिए इसके कॉल मुफ़्त हैं।"
+  id: "Model berjalan di {device}, jadi panggilannya gratis."
+  it: "Il modello funziona su {device}, quindi le chiamate non costano nulla."
+  ja: "モデルは {device} で動作するため、呼び出しは無料です。"
+  ko: "모델이 {device}에서 실행되므로 호출 비용이 없습니다."
+  nl: "Het model draait op {device}, dus de aanroepen kosten niets."
+  pl: "Model działa na urządzeniu {device}, więc wywołania nic nie kosztują."
+  pt: "O modelo funciona em {device}, por isso as chamadas não custam nada."
+  pt-BR: "O modelo funciona em {device}, então as chamadas não custam nada."
+  pt-PT: "O modelo funciona em {device}, por isso as chamadas não custam nada."
+  ru: "Модель работает на устройстве {device}, поэтому её вызовы бесплатны."
+  sv: "Modellen körs på {device}, så anropen kostar inget."
+  sw: "Modeli huendeshwa kwenye {device}, kwa hivyo miito yake haigharimu chochote."
+  th: "โมเดลทำงานบน {device} การเรียกใช้จึงไม่มีค่าใช้จ่าย"
+  tr: "Model {device} cihazında çalışıyor, bu yüzden çağrıları ücretsiz."
+  uk: "Модель працює на пристрої {device}, тому її виклики безкоштовні."
+  vi: "Mô hình chạy trên {device} nên các lệnh gọi không tốn phí."
+  zh: "模型在 {device} 上运行，因此调用不花钱。"
+  zh-HK: "模型在 {device} 上執行，因此呼叫不用錢。"
