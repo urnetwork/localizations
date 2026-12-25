@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours."
+source: "The team knows no such network: {value}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "لا يعرف الفريق شبكة كهذه: {value}"
+  cs: "Tým nezná takovou síť: {value}"
+  de: "Das Team kennt kein solches Netzwerk: {value}"
+  el: "Η ομάδα δεν γνωρίζει τέτοιο δίκτυο: {value}"
+  en: "The team knows no such network: {value}"
+  es: "El equipo no conoce esta red: {value}"
+  es-419: "El equipo no conoce esta red: {value}"
+  es-MX: "El equipo no conoce esta red: {value}"
+  fa: "تیم چنین شبکه‌ای را نمی‌شناسد: {value}"
+  fr: "L’équipe ne connaît pas ce réseau : {value}"
+  he: "הצוות לא מכיר רשת כזו: {value}"
+  hi: "टीम ऐसे किसी नेटवर्क को नहीं जानती: {value}"
+  id: "Tim tidak mengenal jaringan ini: {value}"
+  it: "Il team non conosce questa rete: {value}"
+  ja: "チームはこのネットワークを認識していません: {value}"
+  ko: "팀이 모르는 네트워크: {value}"
+  nl: "Het team kent dit netwerk niet: {value}"
+  pl: "Zespół nie zna takiej sieci: {value}"
+  pt: "A equipa não conhece esta rede: {value}"
+  pt-BR: "A equipe não conhece esta rede: {value}"
+  pt-PT: "A equipa não conhece esta rede: {value}"
+  ru: "Команда не знает такой сети: {value}"
+  sv: "Teamet känner inte till något sådant nätverk: {value}"
+  sw: "Timu haijui mtandao huu: {value}"
+  th: "ทีมไม่รู้จักเครือข่ายนี้: {value}"
+  tr: "Ekip böyle bir ağ bilmiyor: {value}"
+  uk: "Команда не знає такої мережі: {value}"
+  vi: "Nhóm không biết mạng này: {value}"
+  zh: "团队不知道此网络：{value}"
+  zh-HK: "團隊不知道此網絡：{value}"

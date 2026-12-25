@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Under the rules. The policy can hold tests of itself; a save that fails one isn’t made."
+source: "Tests that run before each save: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "الاختبارات التي تُجرى قبل كل حفظ: {count}"
+  cs: "Testy, které běží před každým uložením: {count}"
+  de: "Tests, die vor jedem Speichern laufen: {count}"
+  el: "Δοκιμές που εκτελούνται πριν από κάθε αποθήκευση: {count}"
+  en: "Tests that run before each save: {count}"
+  es: "Pruebas que se ejecutan antes de cada guardado: {count}"
+  es-419: "Pruebas que se ejecutan antes de cada guardado: {count}"
+  es-MX: "Pruebas que se ejecutan antes de cada guardado: {count}"
+  fa: "آزمون‌هایی که پیش از هر ذخیره اجرا می‌شوند: {count}"
+  fr: "Tests exécutés avant chaque enregistrement : {count}"
+  he: "בדיקות שרצות לפני כל שמירה: {count}"
+  hi: "हर बार सहेजने से पहले चलने वाली जाँचें: {count}"
+  id: "Pengujian yang dijalankan sebelum setiap penyimpanan: {count}"
+  it: "Test eseguiti prima di ogni salvataggio: {count}"
+  ja: "保存のたびに実行されるテスト: {count}"
+  ko: "저장할 때마다 먼저 실행되는 테스트: {count}"
+  nl: "Tests die vóór elke keer opslaan draaien: {count}"
+  pl: "Testy uruchamiane przed każdym zapisem: {count}"
+  pt: "Testes executados antes de cada gravação: {count}"
+  pt-BR: "Testes executados antes de cada salvamento: {count}"
+  pt-PT: "Testes executados antes de cada gravação: {count}"
+  ru: "Проверки перед каждым сохранением: {count}"
+  sv: "Tester som körs före varje sparning: {count}"
+  sw: "Majaribio yanayoendeshwa kabla ya kila kuhifadhi: {count}"
+  th: "การทดสอบที่ทำงานก่อนบันทึกทุกครั้ง: {count}"
+  tr: "Her kayıttan önce çalışan testler: {count}"
+  uk: "Перевірки перед кожним збереженням: {count}"
+  vi: "Số kiểm tra chạy trước mỗi lần lưu: {count}"
+  zh: "每次保存前运行的测试：{count}"
+  zh-HK: "每次儲存前執行的測試：{count}"

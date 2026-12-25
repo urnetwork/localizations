@@ -1,0 +1,42 @@
+description: "A team’s own roles in the apps (TM5 and TM6 in DESIGN-UI.md): a name for people and devices, with the access that rules give it and the rights to manage that it can have. On that sheet, under a person’s address. A list of rights follows."
+source: "Gets: {rights}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: rights
+    type: string
+localizations:
+  ar: "يحصل على: {rights}"
+  cs: "Získá: {rights}"
+  de: "Bekommt: {rights}"
+  el: "Αποκτά: {rights}"
+  en: "Gets: {rights}"
+  es: "Recibe: {rights}"
+  es-419: "Recibe: {rights}"
+  es-MX: "Recibe: {rights}"
+  fa: "می‌گیرد: {rights}"
+  fr: "Reçoit : {rights}"
+  he: "מתווסף: {rights}"
+  hi: "मिलेगा: {rights}"
+  id: "Mendapat: {rights}"
+  it: "Riceve: {rights}"
+  ja: "得る権限: {rights}"
+  ko: "얻음: {rights}"
+  nl: "Krijgt: {rights}"
+  pl: "Dostaje: {rights}"
+  pt: "Recebe: {rights}"
+  pt-BR: "Recebe: {rights}"
+  pt-PT: "Recebe: {rights}"
+  ru: "Получит: {rights}"
+  sv: "Får: {rights}"
+  sw: "Anapata: {rights}"
+  th: "ได้รับ: {rights}"
+  tr: "Kazanır: {rights}"
+  uk: "Отримає: {rights}"
+  vi: "Nhận: {rights}"
+  zh: "获得：{rights}"
+  zh-HK: "獲得：{rights}"
