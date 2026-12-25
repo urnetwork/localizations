@@ -1,0 +1,45 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. It was less than a minute ago. {name} is an AI agent or a person, {device} is the device's name."
+source: "Changed just now by {name} on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "تغيّر الآن بواسطة {name} على {device}"
+  cs: "Změněno právě teď, autor: {name}, zařízení: {device}"
+  de: "Gerade eben von {name} auf {device} geändert"
+  el: "Άλλαξε μόλις τώρα από {name} στη συσκευή {device}"
+  en: "Changed just now by {name} on {device}"
+  es: "Modificado ahora mismo por {name} en {device}"
+  es-419: "Modificado ahora mismo por {name} en {device}"
+  es-MX: "Modificado ahora mismo por {name} en {device}"
+  fa: "همین حالا توسط {name} در {device} تغییر کرد"
+  fr: "Modifié à l’instant par {name} sur {device}"
+  he: "שונה ממש עכשיו על ידי {name} ב-{device}"
+  hi: "अभी {name} ने {device} पर बदला"
+  id: "Baru saja diubah oleh {name} di {device}"
+  it: "Modificato proprio ora da {name} su {device}"
+  ja: "たった今 {name} が {device} で変更"
+  ko: "방금 {name}이(가) {device}에서 변경함"
+  nl: "Zojuist gewijzigd door {name} op {device}"
+  pl: "Zmieniono przed chwilą, autor: {name}, urządzenie: {device}"
+  pt: "Alterado agora mesmo por {name} em {device}"
+  pt-BR: "Alterado agora mesmo por {name} em {device}"
+  pt-PT: "Alterado agora mesmo por {name} em {device}"
+  ru: "Изменено только что, автор: {name}, устройство: {device}"
+  sv: "Ändrad alldeles nyss av {name} på {device}"
+  sw: "Imebadilishwa sasa hivi na {name} kwenye {device}"
+  th: "{name} เพิ่งเปลี่ยนบน {device}"
+  tr: "{device} cihazında az önce {name} tarafından değiştirildi"
+  uk: "Змінено щойно, автор: {name}, пристрій: {device}"
+  vi: "{name} vừa thay đổi trên {device}"
+  zh: "{name} 刚刚更改，设备：{device}"
+  zh-HK: "{name} 剛剛更改，裝置：{device}"

@@ -1,0 +1,43 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. It was less than a minute ago. {name} is an AI agent or a person."
+source: "Changed just now by {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تغيّر الآن بواسطة {name}"
+  cs: "Změněno právě teď, autor: {name}"
+  de: "Gerade eben von {name} geändert"
+  el: "Άλλαξε μόλις τώρα από {name}"
+  en: "Changed just now by {name}"
+  es: "Modificado ahora mismo por {name}"
+  es-419: "Modificado ahora mismo por {name}"
+  es-MX: "Modificado ahora mismo por {name}"
+  fa: "همین حالا توسط {name} تغییر کرد"
+  fr: "Modifié à l’instant par {name}"
+  he: "שונה ממש עכשיו על ידי {name}"
+  hi: "अभी {name} ने बदला"
+  id: "Baru saja diubah oleh {name}"
+  it: "Modificato proprio ora da {name}"
+  ja: "たった今 {name} が変更"
+  ko: "방금 {name}이(가) 변경함"
+  nl: "Zojuist gewijzigd door {name}"
+  pl: "Zmieniono przed chwilą, autor: {name}"
+  pt: "Alterado agora mesmo por {name}"
+  pt-BR: "Alterado agora mesmo por {name}"
+  pt-PT: "Alterado agora mesmo por {name}"
+  ru: "Изменено только что, автор: {name}"
+  sv: "Ändrad alldeles nyss av {name}"
+  sw: "Imebadilishwa sasa hivi na {name}"
+  th: "{name} เพิ่งเปลี่ยน"
+  tr: "Az önce {name} tarafından değiştirildi"
+  uk: "Змінено щойно, автор: {name}"
+  vi: "{name} vừa thay đổi"
+  zh: "{name} 刚刚更改"
+  zh-HK: "{name} 剛剛更改"
