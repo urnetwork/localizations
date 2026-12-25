@@ -1,0 +1,40 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On the page: what the rule leaves alone, whatever the model says. Categories are Burner's addresses for one purpose each, and groups are shared inboxes."
+source: "It never touches mail from people, receipts, sign-in codes, categories or groups."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  ar: "لا تمس أبدًا بريد الأشخاص ولا الإيصالات ولا رموز تسجيل الدخول ولا الفئات ولا المجموعات."
+  cs: "Nikdy se nedotkne pošty od lidí, účtenek, přihlašovacích kódů, kategorií ani skupin."
+  de: "E-Mails von Menschen, Belege, Anmeldecodes, Kategorien und Gruppen rührt sie nie an."
+  el: "Δεν αγγίζει ποτέ αλληλογραφία από ανθρώπους, αποδείξεις, κωδικούς σύνδεσης, κατηγορίες ή ομάδες."
+  en: "It never touches mail from people, receipts, sign-in codes, categories or groups."
+  es: "Nunca toca el correo de personas, los recibos, los códigos de inicio de sesión, las categorías ni los grupos."
+  es-419: "Nunca toca el correo de personas, los recibos, los códigos de inicio de sesión, las categorías ni los grupos."
+  es-MX: "Nunca toca el correo de personas, los recibos, los códigos de inicio de sesión, las categorías ni los grupos."
+  fa: "هرگز به ایمیل افراد، رسیدها، کدهای ورود، دسته‌ها و گروه‌ها دست نمی‌زند."
+  fr: "Elle ne touche jamais aux e-mails de personnes, aux reçus, aux codes de connexion, aux catégories ni aux groupes."
+  he: "הוא אף פעם לא נוגע בדואר מאנשים, בקבלות, בקודי כניסה, בקטגוריות או בקבוצות."
+  hi: "यह लोगों के ईमेल, रसीदों, साइन-इन कोड, श्रेणियों या समूहों को कभी नहीं छूता।"
+  id: "Aturan ini tidak pernah menyentuh email dari orang, tanda terima, kode masuk, kategori, atau grup."
+  it: "Non tocca mai la posta di persone, le ricevute, i codici di accesso, le categorie o i gruppi."
+  ja: "個人からのメール、領収書、サインインコード、カテゴリ、グループには決して触れません。"
+  ko: "사람이 보낸 메일, 영수증, 로그인 코드, 카테고리, 그룹은 절대 건드리지 않습니다."
+  nl: "Mail van mensen, bonnen, inlogcodes, categorieën en groepen blijven altijd ongemoeid."
+  pl: "Nigdy nie rusza poczty od ludzi, potwierdzeń zakupu, kodów logowania, kategorii ani grup."
+  pt: "Nunca toca no correio de pessoas, em recibos, códigos de início de sessão, categorias ou grupos."
+  pt-BR: "Ela nunca mexe em e-mails de pessoas, recibos, códigos de login, categorias ou grupos."
+  pt-PT: "Nunca toca no correio de pessoas, em recibos, códigos de início de sessão, categorias ou grupos."
+  ru: "Письма от людей, чеки, коды входа, категории и группы правило никогда не трогает."
+  sv: "Den rör aldrig mejl från personer, kvitton, inloggningskoder, kategorier eller grupper."
+  sw: "Haigusi kamwe barua pepe za watu, risiti, misimbo ya kuingia, aina au vikundi."
+  th: "กฎนี้ไม่แตะอีเมลจากบุคคล ใบเสร็จ รหัสลงชื่อเข้าใช้ หมวดหมู่ หรือกลุ่มเลย"
+  tr: "Kişilerden gelen e-postalara, makbuzlara, oturum açma kodlarına, kategorilere ve gruplara asla dokunmaz."
+  uk: "Правило ніколи не чіпає листів від людей, чеків, кодів входу, категорій і груп."
+  vi: "Quy tắc không bao giờ đụng đến thư cá nhân, biên nhận, mã đăng nhập, danh mục hay nhóm."
+  zh: "它绝不会动个人来信、收据、登录验证码、类别或群组。"
+  zh-HK: "它絕不會動個人來信、收據、登入驗證碼、類別或群組。"
