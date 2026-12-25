@@ -1,0 +1,40 @@
+description: "Pending approvals, the page of a recovery that somebody started with an Owner’s recovery code, on a device that the same code let in earlier: either the Owner’s own device or that of a thief, which nobody can tell. Its Deny button doesn’t stop the recovery. It stands in place of the sentence on who can stop it. Deny is the button’s name in this app."
+source: "This device got in with the same recovery code, so denying doesn’t stop this recovery. The new device then also needs an admin’s signature. Another Owner can stop it."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "حصل هذا الجهاز على الوصول برمز الاسترداد نفسه، لذا لا يؤدي الرفض إلى إيقاف هذا الاسترداد. بعد الرفض يحتاج الجهاز الجديد أيضًا إلى توقيع أحد المشرفين. ويمكن لمالك آخر إيقافه."
+  cs: "Toto zařízení získalo přístup stejným kódem pro obnovu, takže zamítnutí tuto obnovu nezastaví. Nové zařízení pak bude potřebovat i podpis správce. Zastavit ji může jiný vlastník."
+  de: "Dieses Gerät hat mit demselben Wiederherstellungscode Zugang bekommen. Ablehnen stoppt diese Wiederherstellung deshalb nicht. Das neue Gerät braucht dann aber auch die Signatur eines Admins. Ein anderer Inhaber kann sie stoppen."
+  el: "Αυτή η συσκευή απέκτησε πρόσβαση με τον ίδιο κωδικό ανάκτησης, οπότε η απόρριψη δεν σταματά αυτή την ανάκτηση. Η νέα συσκευή θα χρειάζεται τότε και την υπογραφή ενός διαχειριστή. Άλλος ιδιοκτήτης μπορεί να τη σταματήσει."
+  en: "This device got in with the same recovery code, so denying doesn’t stop this recovery. The new device then also needs an admin’s signature. Another Owner can stop it."
+  es: "Este dispositivo obtuvo acceso con el mismo código de recuperación, así que denegarla no detiene esta recuperación. El dispositivo nuevo necesitará entonces también la firma de un administrador. Otro propietario puede detenerla."
+  es-419: "Este dispositivo obtuvo acceso con el mismo código de recuperación, así que denegarla no detiene esta recuperación. El dispositivo nuevo necesitará entonces también la firma de un administrador. Otro propietario puede detenerla."
+  es-MX: "Este dispositivo obtuvo acceso con el mismo código de recuperación, así que denegarla no detiene esta recuperación. El dispositivo nuevo necesitará entonces también la firma de un administrador. Otro propietario puede detenerla."
+  fa: "این دستگاه با همین کد بازیابی دسترسی پیدا کرده است، پس رد کردن این بازیابی را متوقف نمی‌کند. دستگاه جدید پس از آن به امضای یک مدیر هم نیاز دارد. مالک دیگری می‌تواند آن را متوقف کند."
+  fr: "Cet appareil a obtenu l’accès avec le même code de récupération : refuser n’arrête donc pas cette récupération. Le nouvel appareil aura alors aussi besoin de la signature d’un administrateur. Un autre propriétaire peut l’arrêter."
+  he: "המכשיר הזה קיבל גישה באמצעות אותו קוד שחזור, ולכן דחייה לא עוצרת את השחזור הזה. לאחר מכן המכשיר החדש יצטרך גם חתימה של מנהל. בעלים אחר יכול לעצור אותו."
+  hi: "इस डिवाइस को इसी रिकवरी कोड से एक्सेस मिला था, इसलिए अस्वीकार करने से यह रिकवरी नहीं रुकती। उसके बाद नए डिवाइस को किसी व्यवस्थापक के हस्ताक्षर की भी ज़रूरत होगी। कोई दूसरा मालिक इसे रोक सकता है।"
+  id: "Perangkat ini mendapat akses dengan kode pemulihan yang sama, jadi menolak tidak menghentikan pemulihan ini. Setelah itu perangkat baru juga memerlukan tanda tangan seorang admin. Pemilik lain dapat menghentikannya."
+  it: "Questo dispositivo ha avuto accesso con lo stesso codice di recupero, quindi rifiutare non ferma questo recupero. Al nuovo dispositivo servirà però anche la firma di un amministratore. Un altro proprietario può fermarlo."
+  ja: "このデバイスは同じ復元コードでアクセスを得たため、拒否してもこの復元は止まりません。拒否すると、新しいデバイスには管理者の署名も必要になります。別のオーナーなら復元を止められます。"
+  ko: "이 기기는 같은 복구 코드로 접근 권한을 얻었으므로 거부해도 이 복구가 중지되지 않습니다. 거부하면 새 기기에 관리자의 서명도 필요해집니다. 다른 소유자는 복구를 중지할 수 있습니다."
+  nl: "Dit apparaat heeft met dezelfde herstelcode toegang gekregen, dus weigeren stopt dit herstel niet. Het nieuwe apparaat heeft dan ook de handtekening van een beheerder nodig. Een andere eigenaar kan het stoppen."
+  pl: "To urządzenie dostało dostęp za pomocą tego samego kodu odzyskiwania, więc odrzucenie nie zatrzyma tego odzyskiwania. Nowe urządzenie będzie wtedy potrzebować też podpisu administratora. Inny właściciel może je zatrzymać."
+  pt: "Este dispositivo obteve acesso com o mesmo código de recuperação, por isso recusar não interrompe esta recuperação. O novo dispositivo passa então a precisar também da assinatura de um administrador. Outro proprietário pode interrompê-la."
+  pt-BR: "Este dispositivo obteve acesso com o mesmo código de recuperação, por isso negar não interrompe esta recuperação. O novo dispositivo passa então a precisar também da assinatura de um administrador. Outro proprietário pode interrompê-la."
+  pt-PT: "Este dispositivo obteve acesso com o mesmo código de recuperação, por isso recusar não interrompe esta recuperação. O novo dispositivo passa então a precisar também da assinatura de um administrador. Outro proprietário pode interrompê-la."
+  ru: "Это устройство получило доступ по тому же коду восстановления, поэтому отклонение не остановит это восстановление. Новому устройству тогда понадобится ещё и подпись администратора. Остановить восстановление может другой владелец."
+  sv: "Den här enheten fick tillgång med samma återställningskod, så att neka stoppar inte den här återställningen. Den nya enheten behöver då även en administratörs signatur. En annan ägare kan stoppa den."
+  sw: "Kifaa hiki kilipata ufikiaji kwa msimbo uleule wa urejeshaji, kwa hiyo kukataa hakusimamishi urejeshaji huu. Baada ya hapo kifaa kipya kitahitaji pia saini ya msimamizi. Mmiliki mwingine anaweza kuusimamisha."
+  th: "อุปกรณ์นี้เข้าถึงได้ด้วยรหัสกู้คืนเดียวกัน การปฏิเสธจึงไม่หยุดการกู้คืนนี้ แต่อุปกรณ์ใหม่จะต้องมีลายเซ็นของผู้ดูแลระบบด้วย เจ้าของคนอื่นหยุดการกู้คืนนี้ได้"
+  tr: "Bu cihaz aynı kurtarma koduyla erişim kazandı, bu yüzden reddetmek bu kurtarmayı durdurmaz. Reddederseniz yeni cihaz için bir yöneticinin imzası da gerekir. Başka bir sahip kurtarmayı durdurabilir."
+  uk: "Цей пристрій отримав доступ за тим самим кодом відновлення, тому відхилення не зупинить це відновлення. Новому пристрою тоді знадобиться ще й підпис адміністратора. Зупинити відновлення може інший власник."
+  vi: "Thiết bị này có quyền truy cập nhờ cùng mã khôi phục đó, nên việc từ chối không dừng lần khôi phục này. Khi đó thiết bị mới còn cần chữ ký của một quản trị viên. Một Chủ sở hữu khác có thể dừng việc này."
+  zh: "此设备是用同一个恢复码获得访问权限的，因此拒绝并不会停止这次恢复。拒绝后，新设备还需要一位管理员签名。另一位所有者可以停止恢复。"
+  zh-HK: "此裝置是以同一個復原碼獲得存取權的，因此拒絕並不會停止這次復原。拒絕後，新裝置還需要一位管理員簽署。另一位擁有人可以停止復原。"

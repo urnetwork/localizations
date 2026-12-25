@@ -14,8 +14,8 @@ placeholders:
     type: string
 localizations:
   ar: "تُضاف أيام {plan} حتى {date} إلى هذه الخطة."
-  cs: "Dny plánu {plan} do {date} se přičtou k tomuto plánu."
-  de: "Die Tage von {plan} bis {date} werden diesem Plan gutgeschrieben."
+  cs: "Dny tarifu {plan} do {date} se přičtou k tomuto tarifu."
+  de: "Die Tage von {plan} bis {date} werden diesem Tarif gutgeschrieben."
   el: "Οι ημέρες του {plan} έως {date} προστίθενται σε αυτό το πρόγραμμα."
   en: "{plan}’s days until {date} are added to this plan."
   es: "Los días de {plan} hasta el {date} se añaden a este plan."
@@ -31,10 +31,10 @@ localizations:
   ko: "{plan}의 {date}까지 남은 날이 이 요금제에 추가됩니다."
   nl: "De dagen van {plan} tot {date} komen bij dit abonnement."
   pl: "Dni planu {plan} do {date} zostaną dodane do tego planu."
-  pt: "Os dias de {plan} até {date} são adicionados a este plano."
+  pt: "Os dias do {plan} até {date} são adicionados a este plano."
   pt-BR: "Os dias de {plan} até {date} são adicionados a este plano."
   pt-PT: "Os dias do {plan} até {date} são adicionados a este plano."
-  ru: "Дни {plan} до {date} добавятся к этому плану."
+  ru: "Дни {plan} до {date} добавятся к этому тарифу."
   sv: "Dagarna i {plan} till {date} läggs till i den här planen."
   sw: "Siku za {plan} hadi {date} zinaongezwa kwenye mpango huu."
   th: "วันที่เหลือของ {plan} ถึง {date} จะเพิ่มเข้าในแพ็กเกจนี้"

@@ -5,6 +5,7 @@ platforms:
   - apple
   - linux
   - windows
+  - site
 table: Sidecar
 placeholders:
   - name: time
@@ -35,7 +36,7 @@ localizations:
   sv: "Körningen som var planerad till {time} misslyckades: den skulle ha överskridit din utgiftsgräns."
   sw: "Uendeshaji uliopangwa {time} umeshindwa: ungezidi kikomo chako cha matumizi."
   th: "การรันที่กำหนดไว้ {time} ล้มเหลว: จะเกินวงเงินใช้จ่ายของคุณ"
-  tr: "{time} için planlanan çalıştırma başarısız oldu: Harcama sınırını aşacaktı."
+  tr: "{time} için planlanan çalıştırma başarısız oldu: Harcama sınırınızı aşacaktı."
   uk: "Запуск, призначений на {time}, не вдався: він перевищив би ваш ліміт витрат."
   vi: "Lần chạy dự kiến lúc {time} thất bại: nó sẽ vượt quá hạn mức chi tiêu của bạn."
   zh: "原定 {time} 的运行失败：它会超出你的支出上限。"
