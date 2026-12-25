@@ -1,7 +1,8 @@
 description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Under an email's text. Pictures in it are not fetched from the web, since that would tell the sender it was read."
 source: "Shown as text. Loading images is coming soon."
-platforms:
+deprecated:
   - windows
+platforms:
   - site
   - apple
 table: Sidecar
