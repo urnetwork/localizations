@@ -1,0 +1,40 @@
+description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: a button that downloads the model that fits this device. The model's name and the download's size stand beside it. It then runs on this device and costs nothing."
+source: "Download a model to this device"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تنزيل نموذج إلى هذا الجهاز"
+  cs: "Stáhnout model do tohoto zařízení"
+  de: "Ein Modell auf dieses Gerät laden"
+  el: "Λήψη μοντέλου σε αυτή τη συσκευή"
+  en: "Download a model to this device"
+  es: "Descargar un modelo en este dispositivo"
+  es-419: "Descargar un modelo en este dispositivo"
+  es-MX: "Descargar un modelo en este dispositivo"
+  fa: "دانلود یک مدل در این دستگاه"
+  fr: "Télécharger un modèle sur cet appareil"
+  he: "הורדת מודל למכשיר הזה"
+  hi: "इस डिवाइस पर एक मॉडल डाउनलोड करें"
+  id: "Unduh model ke perangkat ini"
+  it: "Scarica un modello su questo dispositivo"
+  ja: "このデバイスにモデルをダウンロード"
+  ko: "이 기기에 모델 다운로드"
+  nl: "Een model op dit apparaat downloaden"
+  pl: "Pobierz model na to urządzenie"
+  pt: "Transferir um modelo para este dispositivo"
+  pt-BR: "Baixar um modelo neste dispositivo"
+  pt-PT: "Transferir um modelo para este dispositivo"
+  ru: "Скачать модель на это устройство"
+  sv: "Ladda ned en modell till den här enheten"
+  sw: "Pakua modeli kwenye kifaa hiki"
+  th: "ดาวน์โหลดโมเดลลงในอุปกรณ์นี้"
+  tr: "Bu cihaza bir model indir"
+  uk: "Завантажити модель на цей пристрій"
+  vi: "Tải một mô hình về thiết bị này"
+  zh: "将模型下载到此设备"
+  zh-HK: "將模型下載到此裝置"
