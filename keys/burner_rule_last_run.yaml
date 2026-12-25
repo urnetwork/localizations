@@ -1,0 +1,43 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On a rule that is on: when it last looked through the mail, on any of the person's devices. {time} is a time as the app writes it."
+source: "Last checked: {time}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر فحص: {time}"
+  cs: "Poslední kontrola: {time}"
+  de: "Zuletzt geprüft: {time}"
+  el: "Τελευταίος έλεγχος: {time}"
+  en: "Last checked: {time}"
+  es: "Última revisión: {time}"
+  es-419: "Última revisión: {time}"
+  es-MX: "Última revisión: {time}"
+  fa: "آخرین بررسی: {time}"
+  fr: "Dernière vérification : {time}"
+  he: "נבדק לאחרונה: {time}"
+  hi: "पिछली जाँच: {time}"
+  id: "Terakhir diperiksa: {time}"
+  it: "Ultimo controllo: {time}"
+  ja: "前回の確認：{time}"
+  ko: "마지막 확인: {time}"
+  nl: "Laatst gecontroleerd: {time}"
+  pl: "Ostatnie sprawdzenie: {time}"
+  pt: "Última verificação: {time}"
+  pt-BR: "Última verificação: {time}"
+  pt-PT: "Última verificação: {time}"
+  ru: "Последняя проверка: {time}"
+  sv: "Senast kontrollerat: {time}"
+  sw: "Ukaguzi wa mwisho: {time}"
+  th: "ตรวจล่าสุด: {time}"
+  tr: "Son kontrol: {time}"
+  uk: "Остання перевірка: {time}"
+  vi: "Kiểm tra lần cuối: {time}"
+  zh: "上次检查：{time}"
+  zh-HK: "上次檢查：{time}"

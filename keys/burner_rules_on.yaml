@@ -1,0 +1,112 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On the row Rules of Mail tools: how many rules are on. There is none of it for zero."
+source: "{count} on"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا قاعدة مفعّلة"
+    one: "قاعدة واحدة مفعّلة"
+    two: "قاعدتان مفعّلتان"
+    few: "{count} قواعد مفعّلة"
+    many: "{count} قاعدة مفعّلة"
+    other: "{count} قاعدة مفعّلة"
+  cs:
+    one: "{count} zapnuté"
+    few: "{count} zapnutá"
+    many: "{count} zapnutého"
+    other: "{count} zapnutých"
+  de:
+    one: "{count} an"
+    other: "{count} an"
+  el:
+    one: "{count} ενεργός"
+    other: "{count} ενεργοί"
+  en:
+    one: "{count} on"
+    other: "{count} on"
+  es:
+    one: "{count} activada"
+    other: "{count} activadas"
+  es-419:
+    one: "{count} activada"
+    other: "{count} activadas"
+  es-MX:
+    one: "{count} activada"
+    other: "{count} activadas"
+  fa:
+    one: "{count} روشن"
+    other: "{count} روشن"
+  fr:
+    one: "{count} activée"
+    other: "{count} activées"
+  he:
+    one: "כלל אחד פעיל"
+    two: "{count} פעילים"
+    many: "{count} פעילים"
+    other: "{count} פעילים"
+  hi:
+    one: "{count} चालू"
+    other: "{count} चालू"
+  id:
+    other: "{count} aktif"
+  it:
+    one: "{count} attiva"
+    other: "{count} attive"
+  ja:
+    other: "{count} 件オン"
+  ko:
+    other: "{count}개 켜짐"
+  nl:
+    one: "{count} aan"
+    other: "{count} aan"
+  pl:
+    one: "{count} włączona"
+    few: "{count} włączone"
+    many: "{count} włączonych"
+    other: "{count} włączonej"
+  pt:
+    one: "{count} ativada"
+    other: "{count} ativadas"
+  pt-BR:
+    one: "{count} ativada"
+    other: "{count} ativadas"
+  pt-PT:
+    one: "{count} ativada"
+    other: "{count} ativadas"
+  ru:
+    one: "{count} включено"
+    few: "{count} включено"
+    many: "{count} включено"
+    other: "{count} включено"
+  sv:
+    one: "{count} på"
+    other: "{count} på"
+  sw:
+    one: "{count} imewashwa"
+    other: "{count} zimewashwa"
+  th:
+    other: "เปิดอยู่ {count} กฎ"
+  tr:
+    one: "{count} açık"
+    other: "{count} açık"
+  uk:
+    one: "{count} увімкнено"
+    few: "{count} увімкнено"
+    many: "{count} увімкнено"
+    other: "{count} увімкнено"
+  vi:
+    other: "{count} đang bật"
+  zh:
+    other: "{count} 条已开启"
+  zh-HK:
+    other: "{count} 條已開啟"
