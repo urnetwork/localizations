@@ -1,0 +1,42 @@
+description: "Title of a question on the second device: the person removed {device} here once, but the network's list still has it."
+source: "{device} is still in your network"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لا يزال {device} في شبكتك"
+  cs: "Zařízení {device} je stále ve vaší síti"
+  de: "{device} ist noch in deinem Netzwerk"
+  el: "Η συσκευή {device} είναι ακόμη στο δίκτυό σας"
+  en: "{device} is still in your network"
+  es: "{device} sigue en tu red"
+  es-419: "{device} sigue en tu red"
+  es-MX: "{device} sigue en tu red"
+  fa: "{device} هنوز در شبکهٔ شماست"
+  fr: "{device} est toujours dans votre réseau"
+  he: "המכשיר {device} עדיין ברשת שלכם"
+  hi: "{device} अब भी आपके नेटवर्क में है"
+  id: "{device} masih ada di jaringan Anda"
+  it: "{device} è ancora nella tua rete"
+  ja: "{device} はまだネットワークにあります"
+  ko: "{device}이(가) 아직 네트워크에 있습니다"
+  nl: "{device} zit nog in je netwerk"
+  pl: "Urządzenie {device} jest nadal w Twojej sieci"
+  pt: "{device} ainda está na sua rede"
+  pt-BR: "{device} ainda está na sua rede"
+  pt-PT: "{device} ainda está na sua rede"
+  ru: "Устройство {device} всё ещё в вашей сети"
+  sv: "{device} finns kvar i ditt nätverk"
+  sw: "{device} bado kiko kwenye mtandao wako"
+  th: "{device} ยังอยู่ในเครือข่ายของคุณ"
+  tr: "{device} hâlâ ağınızda"
+  uk: "Пристрій {device} досі у вашій мережі"
+  vi: "{device} vẫn còn trong mạng của bạn"
+  zh: "{device} 仍在你的网络中"
+  zh-HK: "{device} 仍在你的網絡中"

@@ -1,0 +1,43 @@
+description: "On another device: the move failed."
+source: "The move stopped on {device}. Open URnetwork there to go on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "توقف النقل على {device}. افتح URnetwork هناك للمتابعة."
+  cs: "Přesun se zastavil na zařízení {device}. Pokud chcete pokračovat, otevřete tam URnetwork."
+  de: "Das Verschieben wurde auf {device} angehalten. Öffne URnetwork dort, um fortzufahren."
+  el: "Η μετακίνηση σταμάτησε στη συσκευή {device}. Ανοίξτε εκεί το URnetwork για να συνεχίσει."
+  en: "The move stopped on {device}. Open URnetwork there to go on."
+  es: "El traslado se detuvo en {device}. Abre URnetwork allí para continuar."
+  es-419: "El traslado se detuvo en {device}. Abre URnetwork allí para continuar."
+  es-MX: "El traslado se detuvo en {device}. Abre URnetwork allí para continuar."
+  fa: "انتقال روی {device} متوقف شد. برای ادامه، URnetwork را آنجا باز کنید."
+  fr: "Le déplacement s’est arrêté sur {device}. Ouvrez-y URnetwork pour continuer."
+  he: "ההעברה נעצרה במכשיר {device}. פתחו שם את URnetwork כדי להמשיך."
+  hi: "ले जाना {device} पर रुक गया। आगे बढ़ने के लिए वहाँ URnetwork खोलें।"
+  id: "Pemindahan berhenti di {device}. Buka URnetwork di sana untuk melanjutkan."
+  it: "Lo spostamento si è fermato su {device}. Apri URnetwork lì per continuare."
+  ja: "{device} で移動が止まりました。続けるには、そのデバイスで URnetwork を開いてください。"
+  ko: "{device}에서 이동이 멈췄습니다. 계속하려면 그 기기에서 URnetwork를 여세요."
+  nl: "Het verplaatsen is gestopt op {device}. Open URnetwork daar om verder te gaan."
+  pl: "Przenoszenie zatrzymało się na urządzeniu {device}. Otwórz tam URnetwork, aby kontynuować."
+  pt: "A mudança parou em {device}. Abra a URnetwork aí para continuar."
+  pt-BR: "A mudança parou em {device}. Abra a URnetwork lá para continuar."
+  pt-PT: "A mudança parou em {device}. Abra a URnetwork aí para continuar."
+  ru: "Перенос остановился на устройстве {device}. Чтобы продолжить, откройте там URnetwork."
+  sv: "Flytten stoppade på {device}. Öppna URnetwork där för att fortsätta."
+  sw: "Uhamisho umesimama kwenye {device}. Fungua URnetwork huko ili kuendelea."
+  th: "การย้ายหยุดลงที่ {device} เปิด URnetwork ที่อุปกรณ์นั้นเพื่อดำเนินการต่อ"
+  tr: "Taşıma {device} cihazında durdu. Devam etmek için orada URnetwork’ü açın."
+  uk: "Перенесення зупинилося на пристрої {device}. Щоб продовжити, відкрийте там URnetwork."
+  vi: "Việc chuyển đã dừng trên {device}. Hãy mở URnetwork ở đó để tiếp tục."
+  zh: "移动在 {device} 上停止了。请在那里打开 URnetwork 以继续。"
+  zh-HK: "移動在 {device} 上停止了。請在那裏開啟 URnetwork 以繼續。"
