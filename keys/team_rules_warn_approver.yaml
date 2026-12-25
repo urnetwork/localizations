@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A warning before saving."
+source: "People can ask, but nobody can approve: {who}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+localizations:
+  ar: "يمكن الطلب، لكن لا أحد يستطيع الموافقة: {who}"
+  cs: "Lidé mohou žádat, ale nikdo nemůže schválit: {who}"
+  de: "Personen können bitten, aber niemand kann genehmigen: {who}"
+  el: "Μπορούν να ζητήσουν, αλλά κανείς δεν μπορεί να εγκρίνει: {who}"
+  en: "People can ask, but nobody can approve: {who}"
+  es: "Se puede pedir, pero nadie puede aprobar: {who}"
+  es-419: "Se puede pedir, pero nadie puede aprobar: {who}"
+  es-MX: "Se puede pedir, pero nadie puede aprobar: {who}"
+  fa: "افراد می‌توانند درخواست کنند، اما کسی نمی‌تواند تأیید کند: {who}"
+  fr: "On peut demander, mais personne ne peut approuver : {who}"
+  he: "אפשר לבקש, אבל אף אחד לא יכול לאשר: {who}"
+  hi: "लोग माँग सकते हैं, लेकिन कोई मंज़ूर नहीं कर सकता: {who}"
+  id: "Orang bisa meminta, tetapi tidak ada yang bisa menyetujui: {who}"
+  it: "Si può chiedere, ma nessuno può approvare: {who}"
+  ja: "リクエストはできますが、承認できる人がいません: {who}"
+  ko: "요청할 수는 있지만 승인할 사람이 없습니다: {who}"
+  nl: "Mensen kunnen het vragen, maar niemand kan het goedkeuren: {who}"
+  pl: "Można prosić, ale nikt nie może zatwierdzić: {who}"
+  pt: "É possível pedir, mas ninguém pode aprovar: {who}"
+  pt-BR: "Dá para pedir, mas ninguém pode aprovar: {who}"
+  pt-PT: "É possível pedir, mas ninguém pode aprovar: {who}"
+  ru: "Люди могут запрашивать, но никто не может одобрить: {who}"
+  sv: "Man kan be om åtkomst, men ingen kan godkänna: {who}"
+  sw: "Watu wanaweza kuomba, lakini hakuna anayeweza kuidhinisha: {who}"
+  th: "ขอได้ แต่ไม่มีใครอนุมัติได้: {who}"
+  tr: "İstenebilir, ama kimse onaylayamaz: {who}"
+  uk: "Люди можуть просити, але ніхто не може схвалити: {who}"
+  vi: "Mọi người có thể xin, nhưng không ai có thể phê duyệt: {who}"
+  zh: "可以申请，但没有人可以批准：{who}"
+  zh-HK: "可以提出要求，但沒有人可以批准：{who}"

@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Last line of Access rules: who saved the policy that is in force, an address or You, and when."
+source: "Saved by {name}, {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "حفظها {name}، {date}"
+  cs: "Uložil(a) {name}, {date}"
+  de: "Gespeichert von {name}, {date}"
+  el: "Αποθηκεύτηκε από {name}, {date}"
+  en: "Saved by {name}, {date}"
+  es: "Guardada por {name}, {date}"
+  es-419: "Guardada por {name}, {date}"
+  es-MX: "Guardada por {name}, {date}"
+  fa: "ذخیره‌کننده: {name}، {date}"
+  fr: "Enregistrée par {name}, {date}"
+  he: "נשמר על ידי {name}, {date}"
+  hi: "इन्होंने सहेजा: {name}, {date}"
+  id: "Disimpan oleh {name}, {date}"
+  it: "Salvata da {name}, {date}"
+  ja: "保存した人: {name}、{date}"
+  ko: "저장한 사람: {name}, {date}"
+  nl: "Opgeslagen door {name}, {date}"
+  pl: "Zapisane przez: {name}, {date}"
+  pt: "Guardada por {name}, {date}"
+  pt-BR: "Salva por {name}, {date}"
+  pt-PT: "Guardada por {name}, {date}"
+  ru: "Сохранено: {name}, {date}"
+  sv: "Sparad av {name}, {date}"
+  sw: "Imehifadhiwa na {name}, {date}"
+  th: "บันทึกโดย {name}, {date}"
+  tr: "Kaydeden: {name}, {date}"
+  uk: "Збережено: {name}, {date}"
+  vi: "Người lưu: {name}, {date}"
+  zh: "由 {name} 保存，{date}"
+  zh-HK: "由 {name} 儲存，{date}"

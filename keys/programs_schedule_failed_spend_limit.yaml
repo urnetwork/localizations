@@ -3,6 +3,7 @@ source: "The run due {time} failed: it would have gone over your spending limit.
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time

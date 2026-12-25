@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A warning before saving. Devices or people."
+source: "No admin can reach these anymore: {who}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+localizations:
+  ar: "لم يعد بإمكان أي مشرف الوصول إلى: {who}"
+  cs: "Žádný správce už nemá přístup k: {who}"
+  de: "Kein Admin kann das mehr erreichen: {who}"
+  el: "Κανένας διαχειριστής δεν έχει πια πρόσβαση σε: {who}"
+  en: "No admin can reach these anymore: {who}"
+  es: "Ningún administrador podrá llegar ya a esto: {who}"
+  es-419: "Ningún administrador podrá llegar ya a esto: {who}"
+  es-MX: "Ningún administrador podrá llegar ya a esto: {who}"
+  fa: "دیگر هیچ مدیری به این‌ها دسترسی ندارد: {who}"
+  fr: "Plus aucun administrateur ne peut y accéder : {who}"
+  he: "לאף מנהל כבר אין גישה אל: {who}"
+  hi: "अब कोई व्यवस्थापक इन तक नहीं पहुँच सकता: {who}"
+  id: "Tidak ada admin yang bisa menjangkau ini lagi: {who}"
+  it: "Nessun amministratore può più raggiungere: {who}"
+  ja: "どの管理者もアクセスできなくなります: {who}"
+  ko: "더 이상 어떤 관리자도 접근할 수 없습니다: {who}"
+  nl: "Geen enkele beheerder kan dit nog bereiken: {who}"
+  pl: "Żaden administrator nie ma już dostępu do: {who}"
+  pt: "Nenhum administrador consegue já aceder a: {who}"
+  pt-BR: "Nenhum administrador consegue mais acessar: {who}"
+  pt-PT: "Nenhum administrador consegue já aceder a: {who}"
+  ru: "Ни у одного администратора больше нет доступа: {who}"
+  sv: "Ingen administratör kan längre nå: {who}"
+  sw: "Hakuna msimamizi anayeweza kufikia hivi tena: {who}"
+  th: "ไม่มีผู้ดูแลระบบคนใดเข้าถึงสิ่งเหล่านี้ได้อีก: {who}"
+  tr: "Artık hiçbir yönetici şunlara erişemiyor: {who}"
+  uk: "Жоден адміністратор більше не має доступу: {who}"
+  vi: "Không quản trị viên nào còn truy cập được: {who}"
+  zh: "不再有管理员可以访问：{who}"
+  zh-HK: "不再有管理員可以存取：{who}"

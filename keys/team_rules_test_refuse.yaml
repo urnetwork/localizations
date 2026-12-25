@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours."
+source: "A test wants this refused: {who}, {check}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+  - name: check
+    type: string
+localizations:
+  ar: "يتطلب أحد الاختبارات رفض هذا: {who}، {check}"
+  cs: "Test chce, aby tohle bylo odmítnuté: {who}, {check}"
+  de: "Ein Test will das abgelehnt haben: {who}, {check}"
+  el: "Μια δοκιμή θέλει να απορρίπτεται αυτό: {who}, {check}"
+  en: "A test wants this refused: {who}, {check}"
+  es: "Una prueba quiere que esto se rechace: {who}, {check}"
+  es-419: "Una prueba quiere que esto se rechace: {who}, {check}"
+  es-MX: "Una prueba quiere que esto se rechace: {who}, {check}"
+  fa: "یک آزمون می‌خواهد این رد شود: {who}، {check}"
+  fr: "Un test veut que ceci soit refusé : {who}, {check}"
+  he: "בדיקה דורשת שזה יהיה אסור: {who}, {check}"
+  hi: "एक जाँच चाहती है कि इसे मना किया जाए: {who}, {check}"
+  id: "Sebuah pengujian ingin ini ditolak: {who}, {check}"
+  it: "Un test vuole che questo sia rifiutato: {who}, {check}"
+  ja: "テストでは、これが拒否される必要があります: {who}、{check}"
+  ko: "이것이 거부되어야 하는 테스트가 있습니다: {who}, {check}"
+  nl: "Een test wil dat dit niet mag: {who}, {check}"
+  pl: "Test oczekuje, że to będzie zabronione: {who}, {check}"
+  pt: "Um teste quer que isto seja recusado: {who}, {check}"
+  pt-BR: "Um teste quer que isto seja recusado: {who}, {check}"
+  pt-PT: "Um teste quer que isto seja recusado: {who}, {check}"
+  ru: "Проверка требует, чтобы это было запрещено: {who}, {check}"
+  sv: "Ett test vill att det här nekas: {who}, {check}"
+  sw: "Jaribio linataka hili likataliwe: {who}, {check}"
+  th: "การทดสอบต้องการให้ปฏิเสธสิ่งนี้: {who}, {check}"
+  tr: "Bir test bunun reddedilmesini istiyor: {who}, {check}"
+  uk: "Перевірка вимагає, щоб це було заборонено: {who}, {check}"
+  vi: "Một kiểm tra muốn điều này bị từ chối: {who}, {check}"
+  zh: "有一项测试要求拒绝此项：{who}，{check}"
+  zh-HK: "有一項測試要求拒絕此項：{who}，{check}"
