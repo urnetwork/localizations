@@ -1,8 +1,9 @@
 description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). A line under the request after the person pressed Approve and no unlock came, so nothing was approved and the request still waits. Linux: the desktop has no program that can show the system's password prompt (UNLOCK_NO_AGENT). Another device: a phone or computer that is signed in to the same network."
 source: "Nothing on this desktop can ask for your password. Approve it on another of your devices."
+deprecated:
+  - windows
 platforms:
   - apple
-  - windows
   - linux
 table: Sidecar
 localizations:

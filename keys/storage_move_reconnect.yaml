@@ -1,0 +1,42 @@
+description: "On the second device, while its part runs and at the end. {names} is a list of agents and servers that only this device knew."
+source: "Connect these again afterwards: {names}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  ar: "أعد توصيل هذه بعد ذلك: {names}"
+  cs: "Potom znovu připojte: {names}"
+  de: "Verbinde das danach neu: {names}"
+  el: "Συνδέστε ξανά αυτά μετά: {names}"
+  en: "Connect these again afterwards: {names}"
+  es: "Vuelve a conectar esto después: {names}"
+  es-419: "Vuelve a conectar esto después: {names}"
+  es-MX: "Vuelve a conectar esto después: {names}"
+  fa: "پس از آن این‌ها را دوباره متصل کنید: {names}"
+  fr: "Reconnectez ceux-ci ensuite : {names}"
+  he: "חברו את אלה מחדש לאחר מכן: {names}"
+  hi: "इसके बाद इन्हें फिर से कनेक्ट करें: {names}"
+  id: "Hubungkan lagi ini sesudahnya: {names}"
+  it: "Dopo, ricollega questi: {names}"
+  ja: "後で次のものをもう一度接続してください: {names}"
+  ko: "나중에 다음을 다시 연결하세요: {names}"
+  nl: "Verbind deze daarna opnieuw: {names}"
+  pl: "Potem połącz ponownie: {names}"
+  pt: "Volte a ligar estes depois: {names}"
+  pt-BR: "Conecte estes de novo depois: {names}"
+  pt-PT: "Volte a ligar estes depois: {names}"
+  ru: "Потом подключите заново: {names}"
+  sv: "Anslut de här igen efteråt: {names}"
+  sw: "Unganisha hivi tena baadaye: {names}"
+  th: "เชื่อมต่อรายการเหล่านี้อีกครั้งในภายหลัง: {names}"
+  tr: "Bunları sonra yeniden bağlayın: {names}"
+  uk: "Потім підключіть знову: {names}"
+  vi: "Sau đó hãy kết nối lại những mục này: {names}"
+  zh: "之后请重新连接这些：{names}"
+  zh-HK: "之後請重新連接這些：{names}"
