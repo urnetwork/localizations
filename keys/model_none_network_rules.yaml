@@ -2,6 +2,11 @@ description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer b
 source: "Your network’s rules don’t allow any of URnetwork’s models."
 platforms:
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "لا تسمح قواعد شبكتك بأي من نماذج URnetwork."
   cs: "Pravidla vaší sítě nepovolují žádný z modelů URnetwork."

@@ -2,6 +2,11 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "If you stop an answer, the model may still finish it, and you pay for all it writes."
 platforms:
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "إذا أوقفت إجابة، فقد يكملها النموذج مع ذلك، وتدفع مقابل كل ما يكتبه."
   cs: "Když odpověď zastavíte, model ji přesto může dokončit a zaplatíte za vše, co napíše."
