@@ -4,6 +4,9 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "سيتوقف وكلاؤك عن استخدامه. سيظل يعمل حتى تحذفه لدى {provider}."
   cs: "Vaši agenti ho přestanou používat. Funguje dál, dokud ho nesmažete u {provider}."

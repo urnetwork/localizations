@@ -4,6 +4,9 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: count
+    type: string
 localizations:
   ar: "يمكن أن يضم المفتاح {count} من النماذج كحد أقصى."
   cs: "Klíč může mít nejvýše {count} modelů."

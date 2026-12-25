@@ -4,6 +4,11 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+  - name: limit
+    type: string
 localizations:
   ar: "نحو {amount} من {limit} هذا الشهر"
   cs: "Přibližně {amount} z {limit} tento měsíc"

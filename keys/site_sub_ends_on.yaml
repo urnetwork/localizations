@@ -4,6 +4,9 @@ platforms:
   - site
   - apple
 table: Sidecar
+placeholders:
+  - name: date
+    type: string
 localizations:
   en: "Ends on {date}"
   ar: "ينتهي في {date}"
