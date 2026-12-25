@@ -1,6 +1,7 @@
 description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: why there is none. URnetwork, a company's name, offers no models of its own to anybody yet. The ways to get a model stand under it."
 source: "URnetwork has no models of its own to offer yet."
-platforms: []
+platforms:
+  - android
 localizations:
   ar: "لا تقدّم URnetwork نماذج خاصة بها حتى الآن."
   cs: "URnetwork zatím nenabízí žádné vlastní modely."
