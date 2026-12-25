@@ -2,6 +2,9 @@ description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer b
 source: "Your own settings don’t allow any of URnetwork’s models."
 platforms:
   - android
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "لا تسمح إعداداتك بأي من نماذج URnetwork."
   cs: "Vaše vlastní nastavení nepovoluje žádný z modelů URnetwork."
