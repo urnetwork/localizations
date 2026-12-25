@@ -3,6 +3,9 @@ source: "Update URnetwork on {device} to tune models there."
 platforms:
   - android
   - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: device
     type: string
