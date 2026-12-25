@@ -13,7 +13,7 @@ placeholders:
   - name: paid
     type: int
 localizations:
-  ar: "{used} من {paid} مقاعد مستخدمة"
+  ar: "المقاعد المستخدمة: {used} من {paid}"
   cs: "Využito míst: {used} z {paid}"
   de: "{used} von {paid} Plätzen belegt"
   el: "{used} από {paid} θέσεις σε χρήση"
