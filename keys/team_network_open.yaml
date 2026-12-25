@@ -1,0 +1,38 @@
+description: "Android, the Team page: the button that opens the named network on this device."
+source: "Open {network}"
+platforms:
+  - android
+placeholders:
+  - name: network
+    type: string
+localizations:
+  ar: "فتح {network}"
+  cs: "Otevřít {network}"
+  de: "{network} öffnen"
+  el: "Άνοιγμα {network}"
+  en: "Open {network}"
+  es: "Abrir {network}"
+  es-419: "Abrir {network}"
+  es-MX: "Abrir {network}"
+  fa: "باز کردن {network}"
+  fr: "Ouvrir {network}"
+  he: "פתיחת {network}"
+  hi: "{network} खोलें"
+  id: "Buka {network}"
+  it: "Apri {network}"
+  ja: "{network} を開く"
+  ko: "{network} 열기"
+  nl: "{network} openen"
+  pl: "Otwórz {network}"
+  pt: "Abrir {network}"
+  pt-BR: "Abrir {network}"
+  pt-PT: "Abrir {network}"
+  ru: "Открыть {network}"
+  sv: "Öppna {network}"
+  sw: "Fungua {network}"
+  th: "เปิด {network}"
+  tr: "{network} ağını aç"
+  uk: "Відкрити {network}"
+  vi: "Mở {network}"
+  zh: "打开 {network}"
+  zh-HK: "開啟 {network}"
