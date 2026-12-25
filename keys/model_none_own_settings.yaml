@@ -1,6 +1,7 @@
 description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: why there is none. The person's own settings of their models, which they can change, let none of URnetwork's models through."
 source: "Your own settings don’t allow any of URnetwork’s models."
-platforms: []
+platforms:
+  - android
 localizations:
   ar: "لا تسمح إعداداتك بأي من نماذج URnetwork."
   cs: "Vaše vlastní nastavení nepovoluje žádný z modelů URnetwork."
