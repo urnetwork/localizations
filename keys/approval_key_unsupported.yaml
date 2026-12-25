@@ -1,7 +1,8 @@
-description: "Settings > Privacy, the approval key on Android: a key in the phone's own key store that confirms what the person approves, after their fingerprint, face or the phone's screen lock (PIN, pattern or password). In place of the button that adds a key, on a phone whose hardware can't hold one safely."
+description: "Settings > Privacy, the approval key on Android: a key in the phone's own key store that confirms what the person approves, after their fingerprint, face or the phone's screen lock (PIN, pattern or password). In place of the button that adds a key, on a phone whose hardware can't hold one safely. On Windows: this computer has no Windows Hello that can keep one."
 source: "This device can’t keep an approval key. Approve on another device of yours."
 platforms:
   - android
+  - windows
 localizations:
   ar: "لا يمكن لهذا الجهاز الاحتفاظ بمفتاح موافقة. وافق من جهاز آخر لك."
   cs: "Toto zařízení nemůže uchovat schvalovací klíč. Schvalujte na jiném svém zařízení."

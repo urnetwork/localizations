@@ -1,7 +1,8 @@
-description: "Settings > Privacy and the approvals on the Mac: the computer refused the check of the person's finger or password for the approval key after too many wrong tries. approval_key_locked_out is the same on a phone."
+description: "Settings > Privacy and the approvals on the Mac: the computer refused the check of the person's finger or password for the approval key after too many wrong tries. approval_key_locked_out is the same on a phone. On Windows it is Windows Hello that takes no more tries."
 source: "Too many tries. Lock this computer, unlock it with your password, then try again."
 platforms:
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "محاولات كثيرة فاشلة. اقفل هذا الكمبيوتر وافتحه بكلمة المرور، ثم حاول مرة أخرى."

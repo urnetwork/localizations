@@ -1,0 +1,112 @@
+description: "At the end of the list of AI models to choose from, and beside the row that opens the page \"Who can read your work\": how many of the three privacy tiers are switched off. A tap opens that page."
+source: "%lld tiers are off"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا مستويات متوقفة"
+    one: "مستوى واحد متوقف"
+    two: "مستويان متوقفان"
+    few: "{count} مستويات متوقفة"
+    many: "{count} مستوى متوقفًا"
+    other: "{count} مستوى متوقف"
+  cs:
+    one: "{count} úroveň je vypnutá"
+    few: "{count} úrovně jsou vypnuté"
+    many: "{count} úrovně je vypnuto"
+    other: "{count} úrovní je vypnuto"
+  de:
+    one: "{count} Stufe ist ausgeschaltet"
+    other: "{count} Stufen sind ausgeschaltet"
+  el:
+    one: "{count} επίπεδο είναι ανενεργό"
+    other: "{count} επίπεδα είναι ανενεργά"
+  en:
+    one: "{count} tier is off"
+    other: "{count} tiers are off"
+  es:
+    one: "{count} nivel está desactivado"
+    other: "{count} niveles están desactivados"
+  es-419:
+    one: "{count} nivel está desactivado"
+    other: "{count} niveles están desactivados"
+  es-MX:
+    one: "{count} nivel está desactivado"
+    other: "{count} niveles están desactivados"
+  fa:
+    one: "{count} سطح خاموش است"
+    other: "{count} سطح خاموش است"
+  fr:
+    one: "{count} niveau est désactivé"
+    other: "{count} niveaux sont désactivés"
+  he:
+    one: "רמה אחת כבויה"
+    two: "{count} רמות כבויות"
+    many: "{count} רמות כבויות"
+    other: "{count} רמות כבויות"
+  hi:
+    one: "{count} स्तर बंद है"
+    other: "{count} स्तर बंद हैं"
+  id:
+    other: "{count} tingkat nonaktif"
+  it:
+    one: "{count} livello è disattivato"
+    other: "{count} livelli sono disattivati"
+  ja:
+    other: "{count} つの階層がオフです"
+  ko:
+    other: "등급 {count}개가 꺼져 있습니다"
+  nl:
+    one: "{count} niveau staat uit"
+    other: "{count} niveaus staan uit"
+  pl:
+    one: "{count} poziom jest wyłączony"
+    few: "{count} poziomy są wyłączone"
+    many: "{count} poziomów jest wyłączonych"
+    other: "{count} poziomu jest wyłączone"
+  pt:
+    one: "{count} nível está desativado"
+    other: "{count} níveis estão desativados"
+  pt-BR:
+    one: "{count} nível está desativado"
+    other: "{count} níveis estão desativados"
+  pt-PT:
+    one: "{count} nível está desativado"
+    other: "{count} níveis estão desativados"
+  ru:
+    one: "{count} уровень отключён"
+    few: "{count} уровня отключены"
+    many: "{count} уровней отключены"
+    other: "{count} уровня отключены"
+  sv:
+    one: "{count} nivå är avstängd"
+    other: "{count} nivåer är avstängda"
+  sw:
+    one: "Kiwango {count} kimezimwa"
+    other: "Viwango {count} vimezimwa"
+  th:
+    other: "ปิดอยู่ {count} ระดับ"
+  tr:
+    one: "{count} düzey kapalı"
+    other: "{count} düzey kapalı"
+  uk:
+    one: "{count} рівень вимкнено"
+    few: "{count} рівні вимкнено"
+    many: "{count} рівнів вимкнено"
+    other: "{count} рівня вимкнено"
+  vi:
+    other: "{count} mức đang tắt"
+  zh:
+    other: "{count} 个级别已关闭"
+  zh-HK:
+    other: "{count} 個級別已關閉"

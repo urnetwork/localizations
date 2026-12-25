@@ -1,0 +1,39 @@
+description: "A team’s own roles in the apps (TM5 and TM6 in DESIGN-UI.md): a name for people and devices, with the access that rules give it and the rights to manage that it can have. Also on a person’s page, where their role is changed. The address beside a person comes from the team’s own records, and the server’s list of members names somebody else for it, or nobody. So the person who gives a role or a right could give it to the wrong one."
+source: "The server doesn’t confirm that this address belongs to this person, so they can’t get a role or rights."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا يؤكد الخادم أن هذا العنوان يخص هذا الشخص، لذلك لا يمكن منحه دورًا أو حقوقًا."
+  cs: "Server nepotvrzuje, že tato adresa patří tomuto člověku, takže nemůže dostat roli ani práva."
+  de: "Der Server bestätigt nicht, dass diese Adresse dieser Person gehört. Sie kann deshalb keine Rolle und keine Rechte bekommen."
+  el: "Ο διακομιστής δεν επιβεβαιώνει ότι αυτή η διεύθυνση ανήκει σε αυτό το άτομο, οπότε δεν μπορεί να πάρει ρόλο ή δικαιώματα."
+  en: "The server doesn’t confirm that this address belongs to this person, so they can’t get a role or rights."
+  es: "El servidor no confirma que esta dirección sea de esta persona, así que no puede recibir un rol ni derechos."
+  es-419: "El servidor no confirma que esta dirección sea de esta persona, así que no puede recibir un rol ni derechos."
+  es-MX: "El servidor no confirma que esta dirección sea de esta persona, así que no puede recibir un rol ni derechos."
+  fa: "سرور تأیید نمی‌کند که این نشانی متعلق به این شخص است، بنابراین نمی‌توان به او نقش یا حقوقی داد."
+  fr: "Le serveur ne confirme pas que cette adresse est celle de cette personne. Elle ne peut donc recevoir ni rôle ni droits."
+  he: "השרת לא מאשר שהכתובת הזו שייכת לאדם הזה, ולכן אי אפשר לתת לו תפקיד או הרשאות."
+  hi: "सर्वर पुष्टि नहीं करता कि यह पता इसी व्यक्ति का है, इसलिए इन्हें भूमिका या अधिकार नहीं मिल सकते।"
+  id: "Server tidak memastikan bahwa alamat ini milik orang ini, jadi orang ini tidak bisa mendapat peran atau hak."
+  it: "Il server non conferma che questo indirizzo sia di questa persona, quindi non può ricevere un ruolo o diritti."
+  ja: "このアドレスがこの人のものであることをサーバーが確認していないため、ロールや権限を付与できません。"
+  ko: "서버가 이 주소가 이 사람의 것임을 확인하지 않아 역할이나 권한을 줄 수 없습니다."
+  nl: "De server bevestigt niet dat dit adres van deze persoon is. Daarom kan deze persoon geen rol of rechten krijgen."
+  pl: "Serwer nie potwierdza, że ten adres należy do tej osoby, więc nie może ona otrzymać roli ani uprawnień."
+  pt: "O servidor não confirma que este endereço é desta pessoa, por isso ela não pode receber uma função nem direitos."
+  pt-BR: "O servidor não confirma que este endereço é desta pessoa, então ela não pode receber uma função nem direitos."
+  pt-PT: "O servidor não confirma que este endereço é desta pessoa, por isso ela não pode receber uma função nem direitos."
+  ru: "Сервер не подтверждает, что этот адрес принадлежит этому человеку, поэтому ему нельзя дать роль или права."
+  sv: "Servern bekräftar inte att adressen tillhör den här personen, så personen kan inte få någon roll eller några rättigheter."
+  sw: "Seva haithibitishi kwamba anwani hii ni ya mtu huyu, kwa hivyo hawezi kupewa jukumu wala haki."
+  th: "เซิร์ฟเวอร์ไม่ยืนยันว่าที่อยู่นี้เป็นของคนนี้ จึงให้บทบาทหรือสิทธิ์ไม่ได้"
+  tr: "Sunucu bu adresin bu kişiye ait olduğunu doğrulamıyor, bu yüzden kişiye rol veya hak verilemez."
+  uk: "Сервер не підтверджує, що ця адреса належить цій людині, тому їй не можна надати роль чи права."
+  vi: "Máy chủ không xác nhận địa chỉ này là của người này, nên không thể cấp vai trò hoặc quyền cho họ."
+  zh: "服务器未确认此地址属于此人，因此无法为其授予角色或权限。"
+  zh-HK: "伺服器未確認此地址屬於此人，因此無法給予其角色或權限。"

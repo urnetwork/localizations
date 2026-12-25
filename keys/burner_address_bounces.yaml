@@ -1,0 +1,40 @@
+description: "The confirmation before a Burner address is deleted (Burn, Done with this login, a category's deletion, Stops now). From then on, senders get their mail back at once, and the address never works again."
+source: "Mail to this address will bounce from now on. You can’t undo this."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  ar: "من الآن فصاعدًا سترتد كل رسالة تُرسل إلى هذا العنوان. لا يمكن التراجع عن ذلك."
+  cs: "E-maily na tuto adresu se od teď budou odesílatelům vracet. Tuto akci nelze vrátit."
+  de: "E-Mails an diese Adresse kommen ab jetzt als unzustellbar zurück. Das lässt sich nicht rückgängig machen."
+  el: "Τα μηνύματα προς αυτή τη διεύθυνση θα επιστρέφονται από εδώ και πέρα. Δεν αναιρείται."
+  en: "Mail to this address will bounce from now on. You can’t undo this."
+  es: "A partir de ahora, los correos a esta dirección se devolverán al remitente. Esto no se puede deshacer."
+  es-419: "A partir de ahora, los correos a esta dirección se devolverán al remitente. Esto no se puede deshacer."
+  es-MX: "A partir de ahora, los correos a esta dirección se devolverán al remitente. Esto no se puede deshacer."
+  fa: "از این پس ایمیل‌های این نشانی به فرستنده برمی‌گردند. این کار بازگشت‌پذیر نیست."
+  fr: "Désormais, les e-mails envoyés à cette adresse seront renvoyés à l’expéditeur. Cette action est irréversible."
+  he: "מעכשיו דואר לכתובת הזו יוחזר לשולח. לא ניתן לבטל את הפעולה."
+  hi: "अब से इस पते पर भेजे गए ईमेल भेजने वाले को लौट जाएँगे। इसे पूर्ववत नहीं किया जा सकता।"
+  id: "Mulai sekarang, email ke alamat ini akan terpental ke pengirimnya. Ini tidak dapat dibatalkan."
+  it: "D’ora in poi le email a questo indirizzo torneranno al mittente. Non si può annullare."
+  ja: "今後、このアドレス宛てのメールは送信者に差し戻されます。この操作は取り消せません。"
+  ko: "이제부터 이 주소로 오는 메일은 반송됩니다. 취소할 수 없습니다."
+  nl: "E-mail naar dit adres komt vanaf nu terug bij de afzender. Dit kan niet ongedaan worden gemaakt."
+  pl: "Od teraz poczta wysyłana na ten adres będzie wracać do nadawcy. Tego nie można cofnąć."
+  pt: "A partir de agora, os e-mails para este endereço são devolvidos ao remetente. Isto não pode ser anulado."
+  pt-BR: "A partir de agora, os e-mails para este endereço voltarão ao remetente. Isso não pode ser desfeito."
+  pt-PT: "A partir de agora, os e-mails para este endereço são devolvidos ao remetente. Isto não pode ser anulado."
+  ru: "Теперь письма на этот адрес будут возвращаться отправителю. Это нельзя отменить."
+  sv: "Från och med nu studsar mejl till den här adressen. Det går inte att ångra."
+  sw: "Kuanzia sasa barua kwa anwani hii zitarudishwa kwa mtumaji. Hili haliwezi kutenduliwa."
+  th: "นับจากนี้ อีเมลที่ส่งมายังที่อยู่นี้จะถูกตีกลับ การดำเนินการนี้ย้อนกลับไม่ได้"
+  tr: "Bu adrese gönderilen e-postalar artık gönderene geri dönecek. Bu geri alınamaz."
+  uk: "Відтепер листи на цю адресу повертатимуться відправнику. Це не можна скасувати."
+  vi: "Từ giờ, thư gửi đến địa chỉ này sẽ bị trả lại người gửi. Không thể hoàn tác."
+  zh: "从现在起，发往此地址的邮件会被退回。此操作无法撤销。"
+  zh-HK: "由現在起，寄往此地址的郵件會被退回。此操作無法復原。"

@@ -1,0 +1,43 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login in the trash, under its name. {date} is a day, such as March 3."
+source: "Deleted for good on {date}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يُحذف نهائيًا في {date}"
+  cs: "Trvale se smaže {date}"
+  de: "Wird am {date} endgültig gelöscht"
+  el: "Διαγράφεται οριστικά στις {date}"
+  en: "Deleted for good on {date}"
+  es: "Se elimina para siempre el {date}"
+  es-419: "Se elimina para siempre el {date}"
+  es-MX: "Se elimina para siempre el {date}"
+  fa: "در {date} برای همیشه حذف می‌شود"
+  fr: "Supprimé définitivement le {date}"
+  he: "נמחק לצמיתות ב-{date}"
+  hi: "{date} को हमेशा के लिए मिट जाएगा"
+  id: "Dihapus permanen pada {date}"
+  it: "Eliminato per sempre il {date}"
+  ja: "{date} に完全に削除されます"
+  ko: "{date}에 영구 삭제됩니다"
+  nl: "Definitief verwijderd op {date}"
+  pl: "Zostanie trwale usunięte {date}"
+  pt: "Eliminado definitivamente em {date}"
+  pt-BR: "Excluído de vez em {date}"
+  pt-PT: "Eliminado definitivamente em {date}"
+  ru: "Будет удалено навсегда {date}"
+  sv: "Tas bort för gott {date}"
+  sw: "Zitafutwa kabisa {date}"
+  th: "จะถูกลบถาวรในวันที่ {date}"
+  tr: "{date} tarihinde kalıcı olarak silinir"
+  uk: "Буде видалено назавжди {date}"
+  vi: "Xóa vĩnh viễn vào {date}"
+  zh: "将于 {date} 永久删除"
+  zh-HK: "將於 {date} 永久刪除"
