@@ -1,0 +1,14 @@
+description: "As storage_move_wait_room, for another device."
+source: "{device} is almost full. Free up some space there, and the move goes on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} is almost full. Free up some space there, and the move goes on."

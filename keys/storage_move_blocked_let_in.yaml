@@ -1,0 +1,14 @@
+description: "In place of the offer: that device signed in and waits to be let into the network."
+source: "Let {device} into your network first, or remove it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Let {device} into your network first, or remove it."

@@ -1,0 +1,14 @@
+description: "What a running move waits for. {amount} is money, such as $1.20."
+source: "Your credit doesn’t cover the storage yet. Add {amount}, and the move goes on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "Your credit doesn’t cover the storage yet. Add {amount}, and the move goes on."

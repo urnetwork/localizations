@@ -1,0 +1,13 @@
+description: "On the second device. A session is a piece of work with an AI agent; {name} is its title."
+source: "This device changes over once this session is paused or finished: {name}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "This device changes over once this session is paused or finished: {name}"
