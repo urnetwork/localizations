@@ -1,9 +1,10 @@
 description: "Reason an attached session cannot receive a task. TEE means trusted execution environment."
 source: "TEE only is on"
+deprecated:
+  - windows
 platforms:
   - linux
   - android
-  - windows
   - apple
   - site
 table: Sidecar
