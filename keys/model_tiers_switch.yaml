@@ -1,0 +1,14 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. What a screen reader says for a tier's switch. {tier} is the tier's name, as in 'Allow Privacy light'."
+source: "Allow %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: tier
+    type: string
+localizations:
+  en: "Allow {tier}"

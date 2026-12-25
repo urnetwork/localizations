@@ -1,0 +1,18 @@
+description: "At the end of the list of AI models to choose from, and beside the row that opens the page \"Who can read your work\": how many of the three privacy tiers are switched off. A tap opens that page."
+source: "%lld tiers are off"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} tier is off"
+    other: "{count} tiers are off"

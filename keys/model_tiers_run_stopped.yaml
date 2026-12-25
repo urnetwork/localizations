@@ -1,0 +1,11 @@
+description: "An agent's run stopped, because the privacy tier of its AI model was switched off. A list of other models follows."
+source: "This model's privacy tier is off. Pick another model."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This model's privacy tier is off. Pick another model."
