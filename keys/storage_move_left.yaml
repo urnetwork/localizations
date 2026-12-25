@@ -1,0 +1,14 @@
+description: "Move storage: the question before going on without a lost device, asked once more because of these folders. The list of them follows. {device} = its name."
+source: "These folders that {device} brought can’t be kept. If you continue, your own go to the trash for 7 days."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "These folders that {device} brought can’t be kept. If you continue, your own go to the trash for 7 days."
