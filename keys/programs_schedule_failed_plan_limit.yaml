@@ -3,6 +3,7 @@ source: "The run due {time} failed: your AI plan had reached its limit."
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time

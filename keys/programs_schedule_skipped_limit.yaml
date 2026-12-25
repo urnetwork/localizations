@@ -3,6 +3,7 @@ source: "The run due {time} was skipped, because this program had reached its li
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time

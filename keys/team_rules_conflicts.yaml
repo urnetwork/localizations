@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Under team_rules_unsaved. How many of the person’s changes concern a rule that another admin changed meanwhile; Review waits until none is left."
+source: "Changed by someone else too: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "غيّرها شخص آخر أيضًا: {count}"
+  cs: "Změněno i někým jiným: {count}"
+  de: "Auch von jemand anderem geändert: {count}"
+  el: "Άλλαξαν και από άλλον: {count}"
+  en: "Changed by someone else too: {count}"
+  es: "También los cambió otra persona: {count}"
+  es-419: "También los cambió otra persona: {count}"
+  es-MX: "También los cambió otra persona: {count}"
+  fa: "شخص دیگری هم تغییر داده: {count}"
+  fr: "Modifiées aussi par quelqu’un d’autre : {count}"
+  he: "שונו גם על ידי מישהו אחר: {count}"
+  hi: "किसी और ने भी बदले: {count}"
+  id: "Diubah juga oleh orang lain: {count}"
+  it: "Modificate anche da qualcun altro: {count}"
+  ja: "ほかの人も変更: {count}"
+  ko: "다른 사람도 변경함: {count}"
+  nl: "Ook door iemand anders gewijzigd: {count}"
+  pl: "Zmienione też przez kogoś innego: {count}"
+  pt: "Alteradas também por outra pessoa: {count}"
+  pt-BR: "Alteradas também por outra pessoa: {count}"
+  pt-PT: "Alteradas também por outra pessoa: {count}"
+  ru: "Изменено ещё кем-то: {count}"
+  sv: "Ändrade även av någon annan: {count}"
+  sw: "Yaliyobadilishwa pia na mtu mwingine: {count}"
+  th: "คนอื่นก็เปลี่ยนด้วย: {count}"
+  tr: "Başkasının da değiştirdikleri: {count}"
+  uk: "Змінено ще кимось: {count}"
+  vi: "Người khác cũng đã thay đổi: {count}"
+  zh: "也被他人更改：{count}"
+  zh-HK: "也被其他人變更：{count}"
