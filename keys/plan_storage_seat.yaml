@@ -1,0 +1,43 @@
+description: "A line of the Team plan, on the plans' page and where a Team is bought: the storage on URnetwork's servers that each paid seat adds without credits. All seats' storage is one pool that everyone in the team uses. {size} is a size such as 10 GB"
+source: "{size} of storage with URnetwork for each seat, shared by the team"
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "{size} من مساحة التخزين لدى URnetwork لكل مقعد، يتشاركها الفريق"
+  cs: "{size} úložiště u URnetwork za každé místo, společně pro celý tým"
+  de: "{size} Speicher bei URnetwork für jeden Platz, gemeinsam für das ganze Team"
+  el: "{size} χώρου αποθήκευσης στο URnetwork για κάθε θέση, κοινός για όλη την ομάδα"
+  en: "{size} of storage with URnetwork for each seat, shared by the team"
+  es: "{size} de almacenamiento en URnetwork por cada plaza, compartido por el equipo"
+  es-419: "{size} de almacenamiento en URnetwork por cada plaza, compartido por el equipo"
+  es-MX: "{size} de almacenamiento en URnetwork por cada plaza, compartido por el equipo"
+  fa: "{size} فضای ذخیره‌سازی نزد URnetwork برای هر جایگاه، مشترک میان همهٔ تیم"
+  fr: "{size} de stockage chez URnetwork pour chaque place, partagé par l’équipe"
+  he: "{size} של אחסון אצל URnetwork לכל מקום, משותף לכל הצוות"
+  hi: "हर सीट के लिए URnetwork के पास {size} स्टोरेज, जिसे पूरी टीम साझा करती है"
+  id: "{size} penyimpanan di URnetwork untuk setiap kursi, dipakai bersama oleh tim"
+  it: "{size} di spazio di archiviazione presso URnetwork per ogni posto, condiviso dal team"
+  ja: "1 席につき URnetwork のストレージ {size}（チームで共有）"
+  ko: "좌석마다 URnetwork 저장 공간 {size}, 팀이 함께 사용"
+  nl: "{size} opslag bij URnetwork voor elke plaats, gedeeld door het team"
+  pl: "{size} miejsca na dane w URnetwork na każde miejsce, wspólne dla zespołu"
+  pt: "{size} de armazenamento na URnetwork por cada lugar, partilhado pela equipa"
+  pt-BR: "{size} de armazenamento na URnetwork para cada lugar, compartilhado pela equipe"
+  pt-PT: "{size} de armazenamento na URnetwork por cada lugar, partilhado pela equipa"
+  ru: "{size} хранилища в URnetwork на каждое место, общее для команды"
+  sv: "{size} lagring hos URnetwork för varje plats, delad av teamet"
+  sw: "Hifadhi ya {size} kwa URnetwork kwa kila nafasi, inayotumiwa na timu nzima"
+  th: "พื้นที่เก็บข้อมูล {size} กับ URnetwork ต่อที่นั่ง ใช้ร่วมกันทั้งทีม"
+  tr: "Her koltuk için URnetwork’te {size} depolama, takımca ortak kullanılır"
+  uk: "{size} сховища в URnetwork на кожне місце, спільне для команди"
+  vi: "{size} lưu trữ ở URnetwork cho mỗi chỗ, cả nhóm dùng chung"
+  zh: "每个席位 {size} URnetwork 存储空间，由团队共用"
+  zh-HK: "每個席位 {size} URnetwork 儲存空間，由團隊共用"

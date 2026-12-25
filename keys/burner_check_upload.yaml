@@ -1,0 +1,45 @@
+description: "Writing an email in the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A line above the Send button about one receiving mail server that can't take an email in several pieces: this device then uploads much more than the email's own size, which matters on a mobile plan. {domain} is the part of the address after the @, such as example.com; {size} is an amount of data such as 12 MB."
+source: "Sending to {domain} uploads about {size}, because its server doesn’t take mail in pieces."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: domain
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "يتطلب الإرسال إلى {domain} رفع نحو {size}، لأن خادمه لا يستقبل البريد على أجزاء."
+  cs: "Odeslání na {domain} nahraje asi {size}, protože tamní server nepřijímá poštu po částech."
+  de: "Beim Senden an {domain} werden etwa {size} hochgeladen, weil der dortige Server E-Mails nicht in Teilen annimmt."
+  el: "Η αποστολή στο {domain} μεταφορτώνει περίπου {size}, επειδή ο διακομιστής του δεν δέχεται μηνύματα σε τμήματα."
+  en: "Sending to {domain} uploads about {size}, because its server doesn’t take mail in pieces."
+  es: "Enviar a {domain} sube unos {size}, porque su servidor no acepta el correo en partes."
+  es-419: "Enviar a {domain} sube unos {size}, porque su servidor no acepta el correo en partes."
+  es-MX: "Enviar a {domain} sube unos {size}, porque su servidor no acepta el correo en partes."
+  fa: "ارسال به {domain} حدود {size} بارگذاری می‌کند، چون سرور آن نامه را تکه‌تکه نمی‌پذیرد."
+  fr: "L’envoi à {domain} transfère environ {size}, car son serveur n’accepte pas les e-mails en plusieurs parties."
+  he: "השליחה אל {domain} מעלה בערך {size}, כי השרת שלו לא מקבל דואר בחלקים."
+  hi: "{domain} को भेजने में लगभग {size} अपलोड होता है, क्योंकि उसका सर्वर मेल टुकड़ों में नहीं लेता।"
+  id: "Mengirim ke {domain} mengunggah sekitar {size}, karena servernya tidak menerima email dalam beberapa bagian."
+  it: "L’invio a {domain} carica circa {size}, perché il suo server non accetta la posta in più parti."
+  ja: "{domain} のサーバーはメールを分割して受け取れないため、送信時に約 {size} をアップロードします。"
+  ko: "{domain}의 서버는 메일을 나누어 받지 않아서, 보낼 때 약 {size}를 업로드합니다."
+  nl: "Verzenden naar {domain} uploadt ongeveer {size}, omdat de server daar geen e-mail in delen aanneemt."
+  pl: "Wysłanie do {domain} wymaga przesłania około {size}, bo tamtejszy serwer nie przyjmuje poczty w częściach."
+  pt: "Enviar para {domain} carrega cerca de {size}, porque o servidor não aceita correio em partes."
+  pt-BR: "Enviar para {domain} faz upload de cerca de {size}, porque o servidor não aceita e-mail em partes."
+  pt-PT: "Enviar para {domain} carrega cerca de {size}, porque o servidor não aceita correio em partes."
+  ru: "При отправке на {domain} выгружается около {size}: тамошний сервер не принимает письма по частям."
+  sv: "Att skicka till {domain} laddar upp ungefär {size}, eftersom servern där inte tar emot e-post i delar."
+  sw: "Kutuma kwa {domain} hupakia takriban {size}, kwa sababu seva yake haipokei barua kwa vipande."
+  th: "การส่งถึง {domain} จะอัปโหลดประมาณ {size} เพราะเซิร์ฟเวอร์ปลายทางไม่รับอีเมลเป็นส่วนๆ"
+  tr: "{domain} adresine gönderme yaklaşık {size} yükler; çünkü sunucusu postayı parça parça almaz."
+  uk: "Під час надсилання на {domain} вивантажується близько {size}: тамтешній сервер не приймає листи частинами."
+  vi: "Gửi đến {domain} sẽ tải lên khoảng {size}, vì máy chủ ở đó không nhận thư theo từng phần."
+  zh: "发送到 {domain} 会上传约 {size}，因为对方的服务器不接受分段发送的邮件。"
+  zh-HK: "傳送到 {domain} 會上載約 {size}，因為對方的伺服器不接受分段傳送的郵件。"

@@ -1,0 +1,47 @@
+description: "The page \"Which file?\" of the Bot tab (T43 in DESIGN-UI.md), which finds the person's files by their names, their contents and the emails that speak of them. Why a file is in the list: somebody wrote about it in an email. {name} is the sender, {words} are the words of the email that name what was searched for, {date} is a day such as \"Dec 14\". A tap opens the email."
+source: "{name} wrote “{words}” on {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: words
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "كتب {name} «{words}» بتاريخ {date}"
+  cs: "{name} – „{words}“, {date}"
+  de: "{name} schrieb am {date} „{words}“"
+  el: "{name}: «{words}» στις {date}"
+  en: "{name} wrote “{words}” on {date}"
+  es: "{name} escribió «{words}» el {date}"
+  es-419: "{name} escribió «{words}» el {date}"
+  es-MX: "{name} escribió «{words}» el {date}"
+  fa: "{name} در {date} نوشت: «{words}»"
+  fr: "{name} a écrit « {words} » le {date}"
+  he: "{name}: \"{words}\" ב-{date}"
+  hi: "{name} ने {date} को लिखा: “{words}”"
+  id: "{name} menulis “{words}” pada {date}"
+  it: "{name} ha scritto «{words}» il {date}"
+  ja: "{date}に{name}が「{words}」と書きました"
+  ko: "{date}에 {name} 님이 “{words}”라고 썼습니다"
+  nl: "{name} schreef “{words}” op {date}"
+  pl: "{name}: „{words}”, {date}"
+  pt: "{name} escreveu “{words}” em {date}"
+  pt-BR: "{name} escreveu “{words}” em {date}"
+  pt-PT: "{name} escreveu “{words}” em {date}"
+  ru: "{name}: «{words}», {date}"
+  sv: "{name} skrev ”{words}” den {date}"
+  sw: "{name} aliandika “{words}” tarehe {date}"
+  th: "{name} เขียนว่า “{words}” เมื่อ {date}"
+  tr: "{name}, {date} tarihinde “{words}” yazdı"
+  uk: "{name}: «{words}», {date}"
+  vi: "{name} đã viết “{words}” vào {date}"
+  zh: "{name}于 {date} 写道：“{words}”"
+  zh-HK: "{name}於 {date} 寫道：「{words}」"

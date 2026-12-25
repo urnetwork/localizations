@@ -1,0 +1,40 @@
+description: "Bridge (BR1 and BR2 in DESIGN-UI.md), the person's own private network: their devices and what runs on them. A harness is where agents run; keep it as in models_harnesses. Beside a device's address, and as the name of a row: the device's own harness, which has no product name."
+source: "Harness"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "بيئة التشغيل"
+  cs: "Běhové prostředí"
+  de: "Laufzeitumgebung"
+  el: "Περιβάλλον εκτέλεσης"
+  en: "Harness"
+  es: "Entorno de ejecución"
+  es-419: "Entorno de ejecución"
+  es-MX: "Entorno de ejecución"
+  fa: "محیط اجرا"
+  fr: "Environnement d’exécution"
+  he: "סביבת הרצה"
+  hi: "रनटाइम परिवेश"
+  id: "Lingkungan eksekusi"
+  it: "Ambiente di esecuzione"
+  ja: "実行環境"
+  ko: "실행 환경"
+  nl: "Uitvoeringsomgeving"
+  pl: "Środowisko uruchomieniowe"
+  pt: "Ambiente de execução"
+  pt-BR: "Ambiente de execução"
+  pt-PT: "Ambiente de execução"
+  ru: "Среда выполнения"
+  sv: "Körmiljö"
+  sw: "Mazingira ya utekelezaji"
+  th: "สภาพแวดล้อมการทำงาน"
+  tr: "Çalıştırma ortamı"
+  uk: "Середовище виконання"
+  vi: "Môi trường thực thi"
+  zh: "运行环境"
+  zh-HK: "執行環境"
