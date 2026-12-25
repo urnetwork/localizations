@@ -1,10 +1,9 @@
-description: "Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language and runs on their own devices. What a permission lets one do."
+description: "Go apps: what a Go app may do, a line below its name or the question. It connects to a host of the internet."
 source: "Connects to the internet."
 platforms:
   - android
   - apple
   - linux
-  - site
   - windows
 table: Sidecar
 localizations:

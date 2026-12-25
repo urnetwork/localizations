@@ -1,11 +1,13 @@
-description: "Settings > Other devices, removing one: why the ordinary removal isn’t possible now. Below it two rows: “Lost or stolen” (other_device_gone), and “Continue without it” (storage_move_lost_go_on), which opens the page of the move."
-source: "Your network’s storage is still moving from this device, so you can’t remove it yet. Let the move finish, or continue without the device. If it’s lost or stolen, you can remove it now."
+description: "Other devices, removing one: why an ordinary removal is refused. Two rows follow: continue without the device, and lost or stolen. {device} = its name."
+source: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."
 platforms:
   - android
   - apple
   - linux
-  - site
   - windows
 table: Sidecar
+placeholders:
+  - name: device
+    type: string
 localizations:
-  en: "Your network’s storage is still moving from this device, so you can’t remove it yet. Let the move finish, or continue without the device. If it’s lost or stolen, you can remove it now."
+  en: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."

@@ -1,10 +1,9 @@
-description: "Go apps (T74 in DESIGN-UI.md): what a permission lets one do: the devices of the person’s own network can connect to it."
+description: "Go apps: what a Go app may do, a line below its name or the question. Other devices of the network connect to it by a name."
 source: "Takes connections from your network’s devices."
 platforms:
   - android
   - apple
   - linux
-  - site
   - windows
 table: Sidecar
 localizations:
