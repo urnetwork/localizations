@@ -1,0 +1,13 @@
+description: "Move storage: below what the move waits for. One folder is closed for changes on this device meanwhile. {name} = the folder."
+source: "Changes to {name} wait until then. You can read it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Changes to {name} wait until then. You can read it."
