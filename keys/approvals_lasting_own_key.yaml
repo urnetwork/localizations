@@ -1,0 +1,43 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. A line of an approval: the computer that asked also approved it, with the approval key it holds."
+source: "Approved with the key on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تمت الموافقة بالمفتاح الموجود على {device}"
+  cs: "Schváleno klíčem v zařízení {device}"
+  de: "Mit dem Schlüssel auf {device} genehmigt"
+  el: "Εγκρίθηκε με το κλειδί στη συσκευή {device}"
+  en: "Approved with the key on {device}"
+  es: "Aprobado con la llave de {device}"
+  es-419: "Aprobado con la llave de {device}"
+  es-MX: "Aprobado con la llave de {device}"
+  fa: "تأییدشده با کلید روی {device}"
+  fr: "Approuvé avec la clé présente sur {device}"
+  he: "אושר עם המפתח שבמכשיר {device}"
+  hi: "{device} पर मौजूद कुंजी से स्वीकृत"
+  id: "Disetujui dengan kunci di {device}"
+  it: "Approvato con la chiave su {device}"
+  ja: "{device}のキーで承認"
+  ko: "{device}의 키로 승인됨"
+  nl: "Goedgekeurd met de sleutel op {device}"
+  pl: "Zatwierdzono kluczem na urządzeniu {device}"
+  pt: "Aprovado com a chave em {device}"
+  pt-BR: "Aprovado com a chave em {device}"
+  pt-PT: "Aprovado com a chave em {device}"
+  ru: "Одобрено ключом на устройстве {device}"
+  sv: "Godkänt med nyckeln på {device}"
+  sw: "Imeidhinishwa kwa ufunguo ulio kwenye {device}"
+  th: "อนุมัติด้วยกุญแจบน {device}"
+  tr: "{device} üzerindeki anahtarla onaylandı"
+  uk: "Схвалено ключем на пристрої {device}"
+  vi: "Đã phê duyệt bằng khóa trên {device}"
+  zh: "已使用 {device} 上的密钥批准"
+  zh-HK: "已使用 {device} 上的金鑰批准"

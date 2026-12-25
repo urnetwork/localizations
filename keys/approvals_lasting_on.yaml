@@ -1,0 +1,43 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. A line of an approval: the device the person said yes on."
+source: "Approved on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تمت الموافقة على {device}"
+  cs: "Schváleno na zařízení {device}"
+  de: "Auf {device} genehmigt"
+  el: "Εγκρίθηκε στη συσκευή {device}"
+  en: "Approved on {device}"
+  es: "Aprobado en {device}"
+  es-419: "Aprobado en {device}"
+  es-MX: "Aprobado en {device}"
+  fa: "تأییدشده در {device}"
+  fr: "Approuvé sur {device}"
+  he: "אושר במכשיר {device}"
+  hi: "{device} पर स्वीकृत"
+  id: "Disetujui di {device}"
+  it: "Approvato su {device}"
+  ja: "{device}で承認"
+  ko: "{device}에서 승인됨"
+  nl: "Goedgekeurd op {device}"
+  pl: "Zatwierdzono na urządzeniu {device}"
+  pt: "Aprovado em {device}"
+  pt-BR: "Aprovado em {device}"
+  pt-PT: "Aprovado em {device}"
+  ru: "Одобрено на устройстве {device}"
+  sv: "Godkänt på {device}"
+  sw: "Imeidhinishwa kwenye {device}"
+  th: "อนุมัติบน {device}"
+  tr: "{device} üzerinde onaylandı"
+  uk: "Схвалено на пристрої {device}"
+  vi: "Đã phê duyệt trên {device}"
+  zh: "已在 {device} 上批准"
+  zh-HK: "已在 {device} 上批准"

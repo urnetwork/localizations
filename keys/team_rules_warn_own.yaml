@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A warning before saving. People."
+source: "They can’t reach their own devices anymore: {who}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+localizations:
+  ar: "لم يعد بإمكانهم الوصول إلى أجهزتهم الخاصة: {who}"
+  cs: "Už nemají přístup k vlastním zařízením: {who}"
+  de: "Sie können ihre eigenen Geräte nicht mehr erreichen: {who}"
+  el: "Δεν έχουν πια πρόσβαση στις δικές τους συσκευές: {who}"
+  en: "They can’t reach their own devices anymore: {who}"
+  es: "Ya no podrán llegar a sus propios dispositivos: {who}"
+  es-419: "Ya no podrán llegar a sus propios dispositivos: {who}"
+  es-MX: "Ya no podrán llegar a sus propios dispositivos: {who}"
+  fa: "دیگر به دستگاه‌های خودشان دسترسی ندارند: {who}"
+  fr: "Ces personnes ne peuvent plus accéder à leurs propres appareils : {who}"
+  he: "אין להם עוד גישה למכשירים שלהם: {who}"
+  hi: "वे अब अपने डिवाइस तक नहीं पहुँच सकते: {who}"
+  id: "Mereka tidak bisa lagi menjangkau perangkat mereka sendiri: {who}"
+  it: "Non possono più raggiungere i propri dispositivi: {who}"
+  ja: "自分のデバイスにアクセスできなくなります: {who}"
+  ko: "더 이상 자신의 기기에 접근할 수 없습니다: {who}"
+  nl: "Zij kunnen hun eigen apparaten niet meer bereiken: {who}"
+  pl: "Te osoby nie mają już dostępu do własnych urządzeń: {who}"
+  pt: "Já não conseguem aceder aos seus próprios dispositivos: {who}"
+  pt-BR: "Não conseguem mais acessar os próprios dispositivos: {who}"
+  pt-PT: "Já não conseguem aceder aos seus próprios dispositivos: {who}"
+  ru: "Больше нет доступа к своим устройствам: {who}"
+  sv: "De kan inte längre nå sina egna enheter: {who}"
+  sw: "Hawawezi tena kufikia vifaa vyao wenyewe: {who}"
+  th: "เข้าถึงอุปกรณ์ของตนเองไม่ได้อีก: {who}"
+  tr: "Artık kendi cihazlarına erişemiyorlar: {who}"
+  uk: "Більше не мають доступу до власних пристроїв: {who}"
+  vi: "Họ không còn truy cập được thiết bị của chính mình: {who}"
+  zh: "他们无法再访问自己的设备：{who}"
+  zh-HK: "他們無法再存取自己的裝置：{who}"

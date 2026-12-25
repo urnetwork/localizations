@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours: whether it passes can’t be told here."
+source: "This device can’t run a test: {check}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: check
+    type: string
+localizations:
+  ar: "لا يستطيع هذا الجهاز إجراء أحد الاختبارات: {check}"
+  cs: "Toto zařízení nemůže spustit test: {check}"
+  de: "Dieses Gerät kann einen Test nicht ausführen: {check}"
+  el: "Αυτή η συσκευή δεν μπορεί να εκτελέσει μια δοκιμή: {check}"
+  en: "This device can’t run a test: {check}"
+  es: "Este dispositivo no puede ejecutar una prueba: {check}"
+  es-419: "Este dispositivo no puede ejecutar una prueba: {check}"
+  es-MX: "Este dispositivo no puede ejecutar una prueba: {check}"
+  fa: "این دستگاه نمی‌تواند یک آزمون را اجرا کند: {check}"
+  fr: "Cet appareil ne peut pas exécuter un test : {check}"
+  he: "המכשיר הזה לא יכול להריץ בדיקה: {check}"
+  hi: "यह डिवाइस एक जाँच नहीं चला सकता: {check}"
+  id: "Perangkat ini tidak dapat menjalankan sebuah pengujian: {check}"
+  it: "Questo dispositivo non può eseguire un test: {check}"
+  ja: "このデバイスではテストを実行できません: {check}"
+  ko: "이 기기에서 실행할 수 없는 테스트가 있습니다: {check}"
+  nl: "Dit apparaat kan een test niet uitvoeren: {check}"
+  pl: "To urządzenie nie może uruchomić testu: {check}"
+  pt: "Este dispositivo não consegue executar um teste: {check}"
+  pt-BR: "Este dispositivo não consegue executar um teste: {check}"
+  pt-PT: "Este dispositivo não consegue executar um teste: {check}"
+  ru: "Это устройство не может выполнить проверку: {check}"
+  sv: "Den här enheten kan inte köra ett test: {check}"
+  sw: "Kifaa hiki hakiwezi kuendesha jaribio: {check}"
+  th: "อุปกรณ์นี้ทำการทดสอบไม่ได้: {check}"
+  tr: "Bu cihaz bir testi çalıştıramıyor: {check}"
+  uk: "Цей пристрій не може виконати перевірку: {check}"
+  vi: "Thiết bị này không thể chạy một kiểm tra: {check}"
+  zh: "此设备无法运行一项测试：{check}"
+  zh-HK: "此裝置無法執行一項測試：{check}"
