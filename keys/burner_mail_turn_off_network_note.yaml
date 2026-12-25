@@ -1,0 +1,40 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Under the question 'Turn off mail for the whole network?': what it does. Codes are the sign-in codes that websites send by mail."
+source: "Mail to all its addresses is refused from then on, and codes sent to them don’t arrive. You may not get into accounts that send codes to these addresses. Your addresses and saved mail stay, and work again when you turn it on."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "يُرفض البريد إلى جميع عناوينها من تلك اللحظة، ولا تصل الرموز المرسلة إليها. قد لا تتمكن من الدخول إلى الحسابات التي ترسل رموزًا إلى هذه العناوين. تبقى عناوينك وبريدك المحفوظ، وتعمل من جديد عند تشغيل البريد."
+  cs: "Pošta na všechny její adresy se od té chvíle odmítá a kódy na ně zaslané nedorazí. Je možné, že se nedostanete do účtů, které na tyto adresy posílají kódy. Vaše adresy a uložená pošta zůstanou a po zapnutí budou znovu fungovat."
+  de: "E-Mails an alle seine Adressen werden ab dann abgelehnt, und Codes, die dorthin geschickt werden, kommen nicht an. In Konten, die Codes an diese Adressen schicken, kommst du vielleicht nicht mehr. Deine Adressen und gespeicherten E-Mails bleiben und funktionieren wieder, wenn du E-Mail aktivierst."
+  el: "Από τότε η αλληλογραφία προς όλες τις διευθύνσεις του απορρίπτεται και οι κωδικοί που στέλνονται εκεί δεν φτάνουν. Ίσως δεν μπορείτε να μπείτε σε λογαριασμούς που στέλνουν κωδικούς σε αυτές τις διευθύνσεις. Οι διευθύνσεις και η αποθηκευμένη αλληλογραφία σας μένουν και λειτουργούν ξανά όταν την ενεργοποιήσετε."
+  en: "Mail to all its addresses is refused from then on, and codes sent to them don’t arrive. You may not get into accounts that send codes to these addresses. Your addresses and saved mail stay, and work again when you turn it on."
+  es: "Desde ese momento se rechaza el correo a todas sus direcciones, y los códigos enviados a ellas no llegan. Es posible que no puedas entrar en cuentas que envían códigos a estas direcciones. Tus direcciones y el correo guardado se conservan y vuelven a funcionar cuando lo actives."
+  es-419: "Desde ese momento se rechaza el correo a todas sus direcciones, y los códigos enviados a ellas no llegan. Es posible que no puedas entrar en cuentas que envían códigos a estas direcciones. Tus direcciones y el correo guardado se conservan y vuelven a funcionar cuando lo actives."
+  es-MX: "Desde ese momento se rechaza el correo a todas sus direcciones, y los códigos enviados a ellas no llegan. Es posible que no puedas entrar en cuentas que envían códigos a estas direcciones. Tus direcciones y el correo guardado se conservan y vuelven a funcionar cuando lo actives."
+  fa: "از آن پس ایمیل به همهٔ نشانی‌های آن رد می‌شود و کدهایی که به آن‌ها فرستاده می‌شود نمی‌رسد. شاید نتوانید وارد حساب‌هایی شوید که به این نشانی‌ها کد می‌فرستند. نشانی‌ها و ایمیل‌های ذخیره‌شدهٔ شما می‌مانند و با روشن کردن ایمیل دوباره کار می‌کنند."
+  fr: "Le courrier vers toutes ses adresses est alors refusé, et les codes qui y sont envoyés n’arrivent pas. Vous risquez de ne plus pouvoir accéder aux comptes qui envoient des codes à ces adresses. Vos adresses et le courrier enregistré restent, et fonctionnent de nouveau quand vous la réactivez."
+  he: "מאותו רגע דואר לכל הכתובות שלה נדחה, וקודים שנשלחים אליהן לא מגיעים. ייתכן שלא תוכלו להיכנס לחשבונות ששולחים קודים לכתובות האלה. הכתובות והדואר השמור נשארים, ויפעלו שוב כשתפעילו את הדואר."
+  hi: "उसके बाद इसके सभी पतों पर आने वाला मेल अस्वीकार हो जाता है, और उन पर भेजे गए कोड नहीं पहुँचते। हो सकता है कि आप उन खातों में न जा पाएँ जो इन पतों पर कोड भेजते हैं। आपके पते और सहेजा हुआ मेल बने रहते हैं, और मेल चालू करने पर फिर काम करते हैं।"
+  id: "Sejak saat itu email ke semua alamatnya ditolak, dan kode yang dikirim ke sana tidak sampai. Anda mungkin tidak bisa masuk ke akun yang mengirim kode ke alamat ini. Alamat dan email tersimpan Anda tetap ada, dan berfungsi lagi saat Anda mengaktifkannya."
+  it: "Da quel momento la posta verso tutti i suoi indirizzi viene rifiutata, e i codici inviati lì non arrivano. Potresti non riuscire ad accedere agli account che inviano codici a questi indirizzi. I tuoi indirizzi e la posta salvata restano, e funzionano di nuovo quando la riattivi."
+  ja: "それ以降、すべてのアドレス宛てのメールは拒否され、送られたコードも届きません。これらのアドレスにコードを送るアカウントには、ログインできなくなることがあります。アドレスと保存済みのメールは残り、オンにすると再び使えます。"
+  ko: "그때부터 네트워크의 모든 주소로 오는 메일이 거부되고, 그 주소로 보낸 코드도 도착하지 않습니다. 이 주소로 코드를 보내는 계정에 로그인하지 못할 수 있습니다. 주소와 저장된 메일은 그대로 남고, 메일을 켜면 다시 작동합니다."
+  nl: "Mail naar alle adressen wordt vanaf dan geweigerd, en codes die ernaartoe gaan komen niet aan. Je komt misschien niet meer in accounts die codes naar deze adressen sturen. Je adressen en bewaarde mail blijven, en werken weer als je mail aanzet."
+  pl: "Od tej chwili poczta na wszystkie jej adresy jest odrzucana, a wysyłane na nie kody nie docierają. Możesz nie wejść na konta, które wysyłają kody na te adresy. Twoje adresy i zapisana poczta zostają i znów działają po włączeniu."
+  pt: "A partir daí, o correio para todos os seus endereços é recusado, e os códigos enviados para eles não chegam. Pode não conseguir entrar em contas que enviam códigos para estes endereços. Os seus endereços e o correio guardado ficam, e voltam a funcionar quando o ativar."
+  pt-BR: "A partir daí, os e-mails para todos os endereços dela são recusados, e os códigos enviados a eles não chegam. Talvez você não consiga entrar em contas que enviam códigos para esses endereços. Seus endereços e e-mails salvos permanecem e voltam a funcionar quando você ativar."
+  pt-PT: "A partir daí, o correio para todos os seus endereços é recusado, e os códigos enviados para eles não chegam. Pode não conseguir entrar em contas que enviam códigos para estes endereços. Os seus endereços e o correio guardado ficam, e voltam a funcionar quando o ativar."
+  ru: "С этого момента почта на все её адреса отклоняется, а отправленные на них коды не приходят. Возможно, вы не сможете войти в аккаунты, которые присылают коды на эти адреса. Ваши адреса и сохранённая почта останутся и снова заработают, когда вы включите почту."
+  sv: "E-post till alla dess adresser nekas från och med då, och koder som skickas dit kommer inte fram. Du kanske inte kommer in på konton som skickar koder till de här adresserna. Dina adresser och sparad e-post finns kvar och fungerar igen när du slår på den."
+  sw: "Kuanzia hapo barua pepe kwa anwani zake zote hukataliwa, na misimbo inayotumwa kwazo haifiki. Huenda usiweze kuingia kwenye akaunti zinazotuma misimbo kwa anwani hizi. Anwani zako na barua pepe zilizohifadhiwa zinabaki, na zitafanya kazi tena ukiiwasha."
+  th: "ตั้งแต่นั้นอีเมลถึงทุกที่อยู่ของเครือข่ายจะถูกปฏิเสธ และรหัสที่ส่งมาจะไม่ถึง คุณอาจเข้าบัญชีที่ส่งรหัสมายังที่อยู่เหล่านี้ไม่ได้ ที่อยู่และอีเมลที่บันทึกไว้ยังคงอยู่ และใช้ได้อีกเมื่อคุณเปิดอีเมล"
+  tr: "O andan itibaren tüm adreslerine gelen e-postalar reddedilir ve bu adreslere gönderilen kodlar ulaşmaz. Bu adreslere kod gönderen hesaplara giremeyebilirsiniz. Adresleriniz ve kayıtlı e-postalarınız kalır, e-postayı açtığınızda yeniden çalışır."
+  uk: "Відтоді пошта на всі її адреси відхиляється, а надіслані на них коди не надходять. Можливо, ви не зможете ввійти в облікові записи, які надсилають коди на ці адреси. Ваші адреси та збережена пошта залишаться і знову запрацюють, коли ви ввімкнете пошту."
+  vi: "Từ lúc đó, thư đến mọi địa chỉ của mạng bị từ chối và mã gửi đến đó không tới. Có thể bạn không vào được các tài khoản gửi mã đến những địa chỉ này. Địa chỉ và thư đã lưu của bạn vẫn còn, và hoạt động lại khi bạn bật thư."
+  zh: "此后，发往该网络所有地址的邮件都会被拒收，发送到这些地址的验证码也不会送达。你可能无法登录向这些地址发送验证码的账户。你的地址和已保存的邮件会保留，重新开启后即可继续使用。"
+  zh-HK: "此後，寄往該網絡所有地址的郵件都會被拒收，傳送到這些地址的驗證碼也不會送達。你可能無法登入向這些地址傳送驗證碼的帳戶。你的地址和已儲存的郵件會保留，重新開啟後即可繼續使用。"
