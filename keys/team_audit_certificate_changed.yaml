@@ -3,6 +3,10 @@ source: "Custom certificate changed"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تغيّرت الشهادة المخصصة"
   cs: "Vlastní certifikát změněn"

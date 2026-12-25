@@ -3,6 +3,10 @@ source: "TEE only"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "TEE فقط"
   cs: "Jen TEE"

@@ -1,0 +1,42 @@
+description: "The page \"Restore from an export\", for a person whose only device is this one: under the question storage_restore_give_up_title. {size} is a size, such as 2.1 GB. The button that says yes is 'Remove'"
+source: "This removes the {size} it has written to this device. Your export stays as it is, and you can choose it again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يزيل هذا ما كتبته على هذا الجهاز، وحجمه {size}. تبقى نسختك المصدّرة كما هي، ويمكنك اختيارها مرة أخرى."
+  cs: "Odstraní se {size}, které na toto zařízení zapsalo. Váš export zůstane beze změny a můžete ho zvolit znovu."
+  de: "Das entfernt die {size}, die sie auf dieses Gerät geschrieben hat. Dein Export bleibt, wie er ist, und du kannst ihn wieder wählen."
+  el: "Αφαιρούνται τα {size} που έχει γράψει σε αυτή τη συσκευή. Η εξαγωγή σας μένει όπως είναι και μπορείτε να την επιλέξετε ξανά."
+  en: "This removes the {size} it has written to this device. Your export stays as it is, and you can choose it again."
+  es: "Esto elimina los {size} que ha escrito en este dispositivo. Tu exportación queda como está y puedes volver a elegirla."
+  es-419: "Esto elimina los {size} que ha escrito en este dispositivo. Tu exportación queda como está y puedes volver a elegirla."
+  es-MX: "Esto elimina los {size} que ha escrito en este dispositivo. Tu exportación queda como está y puedes volver a elegirla."
+  fa: "این کار {size} را که روی این دستگاه نوشته است پاک می‌کند. برون‌بری شما دست‌نخورده می‌ماند و می‌توانید دوباره آن را برگزینید."
+  fr: "Cela supprime les {size} qu’elle a écrits sur cet appareil. Votre exportation reste telle quelle, et vous pourrez la choisir à nouveau."
+  he: "הפעולה מסירה {size} שהוא כתב למכשיר הזה. הייצוא שלך נשאר כמו שהוא, ואפשר לבחור אותו שוב."
+  hi: "इससे वह {size} हट जाएगा जो इस डिवाइस पर लिखा गया था। आपका एक्सपोर्ट वैसा ही रहेगा, और आप उसे फिर से चुन सकते हैं।"
+  id: "Ini menghapus {size} yang sudah ditulisnya ke perangkat ini. Ekspor Anda tetap seperti semula, dan Anda bisa memilihnya lagi."
+  it: "Rimuove i {size} che ha scritto su questo dispositivo. La tua esportazione resta com’è e potrai sceglierla di nuovo."
+  ja: "このデバイスに書き込まれた {size} が削除されます。書き出しはそのまま残り、もう一度選べます。"
+  ko: "이 기기에 쓴 {size}을(를) 제거합니다. 내보내기는 그대로 남고, 다시 선택할 수 있습니다."
+  nl: "Dit verwijdert de {size} die op dit apparaat zijn geschreven. Je export blijft zoals hij is, en je kunt hem opnieuw kiezen."
+  pl: "Usunie to {size} zapisane na tym urządzeniu. Twój eksport pozostanie bez zmian i możesz go wybrać ponownie."
+  pt: "Isto remove os {size} que ela gravou neste dispositivo. Sua exportação fica como está, e você pode escolhê-la de novo."
+  pt-BR: "Isto remove os {size} que ela gravou neste dispositivo. Sua exportação fica como está, e você pode escolhê-la de novo."
+  pt-PT: "Isto remove os {size} que escreveu neste dispositivo. A sua exportação fica como está e pode escolhê-la novamente."
+  ru: "Будет удалено то, что оно записало на это устройство: {size}. Экспорт останется как есть, и его можно выбрать снова."
+  sv: "Det här tar bort de {size} som den har skrivit till den här enheten. Din export är kvar som den är, och du kan välja den igen."
+  sw: "Hii huondoa {size} ilizoandika kwenye kifaa hiki. Uhamishaji wako unabaki ulivyo, na unaweza kuuchagua tena."
+  th: "การดำเนินการนี้จะลบ {size} ที่เขียนลงในอุปกรณ์นี้ ข้อมูลที่ส่งออกของคุณยังอยู่เหมือนเดิม และคุณเลือกได้อีกครั้ง"
+  tr: "Bu cihaza yazdığı {size} kaldırılır. Dışa aktarımınız olduğu gibi kalır ve onu yeniden seçebilirsiniz."
+  uk: "Буде вилучено те, що воно записало на цей пристрій: {size}. Ваш експорт лишиться як є, і його можна вибрати знову."
+  vi: "Thao tác này xóa {size} mà nó đã ghi vào thiết bị này. Bản xuất của bạn vẫn giữ nguyên, và bạn có thể chọn lại."
+  zh: "这会删除它已写入此设备的 {size}。你的导出保持不变，可以再次选择它。"
+  zh-HK: "這會移除它已寫入此裝置的 {size}。你的匯出保持不變，可以再次選擇它。"

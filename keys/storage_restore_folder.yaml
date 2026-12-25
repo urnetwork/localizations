@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": a button that picks the folder of the export"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": a button that picks the folder of the export"
 source: "Choose the export’s folder"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "اختر مجلد النسخة المصدّرة"
+  cs: "Zvolit složku exportu"
   de: "Ordner des Exports wählen"
+  el: "Επιλογή του φακέλου της εξαγωγής"
   en: "Choose the export’s folder"
   es: "Elegir la carpeta de la exportación"
+  es-419: "Elegir la carpeta de la exportación"
+  es-MX: "Elegir la carpeta de la exportación"
+  fa: "برگزیدن پوشهٔ برون‌بری"
+  fr: "Choisir le dossier de l’exportation"
+  he: "בחירת התיקייה של הייצוא"
+  hi: "एक्सपोर्ट का फ़ोल्डर चुनें"
+  id: "Pilih folder ekspor"
+  it: "Scegli la cartella dell’esportazione"
+  ja: "書き出しのフォルダを選択"
+  ko: "내보내기 폴더 선택"
+  nl: "Map van de export kiezen"
+  pl: "Wybierz folder eksportu"
+  pt: "Escolher a pasta da exportação"
+  pt-BR: "Escolher a pasta da exportação"
+  pt-PT: "Escolher a pasta da exportação"
   ru: "Выбрать папку экспорта"
+  sv: "Välj exportens mapp"
+  sw: "Chagua folda ya uhamishaji"
+  th: "เลือกโฟลเดอร์ของข้อมูลที่ส่งออก"
+  tr: "Dışa aktarım klasörünü seç"
+  uk: "Вибрати папку експорту"
+  vi: "Chọn thư mục của bản xuất"
   zh: "选择导出文件夹"
+  zh-HK: "選擇匯出資料夾"

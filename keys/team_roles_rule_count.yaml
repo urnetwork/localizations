@@ -1,0 +1,111 @@
+description: "Team roles (TM5 in DESIGN-UI.md), a page that only shows: who holds each role, what it reaches and what it manages, from the policy that the team has signed. How many access rules let a role, a group or a tag reach something."
+source: "{count} rules"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا قواعد"
+    one: "قاعدة واحدة"
+    two: "قاعدتان"
+    few: "{count} قواعد"
+    many: "{count} قاعدة"
+    other: "{count} قاعدة"
+  cs:
+    one: "{count} pravidlo"
+    few: "{count} pravidla"
+    many: "{count} pravidla"
+    other: "{count} pravidel"
+  de:
+    one: "{count} Regel"
+    other: "{count} Regeln"
+  el:
+    one: "{count} κανόνας"
+    other: "{count} κανόνες"
+  en:
+    one: "{count} rule"
+    other: "{count} rules"
+  es:
+    one: "{count} regla"
+    other: "{count} reglas"
+  es-419:
+    one: "{count} regla"
+    other: "{count} reglas"
+  es-MX:
+    one: "{count} regla"
+    other: "{count} reglas"
+  fa:
+    one: "{count} قانون"
+    other: "{count} قانون"
+  fr:
+    one: "{count} règle"
+    other: "{count} règles"
+  he:
+    one: "כלל אחד"
+    two: "שני כללים"
+    many: "{count} כללים"
+    other: "{count} כללים"
+  hi:
+    one: "{count} नियम"
+    other: "{count} नियम"
+  id:
+    other: "{count} aturan"
+  it:
+    one: "{count} regola"
+    other: "{count} regole"
+  ja:
+    other: "{count} 件のルール"
+  ko:
+    other: "규칙 {count}개"
+  nl:
+    one: "{count} regel"
+    other: "{count} regels"
+  pl:
+    one: "{count} reguła"
+    few: "{count} reguły"
+    many: "{count} reguł"
+    other: "{count} reguły"
+  pt:
+    one: "{count} regra"
+    other: "{count} regras"
+  pt-BR:
+    one: "{count} regra"
+    other: "{count} regras"
+  pt-PT:
+    one: "{count} regra"
+    other: "{count} regras"
+  ru:
+    one: "{count} правило"
+    few: "{count} правила"
+    many: "{count} правил"
+    other: "{count} правила"
+  sv:
+    one: "{count} regel"
+    other: "{count} regler"
+  sw:
+    one: "Kanuni {count}"
+    other: "Kanuni {count}"
+  th:
+    other: "{count} กฎ"
+  tr:
+    one: "{count} kural"
+    other: "{count} kural"
+  uk:
+    one: "{count} правило"
+    few: "{count} правила"
+    many: "{count} правил"
+    other: "{count} правила"
+  vi:
+    other: "{count} quy tắc"
+  zh:
+    other: "{count} 条规则"
+  zh-HK:
+    other: "{count} 條規則"

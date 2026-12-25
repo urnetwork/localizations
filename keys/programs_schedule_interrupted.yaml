@@ -1,0 +1,39 @@
+description: "On a program's page and its schedule: the run that the schedule started last was cut off because the app was closed or the computer went off. It is not started again by itself; the schedule goes on with its next time."
+source: "The last run stopped when the app closed."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "توقّف التشغيل الأخير عند إغلاق التطبيق."
+  cs: "Poslední spuštění se zastavilo při zavření aplikace."
+  de: "Der letzte Lauf wurde beim Schließen der App unterbrochen."
+  el: "Η τελευταία εκτέλεση σταμάτησε όταν έκλεισε η εφαρμογή."
+  en: "The last run stopped when the app closed."
+  es: "La última ejecución se detuvo al cerrarse la app."
+  es-419: "La última ejecución se detuvo al cerrarse la app."
+  es-MX: "La última ejecución se detuvo al cerrarse la app."
+  fa: "آخرین اجرا با بسته شدن برنامه متوقف شد."
+  fr: "La dernière exécution s’est arrêtée à la fermeture de l’app."
+  he: "ההרצה האחרונה נעצרה כשהאפליקציה נסגרה."
+  hi: "पिछला रन ऐप बंद होने पर रुक गया।"
+  id: "Proses terakhir berhenti saat aplikasi ditutup."
+  it: "L’ultima esecuzione si è interrotta alla chiusura dell’app."
+  ja: "前回の実行は、アプリが終了したときに中断しました。"
+  ko: "마지막 실행이 앱이 닫히면서 중단되었습니다."
+  nl: "De laatste uitvoering stopte toen de app werd gesloten."
+  pl: "Ostatnie uruchomienie zatrzymało się po zamknięciu aplikacji."
+  pt: "A última execução parou quando a app foi fechada."
+  pt-BR: "A última execução parou quando o app foi fechado."
+  pt-PT: "A última execução parou quando a app foi fechada."
+  ru: "Последний запуск остановился при закрытии приложения."
+  sv: "Den senaste körningen stannade när appen stängdes."
+  sw: "Uendeshaji wa mwisho ulisimama programu ilipofungwa."
+  th: "การรันครั้งล่าสุดหยุดลงเมื่อแอปปิด"
+  tr: "Son çalıştırma, uygulama kapandığında durdu."
+  uk: "Останній запуск зупинився, коли застосунок закрився."
+  vi: "Lần chạy gần nhất đã dừng khi ứng dụng đóng."
+  zh: "上次运行在应用关闭时停止了。"
+  zh-HK: "上次執行在應用程式關閉時停止了。"

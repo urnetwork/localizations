@@ -1,7 +1,11 @@
 description: "Team, waiting devices (TM3). Who can approve a device that this person can't."
 source: "An Owner, Admin or IT admin has to approve this device."
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يجب أن يوافق مالك أو مشرف أو مشرف تقنية المعلومات على هذا الجهاز."
   cs: "Toto zařízení musí schválit vlastník, správce nebo správce IT."

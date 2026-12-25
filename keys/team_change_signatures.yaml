@@ -1,0 +1,44 @@
+description: "A change by the team’s admins that waits for another admin (TM7): how many of them signed. Both are numbers."
+source: "{signed} of {needed} signatures"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: signed
+    type: string
+  - name: needed
+    type: string
+localizations:
+  ar: "التوقيعات: {signed} من {needed}"
+  cs: "Podpisy: {signed} z {needed}"
+  de: "{signed} von {needed} Unterschriften"
+  el: "{signed} από {needed} υπογραφές"
+  en: "{signed} of {needed} signatures"
+  es: "{signed} de {needed} firmas"
+  es-419: "{signed} de {needed} firmas"
+  es-MX: "{signed} de {needed} firmas"
+  fa: "{signed} از {needed} امضا"
+  fr: "{signed} signatures sur {needed}"
+  he: "חתימות: {signed} מתוך {needed}"
+  hi: "{needed} में से {signed} हस्ताक्षर"
+  id: "{signed} dari {needed} tanda tangan"
+  it: "{signed} di {needed} firme"
+  ja: "署名 {signed} / {needed}"
+  ko: "서명 {signed}/{needed}"
+  nl: "{signed} van {needed} handtekeningen"
+  pl: "Podpisy: {signed} z {needed}"
+  pt: "{signed} de {needed} assinaturas"
+  pt-BR: "{signed} de {needed} assinaturas"
+  pt-PT: "{signed} de {needed} assinaturas"
+  ru: "Подписи: {signed} из {needed}"
+  sv: "{signed} av {needed} signaturer"
+  sw: "Sahihi {signed} kati ya {needed}"
+  th: "ลายเซ็น {signed} จาก {needed}"
+  tr: "{signed}/{needed} imza"
+  uk: "Підписи: {signed} із {needed}"
+  vi: "{signed} trên {needed} chữ ký"
+  zh: "签名 {signed}/{needed}"
+  zh-HK: "簽署 {signed}/{needed}"

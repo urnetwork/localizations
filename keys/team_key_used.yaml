@@ -3,6 +3,10 @@ source: "Used {uses} of {max}"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: uses
     type: int

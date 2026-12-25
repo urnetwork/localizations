@@ -3,6 +3,10 @@ source: "Turn off sync"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "إيقاف المزامنة"
   cs: "Vypnout synchronizaci"

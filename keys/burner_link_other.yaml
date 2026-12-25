@@ -1,0 +1,43 @@
+description: "One email in the Burner tab (B12 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Asked before a link of an email opens, in red: the words of the link name one website and the link opens another. Both placeholders are website names, such as bank.example."
+source: "The text says {named}, but this opens {opens}."
+platforms:
+  - android
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: named
+    type: string
+  - name: opens
+    type: string
+localizations:
+  ar: "النص يذكر {named}، لكن هذا الرابط يفتح {opens}."
+  cs: "V textu je {named}, ale odkaz otevře {opens}."
+  de: "Im Text steht {named}, aber der Link öffnet {opens}."
+  el: "Το κείμενο λέει {named}, αλλά ο σύνδεσμος ανοίγει το {opens}."
+  en: "The text says {named}, but this opens {opens}."
+  es: "El texto dice {named}, pero esto abre {opens}."
+  es-419: "El texto dice {named}, pero esto abre {opens}."
+  es-MX: "El texto dice {named}, pero esto abre {opens}."
+  fa: "متن می‌گوید {named}، اما این پیوند {opens} را باز می‌کند."
+  fr: "Le texte indique {named}, mais ce lien ouvre {opens}."
+  he: "בטקסט כתוב {named}, אבל הקישור פותח את {opens}."
+  hi: "टेक्स्ट में {named} लिखा है, लेकिन यह {opens} खोलता है।"
+  id: "Teksnya menyebut {named}, tetapi tautan ini membuka {opens}."
+  it: "Il testo dice {named}, ma questo link apre {opens}."
+  ja: "文中には {named} とありますが、開くのは {opens} です。"
+  ko: "텍스트에는 {named}(이)라고 되어 있지만 {opens}이(가) 열립니다."
+  nl: "In de tekst staat {named}, maar deze link opent {opens}."
+  pl: "W tekście jest {named}, ale ten link otwiera {opens}."
+  pt: "O texto diz {named}, mas esta ligação abre {opens}."
+  pt-BR: "O texto diz {named}, mas este link abre {opens}."
+  pt-PT: "O texto diz {named}, mas esta ligação abre {opens}."
+  ru: "В тексте указано {named}, но ссылка открывает {opens}."
+  sv: "Texten säger {named}, men länken öppnar {opens}."
+  sw: "Maandishi yanasema {named}, lakini kiungo hiki kinafungua {opens}."
+  th: "ข้อความเขียนว่า {named} แต่ลิงก์นี้เปิด {opens}"
+  tr: "Metinde {named} yazıyor, ancak bu bağlantı {opens} adresini açıyor."
+  uk: "У тексті вказано {named}, але посилання відкриває {opens}."
+  vi: "Văn bản ghi {named}, nhưng liên kết này mở {opens}."
+  zh: "文字写的是 {named}，但此链接打开的是 {opens}。"
+  zh-HK: "文字寫的是 {named}，但此連結開啟的是 {opens}。"

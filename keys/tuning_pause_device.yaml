@@ -1,0 +1,39 @@
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.9 and 55.16), showing another computer of the person: why a tuning is paused: that computer's storage is full, or its keychain is locked. {device} is its name."
+source: "{device} is full or locked"
+platforms:
+  - android
+  - site
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "الجهاز {device} ممتلئ أو مقفل"
+  cs: "Zařízení {device} je plné nebo zamčené"
+  de: "{device} ist voll oder gesperrt"
+  el: "Η συσκευή {device} είναι γεμάτη ή κλειδωμένη"
+  en: "{device} is full or locked"
+  es: "El dispositivo {device} está lleno o bloqueado"
+  es-419: "El dispositivo {device} está lleno o bloqueado"
+  es-MX: "El dispositivo {device} está lleno o bloqueado"
+  fa: "{device} پر یا قفل است"
+  fr: "L’appareil {device} est plein ou verrouillé"
+  he: "המכשיר {device} מלא או נעול"
+  hi: "{device} भरा हुआ या लॉक है"
+  id: "{device} penuh atau terkunci"
+  it: "Il dispositivo {device} è pieno o bloccato"
+  ja: "{device} は容量不足かロック中です"
+  ko: "{device}의 저장 공간이 가득 찼거나 잠겨 있습니다"
+  nl: "{device} is vol of vergrendeld"
+  pl: "Urządzenie {device} jest pełne lub zablokowane"
+  pt: "O dispositivo {device} está cheio ou bloqueado"
+  pt-BR: "O dispositivo {device} está cheio ou bloqueado"
+  pt-PT: "O dispositivo {device} está cheio ou bloqueado"
+  ru: "Память устройства {device} заполнена, или оно заблокировано"
+  sv: "{device} är full eller låst"
+  sw: "Kifaa {device} kimejaa au kimefungwa"
+  th: "{device} เต็มหรือล็อกอยู่"
+  tr: "{device} cihazı dolu veya kilitli"
+  uk: "Пам’ять пристрою {device} заповнена, або його заблоковано"
+  vi: "{device} đã đầy hoặc bị khóa"
+  zh: "{device} 已满或已锁定"
+  zh-HK: "{device} 已滿或已鎖定"

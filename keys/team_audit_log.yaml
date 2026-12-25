@@ -3,6 +3,10 @@ source: "Audit log"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "سجل التدقيق"
   cs: "Protokol auditu"

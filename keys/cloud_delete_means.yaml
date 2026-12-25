@@ -2,6 +2,10 @@ description: "The body of the confirm before a cloud machine is deleted."
 source: "This deletes the machine and its disk in your cloud. It can’t be undone."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يؤدي هذا إلى حذف الجهاز وقرصه في سحابتك. لا يمكن التراجع عن ذلك."
   cs: "Tím smažete stroj i jeho disk ve svém cloudu. Nelze to vrátit zpět."

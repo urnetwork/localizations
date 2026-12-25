@@ -3,6 +3,10 @@ source: "The balance ran out: new model calls and searches are refused, and runn
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "نفد الرصيد: تُرفض الطلبات الجديدة للنماذج وعمليات البحث، وتتوقف الإنكليفات العاملة تدريجيًا."
   cs: "Zůstatek došel: nová volání modelů a vyhledávání se odmítají a běžící enklávy se postupně zastavují."

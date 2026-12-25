@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": the export was made before the person had 12 words"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": the export was made before the person had 12 words"
 source: "This export was made before you had 12 words, so they can’t open it. Only a device that is in it can."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "أُنشئت هذه النسخة قبل أن تكون لديك 12 كلمة، لذلك لا تفتحها. لا يفتحها إلا جهاز مذكور فيها."
+  cs: "Když tento export vznikl, ještě jste neměli svých 12 slov, takže ho neotevřou. Dokáže to jen zařízení, které v něm je."
   de: "Bei diesem Export hattest du noch keine 12 Wörter, deshalb öffnen sie ihn nicht. Das kann nur ein Gerät, das darin steht."
+  el: "Όταν έγινε αυτή η εξαγωγή δεν είχατε ακόμη 12 λέξεις, οπότε δεν την ανοίγουν. Μόνο μια συσκευή που υπάρχει σε αυτήν μπορεί."
   en: "This export was made before you had 12 words, so they can’t open it. Only a device that is in it can."
   es: "Cuando se hizo esta exportación aún no tenías 12 palabras, así que no la abren. Solo puede hacerlo un dispositivo que figure en ella."
+  es-419: "Cuando se hizo esta exportación aún no tenías 12 palabras, así que no la abren. Solo puede hacerlo un dispositivo que figure en ella."
+  es-MX: "Cuando se hizo esta exportación aún no tenías 12 palabras, así que no la abren. Solo puede hacerlo un dispositivo que figure en ella."
+  fa: "هنگام ساختن این برون‌بری هنوز 12 واژه نداشتید، پس نمی‌توانند بازش کنند. فقط دستگاهی که در آن است می‌تواند."
+  fr: "Lors de cette exportation, vous n’aviez pas encore de 12 mots : ils ne l’ouvrent donc pas. Seul un appareil qui y figure le peut."
+  he: "כשהייצוא הזה נוצר עוד לא היו לך 12 מילים, ולכן הן לא יכולות לפתוח אותו. רק מכשיר שנמצא בו יכול."
+  hi: "जब यह एक्सपोर्ट बना, तब आपके पास 12 शब्द नहीं थे, इसलिए वे इसे नहीं खोल सकते। सिर्फ़ इसमें मौजूद कोई डिवाइस खोल सकता है।"
+  id: "Saat ekspor ini dibuat, Anda belum punya 12 kata, jadi kata-kata itu tidak bisa membukanya. Hanya perangkat yang ada di dalamnya yang bisa."
+  it: "Quando è stata fatta questa esportazione non avevi ancora 12 parole, quindi non la aprono. Può farlo solo un dispositivo che ne fa parte."
+  ja: "この書き出しの作成時には 12 個の単語がまだなかったため、単語では開けません。開けるのは、書き出しに含まれるデバイスだけです。"
+  ko: "이 내보내기를 만들 때는 아직 12개 단어가 없었기 때문에 단어로 열 수 없습니다. 그 안에 있는 기기만 열 수 있습니다."
+  nl: "Toen deze export werd gemaakt, had je nog geen 12 woorden, dus ze openen hem niet. Dat kan alleen een apparaat dat erin staat."
+  pl: "Gdy powstawał ten eksport, nie było jeszcze Twoich 12 słów, więc go nie otworzą. Może to zrobić tylko urządzenie, które w nim jest."
+  pt: "Quando esta exportação foi feita, você ainda não tinha 12 palavras, então elas não a abrem. Só um dispositivo que está nela consegue."
+  pt-BR: "Quando esta exportação foi feita, você ainda não tinha 12 palavras, então elas não a abrem. Só um dispositivo que está nela consegue."
+  pt-PT: "Quando esta exportação foi feita, ainda não tinha 12 palavras, por isso não a abrem. Só um dispositivo que esteja nela o consegue."
   ru: "Когда делался этот экспорт, у вас ещё не было 12 слов, поэтому они его не откроют. Это может только устройство из него."
+  sv: "När den här exporten gjordes hade du inga 12 ord än, så de öppnar den inte. Det kan bara en enhet som finns i den."
+  sw: "Uhamishaji huu ulipofanywa hukuwa na maneno 12 bado, kwa hivyo hayawezi kuufungua. Kifaa kilicho ndani yake tu ndicho kinaweza."
+  th: "ตอนที่ส่งออกข้อมูลนี้คุณยังไม่มีคำ 12 คำ คำเหล่านั้นจึงเปิดไม่ได้ มีเพียงอุปกรณ์ที่อยู่ในข้อมูลนี้เท่านั้นที่เปิดได้"
+  tr: "Bu dışa aktarım yapıldığında henüz 12 kelimeniz yoktu, bu yüzden kelimeler onu açamaz. Yalnızca içindeki bir cihaz açabilir."
+  uk: "Коли створювали цей експорт, у вас ще не було 12 слів, тому вони його не відкриють. Це може лише пристрій, який у ньому є."
+  vi: "Khi tạo bản xuất này bạn chưa có 12 từ, nên chúng không mở được nó. Chỉ thiết bị có trong bản xuất mới mở được."
   zh: "创建此导出时你还没有 12 个词，因此它们无法打开它。只有其中列出的设备可以。"
+  zh-HK: "建立此匯出時你還沒有 12 個單字，因此它們無法開啟它。只有其中列出的裝置可以。"

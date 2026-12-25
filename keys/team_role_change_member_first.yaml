@@ -1,0 +1,39 @@
+description: "Change a person’s role in a team (Team, People, one person): an admin chooses another built-in role and signs the change. Why it can’t be done: an admin becomes a Member (team_people_role_member) before they get a role such as Billing admin."
+source: "An admin can’t get this role directly. Make them a Member first."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا يمكن للمشرف أن يأخذ هذا الدور مباشرة. اجعله عضوًا أولًا."
+  cs: "Správce nemůže tuto roli dostat přímo. Nejdřív z něj udělejte člena."
+  de: "Ein Admin kann diese Rolle nicht direkt bekommen. Mach die Person zuerst zum Mitglied."
+  el: "Ένας διαχειριστής δεν μπορεί να πάρει απευθείας αυτόν τον ρόλο. Κάντε τον πρώτα μέλος."
+  en: "An admin can’t get this role directly. Make them a Member first."
+  es: "Un administrador no puede recibir este rol directamente. Hazlo miembro primero."
+  es-419: "Un administrador no puede recibir este rol directamente. Hazlo miembro primero."
+  es-MX: "Un administrador no puede recibir este rol directamente. Hazlo miembro primero."
+  fa: "مدیر نمی‌تواند این نقش را مستقیم بگیرد. ابتدا او را عضو کنید."
+  fr: "Un administrateur ne peut pas recevoir ce rôle directement. Faites-en d’abord un membre."
+  he: "מנהל לא יכול לקבל את התפקיד הזה ישירות. קודם יש להפוך אותו לחבר צוות."
+  hi: "व्यवस्थापक को यह भूमिका सीधे नहीं दी जा सकती। पहले उन्हें सदस्य बनाएँ।"
+  id: "Admin tidak bisa langsung mendapat peran ini. Jadikan Anggota terlebih dahulu."
+  it: "Un amministratore non può ricevere direttamente questo ruolo. Prima rendilo membro."
+  ja: "管理者をこのロールに直接変更することはできません。先にメンバーにしてください。"
+  ko: "관리자에게 이 역할을 바로 줄 수 없습니다. 먼저 구성원으로 변경하세요."
+  nl: "Een beheerder kan deze rol niet rechtstreeks krijgen. Maak deze persoon eerst lid."
+  pl: "Administrator nie może dostać tej roli bezpośrednio. Najpierw zmień jego rolę na Członek."
+  pt: "Um administrador não pode receber esta função diretamente. Torne-o primeiro membro."
+  pt-BR: "Um administrador não pode receber esta função diretamente. Primeiro torne-o membro."
+  pt-PT: "Um administrador não pode receber esta função diretamente. Torne-o primeiro membro."
+  ru: "Администратор не может получить эту роль напрямую. Сначала сделайте его участником."
+  sv: "En administratör kan inte få den här rollen direkt. Gör personen till medlem först."
+  sw: "Msimamizi hawezi kupewa jukumu hili moja kwa moja. Kwanza mfanye kuwa mwanachama."
+  th: "ผู้ดูแลระบบรับบทบาทนี้โดยตรงไม่ได้ ให้เปลี่ยนเป็นสมาชิกก่อน"
+  tr: "Bir yönetici bu rolü doğrudan alamaz. Önce onu üye yapın."
+  uk: "Адміністратор не може отримати цю роль напряму. Спершу зробіть його учасником."
+  vi: "Quản trị viên không thể nhận trực tiếp vai trò này. Trước tiên hãy chuyển họ thành Thành viên."
+  zh: "管理员不能直接改为此角色。请先将其改为成员。"
+  zh-HK: "管理員不能直接改為此角色。請先將其改為成員。"

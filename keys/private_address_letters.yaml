@@ -2,6 +2,10 @@ description: "The dialog in which an AI agent asks the person for a secret, such
 source: "This address has letters that can pass for others. Check it letter by letter."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يحتوي هذا العنوان على أحرف قد تشبه غيرها. تحقق منه حرفًا حرفًا."
   cs: "Tato adresa obsahuje písmena, která se mohou podobat jiným. Zkontrolujte ji písmeno po písmenu."

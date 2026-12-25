@@ -3,6 +3,10 @@ source: "Open {address} in any browser and enter this code:"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: address
     type: string

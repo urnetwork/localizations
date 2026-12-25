@@ -1,0 +1,38 @@
+description: "The card of a request in a run: the sentence beside the button bot_run_stop_asking_away, which says what pressing it can mean. The warning approval_note_act_offline stands above it and says that the device {device} may have done this already. After the button is pressed, the agent’s actions run without that question, so one that the device has done is done once more."
+source: "If {device} has done it already, it may happen twice."
+platforms:
+  - site
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "إذا كان {device} قد نفّذه بالفعل، فقد يحدث مرتين."
+  cs: "Pokud to zařízení {device} už udělalo, může to proběhnout dvakrát."
+  de: "Wenn es auf {device} schon passiert ist, kann es zweimal passieren."
+  el: "Αν η συσκευή {device} το έχει ήδη κάνει, μπορεί να γίνει δύο φορές."
+  en: "If {device} has done it already, it may happen twice."
+  es: "Si {device} ya lo ha hecho, puede ocurrir dos veces."
+  es-419: "Si {device} ya lo hizo, puede ocurrir dos veces."
+  es-MX: "Si {device} ya lo hizo, puede ocurrir dos veces."
+  fa: "اگر {device} آن را قبلاً انجام داده باشد، ممکن است دو بار انجام شود."
+  fr: "Si {device} l’a déjà fait, cela peut avoir lieu deux fois."
+  he: "אם המכשיר {device} כבר עשה את זה, זה עלול לקרות פעמיים."
+  hi: "अगर {device} यह पहले ही कर चुका है, तो यह दो बार हो सकता है।"
+  id: "Jika {device} sudah melakukannya, ini bisa terjadi dua kali."
+  it: "Se {device} l’ha già fatto, può avvenire due volte."
+  ja: "{device} がすでに行っていた場合、2 回行われる可能性があります。"
+  ko: "{device}에서 이미 실행했다면 두 번 실행될 수 있습니다."
+  nl: "Als {device} het al heeft gedaan, kan het twee keer gebeuren."
+  pl: "Jeśli urządzenie {device} już to zrobiło, może się to wydarzyć dwa razy."
+  pt: "Se {device} já o tiver feito, pode acontecer duas vezes."
+  pt-BR: "Se {device} já tiver feito isso, pode acontecer duas vezes."
+  pt-PT: "Se {device} já o tiver feito, pode acontecer duas vezes."
+  ru: "Если устройство {device} уже сделало это, оно может произойти дважды."
+  sv: "Om {device} redan har gjort det kan det ske två gånger."
+  sw: "Ikiwa kifaa {device} tayari kimefanya hivi, inaweza kufanyika mara mbili."
+  th: "หาก {device} ทำสิ่งนี้ไปแล้ว อาจเกิดขึ้นสองครั้ง"
+  tr: "{device} cihazı bunu zaten yaptıysa iki kez gerçekleşebilir."
+  uk: "Якщо пристрій {device} уже зробив це, воно може відбутися двічі."
+  vi: "Nếu {device} đã làm việc này rồi, việc này có thể diễn ra hai lần."
+  zh: "如果 {device} 已经执行过，此操作可能会发生两次。"
+  zh-HK: "如果 {device} 已經執行過，此操作可能會發生兩次。"

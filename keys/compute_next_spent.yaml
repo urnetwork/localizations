@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the month's compute credits are used up. {now} is their number, {plan} is the next larger plan's name, such as Compute Pro, and {next} is how many credits it has."
 source: "You’ve used this month’s {now} compute credits. {plan} has {next} each month."
 platforms:
+  - linux
   - android
   - apple
   - windows

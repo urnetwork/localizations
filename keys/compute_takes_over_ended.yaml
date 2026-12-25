@@ -1,6 +1,7 @@
 description: "Compute plans, credits and balance (T63, T64, T65 and T7 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: above the Continue button, when the network's current plan in another store doesn't renew any more. {plan} is the current plan's name and {date} the last day it is paid for, already formatted."
 source: "{plan}’s days until {date} are added to this plan."
 platforms:
+  - linux
   - android
   - apple
   - windows

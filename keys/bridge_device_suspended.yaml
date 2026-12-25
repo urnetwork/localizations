@@ -3,6 +3,10 @@ source: "Device suspended"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الجهاز معلّق"
   cs: "Zařízení je pozastaveno"

@@ -3,6 +3,10 @@ source: "Weak harness"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "نمط النماذج الضعيفة"
   cs: "Režim slabého modelu"

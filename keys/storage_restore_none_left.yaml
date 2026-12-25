@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": a box the person ticks before it goes on"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": a box the person ticks before it goes on"
 source: "I have no other device left. These lose their access."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "لم يبقَ لدي أي جهاز آخر. ستفقد هذه الأجهزة وصولها."
+  cs: "Žádné jiné zařízení už nemám. Tato zařízení ztratí přístup."
   de: "Ich habe kein anderes Gerät mehr. Diese hier verlieren ihren Zugriff."
+  el: "Δεν μου έχει μείνει άλλη συσκευή. Αυτές χάνουν την πρόσβασή τους."
   en: "I have no other device left. These lose their access."
   es: "No me queda ningún otro dispositivo. Estos pierden el acceso."
+  es-419: "No me queda ningún otro dispositivo. Estos pierden el acceso."
+  es-MX: "No me queda ningún otro dispositivo. Estos pierden el acceso."
+  fa: "دستگاه دیگری برایم نمانده است. این دستگاه‌ها دسترسی‌شان را از دست می‌دهند."
+  fr: "Je n’ai plus d’autre appareil. Ceux-ci perdent leur accès."
+  he: "לא נשאר לי שום מכשיר אחר. המכשירים האלה מאבדים את הגישה שלהם."
+  hi: "मेरे पास कोई दूसरा डिवाइस नहीं बचा। इनकी पहुँच ख़त्म हो जाएगी।"
+  id: "Saya tidak punya perangkat lain lagi. Perangkat ini kehilangan aksesnya."
+  it: "Non ho più nessun altro dispositivo. Questi perdono l’accesso."
+  ja: "ほかのデバイスはもうありません。これらのデバイスはアクセスできなくなります。"
+  ko: "다른 기기가 남아 있지 않습니다. 이 기기들은 접근 권한을 잃습니다."
+  nl: "Ik heb geen ander apparaat meer. Deze verliezen hun toegang."
+  pl: "Nie mam już żadnego innego urządzenia. Te tracą dostęp."
+  pt: "Não tenho mais nenhum outro dispositivo. Estes perdem o acesso."
+  pt-BR: "Não tenho mais nenhum outro dispositivo. Estes perdem o acesso."
+  pt-PT: "Não me resta nenhum outro dispositivo. Estes perdem o acesso."
   ru: "У меня не осталось других устройств. Эти потеряют доступ."
+  sv: "Jag har ingen annan enhet kvar. De här förlorar sin åtkomst."
+  sw: "Sina kifaa kingine kilichobaki. Hivi vinapoteza ufikiaji wao."
+  th: "ฉันไม่มีอุปกรณ์อื่นเหลืออยู่แล้ว อุปกรณ์เหล่านี้จะเสียสิทธิ์เข้าถึง"
+  tr: "Başka cihazım kalmadı. Bunlar erişimlerini kaybeder."
+  uk: "У мене не лишилося інших пристроїв. Ці втратять доступ."
+  vi: "Tôi không còn thiết bị nào khác. Các thiết bị này sẽ mất quyền truy cập."
   zh: "我没有其他设备了。以上设备将失去访问权限。"
+  zh-HK: "我沒有其他裝置了。以上裝置會失去存取權。"

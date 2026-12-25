@@ -3,6 +3,10 @@ source: "{count} enclaves would stop if the balance runs out"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: count
     type: int

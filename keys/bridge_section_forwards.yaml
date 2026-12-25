@@ -3,6 +3,10 @@ source: "Forwards"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "عمليات إعادة التوجيه"
   cs: "Přesměrování"

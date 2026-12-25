@@ -2,6 +2,8 @@ description: "Delete account dialog: asks the user to type the network name back
 source: "Type {network} to confirm."
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: network
     type: string

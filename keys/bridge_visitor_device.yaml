@@ -3,6 +3,10 @@ source: "Members with a verified device"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الأعضاء الذين لديهم جهاز موثّق"
   cs: "Členové s ověřeným zařízením"

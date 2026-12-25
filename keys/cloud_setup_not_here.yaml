@@ -2,6 +2,10 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "Setting up your own cloud isn’t available on this device right now."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "إعداد سحابتك الخاصة غير متاح على هذا الجهاز الآن."
   cs: "Nastavení vlastního cloudu teď na tomto zařízení není k dispozici."

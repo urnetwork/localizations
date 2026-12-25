@@ -1,6 +1,7 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B7, B8). A line under a saved login, in the place of what the person asked to see or to change. Another network than the app's own has lost the keys that open its data on this computer, and its name can't be read without them; the app shows its id in the details. Until the person opens that network again with its recovery code, or starts it new as a new device, URnetwork shows no password, one-time code or notes of any network on this computer (UNLOCK_KEYS_LOST_OTHER)."
 source: "Passwords can't be shown while another network on this computer has lost its keys. Open or start it new first."
-platforms: []
+platforms:
+  - linux
 localizations:
   ar: "لا يمكن عرض كلمات المرور ما دامت شبكة أخرى على هذا الكمبيوتر قد فقدت مفاتيحها. افتحها أو ابدأها من جديد أولًا."
   cs: "Hesla nelze zobrazit, dokud jiné síti v tomto počítači chybí její klíče. Nejdřív ji otevřete, nebo ji založte znovu."

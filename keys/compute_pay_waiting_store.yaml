@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the app store hasn't finished the purchase, for example because a parent must approve it."
 source: "The store is still finishing this purchase. It shows here once it’s done, so don’t buy it again."
 platforms:
+  - linux
   - android
   - apple
   - windows

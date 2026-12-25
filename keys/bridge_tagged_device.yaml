@@ -3,6 +3,10 @@ source: "Tagged device"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "جهاز ذو وسم"
   cs: "Označené zařízení"

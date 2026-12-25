@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the Google or Apple account pays for two plans of the same network."
 source: "This store account pays for two plans of this network. End one in the store, then continue."
 platforms:
+  - linux
   - android
   - apple
   - windows

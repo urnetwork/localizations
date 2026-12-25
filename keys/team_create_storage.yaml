@@ -2,6 +2,11 @@ description: "Account Team (A4): the per-device storage move from Community to T
 source: "On Community, each device keeps using its own storage until its move to hosted Team storage finishes."
 platforms:
   - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "في خطة Community، يستمر كل جهاز في استخدام مساحة تخزينه إلى أن يكتمل نقله إلى مساحة تخزين Team المستضافة."
   cs: "V tarifu Community každé zařízení používá vlastní úložiště až do dokončení přesunu do hostovaného úložiště Team."

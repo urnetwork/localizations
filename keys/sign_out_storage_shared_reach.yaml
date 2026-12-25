@@ -1,0 +1,39 @@
+description: "After sign_out_storage_shared: what signing out means for the others, whose storage is on this device. \"They\" are those devices and people."
+source: "They can’t reach it until you sign in again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "لن يتمكنوا من الوصول إليها إلى أن تسجّل الدخول مجددًا."
+  cs: "Dokud se znovu nepřihlásíte, nebudou k němu mít přístup."
+  de: "Sie kommen erst wieder daran, wenn du dich wieder anmeldest."
+  el: "Δεν θα έχουν πρόσβαση σε αυτόν μέχρι να συνδεθείτε ξανά."
+  en: "They can’t reach it until you sign in again."
+  es: "No podrán acceder a él hasta que vuelvas a iniciar sesión."
+  es-419: "No podrán acceder a él hasta que vuelvas a iniciar sesión."
+  es-MX: "No podrán acceder a él hasta que vuelvas a iniciar sesión."
+  fa: "تا زمانی که دوباره وارد شوید، به آن دسترسی ندارند."
+  fr: "Ils n’y auront plus accès tant que vous ne vous serez pas reconnecté(e)."
+  he: "הם לא יוכלו להגיע אליו עד לכניסה הבאה שלך."
+  hi: "जब तक आप फिर से साइन इन नहीं करते, वे उस तक नहीं पहुँच सकते।"
+  id: "Mereka tidak bisa mengaksesnya sampai Anda masuk lagi."
+  it: "Non potranno accedervi finché non accedi di nuovo."
+  ja: "もう一度サインインするまで、ほかからはアクセスできません。"
+  ko: "다시 로그인할 때까지 다른 곳에서는 저장소에 접근할 수 없습니다."
+  nl: "Ze kunnen er pas weer bij als je opnieuw inlogt."
+  pl: "Nie będą mieć do niej dostępu, dopóki znów się nie zalogujesz."
+  pt: "Não terão acesso a ele até voltar a iniciar sessão."
+  pt-BR: "Eles não terão acesso a ele até você entrar de novo."
+  pt-PT: "Não terão acesso a ele até voltar a iniciar sessão."
+  ru: "Они не смогут им пользоваться, пока вы снова не войдёте."
+  sv: "De kommer inte åt den förrän du loggar in igen."
+  sw: "Hawataweza kuifikia hadi uingie tena."
+  th: "พวกเขาจะเข้าถึงไม่ได้จนกว่าคุณจะเข้าสู่ระบบอีกครั้ง"
+  tr: "Siz yeniden oturum açana kadar ona erişemezler."
+  uk: "Вони не матимуть до нього доступу, доки ви знову не ввійдете."
+  vi: "Họ không thể truy cập bộ nhớ này cho đến khi bạn đăng nhập lại."
+  zh: "在你重新登录之前，它们无法访问该存储。"
+  zh-HK: "在你重新登入之前，它們無法存取該儲存空間。"

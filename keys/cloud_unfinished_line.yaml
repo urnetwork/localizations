@@ -1,0 +1,42 @@
+description: "Under cloud_unfinished_title, beside a Delete button. cloud is the cloud's name, Google Cloud or AWS. enclave: a sealed, confidential machine in the person's own Google Cloud or AWS account (the word as in cloud_kind_agents_enclave)."
+source: "It can’t be finished. It may cost money in your {cloud} account until you delete it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "لا يمكن إكماله. وقد يكلّفك مالًا في حسابك لدى {cloud} إلى أن تحذفه."
+  cs: "Nelze ji dokončit. Dokud ji nesmažete, může ve vašem účtu {cloud} stát peníze."
+  de: "Sie lässt sich nicht fertigstellen. Bis du sie löschst, kann sie in deinem {cloud}-Konto Geld kosten."
+  el: "Δεν μπορεί να ολοκληρωθεί. Μπορεί να χρεώνεται στον λογαριασμό σου στο {cloud} μέχρι να τον διαγράψεις."
+  en: "It can’t be finished. It may cost money in your {cloud} account until you delete it."
+  es: "No se puede terminar. Puede costar dinero en tu cuenta de {cloud} hasta que lo elimines."
+  es-419: "No se puede terminar. Puede costar dinero en tu cuenta de {cloud} hasta que lo elimines."
+  es-MX: "No se puede terminar. Puede costar dinero en tu cuenta de {cloud} hasta que lo elimines."
+  fa: "نمی‌توان آن را تمام کرد. تا وقتی حذفش نکنید، ممکن است در حساب {cloud} شما هزینه داشته باشد."
+  fr: "Elle ne peut pas être terminée. Elle peut coûter de l’argent sur votre compte {cloud} tant que vous ne la supprimez pas."
+  he: "אי אפשר להשלים אותה. היא עשויה לעלות כסף בחשבון {cloud} שלך עד שתימחק."
+  hi: "इसे पूरा नहीं किया जा सकता। जब तक आप इसे हटाते नहीं, आपके {cloud} खाते में इसका खर्च लग सकता है।"
+  id: "Enclave ini tidak bisa diselesaikan. Selama belum dihapus, biayanya mungkin tetap berjalan di akun {cloud} Anda."
+  it: "Non può essere completata. Finché non la elimini, può avere un costo sul tuo account {cloud}."
+  ja: "完成させることはできません。削除するまで、{cloud} アカウントで料金がかかることがあります。"
+  ko: "완성할 수 없습니다. 삭제할 때까지 {cloud} 계정에서 비용이 발생할 수 있습니다."
+  nl: "Hij kan niet worden voltooid. Tot je hem verwijdert, kan hij geld kosten in je {cloud}-account."
+  pl: "Nie można jej dokończyć. Dopóki jej nie usuniesz, może generować koszty na Twoim koncie {cloud}."
+  pt: "Não pode ser terminado. Pode custar dinheiro na sua conta {cloud} até o eliminar."
+  pt-BR: "Ele não pode ser concluído. Pode custar dinheiro na sua conta {cloud} até você excluí-lo."
+  pt-PT: "Não pode ser terminado. Pode custar dinheiro na sua conta {cloud} até o eliminar."
+  ru: "Его нельзя завершить. Пока вы его не удалите, он может стоить денег в вашем аккаунте {cloud}."
+  sv: "Den kan inte slutföras. Den kan kosta pengar på ditt {cloud}-konto tills du tar bort den."
+  sw: "Haiwezi kukamilishwa. Inaweza kugharimu pesa kwenye akaunti yako ya {cloud} hadi uifute."
+  th: "ทำต่อให้เสร็จไม่ได้ และอาจมีค่าใช้จ่ายในบัญชี {cloud} ของคุณจนกว่าคุณจะลบ"
+  tr: "Tamamlanamaz. Siz silene kadar {cloud} hesabınızda ücret doğurabilir."
+  uk: "Його не можна завершити. Доки ви його не видалите, він може коштувати грошей у вашому обліковому записі {cloud}."
+  vi: "Không thể hoàn tất enclave này. Nó có thể tốn tiền trong tài khoản {cloud} của bạn cho đến khi bạn xóa."
+  zh: "它无法完成。在你删除之前，它可能会在你的 {cloud} 账户中产生费用。"
+  zh-HK: "它無法完成。在你刪除之前，它可能會在你的 {cloud} 帳戶中產生費用。"
