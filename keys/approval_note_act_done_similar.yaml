@@ -1,0 +1,45 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve, before every other. The device did it, and this one learned of it only after it went on with the Bot session. What the device did is of the same kind as this action, such as an email that was sent, and it isn’t known whether it is the same one. {device} is the name of another device of the person’s, or of this one, and {time} the date and time when that device began, as the app writes them."
+source: "{device} already did an action of this kind ({time}), before the session went on here. This may be the same one. If you approve, it can happen twice."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: time
+    type: string
+localizations:
+  ar: "نفّذ {device} إجراءً من هذا النوع من قبل ({time})، قبل متابعة الجلسة هنا. قد يكون هذا هو الإجراء نفسه. إذا وافقت، فقد يحدث مرتين."
+  cs: "Zařízení {device} už akci tohoto druhu provedlo ({time}), než relace pokračovala zde. Může jít o tutéž akci. Pokud ji schválíte, může proběhnout dvakrát."
+  de: "{device} hat schon eine Aktion dieser Art ausgeführt ({time}), bevor die Sitzung hier weiterging. Das hier ist vielleicht dieselbe. Wenn du sie freigibst, kann sie zweimal passieren."
+  el: "Η συσκευή {device} έχει ήδη κάνει μια ενέργεια αυτού του είδους ({time}), πριν συνεχιστεί η συνεδρία εδώ. Αυτή μπορεί να είναι η ίδια. Αν την εγκρίνετε, μπορεί να γίνει δύο φορές."
+  en: "{device} already did an action of this kind ({time}), before the session went on here. This may be the same one. If you approve, it can happen twice."
+  es: "{device} ya hizo una acción de este tipo ({time}), antes de que la sesión continuara aquí. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  es-419: "{device} ya hizo una acción de este tipo ({time}), antes de que la sesión continuara aquí. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  es-MX: "{device} ya hizo una acción de este tipo ({time}), antes de que la sesión continuara aquí. Puede que esta sea la misma. Si la apruebas, puede ocurrir dos veces."
+  fa: "{device} کاری از این نوع را پیش از ادامهٔ نشست در اینجا انجام داده است ({time}). شاید این همان کار باشد. اگر تأیید کنید، ممکن است دو بار انجام شود."
+  fr: "{device} a déjà effectué une action de ce type ({time}), avant que la session se poursuive ici. Il s’agit peut-être de la même. Si vous l’approuvez, elle peut avoir lieu deux fois."
+  he: "המכשיר {device} כבר ביצע פעולה מהסוג הזה ({time}), לפני שההפעלה המשיכה כאן. ייתכן שזו אותה פעולה. אישור עלול לגרום לכך שהיא תתבצע פעמיים."
+  hi: "सत्र के यहाँ जारी होने से पहले {device} इस तरह की एक कार्रवाई कर चुका है ({time})। हो सकता है यह वही कार्रवाई हो। मंज़ूरी देने पर यह दो बार हो सकती है।"
+  id: "{device} sudah melakukan tindakan sejenis ini ({time}), sebelum sesi dilanjutkan di sini. Ini mungkin tindakan yang sama. Jika Anda menyetujuinya, tindakan ini bisa terjadi dua kali."
+  it: "{device} ha già eseguito un’azione di questo tipo ({time}), prima che la sessione continuasse qui. Questa potrebbe essere la stessa. Se la approvi, può avvenire due volte."
+  ja: "セッションがここで続けられる前に、{device} が同じ種類の操作をすでに行っています（{time}）。これは同じ操作かもしれません。承認すると、2 回行われる可能性があります。"
+  ko: "세션이 여기서 계속되기 전에 {device}에서 이미 같은 종류의 작업을 실행했습니다({time}). 이 작업이 그 작업일 수 있습니다. 승인하면 두 번 실행될 수 있습니다."
+  nl: "{device} heeft al een actie van deze soort uitgevoerd ({time}), voordat de sessie hier verderging. Dit is misschien dezelfde. Als je goedkeurt, kan het twee keer gebeuren."
+  pl: "Urządzenie {device} już wykonało czynność tego rodzaju ({time}), zanim sesja była kontynuowana tutaj. To może być ta sama czynność. Jeśli ją zatwierdzisz, może zostać wykonana dwa razy."
+  pt: "{device} já fez uma ação deste tipo ({time}), antes de a sessão continuar aqui. Esta pode ser a mesma. Se a aprovar, pode acontecer duas vezes."
+  pt-BR: "{device} já fez uma ação deste tipo ({time}), antes de a sessão continuar aqui. Esta pode ser a mesma. Se você a aprovar, ela pode acontecer duas vezes."
+  pt-PT: "{device} já fez uma ação deste tipo ({time}), antes de a sessão continuar aqui. Esta pode ser a mesma. Se a aprovar, pode acontecer duas vezes."
+  ru: "Устройство {device} уже выполнило действие такого рода ({time}), прежде чем сеанс продолжился здесь. Возможно, это то же самое действие. Если одобрить его, оно может произойти дважды."
+  sv: "{device} har redan utfört en åtgärd av det här slaget ({time}), innan sessionen fortsatte här. Det här kan vara samma åtgärd. Om du godkänner kan den ske två gånger."
+  sw: "Kifaa {device} tayari kilifanya kitendo cha aina hii ({time}), kabla ya kipindi kuendelea hapa. Huenda hiki ndicho kitendo kile kile. Ukiidhinisha, kinaweza kufanyika mara mbili."
+  th: "{device} ดำเนินการประเภทนี้ไปแล้ว ({time}) ก่อนที่เซสชันจะดำเนินต่อที่นี่ นี่อาจเป็นการดำเนินการเดียวกัน หากคุณอนุมัติ การดำเนินการนี้อาจเกิดขึ้นสองครั้ง"
+  tr: "{device} cihazı, oturum burada devam etmeden önce bu türden bir işlem yaptı ({time}). Bu, aynı işlem olabilir. Onaylarsan iki kez gerçekleşebilir."
+  uk: "Пристрій {device} уже виконав дію такого роду ({time}), перш ніж сеанс продовжився тут. Можливо, це та сама дія. Якщо схвалити її, вона може відбутися двічі."
+  vi: "{device} đã thực hiện một thao tác thuộc loại này ({time}), trước khi phiên tiếp tục tại đây. Đây có thể là cùng một thao tác. Nếu bạn phê duyệt, thao tác này có thể diễn ra hai lần."
+  zh: "在会话转到这里继续之前，{device} 已执行过此类操作（{time}）。这可能是同一项操作。如果你批准，它可能会发生两次。"
+  zh-HK: "在工作階段轉到這裏繼續之前，{device} 已執行過此類操作（{time}）。這可能是同一項操作。如果你批准，它可能會發生兩次。"

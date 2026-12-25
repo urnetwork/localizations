@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours: what they may ask for."
+source: "Ask for {what}: {ways}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: what
+    type: string
+  - name: ways
+    type: string
+localizations:
+  ar: "طلب {what}: {ways}"
+  cs: "Žádat o {what}: {ways}"
+  de: "Um {what} bitten: {ways}"
+  el: "Αίτημα για {what}: {ways}"
+  en: "Ask for {what}: {ways}"
+  es: "Pedir {what}: {ways}"
+  es-419: "Pedir {what}: {ways}"
+  es-MX: "Pedir {what}: {ways}"
+  fa: "درخواست {what}: {ways}"
+  fr: "Demander {what} : {ways}"
+  he: "בקשה עבור {what}: {ways}"
+  hi: "{what} माँगना: {ways}"
+  id: "Meminta {what}: {ways}"
+  it: "Chiedere {what}: {ways}"
+  ja: "{what} のリクエスト: {ways}"
+  ko: "{what} 요청: {ways}"
+  nl: "Om {what} vragen: {ways}"
+  pl: "Prośba o {what}: {ways}"
+  pt: "Pedir {what}: {ways}"
+  pt-BR: "Pedir {what}: {ways}"
+  pt-PT: "Pedir {what}: {ways}"
+  ru: "Запрашивать {what}: {ways}"
+  sv: "Be om {what}: {ways}"
+  sw: "Kuomba {what}: {ways}"
+  th: "ขอ {what}: {ways}"
+  tr: "İsteme, {what}: {ways}"
+  uk: "Просити {what}: {ways}"
+  vi: "Xin {what}: {ways}"
+  zh: "申请 {what}：{ways}"
+  zh-HK: "要求 {what}：{ways}"

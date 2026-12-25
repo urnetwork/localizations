@@ -1,0 +1,40 @@
+description: "The Bot tab's plan screen (T25 in DESIGN-UI.md): what an AI agent reports of its work, a goal and its steps. The agent can be on this device, on another of the person's devices or on a computer in the cloud. \"Run\" is one stretch of the agent's work; \"session\" is the conversation it is part of, which the person can open on this device too. In place of the plan, when the session is open here and the other device or computer has an earlier version of the app, which says nothing of a plan until the agent changes it. Whether the run has a plan is not known until then."
+source: "This run hasn’t sent a plan yet. It shows here when the agent next changes it."
+platforms:
+  - android
+  - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  ar: "لم يرسل هذا التشغيل خطة بعد. ستظهر هنا عندما يغيّرها الوكيل في المرة القادمة."
+  cs: "Tento běh zatím neposlal žádný plán. Zobrazí se tady, až ho agent příště změní."
+  de: "Dieser Lauf hat noch keinen Plan gesendet. Er erscheint hier, sobald der Agent ihn das nächste Mal ändert."
+  el: "Αυτή η εκτέλεση δεν έχει στείλει ακόμη πλάνο. Θα εμφανιστεί εδώ όταν το αλλάξει ξανά ο πράκτορας."
+  en: "This run hasn’t sent a plan yet. It shows here when the agent next changes it."
+  es: "Esta ejecución aún no ha enviado un plan. Aparecerá aquí la próxima vez que el agente lo cambie."
+  es-419: "Esta ejecución aún no ha enviado un plan. Aparecerá aquí la próxima vez que el agente lo cambie."
+  es-MX: "Esta ejecución aún no ha enviado un plan. Aparecerá aquí la próxima vez que el agente lo cambie."
+  fa: "این اجرا هنوز طرحی نفرستاده است. بار بعد که عامل آن را تغییر دهد، اینجا نشان داده می‌شود."
+  fr: "Cette exécution n’a pas encore envoyé de plan. Il s’affichera ici la prochaine fois que l’agent le modifiera."
+  he: "ההרצה הזו עוד לא שלחה תוכנית. היא תופיע כאן בפעם הבאה שהסוכן ישנה אותה."
+  hi: "इस रन ने अभी तक कोई योजना नहीं भेजी है। एजेंट जब अगली बार इसे बदलेगा, यह यहाँ दिखेगी।"
+  id: "Proses ini belum mengirim rencana. Rencana akan muncul di sini saat agen mengubahnya lagi."
+  it: "Questa esecuzione non ha ancora inviato un piano. Apparirà qui la prossima volta che l’agente lo modifica."
+  ja: "この実行からはまだ計画が届いていません。エージェントが次に計画を変更すると、ここに表示されます。"
+  ko: "이 실행에서 아직 계획을 보내지 않았습니다. 에이전트가 다음에 계획을 바꾸면 여기에 표시됩니다."
+  nl: "Deze run heeft nog geen plan gestuurd. Het verschijnt hier zodra de agent het weer wijzigt."
+  pl: "To uruchomienie nie wysłało jeszcze planu. Pojawi się tutaj, gdy agent następnym razem go zmieni."
+  pt: "Esta execução ainda não enviou um plano. Aparecerá aqui da próxima vez que o agente o alterar."
+  pt-BR: "Esta execução ainda não enviou um plano. Ele aparecerá aqui na próxima vez que o agente o alterar."
+  pt-PT: "Esta execução ainda não enviou um plano. Aparecerá aqui da próxima vez que o agente o alterar."
+  ru: "Этот запуск ещё не прислал план. Он появится здесь, когда агент изменит его в следующий раз."
+  sv: "Den här körningen har inte skickat någon plan än. Den visas här nästa gång agenten ändrar den."
+  sw: "Uendeshaji huu bado haujatuma mpango. Utaonekana hapa wakala atakapoubadilisha tena."
+  th: "การทำงานนี้ยังไม่ได้ส่งแผนมา แผนจะแสดงที่นี่เมื่อเอเจนต์เปลี่ยนแผนครั้งถัดไป"
+  tr: "Bu çalıştırma henüz bir plan göndermedi. Ajan planı bir sonraki kez değiştirdiğinde burada görünür."
+  uk: "Цей запуск ще не надіслав план. Він з’явиться тут, коли агент змінить його наступного разу."
+  vi: "Lần chạy này chưa gửi kế hoạch nào. Kế hoạch sẽ hiện ở đây khi tác tử thay đổi nó lần tới."
+  zh: "这次运行还没有发来计划。智能体下次更改计划时，它会显示在这里。"
+  zh-HK: "這次執行尚未傳來計劃。智能體下次更改計劃時，它會顯示在這裡。"

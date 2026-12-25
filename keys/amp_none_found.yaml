@@ -3,7 +3,9 @@ source: "Nothing remembered matches \"{query}\"."
 platforms:
   - android
   - apple
+  - linux
   - windows
+  - site
 table: Sidecar
 placeholders:
   - name: query

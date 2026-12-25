@@ -1,8 +1,12 @@
 description: "Billing period name on the monthly subscription product card in the upgrade flow."
 source: "Monthly"
 platforms:
+  - android
   - windows
   - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "شهري"
   cs: "Měsíčně"

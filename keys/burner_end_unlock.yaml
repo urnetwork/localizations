@@ -1,0 +1,41 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. The words in the system's own prompt that asks for the person's fingerprint, face or screen lock before it is done. {site} is the website's name."
+source: "Confirm that you’re done with {site}"
+platforms:
+  - android
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "أكّد أنك انتهيت من {site}"
+  cs: "Potvrďte, že {site} už nepotřebujete"
+  de: "Bestätige, dass du mit {site} fertig bist"
+  el: "Επιβεβαιώστε ότι τελειώσατε με το {site}"
+  en: "Confirm that you’re done with {site}"
+  es: "Confirma que ya no necesitas {site}"
+  es-419: "Confirma que ya no necesitas {site}"
+  es-MX: "Confirma que ya no necesitas {site}"
+  fa: "تأیید کنید که کارتان با {site} تمام شده است"
+  fr: "Confirmez que vous en avez fini avec {site}"
+  he: "אשרו שסיימתם עם {site}"
+  hi: "पुष्टि करें कि {site} का काम पूरा हो गया"
+  id: "Konfirmasikan bahwa Anda selesai dengan {site}"
+  it: "Conferma che hai finito con {site}"
+  ja: "{site} の利用を終えることを確認"
+  ko: "{site}이(가) 더 이상 필요 없음을 확인하세요"
+  nl: "Bevestig dat je klaar bent met {site}"
+  pl: "Potwierdź, że nie potrzebujesz już {site}"
+  pt: "Confirme que já não precisa de {site}"
+  pt-BR: "Confirme que não precisa mais de {site}"
+  pt-PT: "Confirme que já não precisa de {site}"
+  ru: "Подтвердите, что {site} больше не нужен"
+  sv: "Bekräfta att du är klar med {site}"
+  sw: "Thibitisha kuwa umemaliza na {site}"
+  th: "ยืนยันว่าคุณเลิกใช้ {site} แล้ว"
+  tr: "{site} ile işinizin bittiğini onaylayın"
+  uk: "Підтвердьте, що {site} більше не потрібен"
+  vi: "Xác nhận rằng bạn không cần {site} nữa"
+  zh: "确认不再使用 {site}"
+  zh-HK: "確認不再使用 {site}"

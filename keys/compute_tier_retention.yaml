@@ -1,6 +1,7 @@
 description: "The compute balance page and the compute plan sheets (T7 and T63 to T67 in DESIGN-UI.md): why an amount is set aside for storage (COMPUTE §48.11). It is one month of what is stored, held once and returned as less is stored, and is not the monthly cost, which is charged beside it."
 source: "Stored files can stay for up to 30 days after you delete them or your balance runs out. That cost is set aside now, and comes back as you store less."
 platforms:
+  - linux
   - android
   - apple
   - windows

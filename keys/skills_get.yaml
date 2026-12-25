@@ -1,7 +1,12 @@
 description: "Android personal skill review, get."
 source: "Get"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الحصول عليها"
   cs: "Získat"

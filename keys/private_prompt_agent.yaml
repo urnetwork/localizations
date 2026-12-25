@@ -3,6 +3,9 @@ source: "Your agent {agent} asks for: {fields}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 placeholders:
   - name: agent

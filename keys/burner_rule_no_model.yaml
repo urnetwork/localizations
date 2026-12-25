@@ -1,0 +1,40 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On a rule that is off, on a device that can't run an AI model: it can only be turned on from another of the person's devices."
+source: "This device can’t run a model. Turn the rule on from one of your devices that can."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  ar: "لا يمكن لهذا الجهاز تشغيل نموذج. فعّل القاعدة من أحد أجهزتك التي يمكنها ذلك."
+  cs: "Na tomto zařízení nemůže model běžet. Zapněte pravidlo na některém ze svých zařízení, kde to jde."
+  de: "Auf diesem Gerät kann kein Modell laufen. Schalte die Regel auf einem deiner Geräte ein, auf dem das geht."
+  el: "Αυτή η συσκευή δεν μπορεί να εκτελέσει μοντέλο. Ενεργοποιήστε τον κανόνα από μια συσκευή σας που μπορεί."
+  en: "This device can’t run a model. Turn the rule on from one of your devices that can."
+  es: "Este dispositivo no puede ejecutar un modelo. Activa la regla desde uno de tus dispositivos que sí pueda."
+  es-419: "Este dispositivo no puede ejecutar un modelo. Activa la regla desde uno de tus dispositivos que sí pueda."
+  es-MX: "Este dispositivo no puede ejecutar un modelo. Activa la regla desde uno de tus dispositivos que sí pueda."
+  fa: "این دستگاه نمی‌تواند مدلی را اجرا کند. قانون را از یکی از دستگاه‌هایتان که می‌تواند روشن کنید."
+  fr: "Cet appareil ne peut pas exécuter de modèle. Activez la règle depuis un de vos appareils qui le peut."
+  he: "המכשיר הזה לא יכול להריץ מודל. אפשר להפעיל את הכלל ממכשיר אחר שלך שיכול."
+  hi: "यह डिवाइस मॉडल नहीं चला सकता। नियम को अपने किसी ऐसे डिवाइस से चालू करें जो चला सकता हो।"
+  id: "Perangkat ini tidak dapat menjalankan model. Aktifkan aturan dari salah satu perangkat Anda yang bisa."
+  it: "Questo dispositivo non può eseguire un modello. Attiva la regola da un tuo dispositivo che può farlo."
+  ja: "このデバイスではモデルを実行できません。実行できるご自分のデバイスでルールをオンにしてください。"
+  ko: "이 기기에서는 모델을 실행할 수 없습니다. 실행할 수 있는 내 기기에서 규칙을 켜세요."
+  nl: "Dit apparaat kan geen model draaien. Zet de regel aan op een van je apparaten die dat wel kan."
+  pl: "To urządzenie nie może uruchomić modelu. Włącz regułę na jednym ze swoich urządzeń, które to potrafi."
+  pt: "Este dispositivo não consegue executar um modelo. Ative a regra num dos seus dispositivos que consiga."
+  pt-BR: "Este dispositivo não consegue executar um modelo. Ative a regra em um dos seus dispositivos que consiga."
+  pt-PT: "Este dispositivo não consegue executar um modelo. Ative a regra num dos seus dispositivos que consiga."
+  ru: "На этом устройстве модель работать не может. Включите правило на том из своих устройств, где может."
+  sv: "Den här enheten kan inte köra en modell. Slå på regeln från en av dina enheter som kan."
+  sw: "Kifaa hiki hakiwezi kuendesha modeli. Washa sheria kutoka kwenye mojawapo ya vifaa vyako kinachoweza."
+  th: "อุปกรณ์นี้เรียกใช้โมเดลไม่ได้ เปิดกฎจากอุปกรณ์อื่นของคุณที่ทำได้"
+  tr: "Bu cihaz bir model çalıştıramaz. Kuralı, çalıştırabilen cihazlarınızdan birinde açın."
+  uk: "Цей пристрій не може запустити модель. Увімкніть правило на тому зі своїх пристроїв, який може."
+  vi: "Thiết bị này không chạy được mô hình. Hãy bật quy tắc từ một thiết bị khác của bạn chạy được."
+  zh: "此设备无法运行模型。请在你能运行模型的设备上开启此规则。"
+  zh-HK: "此裝置無法執行模型。請在你能執行模型的裝置上開啟此規則。"

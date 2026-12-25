@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). A line under the request after the person pressed Approve and no unlock came, so nothing was approved and the request still waits. Linux: the desktop has no program that can show the system's password prompt (UNLOCK_NO_AGENT). Another device: a phone or computer that is signed in to the same network."
+source: "Nothing on this desktop can ask for your password. Approve it on another of your devices."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "لا يوجد على سطح المكتب هذا ما يمكنه طلب كلمة مرورك. وافق عليه من جهاز آخر لك."
+  cs: "Na této ploše není nic, co by se mohlo zeptat na vaše heslo. Schvalte ji na jiném svém zařízení."
+  de: "Auf diesem Desktop kann nichts nach deinem Passwort fragen. Genehmige sie auf einem anderen deiner Geräte."
+  el: "Τίποτα σε αυτή την επιφάνεια εργασίας δεν μπορεί να ζητήσει τον κωδικό σας. Εγκρίνετέ το από άλλη συσκευή σας."
+  en: "Nothing on this desktop can ask for your password. Approve it on another of your devices."
+  es: "Nada en este escritorio puede pedirte la contraseña. Apruébala en otro de tus dispositivos."
+  es-419: "Nada en este escritorio puede pedirte la contraseña. Apruébala en otro de tus dispositivos."
+  es-MX: "Nada en este escritorio puede pedirte la contraseña. Apruébala en otro de tus dispositivos."
+  fa: "چیزی در این میزکار نمی‌تواند گذرواژهٔ شما را بخواهد. آن را در دستگاه دیگری از خودتان تأیید کنید."
+  fr: "Rien sur ce bureau ne peut demander votre mot de passe. Approuvez-la sur un autre de vos appareils."
+  he: "אין בשולחן העבודה הזה דבר שיכול לבקש את הסיסמה שלך. אפשר לאשר אותה במכשיר אחר שלך."
+  hi: "इस डेस्कटॉप पर आपका पासवर्ड माँगने वाला कुछ नहीं है। इसे अपने किसी दूसरे डिवाइस पर मंज़ूरी दें।"
+  id: "Tidak ada apa pun di desktop ini yang dapat meminta kata sandi Anda. Setujui di perangkat Anda yang lain."
+  it: "Su questo desktop non c’è nulla che possa chiederti la password. Approvala su un altro tuo dispositivo."
+  ja: "このデスクトップにはパスワードを確認できるものがありません。お使いの別のデバイスで承認してください。"
+  ko: "이 데스크톱에는 비밀번호를 물을 수 있는 프로그램이 없습니다. 다른 기기에서 승인하세요."
+  nl: "Niets op dit bureaublad kan om je wachtwoord vragen. Keur het goed op een ander apparaat van jou."
+  pl: "Nic na tym pulpicie nie może zapytać o Twoje hasło. Zatwierdź ją na innym swoim urządzeniu."
+  pt: "Nada neste ambiente de trabalho pode pedir a sua palavra-passe. Aprove-o noutro dispositivo seu."
+  pt-BR: "Nada nesta área de trabalho pode pedir sua senha. Aprove-a em outro dispositivo seu."
+  pt-PT: "Nada neste ambiente de trabalho pode pedir a sua palavra-passe. Aprove-o noutro dispositivo seu."
+  ru: "На этом рабочем столе нечем запросить ваш пароль. Одобрите запрос на другом своём устройстве."
+  sv: "Inget på det här skrivbordet kan fråga efter ditt lösenord. Godkänn den på en annan av dina enheter."
+  sw: "Hakuna kitu kwenye eneo-kazi hili kinachoweza kuomba nenosiri lako. Liidhinishe kwenye kifaa chako kingine."
+  th: "ไม่มีโปรแกรมใดบนเดสก์ท็อปนี้ที่ถามรหัสผ่านของคุณได้ อนุมัติบนอุปกรณ์เครื่องอื่นของคุณ"
+  tr: "Bu masaüstünde parolanızı sorabilecek bir şey yok. Bunu başka bir cihazınızda onaylayın."
+  uk: "На цьому робочому столі нічим запитати ваш пароль. Схваліть запит на іншому своєму пристрої."
+  vi: "Không có gì trên màn hình nền này có thể hỏi mật khẩu của bạn. Hãy phê duyệt trên một thiết bị khác của bạn."
+  zh: "此桌面上没有可询问你密码的程序。请在你的另一台设备上批准。"
+  zh-HK: "此桌面上沒有可詢問你密碼的程式。請在你的另一部裝置上批准。"

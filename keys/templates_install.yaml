@@ -1,7 +1,12 @@
 description: "Android Programs button to install the exact reviewed template."
 source: "Install"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تثبيت"
   cs: "Nainstalovat"

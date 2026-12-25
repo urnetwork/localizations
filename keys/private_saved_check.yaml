@@ -3,6 +3,9 @@ source: "Use this saved secret for this run?"
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "هل تريد استخدام هذا السر المحفوظ في عملية التشغيل هذه؟"

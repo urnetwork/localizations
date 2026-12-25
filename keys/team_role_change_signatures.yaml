@@ -1,0 +1,42 @@
+description: "Change a person’s role in a team (Team, People, one person): an admin chooses another built-in role and signs the change. Before the person agrees. {count} is a number of 2 or more, and the person is one of them."
+source: "Admins who must sign: {count}, including you. Nothing changes until they have."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "عدد المشرفين الذين يجب أن يوقّعوا: {count}، وأنت منهم. لن يتغيّر شيء قبل أن يوقّعوا."
+  cs: "Počet správců, kteří musí podepsat: {count}, včetně vás. Do té doby se nic nezmění."
+  de: "Admins, die signieren müssen: {count}, dich eingeschlossen. Bis dahin ändert sich nichts."
+  el: "Διαχειριστές που πρέπει να υπογράψουν: {count}, μαζί με εσάς. Μέχρι τότε δεν αλλάζει τίποτα."
+  en: "Admins who must sign: {count}, including you. Nothing changes until they have."
+  es: "Administradores que deben firmar: {count}, incluido tú. Nada cambia hasta que lo hagan."
+  es-419: "Administradores que deben firmar: {count}, incluido tú. Nada cambia hasta que lo hagan."
+  es-MX: "Administradores que deben firmar: {count}, incluido tú. Nada cambia hasta que lo hagan."
+  fa: "مدیرانی که باید امضا کنند: {count}، از جمله شما. تا آن زمان چیزی تغییر نمی‌کند."
+  fr: "Administrateurs qui doivent signer : {count}, vous compris. Rien ne change d’ici là."
+  he: "מנהלים שצריכים לחתום: {count}, כולל אתכם. שום דבר לא ישתנה עד אז."
+  hi: "जिन व्यवस्थापकों को हस्ताक्षर करने हैं: {count}, आप भी इनमें हैं। तब तक कुछ नहीं बदलेगा।"
+  id: "Admin yang harus menandatangani: {count}, termasuk Anda. Tidak ada yang berubah sebelum itu."
+  it: "Amministratori che devono firmare: {count}, incluso te. Fino ad allora non cambia nulla."
+  ja: "署名が必要な管理者の数: {count}（あなたを含む）。全員が署名するまで何も変わりません。"
+  ko: "서명해야 하는 관리자 수: {count}(본인 포함). 모두 서명하기 전에는 아무것도 바뀌지 않습니다."
+  nl: "Beheerders die moeten ondertekenen: {count}, jij ook. Tot dan verandert er niets."
+  pl: "Administratorzy, którzy muszą podpisać: {count}, w tym Ty. Do tego czasu nic się nie zmieni."
+  pt: "Administradores que têm de assinar: {count}, incluindo o utilizador. Até lá nada muda."
+  pt-BR: "Administradores que precisam assinar: {count}, incluindo você. Até lá, nada muda."
+  pt-PT: "Administradores que têm de assinar: {count}, incluindo o utilizador. Até lá nada muda."
+  ru: "Сколько администраторов должны подписать: {count}, включая вас. До этого ничего не изменится."
+  sv: "Administratörer som måste signera: {count}, inklusive dig. Inget ändras förrän de har gjort det."
+  sw: "Wasimamizi wanaopaswa kutia saini: {count}, ukiwemo wewe. Hakuna kinachobadilika hadi watie saini."
+  th: "จำนวนผู้ดูแลระบบที่ต้องลงนาม: {count} รวมคุณด้วย จะไม่มีอะไรเปลี่ยนจนกว่าจะลงนามครบ"
+  tr: "İmzalaması gereken yönetici sayısı: {count}, siz dahil. O zamana kadar hiçbir şey değişmez."
+  uk: "Скільки адміністраторів мають підписати: {count}, разом із вами. До того нічого не зміниться."
+  vi: "Số quản trị viên phải ký: {count}, tính cả bạn. Chưa có gì thay đổi cho đến khi họ ký."
+  zh: "必须签名的管理员人数：{count}，包括你。在此之前不会有任何变化。"
+  zh-HK: "必須簽署的管理員人數：{count}，包括你。在此之前不會有任何變更。"

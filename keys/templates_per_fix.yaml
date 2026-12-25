@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Per fix."
 source: "Per fix"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "لكل إصلاح"
   cs: "Na opravu"

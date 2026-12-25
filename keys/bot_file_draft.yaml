@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). You have unsaved changes"
 source: "You have unsaved changes"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "لديك تغييرات غير محفوظة"
   cs: "Máte neuložené změny"

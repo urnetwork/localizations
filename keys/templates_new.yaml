@@ -1,7 +1,12 @@
 description: "Android Programs gallery and install review. New file."
 source: "New file"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "ملف جديد"
   cs: "Nový soubor"

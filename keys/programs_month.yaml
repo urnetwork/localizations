@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Month"
 source: "Month"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الشهر"
   cs: "Měsíc"

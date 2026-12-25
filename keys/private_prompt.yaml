@@ -3,6 +3,9 @@ source: "Your agent requests private input"
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "يطلب وكيلك إدخال بيانات خاصة"

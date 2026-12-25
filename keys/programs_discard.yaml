@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Discard"
 source: "Discard"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تجاهل"
   cs: "Zahodit"

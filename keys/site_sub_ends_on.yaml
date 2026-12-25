@@ -1,7 +1,15 @@
 description: "Subscription: date line when auto-renew is off (cancelled, or a one-time USDC year). {date} is a localized date."
 source: "Ends on {date}"
 platforms:
+  - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
 localizations:
   en: "Ends on {date}"
   ar: "ينتهي في {date}"

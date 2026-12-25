@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: a button that opens the payment page in the browser again."
 source: "Open the payment page"
 platforms:
+  - linux
   - android
   - apple
   - windows

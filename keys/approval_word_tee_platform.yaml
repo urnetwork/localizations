@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a line’s value. program = a saved set of AI agents with a goal and a schedule. After the name of an AI model. TEE = a protected area of a computer’s processor, stays as written. Lower case where the language allows it."
+source: "in a TEE with the provider’s own code inside: you trust the provider"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "داخل TEE يضم شيفرة المزوّد نفسه: أنت تثق بالمزوّد"
+  cs: "v TEE, uvnitř kterého běží vlastní kód poskytovatele: důvěřujete poskytovateli"
+  de: "in einer TEE mit eigenem Code des Anbieters: du vertraust dem Anbieter"
+  el: "σε TEE με κώδικα του ίδιου του παρόχου μέσα: εμπιστεύεστε τον πάροχο"
+  en: "in a TEE with the provider’s own code inside: you trust the provider"
+  es: "en un TEE con código propio del proveedor dentro: confías en el proveedor"
+  es-419: "en un TEE con código propio del proveedor dentro: confías en el proveedor"
+  es-MX: "en un TEE con código propio del proveedor dentro: confías en el proveedor"
+  fa: "در یک TEE که کد خود ارائه‌دهنده در آن است: به ارائه‌دهنده اعتماد می‌کنید"
+  fr: "dans un TEE qui contient le code du fournisseur : vous faites confiance au fournisseur"
+  he: "ב-TEE שיש בו קוד של הספק עצמו: האמון הוא בספק"
+  hi: "ऐसे TEE में जिसमें प्रदाता का अपना कोड है: आप प्रदाता पर भरोसा करते हैं"
+  id: "di TEE yang berisi kode milik penyedia: Anda memercayai penyedia"
+  it: "in un TEE con codice del provider all’interno: ti fidi del provider"
+  ja: "プロバイダー自身のコードを含む TEE 内: プロバイダーを信頼することになります"
+  ko: "제공업체 자체 코드가 들어 있는 TEE 안: 제공업체를 신뢰하는 것입니다"
+  nl: "in een TEE met eigen code van de provider erin: je vertrouwt de provider"
+  pl: "w TEE z własnym kodem dostawcy w środku: ufasz dostawcy"
+  pt: "num TEE com código do próprio fornecedor: confia no fornecedor"
+  pt-BR: "em um TEE com código do próprio provedor: você confia no provedor"
+  pt-PT: "num TEE com código do próprio fornecedor: confia no fornecedor"
+  ru: "в TEE с собственным кодом провайдера внутри: вы доверяете провайдеру"
+  sv: "i en TEE med leverantörens egen kod i: du litar på leverantören"
+  sw: "ndani ya TEE yenye msimbo wa mtoa huduma mwenyewe: unamwamini mtoa huduma"
+  th: "ใน TEE ที่มีโค้ดของผู้ให้บริการเองอยู่ด้วย: คุณไว้ใจผู้ให้บริการ"
+  tr: "içinde sağlayıcının kendi kodu da olan bir TEE’de: sağlayıcıya güveniyorsun"
+  uk: "у TEE з власним кодом постачальника всередині: ви довіряєте постачальнику"
+  vi: "trong TEE có mã của chính nhà cung cấp: bạn tin tưởng nhà cung cấp"
+  zh: "在包含提供商自身代码的 TEE 中：你信任该提供商"
+  zh-HK: "在包含供應商自身程式碼的 TEE 中：你信任該供應商"

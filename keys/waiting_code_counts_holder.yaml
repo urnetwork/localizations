@@ -1,0 +1,46 @@
+description: "The page of a signed-in device that is not in its network yet: another device has to let it in, which is to approve it and not to open a door. The person entered their recovery code, which is 12 words they wrote down. The network's storage is on another device of the person, and only that device can let this one in, while its app is open. {from} is a date with its time, such as Dec 26, 8:20 PM. {until} is the last day on which it still works, a date alone, such as Dec 30, and that whole day counts. 'Open it' is the app on that other device. The person enters the same 12 words a second time after that, with no end date."
+source: "You’re let in from {from}, once the device that keeps your storage is open, unless another device stops it. Open it by {until}. Then enter your 12 words once more."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: from
+    type: string
+  - name: until
+    type: string
+localizations:
+  ar: "ستتم الموافقة على هذا الجهاز ابتداءً من {from}، بمجرد فتح التطبيق على الجهاز الذي يحتفظ بمساحة تخزينك، ما لم يوقف جهاز آخر ذلك. افتحه هناك في موعد أقصاه {until}. بعد ذلك أدخل كلماتك الـ 12 مرة أخرى."
+  cs: "Toto zařízení bude schváleno od {from}, jakmile bude otevřená aplikace na zařízení, které uchovává vaše úložiště, pokud to jiné zařízení nezastaví. Otevřete ji tam nejpozději {until}. Potom zadejte svých 12 slov ještě jednou."
+  de: "Dieses Gerät wird ab {from} zugelassen, sobald die App auf dem Gerät offen ist, das deinen Speicher hält, und wenn kein anderes Gerät es stoppt. Öffne sie dort spätestens am {until}. Gib danach deine 12 Wörter noch einmal ein."
+  el: "Αυτή η συσκευή θα εγκριθεί από τις {from}, μόλις ανοίξει η εφαρμογή στη συσκευή που κρατά τον αποθηκευτικό σας χώρο, εκτός αν το σταματήσει άλλη συσκευή. Ανοίξτε την εκεί το αργότερο στις {until}. Μετά εισαγάγετε ξανά τις 12 λέξεις σας."
+  en: "You’re let in from {from}, once the device that keeps your storage is open, unless another device stops it. Open it by {until}. Then enter your 12 words once more."
+  es: "Este dispositivo se aprobará a partir del {from}, en cuanto la app esté abierta en el dispositivo que guarda tu almacenamiento, salvo que otro dispositivo lo detenga. Ábrela allí el {until} como muy tarde. Después, introduce tus 12 palabras una vez más."
+  es-419: "Este dispositivo se aprobará a partir del {from}, en cuanto la app esté abierta en el dispositivo que guarda tu almacenamiento, salvo que otro dispositivo lo detenga. Ábrela allí el {until} a más tardar. Después, ingresa tus 12 palabras una vez más."
+  es-MX: "Este dispositivo se aprobará a partir del {from}, en cuanto la app esté abierta en el dispositivo que guarda tu almacenamiento, salvo que otro dispositivo lo detenga. Ábrela allí el {until} a más tardar. Después, ingresa tus 12 palabras una vez más."
+  fa: "این دستگاه از {from}، همین که برنامه روی دستگاهی که فضای ذخیره‌سازی شما را نگه می‌دارد باز باشد، تأیید می‌شود، مگر اینکه دستگاه دیگری جلوی آن را بگیرد. برنامه را حداکثر تا {until} آنجا باز کنید. سپس 12 واژهٔ خود را یک بار دیگر وارد کنید."
+  fr: "Cet appareil sera approuvé à partir du {from}, dès que l’application sera ouverte sur l’appareil qui conserve votre stockage, sauf si un autre appareil l’arrête. Ouvrez-la là-bas le {until} au plus tard. Saisissez ensuite vos 12 mots une fois de plus."
+  he: "המכשיר הזה יאושר החל מ-{from}, ברגע שהאפליקציה תהיה פתוחה במכשיר ששומר את האחסון שלך, אלא אם מכשיר אחר יעצור זאת. יש לפתוח אותה שם עד {until} לכל המאוחר. לאחר מכן יש להזין את 12 המילים שלך פעם נוספת."
+  hi: "अगर कोई दूसरा डिवाइस इसे न रोके, तो {from} से, जैसे ही आपका स्टोरेज रखने वाले डिवाइस पर ऐप खुला होगा, इस डिवाइस को मंज़ूरी मिल जाएगी। वहाँ ऐप को ज़्यादा से ज़्यादा {until} तक खोलें। इसके बाद अपने 12 शब्द एक बार और डालें।"
+  id: "Perangkat ini akan disetujui mulai {from}, begitu aplikasi terbuka di perangkat yang menyimpan penyimpanan Anda, kecuali perangkat lain menghentikannya. Buka aplikasi di sana paling lambat {until}. Setelah itu, masukkan 12 kata Anda sekali lagi."
+  it: "Questo dispositivo sarà approvato dal {from}, appena l’app sarà aperta sul dispositivo che conserva il tuo spazio di archiviazione, a meno che un altro dispositivo non lo fermi. Aprila lì entro il {until}. Poi inserisci le tue 12 parole ancora una volta."
+  ja: "別のデバイスが止めなければ、{from} 以降、ストレージを保管しているデバイスでアプリが開いているときに、このデバイスが承認されます。{until} までにそのデバイスでアプリを開いてください。その後、12 個の単語をもう一度入力してください。"
+  ko: "다른 기기가 중지하지 않으면 {from}부터, 저장 공간을 보관하는 기기에서 앱이 열려 있을 때 이 기기가 승인됩니다. 늦어도 {until}까지 그 기기에서 앱을 여세요. 그런 다음 12개 단어를 한 번 더 입력하세요."
+  nl: "Dit apparaat wordt vanaf {from} toegelaten, zodra de app open is op het apparaat dat je opslag bewaart, tenzij een ander apparaat het stopt. Open de app daar uiterlijk op {until}. Voer daarna je 12 woorden nog een keer in."
+  pl: "To urządzenie zostanie zatwierdzone od {from}, gdy tylko aplikacja będzie otwarta na urządzeniu, które przechowuje Twoją pamięć, chyba że inne urządzenie to zatrzyma. Otwórz ją tam najpóźniej {until}. Potem wpisz swoje 12 słów jeszcze raz."
+  pt: "Este dispositivo será aprovado a partir de {from}, assim que a aplicação estiver aberta no dispositivo que guarda o seu armazenamento, a menos que outro dispositivo o impeça. Abra-a aí até {until}, o mais tardar. Depois, introduza as suas 12 palavras mais uma vez."
+  pt-BR: "Este dispositivo será aprovado a partir de {from}, assim que o app estiver aberto no dispositivo que guarda seu armazenamento, a menos que outro dispositivo impeça. Abra o app lá até {until}, no máximo. Depois, digite suas 12 palavras mais uma vez."
+  pt-PT: "Este dispositivo será aprovado a partir de {from}, assim que a aplicação estiver aberta no dispositivo que guarda o seu armazenamento, a menos que outro dispositivo o impeça. Abra-a aí até {until}, o mais tardar. Depois, introduza as suas 12 palavras mais uma vez."
+  ru: "Это устройство будет одобрено начиная с {from}, как только приложение будет открыто на устройстве, где находится ваше хранилище, если другое устройство это не остановит. Откройте его там не позднее {until}. Затем введите свои 12 слов ещё раз."
+  sv: "Den här enheten godkänns från {from}, så snart appen är öppen på enheten som har din lagring, om inte en annan enhet stoppar det. Öppna den där senast {until}. Ange sedan dina 12 ord en gång till."
+  sw: "Kifaa hiki kitaidhinishwa kuanzia {from}, mara tu programu itakapokuwa wazi kwenye kifaa kinachotunza hifadhi yako, isipokuwa kifaa kingine kikisimamisha. Ifungue huko kabla ya mwisho wa {until}. Kisha weka maneno yako 12 mara moja zaidi."
+  th: "อุปกรณ์นี้จะได้รับการอนุมัติตั้งแต่วันที่ {from} เมื่อแอปเปิดอยู่บนอุปกรณ์ที่เก็บพื้นที่จัดเก็บของคุณ เว้นแต่อุปกรณ์อื่นจะหยุดไว้ เปิดแอปบนอุปกรณ์นั้นภายในวันที่ {until} จากนั้นป้อนคำ 12 คำของคุณอีกครั้ง"
+  tr: "Başka bir cihaz durdurmazsa bu cihaz {from} tarihinden itibaren, depolamanızı tutan cihazda uygulama açık olduğunda onaylanır. Uygulamayı orada en geç {until} tarihinde açın. Ardından 12 kelimenizi bir kez daha girin."
+  uk: "Цей пристрій буде схвалено починаючи з {from}, щойно застосунок буде відкрито на пристрої, де міститься ваше сховище, якщо інший пристрій це не зупинить. Відкрийте його там не пізніше {until}. Потім введіть свої 12 слів ще раз."
+  vi: "Thiết bị này sẽ được phê duyệt từ {from}, ngay khi ứng dụng mở trên thiết bị giữ bộ nhớ lưu trữ của bạn, trừ khi một thiết bị khác chặn lại. Hãy mở ứng dụng ở đó chậm nhất vào {until}. Sau đó hãy nhập 12 từ của bạn một lần nữa."
+  zh: "如果没有其他设备阻止，从 {from} 起，只要保存你的存储的那台设备上打开了应用，此设备就会获得批准。请最迟在 {until} 在那台设备上打开应用。之后请再次输入你的 12 个单词。"
+  zh-HK: "如果沒有其他裝置阻止，從 {from} 起，只要保存你的儲存空間的那部裝置上開啟了應用程式，此裝置就會獲得批准。請最遲在 {until} 在那部裝置上開啟應用程式。之後請再次輸入你的 12 個單字。"

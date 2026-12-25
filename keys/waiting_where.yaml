@@ -1,0 +1,46 @@
+description: "The page of a signed-in device that is not in its network yet: another device has to let it in, which is to approve it and not to open a door. The recovery code is 12 words the person wrote down. Above a number of 60 digits. {settings} and {devices} are the names of the two pages as the app shows them. Burner is a product name."
+source: "On a device where Burner opens, go to {settings}, {devices}, and choose this device. Approve it only if it shows this number:"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: settings
+    type: string
+  - name: devices
+    type: string
+localizations:
+  ar: "على جهاز يفتح عليه Burner، انتقل إلى {settings}، ثم {devices}، واختر هذا الجهاز. لا توافق عليه إلا إذا عرض هذا الرقم:"
+  cs: "Na zařízení, kde se Burner otevírá, přejděte na {settings}, {devices} a vyberte toto zařízení. Schvalte ho, jen pokud ukazuje toto číslo:"
+  de: "Öffne auf einem Gerät, auf dem sich Burner öffnet, {settings}, {devices} und wähle dieses Gerät aus. Genehmige es nur, wenn es diese Zahl zeigt:"
+  el: "Σε μια συσκευή όπου ανοίγει το Burner, μεταβείτε στο {settings}, {devices} και επιλέξτε αυτή τη συσκευή. Εγκρίνετέ την μόνο αν δείχνει αυτόν τον αριθμό:"
+  en: "On a device where Burner opens, go to {settings}, {devices}, and choose this device. Approve it only if it shows this number:"
+  es: "En un dispositivo en el que se abra Burner, ve a {settings}, {devices} y elige este dispositivo. Apruébalo solo si muestra este número:"
+  es-419: "En un dispositivo en el que se abra Burner, ve a {settings}, {devices} y elige este dispositivo. Apruébalo solo si muestra este número:"
+  es-MX: "En un dispositivo en el que se abra Burner, ve a {settings}, {devices} y elige este dispositivo. Apruébalo solo si muestra este número:"
+  fa: "در دستگاهی که Burner در آن باز می‌شود، به {settings}، {devices} بروید و این دستگاه را انتخاب کنید. فقط اگر این شماره را نشان می‌دهد تأییدش کنید:"
+  fr: "Sur un appareil où Burner s’ouvre, allez dans {settings}, {devices} et choisissez cet appareil. Approuvez-le seulement s’il affiche ce numéro :"
+  he: "במכשיר ש-Burner נפתח בו, יש לעבור אל {settings}, {devices} ולבחור את המכשיר הזה. לאשר אותו רק אם הוא מציג את המספר הזה:"
+  hi: "जिस डिवाइस पर Burner खुलता है, उस पर {settings}, {devices} में जाएँ और यह डिवाइस चुनें। इसे तभी मंज़ूर करें, जब वह यह संख्या दिखाए:"
+  id: "Di perangkat yang bisa membuka Burner, buka {settings}, {devices}, lalu pilih perangkat ini. Setujui hanya jika perangkat itu menampilkan nomor ini:"
+  it: "Su un dispositivo su cui si apre Burner, vai in {settings}, {devices} e scegli questo dispositivo. Approvalo solo se mostra questo numero:"
+  ja: "Burner が開くデバイスで {settings}、{devices} の順に進み、このデバイスを選びます。次の番号が表示されている場合にのみ承認してください。"
+  ko: "Burner가 열리는 기기에서 {settings}, {devices}(으)로 이동해 이 기기를 선택하세요. 이 번호가 표시될 때만 승인하세요:"
+  nl: "Ga op een apparaat waarop Burner opent naar {settings}, {devices} en kies dit apparaat. Keur het alleen goed als het dit nummer toont:"
+  pl: "Na urządzeniu, na którym otwiera się Burner, przejdź do: {settings}, {devices} i wybierz to urządzenie. Zatwierdź je tylko wtedy, gdy pokazuje ten numer:"
+  pt: "Num dispositivo em que o Burner abra, vá a {settings}, {devices} e escolha este dispositivo. Aprove-o apenas se mostrar este número:"
+  pt-BR: "Em um dispositivo em que o Burner abra, vá em {settings}, {devices} e escolha este dispositivo. Aprove-o somente se ele mostrar este número:"
+  pt-PT: "Num dispositivo em que o Burner abra, vá a {settings}, {devices} e escolha este dispositivo. Aprove-o apenas se mostrar este número:"
+  ru: "На устройстве, где открывается Burner, перейдите в раздел «{settings}», «{devices}» и выберите это устройство. Одобрите его, только если оно показывает этот номер:"
+  sv: "På en enhet där Burner öppnas går du till {settings}, {devices} och väljer den här enheten. Godkänn den bara om den visar det här numret:"
+  sw: "Kwenye kifaa ambacho Burner inafunguka, nenda kwenye {settings}, {devices} kisha uchague kifaa hiki. Kiidhinishe ikiwa tu kinaonyesha nambari hii:"
+  th: "บนอุปกรณ์ที่เปิด Burner ได้ ไปที่ {settings}, {devices} แล้วเลือกอุปกรณ์นี้ อนุมัติเฉพาะเมื่อแสดงหมายเลขนี้:"
+  tr: "Burner’ın açıldığı bir cihazda {settings}, {devices} bölümüne gidin ve bu cihazı seçin. Yalnızca şu numarayı gösteriyorsa onaylayın:"
+  uk: "На пристрої, де відкривається Burner, перейдіть у розділ «{settings}», «{devices}» і виберіть цей пристрій. Схваліть його, лише якщо він показує цей номер:"
+  vi: "Trên thiết bị mở được Burner, hãy vào {settings}, {devices} rồi chọn thiết bị này. Chỉ phê duyệt nếu thiết bị đó hiện số này:"
+  zh: "在能打开 Burner 的设备上，前往“{settings}”、“{devices}”，然后选择此设备。仅当它显示以下号码时才批准："
+  zh-HK: "在能打開 Burner 的裝置上，前往「{settings}」、「{devices}」，然後選擇此裝置。僅當它顯示以下號碼時才批准："

@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Accept"
 source: "Accept"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "قبول"
   cs: "Přijmout"

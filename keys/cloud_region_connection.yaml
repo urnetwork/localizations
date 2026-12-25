@@ -2,6 +2,10 @@ description: "Cloud region costs and local compute savings on the device. AP is 
 source: "AWS will see this device connect to each region to measure the round trip."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "سترى AWS اتصال هذا الجهاز بكل منطقة لقياس زمن الذهاب والعودة."
   cs: "AWS uvidí, že se toto zařízení připojí ke každé oblasti a změří dobu odezvy."

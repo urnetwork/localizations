@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the review of changed rules, under a person: they may let in devices that carry this tag. {what} is the tag’s name, such as db."
+source: "Let devices in with the tag {what}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: what
+    type: string
+localizations:
+  ar: "إدخال الأجهزة التي تحمل الوسم {what}"
+  cs: "Vpouštět zařízení se štítkem {what}"
+  de: "Geräte mit dem Tag {what} hereinlassen"
+  el: "Αποδοχή συσκευών με την ετικέτα {what}"
+  en: "Let devices in with the tag {what}"
+  es: "Dejar entrar dispositivos con la etiqueta {what}"
+  es-419: "Dejar entrar dispositivos con la etiqueta {what}"
+  es-MX: "Dejar entrar dispositivos con la etiqueta {what}"
+  fa: "راه دادن دستگاه‌ها با برچسب {what}"
+  fr: "Laisser entrer des appareils avec l’étiquette {what}"
+  he: "להכניס מכשירים עם התגית {what}"
+  hi: "{what} टैग वाले डिवाइस को अंदर आने देना"
+  id: "Mengizinkan perangkat dengan tag {what} masuk"
+  it: "Far entrare i dispositivi con il tag {what}"
+  ja: "タグ {what} の付いたデバイスの参加を許可"
+  ko: "{what} 태그가 있는 기기 참여 허용"
+  nl: "Apparaten met de tag {what} toelaten"
+  pl: "Wpuszczanie urządzeń z tagiem {what}"
+  pt: "Deixar entrar dispositivos com a etiqueta {what}"
+  pt-BR: "Deixar entrar dispositivos com a etiqueta {what}"
+  pt-PT: "Deixar entrar dispositivos com a etiqueta {what}"
+  ru: "Впускать устройства с меткой {what}"
+  sv: "Släppa in enheter med taggen {what}"
+  sw: "Kuruhusu vifaa vyenye lebo {what} kuingia"
+  th: "ให้อุปกรณ์ที่มีแท็ก {what} เข้าร่วม"
+  tr: "{what} etiketli cihazları içeri alma"
+  uk: "Впускати пристрої з тегом {what}"
+  vi: "Cho thiết bị có thẻ {what} vào"
+  zh: "允许带有标签 {what} 的设备加入"
+  zh-HK: "允許帶有標籤 {what} 的裝置加入"

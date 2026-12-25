@@ -1,0 +1,43 @@
+description: "Where a Team is bought, on its seats' page, and when seats are added: the storage on URnetwork's servers that all its paid seats include together without credits. {size} is a size such as 40 GB"
+source: "Storage included: {size}"
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "مساحة التخزين المشمولة: {size}"
+  cs: "Zahrnuté úložiště: {size}"
+  de: "Enthaltener Speicher: {size}"
+  el: "Χώρος αποθήκευσης που περιλαμβάνεται: {size}"
+  en: "Storage included: {size}"
+  es: "Almacenamiento incluido: {size}"
+  es-419: "Almacenamiento incluido: {size}"
+  es-MX: "Almacenamiento incluido: {size}"
+  fa: "فضای ذخیره‌سازی شامل‌شده: {size}"
+  fr: "Stockage inclus : {size}"
+  he: "אחסון כלול: {size}"
+  hi: "शामिल स्टोरेज: {size}"
+  id: "Penyimpanan yang disertakan: {size}"
+  it: "Spazio di archiviazione incluso: {size}"
+  ja: "含まれるストレージ: {size}"
+  ko: "포함된 저장 공간: {size}"
+  nl: "Inbegrepen opslag: {size}"
+  pl: "Miejsce na dane w planie: {size}"
+  pt: "Armazenamento incluído: {size}"
+  pt-BR: "Armazenamento incluído: {size}"
+  pt-PT: "Armazenamento incluído: {size}"
+  ru: "Хранилище в плане: {size}"
+  sv: "Lagring som ingår: {size}"
+  sw: "Hifadhi iliyojumuishwa: {size}"
+  th: "พื้นที่เก็บข้อมูลที่รวมอยู่: {size}"
+  tr: "Dahil olan depolama: {size}"
+  uk: "Сховище в плані: {size}"
+  vi: "Lưu trữ đi kèm: {size}"
+  zh: "包含的存储空间：{size}"
+  zh-HK: "包含的儲存空間：{size}"

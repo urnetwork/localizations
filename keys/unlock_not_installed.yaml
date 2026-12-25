@@ -1,6 +1,7 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. Linux: URnetwork came as a plain archive, an AppImage or a flatpak. Only its packages for Debian and Ubuntu, Fedora and Arch install the part that asks for the password (UNLOCK_NOT_INSTALLED)."
 source: "Showing this needs the URnetwork package for your system. It installs the part that asks for your password."
-platforms: []
+platforms:
+  - linux
 localizations:
   ar: "يحتاج عرض هذا إلى حزمة URnetwork المخصصة لنظامك، فهي تثبّت الجزء الذي يطلب كلمة مرورك."
   cs: "K zobrazení je potřeba balíček URnetwork pro váš systém. Nainstaluje část, která vás požádá o heslo."

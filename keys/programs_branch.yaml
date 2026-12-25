@@ -1,7 +1,12 @@
 description: "Android Programs T18, standing thread approval. Source branch"
 source: "Source branch"
 platforms:
+  - linux
   - android
+  - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الفرع المصدر"
   cs: "Zdrojová větev"
