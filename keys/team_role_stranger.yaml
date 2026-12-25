@@ -1,0 +1,40 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): an email of the rules that names nobody in the network."
+source: "{name} stands for {id}, which isn’t a member of this network."
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: id
+    type: string
+localizations:
+  ar: "{name} يعني {id}، وهو ليس عضوًا في هذه الشبكة."
+  cs: "{name} znamená {id}, což není člen této sítě."
+  de: "{name} steht für {id}, kein Mitglied dieses Netzwerks."
+  el: "Το {name} αντιστοιχεί στο {id}, που δεν είναι μέλος αυτού του δικτύου."
+  en: "{name} stands for {id}, which isn’t a member of this network."
+  es: "{name} representa a {id}, que no es miembro de esta red."
+  es-419: "{name} representa a {id}, que no es miembro de esta red."
+  es-MX: "{name} representa a {id}, que no es miembro de esta red."
+  fa: "{name} یعنی {id} که عضو این شبکه نیست."
+  fr: "{name} désigne {id}, qui n’est pas membre de ce réseau."
+  he: "{name} הוא {id}, שאינו חבר ברשת הזאת."
+  hi: "{name} का मतलब {id} है, जो इस नेटवर्क का सदस्य नहीं है।"
+  id: "{name} berarti {id}, yang bukan anggota jaringan ini."
+  it: "{name} indica {id}, che non è un membro di questa rete."
+  ja: "{name} は {id} を指しますが、このネットワークのメンバーではありません。"
+  ko: "{name}은(는) {id}이며, 이 네트워크의 구성원이 아닙니다."
+  nl: "{name} staat voor {id}, geen lid van dit netwerk."
+  pl: "{name} oznacza {id}, spoza tej sieci."
+  pt: "{name} representa {id}, que não é membro desta rede."
+  pt-BR: "{name} representa {id}, que não é membro desta rede."
+  pt-PT: "{name} representa {id}, que não é membro desta rede."
+  ru: "{name} означает {id}, а это не участник этой сети."
+  sv: "{name} står för {id}, som inte är medlem i det här nätverket."
+  sw: "{name} ni {id}, ambaye si mwanachama wa mtandao huu."
+  th: "{name} หมายถึง {id} ซึ่งไม่ใช่สมาชิกของเครือข่ายนี้"
+  tr: "{name}, bu ağın üyesi olmayan {id} anlamına gelir."
+  uk: "{name} означає {id}, а це не учасник цієї мережі."
+  vi: "{name} là {id}, không phải thành viên của mạng này."
+  zh: "{name} 代表 {id}，而后者不是此网络的成员。"
+  zh-HK: "{name} 代表 {id}，而後者不是此網絡的成員。"
