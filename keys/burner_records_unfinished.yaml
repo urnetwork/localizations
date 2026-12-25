@@ -1,10 +1,12 @@
 description: "Burner, a product name, is the app's private email and password manager. Burner settings, where mail is off for the network because another of the network's devices began to turn it on and never finished, and may be lost. {device} is the name of that device. Said on the page, and at the top of the question whether to start again on this device."
 source: "{device} started to turn on mail but didn’t finish."
 platforms:
+  - apple
   - android
   - site
   - linux
   - windows
+table: Sidecar
 placeholders:
   - name: device
     type: string
