@@ -1,10 +1,12 @@
 description: "Burner, a product name, is the app's private email and password manager. Burner settings, where mail is off for the network because another of the network's devices began to turn it on and never finished, and may be lost. The button that has this device start again, and turn mail on for the network."
 source: "Start again here"
 platforms:
+  - apple
   - android
   - site
   - linux
   - windows
+table: Sidecar
 localizations:
   ar: "البدء من جديد هنا"
   cs: "Začít znovu zde"
