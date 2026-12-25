@@ -1,0 +1,43 @@
+description: "A line of a compute plan (Compute Mini, Pro, Ultra) on the plans' page: the storage on URnetwork's servers that the plan includes without credits. {size} is a size such as 10 GB"
+source: "{size} of storage with URnetwork"
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "{size} من مساحة التخزين لدى URnetwork"
+  cs: "{size} úložiště u URnetwork"
+  de: "{size} Speicher bei URnetwork"
+  el: "{size} χώρου αποθήκευσης στο URnetwork"
+  en: "{size} of storage with URnetwork"
+  es: "{size} de almacenamiento en URnetwork"
+  es-419: "{size} de almacenamiento en URnetwork"
+  es-MX: "{size} de almacenamiento en URnetwork"
+  fa: "{size} فضای ذخیره‌سازی نزد URnetwork"
+  fr: "{size} de stockage chez URnetwork"
+  he: "{size} של אחסון אצל URnetwork"
+  hi: "URnetwork के पास {size} स्टोरेज"
+  id: "{size} penyimpanan di URnetwork"
+  it: "{size} di spazio di archiviazione presso URnetwork"
+  ja: "URnetwork のストレージ {size}"
+  ko: "URnetwork 저장 공간 {size}"
+  nl: "{size} opslag bij URnetwork"
+  pl: "{size} miejsca na dane w URnetwork"
+  pt: "{size} de armazenamento na URnetwork"
+  pt-BR: "{size} de armazenamento na URnetwork"
+  pt-PT: "{size} de armazenamento na URnetwork"
+  ru: "{size} хранилища в URnetwork"
+  sv: "{size} lagring hos URnetwork"
+  sw: "Hifadhi ya {size} kwa URnetwork"
+  th: "พื้นที่เก็บข้อมูล {size} กับ URnetwork"
+  tr: "URnetwork’te {size} depolama"
+  uk: "{size} сховища в URnetwork"
+  vi: "{size} lưu trữ ở URnetwork"
+  zh: "{size} URnetwork 存储空间"
+  zh-HK: "{size} URnetwork 儲存空間"
