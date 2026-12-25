@@ -4,6 +4,9 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: count
+    type: string
 localizations:
   ar: "يمكنك إضافة {count} من العناوين كحد أقصى."
   cs: "Můžete mít nejvýše {count} adres."

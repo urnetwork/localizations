@@ -4,6 +4,9 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "{provider} متوقف في الوقت الحالي."
   cs: "{provider} je prozatím vypnutý."

@@ -4,6 +4,9 @@ platforms:
   - android
   - apple
 table: Sidecar
+placeholders:
+  - name: amount
+    type: string
 localizations:
   ar: "نحو {amount}"
   cs: "Přibližně {amount}"
