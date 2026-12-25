@@ -1,6 +1,7 @@
 description: "Subscription: date line when auto-renew is off (cancelled, or a one-time USDC year). {date} is a localized date."
 source: "Ends on {date}"
 platforms:
+  - android
   - site
   - apple
   - linux
