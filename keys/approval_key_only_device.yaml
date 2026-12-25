@@ -1,7 +1,8 @@
-description: "Settings > Privacy, the approval key on Android: a key in the phone's own key store that confirms what the person approves, after their fingerprint, face or the phone's screen lock (PIN, pattern or password). Follows approval_key_screen_lock, in the same paragraph's next line: 'then' is after the screen lock was turned off. The network counts on the lost key until it expires, a year after it was made."
+description: "Settings > Privacy, the approval key on Android: a key in the phone's own key store that confirms what the person approves, after their fingerprint, face or the phone's screen lock (PIN, pattern or password). Follows approval_key_screen_lock, in the same paragraph's next line: 'then' is after the screen lock was turned off. The network counts on the lost key until it expires, a year after it was made. On Windows it follows approval_key_hello_lost, in the question before the key is made."
 source: "If this is your only device, you then can’t approve anything for up to a year."
 platforms:
   - android
+  - windows
 localizations:
   ar: "إذا كان هذا جهازك الوحيد، فلن تتمكن بعدها من الموافقة على أي شيء لمدة تصل إلى سنة."
   cs: "Pokud je to vaše jediné zařízení, nebudete pak moct až rok nic schválit."
