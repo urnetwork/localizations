@@ -1,0 +1,43 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. The person changed it on another device of theirs less than a minute ago. {device} is the device's name."
+source: "Changed just now by you on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "غيّرته الآن على {device}"
+  cs: "Právě teď změněno vámi na zařízení {device}"
+  de: "Gerade eben von dir auf {device} geändert"
+  el: "Άλλαξε μόλις τώρα από εσάς στη συσκευή {device}"
+  en: "Changed just now by you on {device}"
+  es: "Lo modificaste ahora mismo en {device}"
+  es-419: "Lo modificaste ahora mismo en {device}"
+  es-MX: "Lo modificaste ahora mismo en {device}"
+  fa: "شما همین حالا آن را در {device} تغییر دادید"
+  fr: "Modifié à l’instant par vous sur {device}"
+  he: "שונה ממש עכשיו על ידך ב-{device}"
+  hi: "अभी आपने {device} पर बदला"
+  id: "Baru saja diubah oleh Anda di {device}"
+  it: "Modificato proprio ora da te su {device}"
+  ja: "たった今あなたが {device} で変更"
+  ko: "방금 내가 {device}에서 변경함"
+  nl: "Zojuist door jou gewijzigd op {device}"
+  pl: "Zmieniono przez ciebie przed chwilą na urządzeniu {device}"
+  pt: "Alterado agora mesmo por você em {device}"
+  pt-BR: "Alterado agora mesmo por você em {device}"
+  pt-PT: "Alterado agora mesmo por si em {device}"
+  ru: "Изменено вами только что на устройстве {device}"
+  sv: "Ändrad alldeles nyss av dig på {device}"
+  sw: "Umebadilisha sasa hivi kwenye {device}"
+  th: "คุณเพิ่งเปลี่ยนบน {device}"
+  tr: "{device} cihazında az önce siz değiştirdiniz"
+  uk: "Змінено вами щойно на пристрої {device}"
+  vi: "Bạn vừa thay đổi trên {device}"
+  zh: "你刚刚更改，设备：{device}"
+  zh-HK: "你剛剛更改，裝置：{device}"

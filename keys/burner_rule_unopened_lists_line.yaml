@@ -1,0 +1,47 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Under the rule's name: which lists it leaves. {messages} is 4, {days} is 60 and {most} is 10, fixed limits of the rule, so the words round them are the plural."
+source: "Lists that sent you at least {messages} emails in {days} days and you opened none of. At most {most} a day."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: messages
+    type: int
+  - name: days
+    type: int
+  - name: most
+    type: int
+localizations:
+  ar: "القوائم التي أرسلت إليك {messages} رسائل على الأقل خلال {days} يومًا ولم تفتح أيًا منها. {most} قوائم في اليوم على الأكثر."
+  cs: "Seznamy, které vám za {days} dní poslaly aspoň {messages} e-maily a žádný jste neotevřeli. Nejvýše {most} denně."
+  de: "Verteiler, die dir in {days} Tagen mindestens {messages} E-Mails geschickt haben, von denen du keine geöffnet hast. Höchstens {most} am Tag."
+  el: "Λίστες που σας έστειλαν τουλάχιστον {messages} email σε {days} ημέρες και δεν ανοίξατε κανένα. Το πολύ {most} την ημέρα."
+  en: "Lists that sent you at least {messages} emails in {days} days and you opened none of. At most {most} a day."
+  es: "Listas que te han enviado al menos {messages} correos en {days} días y de las que no has abierto ninguno. Como máximo {most} al día."
+  es-419: "Listas que te enviaron al menos {messages} correos en {days} días y de las que no abriste ninguno. Como máximo {most} al día."
+  es-MX: "Listas que te enviaron al menos {messages} correos en {days} días y de las que no abriste ninguno. Como máximo {most} al día."
+  fa: "فهرست‌هایی که در {days} روز دست‌کم {messages} ایمیل برایتان فرستاده‌اند و هیچ‌کدام را باز نکرده‌اید. حداکثر {most} فهرست در روز."
+  fr: "Les listes qui vous ont envoyé au moins {messages} e-mails en {days} jours et dont vous n’avez rien ouvert. {most} par jour au maximum."
+  he: "רשימות ששלחו לך לפחות {messages} הודעות ב־{days} ימים ולא פתחת אף אחת מהן. לכל היותר {most} ביום."
+  hi: "वे सूचियाँ जिन्होंने {days} दिनों में आपको कम से कम {messages} ईमेल भेजे और आपने एक भी नहीं खोला। एक दिन में ज़्यादा से ज़्यादा {most}।"
+  id: "Milis yang mengirimi Anda setidaknya {messages} email dalam {days} hari dan tidak satu pun Anda buka. Paling banyak {most} per hari."
+  it: "Liste che ti hanno inviato almeno {messages} email in {days} giorni e di cui non ne hai aperta nessuna. Al massimo {most} al giorno."
+  ja: "{days}日間に{messages}通以上届き、1通も開いていないメーリングリストが対象です。1日に最大{most}件です。"
+  ko: "{days}일 동안 메일을 {messages}통 이상 보냈지만 한 통도 열지 않은 메일링 리스트입니다. 하루 최대 {most}개입니다."
+  nl: "Lijsten die je in {days} dagen minstens {messages} e-mails stuurden en waarvan je er geen hebt geopend. Hooguit {most} per dag."
+  pl: "Listy, które w ciągu {days} dni wysłały Ci co najmniej {messages} e-maile, a żadnego nie otwarto. Najwyżej {most} dziennie."
+  pt: "Listas que lhe enviaram pelo menos {messages} emails em {days} dias e de que não abriu nenhum. No máximo, {most} por dia."
+  pt-BR: "Listas que enviaram a você pelo menos {messages} e-mails em {days} dias e das quais você não abriu nenhum. No máximo {most} por dia."
+  pt-PT: "Listas que lhe enviaram pelo menos {messages} emails em {days} dias e de que não abriu nenhum. No máximo, {most} por dia."
+  ru: "Рассылки, из которых вы не открыли ни одного письма (дней: {days}, писем: от {messages}). Не больше {most} в день."
+  sv: "Listor som har skickat dig minst {messages} mejl på {days} dagar utan att du har öppnat något. Högst {most} om dagen."
+  sw: "Orodha zilizokutumia angalau barua pepe {messages} ndani ya siku {days} na hukufungua hata moja. Zisizozidi {most} kwa siku."
+  th: "รายชื่อที่ส่งอีเมลถึงคุณอย่างน้อย {messages} ฉบับใน {days} วันและคุณไม่ได้เปิดเลย ไม่เกิน {most} รายชื่อต่อวัน"
+  tr: "{days} gün içinde size en az {messages} e-posta gönderen ve hiçbirini açmadığınız listeler. Günde en çok {most}."
+  uk: "Розсилки, з яких ви не відкрили жодного листа (днів: {days}, листів: від {messages}). Не більше {most} на день."
+  vi: "Các danh sách đã gửi cho bạn ít nhất {messages} email trong {days} ngày mà bạn không mở email nào. Tối đa {most} danh sách mỗi ngày."
+  zh: "{days} 天内向你发送了至少 {messages} 封邮件、而你一封都没打开的列表。每天最多 {most} 个。"
+  zh-HK: "{days} 天內向你傳送了至少 {messages} 封電郵、而你一封都沒有開啟的清單。每天最多 {most} 個。"

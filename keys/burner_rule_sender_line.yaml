@@ -1,0 +1,114 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Under a list's name in the preview. None of these emails was opened. {date} is the day of the last one, as the device writes a date."
+source: "{count} emails, the last on {date}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: date
+    type: string
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا رسائل، آخرها {date}"
+    one: "رسالة واحدة، في {date}"
+    two: "رسالتان، آخرهما في {date}"
+    few: "{count} رسائل، آخرها في {date}"
+    many: "{count} رسالة، آخرها في {date}"
+    other: "{count} رسالة، آخرها في {date}"
+  cs:
+    one: "{count} e-mail, poslední {date}"
+    few: "{count} e-maily, poslední {date}"
+    many: "{count} e-mailu, poslední {date}"
+    other: "{count} e-mailů, poslední {date}"
+  de:
+    one: "{count} E-Mail, zuletzt am {date}"
+    other: "{count} E-Mails, zuletzt am {date}"
+  el:
+    one: "{count} email, το τελευταίο {date}"
+    other: "{count} email, το τελευταίο {date}"
+  en:
+    one: "{count} email, the last on {date}"
+    other: "{count} emails, the last on {date}"
+  es:
+    one: "{count} correo, el último el {date}"
+    other: "{count} correos, el último el {date}"
+  es-419:
+    one: "{count} correo, el último el {date}"
+    other: "{count} correos, el último el {date}"
+  es-MX:
+    one: "{count} correo, el último el {date}"
+    other: "{count} correos, el último el {date}"
+  fa:
+    one: "{count} ایمیل، آخرین در {date}"
+    other: "{count} ایمیل، آخرین در {date}"
+  fr:
+    one: "{count} e-mail, le dernier le {date}"
+    other: "{count} e-mails, le dernier le {date}"
+  he:
+    one: "הודעה אחת, ב־{date}"
+    two: "{count} הודעות, האחרונה ב־{date}"
+    many: "{count} הודעות, האחרונה ב־{date}"
+    other: "{count} הודעות, האחרונה ב־{date}"
+  hi:
+    one: "{count} ईमेल, आख़िरी {date} को"
+    other: "{count} ईमेल, आख़िरी {date} को"
+  id:
+    other: "{count} email, terakhir pada {date}"
+  it:
+    one: "{count} email, l’ultima il {date}"
+    other: "{count} email, l’ultima il {date}"
+  ja:
+    other: "{count} 通、最新は {date}"
+  ko:
+    other: "메일 {count}통, 마지막 {date}"
+  nl:
+    one: "{count} e-mail, de laatste op {date}"
+    other: "{count} e-mails, de laatste op {date}"
+  pl:
+    one: "{count} e-mail, ostatni {date}"
+    few: "{count} e-maile, ostatni {date}"
+    many: "{count} e-maili, ostatni {date}"
+    other: "{count} e-maila, ostatni {date}"
+  pt:
+    one: "{count} email, o último a {date}"
+    other: "{count} emails, o último a {date}"
+  pt-BR:
+    one: "{count} e-mail, o último em {date}"
+    other: "{count} e-mails, o último em {date}"
+  pt-PT:
+    one: "{count} email, o último a {date}"
+    other: "{count} emails, o último a {date}"
+  ru:
+    one: "{count} письмо, последнее {date}"
+    few: "{count} письма, последнее {date}"
+    many: "{count} писем, последнее {date}"
+    other: "{count} письма, последнее {date}"
+  sv:
+    one: "{count} mejl, det senaste {date}"
+    other: "{count} mejl, det senaste {date}"
+  sw:
+    one: "Barua pepe {count}, ya mwisho {date}"
+    other: "Barua pepe {count}, ya mwisho {date}"
+  th:
+    other: "อีเมล {count} ฉบับ ล่าสุดเมื่อ {date}"
+  tr:
+    one: "{count} e-posta, sonuncusu {date}"
+    other: "{count} e-posta, sonuncusu {date}"
+  uk:
+    one: "{count} лист, останній {date}"
+    few: "{count} листи, останній {date}"
+    many: "{count} листів, останній {date}"
+    other: "{count} листа, останній {date}"
+  vi:
+    other: "{count} email, lần cuối {date}"
+  zh:
+    other: "{count} 封邮件，最近一封 {date}"
+  zh-HK:
+    other: "{count} 封電郵，最近一封 {date}"

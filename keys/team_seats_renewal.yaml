@@ -1,6 +1,7 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): below what is charged now for more seats. {date} is a date, such as 24 January."
 source: "From {date} on, they’re billed with the plan."
 platforms:
+  - android
   - site
   - apple
   - linux

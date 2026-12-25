@@ -1,0 +1,43 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. One of up to three steps, drawn as a list: what will happen, before it has. {site} is the website's name."
+source: "Unsubscribe from {site}’s lists"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "إلغاء الاشتراك في قوائم {site}"
+  cs: "Zrušit odběr od {site}"
+  de: "Von den Listen von {site} abmelden"
+  el: "Κατάργηση εγγραφής από τις λίστες του {site}"
+  en: "Unsubscribe from {site}’s lists"
+  es: "Cancelar la suscripción a las listas de {site}"
+  es-419: "Cancelar la suscripción a las listas de {site}"
+  es-MX: "Cancelar la suscripción a las listas de {site}"
+  fa: "لغو اشتراک از فهرست‌های {site}"
+  fr: "Se désabonner des listes de {site}"
+  he: "ביטול המינוי לרשימות של {site}"
+  hi: "{site} की सूचियों की सदस्यता रद्द करें"
+  id: "Berhenti berlangganan daftar {site}"
+  it: "Annulla l’iscrizione alle liste di {site}"
+  ja: "{site} のリストの登録を解除"
+  ko: "{site} 목록 구독 취소"
+  nl: "Afmelden voor de lijsten van {site}"
+  pl: "Wypisz z list {site}"
+  pt: "Cancelar a subscrição das listas de {site}"
+  pt-BR: "Cancelar a inscrição nas listas de {site}"
+  pt-PT: "Cancelar a subscrição das listas de {site}"
+  ru: "Отписаться от рассылок {site}"
+  sv: "Avsluta prenumerationen på listor från {site}"
+  sw: "Jiondoe kwenye orodha za {site}"
+  th: "ยกเลิกการรับข่าวสารจาก {site}"
+  tr: "{site} listelerinin aboneliğinden çık"
+  uk: "Відписатися від розсилок {site}"
+  vi: "Hủy đăng ký các danh sách của {site}"
+  zh: "退订 {site} 的邮件列表"
+  zh-HK: "取消訂閱 {site} 的郵寄清單"

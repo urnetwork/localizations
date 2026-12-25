@@ -1,0 +1,47 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. {time} is an age or a day, such as \"5 minutes ago\", {name} is an AI agent or a person, {device} is the device's name."
+source: "Changed {time} by {name} on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+  - name: name
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "تغيّر {time} بواسطة {name} على {device}"
+  cs: "Změněno {time}, autor: {name}, zařízení: {device}"
+  de: "{time} von {name} auf {device} geändert"
+  el: "Άλλαξε {time} από {name} στη συσκευή {device}"
+  en: "Changed {time} by {name} on {device}"
+  es: "Modificado {time} por {name} en {device}"
+  es-419: "Modificado {time} por {name} en {device}"
+  es-MX: "Modificado {time} por {name} en {device}"
+  fa: "{time} توسط {name} در {device} تغییر کرد"
+  fr: "Modifié {time} par {name} sur {device}"
+  he: "שונה {time} על ידי {name} ב-{device}"
+  hi: "{time} {name} ने {device} पर बदला"
+  id: "Diubah {time} oleh {name} di {device}"
+  it: "Modificato {time} da {name} su {device}"
+  ja: "{time} に {name} が {device} で変更"
+  ko: "{time} {name}이(가) {device}에서 변경함"
+  nl: "{time} gewijzigd door {name} op {device}"
+  pl: "Zmieniono {time}, autor: {name}, urządzenie: {device}"
+  pt: "Alterado {time} por {name} em {device}"
+  pt-BR: "Alterado {time} por {name} em {device}"
+  pt-PT: "Alterado {time} por {name} em {device}"
+  ru: "Изменено {time}, автор: {name}, устройство: {device}"
+  sv: "Ändrad {time} av {name} på {device}"
+  sw: "Ilibadilishwa {time} na {name} kwenye {device}"
+  th: "{name} เปลี่ยนเมื่อ {time} บน {device}"
+  tr: "{device} cihazında {name} tarafından değiştirildi: {time}"
+  uk: "Змінено {time}, автор: {name}, пристрій: {device}"
+  vi: "{name} thay đổi {time} trên {device}"
+  zh: "{name} 更改于 {time}，设备：{device}"
+  zh-HK: "{name} 更改於 {time}，裝置：{device}"

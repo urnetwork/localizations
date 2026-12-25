@@ -1,0 +1,40 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On a rule that is on, on a device that can't run its AI model, or has none downloaded: it runs on the person's other devices. The rule can be turned off here."
+source: "The rule doesn’t run on this device. It runs on your other devices."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  ar: "لا تعمل القاعدة على هذا الجهاز، بل على أجهزتك الأخرى."
+  cs: "Na tomto zařízení pravidlo neběží. Běží na vašich ostatních zařízeních."
+  de: "Auf diesem Gerät läuft die Regel nicht. Sie läuft auf deinen anderen Geräten."
+  el: "Ο κανόνας δεν εκτελείται σε αυτή τη συσκευή. Εκτελείται στις άλλες συσκευές σας."
+  en: "The rule doesn’t run on this device. It runs on your other devices."
+  es: "La regla no se ejecuta en este dispositivo. Se ejecuta en tus otros dispositivos."
+  es-419: "La regla no se ejecuta en este dispositivo. Se ejecuta en tus otros dispositivos."
+  es-MX: "La regla no se ejecuta en este dispositivo. Se ejecuta en tus otros dispositivos."
+  fa: "قانون روی این دستگاه اجرا نمی‌شود. روی دستگاه‌های دیگرتان اجرا می‌شود."
+  fr: "La règle ne s’exécute pas sur cet appareil. Elle s’exécute sur vos autres appareils."
+  he: "הכלל לא פועל במכשיר הזה. הוא פועל במכשירים האחרים שלך."
+  hi: "नियम इस डिवाइस पर नहीं चलता। यह आपके दूसरे डिवाइस पर चलता है।"
+  id: "Aturan tidak berjalan di perangkat ini. Aturan berjalan di perangkat Anda yang lain."
+  it: "La regola non funziona su questo dispositivo. Funziona sugli altri tuoi dispositivi."
+  ja: "このルールはこのデバイスでは動きません。ほかのデバイスで動きます。"
+  ko: "이 규칙은 이 기기에서 실행되지 않습니다. 다른 내 기기에서 실행됩니다."
+  nl: "De regel draait niet op dit apparaat. Hij draait op je andere apparaten."
+  pl: "Reguła nie działa na tym urządzeniu. Działa na Twoich pozostałych urządzeniach."
+  pt: "A regra não funciona neste dispositivo. Funciona nos seus outros dispositivos."
+  pt-BR: "A regra não roda neste dispositivo. Ela roda nos seus outros dispositivos."
+  pt-PT: "A regra não funciona neste dispositivo. Funciona nos seus outros dispositivos."
+  ru: "На этом устройстве правило не работает. Оно работает на других ваших устройствах."
+  sv: "Regeln körs inte på den här enheten. Den körs på dina andra enheter."
+  sw: "Sheria haifanyi kazi kwenye kifaa hiki. Inafanya kazi kwenye vifaa vyako vingine."
+  th: "กฎนี้ไม่ทำงานบนอุปกรณ์นี้ แต่ทำงานบนอุปกรณ์อื่นของคุณ"
+  tr: "Kural bu cihazda çalışmaz. Diğer cihazlarınızda çalışır."
+  uk: "На цьому пристрої правило не працює. Воно працює на інших ваших пристроях."
+  vi: "Quy tắc không chạy trên thiết bị này. Quy tắc chạy trên các thiết bị khác của bạn."
+  zh: "此规则不在此设备上运行，而是在你的其他设备上运行。"
+  zh-HK: "此規則不在此裝置上執行，而是在你的其他裝置上執行。"
