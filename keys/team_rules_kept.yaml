@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Under the rules. {parts} are the policy’s own keys, such as hosts, ssh."
+source: "The policy also has parts that aren’t shown here. They stay as they are: {parts}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: parts
+    type: string
+localizations:
+  ar: "في السياسة أيضًا أجزاء لا تظهر هنا، وتبقى كما هي: {parts}"
+  cs: "Zásady mají i části, které tu nejsou vidět. Zůstanou, jak jsou: {parts}"
+  de: "Die Richtlinie hat auch Teile, die hier nicht zu sehen sind. Sie bleiben, wie sie sind: {parts}"
+  el: "Η πολιτική έχει και μέρη που δεν φαίνονται εδώ. Μένουν όπως είναι: {parts}"
+  en: "The policy also has parts that aren’t shown here. They stay as they are: {parts}"
+  es: "La política también tiene partes que aquí no se muestran. Se quedan como están: {parts}"
+  es-419: "La política también tiene partes que aquí no se muestran. Se quedan como están: {parts}"
+  es-MX: "La política también tiene partes que aquí no se muestran. Se quedan como están: {parts}"
+  fa: "سیاست بخش‌هایی هم دارد که اینجا نشان داده نمی‌شوند. همان‌طور که هستند می‌مانند: {parts}"
+  fr: "La politique a aussi des parties qui ne sont pas affichées ici. Elles restent telles quelles : {parts}"
+  he: "במדיניות יש גם חלקים שלא מוצגים כאן. הם נשארים כפי שהם: {parts}"
+  hi: "नीति में ऐसे हिस्से भी हैं जो यहाँ नहीं दिखते। वे जैसे हैं वैसे ही रहेंगे: {parts}"
+  id: "Kebijakan juga punya bagian yang tidak ditampilkan di sini. Bagian itu tetap seperti semula: {parts}"
+  it: "La policy ha anche parti che qui non sono mostrate. Restano come sono: {parts}"
+  ja: "ポリシーには、ここに表示されない部分もあります。そのまま残ります: {parts}"
+  ko: "정책에는 여기에 표시되지 않는 부분도 있습니다. 그대로 유지됩니다: {parts}"
+  nl: "Het beleid heeft ook delen die hier niet te zien zijn. Die blijven zoals ze zijn: {parts}"
+  pl: "Zasady mają też części, których tu nie widać. Pozostaną takie, jakie są: {parts}"
+  pt: "A política também tem partes que não aparecem aqui. Ficam como estão: {parts}"
+  pt-BR: "A política também tem partes que não aparecem aqui. Elas ficam como estão: {parts}"
+  pt-PT: "A política também tem partes que não aparecem aqui. Ficam como estão: {parts}"
+  ru: "В политике есть и части, которые здесь не показаны. Они останутся как есть: {parts}"
+  sv: "Policyn har också delar som inte visas här. De förblir som de är: {parts}"
+  sw: "Sera pia ina sehemu ambazo hazionyeshwi hapa. Zinabaki kama zilivyo: {parts}"
+  th: "นโยบายยังมีส่วนที่ไม่ได้แสดงที่นี่ ส่วนเหล่านั้นคงเดิม: {parts}"
+  tr: "İlkede burada gösterilmeyen bölümler de var. Olduğu gibi kalırlar: {parts}"
+  uk: "У політиці є й частини, яких тут не показано. Вони залишаться як є: {parts}"
+  vi: "Chính sách còn có những phần không hiển thị ở đây. Chúng vẫn giữ nguyên: {parts}"
+  zh: "策略中还有未在此显示的部分，它们保持不变：{parts}"
+  zh-HK: "政策中還有未在此顯示的部分，它們維持不變：{parts}"

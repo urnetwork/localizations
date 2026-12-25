@@ -3,6 +3,7 @@ source: "The run due {time} was skipped, because an earlier run was still going.
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time

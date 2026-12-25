@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours."
+source: "The team has no such tag: {value}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "لا يوجد في الفريق وسم كهذا: {value}"
+  cs: "Tým nemá takový štítek: {value}"
+  de: "Das Team hat kein solches Tag: {value}"
+  el: "Η ομάδα δεν έχει τέτοια ετικέτα: {value}"
+  en: "The team has no such tag: {value}"
+  es: "El equipo no tiene esta etiqueta: {value}"
+  es-419: "El equipo no tiene esta etiqueta: {value}"
+  es-MX: "El equipo no tiene esta etiqueta: {value}"
+  fa: "تیم چنین برچسبی ندارد: {value}"
+  fr: "L’équipe n’a pas cette étiquette : {value}"
+  he: "אין בצוות תגית כזו: {value}"
+  hi: "टीम में ऐसा कोई टैग नहीं: {value}"
+  id: "Tim tidak punya tag ini: {value}"
+  it: "Il team non ha questo tag: {value}"
+  ja: "チームにこのタグはありません: {value}"
+  ko: "팀에 없는 태그: {value}"
+  nl: "Het team heeft deze tag niet: {value}"
+  pl: "Zespół nie ma takiego tagu: {value}"
+  pt: "A equipa não tem esta etiqueta: {value}"
+  pt-BR: "A equipe não tem esta etiqueta: {value}"
+  pt-PT: "A equipa não tem esta etiqueta: {value}"
+  ru: "В команде нет такой метки: {value}"
+  sv: "Teamet har ingen sådan tagg: {value}"
+  sw: "Timu haina lebo hii: {value}"
+  th: "ทีมไม่มีแท็กนี้: {value}"
+  tr: "Ekipte böyle bir etiket yok: {value}"
+  uk: "У команді немає такого тегу: {value}"
+  vi: "Nhóm không có thẻ này: {value}"
+  zh: "团队没有此标签：{value}"
+  zh-HK: "團隊沒有此標籤：{value}"
