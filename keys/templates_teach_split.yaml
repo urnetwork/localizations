@@ -1,0 +1,45 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: how the tasks are divided. The skill is written from some and measured on the others, never on the same ones. Two numbers."
+source: "Written from {count} tasks, measured on {count2}"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: count2
+    type: int
+localizations:
+  ar: "عدد مهام الكتابة: {count}، وعدد مهام القياس: {count2}"
+  cs: "Úlohy k napsání: {count}, k měření: {count2}"
+  de: "Aus {count} Aufgaben geschrieben, an {count2} gemessen"
+  el: "Γράφεται από {count} εργασίες, μετριέται σε {count2}"
+  en: "Written from {count} tasks, measured on {count2}"
+  es: "Se escribe a partir de {count} tareas y se mide en {count2}"
+  es-419: "Se escribe a partir de {count} tareas y se mide en {count2}"
+  es-MX: "Se escribe a partir de {count} tareas y se mide en {count2}"
+  fa: "نوشته‌شده از {count} وظیفه، سنجیده‌شده روی {count2} وظیفه"
+  fr: "Écrite à partir de {count} tâches, mesurée sur {count2}"
+  he: "נכתבת על סמך {count} משימות, נמדדת על {count2}"
+  hi: "{count} कार्यों से लिखा जाएगा, {count2} पर मापा जाएगा"
+  id: "Ditulis dari {count} tugas, diukur pada {count2}"
+  it: "Scritta da {count} attività, misurata su {count2}"
+  ja: "{count} 件のタスクから作成し、{count2} 件で測定"
+  ko: "작업 {count}개로 작성하고 {count2}개로 측정"
+  nl: "Geschreven op basis van {count} taken, gemeten op {count2}"
+  pl: "Zadania do napisania: {count}, do pomiaru: {count2}"
+  pt: "Escrita a partir de {count} tarefas, medida em {count2}"
+  pt-BR: "Escrita a partir de {count} tarefas, medida em {count2}"
+  pt-PT: "Escrita a partir de {count} tarefas, medida em {count2}"
+  ru: "Задач для написания: {count}, для измерения: {count2}"
+  sv: "Skrivs utifrån {count} uppgifter, mäts på {count2}"
+  sw: "Huandikwa kutokana na kazi {count}, hupimwa kwa {count2}"
+  th: "เขียนจาก {count} งาน วัดผลกับ {count2} งาน"
+  tr: "{count} görevden yazılır, {count2} görevde ölçülür"
+  uk: "Завдань для написання: {count}, для вимірювання: {count2}"
+  vi: "Viết từ {count} tác vụ, đo trên {count2}"
+  zh: "根据 {count} 个任务编写，在 {count2} 个任务上测量"
+  zh-HK: "根據 {count} 項工作編寫，在 {count2} 項工作上量度"
