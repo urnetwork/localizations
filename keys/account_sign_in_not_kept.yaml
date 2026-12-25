@@ -1,0 +1,38 @@
+description: "The account's pages (sessions, devices, plan, password, deletion), a card in place of a page's content, after the app was started again: the app doesn't keep the account's sign-in where other programs of the computer could read it, so it asks for it once per start. The sign-in itself went well, but the app couldn't keep it for the time that it runs, so the pages stay closed."
+source: "That sign-in couldn’t be saved. Try again."
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+localizations:
+  ar: "تعذّر حفظ تسجيل الدخول هذا. حاول مرة أخرى."
+  cs: "Toto přihlášení se nepodařilo uložit. Zkuste to znovu."
+  de: "Diese Anmeldung konnte nicht gespeichert werden. Versuche es erneut."
+  el: "Δεν ήταν δυνατή η αποθήκευση αυτής της σύνδεσης. Δοκιμάστε ξανά."
+  en: "That sign-in couldn’t be saved. Try again."
+  es: "No se pudo guardar ese inicio de sesión. Vuelve a intentarlo."
+  es-419: "No se pudo guardar ese inicio de sesión. Vuelve a intentarlo."
+  es-MX: "No se pudo guardar ese inicio de sesión. Vuelve a intentarlo."
+  fa: "ذخیرهٔ این ورود ممکن نشد. دوباره امتحان کنید."
+  fr: "Impossible d’enregistrer cette connexion. Réessayez."
+  he: "לא ניתן היה לשמור את ההתחברות הזאת. נסו שוב."
+  hi: "यह साइन इन सहेजा नहीं जा सका। फिर से कोशिश करें।"
+  id: "Proses masuk itu tidak dapat disimpan. Coba lagi."
+  it: "Impossibile salvare questo accesso. Riprova."
+  ja: "このサインインを保存できませんでした。もう一度お試しください。"
+  ko: "이 로그인을 저장하지 못했습니다. 다시 시도하세요."
+  nl: "Deze aanmelding kon niet worden opgeslagen. Probeer het opnieuw."
+  pl: "Nie udało się zapisać tego logowania. Spróbuj ponownie."
+  pt: "Não foi possível guardar este início de sessão. Tente novamente."
+  pt-BR: "Não foi possível salvar este login. Tente novamente."
+  pt-PT: "Não foi possível guardar este início de sessão. Tente novamente."
+  ru: "Не удалось сохранить этот вход. Попробуйте снова."
+  sv: "Det gick inte att spara inloggningen. Försök igen."
+  sw: "Imeshindwa kuhifadhi uingiaji huo. Jaribu tena."
+  th: "ไม่สามารถบันทึกการลงชื่อเข้าใช้นี้ได้ ลองอีกครั้ง"
+  tr: "Bu giriş kaydedilemedi. Yeniden deneyin."
+  uk: "Не вдалося зберегти цей вхід. Спробуйте ще раз."
+  vi: "Không thể lưu lần đăng nhập này. Hãy thử lại."
+  zh: "无法保存此次登录。请重试。"
+  zh-HK: "無法儲存這次登入。請再試一次。"

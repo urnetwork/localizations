@@ -2,6 +2,7 @@ description: "What became of an email the person sent from the Burner tab, in th
 source: "We can’t tell whether {domain} took this mail. Check with the recipient before you send it again."
 platforms:
   - android
+  - linux
   - site
 placeholders:
   - name: domain
