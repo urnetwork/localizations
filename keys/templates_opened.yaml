@@ -1,0 +1,45 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T53: under a skill's score, how many of the measured runs opened the skill's file. Two numbers."
+source: "Opened in {count} of {count2} runs"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: count2
+    type: int
+localizations:
+  ar: "مرات الفتح: {count} من {count2}"
+  cs: "Otevřeno v {count} z {count2} běhů"
+  de: "In {count} von {count2} Läufen geöffnet"
+  el: "Άνοιξε σε {count} από {count2} εκτελέσεις"
+  en: "Opened in {count} of {count2} runs"
+  es: "Abierta en {count} de {count2} ejecuciones"
+  es-419: "Abierta en {count} de {count2} ejecuciones"
+  es-MX: "Abierta en {count} de {count2} ejecuciones"
+  fa: "در {count} اجرا از {count2} اجرا باز شد"
+  fr: "Ouverte dans {count} exécutions sur {count2}"
+  he: "נפתחה ב-{count} מתוך {count2} הרצות"
+  hi: "{count2} में से {count} रन में खोला गया"
+  id: "Dibuka dalam {count} dari {count2} proses"
+  it: "Aperta in {count} esecuzioni su {count2}"
+  ja: "{count2} 回の実行のうち {count} 回で開かれました"
+  ko: "실행 {count2}회 중 {count}회에서 열림"
+  nl: "Geopend in {count} van {count2} uitvoeringen"
+  pl: "Otwarto w {count} z {count2} uruchomień"
+  pt: "Aberta em {count} de {count2} execuções"
+  pt-BR: "Aberta em {count} de {count2} execuções"
+  pt-PT: "Aberta em {count} de {count2} execuções"
+  ru: "Открыт в {count} из {count2} запусков"
+  sv: "Öppnad i {count} av {count2} körningar"
+  sw: "Umefunguliwa katika utekelezaji {count} kati ya {count2}"
+  th: "เปิดใน {count} จาก {count2} รอบการทำงาน"
+  tr: "{count2} çalıştırmanın {count} tanesinde açıldı"
+  uk: "Відкрито в {count} з {count2} запусків"
+  vi: "Được mở trong {count} trên {count2} lần chạy"
+  zh: "在 {count2} 次运行中有 {count} 次打开"
+  zh-HK: "在 {count2} 次執行中有 {count} 次開啟"

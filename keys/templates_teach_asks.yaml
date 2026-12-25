@@ -1,0 +1,43 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: under the cost, where it is over the budget of one run. {amount} is that budget, already formatted."
+source: "It asks you once before it spends more than {amount}."
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يسألك مرة واحدة قبل أن ينفق أكثر من {amount}."
+  cs: "Než utratí víc než {amount}, jednou se vás zeptá."
+  de: "Du wirst einmal gefragt, bevor mehr als {amount} ausgegeben werden."
+  el: "Σας ρωτά μία φορά πριν ξοδέψει πάνω από {amount}."
+  en: "It asks you once before it spends more than {amount}."
+  es: "Te pregunta una vez antes de gastar más de {amount}."
+  es-419: "Te pregunta una vez antes de gastar más de {amount}."
+  es-MX: "Te pregunta una vez antes de gastar más de {amount}."
+  fa: "پیش از آن که بیش از {amount} خرج کند، یک بار از شما می‌پرسد."
+  fr: "Votre accord est demandé une fois avant de dépenser plus de {amount}."
+  he: "תישאל שאלה אחת לפני הוצאה של יותר מ-{amount}."
+  hi: "{amount} से ज़्यादा खर्च करने से पहले आपसे एक बार पूछा जाएगा।"
+  id: "Anda ditanya sekali sebelum pengeluaran melebihi {amount}."
+  it: "Ti viene chiesto una volta prima di spendere più di {amount}."
+  ja: "{amount} を超えて支出する前に一度だけ確認します。"
+  ko: "{amount} 넘게 지출하기 전에 한 번 묻습니다."
+  nl: "Je krijgt één keer een vraag voordat er meer dan {amount} wordt uitgegeven."
+  pl: "Zanim wyda więcej niż {amount}, zapyta raz o zgodę."
+  pt: "Pergunta-lhe uma vez antes de gastar mais de {amount}."
+  pt-BR: "Pergunta uma vez antes de gastar mais de {amount}."
+  pt-PT: "Pergunta-lhe uma vez antes de gastar mais de {amount}."
+  ru: "Перед тратой больше {amount} вас спросят один раз."
+  sv: "Du får frågan en gång innan mer än {amount} används."
+  sw: "Utaulizwa mara moja kabla ya kutumia zaidi ya {amount}."
+  th: "ระบบจะถามคุณหนึ่งครั้งก่อนใช้จ่ายเกิน {amount}"
+  tr: "{amount} üzerinde harcamadan önce size bir kez sorar."
+  uk: "Перед витратою понад {amount} вас запитають один раз."
+  vi: "Bạn sẽ được hỏi một lần trước khi chi hơn {amount}."
+  zh: "支出超过 {amount} 前会询问你一次。"
+  zh-HK: "支出超過 {amount} 前會詢問你一次。"

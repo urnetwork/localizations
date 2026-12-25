@@ -1,0 +1,40 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: under the choice to teach a library, what will happen. A skill is a file a model opens when it needs it."
+source: "Your agents try without help first. Then a model writes one skill from the library's source and the runs that failed, and it is measured on the other tasks."
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  ar: "يحاول وكلاؤك أولًا من دون مساعدة. ثم يكتب نموذج مهارة واحدة من مصدر المكتبة ومن عمليات التشغيل التي فشلت، وتُقاس على المهام الأخرى."
+  cs: "Agenti to nejdřív zkusí bez pomoci. Pak model napíše jednu dovednost ze zdrojového kódu knihovny a z neúspěšných běhů a ta se změří na ostatních úlohách."
+  de: "Deine Agenten versuchen es zuerst ohne Hilfe. Dann schreibt ein Modell aus dem Quellcode der Bibliothek und den gescheiterten Läufen eine Fähigkeit, die an den übrigen Aufgaben gemessen wird."
+  el: "Οι πράκτορές σας δοκιμάζουν πρώτα χωρίς βοήθεια. Μετά ένα μοντέλο γράφει μία δεξιότητα από τον πηγαίο κώδικα της βιβλιοθήκης και τις εκτελέσεις που απέτυχαν, και αυτή μετριέται στις άλλες εργασίες."
+  en: "Your agents try without help first. Then a model writes one skill from the library's source and the runs that failed, and it is measured on the other tasks."
+  es: "Tus agentes lo intentan primero sin ayuda. Después, un modelo escribe una habilidad a partir del código de la biblioteca y de las ejecuciones que fallaron, y se mide en las demás tareas."
+  es-419: "Tus agentes lo intentan primero sin ayuda. Después, un modelo escribe una habilidad a partir del código de la biblioteca y de las ejecuciones que fallaron, y se mide en las demás tareas."
+  es-MX: "Tus agentes lo intentan primero sin ayuda. Después, un modelo escribe una habilidad a partir del código de la biblioteca y de las ejecuciones que fallaron, y se mide en las demás tareas."
+  fa: "عامل‌های شما ابتدا بدون کمک تلاش می‌کنند. سپس یک مدل از روی کد منبع کتابخانه و اجراهای ناموفق یک مهارت می‌نویسد و آن مهارت روی بقیه وظایف سنجیده می‌شود."
+  fr: "Vos agents essaient d’abord sans aide. Puis un modèle écrit une compétence à partir du code source de la bibliothèque et des exécutions en échec, et elle est mesurée sur les autres tâches."
+  he: "הסוכנים שלך מנסים קודם בלי עזרה. אחר כך מודל כותב מיומנות אחת מקוד המקור של הספרייה ומההרצות שנכשלו, והיא נמדדת על המשימות האחרות."
+  hi: "आपके एजेंट पहले बिना मदद के कोशिश करते हैं। फिर एक मॉडल लाइब्रेरी के सोर्स और विफल रन से एक कौशल लिखता है, और उसे बाकी कार्यों पर मापा जाता है।"
+  id: "Agen Anda mencoba tanpa bantuan dulu. Lalu sebuah model menulis satu keahlian dari kode sumber pustaka dan proses yang gagal, dan keahlian itu diukur pada tugas lainnya."
+  it: "I tuoi agenti provano prima senza aiuto. Poi un modello scrive una competenza dal codice sorgente della libreria e dalle esecuzioni non riuscite, e la si misura sulle altre attività."
+  ja: "まずエージェントが手助けなしで試します。次に、モデルがライブラリのソースと失敗した実行からスキルを1つ書き、残りのタスクで測定します。"
+  ko: "먼저 에이전트가 도움 없이 시도합니다. 그런 다음 모델이 라이브러리 소스와 실패한 실행을 바탕으로 스킬 하나를 작성하고, 나머지 작업에서 측정합니다."
+  nl: "Je agents proberen het eerst zonder hulp. Daarna schrijft een model één vaardigheid op basis van de broncode van de bibliotheek en de mislukte uitvoeringen, en die wordt gemeten op de andere taken."
+  pl: "Agenci najpierw próbują bez pomocy. Potem model pisze jedną umiejętność na podstawie kodu źródłowego biblioteki i nieudanych uruchomień, a jej działanie mierzy się na pozostałych zadaniach."
+  pt: "Os seus agentes tentam primeiro sem ajuda. Depois, um modelo escreve uma competência a partir do código-fonte da biblioteca e das execuções que falharam, e ela é medida nas outras tarefas."
+  pt-BR: "Os seus agentes tentam primeiro sem ajuda. Depois, um modelo escreve uma competência a partir do código-fonte da biblioteca e das execuções que falharam, e ela é medida nas outras tarefas."
+  pt-PT: "Os seus agentes tentam primeiro sem ajuda. Depois, um modelo escreve uma competência a partir do código-fonte da biblioteca e das execuções que falharam, e ela é medida nas outras tarefas."
+  ru: "Сначала агенты пробуют без помощи. Затем модель пишет один навык по исходному коду библиотеки и неудачным запускам, и его измеряют на остальных задачах."
+  sv: "Dina agenter försöker först utan hjälp. Sedan skriver en modell en färdighet utifrån bibliotekets källkod och de misslyckade körningarna, och den mäts på de andra uppgifterna."
+  sw: "Mawakala wako hujaribu kwanza bila msaada. Kisha modeli huandika ujuzi mmoja kutokana na msimbo wa maktaba na utekelezaji ulioshindwa, na ujuzi huo hupimwa kwa kazi nyingine."
+  th: "เอเจนต์ของคุณจะลองทำโดยไม่มีตัวช่วยก่อน จากนั้นโมเดลจะเขียนทักษะหนึ่งรายการจากซอร์สของไลบรารีและรอบที่ล้มเหลว แล้ววัดผลกับงานอื่นที่เหลือ"
+  tr: "Aracılarınız önce yardımsız dener. Ardından bir model, kitaplığın kaynak kodundan ve başarısız çalıştırmalardan tek bir beceri yazar ve bu beceri diğer görevlerde ölçülür."
+  uk: "Спершу агенти пробують без допомоги. Потім модель пише одну навичку за вихідним кодом бібліотеки та невдалими запусками, і її вимірюють на решті завдань."
+  vi: "Trước tiên, các tác nhân của bạn thử mà không có trợ giúp. Sau đó một mô hình viết một kỹ năng từ mã nguồn của thư viện và các lần chạy thất bại, rồi kỹ năng đó được đo trên các tác vụ còn lại."
+  zh: "你的智能体先在没有帮助的情况下尝试。然后由模型根据该库的源代码和失败的运行编写一项技能，并在其余任务上测量。"
+  zh-HK: "你的代理先在沒有協助的情況下嘗試。然後由模型根據該程式庫的原始碼和失敗的執行編寫一項技能，並在其餘工作上量度。"
