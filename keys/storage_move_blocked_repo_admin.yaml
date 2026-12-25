@@ -1,0 +1,42 @@
+description: "In place of the offer: that device manages a part of the storage and this one doesn't."
+source: "{device} has to allow this device to move some of your files first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يجب أولًا أن يسمح {device} لهذا الجهاز بنقل بعض ملفاتك."
+  cs: "Zařízení {device} musí nejdřív tomuto zařízení povolit přesun některých vašich souborů."
+  de: "{device} muss diesem Gerät zuerst erlauben, einige deiner Dateien zu verschieben."
+  el: "Η συσκευή {device} πρέπει πρώτα να επιτρέψει σε αυτήν τη συσκευή να μετακινήσει κάποια από τα αρχεία σας."
+  en: "{device} has to allow this device to move some of your files first."
+  es: "Primero {device} tiene que permitir que este dispositivo mueva algunos de tus archivos."
+  es-419: "Primero {device} tiene que permitir que este dispositivo mueva algunos de tus archivos."
+  es-MX: "Primero {device} tiene que permitir que este dispositivo mueva algunos de tus archivos."
+  fa: "ابتدا {device} باید به این دستگاه اجازه دهد بخشی از پرونده‌های شما را منتقل کند."
+  fr: "{device} doit d’abord autoriser cet appareil à déplacer certains de vos fichiers."
+  he: "קודם המכשיר {device} צריך להרשות למכשיר הזה להעביר חלק מהקבצים שלכם."
+  hi: "पहले {device} को इस डिवाइस को आपकी कुछ फ़ाइलें ले जाने की अनुमति देनी होगी।"
+  id: "{device} harus mengizinkan perangkat ini memindahkan sebagian file Anda dulu."
+  it: "{device} deve prima permettere a questo dispositivo di spostare alcuni dei tuoi file."
+  ja: "先に {device} で、このデバイスが一部のファイルを移動することを許可する必要があります。"
+  ko: "먼저 {device}에서 이 기기가 일부 파일을 옮기도록 허용해야 합니다."
+  nl: "{device} moet dit apparaat eerst toestaan om een deel van je bestanden te verplaatsen."
+  pl: "Urządzenie {device} musi najpierw pozwolić temu urządzeniu przenieść część Twoich plików."
+  pt: "{device} tem primeiro de permitir que este dispositivo mova alguns dos seus ficheiros."
+  pt-BR: "{device} precisa primeiro permitir que este dispositivo mova alguns dos seus arquivos."
+  pt-PT: "{device} tem primeiro de permitir que este dispositivo mova alguns dos seus ficheiros."
+  ru: "Сначала устройство {device} должно разрешить этому устройству перенести часть ваших файлов."
+  sv: "{device} måste först tillåta att den här enheten flyttar en del av dina filer."
+  sw: "{device} lazima kwanza kiruhusu kifaa hiki kuhamisha baadhi ya faili zako."
+  th: "{device} ต้องอนุญาตให้อุปกรณ์นี้ย้ายไฟล์บางส่วนของคุณก่อน"
+  tr: "Önce {device} cihazının bu cihaza bazı dosyalarınızı taşıma izni vermesi gerekir."
+  uk: "Спочатку пристрій {device} має дозволити цьому пристрою перенести частину ваших файлів."
+  vi: "{device} phải cho phép thiết bị này chuyển một số tệp của bạn trước."
+  zh: "{device} 需要先允许此设备移动你的部分文件。"
+  zh-HK: "{device} 需要先允許此裝置移動你的部分檔案。"
