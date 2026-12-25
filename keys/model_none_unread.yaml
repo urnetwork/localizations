@@ -1,6 +1,12 @@
 description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: why there is none now. This device couldn't read which models URnetwork offers, so it may have some."
 source: "URnetwork’s models can’t be read right now. Try again later."
-platforms: []
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "تتعذّر قراءة نماذج URnetwork الآن. حاول مرة أخرى لاحقًا."
   cs: "Modely URnetwork teď nelze načíst. Zkuste to později."

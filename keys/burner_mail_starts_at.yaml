@@ -1,0 +1,43 @@
+description: "The Burner tab (B10, B11, B21 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. While a device that was just allowed to receive mail waits until its new key is known everywhere, about ten minutes. {time} is the time of day it receives from, such as '14:32'. The senders' mail servers try again by themselves until then, so nothing is lost."
+source: "Mail comes in from {time}. Until then, senders try again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يصل البريد ابتداءً من {time}. حتى ذلك الحين يعيد المرسلون المحاولة."
+  cs: "Pošta přichází od {time}. Do té doby to odesílatelé zkoušejí znovu."
+  de: "E-Mails kommen ab {time} an. Bis dahin versuchen es Absender erneut."
+  el: "Η αλληλογραφία έρχεται από {time}. Μέχρι τότε οι αποστολείς δοκιμάζουν ξανά."
+  en: "Mail comes in from {time}. Until then, senders try again."
+  es: "El correo llega a partir de {time}. Hasta entonces, los remitentes vuelven a intentarlo."
+  es-419: "El correo llega a partir de {time}. Hasta entonces, los remitentes vuelven a intentarlo."
+  es-MX: "El correo llega a partir de {time}. Hasta entonces, los remitentes vuelven a intentarlo."
+  fa: "ایمیل از {time} می‌رسد. تا آن زمان فرستندگان دوباره تلاش می‌کنند."
+  fr: "Le courrier arrive à partir de {time}. D’ici là, les expéditeurs réessaient."
+  he: "הדואר מגיע החל מ־{time}. עד אז השולחים מנסים שוב."
+  hi: "मेल {time} से आएगा। तब तक भेजने वाले फिर कोशिश करते हैं।"
+  id: "Email masuk mulai {time}. Sampai saat itu, pengirim mencoba lagi."
+  it: "La posta arriva a partire da {time}. Fino ad allora i mittenti riprovano."
+  ja: "メールは {time} から届きます。それまで送信者は再試行します。"
+  ko: "메일은 {time}부터 들어옵니다. 그때까지 보낸 사람은 다시 시도합니다."
+  nl: "Mail komt binnen vanaf {time}. Tot dan proberen afzenders het opnieuw."
+  pl: "Poczta zacznie przychodzić od {time}. Do tego czasu nadawcy ponawiają próby."
+  pt: "O correio chega a partir de {time}. Até lá, os remetentes voltam a tentar."
+  pt-BR: "Os e-mails chegam a partir de {time}. Até lá, os remetentes tentam de novo."
+  pt-PT: "O correio chega a partir de {time}. Até lá, os remetentes voltam a tentar."
+  ru: "Почта начнёт приходить с {time}. До этого отправители повторяют попытки."
+  sv: "E-post kommer in från {time}. Tills dess försöker avsändare igen."
+  sw: "Barua pepe zinaingia kuanzia {time}. Hadi hapo, watumaji hujaribu tena."
+  th: "อีเมลจะเข้ามาตั้งแต่ {time} จนถึงตอนนั้น ผู้ส่งจะลองอีกครั้ง"
+  tr: "E-postalar {time} itibarıyla gelir. O zamana kadar gönderenler yeniden dener."
+  uk: "Пошта надходитиме з {time}. До того відправники повторюють спроби."
+  vi: "Thư đến từ {time}. Cho đến lúc đó, người gửi sẽ thử lại."
+  zh: "邮件将从 {time} 起送达。在此之前，发件人会重试。"
+  zh-HK: "郵件將由 {time} 起送達。在此之前，寄件人會重試。"

@@ -1,0 +1,42 @@
+description: "Under storage_move_removed_title."
+source: "You removed {device} on this device, but it’s still in your network’s list. Should it leave your network too?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "أزلتَ {device} على هذا الجهاز، لكنه لا يزال في قائمة شبكتك. هل يغادر شبكتك أيضًا؟"
+  cs: "Na tomto zařízení jste {device} odebrali, ale v seznamu vaší sítě stále je. Má opustit i vaši síť?"
+  de: "Du hast {device} auf diesem Gerät entfernt, aber es steht noch in der Liste deines Netzwerks. Soll es auch dein Netzwerk verlassen?"
+  el: "Καταργήσατε τη συσκευή {device} σε αυτήν τη συσκευή, αλλά είναι ακόμη στη λίστα του δικτύου σας. Να φύγει και από το δίκτυό σας;"
+  en: "You removed {device} on this device, but it’s still in your network’s list. Should it leave your network too?"
+  es: "Quitaste {device} en este dispositivo, pero sigue en la lista de tu red. ¿Debe salir también de tu red?"
+  es-419: "Quitaste {device} en este dispositivo, pero sigue en la lista de tu red. ¿Debe salir también de tu red?"
+  es-MX: "Quitaste {device} en este dispositivo, pero sigue en la lista de tu red. ¿Debe salir también de tu red?"
+  fa: "شما {device} را روی این دستگاه حذف کرده‌اید، اما هنوز در فهرست شبکهٔ شماست. از شبکهٔ شما هم خارج شود؟"
+  fr: "Vous avez retiré {device} sur cet appareil, mais il figure toujours dans la liste de votre réseau. Doit-il aussi quitter votre réseau ?"
+  he: "הסרתם את {device} במכשיר הזה, אבל הוא עדיין ברשימה של הרשת שלכם. האם הוא צריך לצאת גם מהרשת?"
+  hi: "आपने इस डिवाइस पर {device} को हटाया था, लेकिन वह अब भी आपके नेटवर्क की सूची में है। क्या उसे आपके नेटवर्क से भी निकलना चाहिए?"
+  id: "Anda menghapus {device} di perangkat ini, tetapi perangkat itu masih ada di daftar jaringan Anda. Haruskah perangkat itu juga keluar dari jaringan Anda?"
+  it: "Hai rimosso {device} su questo dispositivo, ma è ancora nell’elenco della tua rete. Deve uscire anche dalla rete?"
+  ja: "このデバイスで {device} を削除しましたが、ネットワークの一覧にはまだ残っています。ネットワークからも外しますか？"
+  ko: "이 기기에서 {device}을(를) 제거했지만 네트워크 목록에는 아직 있습니다. 네트워크에서도 내보낼까요?"
+  nl: "Je hebt {device} op dit apparaat verwijderd, maar het staat nog in de lijst van je netwerk. Moet het ook uit je netwerk?"
+  pl: "Na tym urządzeniu usunięto {device}, ale to urządzenie jest nadal na liście Twojej sieci. Czy ma też opuścić sieć?"
+  pt: "Removeu {device} neste dispositivo, mas ainda está na lista da sua rede. Deve também sair da sua rede?"
+  pt-BR: "Você removeu {device} neste dispositivo, mas ele ainda está na lista da sua rede. Ele também deve sair da sua rede?"
+  pt-PT: "Removeu {device} neste dispositivo, mas ainda está na lista da sua rede. Deve também sair da sua rede?"
+  ru: "Вы удалили {device} на этом устройстве, но оно всё ещё есть в списке вашей сети. Удалить его и из сети?"
+  sv: "Du tog bort {device} på den här enheten, men den finns kvar i nätverkets lista. Ska den lämna nätverket också?"
+  sw: "Uliondoa {device} kwenye kifaa hiki, lakini bado kiko kwenye orodha ya mtandao wako. Je, kiondoke pia kwenye mtandao wako?"
+  th: "คุณนำ {device} ออกในอุปกรณ์นี้แล้ว แต่ยังอยู่ในรายการของเครือข่ายของคุณ จะให้ออกจากเครือข่ายของคุณด้วยไหม"
+  tr: "{device} cihazını bu cihazda kaldırdınız ama hâlâ ağınızın listesinde. Ağınızdan da çıksın mı?"
+  uk: "Ви видалили {device} на цьому пристрої, але він досі є у списку вашої мережі. Видалити його й з мережі?"
+  vi: "Bạn đã gỡ {device} trên thiết bị này, nhưng nó vẫn còn trong danh sách của mạng. Có cho nó rời khỏi mạng của bạn không?"
+  zh: "你在此设备上移除了 {device}，但它仍在你网络的列表中。是否也让它离开你的网络？"
+  zh-HK: "你在此裝置上移除了 {device}，但它仍在你網絡的清單中。是否也讓它離開你的網絡？"

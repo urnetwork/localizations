@@ -1,6 +1,12 @@
 description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: a button that opens the page where they connect a subscription that they already have, such as ChatGPT, or a key from their own account at an AI company."
 source: "Connect your own plan or provider key"
-platforms: []
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "ربط اشتراكك أو مفتاح مزوّدك الخاص"
   cs: "Připojit vlastní předplatné nebo klíč poskytovatele"

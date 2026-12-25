@@ -1,6 +1,12 @@
 description: "The model picker (T4 in DESIGN-UI.md) and the Bot tab's composer before a session starts (T1), for a person who has no AI model to use: a button that downloads the model that fits this device. The model's name and the download's size stand beside it. It then runs on this device and costs nothing."
 source: "Download a model to this device"
-platforms: []
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "تنزيل نموذج إلى هذا الجهاز"
   cs: "Stáhnout model do tohoto zařízení"

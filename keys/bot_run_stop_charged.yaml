@@ -1,6 +1,12 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A line beside the Stop button while a private model that URnetwork sells writes its answer. After Stop, the model's provider may still finish the answer, and the person pays URnetwork for all of its text, also for what they never saw."
 source: "If you stop an answer, the model may still finish it, and you pay for all it writes."
-platforms: []
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "إذا أوقفت إجابة، فقد يكملها النموذج مع ذلك، وتدفع مقابل كل ما يكتبه."
   cs: "Když odpověď zastavíte, model ji přesto může dokončit a zaplatíte za vše, co napíše."
