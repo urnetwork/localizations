@@ -1,0 +1,45 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. Here the address stays, because other logins use the same one, so nothing is unsubscribed or burned. {address} is the email address, {logins} the other logins' names, one or more, with commas."
+source: "{address} stays, because it’s used for other logins too: {logins}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+  - name: logins
+    type: string
+localizations:
+  ar: "لا تزال بيانات دخول أخرى تستخدم {address}، لذلك يبقى العنوان: {logins}"
+  cs: "{address} zůstane, protože ji používají i jiné přihlašovací údaje: {logins}"
+  de: "{address} bleibt, weil auch andere Zugangsdaten sie verwenden: {logins}"
+  el: "Το {address} μένει, γιατί το χρησιμοποιούν και άλλα στοιχεία σύνδεσης: {logins}"
+  en: "{address} stays, because it’s used for other logins too: {logins}"
+  es: "{address} se conserva porque también se usa en otros accesos: {logins}"
+  es-419: "{address} se conserva porque también se usa en otros accesos: {logins}"
+  es-MX: "{address} se conserva porque también se usa en otros accesos: {logins}"
+  fa: "{address} می‌ماند، چون برای ورودهای دیگر هم به کار می‌رود: {logins}"
+  fr: "{address} est conservée, car d’autres identifiants l’utilisent aussi : {logins}"
+  he: "הכתובת {address} נשארת, כי היא משמשת גם להתחברויות אחרות: {logins}"
+  hi: "{address} बना रहेगा, क्योंकि दूसरे लॉगिन भी इसे इस्तेमाल करते हैं: {logins}"
+  id: "{address} tetap ada karena juga dipakai untuk login lain: {logins}"
+  it: "{address} resta, perché è usato anche per altri accessi: {logins}"
+  ja: "{address} はほかのログイン情報でも使われているため残ります: {logins}"
+  ko: "{address}은(는) 다른 로그인 정보에도 쓰여서 남습니다: {logins}"
+  nl: "{address} blijft, omdat het ook voor andere logins wordt gebruikt: {logins}"
+  pl: "{address} zostaje, bo korzystają z niego też inne dane logowania: {logins}"
+  pt: "{address} mantém-se, porque também é usado noutros acessos: {logins}"
+  pt-BR: "{address} fica, porque também é usado em outros acessos: {logins}"
+  pt-PT: "{address} mantém-se, porque também é usado noutros acessos: {logins}"
+  ru: "{address} останется, потому что используется и для других входов: {logins}"
+  sv: "{address} finns kvar, eftersom den används för andra inloggningar också: {logins}"
+  sw: "{address} inabaki, kwa sababu inatumika pia kwa taarifa nyingine za kuingia: {logins}"
+  th: "{address} จะยังอยู่ เพราะใช้กับข้อมูลเข้าสู่ระบบอื่นด้วย: {logins}"
+  tr: "{address} kalır, çünkü başka girişlerde de kullanılıyor: {logins}"
+  uk: "{address} залишиться, бо використовується й для інших входів: {logins}"
+  vi: "{address} vẫn còn, vì còn dùng cho thông tin đăng nhập khác: {logins}"
+  zh: "{address} 会保留，因为其他登录信息也在使用：{logins}"
+  zh-HK: "{address} 會保留，因為其他登入資料也在使用：{logins}"
