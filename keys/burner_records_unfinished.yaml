@@ -3,6 +3,7 @@ source: "{device} started to turn on mail but didn’t finish."
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: device
     type: string
