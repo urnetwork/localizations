@@ -2,7 +2,11 @@ description: "The page that deletes the person's account, under the question and
 source: "Your mail, saved logins, bot sessions and files on URnetwork are deleted for good. Nobody can bring them back."
 platforms:
   - android
+  - apple
   - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "يُحذف بريدك وبيانات تسجيل دخولك المحفوظة وجلسات البوت وملفاتك على URnetwork نهائيًا. ولا يمكن لأحد استعادتها."
   cs: "Vaše pošta, uložené přihlašovací údaje, relace bota a soubory na URnetwork se nadobro smažou. Nikdo je nedokáže obnovit."

@@ -1,0 +1,42 @@
+description: "Line of the offer, one for each other device of the person that holds a storage of its own."
+source: "What’s on {device} follows once you open URnetwork there and agree. Until then, everything on it goes on working as before. What was deleted on {device} in the last 7 days can’t be restored after that."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يُنقل ما على {device} عندما تفتح URnetwork هناك وتوافق. وحتى ذلك الحين يستمر كل شيء عليه في العمل كما كان. وما حُذف على {device} في آخر 7 أيام لا يمكن استعادته بعد ذلك."
+  cs: "To, co je na zařízení {device}, se přesune, až tam otevřete URnetwork a dáte souhlas. Do té doby tam vše funguje jako dřív. Co bylo na zařízení {device} smazáno za posledních 7 dní, potom už nepůjde obnovit."
+  de: "Was auf {device} liegt, folgt, sobald du URnetwork dort öffnest und zustimmst. Bis dahin funktioniert dort alles wie bisher. Was auf {device} in den letzten 7 Tagen gelöscht wurde, lässt sich danach nicht wiederherstellen."
+  el: "Ό,τι βρίσκεται στη συσκευή {device} ακολουθεί όταν ανοίξετε εκεί το URnetwork και συμφωνήσετε. Μέχρι τότε όλα εκεί συνεχίζουν να λειτουργούν όπως πριν. Ό,τι διαγράφηκε στη συσκευή {device} τις τελευταίες 7 ημέρες δεν μπορεί να επαναφερθεί μετά από αυτό."
+  en: "What’s on {device} follows once you open URnetwork there and agree. Until then, everything on it goes on working as before. What was deleted on {device} in the last 7 days can’t be restored after that."
+  es: "Lo que hay en {device} pasa cuando abras URnetwork allí y lo aceptes. Hasta entonces, todo allí sigue funcionando como antes. Después ya no se podrá restaurar lo que se haya eliminado en {device} en los últimos 7 días."
+  es-419: "Lo que hay en {device} pasa cuando abras URnetwork allí y lo aceptes. Hasta entonces, todo allí sigue funcionando como antes. Después ya no se podrá restaurar lo que se haya eliminado en {device} en los últimos 7 días."
+  es-MX: "Lo que hay en {device} pasa cuando abras URnetwork allí y lo aceptes. Hasta entonces, todo allí sigue funcionando como antes. Después ya no se podrá restaurar lo que se haya eliminado en {device} en los últimos 7 días."
+  fa: "آنچه روی {device} است، وقتی URnetwork را آنجا باز و موافقت کنید منتقل می‌شود. تا آن زمان همه‌چیز آنجا مثل قبل کار می‌کند. آنچه در ۷ روز گذشته روی {device} حذف شده است، پس از آن قابل بازیابی نیست."
+  fr: "Ce qui est sur {device} suit dès que vous y ouvrez URnetwork et donnez votre accord. Jusque-là, tout y fonctionne comme avant. Ce qui a été supprimé sur {device} au cours des 7 derniers jours ne pourra plus être restauré ensuite."
+  he: "מה שנמצא במכשיר {device} יעבור כשתפתחו שם את URnetwork ותסכימו. עד אז הכול שם ימשיך לעבוד כמו קודם. לאחר מכן אי אפשר לשחזר את מה שנמחק במכשיר {device} ב־7 הימים האחרונים."
+  hi: "{device} पर जो कुछ है, वह तब ले जाया जाएगा जब आप वहाँ URnetwork खोलकर सहमति देंगे। तब तक वहाँ सब कुछ पहले की तरह काम करता रहेगा। {device} पर पिछले 7 दिनों में जो हटाया गया, उसे इसके बाद वापस नहीं लाया जा सकता।"
+  id: "Yang ada di {device} menyusul setelah Anda membuka URnetwork di sana dan menyetujuinya. Sampai saat itu, semua di sana tetap berfungsi seperti sebelumnya. Yang dihapus di {device} dalam 7 hari terakhir tidak bisa dipulihkan sesudahnya."
+  it: "Quello che è su {device} segue quando apri URnetwork lì e dai il tuo consenso. Fino ad allora tutto lì continua a funzionare come prima. Dopo non si può più ripristinare ciò che è stato eliminato su {device} negli ultimi 7 giorni."
+  ja: "{device} にあるものは、そのデバイスで URnetwork を開いて同意すると移動します。それまでは、そのデバイスのすべてがこれまでどおり使えます。{device} で過去 7 日間に削除したものは、その後は復元できません。"
+  ko: "{device}에 있는 것은 그 기기에서 URnetwork를 열고 동의하면 옮겨집니다. 그때까지 그 기기의 모든 것은 전처럼 작동합니다. {device}에서 지난 7일 동안 삭제한 것은 그 뒤에는 복원할 수 없습니다."
+  nl: "Wat op {device} staat, volgt zodra je URnetwork daar opent en akkoord gaat. Tot dan blijft alles daar werken zoals voorheen. Wat op {device} in de laatste 7 dagen is verwijderd, kan daarna niet worden teruggezet."
+  pl: "To, co jest na urządzeniu {device}, zostanie przeniesione, gdy otworzysz tam URnetwork i wyrazisz zgodę. Do tego czasu wszystko działa tam jak wcześniej. Tego, co usunięto na urządzeniu {device} w ciągu ostatnich 7 dni, nie będzie można potem przywrócić."
+  pt: "O que está em {device} segue quando abrir a URnetwork aí e aceitar. Até lá, tudo aí continua a funcionar como antes. O que foi eliminado em {device} nos últimos 7 dias não pode ser restaurado depois disso."
+  pt-BR: "O que está em {device} vai quando você abrir a URnetwork lá e concordar. Até então, tudo lá continua funcionando como antes. O que foi excluído em {device} nos últimos 7 dias não poderá ser restaurado depois disso."
+  pt-PT: "O que está em {device} segue quando abrir a URnetwork aí e aceitar. Até lá, tudo aí continua a funcionar como antes. O que foi eliminado em {device} nos últimos 7 dias não pode ser restaurado depois disso."
+  ru: "То, что есть на устройстве {device}, будет перенесено, когда вы откроете там URnetwork и согласитесь. До этого там всё работает как прежде. То, что было удалено на устройстве {device} за последние 7 дней, после этого восстановить нельзя."
+  sv: "Det som finns på {device} följer när du öppnar URnetwork där och godkänner. Fram till dess fungerar allt där som förut. Det som raderats på {device} de senaste 7 dagarna går inte att återställa efter det."
+  sw: "Kilicho kwenye {device} kitafuata utakapofungua URnetwork huko na kukubali. Hadi wakati huo, kila kitu huko kinaendelea kufanya kazi kama awali. Kilichofutwa kwenye {device} katika siku 7 zilizopita hakiwezi kurejeshwa baada ya hapo."
+  th: "สิ่งที่อยู่ใน {device} จะย้ายตามไปเมื่อคุณเปิด URnetwork ที่อุปกรณ์นั้นและให้ความยินยอม จนกว่าจะถึงตอนนั้น ทุกอย่างที่นั่นยังทำงานเหมือนเดิม หลังจากนั้นจะกู้คืนสิ่งที่ลบใน {device} ในช่วง 7 วันที่ผ่านมาไม่ได้"
+  tr: "{device} cihazındakiler, orada URnetwork’ü açıp onayladığınızda taşınır. O zamana kadar oradaki her şey eskisi gibi çalışmaya devam eder. {device} cihazında son 7 günde silinenler bundan sonra geri yüklenemez."
+  uk: "Те, що є на пристрої {device}, буде перенесено, коли ви відкриєте там URnetwork і погодитеся. До того часу там усе працює як раніше. Те, що було видалено на пристрої {device} за останні 7 днів, після цього відновити не можна."
+  vi: "Những gì có trên {device} được chuyển khi bạn mở URnetwork ở đó và đồng ý. Cho đến lúc đó, mọi thứ ở đó vẫn hoạt động như trước. Những gì đã xóa trên {device} trong 7 ngày qua sẽ không thể khôi phục sau đó."
+  zh: "你在 {device} 上打开 URnetwork 并同意后，那里的内容就会移动。在此之前，那里的一切照常运行。{device} 上最近 7 天删除的内容，之后将无法恢复。"
+  zh-HK: "你在 {device} 上開啟 URnetwork 並同意後，那裏的內容就會移動。在此之前，那裏的一切照常運作。{device} 上最近 7 天刪除的內容，之後將無法還原。"

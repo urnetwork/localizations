@@ -1,0 +1,43 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Under what turning mail on again does, for a network with domains of its own. {domains} lists them, such as 'shop.example, team.example'. MX and DNS are technical names. The DNS host is the company where the person keeps the domain's DNS records."
+source: "If you took out the MX records of {domains}, put them back at your DNS host."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: domains
+    type: string
+localizations:
+  ar: "إذا أزلت سجلات MX للنطاقات {domains}، فأعدها لدى موفر DNS."
+  cs: "Pokud jste odstranili MX záznamy pro {domains}, vraťte je u poskytovatele DNS."
+  de: "Wenn du die MX-Einträge von {domains} entfernt hast, trage sie beim DNS-Anbieter wieder ein."
+  el: "Αν αφαιρέσατε τις εγγραφές MX των {domains}, προσθέστε τις ξανά στον πάροχο DNS."
+  en: "If you took out the MX records of {domains}, put them back at your DNS host."
+  es: "Si quitaste los registros MX de {domains}, vuelve a añadirlos en tu proveedor DNS."
+  es-419: "Si quitaste los registros MX de {domains}, vuelve a agregarlos en tu proveedor DNS."
+  es-MX: "Si quitaste los registros MX de {domains}, vuelve a agregarlos en tu proveedor DNS."
+  fa: "اگر رکوردهای MX مربوط به {domains} را حذف کرده‌اید، آن‌ها را در میزبان DNS برگردانید."
+  fr: "Si vous avez retiré les enregistrements MX de {domains}, remettez-les chez votre hébergeur DNS."
+  he: "אם הסרתם את רשומות ה־MX של {domains}, החזירו אותן אצל ספק ה־DNS."
+  hi: "अगर आपने {domains} के MX रिकॉर्ड हटाए थे, तो उन्हें अपने DNS प्रदाता के यहाँ वापस जोड़ें।"
+  id: "Jika Anda menghapus data MX untuk {domains}, tambahkan kembali di penyedia DNS Anda."
+  it: "Se hai tolto i record MX di {domains}, rimettili presso il gestore DNS."
+  ja: "{domains} の MX レコードを削除した場合は、DNS 事業者で元に戻してください。"
+  ko: "{domains}의 MX 레코드를 삭제했다면 DNS 제공업체에서 다시 추가하세요."
+  nl: "Als je de MX-records van {domains} hebt verwijderd, zet ze dan terug bij je DNS-provider."
+  pl: "Jeśli usunięto rekordy MX dla {domains}, dodaj je ponownie u dostawcy DNS."
+  pt: "Se retirou os registos MX de {domains}, volte a colocá-los no fornecedor DNS."
+  pt-BR: "Se você removeu os registros MX de {domains}, coloque-os de volta no provedor DNS."
+  pt-PT: "Se retirou os registos MX de {domains}, volte a colocá-los no fornecedor DNS."
+  ru: "Если вы удалили записи MX для {domains}, верните их у поставщика DNS."
+  sv: "Om du tog bort MX-posterna för {domains} lägger du tillbaka dem hos din DNS-leverantör."
+  sw: "Ikiwa uliondoa rekodi za MX za {domains}, zirudishe kwa mtoa huduma wa DNS."
+  th: "หากนำระเบียน MX ของ {domains} ออกแล้ว ให้ใส่กลับที่ผู้ให้บริการ DNS"
+  tr: "{domains} için MX kayıtlarını kaldırdıysanız DNS sağlayıcınızda geri ekleyin."
+  uk: "Якщо ви вилучили записи MX для {domains}, поверніть їх у постачальника DNS."
+  vi: "Nếu bạn đã xóa bản ghi MX của {domains}, hãy thêm lại tại nhà cung cấp DNS."
+  zh: "如果你删除了 {domains} 的 MX 记录，请在 DNS 服务商处重新添加。"
+  zh-HK: "如果你移除了 {domains} 的 MX 記錄，請在 DNS 供應商處重新加入。"

@@ -1,0 +1,43 @@
+description: "In place of the offer: that device runs a version that can't follow the move."
+source: "Update URnetwork on {device} first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "حدّث URnetwork على {device} أولًا."
+  cs: "Nejdřív aktualizujte URnetwork na zařízení {device}."
+  de: "Aktualisiere zuerst URnetwork auf {device}."
+  el: "Ενημερώστε πρώτα το URnetwork στη συσκευή {device}."
+  en: "Update URnetwork on {device} first."
+  es: "Primero actualiza URnetwork en {device}."
+  es-419: "Primero actualiza URnetwork en {device}."
+  es-MX: "Primero actualiza URnetwork en {device}."
+  fa: "ابتدا URnetwork را روی {device} به‌روزرسانی کنید."
+  fr: "Mettez d’abord à jour URnetwork sur {device}."
+  he: "קודם עדכנו את URnetwork במכשיר {device}."
+  hi: "पहले {device} पर URnetwork अपडेट करें।"
+  id: "Perbarui URnetwork di {device} dulu."
+  it: "Prima aggiorna URnetwork su {device}."
+  ja: "先に {device} の URnetwork を更新してください。"
+  ko: "먼저 {device}에서 URnetwork를 업데이트하세요."
+  nl: "Werk eerst URnetwork bij op {device}."
+  pl: "Najpierw zaktualizuj URnetwork na urządzeniu {device}."
+  pt: "Atualize primeiro a URnetwork em {device}."
+  pt-BR: "Atualize primeiro a URnetwork em {device}."
+  pt-PT: "Atualize primeiro a URnetwork em {device}."
+  ru: "Сначала обновите URnetwork на устройстве {device}."
+  sv: "Uppdatera URnetwork på {device} först."
+  sw: "Sasisha URnetwork kwenye {device} kwanza."
+  th: "อัปเดต URnetwork ใน {device} ก่อน"
+  tr: "Önce {device} cihazında URnetwork’ü güncelleyin."
+  uk: "Спочатку оновіть URnetwork на пристрої {device}."
+  vi: "Hãy cập nhật URnetwork trên {device} trước."
+  zh: "请先在 {device} 上更新 URnetwork。"
+  zh-HK: "請先在 {device} 上更新 URnetwork。"

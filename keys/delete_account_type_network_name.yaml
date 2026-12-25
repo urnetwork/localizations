@@ -3,6 +3,8 @@ source: "Type {network} to confirm."
 platforms:
   - android
   - apple
+  - windows
+  - linux
 table: Sidecar
 placeholders:
   - name: network
