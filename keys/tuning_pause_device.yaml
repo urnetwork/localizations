@@ -3,6 +3,7 @@ source: "{device} is full or locked"
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: device
     type: string

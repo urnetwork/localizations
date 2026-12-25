@@ -3,6 +3,7 @@ source: "Update URnetwork on {device} to tune models there."
 platforms:
   - android
   - site
+  - linux
 placeholders:
   - name: device
     type: string
