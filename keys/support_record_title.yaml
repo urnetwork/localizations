@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. After the person deleted an item there, a card offers to erase their own record of it too, which their devices keep sealed in their vault. The title of the dialog that asks before the person's own record is erased. {entry} is the item's number, such as 100171."
+source: "Erase your record of #{entry}?"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "هل تريد مسح سجلك الخاص بـ #{entry}؟"
+  cs: "Vymazat váš záznam o #{entry}?"
+  de: "Deinen Eintrag zu #{entry} löschen?"
+  el: "Διαγραφή της εγγραφής σας για το #{entry};"
+  en: "Erase your record of #{entry}?"
+  es: "¿Borrar tu registro de #{entry}?"
+  es-419: "¿Borrar tu registro de #{entry}?"
+  es-MX: "¿Borrar tu registro de #{entry}?"
+  fa: "سابقهٔ شما از #{entry} پاک شود؟"
+  fr: "Effacer votre trace de #{entry} ?"
+  he: "למחוק את הרישום שלך של #{entry}?"
+  hi: "#{entry} का आपका रिकॉर्ड मिटाएँ?"
+  id: "Hapus catatan Anda tentang #{entry}?"
+  it: "Cancellare la tua registrazione di #{entry}?"
+  ja: "#{entry} の自分の記録を消去しますか？"
+  ko: "#{entry}에 대한 내 기록을 지울까요?"
+  nl: "Je vermelding van #{entry} wissen?"
+  pl: "Usunąć Twój wpis o #{entry}?"
+  pt: "Apagar o seu registo de #{entry}?"
+  pt-BR: "Apagar o seu registro de #{entry}?"
+  pt-PT: "Apagar o seu registo de #{entry}?"
+  ru: "Стереть вашу запись о #{entry}?"
+  sv: "Radera din post om #{entry}?"
+  sw: "Ungependa kufuta rekodi yako ya #{entry}?"
+  th: "ลบบันทึกของคุณเกี่ยวกับ #{entry} ไหม"
+  tr: "#{entry} kaydınız silinsin mi?"
+  uk: "Стерти ваш запис про #{entry}?"
+  vi: "Xóa bản ghi của bạn về #{entry}?"
+  zh: "清除您的 #{entry} 记录？"
+  zh-HK: "清除你的 #{entry} 記錄？"
