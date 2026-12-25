@@ -1,0 +1,45 @@
+description: "The page \"Which file?\" of the Bot tab (T43 in DESIGN-UI.md), which finds the person's files by their names, their contents and the emails that speak of them. Why a file is in the list: the person wrote about it in an email of their own. {words} are the words of that email, {date} is a day such as \"Dec 14\". A tap opens the email."
+source: "You wrote “{words}” on {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: words
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "كتبتَ «{words}» بتاريخ {date}"
+  cs: "Vaše slova „{words}“, {date}"
+  de: "Du hast am {date} „{words}“ geschrieben"
+  el: "Γράψατε «{words}» στις {date}"
+  en: "You wrote “{words}” on {date}"
+  es: "Escribiste «{words}» el {date}"
+  es-419: "Escribiste «{words}» el {date}"
+  es-MX: "Escribiste «{words}» el {date}"
+  fa: "شما در {date} نوشتید: «{words}»"
+  fr: "Vous avez écrit « {words} » le {date}"
+  he: "כתבת \"{words}\" ב-{date}"
+  hi: "आपने {date} को लिखा: “{words}”"
+  id: "Anda menulis “{words}” pada {date}"
+  it: "Hai scritto «{words}» il {date}"
+  ja: "{date}にあなたが「{words}」と書きました"
+  ko: "{date}에 내가 “{words}”라고 썼습니다"
+  nl: "Je schreef “{words}” op {date}"
+  pl: "Twoje słowa „{words}”, {date}"
+  pt: "Você escreveu “{words}” em {date}"
+  pt-BR: "Você escreveu “{words}” em {date}"
+  pt-PT: "Escreveu “{words}” em {date}"
+  ru: "Вы написали «{words}», {date}"
+  sv: "Du skrev ”{words}” den {date}"
+  sw: "Uliandika “{words}” tarehe {date}"
+  th: "คุณเขียนว่า “{words}” เมื่อ {date}"
+  tr: "{date} tarihinde “{words}” yazdınız"
+  uk: "Ви написали «{words}», {date}"
+  vi: "Bạn đã viết “{words}” vào {date}"
+  zh: "你于 {date} 写道：“{words}”"
+  zh-HK: "你於 {date} 寫道：「{words}」"
