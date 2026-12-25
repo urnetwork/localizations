@@ -3,6 +3,7 @@ source: "The run due {time} was skipped: its device was off or offline, or URnet
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time
