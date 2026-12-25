@@ -1,10 +1,12 @@
 description: "Burner, a product name, is the app's private email and password manager. Burner settings, where mail is off for the network because another of the network's devices began to turn it on and never finished, and may be lost. Under the line that names the other device, where this one may not start again in its place. An Owner or an Admin is a member of the network who may change its mail."
 source: "Turn on mail again on that device, or on an Owner’s or Admin’s device."
 platforms:
+  - apple
   - android
   - site
   - linux
   - windows
+table: Sidecar
 localizations:
   ar: "شغّل البريد مرة أخرى على ذلك الجهاز، أو على جهاز المالك أو أحد المسؤولين."
   cs: "Zapněte poštu znovu na tom zařízení nebo na zařízení vlastníka či správce."

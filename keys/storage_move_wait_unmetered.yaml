@@ -1,0 +1,40 @@
+description: "What a running move waits for on a phone or a tablet."
+source: "Waiting for Wi-Fi, so that your mobile data isn’t used. Still to send: {size}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "في انتظار Wi-Fi حتى لا تُستهلك بيانات الجوال لديك. المتبقي للإرسال: {size}."
+  cs: "Čeká se na Wi-Fi, aby se nepoužívala vaše mobilní data. Zbývá odeslat: {size}."
+  de: "Es wird auf WLAN gewartet, damit deine mobilen Daten nicht verbraucht werden. Noch zu senden: {size}."
+  el: "Αναμονή για Wi-Fi, ώστε να μη χρησιμοποιηθούν τα δεδομένα κινητής σας. Απομένουν για αποστολή: {size}."
+  en: "Waiting for Wi-Fi, so that your mobile data isn’t used. Still to send: {size}."
+  es: "Esperando una red Wi-Fi para no usar tus datos móviles. Falta por enviar: {size}."
+  es-419: "Esperando una red Wi-Fi para no usar tus datos móviles. Falta por enviar: {size}."
+  es-MX: "Esperando una red Wi-Fi para no usar tus datos móviles. Falta por enviar: {size}."
+  fa: "در انتظار Wi-Fi تا دادهٔ تلفن همراهتان مصرف نشود. مانده برای ارسال: {size}."
+  fr: "En attente du Wi-Fi, pour ne pas utiliser vos données mobiles. Reste à envoyer : {size}."
+  he: "ממתינים ל־Wi-Fi כדי לא להשתמש בנתונים הסלולריים שלכם. נותרו לשליחה: {size}."
+  hi: "Wi-Fi का इंतज़ार है, ताकि आपका मोबाइल डेटा खर्च न हो। भेजना बाकी: {size}।"
+  id: "Menunggu Wi-Fi agar data seluler Anda tidak terpakai. Masih harus dikirim: {size}."
+  it: "In attesa del Wi-Fi, per non usare i tuoi dati mobili. Ancora da inviare: {size}."
+  ja: "モバイルデータを使わないよう、Wi-Fi を待っています。残りの送信量: {size}。"
+  ko: "모바일 데이터를 쓰지 않도록 Wi-Fi를 기다리고 있습니다. 보낼 양: {size}."
+  nl: "Wacht op wifi, zodat je mobiele data niet wordt gebruikt. Nog te verzenden: {size}."
+  pl: "Oczekiwanie na Wi-Fi, aby nie zużywać danych komórkowych. Do wysłania zostało: {size}."
+  pt: "À espera de Wi-Fi, para não usar os seus dados móveis. Ainda por enviar: {size}."
+  pt-BR: "Aguardando Wi-Fi, para não usar seus dados móveis. Ainda falta enviar: {size}."
+  pt-PT: "À espera de Wi-Fi, para não usar os seus dados móveis. Ainda por enviar: {size}."
+  ru: "Ожидание Wi-Fi, чтобы не расходовать мобильный трафик. Осталось отправить: {size}."
+  sv: "Väntar på wifi, så att din mobildata inte används. Kvar att skicka: {size}."
+  sw: "Inasubiri Wi-Fi ili data yako ya simu isitumike. Bado kutumwa: {size}."
+  th: "กำลังรอ Wi-Fi เพื่อไม่ให้ใช้เน็ตมือถือของคุณ ยังต้องส่งอีก {size}"
+  tr: "Mobil verinizin kullanılmaması için Wi-Fi bekleniyor. Gönderilecek kalan: {size}."
+  uk: "Очікування Wi-Fi, щоб не витрачати мобільний трафік. Залишилося надіслати: {size}."
+  vi: "Đang chờ Wi-Fi để không dùng dữ liệu di động của bạn. Còn phải gửi: {size}."
+  zh: "正在等待 Wi-Fi，以免使用你的移动数据。还需发送：{size}。"
+  zh-HK: "正在等待 Wi-Fi，以免使用你的流動數據。還需傳送：{size}。"

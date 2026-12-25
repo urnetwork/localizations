@@ -1,0 +1,112 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T53: beside how many runs opened the skill, how many runs left no record that says so. They are not counted."
+source: "{count} runs left no record"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لم تترك {count} عملية تشغيل سجلًا"
+    one: "لم تترك عملية تشغيل واحدة سجلًا"
+    two: "لم تترك عمليتا تشغيل سجلًا"
+    few: "لم تترك {count} عمليات تشغيل سجلًا"
+    many: "لم تترك {count} عملية تشغيل سجلًا"
+    other: "لم تترك {count} عملية تشغيل سجلًا"
+  cs:
+    one: "{count} běh po sobě nezanechal záznam"
+    few: "{count} běhy po sobě nezanechaly záznam"
+    many: "{count} běhu po sobě nezanechalo záznam"
+    other: "{count} běhů po sobě nezanechalo záznam"
+  de:
+    one: "{count} Lauf hat keine Aufzeichnung hinterlassen"
+    other: "{count} Läufe haben keine Aufzeichnung hinterlassen"
+  el:
+    one: "{count} εκτέλεση δεν άφησε καταγραφή"
+    other: "{count} εκτελέσεις δεν άφησαν καταγραφή"
+  en:
+    one: "{count} run left no record"
+    other: "{count} runs left no record"
+  es:
+    one: "{count} ejecución no dejó registro"
+    other: "{count} ejecuciones no dejaron registro"
+  es-419:
+    one: "{count} ejecución no dejó registro"
+    other: "{count} ejecuciones no dejaron registro"
+  es-MX:
+    one: "{count} ejecución no dejó registro"
+    other: "{count} ejecuciones no dejaron registro"
+  fa:
+    one: "{count} اجرا هیچ سابقه‌ای به جا نگذاشت"
+    other: "{count} اجرا هیچ سابقه‌ای به جا نگذاشتند"
+  fr:
+    one: "{count} exécution n’a pas laissé de trace"
+    other: "{count} exécutions n’ont pas laissé de trace"
+  he:
+    one: "הרצה {count} לא השאירה תיעוד"
+    two: "{count} הרצות לא השאירו תיעוד"
+    many: "{count} הרצות לא השאירו תיעוד"
+    other: "{count} הרצות לא השאירו תיעוד"
+  hi:
+    one: "{count} रन ने कोई रिकॉर्ड नहीं छोड़ा"
+    other: "{count} रन ने कोई रिकॉर्ड नहीं छोड़ा"
+  id:
+    other: "{count} proses tidak meninggalkan catatan"
+  it:
+    one: "{count} esecuzione non ha lasciato traccia"
+    other: "{count} esecuzioni non hanno lasciato traccia"
+  ja:
+    other: "{count} 回の実行で記録が残りませんでした"
+  ko:
+    other: "실행 {count}회는 기록을 남기지 않음"
+  nl:
+    one: "{count} uitvoering liet geen verslag achter"
+    other: "{count} uitvoeringen lieten geen verslag achter"
+  pl:
+    one: "{count} uruchomienie nie zostawiło zapisu"
+    few: "{count} uruchomienia nie zostawiły zapisu"
+    many: "{count} uruchomień nie zostawiło zapisu"
+    other: "Uruchomienia bez zapisu: {count}"
+  pt:
+    one: "{count} execução não deixou registo"
+    other: "{count} execuções não deixaram registo"
+  pt-BR:
+    one: "{count} execução não deixou registro"
+    other: "{count} execuções não deixaram registro"
+  pt-PT:
+    one: "{count} execução não deixou registo"
+    other: "{count} execuções não deixaram registo"
+  ru:
+    one: "{count} запуск не оставил записи"
+    few: "{count} запуска не оставили записи"
+    many: "{count} запусков не оставили записи"
+    other: "Запусков без записи: {count}"
+  sv:
+    one: "{count} körning lämnade ingen logg"
+    other: "{count} körningar lämnade ingen logg"
+  sw:
+    one: "Utekelezaji {count} haukuacha kumbukumbu"
+    other: "Utekelezaji {count} haukuacha kumbukumbu"
+  th:
+    other: "{count} รอบไม่มีบันทึก"
+  tr:
+    one: "{count} çalıştırma kayıt bırakmadı"
+    other: "{count} çalıştırma kayıt bırakmadı"
+  uk:
+    one: "{count} запуск не залишив запису"
+    few: "{count} запуски не залишили запису"
+    many: "{count} запусків не залишили запису"
+    other: "Запусків без запису: {count}"
+  vi:
+    other: "{count} lần chạy không để lại bản ghi"
+  zh:
+    other: "{count} 次运行没有留下记录"
+  zh-HK:
+    other: "{count} 次執行沒有留下記錄"

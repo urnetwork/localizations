@@ -1,0 +1,43 @@
+description: "What a running move waits for. {amount} is money, such as $1.20."
+source: "Your credit doesn’t cover the storage yet. Add {amount}, and the move goes on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "لا يكفي رصيدك لمساحة التخزين بعد. أضف {amount} ليُستأنف النقل."
+  cs: "Váš kredit zatím na úložiště nestačí. Přidejte {amount} a přesun bude pokračovat."
+  de: "Dein Guthaben reicht noch nicht für den Speicher. Lade {amount} auf, dann geht das Verschieben weiter."
+  el: "Το υπόλοιπό σας δεν καλύπτει ακόμη τον χώρο αποθήκευσης. Προσθέστε {amount} και η μετακίνηση συνεχίζεται."
+  en: "Your credit doesn’t cover the storage yet. Add {amount}, and the move goes on."
+  es: "Tu crédito aún no cubre el almacenamiento. Añade {amount} y el traslado continúa."
+  es-419: "Tu crédito aún no cubre el almacenamiento. Añade {amount} y el traslado continúa."
+  es-MX: "Tu crédito aún no cubre el almacenamiento. Añade {amount} y el traslado continúa."
+  fa: "اعتبار شما هنوز برای این فضا کافی نیست. {amount} اضافه کنید تا انتقال ادامه یابد."
+  fr: "Votre crédit ne couvre pas encore le stockage. Ajoutez {amount}, et le déplacement reprend."
+  he: "היתרה שלכם עדיין לא מכסה את האחסון. הוסיפו {amount}, וההעברה תימשך."
+  hi: "आपका क्रेडिट अभी इस स्टोरेज के लिए काफ़ी नहीं है। {amount} जोड़ें, फिर काम आगे बढ़ेगा।"
+  id: "Kredit Anda belum cukup untuk penyimpanan ini. Tambahkan {amount}, lalu pemindahan berlanjut."
+  it: "Il tuo credito non basta ancora per lo spazio. Aggiungi {amount} e lo spostamento riprende."
+  ja: "クレジットがストレージの分にまだ足りません。{amount} を追加すると移動が続きます。"
+  ko: "크레딧이 아직 저장 공간 비용에 모자랍니다. {amount}을(를) 추가하면 이동이 계속됩니다."
+  nl: "Je tegoed is nog niet genoeg voor de opslag. Voeg {amount} toe, dan gaat het verplaatsen verder."
+  pl: "Twoje środki nie wystarczają jeszcze na pamięć. Dodaj {amount}, a przenoszenie ruszy dalej."
+  pt: "O seu crédito ainda não chega para o armazenamento. Adicione {amount} e a mudança continua."
+  pt-BR: "Seu crédito ainda não cobre o armazenamento. Adicione {amount} e a mudança continua."
+  pt-PT: "O seu crédito ainda não chega para o armazenamento. Adicione {amount} e a mudança continua."
+  ru: "Средств на вашем балансе пока не хватает на хранилище. Добавьте {amount}, и перенос продолжится."
+  sv: "Ditt tillgodohavande räcker inte till lagringen än. Lägg till {amount}, så fortsätter flytten."
+  sw: "Salio lako bado halitoshi kwa hifadhi hii. Ongeza {amount}, na uhamisho utaendelea."
+  th: "เครดิตของคุณยังไม่พอสำหรับพื้นที่จัดเก็บนี้ เพิ่ม {amount} แล้วการย้ายจะดำเนินต่อ"
+  tr: "Krediniz depolamaya henüz yetmiyor. {amount} ekleyin, taşıma devam eder."
+  uk: "Коштів на вашому балансі поки не вистачає на сховище. Додайте {amount}, і перенесення продовжиться."
+  vi: "Tín dụng của bạn chưa đủ cho bộ nhớ này. Hãy thêm {amount}, việc chuyển sẽ tiếp tục."
+  zh: "你的余额还不够支付此存储。添加 {amount} 后，移动会继续。"
+  zh-HK: "你的餘額還不夠支付此儲存空間。加入 {amount} 後，移動會繼續。"
