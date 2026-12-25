@@ -4,6 +4,9 @@ platforms:
   - android
   - linux
   - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "لا تسمح سياسة شبكتك بهذا العنوان."
   cs: "Zásady vaší sítě tuto adresu nepovolují."
@@ -33,5 +36,5 @@ localizations:
   tr: "Ağınızın ilkesi bu adrese izin vermiyor."
   uk: "Політика вашої мережі не дозволяє цю адресу."
   vi: "Chính sách của mạng không cho phép địa chỉ này."
-  zh: "您的网络政策不允许使用此地址。"
+  zh: "你的网络策略不允许使用此地址。"
   zh-HK: "你的網絡政策不允許使用此地址。"

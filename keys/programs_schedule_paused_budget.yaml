@@ -5,6 +5,7 @@ platforms:
   - apple
   - linux
   - windows
+  - site
 table: Sidecar
 localizations:
   ar: "متوقف مؤقتًا: نفدت ميزانية هذا الجدول. افتح الجدول وارفع الميزانية وأكّده مرة أخرى."
@@ -12,9 +13,9 @@ localizations:
   de: "Pausiert: Das Budget dieses Zeitplans ist aufgebraucht. Öffne den Zeitplan, erhöhe das Budget und bestätige ihn erneut."
   el: "Σε παύση: ο προϋπολογισμός αυτού του χρονοδιαγράμματος έχει εξαντληθεί. Ανοίξτε το χρονοδιάγραμμα, αυξήστε τον προϋπολογισμό και επιβεβαιώστε το ξανά."
   en: "Paused: this schedule’s budget is used up. Open the schedule, raise the budget and confirm it again."
-  es: "En pausa: el presupuesto de este horario se ha agotado. Abre el horario, aumenta el presupuesto y confírmalo de nuevo."
-  es-419: "En pausa: el presupuesto de este horario se ha agotado. Abre el horario, aumenta el presupuesto y confírmalo de nuevo."
-  es-MX: "En pausa: el presupuesto de este horario se ha agotado. Abre el horario, aumenta el presupuesto y confírmalo de nuevo."
+  es: "En pausa: el presupuesto de esta programación se ha agotado. Abre la programación, aumenta el presupuesto y confírmala de nuevo."
+  es-419: "En pausa: el presupuesto de esta programación se ha agotado. Abre la programación, aumenta el presupuesto y confírmala de nuevo."
+  es-MX: "En pausa: el presupuesto de esta programación se ha agotado. Abre la programación, aumenta el presupuesto y confírmala de nuevo."
   fa: "متوقف شده: بودجهٔ این زمان‌بندی تمام شده است. زمان‌بندی را باز کنید، بودجه را افزایش دهید و دوباره آن را تأیید کنید."
   fr: "En pause : le budget de cette planification est épuisé. Ouvrez la planification, augmentez le budget et confirmez-la à nouveau."
   he: "מושהה: התקציב של התזמון הזה נוצל. יש לפתוח את התזמון, להגדיל את התקציב ולאשר אותו שוב."
@@ -32,8 +33,8 @@ localizations:
   sv: "Pausat: schemats budget är slut. Öppna schemat, höj budgeten och bekräfta det igen."
   sw: "Imesitishwa: bajeti ya ratiba hii imeisha. Fungua ratiba, ongeza bajeti na uithibitishe tena."
   th: "หยุดชั่วคราว: งบประมาณของกำหนดเวลานี้หมดแล้ว เปิดกำหนดเวลา เพิ่มงบประมาณ แล้วยืนยันอีกครั้ง"
-  tr: "Duraklatıldı: Bu zamanlamanın bütçesi tükendi. Zamanlamayı aç, bütçeyi artır ve yeniden onayla."
+  tr: "Duraklatıldı: Bu zamanlamanın bütçesi tükendi. Zamanlamayı açın, bütçeyi artırın ve yeniden onaylayın."
   uk: "Призупинено: бюджет цього розкладу вичерпано. Відкрийте розклад, збільште бюджет і підтвердьте його ще раз."
   vi: "Đã tạm dừng: ngân sách của lịch này đã hết. Hãy mở lịch, tăng ngân sách và xác nhận lại."
-  zh: "已暂停：此排程的预算已用完。请打开排程，提高预算并重新确认。"
+  zh: "已暂停：此日程的预算已用完。请打开日程，提高预算并重新确认。"
   zh-HK: "已暫停：此排程的預算已用完。請開啟排程，提高預算並重新確認。"

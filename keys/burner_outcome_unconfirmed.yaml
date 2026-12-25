@@ -5,6 +5,8 @@ platforms:
   - linux
   - site
   - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: domain
     type: string
@@ -27,7 +29,7 @@ localizations:
   ko: "{domain}에서 이 메일을 받았는지 알 수 없습니다. 다시 보내기 전에 받는 사람에게 확인하세요."
   nl: "We weten niet of {domain} dit bericht heeft aangenomen. Vraag het de ontvanger voordat je het opnieuw verzendt."
   pl: "Nie wiemy, czy ta wiadomość została przyjęta przez {domain}. Zanim wyślesz ją ponownie, zapytaj odbiorcę."
-  pt: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de enviá-la novamente."
+  pt: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de a enviar novamente."
   pt-BR: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de enviá-la novamente."
   pt-PT: "Não sabemos se {domain} aceitou esta mensagem. Confirme com o destinatário antes de a enviar novamente."
   ru: "Неизвестно, принято ли это письмо на {domain}. Прежде чем отправлять его снова, уточните у получателя."

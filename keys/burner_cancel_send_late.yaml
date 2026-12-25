@@ -5,6 +5,8 @@ platforms:
   - linux
   - site
   - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لم تعد في الانتظار، لذلك لا يمكن إلغاؤها."
   cs: "Zpráva už nečeká, takže ji nejde zrušit."
@@ -24,7 +26,7 @@ localizations:
   ko: "더 이상 대기 중이 아니어서 취소할 수 없습니다."
   nl: "Het wacht niet meer, dus het kan niet worden geannuleerd."
   pl: "Wiadomość już nie czeka, więc nie można jej anulować."
-  pt: "Ela não está mais em espera, por isso não pode ser cancelada."
+  pt: "Já não está em espera, por isso não pode ser cancelada."
   pt-BR: "Ela não está mais em espera, por isso não pode ser cancelada."
   pt-PT: "Já não está em espera, por isso não pode ser cancelada."
   ru: "Письмо уже не ожидает отправки, поэтому отменить её нельзя."
