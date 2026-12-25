@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor or the review, as its neighbours."
+source: "The team has no such group: {value}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "لا توجد في الفريق مجموعة كهذه: {value}"
+  cs: "Tým nemá takovou skupinu: {value}"
+  de: "Das Team hat keine solche Gruppe: {value}"
+  el: "Η ομάδα δεν έχει τέτοια ομάδα χρηστών: {value}"
+  en: "The team has no such group: {value}"
+  es: "El equipo no tiene este grupo: {value}"
+  es-419: "El equipo no tiene este grupo: {value}"
+  es-MX: "El equipo no tiene este grupo: {value}"
+  fa: "تیم چنین گروهی ندارد: {value}"
+  fr: "L’équipe n’a pas ce groupe : {value}"
+  he: "אין בצוות קבוצה כזו: {value}"
+  hi: "टीम में ऐसा कोई समूह नहीं: {value}"
+  id: "Tim tidak punya grup ini: {value}"
+  it: "Il team non ha questo gruppo: {value}"
+  ja: "チームにこのグループはありません: {value}"
+  ko: "팀에 없는 그룹: {value}"
+  nl: "Het team heeft deze groep niet: {value}"
+  pl: "Zespół nie ma takiej grupy: {value}"
+  pt: "A equipa não tem este grupo: {value}"
+  pt-BR: "A equipe não tem este grupo: {value}"
+  pt-PT: "A equipa não tem este grupo: {value}"
+  ru: "В команде нет такой группы: {value}"
+  sv: "Teamet har ingen sådan grupp: {value}"
+  sw: "Timu haina kikundi hiki: {value}"
+  th: "ทีมไม่มีกลุ่มนี้: {value}"
+  tr: "Ekipte böyle bir grup yok: {value}"
+  uk: "У команді немає такої групи: {value}"
+  vi: "Nhóm không có nhóm người dùng này: {value}"
+  zh: "团队没有此群组：{value}"
+  zh-HK: "團隊沒有此群組：{value}"
