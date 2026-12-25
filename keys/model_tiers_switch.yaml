@@ -1,0 +1,43 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. What a screen reader says for a tier's switch. {tier} is the tier's name, as in 'Allow Privacy light'."
+source: "Allow %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: tier
+    type: string
+localizations:
+  ar: "السماح بـ«{tier}»"
+  cs: "Povolit úroveň {tier}"
+  de: "„{tier}“ erlauben"
+  el: "Να επιτρέπεται: {tier}"
+  en: "Allow {tier}"
+  es: "Permitir «{tier}»"
+  es-419: "Permitir «{tier}»"
+  es-MX: "Permitir «{tier}»"
+  fa: "مجاز کردن «{tier}»"
+  fr: "Autoriser « {tier} »"
+  he: "לאפשר ״{tier}״"
+  hi: "“{tier}” की अनुमति दें"
+  id: "Izinkan “{tier}”"
+  it: "Consenti «{tier}»"
+  ja: "「{tier}」を許可"
+  ko: "‘{tier}’ 허용"
+  nl: "‘{tier}’ toestaan"
+  pl: "Zezwalaj na poziom „{tier}”"
+  pt: "Permitir «{tier}»"
+  pt-BR: "Permitir “{tier}”"
+  pt-PT: "Permitir «{tier}»"
+  ru: "Разрешить «{tier}»"
+  sv: "Tillåt ”{tier}”"
+  sw: "Ruhusu “{tier}”"
+  th: "อนุญาต “{tier}”"
+  tr: "“{tier}” düzeyine izin ver"
+  uk: "Дозволити «{tier}»"
+  vi: "Cho phép “{tier}”"
+  zh: "允许“{tier}”"
+  zh-HK: "允許「{tier}」"

@@ -1,0 +1,43 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. In the list of who a tier covers: a machine in the person's own account with a cloud. {company} is its name, as in 'Your own Google Cloud'."
+source: "Your own %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "{company} الخاص بك"
+  cs: "Váš vlastní {company}"
+  de: "Deine eigene {company}"
+  el: "Το δικό σας {company}"
+  en: "Your own {company}"
+  es: "Tu propio {company}"
+  es-419: "Tu propio {company}"
+  es-MX: "Tu propio {company}"
+  fa: "{company} خود شما"
+  fr: "Votre propre {company}"
+  he: "{company} שלך"
+  hi: "आपका अपना {company}"
+  id: "{company} milik Anda"
+  it: "Il tuo {company}"
+  ja: "ご自身の {company}"
+  ko: "내 {company}"
+  nl: "Je eigen {company}"
+  pl: "Twój własny {company}"
+  pt: "O seu próprio {company}"
+  pt-BR: "Seu próprio {company}"
+  pt-PT: "O seu próprio {company}"
+  ru: "Ваш собственный {company}"
+  sv: "Ditt eget {company}"
+  sw: "{company} yako mwenyewe"
+  th: "{company} ของคุณเอง"
+  tr: "Kendi {company} hesabınız"
+  uk: "Ваш власний {company}"
+  vi: "{company} của riêng bạn"
+  zh: "你自己的 {company}"
+  zh-HK: "你自己的 {company}"

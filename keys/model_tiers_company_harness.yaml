@@ -1,0 +1,43 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. In the list of who a tier covers: a coding agent of the person's own that they connected. {company} is its name, as in 'Your connected Claude Code'."
+source: "Your connected %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "{company} المتصل لديك"
+  cs: "Váš připojený {company}"
+  de: "Dein verbundenes {company}"
+  el: "Το συνδεδεμένο σας {company}"
+  en: "Your connected {company}"
+  es: "Tu {company} conectado"
+  es-419: "Tu {company} conectado"
+  es-MX: "Tu {company} conectado"
+  fa: "{company} متصل شما"
+  fr: "Votre {company} connecté"
+  he: "{company} המחובר שלך"
+  hi: "आपका कनेक्ट किया हुआ {company}"
+  id: "{company} Anda yang terhubung"
+  it: "Il tuo {company} collegato"
+  ja: "接続済みの {company}"
+  ko: "연결된 {company}"
+  nl: "Je verbonden {company}"
+  pl: "Twój połączony {company}"
+  pt: "O seu {company} ligado"
+  pt-BR: "Seu {company} conectado"
+  pt-PT: "O seu {company} ligado"
+  ru: "Ваш подключённый {company}"
+  sv: "Din anslutna {company}"
+  sw: "{company} yako iliyounganishwa"
+  th: "{company} ที่คุณเชื่อมต่อไว้"
+  tr: "Bağlı {company} aracınız"
+  uk: "Ваш підключений {company}"
+  vi: "{company} đã kết nối của bạn"
+  zh: "你已连接的 {company}"
+  zh-HK: "你已連接的 {company}"
