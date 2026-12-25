@@ -1,0 +1,45 @@
+description: "On the card of a file, and in an open file's details (T43 and T44 in DESIGN-UI.md): when it was last changed, by whom and on which device. The person changed it on another device of theirs. {time} is an age or a day, such as \"5 minutes ago\", {device} is the device's name."
+source: "Changed {time} by you on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "غيّرته {time} على {device}"
+  cs: "Změněno vámi {time} na zařízení {device}"
+  de: "{time} von dir auf {device} geändert"
+  el: "Άλλαξε {time} από εσάς στη συσκευή {device}"
+  en: "Changed {time} by you on {device}"
+  es: "Lo modificaste {time} en {device}"
+  es-419: "Lo modificaste {time} en {device}"
+  es-MX: "Lo modificaste {time} en {device}"
+  fa: "شما آن را {time} در {device} تغییر دادید"
+  fr: "Modifié {time} par vous sur {device}"
+  he: "שונה {time} על ידך ב-{device}"
+  hi: "{time} आपने {device} पर बदला"
+  id: "Diubah {time} oleh Anda di {device}"
+  it: "Modificato {time} da te su {device}"
+  ja: "{time} にあなたが {device} で変更"
+  ko: "{time} 내가 {device}에서 변경함"
+  nl: "{time} door jou gewijzigd op {device}"
+  pl: "Zmieniono przez ciebie {time} na urządzeniu {device}"
+  pt: "Alterado {time} por você em {device}"
+  pt-BR: "Alterado {time} por você em {device}"
+  pt-PT: "Alterado {time} por si em {device}"
+  ru: "Изменено вами {time} на устройстве {device}"
+  sv: "Ändrad {time} av dig på {device}"
+  sw: "Ulibadilisha {time} kwenye {device}"
+  th: "คุณเปลี่ยนเมื่อ {time} บน {device}"
+  tr: "{device} cihazında siz değiştirdiniz: {time}"
+  uk: "Змінено вами {time} на пристрої {device}"
+  vi: "Bạn thay đổi {time} trên {device}"
+  zh: "你更改于 {time}，设备：{device}"
+  zh-HK: "你更改於 {time}，裝置：{device}"

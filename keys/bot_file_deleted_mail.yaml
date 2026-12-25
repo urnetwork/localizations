@@ -1,0 +1,112 @@
+description: "The page \"Which file?\" of the Bot tab (T43 in DESIGN-UI.md), which finds the person's files by their names, their contents and the emails that speak of them. A closed line under the list, which unfolds the files that only emails in the Trash speak of. {count} is how many there are."
+source: "{count} more from deleted mail"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا شيء آخر من البريد المحذوف"
+    one: "ملف آخر من البريد المحذوف"
+    two: "ملفان آخران من البريد المحذوف"
+    few: "{count} ملفات أخرى من البريد المحذوف"
+    many: "{count} ملفًا آخر من البريد المحذوف"
+    other: "{count} ملف آخر من البريد المحذوف"
+  cs:
+    one: "{count} další ze smazané pošty"
+    few: "{count} další ze smazané pošty"
+    many: "{count} dalšího ze smazané pošty"
+    other: "{count} dalších ze smazané pošty"
+  de:
+    one: "{count} weitere aus gelöschten E-Mails"
+    other: "{count} weitere aus gelöschten E-Mails"
+  el:
+    one: "{count} ακόμη από διαγραμμένα email"
+    other: "{count} ακόμη από διαγραμμένα email"
+  en:
+    one: "{count} more from deleted mail"
+    other: "{count} more from deleted mail"
+  es:
+    one: "{count} más de correo eliminado"
+    other: "{count} más de correo eliminado"
+  es-419:
+    one: "{count} más de correo eliminado"
+    other: "{count} más de correo eliminado"
+  es-MX:
+    one: "{count} más de correo eliminado"
+    other: "{count} más de correo eliminado"
+  fa:
+    one: "{count} مورد دیگر از ایمیل‌های حذف‌شده"
+    other: "{count} مورد دیگر از ایمیل‌های حذف‌شده"
+  fr:
+    one: "{count} autre dans des e-mails supprimés"
+    other: "{count} autres dans des e-mails supprimés"
+  he:
+    one: "עוד {count} מאימיילים שנמחקו"
+    two: "עוד {count} מאימיילים שנמחקו"
+    many: "עוד {count} מאימיילים שנמחקו"
+    other: "עוד {count} מאימיילים שנמחקו"
+  hi:
+    one: "हटाए गए ईमेल से {count} और"
+    other: "हटाए गए ईमेल से {count} और"
+  id:
+    other: "{count} lagi dari email yang dihapus"
+  it:
+    one: "{count} altro da email eliminate"
+    other: "{count} altri da email eliminate"
+  ja:
+    other: "削除したメールからさらに{count}件"
+  ko:
+    other: "삭제한 이메일에서 {count}개 더"
+  nl:
+    one: "Nog {count} uit verwijderde e-mail"
+    other: "Nog {count} uit verwijderde e-mail"
+  pl:
+    one: "Jeszcze {count} z usuniętej poczty"
+    few: "Jeszcze {count} z usuniętej poczty"
+    many: "Jeszcze {count} z usuniętej poczty"
+    other: "Jeszcze {count} z usuniętej poczty"
+  pt:
+    one: "Mais {count} de e-mails excluídos"
+    other: "Mais {count} de e-mails excluídos"
+  pt-BR:
+    one: "Mais {count} de e-mails excluídos"
+    other: "Mais {count} de e-mails excluídos"
+  pt-PT:
+    one: "Mais {count} de e-mails eliminados"
+    other: "Mais {count} de e-mails eliminados"
+  ru:
+    one: "Ещё {count} из удалённых писем"
+    few: "Ещё {count} из удалённых писем"
+    many: "Ещё {count} из удалённых писем"
+    other: "Ещё {count} из удалённых писем"
+  sv:
+    one: "{count} till från raderad e-post"
+    other: "{count} till från raderad e-post"
+  sw:
+    one: "{count} zaidi kutoka barua pepe zilizofutwa"
+    other: "{count} zaidi kutoka barua pepe zilizofutwa"
+  th:
+    other: "อีก {count} รายการจากอีเมลที่ลบแล้ว"
+  tr:
+    one: "Silinen e-postalardan {count} tane daha"
+    other: "Silinen e-postalardan {count} tane daha"
+  uk:
+    one: "Ще {count} з видалених листів"
+    few: "Ще {count} з видалених листів"
+    many: "Ще {count} з видалених листів"
+    other: "Ще {count} з видалених листів"
+  vi:
+    other: "Thêm {count} mục từ email đã xóa"
+  zh:
+    other: "已删除邮件中还有 {count} 个"
+  zh-HK:
+    other: "已刪除電郵中還有 {count} 個"
