@@ -1,0 +1,16 @@
+description: "On the Storage page: what is stored with URnetwork, and what the plan includes, such as 3.2 GB of 10 GB."
+source: "{size} of {included} included"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+  - name: included
+    type: string
+localizations:
+  en: "{size} of {included} included"

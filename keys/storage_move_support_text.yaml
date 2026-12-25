@@ -1,0 +1,16 @@
+description: "The text that the button Contact Support fills in, in the person's words. {reason} is a short code and stays as it is."
+source: "The move of my storage to URnetwork stopped on {device}. Reason: {reason}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: reason
+    type: string
+localizations:
+  en: "The move of my storage to URnetwork stopped on {device}. Reason: {reason}"

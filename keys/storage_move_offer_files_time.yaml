@@ -1,0 +1,13 @@
+description: "As storage_move_offer_files, with how long it should take, such as 20 minutes."
+source: "Your mail, sessions and files follow after you’ve paid. It takes about {duration}, and you can use everything meanwhile."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  en: "Your mail, sessions and files follow after you’ve paid. It takes about {duration}, and you can use everything meanwhile."

@@ -1,0 +1,13 @@
+description: "Line of the offer: what the plan includes, such as 10 GB."
+source: "{included} of storage with URnetwork is included in your plan."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: included
+    type: string
+localizations:
+  en: "{included} of storage with URnetwork is included in your plan."

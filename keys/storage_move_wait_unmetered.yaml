@@ -1,0 +1,11 @@
+description: "What a running move waits for on a phone or a tablet."
+source: "Waiting for Wi-Fi, so that your mobile data isn’t used. Still to send: {size}."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Waiting for Wi-Fi, so that your mobile data isn’t used. Still to send: {size}."
