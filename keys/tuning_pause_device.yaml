@@ -3,6 +3,8 @@ source: "{device} is full or locked"
 platforms:
   - android
   - site
+  - apple
+table: Sidecar
 placeholders:
   - name: device
     type: string
