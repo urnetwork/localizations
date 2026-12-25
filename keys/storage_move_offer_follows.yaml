@@ -1,0 +1,13 @@
+description: "Line of the offer, one for each other device of the person that holds a storage of its own."
+source: "What’s on {device} follows as soon as URnetwork is open there. Until then, everything on it goes on working as before. What was deleted on {device} in the last 7 days can’t be restored after that."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "What’s on {device} follows as soon as URnetwork is open there. Until then, everything on it goes on working as before. What was deleted on {device} in the last 7 days can’t be restored after that."

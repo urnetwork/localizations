@@ -1,0 +1,14 @@
+description: "In place of the offer: another device holds the storage. “Team” is the plan."
+source: "Only {device} can move it. Open URnetwork there and choose Team again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Only {device} can move it. Open URnetwork there and choose Team again."

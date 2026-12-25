@@ -1,0 +1,14 @@
+description: "On another device: a phone does the moving."
+source: "{device} does the moving. Keep URnetwork open there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} does the moving. Keep URnetwork open there."

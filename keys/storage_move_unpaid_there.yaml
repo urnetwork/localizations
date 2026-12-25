@@ -1,0 +1,14 @@
+description: "As storage_move_unpaid, seen on another device."
+source: "Your settings and your list of devices are with URnetwork now. Your mail, sessions and files stay on {device} until you’ve paid for the Team. Everything works as before."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your settings and your list of devices are with URnetwork now. Your mail, sessions and files stay on {device} until you’ve paid for the Team. Everything works as before."

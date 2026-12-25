@@ -1,0 +1,14 @@
+description: "In that question, in the danger color."
+source: "What was only on {device} is gone: mail, sessions and files that no other device of yours has."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "What was only on {device} is gone: mail, sessions and files that no other device of yours has."

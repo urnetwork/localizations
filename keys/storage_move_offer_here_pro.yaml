@@ -1,0 +1,15 @@
+description: "As storage_move_offer_here, for a person on Pro. {included} is the size that the plan includes, such as 10 GB."
+source: "Pro includes {included} with URnetwork. Your mail, sessions and files are encrypted so that only your devices can read them. They’re on this device now ({size})."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: included
+    type: string
+  - name: size
+    type: string
+localizations:
+  en: "Pro includes {included} with URnetwork. Your mail, sessions and files are encrypted so that only your devices can read them. They’re on this device now ({size})."

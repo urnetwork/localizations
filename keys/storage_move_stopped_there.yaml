@@ -1,0 +1,14 @@
+description: "On another device: the move failed."
+source: "The move stopped on {device}. Open URnetwork there to go on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "The move stopped on {device}. Open URnetwork there to go on."

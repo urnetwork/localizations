@@ -1,0 +1,13 @@
+description: "Under storage_move_removed_title."
+source: "You removed {device} on this device, but it’s still in your network’s list. Should it leave your network too?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "You removed {device} on this device, but it’s still in your network’s list. Should it leave your network too?"

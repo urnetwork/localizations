@@ -1,0 +1,13 @@
+description: "On the second device, while its part runs. {names} is a list."
+source: "These are still in the trash on this device and can’t be restored once it has changed over: {names}. Restore now what you want to keep."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "These are still in the trash on this device and can’t be restored once it has changed over: {names}. Restore now what you want to keep."

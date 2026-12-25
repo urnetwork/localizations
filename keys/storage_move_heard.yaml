@@ -1,0 +1,14 @@
+description: "Small line under the lines about another device. {when} is a time, such as 5 minutes ago."
+source: "Last heard from it: {when}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  en: "Last heard from it: {when}"

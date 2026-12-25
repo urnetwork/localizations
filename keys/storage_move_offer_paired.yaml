@@ -1,0 +1,13 @@
+description: "Small line under storage_move_offer_let_in. {when} is a date."
+source: "Paired on {when}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  en: "Paired on {when}"
