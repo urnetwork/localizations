@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A list of people or devices that is cut."
+source: "{names} and {count} more"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+  - name: count
+    type: string
+localizations:
+  ar: "{names} و{count} غيرها"
+  cs: "{names} a další: {count}"
+  de: "{names} und {count} weitere"
+  el: "{names} και {count} ακόμη"
+  en: "{names} and {count} more"
+  es: "{names} y {count} más"
+  es-419: "{names} y {count} más"
+  es-MX: "{names} y {count} más"
+  fa: "{names} و {count} مورد دیگر"
+  fr: "{names} et {count} de plus"
+  he: "{names} ועוד {count}"
+  hi: "{names} और {count} अन्य"
+  id: "{names} dan {count} lagi"
+  it: "{names} e altri {count}"
+  ja: "{names}、ほか {count}"
+  ko: "{names} 외 {count}"
+  nl: "{names} en nog {count}"
+  pl: "{names} i jeszcze {count}"
+  pt: "{names} e mais {count}"
+  pt-BR: "{names} e mais {count}"
+  pt-PT: "{names} e mais {count}"
+  ru: "{names} и ещё {count}"
+  sv: "{names} och {count} till"
+  sw: "{names} na {count} zaidi"
+  th: "{names} และอีก {count}"
+  tr: "{names} ve {count} tane daha"
+  uk: "{names} і ще {count}"
+  vi: "{names} và {count} mục khác"
+  zh: "{names} 以及另外 {count} 项"
+  zh-HK: "{names} 以及另外 {count} 項"
