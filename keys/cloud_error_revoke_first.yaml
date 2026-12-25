@@ -2,6 +2,10 @@ description: "Deleting a cloud machine was refused: its device must be revoked f
 source: "Revoke this device in Devices before you delete it."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "ألغِ وصول هذا الجهاز في الأجهزة قبل حذفه."
   cs: "Před smazáním zrušte toto zařízení v části Zařízení."

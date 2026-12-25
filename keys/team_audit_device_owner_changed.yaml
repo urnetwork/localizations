@@ -3,6 +3,10 @@ source: "Device’s owner changed"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تغيّر مالك الجهاز"
   cs: "Vlastník zařízení změněn"

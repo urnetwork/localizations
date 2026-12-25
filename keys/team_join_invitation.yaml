@@ -1,8 +1,12 @@
 description: "Join a team (TM2): the field for the invitation a person was sent, its link or its text."
 source: "Invitation"
 platforms:
+  - linux
   - android
   - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الدعوة"
   cs: "Pozvánka"

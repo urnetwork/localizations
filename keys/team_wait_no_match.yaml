@@ -1,7 +1,11 @@
 description: "The approval of a new device. The button that leads to a warning. It refuses nothing."
 source: "It doesn’t match"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الرقم غير مطابق"
   cs: "Nesouhlasí"

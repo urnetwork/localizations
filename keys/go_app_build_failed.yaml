@@ -1,0 +1,40 @@
+description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. The build ended for another reason than an error in the source."
+source: "The build didn’t finish."
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "لم يكتمل البناء."
+  cs: "Sestavení se nedokončilo."
+  de: "Der Build wurde nicht fertig."
+  el: "Η δημιουργία δεν ολοκληρώθηκε."
+  en: "The build didn’t finish."
+  es: "La compilación no terminó."
+  es-419: "La compilación no terminó."
+  es-MX: "La compilación no terminó."
+  fa: "ساخت به پایان نرسید."
+  fr: "La compilation n’a pas abouti."
+  he: "הבנייה לא הושלמה."
+  hi: "बिल्ड पूरा नहीं हुआ।"
+  id: "Pembangunan tidak selesai."
+  it: "La compilazione non è terminata."
+  ja: "ビルドは完了しませんでした。"
+  ko: "빌드가 끝나지 않았습니다."
+  nl: "Het bouwen is niet afgerond."
+  pl: "Budowanie nie zostało ukończone."
+  pt: "A compilação não terminou."
+  pt-BR: "A compilação não terminou."
+  pt-PT: "A compilação não terminou."
+  ru: "Сборка не завершилась."
+  sv: "Bygget blev inte klart."
+  sw: "Ujenzi haukukamilika."
+  th: "การบิลด์ไม่เสร็จสมบูรณ์"
+  tr: "Derleme tamamlanmadı."
+  uk: "Збирання не завершилося."
+  vi: "Bản dựng chưa hoàn tất."
+  zh: "构建未完成。"
+  zh-HK: "建置未完成。"

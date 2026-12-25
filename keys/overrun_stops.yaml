@@ -3,6 +3,10 @@ source: "{model} stops"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: model
     type: string

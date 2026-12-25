@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Waiting for your plan’s limit until {time}"
 platforms:
   - android
+  - apple
   - site
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: time
     type: string

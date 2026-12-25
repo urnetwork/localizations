@@ -3,6 +3,10 @@ source: "Stopping {provider} moves your network’s calls to the other providers
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: provider
     type: string

@@ -1,0 +1,16 @@
+description: "ur.io/app, on the free plan, \"Restore from an export\": under \"Your browser has no room for this export\". {need} and {free} are sizes, such as 2.1 GB. \"It\" is the export."
+source: "It needs {need}. This browser has {free} free."
+platforms:
+  - site
+placeholders:
+  - name: need
+    type: string
+  - name: free
+    type: string
+localizations:
+  ar: "تحتاج إلى {need}. المساحة الخالية لهذا المتصفح {free}."
+  de: "Er braucht {need}. Dieser Browser hat {free} frei."
+  en: "It needs {need}. This browser has {free} free."
+  es: "Necesita {need}. Este navegador tiene {free} libres."
+  ru: "Нужно {need}. В этом браузере свободно {free}."
+  zh: "需要 {need}。此浏览器可用空间为 {free}。"

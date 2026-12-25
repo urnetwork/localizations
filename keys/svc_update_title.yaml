@@ -1,7 +1,8 @@
-description: "Windows banner title when the installed VPN service is a different version than the app."
+description: "Windows and Linux banner title when the installed VPN service is a different version than the app."
 source: "Update the VPN service"
 platforms:
   - windows
+  - linux
 localizations:
   ar: "تحديث خدمة VPN"
   cs: "Aktualizujte službu VPN"

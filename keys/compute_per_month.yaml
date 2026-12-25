@@ -1,7 +1,9 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A button on the Add credit sheet: a monthly plan of {amount}, a dollar amount such as \"$25.00\"."
 source: "{amount} a month"
 platforms:
+  - linux
   - android
+  - linux
   - site
   - windows
   - apple

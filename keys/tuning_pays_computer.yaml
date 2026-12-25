@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "The model runs on this device, so its calls cost nothing."
 platforms:
   - android
+  - apple
   - site
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يعمل النموذج على هذا الجهاز، لذلك لا تكلّف استدعاءاته شيئًا."
   cs: "Model běží na tomto zařízení, takže jeho volání nic nestojí."

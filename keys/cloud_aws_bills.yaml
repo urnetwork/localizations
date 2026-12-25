@@ -2,6 +2,10 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "AWS bills you directly, at its own prices. Nothing goes through URnetwork."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تُرسل AWS الفاتورة إليك مباشرة، بأسعارها الخاصة. لا يمر شيء عبر URnetwork."
   cs: "AWS vám účtuje přímo, za své vlastní ceny. Nic nejde přes URnetwork."

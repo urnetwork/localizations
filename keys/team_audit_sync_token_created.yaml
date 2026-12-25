@@ -3,6 +3,10 @@ source: "Directory sync token created"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "أُنشئ رمز مزامنة الدليل"
   cs: "Token synchronizace adresáře vytvořen"

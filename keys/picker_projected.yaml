@@ -3,6 +3,10 @@ source: "projected"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "متوقع"
   cs: "podle prognózy"

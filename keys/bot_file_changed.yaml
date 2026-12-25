@@ -2,6 +2,11 @@ description: "The Bot tab's file page (T44 to T46 in DESIGN-UI.md): the member r
 source: "Changed {time}"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 placeholders:
   - name: time
     type: string

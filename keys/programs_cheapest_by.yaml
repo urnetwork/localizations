@@ -3,6 +3,9 @@ source: "Cheapest by the deadline · {duration} from start · about {amount} les
 platforms:
   - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: duration
     type: string

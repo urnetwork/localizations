@@ -1,0 +1,43 @@
+description: "Android Go apps (T76, T77 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. It runs on other devices too, by their names, joined such as “nas and dana-laptop”."
+source: "It runs on {devices} too. You can close this app."
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: devices
+    type: string
+localizations:
+  ar: "يعمل أيضًا على {devices}. يمكنك إغلاق هذا التطبيق."
+  cs: "Běží také na {devices}. Tuto aplikaci můžete zavřít."
+  de: "Sie läuft auch auf {devices}. Du kannst diese App schließen."
+  el: "Εκτελείται και σε {devices}. Μπορείτε να κλείσετε αυτή την εφαρμογή."
+  en: "It runs on {devices} too. You can close this app."
+  es: "También se ejecuta en {devices}. Puedes cerrar esta app."
+  es-419: "También se ejecuta en {devices}. Puedes cerrar esta app."
+  es-MX: "También se ejecuta en {devices}. Puedes cerrar esta app."
+  fa: "روی {devices} هم اجرا می‌شود. می‌توانید این برنامه را ببندید."
+  fr: "Elle tourne aussi sur {devices}. Vous pouvez fermer cette appli."
+  he: "היא פועלת גם ב-{devices}. אפשר לסגור את האפליקציה הזאת."
+  hi: "यह {devices} पर भी चलता है। आप यह ऐप बंद कर सकते हैं।"
+  id: "Aplikasi ini juga berjalan di {devices}. Anda dapat menutup aplikasi ini."
+  it: "È in esecuzione anche su {devices}. Puoi chiudere questa app."
+  ja: "{devices} でも実行中です。このアプリは閉じてもかまいません。"
+  ko: "{devices}에서도 실행 중입니다. 이 앱을 닫아도 됩니다."
+  nl: "Hij draait ook op {devices}. Je kunt deze app sluiten."
+  pl: "Działa też na {devices}. Możesz zamknąć tę aplikację."
+  pt: "Ele também está em execução em {devices}. Você pode fechar este app."
+  pt-BR: "Ele também está em execução em {devices}. Você pode fechar este app."
+  pt-PT: "Também está em execução em {devices}. Pode fechar esta app."
+  ru: "Оно работает и на {devices}. Это приложение можно закрыть."
+  sv: "Den körs även på {devices}. Du kan stänga den här appen."
+  sw: "Inaendeshwa pia kwenye {devices}. Unaweza kufunga programu hii."
+  th: "แอปทำงานบน {devices} ด้วย คุณปิดแอปนี้ได้"
+  tr: "{devices} üzerinde de çalışıyor. Bu uygulamayı kapatabilirsiniz."
+  uk: "Він працює і на {devices}. Цей застосунок можна закрити."
+  vi: "Ứng dụng cũng chạy trên {devices}. Bạn có thể đóng ứng dụng này."
+  zh: "它也在 {devices} 上运行。你可以关闭此应用。"
+  zh-HK: "它也在 {devices} 上執行。你可以關閉此應用程式。"

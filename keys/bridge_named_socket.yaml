@@ -3,6 +3,10 @@ source: "Named socket"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "مقبس مسمّى"
   cs: "Pojmenovaný soket"

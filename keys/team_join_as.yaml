@@ -1,8 +1,12 @@
 description: "Join a team (TM2): over the email address the person is signed in with, which the invitation has to be for."
 source: "You join as"
 platforms:
+  - linux
   - android
   - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "ستنضم باسم"
   cs: "Připojíte se jako"

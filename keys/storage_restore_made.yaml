@@ -1,14 +1,43 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": of the checked export. The page can't say that nothing came after it"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": of the checked export. The page can't say that nothing came after it"
 source: "This export was made on {date}. Everything newer will be gone."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 placeholders:
   - name: date
     type: string
 localizations:
   ar: "أُنشئت هذه النسخة في {date}. سيضيع كل ما هو أحدث منها."
+  cs: "Tento export byl vytvořen {date}. Vše novější bude ztraceno."
   de: "Dieser Export ist vom {date}. Alles Neuere geht verloren."
+  el: "Αυτή η εξαγωγή έγινε στις {date}. Ό,τι νεότερο θα χαθεί."
   en: "This export was made on {date}. Everything newer will be gone."
   es: "Esta exportación es del {date}. Se perderá todo lo posterior."
+  es-419: "Esta exportación es del {date}. Se perderá todo lo posterior."
+  es-MX: "Esta exportación es del {date}. Se perderá todo lo posterior."
+  fa: "این برون‌بری در {date} ساخته شده است. هرچه تازه‌تر باشد از دست می‌رود."
+  fr: "Cette exportation date du {date}. Tout ce qui est plus récent sera perdu."
+  he: "הייצוא הזה נוצר ב-{date}. כל מה שחדש ממנו יאבד."
+  hi: "यह एक्सपोर्ट {date} को बना था। इससे नया सब कुछ चला जाएगा।"
+  id: "Ekspor ini dibuat pada {date}. Semua yang lebih baru akan hilang."
+  it: "Questa esportazione è del {date}. Tutto ciò che è più recente andrà perso."
+  ja: "この書き出しは {date} に作成されました。それより新しいものはすべて失われます。"
+  ko: "이 내보내기는 {date}에 만들어졌습니다. 그 이후의 내용은 모두 사라집니다."
+  nl: "Deze export is van {date}. Alles wat nieuwer is, gaat verloren."
+  pl: "Ten eksport powstał {date}. Wszystko, co nowsze, przepadnie."
+  pt: "Esta exportação é de {date}. Tudo o que for mais novo será perdido."
+  pt-BR: "Esta exportação é de {date}. Tudo o que for mais novo será perdido."
+  pt-PT: "Esta exportação é de {date}. Tudo o que for mais recente será perdido."
   ru: "Этот экспорт сделан {date}. Всё более новое будет потеряно."
+  sv: "Den här exporten gjordes {date}. Allt nyare går förlorat."
+  sw: "Uhamishaji huu ulifanywa {date}. Kila kitu kipya zaidi kitapotea."
+  th: "ข้อมูลนี้ส่งออกเมื่อ {date} ทุกอย่างที่ใหม่กว่านั้นจะหายไป"
+  tr: "Bu dışa aktarım {date} tarihinde yapıldı. Daha yeni olan her şey kaybolacak."
+  uk: "Цей експорт створено {date}. Усе новіше буде втрачено."
+  vi: "Bản xuất này được tạo vào {date}. Mọi thứ mới hơn sẽ mất."
   zh: "此导出创建于 {date}。之后的所有内容都会丢失。"
+  zh-HK: "此匯出建立於 {date}。之後的所有內容都會遺失。"

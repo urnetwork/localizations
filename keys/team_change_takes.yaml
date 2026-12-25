@@ -1,0 +1,44 @@
+description: "Access rules (TM7): under the changes that wait for another admin. Both are numbers, and the first is 2 or more."
+source: "Changes like these need the signatures of {needed} of the team’s {count} admins."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: needed
+    type: string
+  - name: count
+    type: string
+localizations:
+  ar: "تحتاج مثل هذه التغييرات إلى توقيع {needed} من مشرفي الفريق البالغ عددهم {count}."
+  cs: "Takové změny musí podepsat více správců týmu: {needed} z {count}."
+  de: "Solche Änderungen brauchen die Unterschriften von {needed} der {count} Administratoren des Teams."
+  el: "Τέτοιες αλλαγές χρειάζονται την υπογραφή {needed} από τους {count} διαχειριστές της ομάδας."
+  en: "Changes like these need the signatures of {needed} of the team’s {count} admins."
+  es: "Los cambios como estos necesitan la firma de {needed} de los {count} administradores del equipo."
+  es-419: "Los cambios como estos necesitan la firma de {needed} de los {count} administradores del equipo."
+  es-MX: "Los cambios como estos necesitan la firma de {needed} de los {count} administradores del equipo."
+  fa: "چنین تغییراتی به امضای {needed} نفر از {count} مدیر تیم نیاز دارند."
+  fr: "Ce type de changement exige la signature de {needed} des {count} administrateurs de l’équipe."
+  he: "שינויים כאלה דורשים חתימה של {needed} מתוך {count} המנהלים של הצוות."
+  hi: "ऐसे बदलावों के लिए टीम के {count} व्यवस्थापकों में से {needed} के हस्ताक्षर चाहिए।"
+  id: "Perubahan seperti ini memerlukan tanda tangan {needed} dari {count} admin tim."
+  it: "Modifiche come queste richiedono la firma di {needed} dei {count} amministratori del team."
+  ja: "このような変更には、チームの管理者 {count} 人のうち {needed} 人の署名が必要です。"
+  ko: "이런 변경에는 팀 관리자 {count}명 중 {needed}명의 서명이 필요합니다."
+  nl: "Zulke wijzigingen hebben de handtekening nodig van {needed} van de {count} beheerders van het team."
+  pl: "Takie zmiany wymagają podpisów administratorów zespołu: {needed} z {count}."
+  pt: "Alterações como estas precisam da assinatura de {needed} dos {count} administradores da equipa."
+  pt-BR: "Mudanças como estas precisam da assinatura de {needed} dos {count} administradores da equipe."
+  pt-PT: "Alterações como estas precisam da assinatura de {needed} dos {count} administradores da equipa."
+  ru: "Такие изменения должны подписать администраторы команды: {needed} из {count}."
+  sv: "Sådana här ändringar kräver signaturer från {needed} av teamets {count} administratörer."
+  sw: "Mabadiliko kama haya yanahitaji sahihi za wasimamizi {needed} kati ya {count} wa timu."
+  th: "การเปลี่ยนแปลงแบบนี้ต้องมีลายเซ็นของผู้ดูแลระบบ {needed} จาก {count} คนของทีม"
+  tr: "Bu tür değişiklikler için ekibin yöneticilerinin imzası gerekir: {needed}/{count}."
+  uk: "Такі зміни мають підписати адміністратори команди: {needed} із {count}."
+  vi: "Những thay đổi như vậy cần chữ ký của {needed} trong số {count} quản trị viên của nhóm."
+  zh: "此类更改需要团队 {count} 位管理员中的 {needed} 位签名。"
+  zh-HK: "此類變更需要團隊 {count} 位管理員中的 {needed} 位簽署。"

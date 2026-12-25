@@ -3,6 +3,10 @@ source: "DNS records changed by a restore"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "غيّرت استعادةٌ سجلات DNS"
   cs: "Záznamy DNS změněny při obnově"

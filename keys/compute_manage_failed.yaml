@@ -1,6 +1,7 @@
 description: "Compute balance (T7 and T63 in DESIGN-UI.md), after a compute plan is paid for while an older subscription still renews in another store: when the store's page of subscriptions could not be opened."
 source: "That page didn’t open. Try again."
 platforms:
+  - linux
   - android
   - apple
   - windows

@@ -2,7 +2,9 @@ description: "Android account plans and the Google AI connection screen. This re
 source: "This removes the plan’s login from the enclave."
 deprecated:
   - android
-platforms: []
+platforms:
+  - apple
+table: Sidecar
 localizations:
   ar: "يزيل تسجيل دخول الخطة من الحاوية المعزولة."
   cs: "Odebere přihlášení k tarifu z enklávy."

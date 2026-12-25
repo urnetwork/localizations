@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: this version of the app has no way to sell the plan."
 source: "This plan isn’t sold on this device."
 platforms:
+  - linux
   - android
   - apple
   - windows

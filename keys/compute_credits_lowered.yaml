@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: after a coin was chosen to pay for credit with, and the amount was lowered to the most a coin may pay at once."
 source: "This coin pays for at most {amount} at a time."
 platforms:
+  - linux
   - android
   - apple
   - windows

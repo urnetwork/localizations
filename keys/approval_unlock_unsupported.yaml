@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). A line under the request after the person pressed Approve and no unlock came, so nothing was approved and the request still waits. This computer has no way for URnetwork to ask for an unlock (UNLOCK_UNSUPPORTED). Another device: a phone or computer that is signed in to the same network."
+source: "URnetwork can’t ask for an unlock on this computer. Approve it on another of your devices."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "لا يستطيع URnetwork طلب فتح القفل على هذا الكمبيوتر. وافق عليه من جهاز آخر لك."
+  cs: "URnetwork nemůže v tomto počítači požádat o odemknutí. Schvalte ji na jiném svém zařízení."
+  de: "URnetwork kann auf diesem Computer keine Entsperrung anfordern. Genehmige sie auf einem anderen deiner Geräte."
+  el: "Το URnetwork δεν μπορεί να ζητήσει ξεκλείδωμα σε αυτόν τον υπολογιστή. Εγκρίνετέ το από άλλη συσκευή σας."
+  en: "URnetwork can’t ask for an unlock on this computer. Approve it on another of your devices."
+  es: "URnetwork no puede pedir el desbloqueo en este ordenador. Apruébala en otro de tus dispositivos."
+  es-419: "URnetwork no puede pedir el desbloqueo en esta computadora. Apruébala en otro de tus dispositivos."
+  es-MX: "URnetwork no puede pedir el desbloqueo en esta computadora. Apruébala en otro de tus dispositivos."
+  fa: "URnetwork نمی‌تواند در این رایانه باز کردن قفل را بخواهد. آن را در دستگاه دیگری از خودتان تأیید کنید."
+  fr: "URnetwork ne peut pas demander de déverrouillage sur cet ordinateur. Approuvez-la sur un autre de vos appareils."
+  he: "URnetwork לא יכול לבקש ביטול נעילה במחשב הזה. אפשר לאשר אותה במכשיר אחר שלך."
+  hi: "URnetwork इस कंप्यूटर पर अनलॉक नहीं माँग सकता। इसे अपने किसी दूसरे डिवाइस पर मंज़ूरी दें।"
+  id: "URnetwork tidak dapat meminta pembukaan kunci di komputer ini. Setujui di perangkat Anda yang lain."
+  it: "URnetwork non può chiedere lo sblocco su questo computer. Approvala su un altro tuo dispositivo."
+  ja: "URnetwork はこのコンピューターでロック解除を求めることができません。お使いの別のデバイスで承認してください。"
+  ko: "URnetwork는 이 컴퓨터에서 잠금 해제를 요청할 수 없습니다. 다른 기기에서 승인하세요."
+  nl: "URnetwork kan op deze computer niet om ontgrendeling vragen. Keur het goed op een ander apparaat van jou."
+  pl: "URnetwork nie może poprosić o odblokowanie na tym komputerze. Zatwierdź ją na innym swoim urządzeniu."
+  pt: "O URnetwork não consegue pedir o desbloqueio neste computador. Aprove-o noutro dispositivo seu."
+  pt-BR: "O URnetwork não consegue pedir o desbloqueio neste computador. Aprove-a em outro dispositivo seu."
+  pt-PT: "O URnetwork não consegue pedir o desbloqueio neste computador. Aprove-o noutro dispositivo seu."
+  ru: "URnetwork не может запросить разблокировку на этом компьютере. Одобрите запрос на другом своём устройстве."
+  sv: "URnetwork kan inte be om upplåsning på den här datorn. Godkänn den på en annan av dina enheter."
+  sw: "URnetwork haiwezi kuomba kufungua kwenye kompyuta hii. Liidhinishe kwenye kifaa chako kingine."
+  th: "URnetwork ขอให้ปลดล็อกบนคอมพิวเตอร์เครื่องนี้ไม่ได้ อนุมัติบนอุปกรณ์เครื่องอื่นของคุณ"
+  tr: "URnetwork bu bilgisayarda kilit açma isteyemiyor. Bunu başka bir cihazınızda onaylayın."
+  uk: "URnetwork не може попросити розблокування на цьому комп’ютері. Схваліть запит на іншому своєму пристрої."
+  vi: "URnetwork không thể yêu cầu mở khóa trên máy tính này. Hãy phê duyệt trên một thiết bị khác của bạn."
+  zh: "URnetwork 无法在此电脑上请求解锁。请在你的另一台设备上批准。"
+  zh-HK: "URnetwork 無法在此電腦上要求解鎖。請在你的另一部裝置上批准。"

@@ -2,7 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Your settings don’t fit this version, so the release’s are used."
 platforms:
   - android
+  - apple
   - site
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "إعداداتك لا تناسب هذا الإصدار، لذلك تُستخدم إعدادات الإصدار."
   cs: "Vaše nastavení se k této verzi nehodí, proto se používá nastavení verze."

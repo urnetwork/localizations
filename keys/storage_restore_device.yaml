@@ -1,14 +1,43 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": one device the export knows, by the day it was let in: its name can't be read yet"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": one device the export knows, by the day it was let in: its name can't be read yet"
 source: "Let in on {date}"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 placeholders:
   - name: date
     type: string
 localizations:
   ar: "قُبل في {date}"
+  cs: "Schváleno {date}"
   de: "Zugelassen am {date}"
+  el: "Εγκρίθηκε στις {date}"
   en: "Let in on {date}"
   es: "Admitido el {date}"
+  es-419: "Admitido el {date}"
+  es-MX: "Admitido el {date}"
+  fa: "پذیرفته‌شده در {date}"
+  fr: "Admis le {date}"
+  he: "אושר ב-{date}"
+  hi: "{date} को मंज़ूर"
+  id: "Disetujui pada {date}"
+  it: "Ammesso il {date}"
+  ja: "{date} に承認"
+  ko: "{date}에 승인됨"
+  nl: "Toegelaten op {date}"
+  pl: "Zatwierdzono {date}"
+  pt: "Aprovado em {date}"
+  pt-BR: "Aprovado em {date}"
+  pt-PT: "Aprovado em {date}"
   ru: "Допущено {date}"
+  sv: "Godkänd {date}"
+  sw: "Kiliidhinishwa {date}"
+  th: "อนุมัติเมื่อ {date}"
+  tr: "{date} tarihinde onaylandı"
+  uk: "Схвалено {date}"
+  vi: "Được phê duyệt vào {date}"
   zh: "于 {date} 准入"
+  zh-HK: "於 {date} 獲准加入"

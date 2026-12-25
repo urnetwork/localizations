@@ -3,6 +3,9 @@ source: "Enter a date as 2026-12-31."
 platforms:
   - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "أدخل التاريخ بهذا الشكل: 2026-12-31."
   cs: "Zadejte datum ve tvaru 2026-12-31."

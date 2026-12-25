@@ -1,0 +1,44 @@
+description: "Team roles (TM5 in DESIGN-UI.md), a page that only shows: who holds each role, what it reaches and what it manages, from the policy that the team has signed. How many of the team’s IP addresses devices have, or are kept for them. Both are numbers."
+source: "{taken} of {total} addresses taken"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: taken
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "العناوين المأخوذة: {taken} من {total}"
+  cs: "Obsazené adresy: {taken} z {total}"
+  de: "{taken} von {total} Adressen vergeben"
+  el: "Διευθύνσεις σε χρήση: {taken} από {total}"
+  en: "{taken} of {total} addresses taken"
+  es: "{taken} de {total} direcciones ocupadas"
+  es-419: "{taken} de {total} direcciones ocupadas"
+  es-MX: "{taken} de {total} direcciones ocupadas"
+  fa: "{taken} از {total} نشانی گرفته شده است"
+  fr: "{taken} adresses prises sur {total}"
+  he: "{taken} מתוך {total} כתובות תפוסות"
+  hi: "{total} में से {taken} पते लिए जा चुके हैं"
+  id: "{taken} dari {total} alamat terpakai"
+  it: "{taken} indirizzi occupati su {total}"
+  ja: "{total} 個中 {taken} 個のアドレスを使用中"
+  ko: "주소 {total}개 중 {taken}개 사용 중"
+  nl: "{taken} van {total} adressen bezet"
+  pl: "Zajęte adresy: {taken} z {total}"
+  pt: "{taken} de {total} endereços ocupados"
+  pt-BR: "{taken} de {total} endereços ocupados"
+  pt-PT: "{taken} de {total} endereços ocupados"
+  ru: "Занято адресов: {taken} из {total}"
+  sv: "{taken} av {total} adresser upptagna"
+  sw: "Anwani {taken} kati ya {total} zimechukuliwa"
+  th: "ใช้ที่อยู่ไปแล้ว {taken} จาก {total}"
+  tr: "{total} adresten {taken} tanesi dolu"
+  uk: "Зайнято адрес: {taken} з {total}"
+  vi: "Đã dùng {taken} trên {total} địa chỉ"
+  zh: "{total} 个地址中已占用 {taken} 个"
+  zh-HK: "{total} 個位址中已佔用 {taken} 個"

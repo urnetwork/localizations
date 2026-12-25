@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). Why there is no Approve button: an unlock approves a single act, and this request would allow several, or something that goes on afterwards. It stands where the button would be."
+source: "An unlock on this computer approves one act at a time. This request allows more than that."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "فتح القفل على هذا الكمبيوتر يوافق على إجراء واحد في كل مرة، وهذا الطلب يسمح بأكثر من ذلك."
+  cs: "Odemknutím tohoto počítače schválíte vždy jen jeden úkon. Tato žádost dovoluje víc."
+  de: "Mit dem Entsperren an diesem Computer genehmigst du jeweils nur eine Aktion. Diese Anfrage erlaubt mehr als das."
+  el: "Το ξεκλείδωμα σε αυτόν τον υπολογιστή εγκρίνει μία ενέργεια τη φορά. Αυτό το αίτημα επιτρέπει περισσότερα."
+  en: "An unlock on this computer approves one act at a time. This request allows more than that."
+  es: "Al desbloquear este ordenador apruebas una sola acción cada vez. Esta solicitud permite más que eso."
+  es-419: "Al desbloquear esta computadora apruebas una sola acción a la vez. Esta solicitud permite más que eso."
+  es-MX: "Al desbloquear esta computadora apruebas una sola acción a la vez. Esta solicitud permite más que eso."
+  fa: "باز کردن قفل این رایانه هر بار فقط یک کار را تأیید می‌کند. این درخواست بیش از آن را مجاز می‌کند."
+  fr: "Le déverrouillage de cet ordinateur n’approuve qu’une action à la fois. Cette demande en autorise davantage."
+  he: "ביטול הנעילה במחשב הזה מאשר פעולה אחת בכל פעם. הבקשה הזו מתירה יותר מזה."
+  hi: "इस कंप्यूटर को अनलॉक करने से एक बार में एक ही काम को मंज़ूरी मिलती है। यह अनुरोध उससे ज़्यादा की अनुमति देता है।"
+  id: "Membuka kunci di komputer ini hanya menyetujui satu tindakan setiap kali. Permintaan ini mengizinkan lebih dari itu."
+  it: "Lo sblocco di questo computer approva una sola azione alla volta. Questa richiesta ne consente di più."
+  ja: "このコンピューターのロック解除で承認できるのは、一度に 1 つの操作だけです。このリクエストはそれ以上のことを許可します。"
+  ko: "이 컴퓨터의 잠금 해제로는 한 번에 한 가지 작업만 승인할 수 있습니다. 이 요청은 그보다 많은 것을 허용합니다."
+  nl: "Met ontgrendelen op deze computer keur je één handeling tegelijk goed. Dit verzoek staat meer toe."
+  pl: "Odblokowanie na tym komputerze zatwierdza jedną czynność naraz. Ta prośba pozwala na więcej."
+  pt: "O desbloqueio neste computador aprova uma ação de cada vez. Este pedido permite mais do que isso."
+  pt-BR: "O desbloqueio neste computador aprova uma ação por vez. Esta solicitação permite mais do que isso."
+  pt-PT: "O desbloqueio neste computador aprova uma ação de cada vez. Este pedido permite mais do que isso."
+  ru: "Разблокировка на этом компьютере подтверждает только одно действие за раз. Этот запрос разрешает больше."
+  sv: "Upplåsning på den här datorn godkänner en åtgärd i taget. Den här begäran tillåter mer än så."
+  sw: "Kufungua kwenye kompyuta hii huidhinisha tendo moja kwa wakati. Ombi hili linaruhusu zaidi ya hapo."
+  th: "การปลดล็อกบนคอมพิวเตอร์เครื่องนี้อนุมัติได้ทีละหนึ่งการกระทำ แต่คำขอนี้อนุญาตมากกว่านั้น"
+  tr: "Bu bilgisayarda kilit açmak her seferinde tek bir işlemi onaylar. Bu istek bundan fazlasına izin veriyor."
+  uk: "Розблокування на цьому комп’ютері підтверджує лише одну дію за раз. Цей запит дозволяє більше."
+  vi: "Mở khóa trên máy tính này chỉ phê duyệt mỗi lần một hành động. Yêu cầu này cho phép nhiều hơn thế."
+  zh: "在此电脑上解锁一次只能批准一个操作，而此请求允许的不止于此。"
+  zh-HK: "在此電腦上解鎖一次只能批准一個操作，而此請求允許的不止於此。"

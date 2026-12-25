@@ -3,6 +3,10 @@ source: "{used} of {paid} seats used"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: used
     type: int

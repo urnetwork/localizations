@@ -1,0 +1,44 @@
+description: "Access rules (TM7): one rule in the list. Both are lists of what the policy writes, such as group:design or tag:db, in Latin letters."
+source: "{from} can reach {to}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: from
+    type: string
+  - name: to
+    type: string
+localizations:
+  ar: "يمكن لـ {from} الوصول إلى {to}"
+  cs: "{from} má přístup k {to}"
+  de: "{from} kann {to} erreichen"
+  el: "{from}: πρόσβαση σε {to}"
+  en: "{from} can reach {to}"
+  es: "{from} puede acceder a {to}"
+  es-419: "{from} puede acceder a {to}"
+  es-MX: "{from} puede acceder a {to}"
+  fa: "{from} به {to} دسترسی دارد"
+  fr: "{from} peut atteindre {to}"
+  he: "ל-{from} יש גישה אל {to}"
+  hi: "{from} की {to} तक पहुँच है"
+  id: "{from} dapat menjangkau {to}"
+  it: "{from} può raggiungere {to}"
+  ja: "{from} は {to} にアクセスできます"
+  ko: "{from}: {to}에 접근 가능"
+  nl: "{from} kan {to} bereiken"
+  pl: "{from} ma dostęp do {to}"
+  pt: "{from} pode aceder a {to}"
+  pt-BR: "{from} pode acessar {to}"
+  pt-PT: "{from} pode aceder a {to}"
+  ru: "{from} имеет доступ к {to}"
+  sv: "{from} kan nå {to}"
+  sw: "{from} inaweza kufikia {to}"
+  th: "{from} เข้าถึง {to} ได้"
+  tr: "{from} şuna erişebilir: {to}"
+  uk: "{from} має доступ до {to}"
+  vi: "{from} có thể truy cập {to}"
+  zh: "{from} 可以访问 {to}"
+  zh-HK: "{from} 可以存取 {to}"

@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the store took the payment, and its receipt was refused by the server."
 source: "Paid, but the store’s receipt wasn’t accepted. Contact support to sort it out."
 platforms:
+  - linux
   - android
   - apple
   - windows

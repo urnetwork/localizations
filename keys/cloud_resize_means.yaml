@@ -2,6 +2,10 @@ description: "The body of the confirm before a cloud machine is resized. price i
 source: "The machine restarts. It will cost about {price} a month, billed by {cloud}."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: price
     type: string

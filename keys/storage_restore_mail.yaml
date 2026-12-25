@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": below the dates"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": below the dates"
 source: "Mail that arrives until then may be lost. Some senders keep trying for up to five days, others give up within a day."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "قد يضيع البريد الذي يصل قبل ذلك. يواصل بعض المرسلين المحاولة حتى خمسة أيام، ويتوقف آخرون خلال يوم."
+  cs: "Pošta, která do té doby přijde, se může ztratit. Někteří odesílatelé to zkoušejí až pět dní, jiní to do jednoho dne vzdají."
   de: "Mails, die bis dahin ankommen, können verloren gehen. Manche Absender versuchen es bis zu fünf Tage lang, andere geben nach einem Tag auf."
+  el: "Η αλληλογραφία που φτάνει έως τότε μπορεί να χαθεί. Κάποιοι αποστολείς προσπαθούν έως και πέντε ημέρες, άλλοι σταματούν μέσα σε μία ημέρα."
   en: "Mail that arrives until then may be lost. Some senders keep trying for up to five days, others give up within a day."
   es: "El correo que llegue hasta entonces puede perderse. Algunos remitentes lo intentan hasta cinco días; otros desisten en un día."
+  es-419: "El correo que llegue hasta entonces puede perderse. Algunos remitentes lo intentan hasta cinco días; otros desisten en un día."
+  es-MX: "El correo que llegue hasta entonces puede perderse. Algunos remitentes lo intentan hasta cinco días; otros desisten en un día."
+  fa: "ایمیل‌هایی که تا آن زمان برسند ممکن است از دست بروند. برخی فرستنده‌ها تا پنج روز تلاش می‌کنند و برخی در یک روز دست می‌کشند."
+  fr: "Les e-mails qui arrivent d’ici là peuvent être perdus. Certains expéditeurs réessaient jusqu’à cinq jours, d’autres abandonnent en un jour."
+  he: "דואר שמגיע עד אז עלול ללכת לאיבוד. יש שולחים שממשיכים לנסות עד חמישה ימים, ואחרים מוותרים תוך יום."
+  hi: "तब तक आने वाले ईमेल खो सकते हैं। कुछ भेजने वाले पाँच दिन तक कोशिश करते हैं, कुछ एक दिन में छोड़ देते हैं।"
+  id: "Email yang tiba sampai saat itu bisa hilang. Sebagian pengirim terus mencoba hingga lima hari, yang lain menyerah dalam sehari."
+  it: "La posta che arriva fino ad allora può andare persa. Alcuni mittenti riprovano fino a cinque giorni, altri rinunciano entro un giorno."
+  ja: "それまでに届いたメールは失われることがあります。最長 5 日間再送する送信元もあれば、1 日以内にあきらめる送信元もあります。"
+  ko: "그때까지 도착하는 메일은 사라질 수 있습니다. 최대 5일 동안 다시 보내는 발신자도 있고, 하루 안에 포기하는 발신자도 있습니다."
+  nl: "E-mail die tot dan aankomt, kan verloren gaan. Sommige afzenders proberen het tot vijf dagen, andere geven het binnen een dag op."
+  pl: "Poczta, która przyjdzie do tego czasu, może przepaść. Niektórzy nadawcy próbują nawet przez pięć dni, inni rezygnują w ciągu dnia."
+  pt: "Os e-mails que chegarem até lá podem se perder. Alguns remetentes tentam por até cinco dias, outros desistem em um dia."
+  pt-BR: "Os e-mails que chegarem até lá podem se perder. Alguns remetentes tentam por até cinco dias, outros desistem em um dia."
+  pt-PT: "O correio que chegar até lá pode perder-se. Alguns remetentes tentam durante até cinco dias, outros desistem no espaço de um dia."
   ru: "Почта, которая придёт до этого, может потеряться. Одни отправители повторяют попытки до пяти дней, другие сдаются в течение дня."
+  sv: "E-post som kommer fram till dess kan gå förlorad. En del avsändare försöker i upp till fem dagar, andra ger upp inom en dag."
+  sw: "Barua pepe zitakazofika kabla ya hapo zinaweza kupotea. Watumaji wengine huendelea kujaribu hadi siku tano, wengine huacha ndani ya siku moja."
+  th: "อีเมลที่มาถึงก่อนหน้านั้นอาจหายไป ผู้ส่งบางรายลองส่งซ้ำนานถึงห้าวัน บางรายเลิกภายในหนึ่งวัน"
+  tr: "O zamana kadar gelen e-postalar kaybolabilir. Bazı gönderenler beş güne kadar dener, bazıları bir gün içinde vazgeçer."
+  uk: "Пошта, що надійде до того часу, може загубитися. Деякі відправники намагаються до п’яти днів, інші припиняють протягом дня."
+  vi: "Thư đến trước lúc đó có thể bị mất. Một số bên gửi thử lại trong tối đa năm ngày, số khác bỏ cuộc trong vòng một ngày."
   zh: "在此之前寄来的邮件可能会丢失。有些发件方会重试最多五天，有些一天内就会放弃。"
+  zh-HK: "在此之前寄來的郵件可能會遺失。有些寄件方會重試最多五天，有些一天內便會放棄。"

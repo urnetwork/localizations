@@ -6,7 +6,7 @@ import test from "node:test";
 
 import { build } from "./generate.mjs";
 import {
-	APPLE_CATALOG_TABLES, APPLE_TABLES, isAppleKeyedById, isAppleTableOnly, isSidecarKey, loadStore, lowerApple,
+	APPLE_CATALOG_TABLES, APPLE_TABLES, isAppleKeyedById, isAppleTableOnly, isSidecarKey, loadStore, lowerApple, lowerCpp,
 } from "./store.mjs";
 import { tagAppleSidecar } from "./tag-apple-sidecar.mjs";
 
@@ -43,6 +43,14 @@ test("a key looked up by id formats by its placeholders' types", () => {
 		placeholders: [{ name: "name", type: "string" }, { name: "total", type: "int" }],
 	};
 	assert.equal(lowerApple("{total} for {name}, 100%", key), "%2$lld for %1$@, 100%%");
+});
+
+test("a text that says its one value twice names it at each place", () => {
+	const key = { id: "k", table: "Sidecar", source: "s", placeholders: [{ name: "name", type: "string" }] };
+	assert.equal(lowerApple("{name} sees it. {name} keeps it.", key), "%1$@ sees it. %1$@ keeps it.");
+	assert.equal(lowerApple("{name} sees it.", key), "%@ sees it.");
+	assert.equal(lowerCpp("{name} sees it. {name} keeps it.", key), "{0} sees it. {0} keeps it.");
+	assert.equal(lowerCpp("{name} sees it.", key), "{} sees it.");
 });
 
 test("a key of a five-tab screen is apple's by id, never one more English text of the shipped app", () => {

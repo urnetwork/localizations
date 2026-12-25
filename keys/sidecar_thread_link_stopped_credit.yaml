@@ -3,6 +3,10 @@ source: "{device} is stopped until credit is added."
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: device
     type: string
