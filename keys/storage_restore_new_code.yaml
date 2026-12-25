@@ -1,0 +1,11 @@
+description: "The page \"Restore from an export\", for a person whose only device is this one, the last step: the 12 words are entered again and every other device is removed. The export held a request, made with the same 12 words, to let in another device, and only a new recovery code closes it. The button under it is recovery_code_create_new"
+source: "Your storage is back, and one step is left. This export holds an open request to let in a device with your 12 words. Create a new code to close it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Your storage is back, and one step is left. This export holds an open request to let in a device with your 12 words. Create a new code to close it."
