@@ -1,0 +1,11 @@
+description: "Access rules (TM7): the switch for approving with a computer’s own unlock, below the one for own Bot sessions. Below the line, always."
+source: "This is Windows Hello, Touch ID or the computer’s password, for one request at a time. When it’s off, another device of the person has to approve."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This is Windows Hello, Touch ID or the computer’s password, for one request at a time. When it’s off, another device of the person has to approve."

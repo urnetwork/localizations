@@ -1,0 +1,11 @@
+description: "Access rules (TM7): the switch for approving with a computer’s own unlock, below the one for own Bot sessions. The line beside the switch. Unlock = Windows Hello, Touch ID or the computer’s password. An agent is an AI agent that runs on that computer."
+source: "People can approve what an agent on their own computer asks for with that computer’s unlock."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "People can approve what an agent on their own computer asks for with that computer’s unlock."
