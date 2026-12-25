@@ -1,0 +1,14 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under “Connect these again afterwards”. {names} is a list of agents and servers."
+source: "Until you’ve connected them again, these can’t deliver into this device’s folders: {names}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "Until you’ve connected them again, these can’t deliver into this device’s folders: {names}"

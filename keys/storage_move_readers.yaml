@@ -1,0 +1,14 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. On the second device, before the yes, which this makes the person say once more. {names} is a list of agents and people who get to read, by the rules of the network it joins."
+source: "By your network’s rules, these can read this device’s folders once they’re there: {names}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "By your network’s rules, these can read this device’s folders once they’re there: {names}"
