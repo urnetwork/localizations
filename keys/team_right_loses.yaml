@@ -1,0 +1,42 @@
+description: "A team’s own roles in the apps (TM5 and TM6 in DESIGN-UI.md): a name for people and devices, with the access that rules give it and the rights to manage that it can have. On that sheet, under a person’s address. A list of rights follows."
+source: "Loses: {rights}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: rights
+    type: string
+localizations:
+  ar: "يفقد: {rights}"
+  cs: "Ztratí: {rights}"
+  de: "Verliert: {rights}"
+  el: "Χάνει: {rights}"
+  en: "Loses: {rights}"
+  es: "Pierde: {rights}"
+  es-419: "Pierde: {rights}"
+  es-MX: "Pierde: {rights}"
+  fa: "از دست می‌دهد: {rights}"
+  fr: "Perd : {rights}"
+  he: "נגרע: {rights}"
+  hi: "हटेगा: {rights}"
+  id: "Kehilangan: {rights}"
+  it: "Perde: {rights}"
+  ja: "失う権限: {rights}"
+  ko: "잃음: {rights}"
+  nl: "Verliest: {rights}"
+  pl: "Traci: {rights}"
+  pt: "Perde: {rights}"
+  pt-BR: "Perde: {rights}"
+  pt-PT: "Perde: {rights}"
+  ru: "Потеряет: {rights}"
+  sv: "Förlorar: {rights}"
+  sw: "Anapoteza: {rights}"
+  th: "เสีย: {rights}"
+  tr: "Kaybeder: {rights}"
+  uk: "Втратить: {rights}"
+  vi: "Mất: {rights}"
+  zh: "失去：{rights}"
+  zh-HK: "失去：{rights}"
