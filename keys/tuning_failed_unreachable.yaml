@@ -3,8 +3,10 @@ source: "{device} isn’t answering. It may have been done anyway. Look at it ag
 platforms:
   - android
   - site
+  - apple
   - linux
   - windows
+table: Sidecar
 placeholders:
   - name: device
     type: string
