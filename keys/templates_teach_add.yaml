@@ -1,0 +1,43 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: what the person can do about too few tasks. {path} is a folder in the repository."
+source: "Add tasks of your own in {path}."
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: path
+    type: string
+localizations:
+  ar: "أضف مهامك في {path}."
+  cs: "Přidejte vlastní úlohy do {path}."
+  de: "Füge eigene Aufgaben in {path} hinzu."
+  el: "Προσθέστε δικές σας εργασίες στο {path}."
+  en: "Add tasks of your own in {path}."
+  es: "Añade tareas propias en {path}."
+  es-419: "Agrega tareas propias en {path}."
+  es-MX: "Agrega tareas propias en {path}."
+  fa: "وظایف خودتان را در {path} اضافه کنید."
+  fr: "Ajoutez vos propres tâches dans {path}."
+  he: "אפשר להוסיף משימות משלך ב-{path}."
+  hi: "{path} में अपने कार्य जोड़ें।"
+  id: "Tambahkan tugas Anda sendiri di {path}."
+  it: "Aggiungi attività tue in {path}."
+  ja: "{path} に自分のタスクを追加してください。"
+  ko: "{path}에 직접 작업을 추가하세요."
+  nl: "Voeg eigen taken toe in {path}."
+  pl: "Dodaj własne zadania w {path}."
+  pt: "Adicione tarefas suas em {path}."
+  pt-BR: "Adicione tarefas suas em {path}."
+  pt-PT: "Adicione tarefas suas em {path}."
+  ru: "Добавьте свои задачи в {path}."
+  sv: "Lägg till egna uppgifter i {path}."
+  sw: "Ongeza kazi zako mwenyewe katika {path}."
+  th: "เพิ่มงานของคุณเองใน {path}"
+  tr: "{path} içine kendi görevlerinizi ekleyin."
+  uk: "Додайте власні завдання в {path}."
+  vi: "Thêm tác vụ của riêng bạn trong {path}."
+  zh: "在 {path} 中添加你自己的任务。"
+  zh-HK: "在 {path} 中加入你自己的工作。"
