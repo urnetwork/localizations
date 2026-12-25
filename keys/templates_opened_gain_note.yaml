@@ -1,0 +1,40 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T53: under the line on the runs that opened the skill. The model chose when to open it, so the comparison is not a fair one and has no part in the verdict."
+source: "The model chose those runs, so this decides nothing."
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  ar: "النموذج هو من اختار عمليات التشغيل هذه، لذا لا يحسم ذلك شيئًا."
+  cs: "Tyto běhy vybral model, takže to o ničem nerozhoduje."
+  de: "Diese Läufe hat das Modell ausgewählt, daher entscheidet das nichts."
+  el: "Αυτές τις εκτελέσεις τις επέλεξε το μοντέλο, άρα αυτό δεν κρίνει τίποτα."
+  en: "The model chose those runs, so this decides nothing."
+  es: "El modelo eligió esas ejecuciones, así que esto no decide nada."
+  es-419: "El modelo eligió esas ejecuciones, así que esto no decide nada."
+  es-MX: "El modelo eligió esas ejecuciones, así que esto no decide nada."
+  fa: "این اجراها را مدل انتخاب کرده است، پس این عدد چیزی را تعیین نمی‌کند."
+  fr: "C’est le modèle qui a choisi ces exécutions, ce chiffre ne décide donc de rien."
+  he: "המודל בחר את ההרצות האלה, ולכן זה לא מכריע דבר."
+  hi: "ये रन मॉडल ने चुने, इसलिए इससे कुछ तय नहीं होता।"
+  id: "Model yang memilih proses itu, jadi angka ini tidak menentukan apa pun."
+  it: "È il modello che ha scelto queste esecuzioni, quindi il dato non decide nulla."
+  ja: "これらの実行はモデルが選んだものなので、この数値で何かが決まることはありません。"
+  ko: "이 실행은 모델이 고른 것이므로 이 값으로는 아무것도 결정되지 않습니다."
+  nl: "Het model koos die uitvoeringen, dus dit beslist niets."
+  pl: "Te uruchomienia wybrał model, więc to o niczym nie przesądza."
+  pt: "Foi o modelo que escolheu essas execuções, por isso isto não decide nada."
+  pt-BR: "Foi o modelo que escolheu essas execuções, por isso isto não decide nada."
+  pt-PT: "Foi o modelo que escolheu essas execuções, por isso isto não decide nada."
+  ru: "Эти запуски выбрала модель, поэтому это ничего не решает."
+  sv: "Modellen valde de körningarna, så detta avgör ingenting."
+  sw: "Modeli ndiyo iliyochagua utekelezaji huo, kwa hiyo hili haliamui chochote."
+  th: "โมเดลเป็นผู้เลือกรอบเหล่านี้ ตัวเลขนี้จึงไม่ใช้ตัดสินอะไร"
+  tr: "Bu çalıştırmaları model seçti, bu yüzden bu sonuç hiçbir şeyi belirlemez."
+  uk: "Ці запуски вибрала модель, тому це нічого не вирішує."
+  vi: "Mô hình đã chọn những lần chạy đó, nên con số này không quyết định điều gì."
+  zh: "这些运行由模型自行选择，因此该数字不作为判断依据。"
+  zh-HK: "這些執行由模型自行選擇，因此這個數字不作判斷依據。"
