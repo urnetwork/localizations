@@ -3,7 +3,10 @@ source: "Emails"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "رسائل البريد الإلكتروني"
   cs: "E-maily"

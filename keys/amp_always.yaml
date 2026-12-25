@@ -3,7 +3,10 @@ source: "Always on"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مفعّل دائمًا"
   cs: "Vždy zapnutý"

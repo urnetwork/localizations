@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. program = a saved set of AI agents with a goal and a schedule. Before a number of hours: the program starts by itself again and again."
+source: "Runs every (hours)"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يعمل كل (ساعات)"
+  cs: "Spouští se každých (hodin)"
+  de: "Läuft alle (Stunden)"
+  el: "Εκτελείται κάθε (ώρες)"
+  en: "Runs every (hours)"
+  es: "Se ejecuta cada (horas)"
+  es-419: "Se ejecuta cada (horas)"
+  es-MX: "Se ejecuta cada (horas)"
+  fa: "اجرا هر (ساعت)"
+  fr: "S’exécute toutes les (heures)"
+  he: "רץ כל (שעות)"
+  hi: "हर (घंटे) चलता है"
+  id: "Berjalan setiap (jam)"
+  it: "Si avvia ogni (ore)"
+  ja: "実行間隔(時間)"
+  ko: "실행 간격(시간)"
+  nl: "Draait elke (uur)"
+  pl: "Uruchamia się co (godziny)"
+  pt: "Executa a cada (horas)"
+  pt-BR: "Executa a cada (horas)"
+  pt-PT: "Executa a cada (horas)"
+  ru: "Запускается каждые (часы)"
+  sv: "Körs var (timmar)"
+  sw: "Huendeshwa kila (saa)"
+  th: "รันทุก (ชั่วโมง)"
+  tr: "Çalışma aralığı (saat)"
+  uk: "Запускається кожні (години)"
+  vi: "Chạy mỗi (giờ)"
+  zh: "运行间隔(小时)"
+  zh-HK: "執行間隔(小時)"

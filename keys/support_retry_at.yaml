@@ -3,9 +3,9 @@ source: "You can send again at {time}."
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: time

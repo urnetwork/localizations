@@ -2,6 +2,8 @@ description: "The estimated stored data in decimal gigabytes. The amount is alre
 source: "{amount} GB"
 platforms:
   - android
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

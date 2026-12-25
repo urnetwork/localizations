@@ -1,0 +1,40 @@
+description: "Burner, a product name, is the app's private email and password manager. Burner settings, where mail is off for the network because another of the network's devices began to turn it on and never finished, and may be lost. {device} is the name of that device. Said on the page, and at the top of the question whether to start again on this device."
+source: "{device} started to turn on mail but didn’t finish."
+platforms:
+  - android
+  - site
+  - linux
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "بدأ تشغيل البريد على الجهاز {device} ولم يكتمل."
+  cs: "Na zařízení {device} začalo zapínání pošty, ale nedokončilo se."
+  de: "Auf {device} wurde begonnen, E-Mail zu aktivieren, aber nicht zu Ende geführt."
+  el: "Στη συσκευή {device} ξεκίνησε η ενεργοποίηση της αλληλογραφίας, αλλά δεν ολοκληρώθηκε."
+  en: "{device} started to turn on mail but didn’t finish."
+  es: "En {device} se empezó a activar el correo, pero no se terminó."
+  es-419: "En {device} se empezó a activar el correo, pero no se terminó."
+  es-MX: "En {device} se empezó a activar el correo, pero no se terminó."
+  fa: "روشن کردن ایمیل در {device} شروع شد، اما تمام نشد."
+  fr: "L’activation de la messagerie a commencé sur {device}, mais n’a pas été terminée."
+  he: "הפעלת הדואר התחילה במכשיר {device} ולא הסתיימה."
+  hi: "{device} पर मेल चालू करना शुरू हुआ था, लेकिन पूरा नहीं हुआ।"
+  id: "Pengaktifan email dimulai di {device}, tetapi tidak selesai."
+  it: "L’attivazione della posta è iniziata su {device}, ma non è stata completata."
+  ja: "{device} でメールの有効化が始まりましたが、完了していません。"
+  ko: "{device}에서 메일 켜기를 시작했지만 끝내지 못했습니다."
+  nl: "Op {device} is begonnen met het inschakelen van e-mail, maar dat is niet afgerond."
+  pl: "Na urządzeniu {device} rozpoczęto włączanie poczty, ale go nie dokończono."
+  pt: "A ativação do correio começou em {device}, mas não terminou."
+  pt-BR: "A ativação do e-mail começou em {device}, mas não terminou."
+  pt-PT: "A ativação do correio começou em {device}, mas não terminou."
+  ru: "На устройстве {device} начали включать почту, но не закончили."
+  sv: "På {device} började e-posten aktiveras, men det blev inte klart."
+  sw: "Kuwasha barua kulianza kwenye {device}, lakini hakukukamilika."
+  th: "เริ่มเปิดอีเมลบน {device} แล้ว แต่ยังไม่เสร็จ"
+  tr: "{device} cihazında postayı etkinleştirme başladı ama tamamlanmadı."
+  uk: "На пристрої {device} почали вмикати пошту, але не завершили."
+  vi: "Việc bật thư đã bắt đầu trên {device} nhưng chưa hoàn tất."
+  zh: "{device} 上开始启用邮件，但没有完成。"
+  zh-HK: "{device} 上開始啟用電郵，但沒有完成。"

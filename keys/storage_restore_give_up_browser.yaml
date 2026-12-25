@@ -1,0 +1,14 @@
+description: "ur.io/app, on the free plan, \"Restore from an export\": under the question storage_restore_give_up_title. {size} is a size, such as 2.1 GB. The button that says yes is \"Remove\"."
+source: "This removes the {size} it has written to this browser. Your export stays as it is, and you can choose it again."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يزيل هذا ما كتبته في هذا المتصفح، وحجمه {size}. تبقى نسختك المصدّرة كما هي، ويمكنك اختيارها مرة أخرى."
+  de: "Das entfernt die {size}, die sie in diesen Browser geschrieben hat. Dein Export bleibt, wie er ist, und du kannst ihn wieder wählen."
+  en: "This removes the {size} it has written to this browser. Your export stays as it is, and you can choose it again."
+  es: "Esto elimina los {size} que ha escrito en este navegador. Tu exportación queda como está y puedes volver a elegirla."
+  ru: "Будет удалено то, что оно записало в этот браузер: {size}. Экспорт останется как есть, и его можно выбрать снова."
+  zh: "这会删除它已写入此浏览器的 {size}。你的导出保持不变，可以再次选择它。"

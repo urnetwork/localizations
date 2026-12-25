@@ -1,0 +1,38 @@
+description: "On ur.io in a browser, one line in an agent's run. The person chose another provider of an AI model for always, and then didn't confirm that change with their passkey. The run goes on with that provider for this one request, and nothing was saved in Settings > Models. {provider} is the provider's name, e.g. Engy."
+source: "{provider} is used this once. Your model settings didn’t change."
+platforms:
+  - site
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "يُستخدم {provider} هذه المرة فقط. لم تتغيّر إعدادات النماذج لديك."
+  cs: "{provider} se použije jen tentokrát. Vaše nastavení modelů se nezměnilo."
+  de: "{provider} wird nur dieses Mal verwendet. Deine Modelleinstellungen wurden nicht geändert."
+  el: "Το {provider} χρησιμοποιείται μόνο αυτή τη φορά. Οι ρυθμίσεις μοντέλων σας δεν άλλαξαν."
+  en: "{provider} is used this once. Your model settings didn’t change."
+  es: "{provider} se usa solo esta vez. Tus ajustes de modelos no han cambiado."
+  es-419: "{provider} se usa solo esta vez. Tu configuración de modelos no cambió."
+  es-MX: "{provider} se usa solo esta vez. Tu configuración de modelos no cambió."
+  fa: "{provider} فقط همین یک بار استفاده می‌شود. تنظیمات مدل شما تغییر نکرد."
+  fr: "{provider} est utilisé pour cette fois seulement. Vos réglages de modèles n’ont pas changé."
+  he: "{provider} בשימוש רק הפעם. הגדרות המודלים שלך לא השתנו."
+  hi: "{provider} का उपयोग केवल इस बार हो रहा है। आपकी मॉडल सेटिंग नहीं बदलीं।"
+  id: "{provider} dipakai untuk kali ini saja. Pengaturan model Anda tidak berubah."
+  it: "{provider} viene usato solo per questa volta. Le tue impostazioni dei modelli non sono cambiate."
+  ja: "今回のみ {provider} を使います。モデルの設定は変更されていません。"
+  ko: "이번 한 번만 {provider}을(를) 사용합니다. 모델 설정은 바뀌지 않았습니다."
+  nl: "{provider} wordt alleen deze keer gebruikt. Je modelinstellingen zijn niet gewijzigd."
+  pl: "{provider} zostanie użyty tylko tym razem. Twoje ustawienia modeli się nie zmieniły."
+  pt: "{provider} é usado só desta vez. As suas configurações de modelos não mudaram."
+  pt-BR: "{provider} é usado só desta vez. As suas configurações de modelos não mudaram."
+  pt-PT: "{provider} é usado só desta vez. As suas definições de modelos não mudaram."
+  ru: "{provider} используется только на этот раз. Настройки моделей не изменились."
+  sv: "{provider} används bara den här gången. Dina modellinställningar ändrades inte."
+  sw: "{provider} inatumika mara hii tu. Mipangilio yako ya modeli haijabadilika."
+  th: "ใช้ {provider} เฉพาะครั้งนี้ การตั้งค่าโมเดลของคุณไม่เปลี่ยนแปลง"
+  tr: "{provider} yalnızca bu seferlik kullanılıyor. Model ayarlarınız değişmedi."
+  uk: "{provider} використовується лише цього разу. Налаштування моделей не змінилися."
+  vi: "{provider} chỉ được dùng lần này. Cài đặt mô hình của bạn không thay đổi."
+  zh: "仅本次使用 {provider}。你的模型设置没有更改。"
+  zh-HK: "僅今次使用 {provider}。你的模型設定沒有更改。"

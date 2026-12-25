@@ -3,9 +3,9 @@ source: "Fixed in {version}"
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: version

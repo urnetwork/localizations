@@ -3,9 +3,9 @@ source: "{bytes} of paid data in {month}"
 platforms:
   - linux
   - android
+  - site
   - apple
   - windows
-  - site
 table: Sidecar
 placeholders:
   - name: bytes

@@ -1,0 +1,42 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): before the person agrees to more seats. {amount} is money, such as $6.45."
+source: "Charged now: {amount}"
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يُحصَّل الآن: {amount}"
+  cs: "Účtuje se teď: {amount}"
+  de: "Wird jetzt abgebucht: {amount}"
+  el: "Χρέωση τώρα: {amount}"
+  en: "Charged now: {amount}"
+  es: "Se cobra ahora: {amount}"
+  es-419: "Se cobra ahora: {amount}"
+  es-MX: "Se cobra ahora: {amount}"
+  fa: "هزینهٔ اکنون: {amount}"
+  fr: "Débité maintenant : {amount}"
+  he: "חיוב עכשיו: {amount}"
+  hi: "अभी लिया जाएगा: {amount}"
+  id: "Ditagih sekarang: {amount}"
+  it: "Addebito ora: {amount}"
+  ja: "今回の請求額: {amount}"
+  ko: "지금 청구되는 금액: {amount}"
+  nl: "Wordt nu afgeschreven: {amount}"
+  pl: "Opłata teraz: {amount}"
+  pt: "Cobrado agora: {amount}"
+  pt-BR: "Cobrado agora: {amount}"
+  pt-PT: "Cobrado agora: {amount}"
+  ru: "Спишется сейчас: {amount}"
+  sv: "Debiteras nu: {amount}"
+  sw: "Inatozwa sasa: {amount}"
+  th: "เรียกเก็บตอนนี้: {amount}"
+  tr: "Şimdi alınacak: {amount}"
+  uk: "Буде списано зараз: {amount}"
+  vi: "Tính phí ngay: {amount}"
+  zh: "现在收取：{amount}"
+  zh-HK: "現在收取：{amount}"

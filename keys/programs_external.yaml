@@ -3,7 +3,10 @@ source: "External agents"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "وكلاء خارجيون"
   cs: "Externí agenti"

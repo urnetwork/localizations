@@ -3,7 +3,10 @@ source: "Setup"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "الإعداد"
   cs: "Nastavení"

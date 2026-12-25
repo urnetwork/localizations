@@ -1,7 +1,11 @@
 description: "Android Bridge BR5. This ends data payments for all visitors to this name."
 source: "This ends data payments for all visitors to this name."
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يوقف هذا مدفوعات البيانات لجميع زوّار هذا الاسم."
   cs: "Ukončíte tím platby za data všech návštěvníků tohoto názvu."

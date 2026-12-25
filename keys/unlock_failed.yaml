@@ -1,6 +1,7 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. The system's prompt could not open or ended in an error of its own (UNLOCK_FAILED)."
 source: "The system’s unlock prompt failed, so nothing was shown. Try again."
-platforms: []
+platforms:
+  - linux
 localizations:
   ar: "لم تعمل نافذة فتح القفل في النظام، لذلك لم يُعرض شيء. حاول مرة أخرى."
   cs: "Systémová výzva k odemknutí selhala, takže se nic nezobrazilo. Zkuste to znovu."

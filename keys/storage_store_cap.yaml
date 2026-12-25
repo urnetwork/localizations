@@ -2,6 +2,7 @@ description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): this device holds 
 source: "This device holds {size}, capped at {cap}"
 platforms:
   - linux
+  - site
 placeholders:
   - name: size
     type: string

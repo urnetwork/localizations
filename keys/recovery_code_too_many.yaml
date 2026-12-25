@@ -1,0 +1,42 @@
+description: "The phone apps' page of a device that lost its keys: its secure storage lost them, so what this device kept for the network stays closed. The page offers two ways back: the recovery code, or to start new. Under the field for the recovery code, after too many wrong codes: when the next one is taken. {time} is a localized time of day, such as 4:20 PM."
+source: "Too many tries. Try again at {time}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "محاولات كثيرة جدًا. أعد المحاولة في الساعة {time}."
+  cs: "Příliš mnoho pokusů. Zkuste to znovu v {time}."
+  de: "Zu viele Versuche. Versuche es um {time} erneut."
+  el: "Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά στις {time}."
+  en: "Too many tries. Try again at {time}."
+  es: "Demasiados intentos. Vuelve a intentarlo a las {time}."
+  es-419: "Demasiados intentos. Vuelve a intentarlo a las {time}."
+  es-MX: "Demasiados intentos. Vuelve a intentarlo a las {time}."
+  fa: "تلاش‌ها بیش از حد بود. ساعت {time} دوباره امتحان کنید."
+  fr: "Trop de tentatives. Réessayez à {time}."
+  he: "יותר מדי ניסיונות. אפשר לנסות שוב בשעה {time}."
+  hi: "बहुत ज़्यादा कोशिशें हो गईं। {time} बजे फिर से कोशिश करें।"
+  id: "Terlalu banyak percobaan. Coba lagi pukul {time}."
+  it: "Troppi tentativi. Riprova alle {time}."
+  ja: "試行回数が多すぎます。{time} にもう一度お試しください。"
+  ko: "시도 횟수가 너무 많습니다. {time}에 다시 시도하세요."
+  nl: "Te veel pogingen. Probeer het om {time} opnieuw."
+  pl: "Zbyt wiele prób. Spróbuj ponownie o {time}."
+  pt: "Muitas tentativas. Tente novamente às {time}."
+  pt-BR: "Muitas tentativas. Tente novamente às {time}."
+  pt-PT: "Demasiadas tentativas. Tente novamente às {time}."
+  ru: "Слишком много попыток. Повторите в {time}."
+  sv: "För många försök. Försök igen kl. {time}."
+  sw: "Umejaribu mara nyingi mno. Jaribu tena saa {time}."
+  th: "ลองหลายครั้งเกินไป ลองอีกครั้งเวลา {time}"
+  tr: "Çok fazla deneme yapıldı. Saat {time} olduğunda tekrar deneyin."
+  uk: "Забагато спроб. Спробуйте знову о {time}."
+  vi: "Quá nhiều lần thử. Hãy thử lại lúc {time}."
+  zh: "尝试次数过多。请在 {time} 重试。"
+  zh-HK: "嘗試次數過多。請在 {time} 再試。"

@@ -2,8 +2,10 @@ description: "The app's connection to ur, the program of URnetwork that runs in 
 source: "ur isn't running on this computer"
 platforms:
   - apple
-  - windows
   - linux
+deprecated:
+  - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "‏ur لا يعمل على هذا الكمبيوتر"

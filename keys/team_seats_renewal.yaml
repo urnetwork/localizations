@@ -1,0 +1,42 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): below what is charged now for more seats. {date} is a date, such as 24 January."
+source: "From {date} on, they’re billed with the plan."
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "من {date} تُحصَّل قيمتها مع الخطة."
+  cs: "Od {date} se účtují s tarifem."
+  de: "Ab {date} werden sie mit dem Tarif abgerechnet."
+  el: "Από {date} χρεώνονται μαζί με το πρόγραμμα."
+  en: "From {date} on, they’re billed with the plan."
+  es: "Desde el {date} se cobran con el plan."
+  es-419: "Desde el {date} se cobran con el plan."
+  es-MX: "Desde el {date} se cobran con el plan."
+  fa: "از {date} همراه طرح محاسبه می‌شوند."
+  fr: "À partir du {date}, elles sont facturées avec le forfait."
+  he: "החל מ־{date} הם מחויבים יחד עם המסלול."
+  hi: "{date} से इनका शुल्क प्लान के साथ लिया जाएगा।"
+  id: "Mulai {date}, kursi ditagih bersama paket."
+  it: "Dal {date} vengono addebitati con il piano."
+  ja: "{date} からはプランと一緒に請求されます。"
+  ko: "{date}부터는 요금제와 함께 청구됩니다."
+  nl: "Vanaf {date} worden ze met het abonnement in rekening gebracht."
+  pl: "Od {date} są rozliczane razem z planem."
+  pt: "A partir de {date}, são cobrados com o plano."
+  pt-BR: "A partir de {date}, eles são cobrados com o plano."
+  pt-PT: "A partir de {date}, são cobrados com o plano."
+  ru: "С {date} они оплачиваются вместе с тарифом."
+  sv: "Från {date} debiteras de med abonnemanget."
+  sw: "Kuanzia {date}, zinatozwa pamoja na mpango."
+  th: "ตั้งแต่ {date} จะเรียกเก็บพร้อมแพ็กเกจ"
+  tr: "{date} tarihinden itibaren planla birlikte ücretlendirilir."
+  uk: "З {date} їх оплачують разом із планом."
+  vi: "Từ {date}, chúng được tính phí cùng gói."
+  zh: "从 {date} 起与套餐一起收费。"
+  zh-HK: "由 {date} 起與計劃一併收費。"

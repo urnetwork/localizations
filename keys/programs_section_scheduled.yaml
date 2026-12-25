@@ -3,7 +3,10 @@ source: "Scheduled"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مجدولة"
   cs: "Naplánované"

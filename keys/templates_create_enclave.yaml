@@ -3,7 +3,10 @@ source: "Creating the enclave"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "جارٍ إنشاء البيئة المعزولة"
   cs: "Vytváření enklávy"

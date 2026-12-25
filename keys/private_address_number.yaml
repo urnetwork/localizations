@@ -2,6 +2,10 @@ description: "The dialog in which an AI agent asks the person for a secret, such
 source: "This address is a number, not a name. Make sure you know where it goes."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "هذا العنوان رقم وليس اسمًا. تأكد من أنك تعرف إلى أين يؤدي."
   cs: "Tato adresa je číslo, ne jméno. Ujistěte se, že víte, kam vede."

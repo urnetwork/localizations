@@ -3,7 +3,10 @@ source: "Previous plain run"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "آخر تشغيل عادي"
   cs: "Předchozí běžný běh"

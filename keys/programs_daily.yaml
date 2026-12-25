@@ -3,7 +3,10 @@ source: "Daily"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "يوميًا"
   cs: "Denně"

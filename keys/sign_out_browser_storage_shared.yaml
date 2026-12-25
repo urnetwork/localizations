@@ -1,0 +1,14 @@
+description: "ur.io/app, the dialog that Sign out opens: removing this browser is refused, because its storage serves others too. {others} is a list: device names, then \"1 more device\" or \"1 more person\". The button Devices is under it"
+source: "Others use this network’s storage in this browser: {others}. A browser can’t move its storage yet, so you can’t remove this browser while they use it. If a device is gone for good, remove it. You can still sign out and leave everything here."
+platforms:
+  - site
+placeholders:
+  - name: others
+    type: string
+localizations:
+  ar: "يستخدم آخرون مساحة تخزين هذه الشبكة في هذا المتصفح: {others}. لا يمكن للمتصفح نقل مساحة تخزينه بعد، لذا لا يمكنك إزالة هذا المتصفح ما داموا يستخدمونها. إذا فقدت جهازًا نهائيًا فأزله. لا يزال بإمكانك تسجيل الخروج وترك كل شيء هنا."
+  de: "Andere nutzen den Speicher dieses Netzwerks in diesem Browser: {others}. Ein Browser kann seinen Speicher noch nicht verschieben, darum kannst du diesen Browser nicht entfernen, solange sie ihn nutzen. Wenn ein Gerät für immer weg ist, entferne es. Du kannst dich trotzdem abmelden und alles hier lassen."
+  en: "Others use this network’s storage in this browser: {others}. A browser can’t move its storage yet, so you can’t remove this browser while they use it. If a device is gone for good, remove it. You can still sign out and leave everything here."
+  es: "Otros usan el almacenamiento de esta red en este navegador: {others}. Un navegador aún no puede mover su almacenamiento, así que no puedes quitar este navegador mientras lo usen. Si ya no tienes un dispositivo, quítalo. Aun así puedes cerrar sesión y dejarlo todo aquí."
+  ru: "Хранилище этой сети в этом браузере используют и другие: {others}. Браузер пока не может перенести хранилище, поэтому этот браузер нельзя убрать, пока им пользуются. Если какого-то устройства больше нет, удалите его. Вы всё равно можете выйти и оставить всё здесь."
+  zh: "其他设备或用户正在使用此浏览器中的网络存储：{others}。浏览器还不能迁移存储，所以在它们使用期间你无法移除此浏览器。如果某个设备已不再使用，请将其移除。你仍可以退出登录，并把一切留在这里。"

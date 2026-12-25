@@ -2,8 +2,10 @@ description: "A button on the desktop apps where Burner, Bot, Support and Accoun
 source: "Restart ur"
 platforms:
   - apple
-  - windows
   - linux
+deprecated:
+  - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "إعادة تشغيل ur"

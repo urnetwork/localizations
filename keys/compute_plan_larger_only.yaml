@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: a smaller plan than the one in force can't be started now."
 source: "Only a larger plan can start now."
 platforms:
+  - linux
   - android
   - apple
   - windows

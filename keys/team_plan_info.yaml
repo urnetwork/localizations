@@ -2,7 +2,10 @@ description: "Account Team (A4): neutral title for Team plan information when th
 source: "About the Team plan"
 deprecated:
   - android
-platforms: []
+platforms:
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "حول خطة Team"
   cs: "O tarifu Team"

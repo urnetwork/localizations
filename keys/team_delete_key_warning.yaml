@@ -2,6 +2,8 @@ description: "Android Account and Team deletion, A3. Deleting this Team removes 
 source: "Deleting this Team removes its unsaved Bittensor key from this device. URnetwork can’t recover it."
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "يؤدي حذف هذا الفريق إلى إزالة مفتاح Bittensor غير المحفوظ من هذا الجهاز. لا يمكن لـ URnetwork استعادته."
   cs: "Smazáním týmu se ze zařízení odstraní jeho nezálohovaný klíč Bittensor. URnetwork jej nedokáže obnovit."

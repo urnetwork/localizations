@@ -3,7 +3,10 @@ source: "Review only"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "للمراجعة فقط"
   cs: "Pouze ke kontrole"

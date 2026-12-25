@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Under them: which devices. A fact, not a request to the reader."
+source: "Reach {to}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: to
+    type: string
+localizations:
+  ar: "الوصول إلى {to}"
+  cs: "Přístup k: {to}"
+  de: "{to} erreichen"
+  el: "Πρόσβαση σε {to}"
+  en: "Reach {to}"
+  es: "Llegar a {to}"
+  es-419: "Llegar a {to}"
+  es-MX: "Llegar a {to}"
+  fa: "دسترسی به {to}"
+  fr: "Accéder à {to}"
+  he: "גישה אל {to}"
+  hi: "{to} तक पहुँच"
+  id: "Menjangkau {to}"
+  it: "Raggiungere {to}"
+  ja: "{to} へのアクセス"
+  ko: "{to}에 접근"
+  nl: "{to} bereiken"
+  pl: "Dostęp do: {to}"
+  pt: "Aceder a {to}"
+  pt-BR: "Acessar {to}"
+  pt-PT: "Aceder a {to}"
+  ru: "Доступ: {to}"
+  sv: "Nå {to}"
+  sw: "Kufikia {to}"
+  th: "เข้าถึง {to}"
+  tr: "Erişim: {to}"
+  uk: "Доступ: {to}"
+  vi: "Truy cập {to}"
+  zh: "访问 {to}"
+  zh-HK: "存取 {to}"

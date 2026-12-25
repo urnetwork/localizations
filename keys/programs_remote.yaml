@@ -3,7 +3,10 @@ source: "Remote"
 platforms:
   - linux
   - android
+  - site
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "المستودع البعيد"
   cs: "Vzdálený repozitář"

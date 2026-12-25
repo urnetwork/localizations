@@ -3,9 +3,9 @@ source: "Your record of #{entry} couldn’t be erased."
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: entry

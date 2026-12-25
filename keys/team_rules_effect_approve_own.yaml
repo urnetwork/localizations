@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the review of changed rules, under a person: what they ask for needs nobody else’s yes. It goes with team_rules_effect_approve, “Approve requests for {what}: {ways}”. {what} is a device or a tag, {ways} are kinds of access."
+source: "Approve their own requests for {what}: {ways}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: what
+    type: string
+  - name: ways
+    type: string
+localizations:
+  ar: "الموافقة على طلباتهم هم لـ {what}: {ways}"
+  cs: "Schvalovat vlastní žádosti o {what}: {ways}"
+  de: "Eigene Anfragen für {what} selbst genehmigen: {ways}"
+  el: "Έγκριση των δικών τους αιτημάτων για {what}: {ways}"
+  en: "Approve their own requests for {what}: {ways}"
+  es: "Aprobar sus propias solicitudes de {what}: {ways}"
+  es-419: "Aprobar sus propias solicitudes de {what}: {ways}"
+  es-MX: "Aprobar sus propias solicitudes de {what}: {ways}"
+  fa: "تأیید درخواست‌های خودشان برای {what}: {ways}"
+  fr: "Approuver leurs propres demandes pour {what} : {ways}"
+  he: "לאשר בקשות של עצמם עבור {what}: {ways}"
+  hi: "{what} के अपने अनुरोध खुद मंज़ूर करना: {ways}"
+  id: "Menyetujui permintaan mereka sendiri untuk {what}: {ways}"
+  it: "Approvare le proprie richieste per {what}: {ways}"
+  ja: "{what} の自分のリクエストを自分で承認: {ways}"
+  ko: "{what}에 대한 본인 요청을 직접 승인: {ways}"
+  nl: "Eigen verzoeken om {what} goedkeuren: {ways}"
+  pl: "Zatwierdzanie własnych próśb o {what}: {ways}"
+  pt: "Aprovar os próprios pedidos de {what}: {ways}"
+  pt-BR: "Aprovar os próprios pedidos de {what}: {ways}"
+  pt-PT: "Aprovar os próprios pedidos de {what}: {ways}"
+  ru: "Одобрять собственные запросы на {what}: {ways}"
+  sv: "Godkänna sina egna förfrågningar om {what}: {ways}"
+  sw: "Kuidhinisha maombi yao wenyewe ya {what}: {ways}"
+  th: "อนุมัติคำขอ {what} ของตนเอง: {ways}"
+  tr: "Kendi isteklerini onaylama, {what}: {ways}"
+  uk: "Схвалювати власні запити на {what}: {ways}"
+  vi: "Tự duyệt yêu cầu của chính mình về {what}: {ways}"
+  zh: "批准自己对 {what} 的申请：{ways}"
+  zh-HK: "批准自己對 {what} 的要求：{ways}"

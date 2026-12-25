@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, where the person approves what an agent on this computer asks with the computer's own unlock (Windows Hello, Touch ID, or the account's password). A line under the request after the person pressed Approve and no unlock came, so nothing was approved and the request still waits. The computer's administrator set it to allow such a prompt without asking, so an answer would prove nothing and URnetwork takes none (UNLOCK_NEVER_ASKS)."
+source: "This computer is set to allow this without asking you, so nothing was approved. Its administrator can change that."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "هذا الكمبيوتر مضبوط على السماح بذلك دون أن يسألك، لذلك لم تتم الموافقة على شيء. يمكن لمسؤول الكمبيوتر تغيير ذلك."
+  cs: "Tento počítač je nastavený tak, že to povolí, aniž by se vás zeptal, takže se nic neschválilo. Změnit to může jeho správce."
+  de: "Dieser Computer erlaubt das, ohne dich zu fragen, daher wurde nichts genehmigt. Sein Administrator kann das ändern."
+  el: "Αυτός ο υπολογιστής είναι ρυθμισμένος να το επιτρέπει χωρίς να σας ρωτά, οπότε δεν εγκρίθηκε τίποτα. Ο διαχειριστής του μπορεί να το αλλάξει."
+  en: "This computer is set to allow this without asking you, so nothing was approved. Its administrator can change that."
+  es: "Este ordenador está configurado para permitirlo sin preguntarte, así que no se aprobó nada. Su administrador puede cambiarlo."
+  es-419: "Esta computadora está configurada para permitirlo sin preguntarte, así que no se aprobó nada. Su administrador puede cambiarlo."
+  es-MX: "Esta computadora está configurada para permitirlo sin preguntarte, así que no se aprobó nada. Su administrador puede cambiarlo."
+  fa: "این رایانه طوری تنظیم شده که این کار را بدون پرسیدن از شما مجاز بداند، برای همین چیزی تأیید نشد. مدیر آن می‌تواند این را تغییر دهد."
+  fr: "Cet ordinateur est réglé pour l’autoriser sans vous le demander, donc rien n’a été approuvé. Son administrateur peut changer cela."
+  he: "המחשב הזה מוגדר לאשר את זה בלי לשאול אותך, ולכן לא אושר דבר. מנהל המערכת שלו יכול לשנות זאת."
+  hi: "यह कंप्यूटर आपसे पूछे बिना इसकी अनुमति देने के लिए सेट है, इसलिए कुछ भी मंज़ूर नहीं हुआ। इसका एडमिन इसे बदल सकता है।"
+  id: "Komputer ini diatur untuk mengizinkannya tanpa bertanya kepada Anda, jadi tidak ada yang disetujui. Administratornya dapat mengubahnya."
+  it: "Questo computer è impostato per consentirlo senza chiedertelo, quindi non è stato approvato nulla. Il suo amministratore può cambiarlo."
+  ja: "このコンピューターは、あなたに確認せずに許可する設定になっているため、何も承認されませんでした。管理者が変更できます。"
+  ko: "이 컴퓨터는 사용자에게 묻지 않고 허용하도록 설정되어 있어 아무것도 승인되지 않았습니다. 관리자가 변경할 수 있습니다."
+  nl: "Deze computer is ingesteld om dit toe te staan zonder je iets te vragen, dus er is niets goedgekeurd. De beheerder kan dat wijzigen."
+  pl: "Ten komputer zezwala na to bez pytania Cię o zgodę, więc nic nie zatwierdzono. Może to zmienić jego administrator."
+  pt: "Este computador está configurado para permitir isto sem lhe perguntar, por isso nada foi aprovado. O administrador pode alterá-lo."
+  pt-BR: "Este computador está configurado para permitir isso sem perguntar a você, então nada foi aprovado. O administrador pode mudar isso."
+  pt-PT: "Este computador está configurado para permitir isto sem lhe perguntar, por isso nada foi aprovado. O administrador pode alterá-lo."
+  ru: "Этот компьютер настроен разрешать это без вашего подтверждения, поэтому ничего не одобрено. Изменить это может его администратор."
+  sv: "Den här datorn är inställd på att tillåta det utan att fråga dig, så inget godkändes. Datorns administratör kan ändra det."
+  sw: "Kompyuta hii imewekwa kuruhusu hili bila kukuuliza, kwa hiyo hakuna kilichoidhinishwa. Msimamizi wake anaweza kubadilisha hilo."
+  th: "คอมพิวเตอร์เครื่องนี้ตั้งค่าให้อนุญาตโดยไม่ถามคุณ จึงไม่ได้อนุมัติอะไร ผู้ดูแลระบบของเครื่องเปลี่ยนได้"
+  tr: "Bu bilgisayar buna size sormadan izin verecek şekilde ayarlı, bu yüzden hiçbir şey onaylanmadı. Yöneticisi bunu değiştirebilir."
+  uk: "Цей комп’ютер налаштовано дозволяти це без вашого підтвердження, тому нічого не схвалено. Змінити це може його адміністратор."
+  vi: "Máy tính này được đặt để cho phép việc này mà không hỏi bạn, nên không có gì được phê duyệt. Quản trị viên của máy có thể thay đổi điều đó."
+  zh: "此电脑设置为无需询问你即可允许此操作，因此未批准任何内容。其管理员可以更改此设置。"
+  zh-HK: "此電腦設定為無需詢問你即可允許此操作，因此沒有批准任何內容。其管理員可以變更此設定。"

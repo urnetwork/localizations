@@ -1,6 +1,10 @@
 description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line under a saved login, in the place of what the person asked to see: its password, one-time code or notes, which are shown only after the computer's own unlock (Windows Hello, Touch ID or the account's password). Nothing was shown. Several prompts came within a minute, or the person turned three down, so the computer asks no more for up to five minutes (UNLOCK_TOO_MANY)."
 source: "Too many unlock prompts in a short time. Wait a few minutes, then try again."
-platforms: []
+platforms:
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "ظهرت طلبات كثيرة لفتح القفل خلال وقت قصير. انتظر بضع دقائق ثم حاول مرة أخرى."
   cs: "Příliš mnoho výzev k odemknutí v krátké době. Počkejte pár minut a zkuste to znovu."
