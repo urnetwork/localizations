@@ -1,0 +1,45 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. While the device's model reads the lists, one after another: {checked} of {total} lists were read."
+source: "Looking through your mail: {checked} of {total}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: checked
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "جارٍ فحص بريدك: {checked} من {total}"
+  cs: "Prochází se vaše pošta: {checked} z {total}"
+  de: "Deine E-Mails werden durchgesehen: {checked} von {total}"
+  el: "Έλεγχος της αλληλογραφίας σας: {checked} από {total}"
+  en: "Looking through your mail: {checked} of {total}"
+  es: "Revisando tu correo: {checked} de {total}"
+  es-419: "Revisando tu correo: {checked} de {total}"
+  es-MX: "Revisando tu correo: {checked} de {total}"
+  fa: "در حال بررسی ایمیل‌هایتان: {checked} از {total}"
+  fr: "Examen de vos e-mails : {checked} sur {total}"
+  he: "הדואר שלך נבדק: {checked} מתוך {total}"
+  hi: "आपके ईमेल देखे जा रहे हैं: {total} में से {checked}"
+  id: "Memeriksa email Anda: {checked} dari {total}"
+  it: "Controllo della tua posta: {checked} di {total}"
+  ja: "メールを確認しています：{checked}/{total}"
+  ko: "메일을 살펴보는 중: {checked}/{total}"
+  nl: "Je mail wordt bekeken: {checked} van {total}"
+  pl: "Przeglądanie Twojej poczty: {checked} z {total}"
+  pt: "A ver o seu correio: {checked} de {total}"
+  pt-BR: "Verificando seus e-mails: {checked} de {total}"
+  pt-PT: "A ver o seu correio: {checked} de {total}"
+  ru: "Просмотр вашей почты: {checked} из {total}"
+  sv: "Går igenom din e-post: {checked} av {total}"
+  sw: "Inapitia barua pepe zako: {checked} kati ya {total}"
+  th: "กำลังดูอีเมลของคุณ: {checked} จาก {total}"
+  tr: "E-postalarınız inceleniyor: {checked}/{total}"
+  uk: "Перегляд вашої пошти: {checked} з {total}"
+  vi: "Đang xem thư của bạn: {checked}/{total}"
+  zh: "正在查看你的邮件：{checked}/{total}"
+  zh-HK: "正在查看你的郵件：{checked}/{total}"
