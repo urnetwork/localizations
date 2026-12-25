@@ -2,9 +2,10 @@ description: "A list of mail in the Burner tab (B4 in DESIGN-UI.md), in the five
 source: "Messages stay in Trash longer than 30 days: this device hasn’t reached us. Connect it to the internet."
 platforms:
   - android
+  - apple
+  - linux
   - windows
   - site
-  - apple
 table: Sidecar
 localizations:
   ar: "تبقى الرسائل في المهملات أكثر من 30 يومًا: لم يتمكن هذا الجهاز من الوصول إلينا. صِله بالإنترنت."

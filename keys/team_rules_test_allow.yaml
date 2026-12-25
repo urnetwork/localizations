@@ -1,0 +1,44 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A test in the policy that would fail. {check} is the policy’s own text."
+source: "A test wants this allowed: {who}, {check}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+  - name: check
+    type: string
+localizations:
+  ar: "يتطلب أحد الاختبارات السماح بهذا: {who}، {check}"
+  cs: "Test chce, aby tohle bylo povolené: {who}, {check}"
+  de: "Ein Test will das erlaubt haben: {who}, {check}"
+  el: "Μια δοκιμή θέλει να επιτρέπεται αυτό: {who}, {check}"
+  en: "A test wants this allowed: {who}, {check}"
+  es: "Una prueba quiere que esto se permita: {who}, {check}"
+  es-419: "Una prueba quiere que esto se permita: {who}, {check}"
+  es-MX: "Una prueba quiere que esto se permita: {who}, {check}"
+  fa: "یک آزمون می‌خواهد این مجاز باشد: {who}، {check}"
+  fr: "Un test veut que ceci soit autorisé : {who}, {check}"
+  he: "בדיקה דורשת שזה יהיה מותר: {who}, {check}"
+  hi: "एक जाँच चाहती है कि इसकी अनुमति हो: {who}, {check}"
+  id: "Sebuah pengujian ingin ini diizinkan: {who}, {check}"
+  it: "Un test vuole che questo sia consentito: {who}, {check}"
+  ja: "テストでは、これが許可される必要があります: {who}、{check}"
+  ko: "이것이 허용되어야 하는 테스트가 있습니다: {who}, {check}"
+  nl: "Een test wil dat dit mag: {who}, {check}"
+  pl: "Test oczekuje, że to będzie dozwolone: {who}, {check}"
+  pt: "Um teste quer que isto seja permitido: {who}, {check}"
+  pt-BR: "Um teste quer que isto seja permitido: {who}, {check}"
+  pt-PT: "Um teste quer que isto seja permitido: {who}, {check}"
+  ru: "Проверка требует, чтобы это было разрешено: {who}, {check}"
+  sv: "Ett test vill att det här tillåts: {who}, {check}"
+  sw: "Jaribio linataka hili liruhusiwe: {who}, {check}"
+  th: "การทดสอบต้องการให้อนุญาตสิ่งนี้: {who}, {check}"
+  tr: "Bir test buna izin verilmesini istiyor: {who}, {check}"
+  uk: "Перевірка вимагає, щоб це було дозволено: {who}, {check}"
+  vi: "Một kiểm tra muốn điều này được phép: {who}, {check}"
+  zh: "有一项测试要求允许此项：{who}，{check}"
+  zh-HK: "有一項測試要求允許此項：{who}，{check}"

@@ -2,9 +2,10 @@ description: "A list of mail in the Burner tab (B4 in DESIGN-UI.md), in the five
 source: "Messages stay in Trash longer than 30 days: erasing them failed. The app tries again every few minutes."
 platforms:
   - android
+  - apple
+  - linux
   - windows
   - site
-  - apple
 table: Sidecar
 localizations:
   ar: "تبقى الرسائل في المهملات أكثر من 30 يومًا: لم ينجح محوها. يعيد التطبيق المحاولة كل بضع دقائق."

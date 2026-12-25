@@ -3,6 +3,8 @@ source: "The run due {time} ended before it was done."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: time

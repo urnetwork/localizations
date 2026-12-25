@@ -2,9 +2,10 @@ description: "A list of mail in the Burner tab (B4 in DESIGN-UI.md), in the five
 source: "Some messages stay in Trash longer than 30 days. They’re erased bit by bit. You don’t have to do anything."
 platforms:
   - android
+  - apple
+  - linux
   - windows
   - site
-  - apple
 table: Sidecar
 localizations:
   ar: "تبقى بعض الرسائل في المهملات أكثر من 30 يومًا. تُمحى تباعًا، ولا يلزمك فعل شيء."

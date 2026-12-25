@@ -1,0 +1,43 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. A line of an approval: the device it was given for."
+source: "For {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "لأجل {device}"
+  cs: "Pro {device}"
+  de: "Für {device}"
+  el: "Για {device}"
+  en: "For {device}"
+  es: "Para {device}"
+  es-419: "Para {device}"
+  es-MX: "Para {device}"
+  fa: "برای {device}"
+  fr: "Pour {device}"
+  he: "עבור {device}"
+  hi: "{device} के लिए"
+  id: "Untuk {device}"
+  it: "Per {device}"
+  ja: "{device}用"
+  ko: "{device}용"
+  nl: "Voor {device}"
+  pl: "Dla: {device}"
+  pt: "Para {device}"
+  pt-BR: "Para {device}"
+  pt-PT: "Para {device}"
+  ru: "Для: {device}"
+  sv: "För {device}"
+  sw: "Kwa {device}"
+  th: "สำหรับ {device}"
+  tr: "{device} için"
+  uk: "Для: {device}"
+  vi: "Cho {device}"
+  zh: "用于 {device}"
+  zh-HK: "用於 {device}"

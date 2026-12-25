@@ -3,6 +3,8 @@ source: "The run due {time} failed: the AI model couldn’t be reached."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: time
