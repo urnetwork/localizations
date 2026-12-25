@@ -1,6 +1,7 @@
 description: "The Team plan (A4 in DESIGN-UI.md): said before the payment for a year, whose transfer stops at the team's data. {price} is money, such as $3. Keep TiB as it is."
 source: "When the team’s data for the month is used up, transfer stops until the next month. With the monthly plan it goes on, at {price} a TiB."
 platforms:
+  - android
   - site
   - apple
   - linux
