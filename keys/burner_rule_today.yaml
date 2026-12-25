@@ -1,0 +1,112 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On a rule that is on: how many lists it left in the last 24 hours."
+source: "{count} today"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا شيء اليوم"
+    one: "قائمة واحدة اليوم"
+    two: "قائمتان اليوم"
+    few: "{count} قوائم اليوم"
+    many: "{count} قائمة اليوم"
+    other: "{count} قائمة اليوم"
+  cs:
+    one: "{count} dnes"
+    few: "{count} dnes"
+    many: "{count} dnes"
+    other: "{count} dnes"
+  de:
+    one: "{count} heute"
+    other: "{count} heute"
+  el:
+    one: "{count} σήμερα"
+    other: "{count} σήμερα"
+  en:
+    one: "{count} today"
+    other: "{count} today"
+  es:
+    one: "{count} hoy"
+    other: "{count} hoy"
+  es-419:
+    one: "{count} hoy"
+    other: "{count} hoy"
+  es-MX:
+    one: "{count} hoy"
+    other: "{count} hoy"
+  fa:
+    one: "امروز {count}"
+    other: "امروز {count}"
+  fr:
+    one: "{count} aujourd’hui"
+    other: "{count} aujourd’hui"
+  he:
+    one: "אחת היום"
+    two: "{count} היום"
+    many: "{count} היום"
+    other: "{count} היום"
+  hi:
+    one: "आज {count}"
+    other: "आज {count}"
+  id:
+    other: "{count} hari ini"
+  it:
+    one: "{count} oggi"
+    other: "{count} oggi"
+  ja:
+    other: "今日 {count} 件"
+  ko:
+    other: "오늘 {count}개"
+  nl:
+    one: "{count} vandaag"
+    other: "{count} vandaag"
+  pl:
+    one: "{count} dziś"
+    few: "{count} dziś"
+    many: "{count} dziś"
+    other: "{count} dziś"
+  pt:
+    one: "{count} hoje"
+    other: "{count} hoje"
+  pt-BR:
+    one: "{count} hoje"
+    other: "{count} hoje"
+  pt-PT:
+    one: "{count} hoje"
+    other: "{count} hoje"
+  ru:
+    one: "{count} сегодня"
+    few: "{count} сегодня"
+    many: "{count} сегодня"
+    other: "{count} сегодня"
+  sv:
+    one: "{count} i dag"
+    other: "{count} i dag"
+  sw:
+    one: "{count} leo"
+    other: "{count} leo"
+  th:
+    other: "วันนี้ {count} รายชื่อ"
+  tr:
+    one: "Bugün {count}"
+    other: "Bugün {count}"
+  uk:
+    one: "{count} сьогодні"
+    few: "{count} сьогодні"
+    many: "{count} сьогодні"
+    other: "{count} сьогодні"
+  vi:
+    other: "{count} hôm nay"
+  zh:
+    other: "今天 {count} 个"
+  zh-HK:
+    other: "今天 {count} 個"

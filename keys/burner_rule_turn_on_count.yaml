@@ -1,0 +1,112 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. The preview's main button: it turns the rule on and unsubscribes from the lists that are not taken out. With none of them the button says Turn on (turn_on)."
+source: "Turn on and leave {count} lists"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تفعيل"
+    one: "تفعيل ومغادرة قائمة واحدة"
+    two: "تفعيل ومغادرة قائمتين"
+    few: "تفعيل ومغادرة {count} قوائم"
+    many: "تفعيل ومغادرة {count} قائمة"
+    other: "تفعيل ومغادرة {count} قائمة"
+  cs:
+    one: "Zapnout a opustit {count} seznam"
+    few: "Zapnout a opustit {count} seznamy"
+    many: "Zapnout a opustit {count} seznamu"
+    other: "Zapnout a opustit {count} seznamů"
+  de:
+    one: "Einschalten und {count} Verteiler verlassen"
+    other: "Einschalten und {count} Verteiler verlassen"
+  el:
+    one: "Ενεργοποίηση και αποχώρηση από {count} λίστα"
+    other: "Ενεργοποίηση και αποχώρηση από {count} λίστες"
+  en:
+    one: "Turn on and leave {count} list"
+    other: "Turn on and leave {count} lists"
+  es:
+    one: "Activar y dejar {count} lista"
+    other: "Activar y dejar {count} listas"
+  es-419:
+    one: "Activar y dejar {count} lista"
+    other: "Activar y dejar {count} listas"
+  es-MX:
+    one: "Activar y dejar {count} lista"
+    other: "Activar y dejar {count} listas"
+  fa:
+    one: "روشن کردن و ترک {count} فهرست"
+    other: "روشن کردن و ترک {count} فهرست"
+  fr:
+    one: "Activer et quitter {count} liste"
+    other: "Activer et quitter {count} listes"
+  he:
+    one: "הפעלה ועזיבת רשימה אחת"
+    two: "הפעלה ועזיבת {count} רשימות"
+    many: "הפעלה ועזיבת {count} רשימות"
+    other: "הפעלה ועזיבת {count} רשימות"
+  hi:
+    one: "चालू करें और {count} सूची छोड़ें"
+    other: "चालू करें और {count} सूचियाँ छोड़ें"
+  id:
+    other: "Aktifkan dan tinggalkan {count} milis"
+  it:
+    one: "Attiva e lascia {count} lista"
+    other: "Attiva e lascia {count} liste"
+  ja:
+    other: "オンにして {count} 件を登録解除"
+  ko:
+    other: "켜고 목록 {count}개 구독 취소"
+  nl:
+    one: "Inschakelen en {count} lijst verlaten"
+    other: "Inschakelen en {count} lijsten verlaten"
+  pl:
+    one: "Włącz i opuść {count} listę"
+    few: "Włącz i opuść {count} listy"
+    many: "Włącz i opuść {count} list"
+    other: "Włącz i opuść {count} listy"
+  pt:
+    one: "Ativar e deixar {count} lista"
+    other: "Ativar e deixar {count} listas"
+  pt-BR:
+    one: "Ativar e deixar {count} lista"
+    other: "Ativar e deixar {count} listas"
+  pt-PT:
+    one: "Ativar e deixar {count} lista"
+    other: "Ativar e deixar {count} listas"
+  ru:
+    one: "Включить и отписаться от {count} рассылки"
+    few: "Включить и отписаться от {count} рассылок"
+    many: "Включить и отписаться от {count} рассылок"
+    other: "Включить и отписаться от {count} рассылки"
+  sv:
+    one: "Slå på och lämna {count} lista"
+    other: "Slå på och lämna {count} listor"
+  sw:
+    one: "Washa na uondoke kwenye orodha {count}"
+    other: "Washa na uondoke kwenye orodha {count}"
+  th:
+    other: "เปิดและเลิกรับ {count} รายชื่อ"
+  tr:
+    one: "Aç ve {count} listeden ayrıl"
+    other: "Aç ve {count} listeden ayrıl"
+  uk:
+    one: "Увімкнути й відписатися від {count} розсилки"
+    few: "Увімкнути й відписатися від {count} розсилок"
+    many: "Увімкнути й відписатися від {count} розсилок"
+    other: "Увімкнути й відписатися від {count} розсилки"
+  vi:
+    other: "Bật và rời {count} danh sách"
+  zh:
+    other: "开启并退订 {count} 个列表"
+  zh-HK:
+    other: "開啟並取消訂閱 {count} 個清單"
