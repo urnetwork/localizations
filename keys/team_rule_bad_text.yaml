@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). In the editor and in the review: why the policy doesn’t take a rule."
+source: "A rule can’t name this: {value}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: value
+    type: string
+localizations:
+  ar: "لا يمكن للقاعدة أن تذكر هذا: {value}"
+  cs: "Tohle pravidlo nemůže uvést: {value}"
+  de: "Eine Regel kann das nicht nennen: {value}"
+  el: "Ένας κανόνας δεν μπορεί να ορίσει αυτό: {value}"
+  en: "A rule can’t name this: {value}"
+  es: "Una regla no puede nombrar esto: {value}"
+  es-419: "Una regla no puede nombrar esto: {value}"
+  es-MX: "Una regla no puede nombrar esto: {value}"
+  fa: "قانون نمی‌تواند این را نام ببرد: {value}"
+  fr: "Une règle ne peut pas nommer ceci : {value}"
+  he: "כלל לא יכול לציין את זה: {value}"
+  hi: "नियम में यह नहीं दिया जा सकता: {value}"
+  id: "Aturan tidak dapat menyebut ini: {value}"
+  it: "Una regola non può indicare questo: {value}"
+  ja: "ルールではこれを指定できません: {value}"
+  ko: "규칙에 지정할 수 없는 항목: {value}"
+  nl: "Een regel kan dit niet noemen: {value}"
+  pl: "Reguła nie może tego wskazać: {value}"
+  pt: "Uma regra não pode indicar isto: {value}"
+  pt-BR: "Uma regra não pode citar isto: {value}"
+  pt-PT: "Uma regra não pode indicar isto: {value}"
+  ru: "Правило не может указать это: {value}"
+  sv: "En regel kan inte ange det här: {value}"
+  sw: "Kanuni haiwezi kutaja hiki: {value}"
+  th: "กฎระบุสิ่งนี้ไม่ได้: {value}"
+  tr: "Bir kural bunu belirtemez: {value}"
+  uk: "Правило не може вказати це: {value}"
+  vi: "Quy tắc không thể nêu mục này: {value}"
+  zh: "规则无法指定此项：{value}"
+  zh-HK: "規則無法指定此項：{value}"

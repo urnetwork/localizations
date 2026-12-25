@@ -1,0 +1,43 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. Under the question, for a device's access: a port, a published name, a private network, a shell. The device is the one that loses it."
+source: "{device} loses this access. To get it again, it has to ask you."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يفقد {device} هذا الوصول. وللحصول عليه مجددًا، عليه أن يسألك."
+  cs: "{device} o tento přístup přijde. Aby ho získalo znovu, musí vás požádat."
+  de: "{device} verliert diesen Zugriff. Um ihn wieder zu bekommen, muss das Gerät dich fragen."
+  el: "Η συσκευή {device} χάνει αυτή την πρόσβαση. Για να την αποκτήσει ξανά, πρέπει να σας ρωτήσει."
+  en: "{device} loses this access. To get it again, it has to ask you."
+  es: "{device} pierde este acceso. Para recuperarlo, tendrá que pedírtelo."
+  es-419: "{device} pierde este acceso. Para recuperarlo, tendrá que pedírtelo."
+  es-MX: "{device} pierde este acceso. Para recuperarlo, tendrá que pedírtelo."
+  fa: "{device} این دسترسی را از دست می‌دهد. برای گرفتن دوبارهٔ آن باید از شما بپرسد."
+  fr: "{device} perd cet accès. Pour le récupérer, il devra vous le demander."
+  he: "הגישה הזו נלקחת מהמכשיר {device}. כדי לקבל אותה שוב, עליו לבקש ממך."
+  hi: "{device} की यह पहुँच खत्म हो जाएगी। इसे फिर पाने के लिए उसे आपसे पूछना होगा।"
+  id: "{device} kehilangan akses ini. Untuk mendapatkannya lagi, perangkat harus meminta kepada Anda."
+  it: "{device} perde questo accesso. Per riaverlo, dovrà chiedertelo."
+  ja: "{device}はこのアクセスを失います。もう一度使うには、あなたへの確認が必要です。"
+  ko: "{device}에서 이 접근 권한이 사라집니다. 다시 얻으려면 요청해야 합니다."
+  nl: "{device} verliest deze toegang. Om die terug te krijgen, moet het apparaat het je vragen."
+  pl: "{device} traci ten dostęp. Aby go odzyskać, urządzenie musi zapytać."
+  pt: "{device} perde este acesso. Para o voltar a ter, terá de lhe pedir."
+  pt-BR: "{device} perde este acesso. Para tê-lo de novo, precisa pedir a você."
+  pt-PT: "{device} perde este acesso. Para o voltar a ter, terá de lhe pedir."
+  ru: "{device} теряет этот доступ. Чтобы получить его снова, устройство должно спросить вас."
+  sv: "{device} förlorar den här åtkomsten. För att få den igen måste enheten fråga dig."
+  sw: "{device} kinapoteza ufikiaji huu. Ili kuupata tena, lazima kikuombe."
+  th: "{device} จะเสียสิทธิ์เข้าถึงนี้ หากต้องการใช้อีก ต้องถามคุณใหม่"
+  tr: "{device} bu erişimi kaybeder. Yeniden almak için sana sorması gerekir."
+  uk: "{device} втрачає цей доступ. Щоб отримати його знову, пристрій має запитати вас."
+  vi: "{device} mất quyền truy cập này. Để có lại, thiết bị phải hỏi bạn."
+  zh: "{device} 会失去此访问权限。要重新获得，它必须询问你。"
+  zh-HK: "{device} 會失去此存取權。要重新取得，它必須詢問你。"

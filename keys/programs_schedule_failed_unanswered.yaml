@@ -3,6 +3,7 @@ source: "The run due {time} was stopped: it waited too long for your answer."
 platforms:
   - android
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: time
