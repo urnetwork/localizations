@@ -1,11 +1,11 @@
 description: "Android Team TM2 and TM8 identity provider"
 source: "Identity provider"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "موفّر الهوية"
@@ -26,7 +26,7 @@ localizations:
   ko: "ID 공급자"
   nl: "Identiteitsprovider"
   pl: "Dostawca tożsamości"
-  pt: "Provedor de identidade"
+  pt: "Fornecedor de identidade"
   pt-BR: "Provedor de identidade"
   pt-PT: "Fornecedor de identidade"
   ru: "Поставщик удостоверений"

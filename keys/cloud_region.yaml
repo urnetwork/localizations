@@ -2,9 +2,9 @@ description: "Cloud setup and a cloud machine: the cloud region it runs in."
 source: "Region"
 platforms:
   - android
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 localizations:
   ar: "المنطقة"

@@ -2,9 +2,9 @@ description: "T34 Agents settings after a completed scan. {files} and {repositor
 source: "Files {files} · Repositories {repositories}"
 platforms:
   - android
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: files
@@ -30,7 +30,7 @@ localizations:
   ko: "파일 {files}개 · 저장소 {repositories}개"
   nl: "Bestanden {files} · Opslagplaatsen {repositories}"
   pl: "Pliki {files} · Repozytoria {repositories}"
-  pt: "Arquivos {files} · Repositórios {repositories}"
+  pt: "Ficheiros {files} · Repositórios {repositories}"
   pt-BR: "Arquivos {files} · Repositórios {repositories}"
   pt-PT: "Ficheiros {files} · Repositórios {repositories}"
   ru: "Файлов {files} · Репозиториев {repositories}"

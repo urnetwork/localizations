@@ -2,9 +2,9 @@ description: "Cloud setup, what to make: what the cloud can see of a confidentia
 source: "A confidential VM. Its memory is encrypted, and your devices check its chip’s evidence before they let it in. Its disk holds only sealed data."
 platforms:
   - android
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 localizations:
   ar: "جهاز افتراضي سري. ذاكرته مشفّرة، وتتحقق أجهزتك من دليل شريحته قبل السماح له بالدخول. لا يحتوي قرصه إلا على بيانات مختومة."
@@ -17,7 +17,7 @@ localizations:
   es-MX: "Una VM confidencial. Su memoria está cifrada y tus dispositivos comprueban la prueba de su chip antes de dejarla entrar. Su disco solo contiene datos sellados."
   fa: "یک ماشین مجازی محرمانه. حافظه آن رمزگذاری شده و دستگاه‌های شما پیش از راه دادن آن، مدرک تراشه‌اش را بررسی می‌کنند. دیسک آن فقط داده مهروموم‌شده دارد."
   fr: "Une VM confidentielle. Sa mémoire est chiffrée, et vos appareils vérifient la preuve de sa puce avant de la laisser entrer. Son disque ne contient que des données scellées."
-  he: "מכונה וירטואלית חסויה. הזיכרון שלה מוצפן, והמכשירים שלך בודקים את הראיות של השבב לפני שהם מכניסים אותה. בדיסק שלה יש רק נתונים חתומים."
+  he: "מכונה וירטואלית חסויה. הזיכרון שלה מוצפן, והמכשירים שלך בודקים את הראיות של השבב לפני שהם מכניסים אותה. בדיסק שלה יש רק נתונים אטומים."
   hi: "एक गोपनीय VM। इसकी मेमोरी एन्क्रिप्टेड है और आपके डिवाइस इसे अंदर आने देने से पहले इसकी चिप का प्रमाण जाँचते हैं। इसकी डिस्क पर केवल सीलबंद डेटा है।"
   id: "VM rahasia. Memorinya terenkripsi, dan perangkat Anda memeriksa bukti chipnya sebelum mengizinkannya masuk. Disknya hanya berisi data tersegel."
   it: "Una VM riservata. La sua memoria è cifrata e i tuoi dispositivi verificano la prova del suo chip prima di farla entrare. Il suo disco contiene solo dati sigillati."

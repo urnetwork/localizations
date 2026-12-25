@@ -3,8 +3,8 @@ source: "Each run is tried in copies that act on nothing, then once for real."
 platforms:
   - linux
   - android
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "تُجرّب كل عملية أولًا على نسخ لا تُحدث أي أثر خارجي، ثم تُنفّذ مرة واحدة فعليًا."
@@ -25,7 +25,7 @@ localizations:
   ko: "각 실행은 외부에 영향을 주지 않는 복사본에서 시험한 뒤 실제로 한 번 실행됩니다."
   nl: "Elke uitvoering wordt eerst getest op kopieën zonder externe gevolgen en daarna één keer echt uitgevoerd."
   pl: "Każde uruchomienie jest najpierw testowane na kopiach bez skutków zewnętrznych, a następnie wykonywane raz na żywo."
-  pt: "Cada execução é testada em cópias sem efeitos externos e depois realizada uma única vez."
+  pt: "Cada execução é testada em cópias sem efeitos externos e depois efetuada uma única vez."
   pt-BR: "Cada execução é testada em cópias sem efeitos externos e depois realizada uma única vez."
   pt-PT: "Cada execução é testada em cópias sem efeitos externos e depois efetuada uma única vez."
   ru: "Каждый запуск сначала проверяется на копиях без внешних действий, а затем выполняется один раз по-настоящему."

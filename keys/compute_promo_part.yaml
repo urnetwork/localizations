@@ -3,9 +3,9 @@ source: "Includes {amount} of promotional credit, not for web search."
 platforms:
   - android
   - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: amount

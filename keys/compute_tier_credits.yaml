@@ -3,9 +3,9 @@ source: "{amount} credits"
 platforms:
   - android
   - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: amount

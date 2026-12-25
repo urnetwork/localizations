@@ -1,11 +1,11 @@
 description: "Android Account Bridge BR1 ownership label for a network device admitted with tags."
 source: "Tagged device"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "جهاز ذو وسم"

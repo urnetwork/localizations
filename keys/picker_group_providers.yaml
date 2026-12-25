@@ -1,11 +1,11 @@
 description: "The model picker and its pages (T4, T47 and T48 in DESIGN-UI.md), where a person chooses the AI model for a type of task: the title over the models that run on their makers' own servers."
 source: "From providers"
 platforms:
+  - linux
   - android
   - apple
   - windows
   - site
-  - linux
 table: Sidecar
 localizations:
   ar: "من المزوّدين"
@@ -21,7 +21,7 @@ localizations:
   he: "מספקים"
   hi: "प्रदाताओं से"
   id: "Dari penyedia"
-  it: "Dai fornitori"
+  it: "Dai provider"
   ja: "プロバイダー提供"
   ko: "제공업체에서"
   nl: "Van providers"
@@ -34,7 +34,7 @@ localizations:
   sw: "Kutoka kwa watoa huduma"
   th: "จากผู้ให้บริการ"
   tr: "Sağlayıcılardan"
-  uk: "Від постачальників"
+  uk: "Від провайдерів"
   vi: "Từ nhà cung cấp"
   zh: "由提供商提供"
   zh-HK: "由供應商提供"

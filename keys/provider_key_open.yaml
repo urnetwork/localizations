@@ -2,10 +2,10 @@ description: "A button that opens the provider's own page of keys in the browser
 source: "Open {provider}"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

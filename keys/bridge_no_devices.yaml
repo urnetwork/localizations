@@ -1,11 +1,11 @@
 description: "Android Account Bridge BR1, the network has an empty device list."
 source: "No devices listed"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "لا توجد أجهزة مدرجة"

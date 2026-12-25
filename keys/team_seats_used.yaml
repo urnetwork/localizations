@@ -1,11 +1,11 @@
 description: "Team (TM1). How many of the team's paid seats are taken, beside the role and the plan."
 source: "{used} of {paid} seats used"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 placeholders:
   - name: used
@@ -13,7 +13,7 @@ placeholders:
   - name: paid
     type: int
 localizations:
-  ar: "{used} من {paid} مقاعد مستخدمة"
+  ar: "المقاعد المستخدمة: {used} من {paid}"
   cs: "Využito míst: {used} z {paid}"
   de: "{used} von {paid} Plätzen belegt"
   el: "{used} από {paid} θέσεις σε χρήση"

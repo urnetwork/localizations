@@ -1,10 +1,10 @@
 description: "Subscription: date line when auto-renew is on. {date} is a localized date."
 source: "Renews on {date}"
 platforms:
-  - android
-  - linux
   - site
   - windows
+  - linux
+  - android
 placeholders:
   - name: date
     type: string

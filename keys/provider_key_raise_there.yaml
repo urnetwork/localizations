@@ -2,9 +2,9 @@ description: "An answer of a run that stopped at the limit the provider has for 
 source: "Raise it at {provider}"
 platforms:
   - android
-  - apple
   - windows
   - site
+  - apple
   - linux
 table: Sidecar
 placeholders:

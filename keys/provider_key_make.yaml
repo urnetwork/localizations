@@ -2,10 +2,10 @@ description: "A row under the field for a key. It opens the provider's own page 
 source: "Make a key at {provider}"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

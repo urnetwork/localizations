@@ -2,10 +2,10 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "This ends the login at {company} on all your devices, and removes it."
 platforms:
   - android
-  - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
+  - site
 table: Sidecar
 placeholders:
   - name: company
@@ -28,16 +28,16 @@ localizations:
   ja: "すべてのデバイスで {company} のログインが終了し、削除されます。"
   ko: "모든 기기에서 {company} 로그인이 종료되고 삭제됩니다."
   nl: "Hiermee eindigt de aanmelding bij {company} op al je apparaten en wordt deze verwijderd."
-  pl: "To zakończy logowanie w {company} na wszystkich Twoich urządzeniach i je usunie."
+  pl: "To wyloguje Cię z konta {company} na wszystkich Twoich urządzeniach i usunie dane logowania."
   pt: "Isto termina o início de sessão na {company} em todos os seus dispositivos e remove-o."
   pt-BR: "Isso encerra o login na {company} em todos os seus dispositivos e o remove."
   pt-PT: "Isto termina o início de sessão na {company} em todos os seus dispositivos e remove-o."
-  ru: "Вход в {company} завершится на всех ваших устройствах и будет удалён."
+  ru: "Вы выйдете из аккаунта {company} на всех своих устройствах, и данные для входа будут удалены."
   sv: "Det avslutar inloggningen hos {company} på alla dina enheter och tar bort den."
   sw: "Hii inamaliza na kuondoa kuingia kwenye {company} katika vifaa vyako vyote."
   th: "การดำเนินการนี้จะสิ้นสุดการลงชื่อเข้าใช้ที่ {company} บนอุปกรณ์ทุกเครื่องของคุณและนำออก"
   tr: "Bu, tüm cihazlarınızda {company} oturumunu sonlandırır ve kaldırır."
-  uk: "Вхід у {company} завершиться на всіх ваших пристроях і буде видалений."
+  uk: "Ви вийдете з облікового запису {company} на всіх своїх пристроях, і дані для входу буде видалено."
   vi: "Thao tác này kết thúc lần đăng nhập tại {company} trên mọi thiết bị của bạn và xóa nó."
   zh: "这会在你的所有设备上结束并移除 {company} 的登录。"
   zh-HK: "這會在你的所有裝置上結束並移除 {company} 的登入。"

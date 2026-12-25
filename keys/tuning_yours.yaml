@@ -2,10 +2,10 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Your settings from {day}"
 platforms:
   - android
-  - apple
   - site
-  - linux
   - windows
+  - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: day
@@ -23,7 +23,7 @@ localizations:
   fr: "Vos réglages du {day}"
   he: "ההגדרות שלך מ־{day}"
   hi: "{day} की आपकी सेटिंग"
-  id: "Setelan Anda dari {day}"
+  id: "Pengaturan Anda dari {day}"
   it: "Le tue impostazioni del {day}"
   ja: "{day} の自分の設定"
   ko: "{day}의 내 설정"

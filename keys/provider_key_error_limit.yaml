@@ -2,9 +2,9 @@ description: "The provider says that the limit the person set there, or their cr
 source: "This key has reached its limit at {provider}."
 platforms:
   - android
-  - apple
   - windows
   - site
+  - apple
   - linux
 table: Sidecar
 placeholders:

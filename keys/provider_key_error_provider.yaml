@@ -2,10 +2,10 @@ description: "When the provider answered, but neither took nor refused the key. 
 source: "{provider} couldn’t check the key. Try again later."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

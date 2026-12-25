@@ -2,10 +2,10 @@ description: "The Bot model picker, T4, T47 to T49. What went into a measured sc
 source: "{price} per finished task · {success} success · {time} min"
 platforms:
   - android
-  - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
+  - site
 table: Sidecar
 placeholders:
   - name: price
@@ -17,7 +17,7 @@ placeholders:
 localizations:
   ar: "{price} لكل مهمة مكتملة، النجاح {success}، {time} د"
   cs: "{price} za dokončenou úlohu · úspěšnost {success} · {time} min"
-  de: "{price} pro erledigter Aufgabe · {success} Erfolg · {time} Min."
+  de: "{price} pro erledigte Aufgabe · {success} Erfolg · {time} Min."
   el: "{price} ανά ολοκληρωμένη εργασία · επιτυχία {success} · {time} λεπτά"
   en: "{price} per finished task · {success} success · {time} min"
   es: "{price} por tarea completada · éxito del {success} · {time} min"

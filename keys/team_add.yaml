@@ -1,11 +1,11 @@
 description: "Android Team TM2 title and primary Team action"
 source: "Add to the team"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "إضافة إلى الفريق"
@@ -26,7 +26,7 @@ localizations:
   ko: "팀에 추가"
   nl: "Toevoegen aan het team"
   pl: "Dodaj do zespołu"
-  pt: "Adicionar à equipe"
+  pt: "Adicionar à equipa"
   pt-BR: "Adicionar à equipe"
   pt-PT: "Adicionar à equipa"
   ru: "Добавить в команду"

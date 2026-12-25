@@ -2,10 +2,10 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Each call is billed to your key by its provider."
 platforms:
   - android
-  - apple
   - site
-  - linux
   - windows
+  - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "يحاسبك المزوّد على كل استدعاء عبر مفتاحك."
@@ -21,7 +21,7 @@ localizations:
   he: "הספק מחייב כל קריאה דרך המפתח שלך."
   hi: "हर कॉल का शुल्क प्रदाता आपकी कुंजी पर लगाता है।"
   id: "Setiap panggilan ditagihkan ke kunci Anda oleh penyedianya."
-  it: "Ogni chiamata viene addebitata alla tua chiave dal suo fornitore."
+  it: "Ogni chiamata viene addebitata alla tua chiave dal suo provider."
   ja: "呼び出しごとにプロバイダーからキーに請求されます。"
   ko: "호출마다 제공업체가 내 키에 청구합니다."
   nl: "De provider brengt elke aanroep in rekening op je sleutel."
@@ -29,12 +29,12 @@ localizations:
   pt: "Cada chamada é cobrada à sua chave pelo fornecedor."
   pt-BR: "Cada chamada é cobrada na sua chave pelo provedor."
   pt-PT: "Cada chamada é cobrada à sua chave pelo fornecedor."
-  ru: "Каждый вызов провайдер списывает по вашему ключу."
+  ru: "За каждый вызов провайдер списывает оплату по вашему ключу."
   sv: "Varje anrop debiteras din nyckel av leverantören."
   sw: "Kila mwito hutozwa kwenye ufunguo wako na mtoa huduma wake."
   th: "ผู้ให้บริการเรียกเก็บเงินแต่ละครั้งผ่านคีย์ของคุณ"
   tr: "Her çağrıyı sağlayıcı anahtarınıza faturalandırır."
-  uk: "Кожен виклик провайдер списує за вашим ключем."
+  uk: "За кожен виклик провайдер списує оплату за вашим ключем."
   vi: "Nhà cung cấp tính phí mỗi lệnh gọi vào khóa của bạn."
   zh: "每次调用都由提供商向你的密钥计费。"
   zh-HK: "每次呼叫都由供應商向你的金鑰收費。"

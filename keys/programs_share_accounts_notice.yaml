@@ -1,8 +1,8 @@
 description: "The Bot tab’s page that shares a program by link (T16 in DESIGN-UI.md). A program is a saved set of AI agents. A warning right under the choice of who can open the link, once it is anyone with a URnetwork account, people outside the network included. The safety check takes out only passwords, keys and other secrets, so everything else in the file reaches them."
 source: "They read each agent’s full instructions. The file is shared as written: names, addresses, folder names and notes in it are not removed."
 platforms:
-  - linux
   - android
+  - linux
   - site
   - apple
   - windows
@@ -26,7 +26,7 @@ localizations:
   ko: "그 사람들은 각 에이전트의 지침 전체를 읽습니다. 파일은 작성된 그대로 공유되며, 그 안의 이름, 주소, 폴더 이름, 메모는 삭제되지 않습니다."
   nl: "Zij lezen de volledige instructies van elke agent. Het bestand wordt gedeeld zoals het is geschreven: namen, adressen, mapnamen en notities worden er niet uit verwijderd."
   pl: "Przeczytają pełne instrukcje każdego agenta. Plik jest udostępniany tak, jak został napisany: imiona i nazwiska, adresy, nazwy folderów i notatki nie są z niego usuwane."
-  pt: "Podem ler as instruções completas de cada agente. O arquivo é partilhado tal como está escrito: nomes, endereços, nomes de pastas e notas não são removidos."
+  pt: "Podem ler as instruções completas de cada agente. O ficheiro é partilhado tal como está escrito: nomes, endereços, nomes de pastas e notas não são removidos."
   pt-BR: "Elas leem as instruções completas de cada agente. O arquivo é compartilhado como foi escrito: nomes, endereços, nomes de pastas e anotações não são removidos."
   pt-PT: "Podem ler as instruções completas de cada agente. O ficheiro é partilhado tal como está escrito: nomes, endereços, nomes de pastas e notas não são removidos."
   ru: "Они прочитают полные инструкции каждого агента. Файл передаётся как есть: имена, адреса, названия папок и заметки из него не удаляются."

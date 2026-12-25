@@ -3,9 +3,9 @@ source: "For {name}"
 platforms:
   - android
   - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: name

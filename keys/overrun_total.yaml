@@ -2,10 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Last 30 days · {count} over budget · {amount} total excess"
 platforms:
   - android
-  - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
+  - site
 table: Sidecar
 placeholders:
   - name: count
@@ -13,18 +13,18 @@ placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "آخر ثلاثين يومًا، التجاوزات {count}، المجموع {amount}"
+  ar: "آخر ثلاثين يومًا، التجاوزات {count}، إجمالي التجاوز {amount}"
   cs: "Posledních 30 dní · překročení {count} · celkem navíc {amount}"
   de: "Letzte 30 Tage · {count} Überschreitungen · insgesamt {amount} zu viel"
-  el: "Τελευταίες 30 ημέρες · {count} υπερβάσεις · σύνολο {amount}"
+  el: "Τελευταίες 30 ημέρες · {count} υπερβάσεις · συνολική υπέρβαση {amount}"
   en: "Last 30 days · {count} over budget · {amount} total excess"
   es: "Últimos 30 días · {count} excesos · {amount} de exceso total"
   es-419: "Últimos 30 días · {count} excesos · {amount} de exceso total"
   es-MX: "Últimos 30 días · {count} excesos · {amount} de exceso total"
-  fa: "سی روز گذشته، {count} بار عبور، جمع اضافه {amount}"
+  fa: "سی روز گذشته، {count} بار عبور از بودجه، جمع مبلغ اضافه {amount}"
   fr: "30 derniers jours · {count} dépassements · {amount} de dépassement total"
   he: "30 הימים האחרונים · {count} חריגות · סך החריגה {amount}"
-  hi: "पिछले 30 दिन · {count} बार अधिक · कुल अतिरिक्त {amount}"
+  hi: "पिछले 30 दिन · बजट {count} बार पार हुआ · बजट से कुल {amount} ज़्यादा"
   id: "30 hari terakhir · {count} kali melebihi · total kelebihan {amount}"
   it: "Ultimi 30 giorni · {count} sforamenti · totale extra {amount}"
   ja: "過去 30 日 · 超過 {count} 件 · 超過合計 {amount}"
@@ -36,7 +36,7 @@ localizations:
   pt-PT: "Últimos 30 dias · {count} excessos · total em excesso {amount}"
   ru: "За 30 дней · превышений {count} · всего сверх бюджета {amount}"
   sv: "Senaste 30 dagarna · {count} överskridanden · totalt {amount} över"
-  sw: "Siku 30 zilizopita · mara {count} juu ya bajeti · ziada {amount}"
+  sw: "Siku 30 zilizopita · bajeti imevukwa mara {count} · jumla ya ziada {amount}"
   th: "30 วันที่ผ่านมา · เกินงบ {count} ครั้ง · รวมส่วนเกิน {amount}"
   tr: "Son 30 gün · {count} aşım · toplam fazla {amount}"
   uk: "За 30 днів · перевищень {count} · разом понад бюджет {amount}"

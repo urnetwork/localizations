@@ -1,11 +1,11 @@
 description: "Android Bridge BR5. Optional"
 source: "Optional"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "اختياري"

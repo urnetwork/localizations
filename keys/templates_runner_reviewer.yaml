@@ -3,9 +3,9 @@ source: "Reviewer {number}"
 platforms:
   - linux
   - android
-  - site
-  - apple
   - windows
+  - apple
+  - site
 table: Sidecar
 placeholders:
   - name: number

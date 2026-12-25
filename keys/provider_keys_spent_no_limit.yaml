@@ -2,10 +2,10 @@ description: "Under a provider key without a monthly limit: what it cost this mo
 source: "About {amount} this month"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: amount

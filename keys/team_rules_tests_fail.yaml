@@ -1,0 +1,11 @@
+description: "Access rules (TM7): why a switch can’t be turned. The policy holds tests that an admin wrote, and one of them fails, which refuses every save."
+source: "A test in the policy fails, so nothing can be saved. Change the test or the rule first."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "A test in the policy fails, so nothing can be saved. Change the test or the rule first."

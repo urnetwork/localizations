@@ -2,10 +2,10 @@ description: "When a key that the person pasted is another company's. {provider}
 source: "This is a key from {provider}. It wasn’t sent."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

@@ -2,10 +2,10 @@ description: "The question before a key is removed. {provider} is a company such
 source: "Remove your {provider} key from all your devices?"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

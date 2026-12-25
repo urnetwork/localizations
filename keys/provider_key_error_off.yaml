@@ -2,10 +2,10 @@ description: "URnetwork stopped taking keys of this provider for the time being.
 source: "{provider} is turned off for now."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

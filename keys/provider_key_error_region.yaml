@@ -2,10 +2,10 @@ description: "The provider refused a call because of the country it came from. {
 source: "{provider} doesn’t serve the country your calls leave from."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

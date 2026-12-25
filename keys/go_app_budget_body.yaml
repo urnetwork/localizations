@@ -2,10 +2,10 @@ description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person wri
 source: "What {name} may spend in a day on AI models, web search and enclaves. It comes out of your balance."
 platforms:
   - android
+  - windows
   - site
   - apple
   - linux
-  - windows
 table: Sidecar
 placeholders:
   - name: name
@@ -34,7 +34,7 @@ localizations:
   pt-PT: "Quanto {name} pode gastar por dia em modelos de IA, pesquisa web e enclaves. Sai do seu saldo."
   ru: "Сколько {name} может тратить в день на модели ИИ, поиск в интернете и анклавы. Списывается с вашего баланса."
   sv: "Vad {name} får spendera per dag på AI-modeller, webbsökning och enklaver. Det tas från ditt saldo."
-  sw: "Kiasi ambacho {name} inaweza kutumia kwa siku kwenye miundo ya AI, utafutaji wa wavuti na enclave. Hutoka kwenye salio lako."
+  sw: "Kiasi ambacho {name} inaweza kutumia kwa siku kwenye modeli za AI, utafutaji wa wavuti na enclave. Hutoka kwenye salio lako."
   th: "จำนวนเงินที่ {name} ใช้ได้ต่อวันสำหรับโมเดล AI การค้นหาเว็บ และเอนเคลฟ โดยหักจากยอดคงเหลือของคุณ"
   tr: "{name} uygulamasının yapay zekâ modellerine, web aramasına ve enklavlara bir günde harcayabileceği tutar. Bakiyenizden alınır."
   uk: "Скільки {name} може витрачати на день на моделі ШІ, пошук в інтернеті й анклави. Списується з вашого балансу."

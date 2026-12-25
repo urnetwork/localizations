@@ -3,9 +3,9 @@ source: "These files are read-only. To move them to local storage islands, run {
 platforms:
   - android
   - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: command
@@ -26,7 +26,7 @@ localizations:
   id: "File ini hanya bisa dibaca. Untuk memindahkannya ke pulau penyimpanan lokal, jalankan {command} di komputer Anda."
   it: "Questi file sono di sola lettura. Per spostarli su isole di archiviazione locali, esegui {command} sul computer."
   ja: "これらのファイルは読み取り専用です。独立したローカルストレージに移動するには、パソコンで {command} を実行してください。"
-  ko: "이 파일은 읽기 전용입니다. 독립 로컬 저장소로 옮기려면 컴퓨터에서 {command} 명령을 실행하세요."
+  ko: "이 파일은 읽기 전용입니다. 독립 로컬 저장 공간으로 옮기려면 컴퓨터에서 {command} 명령을 실행하세요."
   nl: "Deze bestanden zijn alleen-lezen. Voer {command} uit op je computer om ze naar lokale opslageilanden te verplaatsen."
   pl: "Te pliki są tylko do odczytu. Aby przenieść je na lokalne wyspy pamięci, uruchom polecenie {command} na komputerze."
   pt: "Estes ficheiros são só de leitura. Para os mover para ilhas de armazenamento locais, execute {command} no computador."

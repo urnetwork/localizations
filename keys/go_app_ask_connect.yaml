@@ -1,0 +1,15 @@
+description: "Go apps: the question at the first use. {name} = the Go app, {thing} = a host of the internet or a name in the network."
+source: "{name} wants to connect to {thing}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  en: "{name} wants to connect to {thing}."

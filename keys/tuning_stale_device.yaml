@@ -2,10 +2,10 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Your settings for {model} were last changed on a device that can no longer change them, so the release’s are used."
 platforms:
   - android
-  - apple
   - site
-  - linux
   - windows
+  - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: model
@@ -23,7 +23,7 @@ localizations:
   fr: "Vos réglages pour {model} ont été modifiés en dernier sur un appareil qui ne peut plus les modifier, ceux de la version sont donc utilisés."
   he: "ההגדרות שלך עבור {model} שונו לאחרונה במכשיר שכבר לא יכול לשנות אותן, ולכן נעשה שימוש בהגדרות הגרסה."
   hi: "{model} के लिए आपकी सेटिंग आखिरी बार ऐसे डिवाइस पर बदली गई थी जो अब उसे बदल नहीं सकता, इसलिए रिलीज़ की सेटिंग इस्तेमाल हो रही है।"
-  id: "Setelan Anda untuk {model} terakhir diubah di perangkat yang tidak dapat lagi mengubahnya, jadi setelan rilis yang digunakan."
+  id: "Pengaturan Anda untuk {model} terakhir diubah di perangkat yang tidak dapat lagi mengubahnya, jadi pengaturan rilis yang digunakan."
   it: "Le tue impostazioni per {model} sono state modificate l’ultima volta su un dispositivo che non può più modificarle, quindi si usano quelle della versione."
   ja: "{model} の設定は、設定を変更できなくなったデバイスで最後に変更されたため、リリースの設定を使用しています。"
   ko: "{model} 설정이 더 이상 설정을 변경할 수 없는 기기에서 마지막으로 변경되어 릴리스 설정을 사용합니다."

@@ -2,10 +2,10 @@ description: "When the person chooses one more model of a key than there may be.
 source: "A key can have up to {count} models."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: count

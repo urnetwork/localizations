@@ -2,9 +2,9 @@ description: "The provider didn't accept the person's key. {provider} is a compa
 source: "{provider} refused this key."
 platforms:
   - android
-  - apple
   - windows
   - site
+  - apple
   - linux
 table: Sidecar
 placeholders:

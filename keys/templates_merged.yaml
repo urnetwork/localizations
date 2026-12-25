@@ -3,9 +3,9 @@ source: "Merged"
 platforms:
   - linux
   - android
-  - site
-  - apple
   - windows
+  - apple
+  - site
 table: Sidecar
 localizations:
   ar: "مدمج"
@@ -26,7 +26,7 @@ localizations:
   ko: "병합됨"
   nl: "Samengevoegd"
   pl: "Scalono"
-  pt: "Mesclado"
+  pt: "Intercalado"
   pt-BR: "Mesclado"
   pt-PT: "Intercalado"
   ru: "Объединено"

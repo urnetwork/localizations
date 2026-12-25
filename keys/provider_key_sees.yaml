@@ -2,10 +2,10 @@ description: "A row on a key's page. It opens what the person agreed to: what th
 source: "What {provider} sees"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

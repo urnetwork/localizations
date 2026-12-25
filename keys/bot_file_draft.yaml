@@ -2,9 +2,9 @@ description: "Bot file editor (T43–T46). You have unsaved changes"
 source: "You have unsaved changes"
 platforms:
   - android
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
   - site
 table: Sidecar
 localizations:
@@ -26,7 +26,7 @@ localizations:
   ko: "저장하지 않은 변경 사항이 있습니다"
   nl: "Je hebt niet-opgeslagen wijzigingen"
   pl: "Masz niezapisane zmiany"
-  pt: "Há alterações não salvas"
+  pt: "Há alterações por guardar"
   pt-BR: "Há alterações não salvas"
   pt-PT: "Há alterações por guardar"
   ru: "Есть несохранённые изменения"

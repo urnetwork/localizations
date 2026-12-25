@@ -2,10 +2,10 @@ description: "Under what a key cost this month: calls whose cost this device cou
 source: "Includes up to {amount} for calls whose cost isn’t known yet."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: amount

@@ -2,10 +2,10 @@ description: "When what the person entered can't be a model's name. {provider} i
 source: "Enter the model’s name as {provider} writes it."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

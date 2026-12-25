@@ -2,10 +2,10 @@ description: "The Team has excluded this harness provider. {name} is the name of
 source: "Your team doesn’t allow {name}"
 platforms:
   - android
-  - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
+  - site
 table: Sidecar
 placeholders:
   - name: name
@@ -29,7 +29,7 @@ localizations:
   ko: "팀에서 {name} 사용을 허용하지 않습니다"
   nl: "Je team staat {name} niet toe"
   pl: "Twój zespół nie zezwala na korzystanie z {name}"
-  pt: "Sua equipe não permite {name}"
+  pt: "A sua equipa não permite {name}"
   pt-BR: "Sua equipe não permite {name}"
   pt-PT: "A sua equipa não permite {name}"
   ru: "Ваша команда не разрешает использовать {name}"

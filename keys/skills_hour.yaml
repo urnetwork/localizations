@@ -3,9 +3,9 @@ source: "Per hour while running. Nothing while stopped."
 platforms:
   - linux
   - android
-  - site
-  - apple
   - windows
+  - apple
+  - site
 table: Sidecar
 localizations:
   ar: "لكل ساعة تشغيل. لا رسوم عند التوقف."
@@ -26,7 +26,7 @@ localizations:
   ko: "실행 시간당 요금입니다. 중지 중에는 무료입니다."
   nl: "Per actief uur. Gratis wanneer gestopt."
   pl: "Za godzinę działania. Po zatrzymaniu bez opłat."
-  pt: "Por hora em execução. Sem custo quando parado."
+  pt: "Por hora de execução. Sem custos quando parado."
   pt-BR: "Por hora em execução. Sem custo quando parado."
   pt-PT: "Por hora de execução. Sem custos quando parado."
   ru: "За час работы. После остановки плата не взимается."

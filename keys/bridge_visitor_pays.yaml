@@ -1,11 +1,11 @@
 description: "Android Bridge BR5. Visitors pay for data"
 source: "Visitors pay for data"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "يدفع الزوّار تكلفة البيانات"

@@ -1,11 +1,11 @@
 description: "Team, audit log (TM7). Nothing could be delivered to this webhook since {time}."
 source: "Failing since {time}"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 placeholders:
   - name: time

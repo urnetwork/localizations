@@ -2,10 +2,10 @@ description: "Under the question before a key is removed. {provider} is a compan
 source: "Your agents stop using it. It still works until you delete it at {provider}."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

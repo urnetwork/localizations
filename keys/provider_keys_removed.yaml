@@ -2,10 +2,10 @@ description: "After the person removed a key from all their devices. {provider} 
 source: "Removed from your devices. It still works until you delete it at {provider}."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

@@ -2,10 +2,10 @@ description: "On a key's page, with buttons to replace the key and to keep it. {
 source: "A device you removed had this key. Make a new one at {provider}, and replace it here."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

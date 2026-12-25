@@ -3,9 +3,9 @@ source: "{amount} added. It lapses on {date}."
 platforms:
   - android
   - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
 table: Sidecar
 placeholders:
   - name: amount

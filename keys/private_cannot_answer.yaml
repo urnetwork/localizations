@@ -3,8 +3,8 @@ source: "This device can’t check that it’s you, so it can’t answer."
 platforms:
   - android
   - apple
-  - linux
   - windows
+  - linux
   - site
 table: Sidecar
 localizations:
@@ -26,9 +26,9 @@ localizations:
   ko: "이 기기에서는 본인 확인을 할 수 없어 답할 수 없습니다."
   nl: "Dit apparaat kan niet controleren of jij het bent en kan dus niet antwoorden."
   pl: "To urządzenie nie może sprawdzić, czy to Ty, więc nie może odpowiedzieć."
-  pt: "Este dispositivo não consegue verificar que é você, por isso não pode responder."
+  pt: "Este dispositivo não consegue verificar a sua identidade, por isso não pode responder."
   pt-BR: "Este dispositivo não consegue verificar que é você, então não pode responder."
-  pt-PT: "Este dispositivo não consegue verificar que é você, por isso não pode responder."
+  pt-PT: "Este dispositivo não consegue verificar a sua identidade, por isso não pode responder."
   ru: "Это устройство не может убедиться, что это вы, поэтому не может ответить."
   sv: "Den här enheten kan inte kontrollera att det är du och kan därför inte svara."
   sw: "Kifaa hiki hakiwezi kuthibitisha kuwa ni wewe, kwa hiyo hakiwezi kujibu."

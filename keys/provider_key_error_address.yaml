@@ -2,10 +2,10 @@ description: "When a web address the person entered can't be read as one, or is 
 source: "Enter a full address with a name, such as {example}."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: example

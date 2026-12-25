@@ -2,10 +2,10 @@ description: "This device is a shared or a suspended one, whose keys are nobody'
 source: "This device can’t change provider keys. Use another of your devices."
 platforms:
   - android
-  - site
+  - windows
   - apple
   - linux
-  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "لا يمكن لهذا الجهاز تغيير مفاتيح المزوّدين. استخدم جهازًا آخر من أجهزتك."

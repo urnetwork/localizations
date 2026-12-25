@@ -2,9 +2,9 @@ description: "Bot file editor (T43–T46). An agent wants to change this file"
 source: "An agent wants to change this file"
 platforms:
   - android
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
   - site
 table: Sidecar
 localizations:
@@ -26,7 +26,7 @@ localizations:
   ko: "에이전트가 이 파일을 변경하려고 합니다"
   nl: "Een agent wil dit bestand wijzigen"
   pl: "Agent chce zmienić ten plik"
-  pt: "Um agente quer alterar este arquivo"
+  pt: "Um agente quer alterar este ficheiro"
   pt-BR: "Um agente quer alterar este arquivo"
   pt-PT: "Um agente quer alterar este ficheiro"
   ru: "Агент хочет изменить этот файл"

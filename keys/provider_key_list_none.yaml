@@ -2,10 +2,10 @@ description: "In place of a provider's list of models, over a field that takes a
 source: "{provider} gave no list of models. Add them by name."
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

@@ -3,8 +3,8 @@ source: "This replaces the port label and DNS-SD type. Leave both empty to clear
 platforms:
   - linux
   - android
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "يستبدل هذا تسمية المنفذ ونوع DNS-SD. اترك الحقلين فارغين لمسح التسمية واستعادة النوع الافتراضي."

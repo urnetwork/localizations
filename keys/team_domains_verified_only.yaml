@@ -1,11 +1,11 @@
 description: "Team, domains (TM9). A role that sees only the verified domains, not the ones still being checked."
 source: "Only verified domains are shown here."
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "تظهر هنا النطاقات التي تم التحقق منها فقط."

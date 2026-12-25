@@ -1,0 +1,11 @@
+description: "Access rules (TM7): the switch for approving with a computer’s own unlock, below the one for own Bot sessions. In the question before it is turned off. Open requests = those that nobody has answered yet."
+source: "A computer’s unlock then approves nothing, open requests included. Those stay open for the person’s other devices."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "A computer’s unlock then approves nothing, open requests included. Those stay open for the person’s other devices."

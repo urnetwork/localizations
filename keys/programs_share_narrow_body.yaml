@@ -1,10 +1,10 @@
 description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of the links the program is shared at. Under programs_share_narrow_title: what changes and what doesn’t. A link can never be opened to more people again; that takes a new link."
 source: "Everyone else is refused from now on. What someone already opened or saved can’t be taken back. To share it with any account again, make a new link."
 platforms:
-  - android
-  - site
-  - apple
   - linux
+  - android
+  - apple
+  - site
   - windows
 table: Sidecar
 localizations:
@@ -26,7 +26,7 @@ localizations:
   ko: "이제부터 다른 사람은 모두 거부됩니다. 누군가 이미 열거나 저장한 내용은 되돌릴 수 없습니다. 다시 모든 계정과 공유하려면 새 링크를 만드세요."
   nl: "Alle anderen worden vanaf nu geweigerd. Wat iemand al heeft geopend of opgeslagen, is niet terug te halen. Maak een nieuwe link om het weer met elk account te delen."
   pl: "Od teraz wszyscy inni będą odrzucani. Tego, co ktoś już otworzył lub zapisał, nie da się cofnąć. Aby znów udostępnić go każdemu kontu, utwórz nowy link."
-  pt: "A partir de agora, todos os outros são recusados. O que alguém já abriu ou guardou não pode ser recuperado. Para voltar a partilhá-lo com qualquer conta, crie um novo link."
+  pt: "A partir de agora, todos os outros são recusados. O que alguém já abriu ou guardou não pode ser recuperado. Para voltar a partilhá-lo com qualquer conta, crie uma nova ligação."
   pt-BR: "A partir de agora, todas as outras pessoas são recusadas. O que alguém já abriu ou salvou não pode ser recuperado. Para compartilhar de novo com qualquer conta, crie um novo link."
   pt-PT: "A partir de agora, todos os outros são recusados. O que alguém já abriu ou guardou não pode ser recuperado. Para voltar a partilhá-lo com qualquer conta, crie uma nova ligação."
   ru: "Всем остальным с этого момента будет отказано. То, что кто-то уже открыл или сохранил, вернуть нельзя. Чтобы снова поделиться с любым аккаунтом, создайте новую ссылку."

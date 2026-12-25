@@ -2,10 +2,10 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Runs in its own program, which these settings don’t reach"
 platforms:
   - android
-  - apple
   - site
-  - linux
   - windows
+  - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "يعمل في برنامجه الخاص الذي لا تصل إليه هذه الإعدادات"
@@ -20,7 +20,7 @@ localizations:
   fr: "S’exécute dans son propre programme, que ces réglages n’atteignent pas"
   he: "פועל בתוכנה משלו, שההגדרות האלה לא מגיעות אליה"
   hi: "अपने अलग प्रोग्राम में चलता है, जहाँ यह सेटिंग नहीं पहुँचती"
-  id: "Berjalan di programnya sendiri, yang tidak dijangkau setelan ini"
+  id: "Berjalan di programnya sendiri, yang tidak dijangkau pengaturan ini"
   it: "Funziona in un programma suo, che queste impostazioni non raggiungono"
   ja: "独自のプログラムで動作し、この設定は適用されません"
   ko: "자체 프로그램에서 실행되어 이 설정이 적용되지 않습니다"

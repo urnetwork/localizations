@@ -2,10 +2,10 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models th
 source: "These settings couldn’t be read, so no model is allowed."
 platforms:
   - android
-  - site
-  - apple
-  - linux
   - windows
+  - linux
+  - apple
+  - site
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة هذه الإعدادات، لذا لا يُسمح بأي نموذج."
@@ -17,7 +17,7 @@ localizations:
   es-419: "No se pudieron leer estos ajustes, así que no se permite ningún modelo."
   es-MX: "No se pudieron leer estos ajustes, así que no se permite ningún modelo."
   fa: "این تنظیمات خوانده نشد، بنابراین هیچ مدلی مجاز نیست."
-  fr: "Ces réglages sont illisibles : aucun modèle n’est autorisé."
+  fr: "Ces paramètres sont illisibles : aucun modèle n’est autorisé."
   he: "לא ניתן היה לקרוא את ההגדרות האלה, ולכן אף מודל אינו מותר."
   hi: "ये सेटिंग पढ़ी नहीं जा सकीं, इसलिए किसी मॉडल की अनुमति नहीं है।"
   id: "Pengaturan ini tidak dapat dibaca, jadi tidak ada model yang diizinkan."

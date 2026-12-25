@@ -2,10 +2,10 @@ description: "The title of a key's page and of the pages that add it, and the na
 source: "{provider} key"
 platforms:
   - android
+  - windows
   - apple
   - linux
   - site
-  - windows
 table: Sidecar
 placeholders:
   - name: provider

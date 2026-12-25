@@ -2,10 +2,10 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Each call counts toward the limits of {plan}."
 platforms:
   - android
-  - apple
   - site
-  - linux
   - windows
+  - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: plan

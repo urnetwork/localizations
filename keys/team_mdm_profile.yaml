@@ -1,11 +1,11 @@
 description: "Android Team TM2 managed device enrollment"
 source: "MDM profile"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "ملف تعريف MDM"
@@ -26,7 +26,7 @@ localizations:
   ko: "MDM 프로필"
   nl: "MDM-profiel"
   pl: "Profil MDM"
-  pt: "Perfil de MDM"
+  pt: "Perfil MDM"
   pt-BR: "Perfil de MDM"
   pt-PT: "Perfil MDM"
   ru: "Профиль MDM"

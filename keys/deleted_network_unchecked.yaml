@@ -2,10 +2,10 @@ description: "The page a device shows in place of the sign-in screen after the p
 source: "The sessions here couldn’t be checked for unsaved work. If they have any, it goes too."
 platforms:
   - android
-  - site
-  - apple
   - windows
+  - apple
   - linux
+  - site
 table: Sidecar
 localizations:
   ar: "تعذّر التحقق من وجود عمل غير محفوظ في الجلسات هنا. إن وُجد، فسيُمسح أيضًا."

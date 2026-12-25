@@ -1,11 +1,11 @@
 description: "Bridge, a blocked endpoint (BR4). The button that adds the access rule shown over it, for someone who may edit the rules."
 source: "Add this rule"
 platforms:
+  - linux
   - android
   - site
-  - linux
-  - apple
   - windows
+  - apple
 table: Sidecar
 localizations:
   ar: "إضافة هذه القاعدة"
