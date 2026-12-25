@@ -11,7 +11,7 @@ placeholders:
   - name: provider
     type: string
 localizations:
-  ar: "بياناتك موجودة على جيب المُفهرِس لديك، على قرصه لدى {provider}. إنها مختومة: يرى {provider} أحجامها وتوقيتها، ولا يرى محتواها أبدًا."
+  ar: "بياناتك موجودة على البيئة المعزولة للمُفهرِس لديك، على قرصها لدى {provider}. إنها مختومة: يرى {provider} أحجامها وتوقيتها، ولا يرى محتواها أبدًا."
   cs: "Vaše data jsou na enklávě vašeho indexeru, na jejím disku u {provider}. Jsou zapečetěná: {provider} vidí jejich velikost a časování, nikdy obsah."
   de: "Deine Daten liegen auf deiner Indexer-Enklave, auf ihrer Festplatte bei {provider}. Sie sind versiegelt: {provider} sieht Größen und Zeitpunkte, nie den Inhalt."
   el: "Τα δεδομένα σας βρίσκονται στον θύλακα του ευρετηριαστή σας, στον δίσκο του στην {provider}. Είναι σφραγισμένα: η {provider} βλέπει μεγέθη και χρονισμό, ποτέ το περιεχόμενο."
