@@ -1,0 +1,13 @@
+description: "At the end of the second device's part."
+source: "Some of it couldn’t be read or compared and stays on this device ({size})."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Some of it couldn’t be read or compared and stays on this device ({size})."

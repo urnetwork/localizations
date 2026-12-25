@@ -1,0 +1,13 @@
+description: "Line of the offer under storage_move_offer_included, only where the person has more. {amount} is money, such as $1.20."
+source: "What’s above that is paid from your credit: about {amount} a month."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "What’s above that is paid from your credit: about {amount} a month."

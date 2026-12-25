@@ -1,0 +1,13 @@
+description: "Line of the offer, one for each device that was only paired until now and gets the keys with the person's yes."
+source: "{device} gets full access: it can then read all your mail, sessions and files. To take that back, you remove the device."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} gets full access: it can then read all your mail, sessions and files. To take that back, you remove the device."

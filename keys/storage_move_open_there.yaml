@@ -1,0 +1,14 @@
+description: "On another device: the phone that does the moving is away."
+source: "Open URnetwork on {device} and keep it open until your storage has moved."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Open URnetwork on {device} and keep it open until your storage has moved."

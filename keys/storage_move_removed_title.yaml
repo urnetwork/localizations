@@ -1,0 +1,13 @@
+description: "Title of a question on the second device: the person removed {device} here once, but the network's list still has it."
+source: "{device} is still in your network"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} is still in your network"

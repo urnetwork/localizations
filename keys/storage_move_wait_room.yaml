@@ -1,0 +1,10 @@
+description: "What a running move waits for: the device's disk is full."
+source: "This device is almost full. Free up some space, and the move goes on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "This device is almost full. Free up some space, and the move goes on."
