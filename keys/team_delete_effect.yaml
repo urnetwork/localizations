@@ -3,6 +3,7 @@ source: "Deleting {team} removes its data and ends access for every member. Ever
 platforms:
   - android
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: team
