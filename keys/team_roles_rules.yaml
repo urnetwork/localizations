@@ -1,10 +1,11 @@
 description: "Android Account and Team: Roles and access rules section; status appears on the next line."
 source: "Roles and access rules"
+deprecated:
+  - windows
 platforms:
   - linux
   - android
   - apple
-  - windows
 table: Sidecar
 localizations:
   ar: "الأدوار وقواعد الوصول"
