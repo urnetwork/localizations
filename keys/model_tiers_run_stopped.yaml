@@ -1,5 +1,5 @@
 description: "An agent's run stopped, because the privacy tier of its AI model was switched off. A list of other models follows."
-source: "This model's privacy tier is off. Pick another model."
+source: "This model’s privacy tier is off. Pick another model."
 platforms:
   - android
   - apple
@@ -8,4 +8,33 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "This model's privacy tier is off. Pick another model."
+  ar: "مستوى خصوصية هذا النموذج متوقف. اختر نموذجًا آخر."
+  cs: "Úroveň soukromí tohoto modelu je vypnutá. Vyberte jiný model."
+  de: "Die Datenschutzstufe dieses Modells ist ausgeschaltet. Wähle ein anderes Modell."
+  el: "Το επίπεδο απορρήτου αυτού του μοντέλου είναι ανενεργό. Επιλέξτε άλλο μοντέλο."
+  en: "This model’s privacy tier is off. Pick another model."
+  es: "El nivel de privacidad de este modelo está desactivado. Elige otro modelo."
+  es-419: "El nivel de privacidad de este modelo está desactivado. Elige otro modelo."
+  es-MX: "El nivel de privacidad de este modelo está desactivado. Elige otro modelo."
+  fa: "سطح حریم خصوصی این مدل خاموش است. مدل دیگری انتخاب کنید."
+  fr: "Le niveau de confidentialité de ce modèle est désactivé. Choisissez un autre modèle."
+  he: "רמת הפרטיות של המודל הזה כבויה. יש לבחור מודל אחר."
+  hi: "इस मॉडल का निजता स्तर बंद है। कोई और मॉडल चुनें।"
+  id: "Tingkat privasi model ini nonaktif. Pilih model lain."
+  it: "Il livello di privacy di questo modello è disattivato. Scegli un altro modello."
+  ja: "このモデルのプライバシー階層はオフです。別のモデルを選んでください。"
+  ko: "이 모델의 개인정보 보호 등급이 꺼져 있습니다. 다른 모델을 선택하세요."
+  nl: "Het privacyniveau van dit model staat uit. Kies een ander model."
+  pl: "Poziom prywatności tego modelu jest wyłączony. Wybierz inny model."
+  pt: "O nível de privacidade deste modelo está desativado. Escolha outro modelo."
+  pt-BR: "O nível de privacidade deste modelo está desativado. Escolha outro modelo."
+  pt-PT: "O nível de privacidade deste modelo está desativado. Escolha outro modelo."
+  ru: "Уровень конфиденциальности этой модели отключён. Выберите другую модель."
+  sv: "Den här modellens integritetsnivå är avstängd. Välj en annan modell."
+  sw: "Kiwango cha faragha cha modeli hii kimezimwa. Chagua modeli nyingine."
+  th: "ระดับความเป็นส่วนตัวของโมเดลนี้ปิดอยู่ เลือกโมเดลอื่น"
+  tr: "Bu modelin gizlilik düzeyi kapalı. Başka bir model seçin."
+  uk: "Рівень конфіденційності цієї моделі вимкнено. Виберіть іншу модель."
+  vi: "Mức riêng tư của mô hình này đang tắt. Hãy chọn mô hình khác."
+  zh: "此模型的隐私级别已关闭。请选择其他模型。"
+  zh-HK: "此模型的私隱級別已關閉。請選擇其他模型。"
