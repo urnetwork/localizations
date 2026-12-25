@@ -2,6 +2,10 @@ description: "Team (TM1), the switch that lets the people of a team run AI agent
 source: "An agent that runs on a member’s own key stops before its next request to a model. Members keep their keys, and can use them again once you turn this on."
 platforms:
   - android
+  - windows
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يتوقف الوكيل الذي يعمل بمفتاح عضو قبل طلبه التالي إلى نموذج. يحتفظ الأعضاء بمفاتيحهم، ويمكنهم استخدامها مجددًا عندما تشغّل هذا الإعداد."
   cs: "Agent, který běží s klíčem člena, se zastaví před dalším požadavkem na model. Klíče členům zůstanou a můžou je znovu použít, až to zapnete."
