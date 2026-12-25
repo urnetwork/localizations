@@ -1,0 +1,15 @@
+description: "As storage_move_wait_session, for several. {count} is how many there are beside {name}, 1 or more."
+source: "This device changes over once these sessions are paused or finished: {name} and {count} more"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: count
+    type: int
+localizations:
+  en: "This device changes over once these sessions are paused or finished: {name} and {count} more"

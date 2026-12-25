@@ -1,0 +1,13 @@
+description: "Under the offer's lines. {button} is the text of the button below it, storage_move_offer_action."
+source: "Nothing goes to URnetwork until you choose “{button}”, and you pay nothing before your settings have arrived. If you stop there, they stay with URnetwork, and your mail, sessions and files stay on this device."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: button
+    type: string
+localizations:
+  en: "Nothing goes to URnetwork until you choose “{button}”, and you pay nothing before your settings have arrived. If you stop there, they stay with URnetwork, and your mail, sessions and files stay on this device."

@@ -1,0 +1,13 @@
+description: "In place of the offer: that device manages a part of the storage and this one doesn't."
+source: "{device} has to allow this device to move some of your files first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} has to allow this device to move some of your files first."

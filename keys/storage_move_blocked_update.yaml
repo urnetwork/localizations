@@ -1,0 +1,14 @@
+description: "In place of the offer: that device runs a version that can't follow the move."
+source: "Update URnetwork on {device} first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Update URnetwork on {device} first."

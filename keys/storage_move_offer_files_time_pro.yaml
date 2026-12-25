@@ -1,0 +1,13 @@
+description: "As storage_move_offer_files_pro, with how long it should take."
+source: "Your mail, sessions and files follow right after. It takes about {duration}, and you can use everything meanwhile."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  en: "Your mail, sessions and files follow right after. It takes about {duration}, and you can use everything meanwhile."

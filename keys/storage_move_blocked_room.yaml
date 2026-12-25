@@ -1,0 +1,13 @@
+description: "In place of the offer: this device's disk is too full."
+source: "Free up {size} on this device first. The move needs the space for a short time."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Free up {size} on this device first. The move needs the space for a short time."

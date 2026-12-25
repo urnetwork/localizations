@@ -1,0 +1,16 @@
+description: "Under storage_move_lost_title. {when} is a date and a time."
+source: "The move stopped halfway, and {device} hasn’t answered since {when}. Only continue if it’s lost or won’t be used again. It will be removed from your network."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: when
+    type: string
+localizations:
+  en: "The move stopped halfway, and {device} hasn’t answered since {when}. Only continue if it’s lost or won’t be used again. It will be removed from your network."

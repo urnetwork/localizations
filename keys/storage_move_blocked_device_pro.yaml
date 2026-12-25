@@ -1,0 +1,16 @@
+description: "As storage_move_blocked_device, for Pro. {button} is storage_move_to_urnetwork."
+source: "Only {device} can move it. Open URnetwork there and choose “{button}” under Storage."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: button
+    type: string
+localizations:
+  en: "Only {device} can move it. Open URnetwork there and choose “{button}” under Storage."

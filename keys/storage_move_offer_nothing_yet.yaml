@@ -1,0 +1,13 @@
+description: "As storage_move_offer_no_charge, for Pro. {button} is storage_move_title."
+source: "Nothing goes to URnetwork until you choose “{button}”."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: button
+    type: string
+localizations:
+  en: "Nothing goes to URnetwork until you choose “{button}”."

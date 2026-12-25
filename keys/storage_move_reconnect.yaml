@@ -1,0 +1,13 @@
+description: "On the second device, while its part runs and at the end. {names} is a list of agents and servers that only this device knew."
+source: "Connect these again afterwards: {names}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "Connect these again afterwards: {names}"

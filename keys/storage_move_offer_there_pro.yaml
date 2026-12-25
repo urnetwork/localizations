@@ -1,0 +1,16 @@
+description: "As storage_move_offer_here_pro, where another device holds the storage."
+source: "Pro includes {included} with URnetwork. Your mail, sessions and files are encrypted so that only your devices can read them. They’re on {device} now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: included
+    type: string
+  - name: device
+    type: string
+localizations:
+  en: "Pro includes {included} with URnetwork. Your mail, sessions and files are encrypted so that only your devices can read them. They’re on {device} now."
