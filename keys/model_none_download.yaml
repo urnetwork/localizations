@@ -3,7 +3,9 @@ source: "Download a model to this device"
 platforms:
   - android
   - apple
+  - linux
   - site
+  - windows
 table: Sidecar
 localizations:
   ar: "تنزيل نموذج إلى هذا الجهاز"
