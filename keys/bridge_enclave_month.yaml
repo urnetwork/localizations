@@ -1,0 +1,43 @@
+description: "Bridge (BR1 and BR2 in DESIGN-UI.md), the person's own private network: their devices and what runs on them. An enclave is a computer in the cloud whose memory is encrypted, where the person's agents keep working. Under New enclave, beside the price per hour: what a tap on it puts aside from the balance at once, for the enclave's month. {amount} is money, such as \"$42.00\"."
+source: "{amount} is set aside for the month"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يُحجز {amount} للشهر"
+  cs: "Na měsíc se odloží {amount}"
+  de: "{amount} werden für den Monat zurückgelegt"
+  el: "Δεσμεύονται {amount} για τον μήνα"
+  en: "{amount} is set aside for the month"
+  es: "Se apartan {amount} para el mes"
+  es-419: "Se apartan {amount} para el mes"
+  es-MX: "Se apartan {amount} para el mes"
+  fa: "{amount} برای یک ماه کنار گذاشته می‌شود"
+  fr: "{amount} sont mis de côté pour le mois"
+  he: "{amount} נשמרים בצד לחודש"
+  hi: "महीने के लिए {amount} अलग रखे जाते हैं"
+  id: "{amount} disisihkan untuk sebulan"
+  it: "{amount} vengono messi da parte per il mese"
+  ja: "1 か月分として {amount} を確保します"
+  ko: "한 달 치로 {amount}을(를) 따로 잡아 둡니다"
+  nl: "{amount} wordt opzijgezet voor de maand"
+  pl: "Na miesiąc odkładane jest {amount}"
+  pt: "São reservados {amount} para o mês"
+  pt-BR: "{amount} ficam reservados para o mês"
+  pt-PT: "São reservados {amount} para o mês"
+  ru: "На месяц откладывается {amount}"
+  sv: "{amount} sätts undan för månaden"
+  sw: "{amount} zinawekwa kando kwa mwezi"
+  th: "กันเงิน {amount} ไว้สำหรับหนึ่งเดือน"
+  tr: "Ay için {amount} ayrılır"
+  uk: "На місяць відкладається {amount}"
+  vi: "{amount} được để riêng cho cả tháng"
+  zh: "为这个月预留 {amount}"
+  zh-HK: "為這個月預留 {amount}"
