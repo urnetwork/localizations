@@ -1,0 +1,11 @@
+description: "A change by the team’s admins that waits for another admin (TM7). A person who holds rights by one of the team’s own roles asked for a recovery code, 12 words that let in their next device, and an Owner or admin has to approve it. Whoever reads this approves it or not; they never see the code. The name of its kind, beside “Change roles” and “Remove a device”."
+source: "Approve a recovery code"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Approve a recovery code"

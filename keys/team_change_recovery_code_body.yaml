@@ -1,0 +1,11 @@
+description: "A change by the team’s admins that waits for another admin (TM7). A person who holds rights by one of the team’s own roles asked for a recovery code, 12 words that let in their next device, and an Owner or admin has to approve it. Whoever reads this approves it or not; they never see the code. Under the person's name, always shown."
+source: "With this code, they can let in their next device. Sign only if they told you themselves that they asked for it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "With this code, they can let in their next device. Sign only if they told you themselves that they asked for it."
