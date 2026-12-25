@@ -1,0 +1,43 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. The app cannot delete the person's account at the website itself, and says so once. A button that opens the website is beside it. {site} is the website's name."
+source: "Your account at {site} is still there. To delete it, open the site first."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "لا يزال حسابك في {site} موجودًا. إذا أردت حذفه، فافتح الموقع أولًا."
+  cs: "Váš účet na {site} zůstane. Pokud ho chcete smazat, otevřete nejdřív web."
+  de: "Dein Konto bei {site} gibt es weiterhin. Wenn du es löschen willst, öffne zuerst die Website."
+  el: "Ο λογαριασμός σας στο {site} υπάρχει ακόμη. Αν θέλετε να τον διαγράψετε, ανοίξτε πρώτα τον ιστότοπο."
+  en: "Your account at {site} is still there. To delete it, open the site first."
+  es: "Tu cuenta en {site} sigue existiendo. Para eliminarla, abre primero el sitio."
+  es-419: "Tu cuenta en {site} sigue existiendo. Para eliminarla, abre primero el sitio."
+  es-MX: "Tu cuenta en {site} sigue existiendo. Para eliminarla, abre primero el sitio."
+  fa: "حساب شما در {site} همچنان باقی است. برای حذف آن، ابتدا وب‌سایت را باز کنید."
+  fr: "Votre compte chez {site} existe toujours. Pour le supprimer, ouvrez d’abord le site."
+  he: "החשבון שלכם ב-{site} עדיין קיים. כדי למחוק אותו, פתחו קודם את האתר."
+  hi: "{site} पर आपका खाता अब भी मौजूद है। उसे मिटाने के लिए पहले साइट खोलें।"
+  id: "Akun Anda di {site} masih ada. Untuk menghapusnya, buka situsnya dulu."
+  it: "Il tuo account su {site} esiste ancora. Per eliminarlo, apri prima il sito."
+  ja: "{site} のアカウントは残っています。削除するには、先にサイトを開いてください。"
+  ko: "{site} 계정은 그대로 남아 있습니다. 삭제하려면 먼저 사이트를 여세요."
+  nl: "Je account bij {site} bestaat nog. Open eerst de site als je het wilt verwijderen."
+  pl: "Twoje konto w {site} nadal istnieje. Aby je usunąć, najpierw otwórz witrynę."
+  pt: "A sua conta em {site} continua a existir. Para a eliminar, abra primeiro o site."
+  pt-BR: "Sua conta em {site} continua existindo. Para excluí-la, abra o site primeiro."
+  pt-PT: "A sua conta em {site} continua a existir. Para a eliminar, abra primeiro o site."
+  ru: "Ваш аккаунт на {site} по-прежнему существует. Чтобы удалить его, сначала откройте сайт."
+  sv: "Ditt konto hos {site} finns kvar. Öppna webbplatsen först om du vill ta bort det."
+  sw: "Akaunti yako ya {site} bado ipo. Ili kuifuta, fungua tovuti kwanza."
+  th: "บัญชีของคุณที่ {site} ยังอยู่ หากต้องการลบ ให้เปิดเว็บไซต์ก่อน"
+  tr: "{site} hesabınız duruyor. Silmek için önce siteyi açın."
+  uk: "Ваш обліковий запис на {site} досі існує. Щоб видалити його, спершу відкрийте сайт."
+  vi: "Tài khoản của bạn tại {site} vẫn còn. Để xóa, hãy mở trang web trước."
+  zh: "你在 {site} 的账户仍然存在。如需删除，请先打开该网站。"
+  zh-HK: "你在 {site} 的帳戶仍然存在。如要刪除，請先開啟該網站。"

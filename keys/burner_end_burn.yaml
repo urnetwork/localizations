@@ -1,0 +1,43 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. One of up to three steps, drawn as a list: what will happen, before it has. {address} is the login's email address."
+source: "Burn {address}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "حرق {address}"
+  cs: "Spálit {address}"
+  de: "{address} verbrennen"
+  el: "Κάψιμο του {address}"
+  en: "Burn {address}"
+  es: "Quemar {address}"
+  es-419: "Quemar {address}"
+  es-MX: "Quemar {address}"
+  fa: "سوزاندن {address}"
+  fr: "Brûler {address}"
+  he: "שריפת {address}"
+  hi: "{address} को बर्न करें"
+  id: "Bakar {address}"
+  it: "Brucia {address}"
+  ja: "{address} を焼却"
+  ko: "{address} 폐기"
+  nl: "{address} verbranden"
+  pl: "Spal {address}"
+  pt: "Queimar {address}"
+  pt-BR: "Queimar {address}"
+  pt-PT: "Queimar {address}"
+  ru: "Сжечь {address}"
+  sv: "Bränn {address}"
+  sw: "Choma {address}"
+  th: "เผา {address}"
+  tr: "{address} adresini yak"
+  uk: "Спалити {address}"
+  vi: "Đốt {address}"
+  zh: "销毁 {address}"
+  zh-HK: "銷毀 {address}"
