@@ -1,0 +1,38 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): the id the same name was signed as before."
+source: "Before: {id}"
+platforms:
+  - android
+placeholders:
+  - name: id
+    type: string
+localizations:
+  ar: "سابقًا: {id}"
+  cs: "Dříve: {id}"
+  de: "Vorher: {id}"
+  el: "Πριν: {id}"
+  en: "Before: {id}"
+  es: "Antes: {id}"
+  es-419: "Antes: {id}"
+  es-MX: "Antes: {id}"
+  fa: "پیش‌تر: {id}"
+  fr: "Avant : {id}"
+  he: "קודם: {id}"
+  hi: "पहले: {id}"
+  id: "Sebelumnya: {id}"
+  it: "Prima: {id}"
+  ja: "以前：{id}"
+  ko: "이전: {id}"
+  nl: "Eerder: {id}"
+  pl: "Wcześniej: {id}"
+  pt: "Antes: {id}"
+  pt-BR: "Antes: {id}"
+  pt-PT: "Antes: {id}"
+  ru: "Раньше: {id}"
+  sv: "Tidigare: {id}"
+  sw: "Awali: {id}"
+  th: "ก่อนหน้านี้: {id}"
+  tr: "Önce: {id}"
+  uk: "Раніше: {id}"
+  vi: "Trước đây: {id}"
+  zh: "之前：{id}"
+  zh-HK: "之前：{id}"
