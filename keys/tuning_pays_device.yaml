@@ -3,6 +3,7 @@ source: "The model runs on {device}, so its calls cost nothing."
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: device
     type: string

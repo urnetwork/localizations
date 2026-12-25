@@ -3,6 +3,7 @@ source: "{device} isn’t answering. It may have been done anyway. Look at it ag
 platforms:
   - android
   - site
+  - windows
 placeholders:
   - name: device
     type: string
