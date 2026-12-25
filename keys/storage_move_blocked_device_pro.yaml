@@ -1,0 +1,45 @@
+description: "As storage_move_blocked_device, for Pro. {button} is storage_move_to_urnetwork."
+source: "Only {device} can move it. Open URnetwork there and choose “{button}” under Storage."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: button
+    type: string
+localizations:
+  ar: "لا يستطيع نقلها إلا {device}. افتح URnetwork هناك واختر «{button}» ضمن التخزين."
+  cs: "Přesunout ho může jen zařízení {device}. Otevřete tam URnetwork a v části Úložiště zvolte „{button}“."
+  de: "Nur {device} kann ihn verschieben. Öffne URnetwork dort und wähle unter „Speicher“ die Option „{button}“."
+  el: "Μόνο η συσκευή {device} μπορεί να τον μετακινήσει. Ανοίξτε εκεί το URnetwork και επιλέξτε «{button}» στην ενότητα Χώρος αποθήκευσης."
+  en: "Only {device} can move it. Open URnetwork there and choose “{button}” under Storage."
+  es: "Solo {device} puede moverlo. Abre URnetwork allí y elige «{button}» en Almacenamiento."
+  es-419: "Solo {device} puede moverlo. Abre URnetwork allí y elige «{button}» en Almacenamiento."
+  es-MX: "Solo {device} puede moverlo. Abre URnetwork allí y elige «{button}» en Almacenamiento."
+  fa: "فقط {device} می‌تواند آن را منتقل کند. URnetwork را آنجا باز کنید و در بخش ذخیره‌سازی «{button}» را انتخاب کنید."
+  fr: "Seul l’appareil {device} peut le déplacer. Ouvrez-y URnetwork et choisissez « {button} » sous Stockage."
+  he: "רק המכשיר {device} יכול להעביר אותו. פתחו שם את URnetwork ובחרו ”{button}“ תחת ’אחסון‘."
+  hi: "इसे केवल {device} ले जा सकता है। वहाँ URnetwork खोलें और स्टोरेज में “{button}” चुनें।"
+  id: "Hanya {device} yang bisa memindahkannya. Buka URnetwork di sana dan pilih “{button}” di bagian Penyimpanan."
+  it: "Solo {device} può spostarlo. Apri URnetwork lì e scegli “{button}” in Spazio di archiviazione."
+  ja: "移動できるのは {device} だけです。そのデバイスで URnetwork を開き、「ストレージ」で「{button}」を選んでください。"
+  ko: "{device}에서만 옮길 수 있습니다. 그 기기에서 URnetwork를 열고 저장소에서 ‘{button}’을(를) 선택하세요."
+  nl: "Alleen {device} kan de opslag verplaatsen. Open URnetwork daar en kies ‘{button}’ bij Opslag."
+  pl: "Może ją przenieść tylko urządzenie {device}. Otwórz tam URnetwork i wybierz „{button}” w sekcji Pamięć."
+  pt: "Só {device} o pode mover. Abra a URnetwork aí e escolha “{button}” em Armazenamento."
+  pt-BR: "Só {device} pode movê-lo. Abra a URnetwork lá e escolha “{button}” em Armazenamento."
+  pt-PT: "Só {device} o pode mover. Abra a URnetwork aí e escolha “{button}” em Armazenamento."
+  ru: "Перенести его может только устройство {device}. Откройте там URnetwork и выберите «{button}» в разделе «Хранилище»."
+  sv: "Bara {device} kan flytta den. Öppna URnetwork där och välj ”{button}” under Lagring."
+  sw: "Ni {device} pekee kinachoweza kuihamisha. Fungua URnetwork huko na uchague “{button}” chini ya Hifadhi."
+  th: "ย้ายได้จาก {device} เท่านั้น เปิด URnetwork ที่อุปกรณ์นั้นแล้วเลือก “{button}” ในส่วนพื้นที่จัดเก็บ"
+  tr: "Onu yalnızca {device} taşıyabilir. Orada URnetwork’ü açın ve Depolama altında “{button}” seçeneğini seçin."
+  uk: "Перенести його може лише пристрій {device}. Відкрийте там URnetwork і виберіть «{button}» у розділі «Сховище»."
+  vi: "Chỉ {device} mới chuyển được. Hãy mở URnetwork ở đó và chọn “{button}” trong mục Bộ nhớ."
+  zh: "只有 {device} 能移动它。请在那里打开 URnetwork，在“存储”下选择“{button}”。"
+  zh-HK: "只有 {device} 能移動它。請在那裏開啟 URnetwork，在「儲存空間」下選擇「{button}」。"
