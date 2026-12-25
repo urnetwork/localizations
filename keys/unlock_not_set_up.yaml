@@ -2,6 +2,8 @@ description: "Burner on Windows, Linux and the Mac (DESIGN-UI.md B6, B8). A line
 source: "Your account on this computer has no password to unlock with. Set one in the system’s settings, then try again."
 platforms:
   - apple
+  - windows
+  - linux
 table: Sidecar
 localizations:
   ar: "ليس لحسابك على هذا الكمبيوتر كلمة مرور لفتح القفل بها. عيّن كلمة مرور في إعدادات النظام ثم حاول مرة أخرى."
