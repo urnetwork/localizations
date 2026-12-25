@@ -3,6 +3,8 @@ source: "The check on this device didn’t pass. Your agent can ask again."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لم ينجح التحقق على هذا الجهاز. يمكن لوكيلك أن يطلب مرة أخرى."

@@ -1,0 +1,42 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): after more seats were paid for."
+source: "Seats now: {count}"
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "المقاعد الآن: {count}"
+  cs: "Místa teď: {count}"
+  de: "Plätze jetzt: {count}"
+  el: "Θέσεις τώρα: {count}"
+  en: "Seats now: {count}"
+  es: "Plazas ahora: {count}"
+  es-419: "Plazas ahora: {count}"
+  es-MX: "Plazas ahora: {count}"
+  fa: "جایگاه‌ها اکنون: {count}"
+  fr: "Places maintenant : {count}"
+  he: "מקומות עכשיו: {count}"
+  hi: "अब सीटें: {count}"
+  id: "Kursi sekarang: {count}"
+  it: "Posti ora: {count}"
+  ja: "現在の席数: {count}"
+  ko: "현재 좌석: {count}"
+  nl: "Plaatsen nu: {count}"
+  pl: "Miejsca teraz: {count}"
+  pt: "Lugares agora: {count}"
+  pt-BR: "Lugares agora: {count}"
+  pt-PT: "Lugares agora: {count}"
+  ru: "Мест сейчас: {count}"
+  sv: "Platser nu: {count}"
+  sw: "Nafasi sasa: {count}"
+  th: "ที่นั่งตอนนี้: {count}"
+  tr: "Şu an koltuk: {count}"
+  uk: "Місць зараз: {count}"
+  vi: "Số chỗ hiện tại: {count}"
+  zh: "现在的席位：{count}"
+  zh-HK: "現在的席位：{count}"

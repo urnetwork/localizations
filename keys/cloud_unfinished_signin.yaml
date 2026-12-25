@@ -1,0 +1,42 @@
+description: "In place of cloud_unfinished_line once a delete was refused for lack of a sign-in, beside a button that signs in: part of it may be gone already. cloud is the cloud's name, Google Cloud or AWS."
+source: "Sign in to {cloud} to delete all of it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "سجّل الدخول إلى {cloud} لحذفه بالكامل."
+  cs: "Přihlaste se do {cloud}, aby se smazala celá."
+  de: "Melde dich bei {cloud} an, um sie ganz zu löschen."
+  el: "Συνδέσου στο {cloud} για να διαγραφεί ολόκληρος."
+  en: "Sign in to {cloud} to delete all of it."
+  es: "Inicia sesión en {cloud} para eliminarlo por completo."
+  es-419: "Inicia sesión en {cloud} para eliminarlo por completo."
+  es-MX: "Inicia sesión en {cloud} para eliminarlo por completo."
+  fa: "برای حذف کامل آن، وارد {cloud} شوید."
+  fr: "Connectez-vous à {cloud} pour la supprimer entièrement."
+  he: "יש להתחבר אל {cloud} כדי למחוק את כולה."
+  hi: "इसे पूरी तरह हटाने के लिए {cloud} में साइन इन करें।"
+  id: "Masuk ke {cloud} untuk menghapus semuanya."
+  it: "Accedi a {cloud} per eliminarla del tutto."
+  ja: "すべて削除するには {cloud} にサインインしてください。"
+  ko: "모두 삭제하려면 {cloud}에 로그인하세요."
+  nl: "Log in bij {cloud} om hem helemaal te verwijderen."
+  pl: "Zaloguj się do {cloud}, aby usunąć ją w całości."
+  pt: "Inicie sessão em {cloud} para o eliminar por completo."
+  pt-BR: "Entre no {cloud} para excluí-lo por completo."
+  pt-PT: "Inicie sessão em {cloud} para o eliminar por completo."
+  ru: "Войдите в {cloud}, чтобы удалить его полностью."
+  sv: "Logga in på {cloud} för att ta bort hela."
+  sw: "Ingia kwenye {cloud} ili uifute yote."
+  th: "ลงชื่อเข้าใช้ {cloud} เพื่อลบทั้งหมด"
+  tr: "Tamamını silmek için {cloud} oturumu açın."
+  uk: "Увійдіть у {cloud}, щоб видалити його повністю."
+  vi: "Đăng nhập {cloud} để xóa toàn bộ."
+  zh: "登录 {cloud} 以将其全部删除。"
+  zh-HK: "登入 {cloud} 以將其全部刪除。"

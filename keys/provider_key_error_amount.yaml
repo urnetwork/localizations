@@ -3,6 +3,10 @@ source: "Enter an amount in dollars, such as 4.50."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "أدخل مبلغًا بالدولار، مثل 4.50."
   cs: "Zadejte částku v dolarech, například 4.50."

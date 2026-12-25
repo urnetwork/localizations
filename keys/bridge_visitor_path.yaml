@@ -1,7 +1,11 @@
 description: "Bridge, a public name's sign-in (BR5). Label of the field that adds a path of the site, such as /admin."
 source: "Path, such as /admin"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "المسار، مثل ‎/admin"
   cs: "Cesta, například /admin"

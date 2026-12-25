@@ -1,0 +1,43 @@
+description: "Android Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. How long the address stays up, or something is allowed."
+source: "Until {time}"
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "حتى {time}"
+  cs: "Do {time}"
+  de: "Bis {time}"
+  el: "Έως {time}"
+  en: "Until {time}"
+  es: "Hasta {time}"
+  es-419: "Hasta {time}"
+  es-MX: "Hasta {time}"
+  fa: "تا {time}"
+  fr: "Jusqu’à {time}"
+  he: "עד {time}"
+  hi: "{time} तक"
+  id: "Hingga {time}"
+  it: "Fino a {time}"
+  ja: "{time} まで"
+  ko: "{time}까지"
+  nl: "Tot {time}"
+  pl: "Do {time}"
+  pt: "Até {time}"
+  pt-BR: "Até {time}"
+  pt-PT: "Até {time}"
+  ru: "До {time}"
+  sv: "Till {time}"
+  sw: "Hadi {time}"
+  th: "จนถึง {time}"
+  tr: "Bitiş: {time}"
+  uk: "До {time}"
+  vi: "Đến {time}"
+  zh: "到 {time} 为止"
+  zh-HK: "直至 {time}"

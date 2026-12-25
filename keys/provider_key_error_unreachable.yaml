@@ -2,7 +2,14 @@ description: "When the provider, or the web address the person entered, didn't a
 source: "Couldn’t reach {provider}."
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "تعذّر الوصول إلى {provider}."
   cs: "{provider} není dostupný."

@@ -3,6 +3,10 @@ source: "Device’s access ended"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "انتهى وصول جهاز"
   cs: "Přístup zařízení ukončen"

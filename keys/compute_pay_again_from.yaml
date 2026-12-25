@@ -3,6 +3,10 @@ source: "You can pay again from {time}."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: time
     type: string

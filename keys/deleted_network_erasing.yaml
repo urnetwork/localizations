@@ -1,8 +1,12 @@
-description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. In place of its text and buttons while the data and keys are being erased from this device."
+description: "The page a device shows in place of the sign-in screen after the person's account, or a Team they were in, was deleted (on another device, or by the Team's Owner). This device still keeps that network's data and keys, and the person can erase them here. In place of its text and buttons while the data and keys are being erased from this device. On a computer also at the end of the dialog that deletes the account."
 source: "Erasing…"
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
 localizations:
   ar: "جارٍ المسح…"
   cs: "Maže se…"

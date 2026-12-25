@@ -3,6 +3,10 @@ source: "Policy"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "السياسة"
   cs: "Pravidla"

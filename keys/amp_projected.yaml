@@ -3,6 +3,10 @@ source: "{amount}, projected"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: amount
     type: string

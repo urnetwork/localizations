@@ -1,0 +1,41 @@
+description: "Settings > Privacy, the approval key: a key in the phone itself that confirms what the person approves, after their face, finger or passcode. How long a key signs. {date} is a date."
+source: "Works until {date}."
+platforms:
+  - linux
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يعمل حتى {date}."
+  cs: "Platí do {date}."
+  de: "Gilt bis {date}."
+  el: "Ισχύει έως {date}."
+  en: "Works until {date}."
+  es: "Funciona hasta el {date}."
+  es-419: "Funciona hasta el {date}."
+  es-MX: "Funciona hasta el {date}."
+  fa: "تا {date} کار می‌کند."
+  fr: "Valable jusqu’au {date}."
+  he: "פועל עד {date}."
+  hi: "{date} तक काम करेगी।"
+  id: "Berlaku hingga {date}."
+  it: "Valida fino al {date}."
+  ja: "{date}まで有効です。"
+  ko: "{date}까지 작동합니다."
+  nl: "Werkt tot {date}."
+  pl: "Działa do {date}."
+  pt: "Funciona até {date}."
+  pt-BR: "Funciona até {date}."
+  pt-PT: "Funciona até {date}."
+  ru: "Действует до {date}."
+  sv: "Gäller till {date}."
+  sw: "Unafanya kazi hadi {date}."
+  th: "ใช้ได้ถึง {date}"
+  tr: "Geçerlilik sonu: {date}."
+  uk: "Діє до {date}."
+  vi: "Dùng được đến {date}."
+  zh: "有效期至 {date}。"
+  zh-HK: "有效期至 {date}。"

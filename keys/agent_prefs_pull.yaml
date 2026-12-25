@@ -2,6 +2,10 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Pull request"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "طلب سحب"
   cs: "Pull request"

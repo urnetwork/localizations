@@ -2,6 +2,14 @@ description: "An answer of a run that stopped at the limit the provider has for 
 source: "Raise it at {provider}"
 platforms:
   - android
+  - apple
+  - windows
+  - site
+  - linux
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "ارفعه لدى {provider}"
   cs: "Zvýšit ho u {provider}"

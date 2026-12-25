@@ -2,6 +2,10 @@ description: "T34 Agents settings beside exact counts from a folder that uses pe
 source: "This folder is rescanned periodically."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يُعاد فحص هذا المجلد دوريًا."
   cs: "Tato složka se pravidelně znovu prohledává."

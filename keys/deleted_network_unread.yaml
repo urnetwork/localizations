@@ -3,6 +3,10 @@ source: "{count} sessions here couldn’t be checked for unsaved work. If they h
 platforms:
   - android
   - site
+  - apple
+  - windows
+  - linux
+table: Sidecar
 placeholders:
   - name: count
     type: int

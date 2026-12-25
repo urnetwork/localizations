@@ -3,6 +3,10 @@ source: "Input, in dollars per million tokens"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "الإدخال، بالدولار لكل مليون رمز"
   cs: "Vstup, v dolarech za milion tokenů"

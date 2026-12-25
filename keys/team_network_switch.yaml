@@ -3,6 +3,10 @@ source: "Switch network"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تبديل الشبكة"
   cs: "Přepnout síť"

@@ -3,6 +3,10 @@ source: "Reachable"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يمكن الوصول إليه"
   cs: "Dostupný"

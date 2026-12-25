@@ -3,6 +3,10 @@ source: "The address must start with https://."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يجب أن يبدأ العنوان بـ https://."
   cs: "Adresa musí začínat https://."

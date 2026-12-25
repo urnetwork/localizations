@@ -3,6 +3,10 @@ source: "Start a stopped one"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تشغيل واحد متوقف"
   cs: "Znovu spustit zastavenou"

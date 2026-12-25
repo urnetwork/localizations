@@ -3,6 +3,10 @@ source: "Mail"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "البريد"
   cs: "Pošta"

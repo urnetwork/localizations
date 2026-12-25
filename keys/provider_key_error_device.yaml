@@ -3,6 +3,10 @@ source: "This device can’t change provider keys. Use another of your devices."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لا يمكن لهذا الجهاز تغيير مفاتيح المزوّدين. استخدم جهازًا آخر من أجهزتك."
   cs: "Toto zařízení nemůže měnit klíče poskytovatelů. Použijte jiné ze svých zařízení."

@@ -3,6 +3,10 @@ source: "The app receives a bearer JWT with the visitor’s user ID, network ID 
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يتلقى التطبيق رمز JWT للحامل يضم معرّف المستخدم الزائر ومعرّف شبكته واسمها ومعرّف العميل إن وُجد."
   cs: "Aplikace obdrží JWT typu bearer s ID uživatele návštěvníka, ID a názvem sítě a případně ID klienta."

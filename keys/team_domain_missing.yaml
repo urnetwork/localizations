@@ -3,6 +3,10 @@ source: "DNS records not found yet"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "لم يُعثر على سجلات DNS بعد"
   cs: "Záznamy DNS zatím nenalezeny"

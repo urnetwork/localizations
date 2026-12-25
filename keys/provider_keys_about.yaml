@@ -3,6 +3,10 @@ source: "Your agents can use models with your own key from a provider. The provi
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يمكن لوكلائك استخدام النماذج بمفتاحك الخاص لدى أحد المزوّدين. يحاسبك المزوّد، ولا يُستخدم رصيد الحوسبة لديك."
   cs: "Vaši agenti mohou používat modely s vaším vlastním klíčem od poskytovatele. Účtuje vám poskytovatel a váš výpočetní zůstatek se nepoužije."

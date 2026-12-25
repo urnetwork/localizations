@@ -1,0 +1,42 @@
+description: "The Team plan (A4 in DESIGN-UI.md): said before the payment for a year, whose transfer stops at the team's data. {price} is money, such as $3. Keep TiB as it is."
+source: "When the team’s data for the month is used up, transfer stops until the next month. With the monthly plan it goes on, at {price} a TiB."
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "عند استهلاك بيانات الفريق لهذا الشهر، يتوقف النقل حتى الشهر التالي. مع الخطة الشهرية يستمر بسعر {price} لكل TiB."
+  cs: "Až tým vyčerpá data na daný měsíc, přenos se zastaví do dalšího měsíce. S měsíčním tarifem pokračuje za {price} za TiB."
+  de: "Wenn die Daten des Teams für den Monat aufgebraucht sind, stoppt die Übertragung bis zum nächsten Monat. Mit dem Monatstarif geht sie für {price} pro TiB weiter."
+  el: "Όταν εξαντληθούν τα δεδομένα της ομάδας για τον μήνα, η μεταφορά σταματά μέχρι τον επόμενο μήνα. Με το μηνιαίο πρόγραμμα συνεχίζεται με {price} ανά TiB."
+  en: "When the team’s data for the month is used up, transfer stops until the next month. With the monthly plan it goes on, at {price} a TiB."
+  es: "Cuando se agotan los datos del equipo para el mes, la transferencia se detiene hasta el mes siguiente. Con el plan mensual continúa, a {price} por TiB."
+  es-419: "Cuando se agotan los datos del equipo para el mes, la transferencia se detiene hasta el mes siguiente. Con el plan mensual continúa, a {price} por TiB."
+  es-MX: "Cuando se agotan los datos del equipo para el mes, la transferencia se detiene hasta el mes siguiente. Con el plan mensual continúa, a {price} por TiB."
+  fa: "وقتی دادهٔ ماهانهٔ تیم تمام شود، انتقال تا ماه بعد متوقف می‌شود. با طرح ماهانه، انتقال با قیمت {price} برای هر TiB ادامه می‌یابد."
+  fr: "Quand les données du mois de l’équipe sont épuisées, le transfert s’arrête jusqu’au mois suivant. Avec le forfait mensuel, il continue, à {price} par TiB."
+  he: "כשנתוני הצוות לחודש נגמרים, ההעברה נעצרת עד החודש הבא. במסלול החודשי היא נמשכת, במחיר {price} ל־TiB."
+  hi: "महीने का टीम डेटा खत्म होने पर ट्रांसफ़र अगले महीने तक रुक जाता है। मासिक प्लान में यह {price} प्रति TiB पर जारी रहता है।"
+  id: "Jika data tim untuk bulan ini habis, transfer berhenti sampai bulan berikutnya. Dengan paket bulanan, transfer berlanjut seharga {price} per TiB."
+  it: "Quando i dati del team per il mese sono finiti, il trasferimento si ferma fino al mese successivo. Con il piano mensile continua, a {price} per TiB."
+  ja: "チームのその月のデータを使い切ると、翌月まで転送が止まります。月払いのプランなら、1 TiB あたり {price} で続けられます。"
+  ko: "팀의 이번 달 데이터를 모두 쓰면 다음 달까지 전송이 중단됩니다. 월간 요금제에서는 TiB당 {price}로 계속됩니다."
+  nl: "Als de data van het team voor de maand op is, stopt de overdracht tot de volgende maand. Met het maandabonnement gaat die door, voor {price} per TiB."
+  pl: "Gdy zespół zużyje dane na dany miesiąc, transfer zatrzyma się do następnego miesiąca. W planie miesięcznym trwa dalej, po {price} za TiB."
+  pt: "Quando os dados da equipa para o mês se esgotam, a transferência para até ao mês seguinte. No plano mensal continua, a {price} por TiB."
+  pt-BR: "Quando os dados da equipe para o mês acabam, a transferência para até o mês seguinte. No plano mensal ela continua, a {price} por TiB."
+  pt-PT: "Quando os dados da equipa para o mês se esgotam, a transferência para até ao mês seguinte. No plano mensal continua, a {price} por TiB."
+  ru: "Когда месячный объём данных команды закончится, передача остановится до следующего месяца. С помесячным тарифом она продолжится: {price} за TiB."
+  sv: "När teamets data för månaden är slut stoppas överföringen till nästa månad. Med månadsabonnemanget fortsätter den, för {price} per TiB."
+  sw: "Data ya timu ya mwezi ikiisha, uhamishaji unasimama hadi mwezi unaofuata. Kwa mpango wa kila mwezi unaendelea, kwa {price} kwa kila TiB."
+  th: "เมื่อใช้ข้อมูลของทีมสำหรับเดือนนั้นหมด การรับส่งข้อมูลจะหยุดจนถึงเดือนถัดไป หากเป็นแพ็กเกจรายเดือน จะใช้ต่อได้ในราคา {price} ต่อ TiB"
+  tr: "Takımın o aya ait verisi bitince aktarım bir sonraki aya kadar durur. Aylık planda TiB başına {price} karşılığında devam eder."
+  uk: "Коли місячний обсяг даних команди закінчиться, передавання зупиниться до наступного місяця. З помісячним планом воно триватиме: {price} за TiB."
+  vi: "Khi dùng hết dữ liệu tháng của nhóm, việc truyền dữ liệu sẽ dừng đến tháng sau. Với gói theo tháng, việc truyền vẫn tiếp tục với giá {price} mỗi TiB."
+  zh: "团队当月流量用完后，传输会停止，直到下个月。按月付费的套餐可以继续使用，每 TiB {price}。"
+  zh-HK: "團隊當月的數據用完後，傳輸會停止，直至下個月。按月付費的計劃可以繼續使用，每 TiB {price}。"

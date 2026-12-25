@@ -2,6 +2,7 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "{domain} accepts messages only up to {cap} from your devices, and this one is {size}. Send {domain} a smaller message; your other recipients aren’t affected."
 platforms:
   - android
+  - linux
   - windows
   - site
   - apple

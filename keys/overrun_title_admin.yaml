@@ -2,6 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{provider} charged past a budget"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: provider
     type: string

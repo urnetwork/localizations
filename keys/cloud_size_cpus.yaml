@@ -2,6 +2,10 @@ description: "A cloud machine's size by its number of virtual processors."
 source: "{count} vCPU"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: count
     type: int

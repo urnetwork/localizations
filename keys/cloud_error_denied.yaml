@@ -2,6 +2,10 @@ description: "Cloud setup stopped: the person denied the new machine."
 source: "You denied this machine."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لقد رفضت هذا الجهاز."
   cs: "Tento stroj jste zamítli."

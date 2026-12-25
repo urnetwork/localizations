@@ -1,7 +1,11 @@
 description: "Bridge, a public name's sign-in (BR5). Under the question whether to save."
 source: "Visitors get the new rules at once."
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يحصل الزوار على القواعد الجديدة فورًا."
   cs: "Pro návštěvníky začnou nová pravidla platit hned."

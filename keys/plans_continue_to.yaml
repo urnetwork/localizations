@@ -3,6 +3,10 @@ source: "Continue to {company}"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: company
     type: string

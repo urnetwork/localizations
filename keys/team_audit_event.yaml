@@ -3,6 +3,10 @@ source: "Event"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الحدث"
   cs: "Událost"

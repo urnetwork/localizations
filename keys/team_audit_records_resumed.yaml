@@ -3,6 +3,10 @@ source: "DNS records resumed"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "استُؤنفت سجلات DNS"
   cs: "Záznamy DNS obnoveny"

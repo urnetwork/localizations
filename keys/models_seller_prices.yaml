@@ -1,6 +1,7 @@
 description: "The model page (T48 in DESIGN-UI.md), under the switch \"Any verified seller\": {input} for the text the model reads and {output} for the text it writes, each a dollar amount such as \"$0.03\", is what the seller with the lowest price asks for a million tokens. {count} is how many verified sellers offer the model now, never fewer than 2."
 source: "From {input} in / {output} out per M at {count} verified sellers"
 platforms:
+  - linux
   - android
   - apple
   - windows

@@ -3,6 +3,10 @@ source: "Port map"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تعيين المنفذ"
   cs: "Mapování portu"

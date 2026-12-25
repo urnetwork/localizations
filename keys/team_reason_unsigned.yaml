@@ -3,6 +3,10 @@ source: "Needs a device that can approve changes."
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "يتطلب جهازًا يمكنه الموافقة على التغييرات."
   cs: "Vyžaduje zařízení, které může schvalovat změny."

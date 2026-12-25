@@ -2,7 +2,11 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "2. Open the SSH keys page of your account at the host."
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
 localizations:
   ar: "2. افتح صفحة مفاتيح SSH في حسابك على الخادم."
   cs: "2. Na serveru otevřete ve svém účtu stránku s klíči SSH."

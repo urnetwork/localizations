@@ -1,8 +1,12 @@
 description: "Team. What the person confirmed was no longer true, so nothing was done."
 source: "Something changed, so nothing was done. Check it again."
 platforms:
+  - linux
   - android
   - site
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تغيّر شيء ما، لذلك لم يُنفَّذ أي إجراء. تحقّق منه مجددًا."
   cs: "Něco se změnilo, takže se nic nestalo. Zkontrolujte to znovu."

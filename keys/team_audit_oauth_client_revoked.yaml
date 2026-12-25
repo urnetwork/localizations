@@ -3,6 +3,10 @@ source: "OAuth client revoked"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "أُلغي عميل OAuth"
   cs: "Klient OAuth zneplatněn"

@@ -2,6 +2,10 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Cached the 
 source: "Cached {share} · {writes} tokens written to cache"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: share
     type: string

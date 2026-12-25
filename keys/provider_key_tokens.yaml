@@ -2,7 +2,16 @@ description: "Under a model in a key's usage. {input} and {output} are numbers o
 source: "{input} tokens in · {output} out"
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: input
+    type: string
+  - name: output
+    type: string
 localizations:
   ar: "{input} رمز إدخال، {output} رمز إخراج"
   cs: "{input} tokenů vstup · {output} výstup"

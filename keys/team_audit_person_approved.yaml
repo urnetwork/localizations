@@ -3,6 +3,10 @@ source: "Person approved"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تمت الموافقة على شخص"
   cs: "Osoba schválena"

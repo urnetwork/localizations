@@ -2,6 +2,10 @@ description: "The cloud machines page, or one machine's, when it could not be re
 source: "Your cloud machines couldn’t be read."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة أجهزتك السحابية."
   cs: "Vaše cloudové stroje se nepodařilo načíst."

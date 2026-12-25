@@ -378,11 +378,17 @@ export function lowerAndroid(text, k) {
 	}, escapePrintfPercent);
 }
 
+/** Whether a text says the one value it is given more than once: "{provider}
+ *  sees it. {provider} keeps it." Each place then names the value, or the
+ *  formatter takes a second value that nobody gave. */
+const repeatsItsOne = (text, names) => names.length === 1 && text.split(`{${names[0]}}`).length > 2;
+
 export function lowerApple(text, k) {
 	const names = k.placeholders.map((p) => p.name);
 	// a key looked up by id is formatted by its placeholders' types alone
 	const convs = isAppleKeyedById(k) ? [] : appleConversions(k);
-	const positional = names.length > 1;   // xcode positionalises multi-arg values
+	// xcode positionalises multi-arg values
+	const positional = names.length > 1 || (isAppleKeyedById(k) && repeatsItsOne(text, names));
 	return substitute(text, names, (i) => {
 		const conv = convs[i] || { string: "@", int: "lld", float: "lf" }[k.placeholders[i].type];
 		const prec = /^\d+$/.test(String(k.placeholders[i].precision ?? "")) && !convs[i]
@@ -392,10 +398,11 @@ export function lowerApple(text, k) {
 }
 
 /** C++ std::format: a single argument is `{}`, several are indexed so that a
- *  translation may reorder them. */
+ *  translation may reorder them, and so is one that the text says twice. */
 export function lowerCpp(text, k) {
 	const names = k.placeholders.map((p) => p.name);
-	return substitute(text, names, (i) => (names.length > 1 ? `{${i}}` : "{}"));
+	const indexed = names.length > 1 || repeatsItsOne(text, names);
+	return substitute(text, names, (i) => (indexed ? `{${i}}` : "{}"));
 }
 
 // ------------------------------------------------------------------ escaping

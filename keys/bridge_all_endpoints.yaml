@@ -1,7 +1,11 @@
 description: "Account Bridge endpoint and device controls. All endpoints on this device"
 source: "All endpoints on this device"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "جميع نقاط النهاية على هذا الجهاز"
   cs: "Všechny koncové body tohoto zařízení"

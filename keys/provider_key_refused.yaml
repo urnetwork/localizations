@@ -2,7 +2,14 @@ description: "The provider didn't accept the person's key. {provider} is a compa
 source: "{provider} refused this key."
 platforms:
   - android
+  - apple
+  - windows
   - site
+  - linux
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "رفض {provider} هذا المفتاح."
   cs: "{provider} tento klíč odmítl."

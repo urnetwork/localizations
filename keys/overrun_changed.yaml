@@ -3,6 +3,10 @@ source: "The provider changed or the choice couldn’t be verified. Review it ag
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تغير الموفر أو تعذر التحقق من الاختيار. راجعه مجددًا."
   cs: "Poskytovatel se změnil nebo volbu nelze ověřit. Zkontrolujte ji znovu."

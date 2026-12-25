@@ -2,6 +2,10 @@ description: "A step of making a cloud machine: it joins the person's network."
 source: "Join your network"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "الانضمام إلى شبكتك"
   cs: "Připojení k vaší síti"

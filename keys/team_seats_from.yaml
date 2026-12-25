@@ -1,0 +1,44 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): how many the team has from the next period on. {date} is a date, such as 24 January."
+source: "Seats from {date}: {count}"
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "المقاعد من {date}: {count}"
+  cs: "Místa od {date}: {count}"
+  de: "Plätze ab {date}: {count}"
+  el: "Θέσεις από {date}: {count}"
+  en: "Seats from {date}: {count}"
+  es: "Plazas desde el {date}: {count}"
+  es-419: "Plazas desde el {date}: {count}"
+  es-MX: "Plazas desde el {date}: {count}"
+  fa: "جایگاه‌ها از {date}: {count}"
+  fr: "Places à partir du {date} : {count}"
+  he: "מקומות החל מ־{date}: {count}"
+  hi: "{date} से सीटें: {count}"
+  id: "Kursi mulai {date}: {count}"
+  it: "Posti dal {date}: {count}"
+  ja: "{date} からの席数: {count}"
+  ko: "{date}부터 좌석: {count}"
+  nl: "Plaatsen vanaf {date}: {count}"
+  pl: "Miejsca od {date}: {count}"
+  pt: "Lugares a partir de {date}: {count}"
+  pt-BR: "Lugares a partir de {date}: {count}"
+  pt-PT: "Lugares a partir de {date}: {count}"
+  ru: "Мест с {date}: {count}"
+  sv: "Platser från {date}: {count}"
+  sw: "Nafasi kuanzia {date}: {count}"
+  th: "ที่นั่งตั้งแต่ {date}: {count}"
+  tr: "{date} tarihinden itibaren koltuk: {count}"
+  uk: "Місць з {date}: {count}"
+  vi: "Số chỗ từ {date}: {count}"
+  zh: "{date} 起的席位：{count}"
+  zh-HK: "{date} 起的席位：{count}"

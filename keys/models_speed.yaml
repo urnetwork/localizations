@@ -2,6 +2,10 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models th
 source: "About {rate} tokens a second on {device}"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: rate
     type: int

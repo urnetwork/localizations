@@ -1,0 +1,44 @@
+description: "One role of a team (TM6 in DESIGN-UI.md), a page that only shows. A group (people) and a tag (devices) of the policy have a page like it, but are never called a role. Under the rules: only the first few of them stand here. Both are numbers."
+source: "The first {shown} of {total} rules"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: shown
+    type: string
+  - name: total
+    type: string
+localizations:
+  ar: "أول {shown} من {total} من القواعد"
+  cs: "Prvních {shown} z {total} pravidel"
+  de: "Die ersten {shown} von {total} Regeln"
+  el: "Οι πρώτοι {shown} από {total} κανόνες"
+  en: "The first {shown} of {total} rules"
+  es: "Las primeras {shown} de {total} reglas"
+  es-419: "Las primeras {shown} de {total} reglas"
+  es-MX: "Las primeras {shown} de {total} reglas"
+  fa: "{shown} قانون اول از {total}"
+  fr: "Les {shown} premières règles sur {total}"
+  he: "{shown} הכללים הראשונים מתוך {total}"
+  hi: "{total} में से पहले {shown} नियम"
+  id: "{shown} aturan pertama dari {total}"
+  it: "Le prime {shown} regole su {total}"
+  ja: "{total} 件中、最初の {shown} 件のルール"
+  ko: "규칙 {total}개 중 처음 {shown}개"
+  nl: "De eerste {shown} van {total} regels"
+  pl: "Pierwsze {shown} z {total} reguł"
+  pt: "As primeiras {shown} de {total} regras"
+  pt-BR: "As primeiras {shown} de {total} regras"
+  pt-PT: "As primeiras {shown} de {total} regras"
+  ru: "Первые {shown} из {total} правил"
+  sv: "De första {shown} av {total} regler"
+  sw: "Kanuni {shown} za kwanza kati ya {total}"
+  th: "กฎ {shown} ข้อแรกจาก {total} ข้อ"
+  tr: "{total} kuralın ilk {shown} tanesi"
+  uk: "Перші {shown} з {total} правил"
+  vi: "{shown} quy tắc đầu tiên trong {total}"
+  zh: "{total} 条规则中的前 {shown} 条"
+  zh-HK: "{total} 條規則中的前 {shown} 條"

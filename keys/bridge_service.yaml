@@ -3,6 +3,10 @@ source: "Service"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "الخدمة"
   cs: "Služba"

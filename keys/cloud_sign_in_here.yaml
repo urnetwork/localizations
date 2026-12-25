@@ -2,6 +2,10 @@ description: "A cloud machine: the button that lets this device manage it, by si
 source: "Sign in here"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تسجيل الدخول هنا"
   cs: "Přihlásit se zde"

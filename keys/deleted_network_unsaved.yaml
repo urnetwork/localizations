@@ -3,6 +3,10 @@ source: "{count} sessions here have work that isn’t saved anywhere else. It go
 platforms:
   - android
   - site
+  - apple
+  - windows
+  - linux
+table: Sidecar
 placeholders:
   - name: count
     type: int

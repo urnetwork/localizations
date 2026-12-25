@@ -3,6 +3,10 @@ source: "{company} gives this login to one app, and may block your account for u
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: company
     type: string

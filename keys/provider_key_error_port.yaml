@@ -3,6 +3,10 @@ source: "This port can’t be used."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لا يمكن استخدام هذا المنفذ."
   cs: "Tento port nelze použít."

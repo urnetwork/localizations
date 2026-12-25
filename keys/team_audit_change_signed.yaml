@@ -3,6 +3,10 @@ source: "Change signed"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "وُقّع التغيير"
   cs: "Změna podepsána"

@@ -1,0 +1,40 @@
+description: "Go apps (T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Under the devices that run it: why it is slow on the device in the person's hands. That is a Mac on which the person installed the command ur."
+source: "It runs slowly on this device, where ur interprets Go apps and doesn't compile them."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "يعمل ببطء على هذا الجهاز، حيث يفسّر ur تطبيقات Go ولا يترجمها."
+  cs: "Na tomto zařízení běží pomalu, protože tu ur aplikace Go interpretuje a nekompiluje."
+  de: "Sie läuft auf diesem Gerät langsam, weil ur Go-Apps hier interpretiert und nicht kompiliert."
+  el: "Εκτελείται αργά σε αυτήν τη συσκευή, όπου το ur διερμηνεύει τις εφαρμογές Go και δεν τις μεταγλωττίζει."
+  en: "It runs slowly on this device, where ur interprets Go apps and doesn’t compile them."
+  es: "Funciona despacio en este dispositivo, donde ur interpreta las apps de Go y no las compila."
+  es-419: "Funciona despacio en este dispositivo, donde ur interpreta las apps de Go y no las compila."
+  es-MX: "Funciona despacio en este dispositivo, donde ur interpreta las apps de Go y no las compila."
+  fa: "روی این دستگاه کند اجرا می‌شود، چون ur در اینجا برنامه‌های Go را تفسیر می‌کند و کامپایل نمی‌کند."
+  fr: "Elle tourne lentement sur cet appareil, où ur interprète les applis Go et ne les compile pas."
+  he: "היא פועלת לאט במכשיר הזה, כי כאן ur מפרש אפליקציות Go ולא מהדר אותן."
+  hi: "इस डिवाइस पर यह धीमे चलता है, क्योंकि यहाँ ur Go ऐप को इंटरप्रेट करता है, कंपाइल नहीं।"
+  id: "Aplikasi ini berjalan lambat di perangkat ini, karena di sini ur menafsirkan aplikasi Go dan tidak mengompilasinya."
+  it: "È lenta su questo dispositivo, dove ur interpreta le app Go e non le compila."
+  ja: "このデバイスでは動作が遅くなります。ここでは ur が Go アプリをコンパイルせず、解釈しながら実行するためです。"
+  ko: "이 기기에서는 느리게 실행됩니다. 여기서는 ur이 Go 앱을 컴파일하지 않고 해석해서 실행합니다."
+  nl: "Hij draait traag op dit apparaat, waar ur Go-apps interpreteert en niet compileert."
+  pl: "Działa wolno na tym urządzeniu, gdzie ur interpretuje aplikacje Go, a nie kompiluje ich."
+  pt: "Ele roda devagar neste dispositivo, onde o ur interpreta os apps Go e não os compila."
+  pt-BR: "Ele roda devagar neste dispositivo, onde o ur interpreta os apps Go e não os compila."
+  pt-PT: "É lenta neste dispositivo, onde o ur interpreta as apps Go e não as compila."
+  ru: "На этом устройстве оно работает медленно: здесь ur интерпретирует приложения Go, а не компилирует их."
+  sv: "Den går långsamt på den här enheten, där ur tolkar Go-appar och inte kompilerar dem."
+  sw: "Inaendeshwa polepole kwenye kifaa hiki, ambako ur hutafsiri programu za Go bila kuzikusanya."
+  th: "แอปทำงานช้าบนอุปกรณ์นี้ เพราะที่นี่ ur แปลแอป Go ขณะรันและไม่ได้คอมไพล์"
+  tr: "Bu cihazda yavaş çalışıyor; burada ur, Go uygulamalarını derlemez, yorumlar."
+  uk: "На цьому пристрої він працює повільно: тут ur інтерпретує застосунки Go, а не компілює їх."
+  vi: "Ứng dụng chạy chậm trên thiết bị này, nơi ur thông dịch ứng dụng Go chứ không biên dịch."
+  zh: "它在此设备上运行缓慢，因为这里的 ur 解释执行 Go 应用，而不编译它们。"
+  zh-HK: "它在此裝置上運行緩慢，因為這裏的 ur 直譯執行 Go 應用程式，而不編譯它們。"

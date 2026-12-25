@@ -1,7 +1,11 @@
 description: "The approval of a new device, under its safety number, over the buttons “It matches. Approve” and “It doesn’t match”."
 source: "Does the new device show this number?"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "هل يعرض الجهاز الجديد هذا الرقم؟"
   cs: "Ukazuje nové zařízení toto číslo?"

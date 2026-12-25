@@ -1,0 +1,40 @@
+description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. What it is able to do. EVS is the network’s own encrypted file storage; keep the name."
+source: "Reads and writes files in EVS."
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "يقرأ الملفات ويكتبها في EVS."
+  cs: "Čte a zapisuje soubory v EVS."
+  de: "Liest und schreibt Dateien in EVS."
+  el: "Διαβάζει και γράφει αρχεία στο EVS."
+  en: "Reads and writes files in EVS."
+  es: "Lee y escribe archivos en EVS."
+  es-419: "Lee y escribe archivos en EVS."
+  es-MX: "Lee y escribe archivos en EVS."
+  fa: "فایل‌ها را در EVS می‌خواند و می‌نویسد."
+  fr: "Lit et écrit des fichiers dans EVS."
+  he: "קוראת וכותבת קבצים ב-EVS."
+  hi: "EVS में फ़ाइलें पढ़ता और लिखता है।"
+  id: "Membaca dan menulis file di EVS."
+  it: "Legge e scrive file in EVS."
+  ja: "EVS のファイルを読み書きします。"
+  ko: "EVS의 파일을 읽고 씁니다."
+  nl: "Leest en schrijft bestanden in EVS."
+  pl: "Czyta i zapisuje pliki w EVS."
+  pt: "Lê e grava arquivos no EVS."
+  pt-BR: "Lê e grava arquivos no EVS."
+  pt-PT: "Lê e escreve ficheiros no EVS."
+  ru: "Читает и записывает файлы в EVS."
+  sv: "Läser och skriver filer i EVS."
+  sw: "Husoma na kuandika faili kwenye EVS."
+  th: "อ่านและเขียนไฟล์ใน EVS"
+  tr: "EVS’deki dosyaları okur ve yazar."
+  uk: "Читає й записує файли в EVS."
+  vi: "Đọc và ghi tệp trong EVS."
+  zh: "读写 EVS 中的文件。"
+  zh-HK: "讀寫 EVS 中的檔案。"

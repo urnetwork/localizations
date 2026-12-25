@@ -2,6 +2,10 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "Choose a cloud"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "اختر سحابة"
   cs: "Vyberte cloud"

@@ -2,7 +2,11 @@ description: "A cloud machine's facts: the name beside its estimated cost."
 source: "Cost"
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
 localizations:
   ar: "التكلفة"
   cs: "Cena"

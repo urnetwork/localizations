@@ -1,0 +1,43 @@
+description: "Under bot_run_model_stopped, where the network's credit ran out and the person may not buy more: who in the network can. person is that person's name."
+source: "{person} can add credit."
+platforms:
+  - android
+  - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  ar: "يمكن لـ {person} إضافة رصيد."
+  cs: "Kredit může přidat {person}."
+  de: "{person} kann Guthaben hinzufügen."
+  el: "Πίστωση μπορεί να προσθέσει: {person}."
+  en: "{person} can add credit."
+  es: "{person} puede añadir saldo."
+  es-419: "{person} puede agregar saldo."
+  es-MX: "{person} puede agregar saldo."
+  fa: "{person} می‌تواند اعتبار اضافه کند."
+  fr: "{person} peut ajouter du crédit."
+  he: "אפשר לבקש מ-{person} להוסיף יתרה."
+  hi: "{person} क्रेडिट जोड़ सकते हैं।"
+  id: "{person} dapat menambah kredit."
+  it: "{person} può aggiungere credito."
+  ja: "{person} さんがクレジットを追加できます。"
+  ko: "{person} 님이 크레딧을 추가할 수 있습니다."
+  nl: "{person} kan tegoed toevoegen."
+  pl: "Środki może dodać {person}."
+  pt: "{person} pode adicionar créditos."
+  pt-BR: "{person} pode adicionar créditos."
+  pt-PT: "{person} pode adicionar créditos."
+  ru: "Пополнить баланс может {person}."
+  sv: "{person} kan lägga till kredit."
+  sw: "{person} anaweza kuongeza salio."
+  th: "{person} เพิ่มเครดิตได้"
+  tr: "{person} kredi ekleyebilir."
+  uk: "Поповнити баланс може {person}."
+  vi: "{person} có thể thêm tín dụng."
+  zh: "{person} 可以充值。"
+  zh-HK: "{person} 可以增值。"

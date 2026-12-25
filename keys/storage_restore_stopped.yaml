@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": the page was closed on the way"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": the page was closed on the way"
 source: "The restore stopped. Choose the same export and it goes on."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "توقفت الاستعادة. اختر النسخة نفسها لتتابع."
+  cs: "Obnovení se zastavilo. Zvolte stejný export a bude pokračovat."
   de: "Die Wiederherstellung wurde unterbrochen. Wähle denselben Export, und sie geht weiter."
+  el: "Η επαναφορά σταμάτησε. Επιλέξτε την ίδια εξαγωγή και θα συνεχιστεί."
   en: "The restore stopped. Choose the same export and it goes on."
   es: "La restauración se interrumpió. Elige la misma exportación y continuará."
+  es-419: "La restauración se interrumpió. Elige la misma exportación y continuará."
+  es-MX: "La restauración se interrumpió. Elige la misma exportación y continuará."
+  fa: "بازیابی متوقف شد. همان برون‌بری را برگزینید تا ادامه یابد."
+  fr: "La restauration s’est interrompue. Choisissez la même exportation et elle reprendra."
+  he: "השחזור נעצר. יש לבחור את אותו ייצוא והוא ימשיך."
+  hi: "वापस लाना रुक गया। वही एक्सपोर्ट चुनें और यह आगे बढ़ेगा।"
+  id: "Pemulihan berhenti. Pilih ekspor yang sama dan pemulihan berlanjut."
+  it: "Il ripristino si è interrotto. Scegli la stessa esportazione e riprenderà."
+  ja: "復元が止まりました。同じ書き出しを選ぶと続きから進みます。"
+  ko: "복원이 중단되었습니다. 같은 내보내기를 선택하면 이어집니다."
+  nl: "Het herstel is gestopt. Kies dezelfde export en het gaat verder."
+  pl: "Przywracanie się zatrzymało. Wybierz ten sam eksport, a pójdzie dalej."
+  pt: "A restauração parou. Escolha a mesma exportação e ela continua."
+  pt-BR: "A restauração parou. Escolha a mesma exportação e ela continua."
+  pt-PT: "O restauro parou. Escolha a mesma exportação e continuará."
   ru: "Восстановление прервалось. Выберите тот же экспорт, и оно продолжится."
+  sv: "Återställningen stoppade. Välj samma export så fortsätter den."
+  sw: "Urejeshaji umesimama. Chagua uhamishaji uleule nao utaendelea."
+  th: "การกู้คืนหยุดลง เลือกข้อมูลที่ส่งออกชุดเดิมแล้วจะทำต่อ"
+  tr: "Geri yükleme durdu. Aynı dışa aktarımı seçin, kaldığı yerden sürer."
+  uk: "Відновлення зупинилося. Виберіть той самий експорт, і воно продовжиться."
+  vi: "Việc khôi phục đã dừng. Hãy chọn đúng bản xuất đó để tiếp tục."
   zh: "恢复已中断。选择同一份导出即可继续。"
+  zh-HK: "還原已中斷。選擇同一份匯出便可繼續。"

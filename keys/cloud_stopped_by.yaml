@@ -2,6 +2,10 @@ description: "A cloud machine the cloud itself stopped, for the reason the cloud
 source: "{cloud} stopped it: {reason}"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: cloud
     type: string

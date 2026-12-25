@@ -3,6 +3,10 @@ source: "Last 30 days · {count} over budget · {amount} total excess"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: count
     type: int

@@ -3,6 +3,10 @@ source: "Waits until you finish editing {path}."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: path
     type: string

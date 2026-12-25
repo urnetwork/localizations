@@ -3,6 +3,10 @@ source: "The access rules couldn’t be read."
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة قواعد الوصول."
   cs: "Pravidla přístupu se nepodařilo načíst."

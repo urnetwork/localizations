@@ -1,8 +1,11 @@
 description: "Snackbar shown after feedback is sent successfully. Used in Main/Feedback/FeedbackView.swift."
 source: "Sent! Thanks for your feedback."
 platforms:
+  - android
   - apple
   - site
+  - linux
+  - windows
 localizations:
   ar: "تم الإرسال! شكرًا على ملاحظاتك."
   cs: "Odesláno! Děkujeme za zpětnou vazbu."

@@ -1,0 +1,42 @@
+description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): fewer were chosen than the plan or the people in the team need."
+source: "Fewest seats you need: {count}"
+platforms:
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "أقل عدد مطلوب من المقاعد: {count}"
+  cs: "Nejmenší potřebný počet míst: {count}"
+  de: "So viele Plätze sind mindestens nötig: {count}"
+  el: "Λιγότερες απαιτούμενες θέσεις: {count}"
+  en: "Fewest seats you need: {count}"
+  es: "Mínimo de plazas necesarias: {count}"
+  es-419: "Mínimo de plazas necesarias: {count}"
+  es-MX: "Mínimo de plazas necesarias: {count}"
+  fa: "کمترین تعداد جایگاه لازم: {count}"
+  fr: "Nombre minimum de places : {count}"
+  he: "מספר המקומות המזערי: {count}"
+  hi: "कम से कम इतनी सीटें चाहिए: {count}"
+  id: "Jumlah kursi paling sedikit: {count}"
+  it: "Posti minimi necessari: {count}"
+  ja: "必要な最少の席数: {count}"
+  ko: "필요한 최소 좌석 수: {count}"
+  nl: "Minste aantal plaatsen: {count}"
+  pl: "Najmniejsza potrzebna liczba miejsc: {count}"
+  pt: "Mínimo de lugares necessário: {count}"
+  pt-BR: "Mínimo de lugares necessário: {count}"
+  pt-PT: "Mínimo de lugares necessário: {count}"
+  ru: "Наименьшее нужное число мест: {count}"
+  sv: "Minsta antal platser som behövs: {count}"
+  sw: "Idadi ndogo zaidi ya nafasi: {count}"
+  th: "จำนวนที่นั่งขั้นต่ำ: {count}"
+  tr: "Gereken en az koltuk: {count}"
+  uk: "Найменша потрібна кількість місць: {count}"
+  vi: "Số chỗ tối thiểu: {count}"
+  zh: "最少需要的席位数：{count}"
+  zh-HK: "最少需要的席位數：{count}"

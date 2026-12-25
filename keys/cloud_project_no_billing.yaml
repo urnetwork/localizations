@@ -2,6 +2,10 @@ description: "A Google Cloud project that can't be chosen, since no billing acco
 source: "No billing account"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لا يوجد حساب فوترة"
   cs: "Bez fakturačního účtu"

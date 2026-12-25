@@ -2,7 +2,11 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "This device doesn’t have the key yet. Another of your devices gives it one while both are on."
 platforms:
   - android
+  - apple
+  - linux
   - site
+  - windows
+table: Sidecar
 localizations:
   ar: "ليس لدى هذا الجهاز المفتاح بعد. سيعطيه إياه جهاز آخر من أجهزتك عندما يكون كلاهما قيد التشغيل."
   cs: "Toto zařízení klíč ještě nemá. Předá mu ho jiné z vašich zařízení, když budou obě zapnutá."

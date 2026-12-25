@@ -3,6 +3,10 @@ source: "Mail records changed"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تغيّرت سجلات البريد"
   cs: "Poštovní záznamy změněny"

@@ -2,6 +2,10 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "This device makes a new key. You then add its public half at the host."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "ينشئ هذا الجهاز مفتاحًا جديدًا. وبعدها تضيف أنت المفتاح العام على الخادم."
   cs: "Toto zařízení vytvoří nový klíč. Jeho veřejnou část pak přidáte na serveru."

@@ -2,7 +2,14 @@ description: "Over a provider's own words about why it refused something, which 
 source: "{provider} said"
 platforms:
   - android
+  - apple
+  - windows
   - site
+  - linux
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "قال {provider}"
   cs: "{provider} uvádí"

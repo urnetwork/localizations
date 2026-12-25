@@ -3,6 +3,10 @@ source: "Pay as you go"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "الدفع حسب الاستخدام"
   cs: "Platba podle využití"

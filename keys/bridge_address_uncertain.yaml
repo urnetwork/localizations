@@ -3,6 +3,10 @@ source: "This address may belong to another device."
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "قد يكون هذا العنوان لجهاز آخر."
   cs: "Tato adresa může patřit jinému zařízení."

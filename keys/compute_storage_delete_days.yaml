@@ -4,6 +4,9 @@ platforms:
   - android
   - windows
   - site
+  - apple
+  - linux
+table: Sidecar
 placeholders:
   - name: count
     type: int

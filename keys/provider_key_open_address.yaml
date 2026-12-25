@@ -3,6 +3,10 @@ source: "This address answers without a key, so we couldn’t check yours."
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يستجيب هذا العنوان من دون مفتاح، لذا تعذّر علينا فحص مفتاحك."
   cs: "Tato adresa odpovídá i bez klíče, takže jsme ten váš nemohli ověřit."

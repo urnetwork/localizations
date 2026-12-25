@@ -3,6 +3,10 @@ source: "This session has ended on {device}."
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: device
     type: string

@@ -2,6 +2,10 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "This kind of key is too weak. Make a new one."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "هذا النوع من المفاتيح ضعيف جدًا. أنشئ مفتاحًا جديدًا."
   cs: "Tento druh klíče je příliš slabý. Vytvořte nový."

@@ -1,7 +1,11 @@
 description: "TM3: the SDK returned its queue, but no device admission supplied a matching member and affirmative consent. This makes no claim about other requests."
 source: "No device admissions were verified for this sign-in."
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "لم يُتحقَّق من أي طلب لانضمام جهاز لهذا الدخول."
   cs: "Pro toto přihlášení nebylo ověřeno žádné přijetí zařízení."

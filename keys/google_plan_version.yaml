@@ -3,6 +3,10 @@ source: "Antigravity {version}"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: version
     type: string

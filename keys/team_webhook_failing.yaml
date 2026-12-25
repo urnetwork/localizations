@@ -3,6 +3,10 @@ source: "Failing since {time}"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 placeholders:
   - name: time
     type: string

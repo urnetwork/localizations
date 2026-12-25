@@ -3,6 +3,10 @@ source: "Person request withdrawn"
 platforms:
   - android
   - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "سُحب طلب إضافة شخص"
   cs: "Žádost o osobu stažena"

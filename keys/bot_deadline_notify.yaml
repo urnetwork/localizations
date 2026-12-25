@@ -3,6 +3,10 @@ source: "Tell me when the first pass is ready"
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "أخبرني عند جاهزية المرحلة الأولى"
   cs: "Upozornit na dokončení prvního průchodu"

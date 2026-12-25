@@ -3,6 +3,10 @@ source: "A run with no deadline of its own takes this one. An agent may propose 
 platforms:
   - android
   - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تُطبق هذه المهلة عند غياب مهلة خاصة. قد يقترح الوكيل مهلة أقصر بناءً على تقديره."
   cs: "Běh bez vlastního termínu použije tento. Agent může podle odhadu navrhnout kratší."

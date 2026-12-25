@@ -1,8 +1,10 @@
 description: "The Bot tab’s session page (T9 in DESIGN-UI.md) in a desktop app: the person joined a session that an AI agent runs on another of their devices. Its files, changes and editor are not offered here, because only that device has them. {device} is that device’s name, as the person gave it."
 source: "The files of this session are on {device}. Open them there."
 platforms:
+  - android
   - apple
   - windows
+  - linux
   - site
 table: Sidecar
 placeholders:
