@@ -1,0 +1,40 @@
+description: "A change of a team’s admins that makes somebody an Owner, or takes the Owner’s role away (Team, People, one person; and Access rules, the changes that wait for signatures). An admin alone can’t do it: at least one of the signatures has to be from an Owner. Shown where no Owner has signed yet. Owner is the role team_people_role_owner."
+source: "An Owner has to sign this too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "يجب أن يوقّع مالك أيضًا على هذا."
+  cs: "Musí to podepsat i vlastník."
+  de: "Auch ein Inhaber muss das signieren."
+  el: "Πρέπει να το υπογράψει και ένας ιδιοκτήτης."
+  en: "An Owner has to sign this too."
+  es: "También debe firmarlo un propietario."
+  es-419: "También debe firmarlo un propietario."
+  es-MX: "También debe firmarlo un propietario."
+  fa: "یک مالک هم باید این را امضا کند."
+  fr: "Un propriétaire doit aussi signer."
+  he: "גם בעלים צריך לחתום על זה."
+  hi: "इस पर किसी मालिक को भी हस्ताक्षर करने होंगे।"
+  id: "Seorang Pemilik juga harus menandatangani ini."
+  it: "Deve firmare anche un proprietario."
+  ja: "オーナーの署名も必要です。"
+  ko: "소유자도 서명해야 합니다."
+  nl: "Ook een eigenaar moet dit ondertekenen."
+  pl: "Musi to podpisać także właściciel."
+  pt: "Um proprietário também tem de assinar isto."
+  pt-BR: "Um proprietário também precisa assinar isto."
+  pt-PT: "Um proprietário também tem de assinar isto."
+  ru: "Это должен подписать и владелец."
+  sv: "Även en ägare måste signera detta."
+  sw: "Mmiliki pia lazima atie saini hili."
+  th: "เจ้าของต้องลงนามด้วย"
+  tr: "Bunu bir sahibin de imzalaması gerekir."
+  uk: "Це має підписати й власник."
+  vi: "Chủ sở hữu cũng phải ký thay đổi này."
+  zh: "还需要一位所有者签名。"
+  zh-HK: "還需要一位擁有人簽署。"
