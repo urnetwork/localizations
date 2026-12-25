@@ -1,0 +1,43 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Under what turning mail off for the whole network does, for a network with domains of its own. {domains} lists them, such as 'shop.example, team.example'. MX and DNS are technical names. The DNS host is the company where the person keeps the domain's DNS records. Senders are other people's mail servers."
+source: "Take out the MX records of {domains} at your DNS host too. Until then, senders keep trying for days before they give up."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: domains
+    type: string
+localizations:
+  ar: "أزل أيضًا سجلات MX للنطاقات {domains} لدى موفر DNS. حتى ذلك الحين يواصل المرسلون المحاولة أيامًا قبل أن يتوقفوا."
+  cs: "Odstraňte také MX záznamy pro {domains} u poskytovatele DNS. Do té doby to odesílatelé zkoušejí několik dní, než to vzdají."
+  de: "Entferne auch die MX-Einträge von {domains} beim DNS-Anbieter. Bis dahin versuchen es Absender tagelang, bevor sie aufgeben."
+  el: "Αφαιρέστε και τις εγγραφές MX των {domains} στον πάροχο DNS. Μέχρι τότε οι αποστολείς προσπαθούν για ημέρες πριν σταματήσουν."
+  en: "Take out the MX records of {domains} at your DNS host too. Until then, senders keep trying for days before they give up."
+  es: "Quita también los registros MX de {domains} en tu proveedor DNS. Hasta entonces, los remitentes lo intentan durante días antes de desistir."
+  es-419: "Quita también los registros MX de {domains} en tu proveedor DNS. Hasta entonces, los remitentes lo intentan durante días antes de desistir."
+  es-MX: "Quita también los registros MX de {domains} en tu proveedor DNS. Hasta entonces, los remitentes lo intentan durante días antes de desistir."
+  fa: "رکوردهای MX مربوط به {domains} را هم در میزبان DNS حذف کنید. تا آن زمان فرستندگان روزها تلاش می‌کنند و بعد منصرف می‌شوند."
+  fr: "Retirez aussi les enregistrements MX de {domains} chez votre hébergeur DNS. D’ici là, les expéditeurs réessaient pendant des jours avant d’abandonner."
+  he: "הסירו גם את רשומות ה־MX של {domains} אצל ספק ה־DNS. עד אז השולחים ממשיכים לנסות במשך ימים לפני שהם מוותרים."
+  hi: "{domains} के MX रिकॉर्ड भी अपने DNS प्रदाता के यहाँ से हटाएँ। तब तक भेजने वाले हार मानने से पहले कई दिन कोशिश करते रहते हैं।"
+  id: "Hapus juga data MX untuk {domains} di penyedia DNS Anda. Sampai saat itu, pengirim terus mencoba selama beberapa hari sebelum menyerah."
+  it: "Togli anche i record MX di {domains} presso il gestore DNS. Fino ad allora i mittenti riprovano per giorni prima di rinunciare."
+  ja: "DNS 事業者で {domains} の MX レコードも削除してください。それまでは、送信者は何日も再試行してからあきらめます。"
+  ko: "DNS 제공업체에서 {domains}의 MX 레코드도 삭제하세요. 그때까지 보낸 사람은 며칠 동안 계속 시도한 뒤에야 포기합니다."
+  nl: "Verwijder ook de MX-records van {domains} bij je DNS-provider. Tot dan blijven afzenders het dagenlang proberen voordat ze opgeven."
+  pl: "Usuń też rekordy MX dla {domains} u dostawcy DNS. Do tego czasu nadawcy próbują przez kilka dni, zanim zrezygnują."
+  pt: "Retire também os registos MX de {domains} no fornecedor DNS. Até lá, os remetentes continuam a tentar durante dias antes de desistirem."
+  pt-BR: "Remova também os registros MX de {domains} no provedor DNS. Até lá, os remetentes continuam tentando por dias antes de desistir."
+  pt-PT: "Retire também os registos MX de {domains} no fornecedor DNS. Até lá, os remetentes continuam a tentar durante dias antes de desistirem."
+  ru: "Удалите также записи MX для {domains} у поставщика DNS. До этого отправители будут повторять попытки несколько дней, прежде чем прекратят."
+  sv: "Ta också bort MX-posterna för {domains} hos din DNS-leverantör. Tills dess fortsätter avsändare att försöka i flera dagar innan de ger upp."
+  sw: "Ondoa pia rekodi za MX za {domains} kwa mtoa huduma wa DNS. Hadi hapo, watumaji huendelea kujaribu kwa siku kadhaa kabla ya kuacha."
+  th: "นำระเบียน MX ของ {domains} ออกที่ผู้ให้บริการ DNS ด้วย จนกว่าจะทำเช่นนั้น ผู้ส่งจะพยายามอยู่หลายวันก่อนเลิก"
+  tr: "{domains} için MX kayıtlarını DNS sağlayıcınızdan da kaldırın. O zamana kadar gönderenler vazgeçmeden önce günlerce dener."
+  uk: "Вилучіть також записи MX для {domains} у постачальника DNS. До того відправники намагатимуться кілька днів, перш ніж припинять."
+  vi: "Xóa cả bản ghi MX của {domains} tại nhà cung cấp DNS. Cho đến lúc đó, người gửi vẫn thử trong nhiều ngày rồi mới thôi."
+  zh: "也请在 DNS 服务商处删除 {domains} 的 MX 记录。在此之前，发件人会持续尝试数天后才放弃。"
+  zh-HK: "也請在 DNS 供應商處移除 {domains} 的 MX 記錄。在此之前，寄件人會持續嘗試數天後才放棄。"
