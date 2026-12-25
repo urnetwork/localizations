@@ -1,0 +1,12 @@
+description: "The page that makes a recovery code, 12 words that get a person back into Burner and Bot, in every app. Burner is a product's name, its email and password manager; Bot is a product's name, its coding agents. In a team, for a person who isn't an Owner or admin and holds rights by one of the team's own roles. The new code counts only once an Owner or admin approved it. With an older code, recovery_code_old_until stands under it."
+source: "An Owner or admin must approve your code first. Until then it isn’t active."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+localizations:
+  en: "An Owner or admin must approve your code first. Until then it isn’t active."
