@@ -3,6 +3,7 @@ source: "{provider} charged past a budget again"
 platforms:
   - android
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: provider
