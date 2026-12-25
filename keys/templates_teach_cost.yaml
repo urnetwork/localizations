@@ -1,0 +1,45 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: what teaching the library may cost and how many runs that is. {amount} is an amount of money that is already formatted."
+source: "About {amount} for {count} runs"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "نحو {amount}، وعدد عمليات التشغيل: {count}"
+  cs: "Asi {amount}, počet běhů: {count}"
+  de: "Etwa {amount} für {count} Läufe"
+  el: "Περίπου {amount} για {count} εκτελέσεις"
+  en: "About {amount} for {count} runs"
+  es: "Unos {amount} por {count} ejecuciones"
+  es-419: "Unos {amount} por {count} ejecuciones"
+  es-MX: "Unos {amount} por {count} ejecuciones"
+  fa: "حدود {amount} برای {count} اجرا"
+  fr: "Environ {amount} pour {count} exécutions"
+  he: "בערך {amount} עבור {count} הרצות"
+  hi: "{count} रन के लिए लगभग {amount}"
+  id: "Sekitar {amount} untuk {count} proses"
+  it: "Circa {amount} per {count} esecuzioni"
+  ja: "{count} 回の実行で約 {amount}"
+  ko: "실행 {count}회에 약 {amount}"
+  nl: "Ongeveer {amount} voor {count} uitvoeringen"
+  pl: "Około {amount}, liczba uruchomień: {count}"
+  pt: "Cerca de {amount} por {count} execuções"
+  pt-BR: "Cerca de {amount} por {count} execuções"
+  pt-PT: "Cerca de {amount} por {count} execuções"
+  ru: "Около {amount}, запусков: {count}"
+  sv: "Ungefär {amount} för {count} körningar"
+  sw: "Takriban {amount} kwa utekelezaji {count}"
+  th: "ประมาณ {amount} สำหรับ {count} รอบ"
+  tr: "{count} çalıştırma için yaklaşık {amount}"
+  uk: "Близько {amount}, запусків: {count}"
+  vi: "Khoảng {amount} cho {count} lần chạy"
+  zh: "{count} 次运行约 {amount}"
+  zh-HK: "{count} 次執行約 {amount}"

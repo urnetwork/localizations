@@ -1,0 +1,42 @@
+description: "Line of the offer under storage_move_offer_included, only where the person has more. {amount} is money, such as $1.20."
+source: "What’s above that is paid from your credit: about {amount} a month."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "ما يزيد على ذلك يُدفع من رصيدك: نحو {amount} شهريًا."
+  cs: "Co je nad to, se platí z vašeho kreditu: asi {amount} měsíčně."
+  de: "Was darüber hinausgeht, wird von deinem Guthaben bezahlt: etwa {amount} im Monat."
+  el: "Ό,τι ξεπερνά αυτό το όριο πληρώνεται από το υπόλοιπό σας: περίπου {amount} τον μήνα."
+  en: "What’s above that is paid from your credit: about {amount} a month."
+  es: "Lo que supere esa cantidad se paga con tu crédito: unos {amount} al mes."
+  es-419: "Lo que supere esa cantidad se paga con tu crédito: unos {amount} al mes."
+  es-MX: "Lo que supere esa cantidad se paga con tu crédito: unos {amount} al mes."
+  fa: "هزینهٔ بیش از آن از اعتبار شما پرداخت می‌شود: حدود {amount} در ماه."
+  fr: "Ce qui dépasse est payé avec votre crédit : environ {amount} par mois."
+  he: "מה שמעבר לזה משולם מהיתרה שלכם: בערך {amount} לחודש."
+  hi: "इससे ज़्यादा का भुगतान आपके क्रेडिट से होता है: करीब {amount} प्रति माह।"
+  id: "Selebihnya dibayar dari kredit Anda: sekitar {amount} per bulan."
+  it: "Quello che supera questa quantità si paga con il tuo credito: circa {amount} al mese."
+  ja: "それを超える分はクレジットから支払われます（月額 約 {amount}）。"
+  ko: "이를 넘는 부분은 크레딧에서 지불됩니다. 한 달에 약 {amount}입니다."
+  nl: "Wat daarboven komt, wordt van je tegoed betaald: ongeveer {amount} per maand."
+  pl: "To, co ponad to, jest opłacane z Twoich środków: około {amount} miesięcznie."
+  pt: "O que ultrapassar isso é pago com o seu crédito: cerca de {amount} por mês."
+  pt-BR: "O que passar disso é pago com seu crédito: cerca de {amount} por mês."
+  pt-PT: "O que ultrapassar isso é pago com o seu crédito: cerca de {amount} por mês."
+  ru: "То, что сверх этого, оплачивается с вашего баланса: примерно {amount} в месяц."
+  sv: "Det som överstiger det betalas med ditt tillgodohavande: ungefär {amount} i månaden."
+  sw: "Kinachozidi hapo hulipwa kutoka kwa salio lako: takriban {amount} kwa mwezi."
+  th: "ส่วนที่เกินจากนั้นจ่ายจากเครดิตของคุณ ประมาณ {amount} ต่อเดือน"
+  tr: "Bunun üzerindeki kısım kredinizden ödenir: ayda yaklaşık {amount}."
+  uk: "Те, що понад це, оплачується з вашого балансу: приблизно {amount} на місяць."
+  vi: "Phần vượt quá được trả bằng tín dụng của bạn: khoảng {amount} mỗi tháng."
+  zh: "超出的部分从你的余额支付：每月约 {amount}。"
+  zh-HK: "超出的部分從你的餘額支付：每月約 {amount}。"

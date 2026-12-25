@@ -1,0 +1,45 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T51: why the library can't be taught yet. {count} tasks would be left to measure on and {count2} are needed."
+source: "Only {count} tasks would be left to measure on, and it needs {count2}. Nothing runs and nothing is spent."
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: count2
+    type: int
+localizations:
+  ar: "لن يبقى للقياس سوى هذا العدد من المهام: {count}، والمطلوب {count2}. لا يعمل شيء ولا يُنفق شيء."
+  cs: "Na měření by zbylo jen {count} úloh a je jich potřeba {count2}. Nic se nespustí a nic se neutratí."
+  de: "Zum Messen blieben nur {count} Aufgaben, nötig sind {count2}. Nichts läuft und nichts wird ausgegeben."
+  el: "Για τη μέτρηση θα έμεναν μόνο {count} εργασίες και χρειάζονται {count2}. Δεν εκτελείται και δεν ξοδεύεται τίποτα."
+  en: "Only {count} tasks would be left to measure on, and it needs {count2}. Nothing runs and nothing is spent."
+  es: "Solo quedarían {count} tareas para medir y hacen falta {count2}. No se ejecuta nada ni se gasta nada."
+  es-419: "Solo quedarían {count} tareas para medir y hacen falta {count2}. No se ejecuta nada ni se gasta nada."
+  es-MX: "Solo quedarían {count} tareas para medir y hacen falta {count2}. No se ejecuta nada ni se gasta nada."
+  fa: "فقط {count} وظیفه برای سنجش می‌ماند و {count2} وظیفه لازم است. چیزی اجرا نمی‌شود و چیزی خرج نمی‌شود."
+  fr: "Il ne resterait que {count} tâches pour la mesure, et il en faut {count2}. Rien n’est exécuté ni dépensé."
+  he: "למדידה יישארו רק {count} משימות, ודרושות {count2}. שום דבר לא רץ ושום סכום לא מוצא."
+  hi: "मापने के लिए केवल {count} कार्य बचेंगे और {count2} चाहिए। कुछ नहीं चलेगा और कुछ खर्च नहीं होगा।"
+  id: "Hanya {count} tugas yang tersisa untuk pengukuran, padahal perlu {count2}. Tidak ada yang dijalankan dan tidak ada biaya."
+  it: "Per la misura resterebbero solo {count} attività e ne servono {count2}. Non viene eseguito né speso nulla."
+  ja: "測定に使えるタスクは {count} 件しか残らず、{count2} 件必要です。何も実行されず、費用もかかりません。"
+  ko: "측정에 쓸 작업이 {count}개만 남으며 {count2}개가 필요합니다. 아무것도 실행되지 않고 비용도 들지 않습니다."
+  nl: "Er blijven maar {count} taken over om op te meten en er zijn er {count2} nodig. Er wordt niets uitgevoerd en niets uitgegeven."
+  pl: "Do pomiaru zostałoby tylko {count} zadań, a potrzeba {count2}. Nic się nie uruchomi i nic nie zostanie wydane."
+  pt: "Só restariam {count} tarefas para medir, e são precisas {count2}. Nada é executado e nada é gasto."
+  pt-BR: "Só restariam {count} tarefas para medir, e são necessárias {count2}. Nada é executado e nada é gasto."
+  pt-PT: "Só restariam {count} tarefas para medir, e são precisas {count2}. Nada é executado e nada é gasto."
+  ru: "Для измерения осталось бы задач: {count}, а нужно {count2}. Ничего не запускается и не тратится."
+  sv: "Bara {count} uppgifter skulle bli kvar att mäta på och det behövs {count2}. Inget körs och inget spenderas."
+  sw: "Zingebaki kazi {count} tu za kupimia, na zinahitajika {count2}. Hakuna kinachoendeshwa wala kutumika."
+  th: "จะเหลืองานสำหรับวัดผลเพียง {count} งาน แต่ต้องใช้ {count2} งาน จะไม่มีการทำงานหรือค่าใช้จ่ายใด ๆ"
+  tr: "Ölçüm için yalnızca {count} görev kalır, oysa {count2} gerekiyor. Hiçbir şey çalışmaz ve hiçbir harcama yapılmaz."
+  uk: "Для вимірювання лишилося б завдань: {count}, а потрібно {count2}. Нічого не запускається і не витрачається."
+  vi: "Chỉ còn {count} tác vụ để đo, trong khi cần {count2}. Không có gì chạy và không tốn chi phí nào."
+  zh: "只剩 {count} 个任务可用于测量，而需要 {count2} 个。不会运行任何内容，也不会产生费用。"
+  zh-HK: "只餘 {count} 項工作可用於量度，而需要 {count2} 項。不會執行任何內容，也不會產生費用。"
