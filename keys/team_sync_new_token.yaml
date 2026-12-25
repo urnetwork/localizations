@@ -2,7 +2,10 @@ description: "Team, directory sync (TM8). The row that makes the token the compa
 source: "Make a new token"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "إنشاء رمز جديد"

@@ -3,6 +3,9 @@ source: "Exported files are no longer protected by sidecar."
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "لم تعد الملفات المُصدَّرة محمية بواسطة sidecar."

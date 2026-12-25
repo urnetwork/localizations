@@ -2,7 +2,10 @@ description: "Team (TM1). How many of the team's paid seats are taken, beside th
 source: "{used} of {paid} seats used"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: used

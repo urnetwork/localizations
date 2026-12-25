@@ -3,7 +3,9 @@ source: "Allowed {amount}"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

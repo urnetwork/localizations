@@ -3,7 +3,9 @@ source: "Cached input per million tokens"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "الإدخال المخزّن مؤقتًا لكل مليون رمز"

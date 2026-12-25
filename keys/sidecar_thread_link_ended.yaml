@@ -2,7 +2,10 @@ description: "A session of an agent on another device or in an enclave (T9 in DE
 source: "This session has ended on {device}."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: device

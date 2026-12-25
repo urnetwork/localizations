@@ -1,7 +1,10 @@
 description: "The Team plan (A4 in DESIGN-UI.md): as team_plan_pro_ends, where the amount isn't known before the payment. Keep UR Pro and Team as they are."
 source: "Your UR Pro ends. Its unused time comes off your next Team bill."
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "ينتهي اشتراك UR Pro لديك. تُخصم قيمة مدته غير المستخدمة من فاتورة Team التالية."

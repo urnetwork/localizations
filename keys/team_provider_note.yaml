@@ -2,7 +2,10 @@ description: "Team, identity provider (TM8). What the company's sign-in does not
 source: "People sign in with your provider. A new device still waits for approval."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يسجّل الأشخاص الدخول عبر موفّرك. يظل الجهاز الجديد في انتظار الموافقة."

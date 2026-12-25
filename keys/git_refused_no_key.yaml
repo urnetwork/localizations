@@ -3,6 +3,9 @@ source: "There is no SSH key yet."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يوجد مفتاح SSH بعد."

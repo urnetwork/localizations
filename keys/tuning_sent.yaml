@@ -3,6 +3,9 @@ source: "Sent {day}"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: day

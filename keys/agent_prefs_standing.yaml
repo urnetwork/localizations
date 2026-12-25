@@ -2,7 +2,10 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Finish without asking"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "إنهاء دون سؤال"

@@ -3,6 +3,9 @@ source: "Runs in its own program, which these settings don’t reach"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يعمل في برنامجه الخاص الذي لا تصل إليه هذه الإعدادات"

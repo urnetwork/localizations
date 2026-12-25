@@ -3,7 +3,9 @@ source: "Its checks haven’t run yet"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لم تُجرَ فحوصاته بعد"

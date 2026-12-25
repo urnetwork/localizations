@@ -3,6 +3,8 @@ source: "The host already has every commit of {name}."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: name

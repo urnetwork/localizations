@@ -2,7 +2,10 @@ description: "The Bot model picker, T4, T47 to T49. How to interpret scores. N×
 source: "N× compares finished work for the money and time spent with Opus 5.5 working alone. Projections use published results and release prices. Measurements use 8 tasks run 3 times each. Lower prices can drive a high score, while slower runs lower it. Local models keep data on this device and charge no token fee. Their score counts electricity."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يقارن N× العمل المكتمل مقابل التكلفة والوقت بأداء Opus 5.5 وحده. تعتمد التقديرات على النتائج المنشورة وأسعار الإصدار. تشمل القياسات ثماني مهام تتكرر كل منها ثلاث مرات. قد يرفع انخفاض السعر التقييم ويخفضه البطء. تحفظ النماذج المحلية البيانات على هذا الجهاز بلا رسوم للرموز، ويُحتسب استهلاك الكهرباء فقط."

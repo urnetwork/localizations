@@ -3,7 +3,9 @@ source: "Include history in the file"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تضمين السجل في الملف"

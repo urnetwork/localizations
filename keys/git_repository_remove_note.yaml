@@ -3,6 +3,8 @@ source: "It stays at its host. An agent asks you again before it uses it."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يبقى على خادمه. ويسألك الوكيل مرة أخرى قبل أن يستخدمه."

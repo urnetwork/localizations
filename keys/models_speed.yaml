@@ -3,6 +3,8 @@ source: "About {rate} tokens a second on {device}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: rate

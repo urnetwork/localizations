@@ -3,6 +3,9 @@ source: "Refuse edits that break a file"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "رفض التعديلات التي تُفسد ملفًا"

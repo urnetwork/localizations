@@ -2,7 +2,10 @@ description: "Bridge, a blocked endpoint (BR4). After the rule was added."
 source: "Rule added."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تمت إضافة القاعدة."

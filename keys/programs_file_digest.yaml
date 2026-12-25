@@ -3,7 +3,9 @@ source: "SHA-256"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "SHA-256"

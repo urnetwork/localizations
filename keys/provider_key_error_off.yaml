@@ -3,6 +3,8 @@ source: "{provider} is turned off for now."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

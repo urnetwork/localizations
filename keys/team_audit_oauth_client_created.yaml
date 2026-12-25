@@ -2,7 +2,10 @@ description: "Team, the audit log. What an event was, as the title of its row."
 source: "OAuth client created"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "أُنشئ عميل OAuth"

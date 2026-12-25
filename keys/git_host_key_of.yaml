@@ -3,6 +3,8 @@ source: "{type} fingerprint"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: type

@@ -2,7 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{model} stops"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: model

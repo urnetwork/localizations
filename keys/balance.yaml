@@ -1,9 +1,11 @@
 description: "Wallet Screen"
 source: "Balance"
 platforms:
+  - linux
   - android
   - apple
   - site
+  - windows
 localizations:
   ar: "الرصيد"
   cs: "Zůstatek"

@@ -3,6 +3,9 @@ source: "Your key reached its limit"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "بلغ مفتاحك حدّه"

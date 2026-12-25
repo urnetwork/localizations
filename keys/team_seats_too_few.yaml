@@ -1,7 +1,10 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): fewer were chosen than the plan or the people in the team need."
 source: "Fewest seats you need: {count}"
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: count

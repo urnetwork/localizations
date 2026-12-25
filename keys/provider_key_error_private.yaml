@@ -3,6 +3,8 @@ source: "This address can’t be used. It has to be on the public internet, outs
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يمكن استخدام هذا العنوان. يجب أن يكون على الإنترنت العام، خارج شبكتك."

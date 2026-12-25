@@ -3,6 +3,8 @@ source: "Pushed {name}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: name

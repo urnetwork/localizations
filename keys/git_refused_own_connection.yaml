@@ -3,6 +3,9 @@ source: "Only this device’s own connection reaches this host. Add the host aga
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يصل إلى هذا الخادم إلا اتصال هذا الجهاز نفسه. أضف الخادم مرة أخرى للسماح بذلك."

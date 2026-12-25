@@ -2,7 +2,10 @@ description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of
 source: "Waits until you connect a service."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "في انتظار أن تربط خدمة."

@@ -2,7 +2,10 @@ description: "Team, identity provider (TM8). How the team's sign-in proves itsel
 source: "Private key"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مفتاح خاص"

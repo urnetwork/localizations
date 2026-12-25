@@ -1,7 +1,10 @@
 description: "The Team plan (A4 in DESIGN-UI.md): said before the payment to a person whose UR Pro goes on beside the Team plan and isn't credited. Keep UR Pro and Team as they are."
 source: "Your UR Pro goes on and isn’t credited. End it once the Team plan is on, or you pay for both."
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يستمر اشتراك UR Pro لديك ولا تُحتسب قيمته. أنهِه بعد تفعيل خطة Team، وإلا ستدفع مقابل الاثنين."

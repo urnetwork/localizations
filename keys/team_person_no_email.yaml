@@ -2,7 +2,10 @@ description: "Team (TM1, TM3). The name of a person whose email address isn't kn
 source: "No email address"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يوجد بريد إلكتروني"

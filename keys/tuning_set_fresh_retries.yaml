@@ -3,6 +3,9 @@ source: "Start retries afresh"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "بدء المحاولات الجديدة من الصفر"

@@ -2,7 +2,10 @@ description: "The Bot tab (T1 and T8 in DESIGN-UI.md): on the card of an approva
 source: "Answer on {first}, {second} or {third}"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: first

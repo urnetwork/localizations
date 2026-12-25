@@ -1,8 +1,10 @@
 description: "The approval of the person's own new device, in a team. What it can read once it is approved."
 source: "Whoever has that device can then read your mail and passwords."
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "عندها يستطيع من يملك ذلك الجهاز قراءة بريدك وكلمات مرورك."

@@ -3,6 +3,9 @@ source: "Reached by this device’s own connection."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "يتم الوصول إليه عبر اتصال هذا الجهاز نفسه."

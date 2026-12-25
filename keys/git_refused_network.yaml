@@ -3,6 +3,9 @@ source: "This network can’t keep SSH keys yet."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "لا تستطيع هذه الشبكة حفظ مفاتيح SSH بعد."

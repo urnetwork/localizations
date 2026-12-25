@@ -2,7 +2,10 @@ description: "The Bot model picker, T4, T47 to T49. The host uses less structure
 source: "Strong harness"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "نمط النماذج القوية"

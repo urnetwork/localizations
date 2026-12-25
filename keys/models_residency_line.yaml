@@ -2,7 +2,10 @@ description: "Settings for the model picker and where computing is permitted. TE
 source: "Restrictions turn off anonymous holders and providers without a TEE. A seller’s own word about where its machines are never counts."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تستبعد القيود الأجهزة مجهولة الحائز ومقدّمي الخدمة بلا بيئة تنفيذ موثوقة. لا يكفي قول البائع وحده لإثبات موقع أجهزته."

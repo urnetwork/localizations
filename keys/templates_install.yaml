@@ -3,7 +3,9 @@ source: "Install"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تثبيت"

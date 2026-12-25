@@ -3,6 +3,9 @@ source: "Your settings for {model} were last changed on a device that can no lon
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: model

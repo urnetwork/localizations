@@ -2,7 +2,10 @@ description: "Android Account and Team: Switch network section; status appears o
 source: "Switch network"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تبديل الشبكة"

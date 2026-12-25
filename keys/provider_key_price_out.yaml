@@ -3,6 +3,8 @@ source: "Output, in dollars per million tokens"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الإخراج، بالدولار لكل مليون رمز"

@@ -3,7 +3,9 @@ source: "Schedule"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "جدولة"

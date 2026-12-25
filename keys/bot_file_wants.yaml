@@ -3,6 +3,9 @@ source: "An agent wants to change this file"
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 localizations:
   ar: "يريد وكيل تعديل هذا الملف"

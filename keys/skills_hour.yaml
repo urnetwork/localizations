@@ -3,7 +3,9 @@ source: "Per hour while running. Nothing while stopped."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لكل ساعة تشغيل. لا رسوم عند التوقف."

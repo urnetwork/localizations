@@ -2,7 +2,10 @@ description: "An answer of a run whose agent used up its budget: it asks the per
 source: "Raise the budget"
 platforms:
   - android
+  - windows
+  - site
   - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "رفع الميزانية"

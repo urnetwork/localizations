@@ -3,6 +3,8 @@ source: "That is the public half of a key. The private one is the file without .
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "هذا هو المفتاح العام. المفتاح الخاص هو الملف بدون .pub."

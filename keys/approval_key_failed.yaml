@@ -1,6 +1,7 @@
 description: "Settings > Privacy, the approval key: a key in the phone itself that confirms what the person approves, after their face, finger or passcode. The phone could not read or use the key at this moment."
 source: "The approval key can’t be used right now. Nothing changed. Try again."
 platforms:
+  - linux
   - android
   - apple
 table: Sidecar

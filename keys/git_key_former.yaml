@@ -3,6 +3,9 @@ source: "{device} had this key and isn’t yours any more. Replace the key, then
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 placeholders:
   - name: device

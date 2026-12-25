@@ -3,6 +3,7 @@ source: "Saves a new version for future runs. Parallel attempts need a test to c
 platforms:
   - linux
   - android
+  - site
   - apple
 table: Sidecar
 localizations:

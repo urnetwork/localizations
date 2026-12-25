@@ -3,6 +3,9 @@ source: "Paused when the app closed"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "توقف مؤقتًا عند إغلاق التطبيق"

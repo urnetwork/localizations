@@ -3,7 +3,9 @@ source: "Allow this program to finish only the branches listed here"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "اسمح لهذا البرنامج بإنهاء العمل على الفروع المدرجة هنا فقط"

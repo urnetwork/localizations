@@ -2,7 +2,10 @@ description: "Android Team TM2 managed device enrollment"
 source: "MDM profile"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "ملف تعريف MDM"

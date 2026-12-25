@@ -3,6 +3,8 @@ source: "This device’s access was removed in {cloud}. Sign in here to manage i
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: cloud

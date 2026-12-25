@@ -1,8 +1,10 @@
 description: "The approval of a new device, when another of the person's devices approved it meanwhile."
 source: "This device is already approved."
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تمت الموافقة على هذا الجهاز من قبل."

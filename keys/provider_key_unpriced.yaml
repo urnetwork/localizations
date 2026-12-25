@@ -3,6 +3,8 @@ source: "With a limit, a model without a price isn’t used."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "مع وجود حد، لا يُستخدم نموذج بلا سعر."

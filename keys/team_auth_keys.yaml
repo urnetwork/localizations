@@ -2,7 +2,10 @@ description: "Android Account and Team: Auth keys section; status appears on the
 source: "Auth keys"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مفاتيح المصادقة"

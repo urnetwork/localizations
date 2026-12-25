@@ -3,7 +3,9 @@ source: "{amount} today"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

@@ -3,6 +3,8 @@ source: "Removed from your devices. It still works until you delete it at {provi
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

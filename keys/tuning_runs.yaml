@@ -3,6 +3,9 @@ source: "Runs: {done} of about {total}"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: done

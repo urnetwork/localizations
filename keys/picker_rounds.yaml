@@ -2,7 +2,10 @@ description: "The Bot model picker, T4, T47 to T49. The date and scope of an obs
 source: "Measured {date} · 8 tasks, 3 rounds each"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: date

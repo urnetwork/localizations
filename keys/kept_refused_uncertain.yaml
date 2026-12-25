@@ -3,6 +3,8 @@ source: "The connection ended before the host answered. Look at the push again t
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "انقطع الاتصال قبل أن يرد الخادم. راجع الدفع مرة أخرى لترى إن كان قد وصل."

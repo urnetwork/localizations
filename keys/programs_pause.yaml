@@ -3,7 +3,9 @@ source: "Wait for approval"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "انتظار الموافقة"

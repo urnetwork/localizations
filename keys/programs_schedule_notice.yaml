@@ -3,7 +3,9 @@ source: "Actions beyond this approval or after untrusted input pause the run and
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يتوقف التشغيل مؤقتًا ويصلك إشعار عند إجراء خارج الموافقة أو بعد إدخال غير موثوق."

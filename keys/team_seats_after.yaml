@@ -1,7 +1,10 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): before the person agrees to a change: how many the team has with it."
 source: "Seats after this: {count}"
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: count

@@ -3,7 +3,9 @@ source: "Catches wrong tool calls and loops before they cost you."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يكتشف استدعاءات الأدوات الخاطئة والحلقات قبل أن تكلفك."

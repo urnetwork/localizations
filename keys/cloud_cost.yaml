@@ -3,6 +3,9 @@ source: "Cost"
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "التكلفة"

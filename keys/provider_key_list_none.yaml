@@ -3,6 +3,8 @@ source: "{provider} gave no list of models. Add them by name."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

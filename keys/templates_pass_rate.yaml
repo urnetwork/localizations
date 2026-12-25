@@ -3,7 +3,9 @@ source: "Pass rate"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "نسبة النجاح"

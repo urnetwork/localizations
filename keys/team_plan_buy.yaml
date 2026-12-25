@@ -1,7 +1,10 @@
 description: "The Team plan (A4 in DESIGN-UI.md): the button that starts the payment."
 source: "Buy the Team plan"
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "شراء خطة Team"

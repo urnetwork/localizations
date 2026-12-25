@@ -3,6 +3,9 @@ source: "{provider} refused this key."
 platforms:
   - android
   - apple
+  - windows
+  - site
+  - linux
 table: Sidecar
 placeholders:
   - name: provider

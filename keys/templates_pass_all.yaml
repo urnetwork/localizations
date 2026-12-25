@@ -3,7 +3,9 @@ source: "every run passes in {percent} of tasks"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: percent

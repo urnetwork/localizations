@@ -3,6 +3,9 @@ source: "Use a local model"
 platforms:
   - android
   - apple
+  - windows
+  - site
+  - linux
 table: Sidecar
 localizations:
   ar: "استخدام نموذج محلي"

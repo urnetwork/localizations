@@ -3,7 +3,9 @@ source: "Removes the rule"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يزيل القاعدة"

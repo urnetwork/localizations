@@ -3,6 +3,8 @@ source: "About {amount} of {limit} this month"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

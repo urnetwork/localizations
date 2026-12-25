@@ -3,6 +3,8 @@ source: "Enter the model’s name as {provider} writes it."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

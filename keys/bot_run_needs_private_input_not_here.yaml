@@ -2,7 +2,10 @@ description: "The Bot tab’s run screen (T1 in DESIGN-UI.md): under one step of
 source: "The agent needed something private from you, and the device it runs on can’t ask for it safely."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "احتاج الوكيل إلى شيء سري منك، والجهاز الذي يعمل عليه لا يستطيع طلبه بأمان."

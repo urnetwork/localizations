@@ -3,6 +3,9 @@ source: "Raise it at {provider}"
 platforms:
   - android
   - apple
+  - windows
+  - site
+  - linux
 table: Sidecar
 placeholders:
   - name: provider

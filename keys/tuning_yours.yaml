@@ -3,6 +3,9 @@ source: "Your settings from {day}"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: day

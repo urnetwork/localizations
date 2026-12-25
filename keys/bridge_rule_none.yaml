@@ -2,7 +2,10 @@ description: "Bridge, a blocked endpoint (BR4). The core found no single access 
 source: "No single rule would open this."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا توجد قاعدة واحدة تفتح هذا."

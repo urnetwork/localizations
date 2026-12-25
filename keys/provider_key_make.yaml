@@ -3,6 +3,8 @@ source: "Make a key at {provider}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

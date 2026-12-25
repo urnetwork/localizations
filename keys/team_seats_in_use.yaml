@@ -1,7 +1,10 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): why seats were not removed. {count} is how many are taken."
 source: "Seats in use: {count}. Remove a person first."
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: count

@@ -3,6 +3,9 @@ source: "This month’s limit of your {provider} key is used up."
 platforms:
   - android
   - apple
+  - windows
+  - site
+  - linux
 table: Sidecar
 placeholders:
   - name: provider

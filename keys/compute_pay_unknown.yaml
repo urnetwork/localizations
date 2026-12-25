@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the answer to a payment was lost, so it isn't known whether money was taken."
 source: "We can’t tell yet whether you were charged. If you were, it shows here by itself, so wait before you pay again."
 platforms:
+  - linux
   - android
   - apple
   - windows

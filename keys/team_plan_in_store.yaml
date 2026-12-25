@@ -1,7 +1,10 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): why none can be removed: the App Store or Google Play bills them all."
 source: "The store bills these seats. They end with its subscription."
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يحصّل المتجر رسوم هذه المقاعد، وتنتهي مع اشتراكه."

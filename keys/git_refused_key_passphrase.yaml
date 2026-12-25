@@ -3,6 +3,8 @@ source: "This key needs its passphrase."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يحتاج هذا المفتاح إلى عبارة المرور الخاصة به."

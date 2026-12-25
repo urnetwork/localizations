@@ -3,6 +3,8 @@ source: "This device isn’t signed in to manage it."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "هذا الجهاز غير مسجّل الدخول لإدارته."

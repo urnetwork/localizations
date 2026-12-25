@@ -3,6 +3,8 @@ source: "This device makes a new key. You then add its public half at the host."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "ينشئ هذا الجهاز مفتاحًا جديدًا. وبعدها تضيف أنت المفتاح العام على الخادم."

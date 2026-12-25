@@ -2,7 +2,10 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "Limit reached. Resets at {time}"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: time

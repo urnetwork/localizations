@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the plan is billed by another store than this device buys in."
 source: "Your plan is billed somewhere else, so change it there."
 platforms:
+  - linux
   - android
   - apple
   - windows

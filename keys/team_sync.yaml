@@ -2,7 +2,10 @@ description: "Team, identity provider (TM8). The company directory that adds and
 source: "Directory sync"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مزامنة الدليل"

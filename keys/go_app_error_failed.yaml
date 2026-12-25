@@ -2,7 +2,10 @@ description: "Android Go apps (T73 to T77 in DESIGN-UI.md): small programs a per
 source: "That didn’t work."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لم ينجح ذلك."

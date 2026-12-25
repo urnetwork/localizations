@@ -3,6 +3,8 @@ source: "Open {provider}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

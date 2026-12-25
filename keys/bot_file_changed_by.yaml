@@ -3,6 +3,9 @@ source: "Changed {time} by {name}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
+  - site
 table: Sidecar
 placeholders:
   - name: time

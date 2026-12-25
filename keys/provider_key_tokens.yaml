@@ -3,6 +3,8 @@ source: "{input} tokens in · {output} out"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: input

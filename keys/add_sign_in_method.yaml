@@ -1,12 +1,11 @@
 description: "General UI string."
 source: "Add sign-in method"
-deprecated:
-  - linux
-  - windows
 platforms:
+  - linux
   - apple
   - site
   - android
+  - windows
 localizations:
   ar: "إضافة طريقة تسجيل دخول"
   cs: "Přidat způsob přihlášení"

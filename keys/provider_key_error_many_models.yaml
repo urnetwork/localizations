@@ -3,6 +3,8 @@ source: "A key can have up to {count} models."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: count

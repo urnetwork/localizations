@@ -3,7 +3,9 @@ source: "The link answers only while one of these devices is online."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يستجيب الرابط إلا عندما يكون أحد هذه الأجهزة متصلًا."

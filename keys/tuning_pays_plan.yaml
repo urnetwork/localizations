@@ -3,6 +3,9 @@ source: "Each call counts toward the limits of {plan}."
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: plan

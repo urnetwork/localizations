@@ -3,7 +3,9 @@ source: "This value can’t be used."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يمكن استخدام هذه القيمة."

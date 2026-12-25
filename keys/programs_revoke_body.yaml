@@ -3,7 +3,9 @@ source: "{name} stops serving it. Copies already imported stay."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: name

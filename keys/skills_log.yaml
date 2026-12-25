@@ -3,7 +3,9 @@ source: "Setup log"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "سجل الإعداد"

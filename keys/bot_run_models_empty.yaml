@@ -2,7 +2,10 @@ description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an
 source: "No model can be chosen now"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يمكن اختيار أي نموذج الآن"

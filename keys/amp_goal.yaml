@@ -3,7 +3,9 @@ source: "Says what it understood before it starts, asks only when a choice is yo
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يوضح ما فهمه أولًا ويسألك فقط عن خياراتك ويفحص النتيجة وفق هدفك."

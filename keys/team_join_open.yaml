@@ -1,9 +1,11 @@
 description: "Join a team (TM2): goes to the team the person joined, which signs this device in to it."
 source: "Open the team"
 platforms:
+  - linux
   - android
-  - apple
   - site
+  - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "فتح الفريق"

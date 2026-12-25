@@ -3,9 +3,9 @@ source: "Support deleted its copy of #{entry}. Your vault still holds your own r
 platforms:
   - linux
   - android
-  - site
   - windows
   - apple
+  - site
 table: Sidecar
 placeholders:
   - name: entry

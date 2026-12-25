@@ -1,0 +1,39 @@
+description: "Check access (TM7): what the page does. A port is a network port."
+source: "See whether a role, group, tag or device can reach a port on a device. The answer follows the access rules this device last checked."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "اعرف ما إذا كان بإمكان دور أو مجموعة أو وسم أو جهاز الوصول إلى منفذ على جهاز. تعتمد الإجابة على قواعد الوصول التي تحقق منها هذا الجهاز آخر مرة."
+  cs: "Zjistěte, zda má role, skupina, štítek nebo zařízení přístup k portu na některém zařízení. Odpověď vychází z pravidel přístupu, která toto zařízení naposledy ověřilo."
+  de: "Sieh nach, ob eine Rolle, eine Gruppe, ein Tag oder ein Gerät einen Port auf einem Gerät erreichen kann. Die Antwort folgt den Zugriffsregeln, die dieses Gerät zuletzt geprüft hat."
+  el: "Δείτε αν ένας ρόλος, μια ομάδα χρηστών, μια ετικέτα ή μια συσκευή έχει πρόσβαση σε μια θύρα μιας συσκευής. Η απάντηση ακολουθεί τους κανόνες πρόσβασης που έλεγξε τελευταία αυτή η συσκευή."
+  en: "See whether a role, group, tag or device can reach a port on a device. The answer follows the access rules this device last checked."
+  es: "Mira si un rol, un grupo, una etiqueta o un dispositivo puede acceder a un puerto de un dispositivo. La respuesta sigue las reglas de acceso que este dispositivo comprobó por última vez."
+  es-419: "Mira si un rol, un grupo, una etiqueta o un dispositivo puede acceder a un puerto de un dispositivo. La respuesta sigue las reglas de acceso que este dispositivo comprobó por última vez."
+  es-MX: "Mira si un rol, un grupo, una etiqueta o un dispositivo puede acceder a un puerto de un dispositivo. La respuesta sigue las reglas de acceso que este dispositivo comprobó por última vez."
+  fa: "ببینید آیا یک نقش، گروه، برچسب یا دستگاه به درگاهی روی یک دستگاه دسترسی دارد. پاسخ بر پایهٔ قوانین دسترسی‌ای است که این دستگاه آخرین بار بررسی کرده است."
+  fr: "Voyez si un rôle, un groupe, une étiquette ou un appareil peut atteindre un port d’un appareil. La réponse suit les règles d’accès que cet appareil a vérifiées en dernier."
+  he: "כאן אפשר לבדוק אם לתפקיד, לקבוצה, לתגית או למכשיר יש גישה לפורט במכשיר. התשובה היא לפי כללי הגישה שהמכשיר הזה בדק לאחרונה."
+  hi: "देखें कि कोई भूमिका, समूह, टैग या डिवाइस किसी डिवाइस के पोर्ट तक पहुँच सकता है या नहीं। जवाब उन एक्सेस नियमों के अनुसार है जिन्हें इस डिवाइस ने पिछली बार जाँचा था।"
+  id: "Lihat apakah suatu peran, grup, tag, atau perangkat dapat menjangkau port di suatu perangkat. Jawabannya mengikuti aturan akses yang terakhir diperiksa perangkat ini."
+  it: "Guarda se un ruolo, un gruppo, un tag o un dispositivo può raggiungere una porta di un dispositivo. La risposta segue le regole di accesso che questo dispositivo ha verificato per ultime."
+  ja: "ロール、グループ、タグ、デバイスが、あるデバイスのポートにアクセスできるかを確認します。答えは、このデバイスが最後に確認したアクセスルールに基づきます。"
+  ko: "역할, 그룹, 태그 또는 기기가 어떤 기기의 포트에 접근할 수 있는지 확인하세요. 답은 이 기기가 마지막으로 확인한 액세스 규칙을 따릅니다."
+  nl: "Kijk of een rol, groep, tag of apparaat een poort op een apparaat kan bereiken. Het antwoord volgt de toegangsregels die dit apparaat het laatst heeft gecontroleerd."
+  pl: "Sprawdź, czy rola, grupa, tag lub urządzenie ma dostęp do portu na urządzeniu. Odpowiedź wynika z reguł dostępu, które to urządzenie ostatnio sprawdziło."
+  pt: "Veja se uma função, um grupo, uma etiqueta ou um dispositivo pode aceder a uma porta de um dispositivo. A resposta segue as regras de acesso que este dispositivo verificou por último."
+  pt-BR: "Veja se uma função, um grupo, uma etiqueta ou um dispositivo pode acessar uma porta de um dispositivo. A resposta segue as regras de acesso que este dispositivo verificou por último."
+  pt-PT: "Veja se uma função, um grupo, uma etiqueta ou um dispositivo pode aceder a uma porta de um dispositivo. A resposta segue as regras de acesso que este dispositivo verificou por último."
+  ru: "Узнайте, есть ли у роли, группы, метки или устройства доступ к порту на устройстве. Ответ даётся по правилам доступа, которые это устройство проверило последними."
+  sv: "Se om en roll, grupp, tagg eller enhet kan nå en port på en enhet. Svaret följer de åtkomstregler som den här enheten senast kontrollerade."
+  sw: "Angalia kama jukumu, kikundi, lebo au kifaa kinaweza kufikia lango kwenye kifaa. Jibu linafuata kanuni za ufikiaji ambazo kifaa hiki kilikagua mara ya mwisho."
+  th: "ดูว่าบทบาท กลุ่ม แท็ก หรืออุปกรณ์เข้าถึงพอร์ตบนอุปกรณ์ได้หรือไม่ คำตอบเป็นไปตามกฎการเข้าถึงที่อุปกรณ์นี้ตรวจสอบล่าสุด"
+  tr: "Bir rolün, grubun, etiketin veya cihazın bir cihazdaki bağlantı noktasına erişip erişemediğini gör. Yanıt, bu cihazın en son denetlediği erişim kurallarına göredir."
+  uk: "Дізнайтеся, чи має роль, група, тег або пристрій доступ до порту на пристрої. Відповідь дається за правилами доступу, які цей пристрій перевірив останніми."
+  vi: "Xem một vai trò, nhóm người dùng, thẻ hoặc thiết bị có thể truy cập một cổng trên một thiết bị hay không. Câu trả lời theo quy tắc truy cập mà thiết bị này kiểm tra gần nhất."
+  zh: "查看某个角色、群组、标签或设备能否访问某台设备上的端口。答案依据此设备上次检查过的访问规则。"
+  zh-HK: "查看某個角色、群組、標籤或裝置能否存取某部裝置上的連接埠。答案依據此裝置上次檢查過的存取規則。"

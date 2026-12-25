@@ -3,6 +3,8 @@ source: "A copy in an open session stays there until you close or delete the ses
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تبقى نسخة في جلسة مفتوحة هناك حتى تغلق الجلسة أو تحذفها."

@@ -3,7 +3,9 @@ source: "Anthropic does not support this model in Claude Code. Sidecar tests it 
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا تدعم Anthropic هذا النموذج في Claude Code. يختبره Sidecar في كل إصدار."

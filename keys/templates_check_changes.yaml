@@ -3,7 +3,9 @@ source: "Changes checks"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يغيّر الفحوصات"

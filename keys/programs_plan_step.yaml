@@ -3,7 +3,9 @@ source: "{name}. {text}"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: name

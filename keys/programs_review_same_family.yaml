@@ -3,7 +3,9 @@ source: "Same family as the worker: no other is allowed here"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "من عائلة نموذج العامل نفسها. لا يُسمح بعائلة أخرى."

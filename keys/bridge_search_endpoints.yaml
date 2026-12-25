@@ -2,7 +2,10 @@ description: "Bridge (BR2, BR3). The words in the empty search field over the en
 source: "Search names, ports and addresses"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "البحث في الأسماء والمنافذ والعناوين"

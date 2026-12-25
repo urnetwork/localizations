@@ -3,6 +3,8 @@ source: "Signing in needs a browser, and this device has none."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يحتاج تسجيل الدخول إلى متصفح، ولا يوجد متصفح على هذا الجهاز."

@@ -3,6 +3,9 @@ source: "SSH keys"
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "مفاتيح SSH"

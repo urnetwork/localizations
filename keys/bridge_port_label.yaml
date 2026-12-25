@@ -1,8 +1,10 @@
 description: "Account Bridge endpoint and device controls. Port label"
 source: "Port label"
 platforms:
+  - linux
   - android
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تسمية المنفذ"

@@ -2,7 +2,10 @@ description: "Bridge (BR2), one endpoint. Label of what it is, such as a port ma
 source: "Service"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "الخدمة"

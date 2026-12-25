@@ -3,7 +3,9 @@ source: "Files no scan can read"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "ملفات لا يمكن لأي فحص قراءتها"

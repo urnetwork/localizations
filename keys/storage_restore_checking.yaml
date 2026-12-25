@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": while the picked export is read whole, before anything is shown of it"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": while the picked export is read whole, before anything is shown of it"
 source: "Checking the export"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "يجري فحص النسخة المصدّرة"
+  cs: "Kontroluje se export"
   de: "Export wird geprüft"
+  el: "Έλεγχος της εξαγωγής"
   en: "Checking the export"
   es: "Comprobando la exportación"
+  es-419: "Comprobando la exportación"
+  es-MX: "Comprobando la exportación"
+  fa: "برون‌بری بررسی می‌شود"
+  fr: "Vérification de l’exportation"
+  he: "הייצוא נבדק"
+  hi: "एक्सपोर्ट जाँचा जा रहा है"
+  id: "Memeriksa ekspor"
+  it: "Controllo dell’esportazione"
+  ja: "書き出しを確認しています"
+  ko: "내보낸 파일 확인 중"
+  nl: "De export wordt gecontroleerd"
+  pl: "Sprawdzanie eksportu"
+  pt: "Verificando a exportação"
+  pt-BR: "Verificando a exportação"
+  pt-PT: "A verificar a exportação"
   ru: "Экспорт проверяется"
+  sv: "Kontrollerar exporten"
+  sw: "Inakagua uhamishaji"
+  th: "กำลังตรวจสอบข้อมูลที่ส่งออก"
+  tr: "Dışa aktarım denetleniyor"
+  uk: "Експорт перевіряється"
+  vi: "Đang kiểm tra bản xuất"
   zh: "正在检查导出内容"
+  zh-HK: "正在檢查匯出內容"

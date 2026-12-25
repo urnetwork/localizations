@@ -2,7 +2,10 @@ description: "Bridge (BR2, BR3). The group of ports a device forwards to somewhe
 source: "Forwards"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "عمليات إعادة التوجيه"

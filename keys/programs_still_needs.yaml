@@ -3,7 +3,9 @@ source: "Still needed: {text}"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: text

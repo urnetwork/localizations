@@ -3,6 +3,8 @@ source: "That isn’t a git address. Write it as git@host:owner/name."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "هذا ليس عنوان Git. اكتبه بالشكل git@host:owner/name."

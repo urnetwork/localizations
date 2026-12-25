@@ -1,9 +1,11 @@
 description: "Join a team (TM2): once the person has joined. Opening the team signs this device in to it, and there it waits for approval."
 source: "You’re in the team. This device gets access once someone there approves it."
 platforms:
+  - linux
   - android
-  - apple
   - site
+  - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "أصبحت في الفريق. يحصل هذا الجهاز على وصول عندما يوافق عليه أحد أعضائه."

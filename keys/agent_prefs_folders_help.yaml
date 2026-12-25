@@ -3,6 +3,8 @@ source: "Your files in these folders are indexed by name, so you can find them, 
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تُفهرس الملفات في هذه المجلدات بالاسم للعثور عليها، وتُفحص مستودعاتها بحثًا عن عمل لم يُدمج. لا يُقرأ شيء خارجها."

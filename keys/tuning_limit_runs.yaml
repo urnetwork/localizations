@@ -3,6 +3,9 @@ source: "Limit in runs"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الحد بعمليات التشغيل"

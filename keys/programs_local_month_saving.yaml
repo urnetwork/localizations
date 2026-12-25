@@ -3,7 +3,9 @@ source: "Saved {amount} by waiting on this device this month (UTC)"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

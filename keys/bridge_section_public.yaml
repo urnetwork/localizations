@@ -2,7 +2,10 @@ description: "Bridge (BR2, BR3). The group of names reachable from the internet.
 source: "Public names"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "أسماء عامة"

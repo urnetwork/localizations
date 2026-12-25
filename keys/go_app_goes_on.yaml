@@ -2,7 +2,10 @@ description: "Android Go apps (T76, T77 in DESIGN-UI.md): small programs a perso
 source: "It runs on {devices} too. You can close this app."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: devices

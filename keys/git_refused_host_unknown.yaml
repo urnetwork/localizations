@@ -3,6 +3,9 @@ source: "Confirm this host’s key first."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "أكّد مفتاح هذا الخادم أولًا."

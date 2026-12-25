@@ -3,7 +3,9 @@ source: "Remove the schedule of {name}?"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: name

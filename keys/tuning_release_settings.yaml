@@ -3,6 +3,9 @@ source: "The release’s settings"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "إعدادات الإصدار"

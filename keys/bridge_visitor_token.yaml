@@ -2,7 +2,10 @@ description: "Android Bridge BR5. The app receives a bearer JWT with the visitor
 source: "The app receives a bearer JWT with the visitor’s user ID, network ID and name, and the client ID when present."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يتلقى التطبيق رمز JWT للحامل يضم معرّف المستخدم الزائر ومعرّف شبكته واسمها ومعرّف العميل إن وُجد."

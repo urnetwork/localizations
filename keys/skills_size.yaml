@@ -3,7 +3,9 @@ source: "Machine size"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "حجم الجهاز"

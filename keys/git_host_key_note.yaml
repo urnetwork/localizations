@@ -3,6 +3,8 @@ source: "{host} shows this key for the first time. Compare it with the one on th
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: host

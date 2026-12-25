@@ -3,7 +3,9 @@ source: "Run"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تشغيل"

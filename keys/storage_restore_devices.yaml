@@ -1,11 +1,40 @@
-description: "ur.io/app, on the free plan, \"Restore from an export\": the title over the devices the export knows. They have no names here"
+description: "ur.io/app and the apps, on the free plan, \"Restore from an export\": the title over the devices the export knows. They have no names here"
 source: "Devices in this export"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "الأجهزة في هذه النسخة"
+  cs: "Zařízení v tomto exportu"
   de: "Geräte in diesem Export"
+  el: "Συσκευές σε αυτή την εξαγωγή"
   en: "Devices in this export"
   es: "Dispositivos de esta exportación"
+  es-419: "Dispositivos de esta exportación"
+  es-MX: "Dispositivos de esta exportación"
+  fa: "دستگاه‌های این برون‌بری"
+  fr: "Appareils de cette exportation"
+  he: "המכשירים בייצוא הזה"
+  hi: "इस एक्सपोर्ट के डिवाइस"
+  id: "Perangkat dalam ekspor ini"
+  it: "Dispositivi in questa esportazione"
+  ja: "この書き出しに含まれるデバイス"
+  ko: "이 내보내기에 있는 기기"
+  nl: "Apparaten in deze export"
+  pl: "Urządzenia w tym eksporcie"
+  pt: "Dispositivos nesta exportação"
+  pt-BR: "Dispositivos nesta exportação"
+  pt-PT: "Dispositivos nesta exportação"
   ru: "Устройства в этом экспорте"
+  sv: "Enheter i den här exporten"
+  sw: "Vifaa vilivyo kwenye uhamishaji huu"
+  th: "อุปกรณ์ในข้อมูลที่ส่งออกนี้"
+  tr: "Bu dışa aktarımdaki cihazlar"
+  uk: "Пристрої в цьому експорті"
+  vi: "Các thiết bị trong bản xuất này"
   zh: "此导出中的设备"
+  zh-HK: "此匯出中的裝置"

@@ -3,7 +3,9 @@ source: "Runs measured"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "عمليات التشغيل المقيسة"

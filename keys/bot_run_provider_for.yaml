@@ -2,7 +2,10 @@ description: "Title of the question after bot_run_another_provider, with the ans
 source: "Use {provider} for {model}?"
 platforms:
   - android
+  - windows
+  - site
   - apple
+  - linux
 table: Sidecar
 placeholders:
   - name: provider

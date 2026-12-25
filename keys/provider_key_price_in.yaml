@@ -3,6 +3,8 @@ source: "Input, in dollars per million tokens"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الإدخال، بالدولار لكل مليون رمز"

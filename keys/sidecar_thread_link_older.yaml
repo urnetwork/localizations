@@ -2,7 +2,10 @@ description: "A session of an agent on another device or in an enclave (T9 in DE
 source: "Update URnetwork on {device} to open this session here."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: device

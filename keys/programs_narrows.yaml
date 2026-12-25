@@ -3,7 +3,9 @@ source: "This reduces the existing approval."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يقلل هذا نطاق الموافقة الحالية."

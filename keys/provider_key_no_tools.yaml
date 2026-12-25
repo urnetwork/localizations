@@ -3,6 +3,8 @@ source: "Can’t use tools, so agents can’t work with it"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يستطيع استخدام الأدوات، لذا لا يمكن للوكلاء العمل به"

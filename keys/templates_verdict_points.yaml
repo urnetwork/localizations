@@ -3,7 +3,9 @@ source: "{name}: {points} points"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: name

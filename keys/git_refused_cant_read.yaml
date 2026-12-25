@@ -3,6 +3,9 @@ source: "This version can’t read what is stored here. Update URnetwork."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يستطيع هذا الإصدار قراءة ما هو مخزّن هنا. حدّث URnetwork."

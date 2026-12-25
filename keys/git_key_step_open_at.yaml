@@ -3,6 +3,9 @@ source: "2. Open the SSH keys page of your account at {host}."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 placeholders:
   - name: host

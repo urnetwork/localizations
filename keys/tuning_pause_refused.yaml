@@ -3,6 +3,9 @@ source: "The provider refused the model or the key"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "رفض المزوّد النموذج أو المفتاح"

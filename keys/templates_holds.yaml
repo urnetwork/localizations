@@ -3,7 +3,9 @@ source: "Holds a branch back"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تمنع دمج أحد الفروع"

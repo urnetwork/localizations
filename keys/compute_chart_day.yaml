@@ -3,6 +3,8 @@ source: "{day}: {amount}"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: day

@@ -3,7 +3,9 @@ source: "Extra cost per run"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "التكلفة الإضافية لكل تشغيل"

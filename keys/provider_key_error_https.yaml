@@ -3,6 +3,8 @@ source: "The address must start with https://."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يجب أن يبدأ العنوان بـ https://."

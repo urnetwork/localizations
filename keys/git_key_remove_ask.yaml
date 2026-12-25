@@ -3,6 +3,8 @@ source: "Remove this SSH key?"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "إزالة مفتاح SSH هذا؟"

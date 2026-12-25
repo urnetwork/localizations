@@ -3,6 +3,8 @@ source: "A key that can start, stop, resize and delete what this app makes, read
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "مفتاح يمكنه تشغيل ما ينشئه هذا التطبيق وإيقافه وتغيير حجمه وحذفه، وقراءة رسائل بدء تشغيل الجهاز، وإضافة وصول أجهزتك إليه أو إزالته، ولا شيء غير ذلك، ولا حتى إنشاء جهاز جديد. يبقى في سلسلة مفاتيح هذا الجهاز."

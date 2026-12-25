@@ -3,6 +3,9 @@ source: "SSH keys, hosts and repositories"
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "مفاتيح SSH والخوادم والمستودعات"

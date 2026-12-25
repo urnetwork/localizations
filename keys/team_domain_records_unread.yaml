@@ -2,7 +2,10 @@ description: "Team, domains (TM9). The DNS records this domain needs could not b
 source: "Its DNS records couldn’t be read."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة سجلات DNS الخاصة به."

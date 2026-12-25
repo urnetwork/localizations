@@ -2,7 +2,10 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "A run with no deadline of its own takes this one. An agent may propose a shorter one from its estimate."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تُطبق هذه المهلة عند غياب مهلة خاصة. قد يقترح الوكيل مهلة أقصر بناءً على تقديره."

@@ -3,6 +3,8 @@ source: "This stops opening:"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "ما لن يُفتح بعد ذلك:"

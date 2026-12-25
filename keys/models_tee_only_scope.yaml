@@ -2,7 +2,10 @@ description: "Privacy explanation below the TEE only switch on T4 and T49. Plans
 source: "Only models on your devices and in verified hardware read your work through sidecar. Your plans aren’t used, no task goes to your own harnesses, your harnesses get your files and mail through ur only when their model calls go through ur, and your agents ask before they write to support."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يطّلع على عملك عبر sidecar إلا النماذج على أجهزتك وفي عتاد تم التحقق منه. لا تُستخدم اشتراكاتك ولا تُرسل مهام إلى أدوات البرمجة الخاصة بك. ولا تحصل هذه الأدوات على ملفاتك وبريدك عبر ur إلا إذا مرّت طلبات النماذج عبر ur. ويطلب وكلاؤك إذنك قبل مراسلة الدعم."

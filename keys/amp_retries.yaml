@@ -3,7 +3,9 @@ source: "When a check fails, the agent tries again with what went wrong, up to 3
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "عند فشل الفحص يحاول الوكيل من جديد مع سبب الفشل، حتى ثلاث مرات."

@@ -3,6 +3,9 @@ source: "The result couldn’t be read."
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة النتيجة."

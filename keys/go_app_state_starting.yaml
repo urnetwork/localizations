@@ -2,7 +2,10 @@ description: "Android Go apps (T76, T77 in DESIGN-UI.md): small programs a perso
 source: "Waiting to start"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "في انتظار البدء"

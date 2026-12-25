@@ -3,7 +3,9 @@ source: "{day} at {time}"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: day

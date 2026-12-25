@@ -2,7 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Kept after an overrun"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تم الإبقاء عليه بعد تجاوز"

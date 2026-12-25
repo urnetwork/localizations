@@ -2,7 +2,10 @@ description: "Account Bridge. View published Bridge entries grouped by endpoint.
 source: "Endpoints"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "نقاط النهاية"

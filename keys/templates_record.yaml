@@ -3,7 +3,9 @@ source: "{count} of the last {count2} fixed and merged, {count3} not useful"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: count

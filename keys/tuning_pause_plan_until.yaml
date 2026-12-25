@@ -3,6 +3,9 @@ source: "Waiting for your plan’s limit until {time}"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: time

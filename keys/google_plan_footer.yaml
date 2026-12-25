@@ -2,7 +2,10 @@ description: "Android account plans and the Google AI connection screen. Google 
 source: "Google AI runs in Google’s own Antigravity. sidecar never sees your Google login."
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يعمل Google AI في Antigravity التابع لـGoogle. لا يرى sidecar بيانات دخولك إلى Google أبدًا."

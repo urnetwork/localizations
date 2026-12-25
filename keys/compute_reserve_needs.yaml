@@ -1,6 +1,7 @@
 description: "The compute balance page (T7 in DESIGN-UI.md): under an enclave (a private server) whose next 30 days can't be set aside. {amount} is the money missing from the balance, such as $4.32."
 source: "{amount} more is needed for the next 30 days."
 platforms:
+  - linux
   - android
   - apple
   - windows

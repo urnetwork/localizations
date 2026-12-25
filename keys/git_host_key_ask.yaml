@@ -3,6 +3,8 @@ source: "Compare the host’s key"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "مقارنة مفتاح الخادم"

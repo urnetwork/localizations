@@ -1,6 +1,7 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: the network reached the most credit it may buy in a day."
 source: "This network can’t add more credit today. Try again tomorrow."
 platforms:
+  - linux
   - android
   - apple
   - windows

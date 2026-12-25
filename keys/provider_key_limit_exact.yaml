@@ -3,6 +3,8 @@ source: "Set a limit at {provider} too. That one is exact."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

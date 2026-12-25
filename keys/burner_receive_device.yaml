@@ -1,0 +1,38 @@
+description: "ur.io’s Burner page in a browser (B1 in DESIGN-UI.md), on ur.io alone. Burner is a product’s name, its private email and password manager. A card on that page says whether this browser receives the person’s mail while the page is open, and asks for their yes. Names this browser by its id, a long row of letters and digits that never changes, to compare with the request’s text."
+source: "This browser is device {device}."
+platforms:
+  - site
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "هذا المتصفح هو الجهاز {device}."
+  cs: "Tento prohlížeč je zařízení {device}."
+  de: "Dieser Browser ist das Gerät {device}."
+  el: "Αυτό το πρόγραμμα περιήγησης είναι η συσκευή {device}."
+  en: "This browser is device {device}."
+  es: "Este navegador es el dispositivo {device}."
+  es-419: "Este navegador es el dispositivo {device}."
+  es-MX: "Este navegador es el dispositivo {device}."
+  fa: "این مرورگر دستگاه {device} است."
+  fr: "Ce navigateur est l’appareil {device}."
+  he: "הדפדפן הזה הוא המכשיר {device}."
+  hi: "यह ब्राउज़र डिवाइस {device} है।"
+  id: "Browser ini adalah perangkat {device}."
+  it: "Questo browser è il dispositivo {device}."
+  ja: "このブラウザはデバイス {device} です。"
+  ko: "이 브라우저는 기기 {device}입니다."
+  nl: "Deze browser is apparaat {device}."
+  pl: "Ta przeglądarka to urządzenie {device}."
+  pt: "Este navegador é o dispositivo {device}."
+  pt-BR: "Este navegador é o dispositivo {device}."
+  pt-PT: "Este navegador é o dispositivo {device}."
+  ru: "Этот браузер: устройство {device}."
+  sv: "Den här webbläsaren är enhet {device}."
+  sw: "Kivinjari hiki ni kifaa {device}."
+  th: "เบราว์เซอร์นี้คืออุปกรณ์ {device}"
+  tr: "Bu tarayıcı {device} cihazıdır."
+  uk: "Цей браузер: пристрій {device}."
+  vi: "Trình duyệt này là thiết bị {device}."
+  zh: "此浏览器是设备 {device}。"
+  zh-HK: "此瀏覽器是裝置 {device}。"

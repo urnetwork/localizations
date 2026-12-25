@@ -3,7 +3,9 @@ source: "Each pull request needs a tap. No direct push to main."
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "كل طلب سحب يتطلب نقرة. لا دفع مباشر إلى main."

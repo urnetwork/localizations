@@ -2,7 +2,10 @@ description: "Android account plans and the Google AI connection screen. {share}
 source: "{share} left · Resets {reset}"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: share

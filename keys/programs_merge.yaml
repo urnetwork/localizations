@@ -3,7 +3,9 @@ source: "Merge and push"
 platforms:
   - linux
   - android
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "دمج ودفع التغييرات"

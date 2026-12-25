@@ -3,6 +3,9 @@ source: "This device isn’t set up in the network yet."
 platforms:
   - android
   - apple
+  - linux
+  - site
+  - windows
 table: Sidecar
 localizations:
   ar: "لم يتم إعداد هذا الجهاز في الشبكة بعد."

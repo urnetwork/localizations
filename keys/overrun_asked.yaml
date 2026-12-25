@@ -3,6 +3,8 @@ source: "Your network’s admins were asked whether to keep using {provider}."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: provider

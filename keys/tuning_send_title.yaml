@@ -3,6 +3,9 @@ source: "Send the result to support"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "إرسال النتيجة إلى الدعم"

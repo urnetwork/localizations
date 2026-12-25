@@ -3,6 +3,8 @@ source: "Agents show their last 30 days only."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يظهر إنفاق الوكلاء لآخر ثلاثين يومًا فقط."

@@ -3,6 +3,9 @@ source: "About {value}, at most {most}"
 platforms:
   - android
   - apple
+  - site
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: value

@@ -2,7 +2,10 @@ description: "Bridge, a public name's sign-in (BR5). Under the field that adds a
 source: "Check what you typed."
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "تحقّق مما كتبته."

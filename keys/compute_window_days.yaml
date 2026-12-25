@@ -3,6 +3,8 @@ source: "{first} – {last}, UTC days"
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: first

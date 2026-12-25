@@ -2,7 +2,10 @@ description: "Android Go apps (T75 in DESIGN-UI.md): small programs a person wri
 source: "Publish {host}?"
 platforms:
   - android
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: host

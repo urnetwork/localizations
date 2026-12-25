@@ -3,6 +3,8 @@ source: "{repository} opens with an SSH key, and you have none yet."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: repository

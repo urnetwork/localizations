@@ -2,7 +2,10 @@ description: "Team, the audit log. What an event was, as the title of its row."
 source: "Mail record fix requested"
 platforms:
   - android
+  - site
+  - linux
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "طُلب إصلاح سجلات البريد"

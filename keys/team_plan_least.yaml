@@ -1,7 +1,10 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): why no more can be removed."
 source: "No more seats can be removed. The rest are in use or part of the plan."
 platforms:
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يمكن إزالة المزيد من المقاعد. الباقي مستخدم أو جزء من الخطة."
