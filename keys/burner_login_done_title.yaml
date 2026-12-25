@@ -1,0 +1,43 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. The title of the sheet that shows what will happen, before the person confirms it. {site} is the website's name."
+source: "Done with {site}?"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  ar: "هل انتهيت من {site}؟"
+  cs: "Už {site} nepotřebujete?"
+  de: "Fertig mit {site}?"
+  el: "Τελειώσατε με το {site};"
+  en: "Done with {site}?"
+  es: "¿Ya no necesitas {site}?"
+  es-419: "¿Ya no necesitas {site}?"
+  es-MX: "¿Ya no necesitas {site}?"
+  fa: "کارتان با {site} تمام شد؟"
+  fr: "Vous en avez fini avec {site} ?"
+  he: "סיימתם עם {site}?"
+  hi: "{site} का काम पूरा हो गया?"
+  id: "Selesai dengan {site}?"
+  it: "Hai finito con {site}?"
+  ja: "{site} の利用を終えますか？"
+  ko: "{site}은(는) 더 이상 필요 없나요?"
+  nl: "Klaar met {site}?"
+  pl: "Nie potrzebujesz już {site}?"
+  pt: "Já não precisa de {site}?"
+  pt-BR: "Não precisa mais de {site}?"
+  pt-PT: "Já não precisa de {site}?"
+  ru: "{site} больше не нужен?"
+  sv: "Klar med {site}?"
+  sw: "Umemaliza na {site}?"
+  th: "เลิกใช้ {site} แล้วใช่ไหม"
+  tr: "{site} ile işiniz bitti mi?"
+  uk: "{site} більше не потрібен?"
+  vi: "Bạn không cần {site} nữa?"
+  zh: "不再使用 {site} 了吗？"
+  zh-HK: "不再使用 {site} 了嗎？"

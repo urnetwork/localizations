@@ -1,0 +1,40 @@
+description: "The Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A login the person saved for a website, with its own private email address. \"Done with this login\" is one act: it unsubscribes from the website's mailing lists, burns the address, so that mail to it is refused for good, and moves the login to the trash for 30 days. One of up to three steps failed: the login's email address could not be burned, so the login wasn't deleted either. A button to try again is below."
+source: "Couldn’t burn the address. The login stays until it’s burned."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  ar: "تعذّر حرق العنوان. تبقى بيانات الدخول حتى يُحرق."
+  cs: "Adresu se nepodařilo spálit. Přihlašovací údaje zůstanou, dokud se to nepovede."
+  de: "Die Adresse konnte nicht verbrannt werden. Die Zugangsdaten bleiben, bis das klappt."
+  el: "Δεν ήταν δυνατό το κάψιμο της διεύθυνσης. Τα στοιχεία σύνδεσης μένουν μέχρι να γίνει."
+  en: "Couldn’t burn the address. The login stays until it’s burned."
+  es: "No se pudo quemar la dirección. El acceso se conserva hasta que se queme."
+  es-419: "No se pudo quemar la dirección. El acceso se conserva hasta que se queme."
+  es-MX: "No se pudo quemar la dirección. El acceso se conserva hasta que se queme."
+  fa: "سوزاندن نشانی ممکن نشد. اطلاعات ورود تا آن زمان می‌ماند."
+  fr: "Impossible de brûler l’adresse. L’identifiant est conservé jusque-là."
+  he: "לא ניתן היה לשרוף את הכתובת. פרטי ההתחברות נשארים עד שתישרף."
+  hi: "पता बर्न नहीं किया जा सका। बर्न होने तक लॉगिन बना रहेगा।"
+  id: "Alamat tidak dapat dibakar. Login tetap ada sampai alamat dibakar."
+  it: "Impossibile bruciare l’indirizzo. L’accesso resta finché non viene bruciato."
+  ja: "アドレスを焼却できませんでした。焼却されるまでログイン情報は残ります。"
+  ko: "주소를 폐기하지 못했습니다. 폐기될 때까지 로그인 정보는 남습니다."
+  nl: "Het adres kon niet worden verbrand. De login blijft tot dat gelukt is."
+  pl: "Nie udało się spalić adresu. Dane logowania pozostaną, dopóki się to nie uda."
+  pt: "Não foi possível queimar o endereço. O acesso mantém-se até isso acontecer."
+  pt-BR: "Não foi possível queimar o endereço. O acesso fica até que isso aconteça."
+  pt-PT: "Não foi possível queimar o endereço. O acesso mantém-se até isso acontecer."
+  ru: "Не удалось сжечь адрес. Данные для входа останутся, пока он не сожжён."
+  sv: "Det gick inte att bränna adressen. Inloggningen finns kvar tills den är bränd."
+  sw: "Imeshindikana kuchoma anwani. Taarifa za kuingia zinabaki hadi ichomwe."
+  th: "เผาที่อยู่ไม่ได้ ข้อมูลเข้าสู่ระบบจะยังอยู่จนกว่าจะเผาเสร็จ"
+  tr: "Adres yakılamadı. Yakılana kadar giriş bilgileri kalır."
+  uk: "Не вдалося спалити адресу. Дані для входу залишаться, доки її не спалено."
+  vi: "Không đốt được địa chỉ. Thông tin đăng nhập vẫn còn cho đến khi đốt xong."
+  zh: "无法销毁地址。地址销毁前，登录信息会保留。"
+  zh-HK: "無法銷毀地址。地址銷毀前，登入資料會保留。"
