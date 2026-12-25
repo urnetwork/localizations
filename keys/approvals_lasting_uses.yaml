@@ -1,0 +1,45 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. A line of an approval that covers a number of uses: how many are left of how many."
+source: "Uses left: {left} of {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: left
+    type: int
+  - name: count
+    type: int
+localizations:
+  ar: "الاستخدامات المتبقية: {left} من {count}"
+  cs: "Zbývá použití: {left} z {count}"
+  de: "Noch übrig: {left} von {count}"
+  el: "Απομένουν χρήσεις: {left} από {count}"
+  en: "Uses left: {left} of {count}"
+  es: "Usos restantes: {left} de {count}"
+  es-419: "Usos restantes: {left} de {count}"
+  es-MX: "Usos restantes: {left} de {count}"
+  fa: "دفعات باقی‌مانده: {left} از {count}"
+  fr: "Utilisations restantes : {left} sur {count}"
+  he: "שימושים שנותרו: {left} מתוך {count}"
+  hi: "बाकी उपयोग: {count} में से {left}"
+  id: "Sisa pemakaian: {left} dari {count}"
+  it: "Utilizzi rimasti: {left} su {count}"
+  ja: "残り回数: {count}回中{left}回"
+  ko: "남은 횟수: {count}회 중 {left}회"
+  nl: "Nog over: {left} van {count}"
+  pl: "Pozostało użyć: {left} z {count}"
+  pt: "Utilizações restantes: {left} de {count}"
+  pt-BR: "Usos restantes: {left} de {count}"
+  pt-PT: "Utilizações restantes: {left} de {count}"
+  ru: "Осталось использований: {left} из {count}"
+  sv: "Användningar kvar: {left} av {count}"
+  sw: "Matumizi yaliyobaki: {left} kati ya {count}"
+  th: "จำนวนครั้งที่เหลือ: {left} จาก {count}"
+  tr: "Kalan kullanım: {left} / {count}"
+  uk: "Залишилося використань: {left} із {count}"
+  vi: "Số lần còn lại: {left} trên {count}"
+  zh: "剩余次数：{left}/{count}"
+  zh-HK: "剩餘次數：{left}/{count}"
