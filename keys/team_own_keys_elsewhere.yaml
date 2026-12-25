@@ -2,6 +2,10 @@ description: "Team (TM1), the switch that lets the people of a team run AI agent
 source: "An admin can change this on another device."
 platforms:
   - android
+  - windows
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "يمكن لمشرف تغيير هذا على جهاز آخر."
   cs: "Správce to může změnit na jiném zařízení."

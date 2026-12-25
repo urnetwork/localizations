@@ -1,10 +1,11 @@
 description: "Making or changing a team’s own role (Team, Roles): under the switch For people (team_own_role_people) or For devices (team_own_role_devices) while the other one is off. This one can’t be turned off then, since a role has to be for something."
 source: "A role is for people, for devices or for both."
+deprecated:
+  - windows
 platforms:
   - android
   - apple
   - linux
-  - windows
   - site
 table: Sidecar
 localizations:

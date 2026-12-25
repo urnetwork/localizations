@@ -1,0 +1,42 @@
+description: "In place of the offer: this device's disk is too full."
+source: "Free up {size} on this device first. The move needs the space for a short time."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "وفّر {size} على هذا الجهاز أولًا. يحتاج النقل إلى هذه المساحة لوقت قصير."
+  cs: "Nejdřív na tomto zařízení uvolněte {size}. Přesun to místo potřebuje jen na krátkou dobu."
+  de: "Gib zuerst {size} auf diesem Gerät frei. Das Verschieben braucht den Platz für kurze Zeit."
+  el: "Ελευθερώστε πρώτα {size} σε αυτήν τη συσκευή. Η μετακίνηση χρειάζεται τον χώρο για λίγο."
+  en: "Free up {size} on this device first. The move needs the space for a short time."
+  es: "Primero libera {size} en este dispositivo. El traslado necesita ese espacio durante poco tiempo."
+  es-419: "Primero libera {size} en este dispositivo. El traslado necesita ese espacio durante poco tiempo."
+  es-MX: "Primero libera {size} en este dispositivo. El traslado necesita ese espacio durante poco tiempo."
+  fa: "ابتدا {size} روی این دستگاه خالی کنید. انتقال برای مدت کوتاهی به این فضا نیاز دارد."
+  fr: "Libérez d’abord {size} sur cet appareil. Le déplacement a besoin de cet espace pendant un court moment."
+  he: "קודם פנו {size} במכשיר הזה. ההעברה צריכה את המקום הזה לזמן קצר."
+  hi: "पहले इस डिवाइस पर {size} खाली करें। ले जाने के लिए थोड़ी देर इस जगह की ज़रूरत होती है।"
+  id: "Kosongkan {size} di perangkat ini dulu. Pemindahan memerlukan ruang itu sebentar."
+  it: "Prima libera {size} su questo dispositivo. Lo spostamento ha bisogno di quello spazio per poco tempo."
+  ja: "先にこのデバイスで {size} の空きを作ってください。移動には一時的にその容量が必要です。"
+  ko: "먼저 이 기기에서 {size}을(를) 비우세요. 옮기는 데 잠시 그 공간이 필요합니다."
+  nl: "Maak eerst {size} vrij op dit apparaat. Het verplaatsen heeft die ruimte korte tijd nodig."
+  pl: "Najpierw zwolnij {size} na tym urządzeniu. Przenoszenie potrzebuje tego miejsca przez krótki czas."
+  pt: "Liberte primeiro {size} neste dispositivo. A mudança precisa desse espaço por pouco tempo."
+  pt-BR: "Primeiro libere {size} neste dispositivo. A mudança precisa desse espaço por pouco tempo."
+  pt-PT: "Liberte primeiro {size} neste dispositivo. A mudança precisa desse espaço por pouco tempo."
+  ru: "Сначала освободите {size} на этом устройстве. Это место нужно для переноса на короткое время."
+  sv: "Frigör {size} på den här enheten först. Flytten behöver utrymmet en kort stund."
+  sw: "Achia {size} kwenye kifaa hiki kwanza. Uhamisho unahitaji nafasi hiyo kwa muda mfupi."
+  th: "เพิ่มพื้นที่ว่าง {size} ในอุปกรณ์นี้ก่อน การย้ายต้องใช้พื้นที่นี้เป็นเวลาสั้นๆ"
+  tr: "Önce bu cihazda {size} yer açın. Taşıma bu alana kısa bir süre ihtiyaç duyar."
+  uk: "Спочатку звільніть {size} на цьому пристрої. Це місце потрібне для перенесення на короткий час."
+  vi: "Hãy giải phóng {size} trên thiết bị này trước. Việc chuyển cần chỗ trống đó trong thời gian ngắn."
+  zh: "请先在此设备上腾出 {size}。移动只需短时间占用这些空间。"
+  zh-HK: "請先在此裝置上騰出 {size}。移動只需短時間佔用這些空間。"

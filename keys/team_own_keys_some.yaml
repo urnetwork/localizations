@@ -2,6 +2,10 @@ description: "Team (TM1), the switch that lets the people of a team run AI agent
 source: "Your team’s rules allow keys of some providers only."
 platforms:
   - android
+  - windows
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "لا تسمح قواعد فريقك إلا بمفاتيح بعض المزوّدين."
   cs: "Pravidla vašeho týmu povolují jen klíče některých poskytovatelů."

@@ -1,9 +1,10 @@
 description: "Bot thread review (T35 through T37). Runs reporting this problem · {count}. Number of distinct runs reporting this one problem."
 source: "Runs reporting this problem · {count}"
+deprecated:
+  - windows
 platforms:
   - android
   - linux
-  - windows
   - apple
   - site
 table: Sidecar

@@ -1,9 +1,10 @@
 description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. This device is sending it now, and uploads about this much to do it. {size} is an amount of data such as 12 MB."
 source: "Sending… About {size} to upload."
+deprecated:
+  - windows
 platforms:
   - android
   - linux
-  - windows
   - site
   - apple
 table: Sidecar
