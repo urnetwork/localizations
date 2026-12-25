@@ -1,0 +1,13 @@
+description: "Other devices, removing one: why an ordinary removal is refused. Two rows follow: continue without the device, and lost or stolen. {device} = its name."
+source: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."
