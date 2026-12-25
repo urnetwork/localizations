@@ -1,8 +1,11 @@
 description: "Bridge (BR1). The title of the page that says what sharing this device's list tells other devices."
 source: "Share this device’s list"
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مشاركة قائمة هذا الجهاز"
   cs: "Sdílet seznam tohoto zařízení"

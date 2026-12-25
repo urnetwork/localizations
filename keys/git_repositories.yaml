@@ -2,6 +2,11 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "Repositories"
 platforms:
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "المستودعات"
   cs: "Repozitáře"

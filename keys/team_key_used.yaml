@@ -2,7 +2,11 @@ description: "Team, auth keys. How many devices a key has added, of how many it 
 source: "Used {uses} of {max}"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 placeholders:
   - name: uses
     type: int

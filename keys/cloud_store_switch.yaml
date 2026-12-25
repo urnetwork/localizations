@@ -2,8 +2,9 @@ description: "Cloud setup, what to make: a switch that makes the machine hold th
 source: "Hold your network’s storage"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الاحتفاظ بتخزين شبكتك"

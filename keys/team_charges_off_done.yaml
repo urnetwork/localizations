@@ -2,7 +2,11 @@ description: "Team (TM1). Under the switch, just after it was turned off."
 source: "Sites that are open now stop within about 10 minutes."
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "تتوقف المواقع المفتوحة الآن خلال نحو 10 دقائق."
   cs: "Weby, které jsou teď otevřené, skončí asi do 10 minut."

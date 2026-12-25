@@ -2,7 +2,11 @@ description: "Heading and filter for a published application socket identified b
 source: "Named socket"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مقبس مسمّى"
   cs: "Pojmenovaný soket"

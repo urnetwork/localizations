@@ -1,8 +1,11 @@
 description: "Account Bridge endpoint and device controls. Access requests for this endpoint are unavailable."
 source: "Access requests for this endpoint are unavailable."
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "طلبات الوصول إلى نقطة النهاية هذه غير متاحة."
   cs: "Žádosti o přístup k tomuto koncovému bodu nejsou k dispozici."

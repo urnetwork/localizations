@@ -3,8 +3,9 @@ source: "You have no enclave to run it on yet."
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "ليست لديك بيئة معزولة لتشغيله فيها بعد."

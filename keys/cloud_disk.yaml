@@ -2,8 +2,9 @@ description: "Cloud setup and a cloud machine: the row for the size of its disk.
 source: "Disk"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "القرص"

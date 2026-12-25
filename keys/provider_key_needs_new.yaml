@@ -2,6 +2,10 @@ description: "Under a provider key in the list: the provider refused it, or it w
 source: "Needs a new key"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يحتاج إلى مفتاح جديد"
   cs: "Potřebuje nový klíč"

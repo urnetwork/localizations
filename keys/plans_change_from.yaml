@@ -2,8 +2,10 @@ description: "Android account plans replacement confirmation. Current account ·
 source: "Current account · {account}"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: account

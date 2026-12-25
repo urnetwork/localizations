@@ -2,7 +2,11 @@ description: "Android Bridge BR5. Route prefixes"
 source: "Route prefixes"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "بادئات المسارات"
   cs: "Předpony cest"

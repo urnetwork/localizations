@@ -1,0 +1,45 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. A line of an approval that was taken back: the device it was taken back on, and when."
+source: "Taken back on {device}, {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "سُحبت على {device}، {date}"
+  cs: "Odvoláno na zařízení {device}, {date}"
+  de: "Auf {device} zurückgenommen, {date}"
+  el: "Ανακλήθηκε στη συσκευή {device}, {date}"
+  en: "Taken back on {device}, {date}"
+  es: "Retirada en {device}, {date}"
+  es-419: "Retirada en {device}, {date}"
+  es-MX: "Retirada en {device}, {date}"
+  fa: "پس گرفته‌شده در {device}، {date}"
+  fr: "Retirée sur {device}, {date}"
+  he: "בוטל במכשיר {device}, {date}"
+  hi: "{device} पर वापस ली गई, {date}"
+  id: "Ditarik kembali di {device}, {date}"
+  it: "Revocata su {device}, {date}"
+  ja: "{device}で取り消し、{date}"
+  ko: "{device}에서 철회됨, {date}"
+  nl: "Ingetrokken op {device}, {date}"
+  pl: "Cofnięto na urządzeniu {device}, {date}"
+  pt: "Retirada em {device}, {date}"
+  pt-BR: "Retirada em {device}, {date}"
+  pt-PT: "Retirada em {device}, {date}"
+  ru: "Отозвано на устройстве {device}, {date}"
+  sv: "Tillbakataget på {device}, {date}"
+  sw: "Imeondolewa kwenye {device}, {date}"
+  th: "เพิกถอนบน {device}, {date}"
+  tr: "{device} üzerinde geri alındı, {date}"
+  uk: "Відкликано на пристрої {device}, {date}"
+  vi: "Đã thu hồi trên {device}, {date}"
+  zh: "已在 {device} 上收回，{date}"
+  zh-HK: "已在 {device} 上收回，{date}"

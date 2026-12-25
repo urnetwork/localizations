@@ -2,7 +2,11 @@ description: "Android Go apps (T13 in DESIGN-UI.md): small programs a person wri
 source: "Search Go apps"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "البحث في تطبيقات Go"
   cs: "Hledat aplikace v Go"

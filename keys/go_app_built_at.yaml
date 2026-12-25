@@ -2,7 +2,11 @@ description: "Android Go apps (T73 in DESIGN-UI.md): small programs a person wri
 source: "Built"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "وقت البناء"
   cs: "Sestaveno"

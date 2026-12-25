@@ -2,8 +2,10 @@ description: "Android account plans and the Google AI connection screen. Your Wo
 source: "Your Workspace administrator sets the data terms."
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يحدد مشرف Workspace شروط البيانات."

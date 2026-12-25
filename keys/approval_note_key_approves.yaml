@@ -1,0 +1,38 @@
+description: "Pending approvals and the card of a request in a run, on Windows, Linux and the Mac, under the request's name, where the person's approval key approves it and the computer's own unlock (Windows Hello, Touch ID, or the account's password) doesn't. The person is not to take the key for the unlock. Approval key: as in approval_key_title. It stands alone where nothing says why the unlock does not."
+source: "Your approval key on this computer approves this request."
+platforms:
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "مفتاح الموافقة الخاص بك على هذا الكمبيوتر هو الذي يوافق على هذا الطلب."
+  cs: "Tuto žádost schválí váš schvalovací klíč na tomto počítači."
+  de: "Diese Anfrage genehmigt dein Freigabeschlüssel auf diesem Computer."
+  el: "Αυτό το αίτημα το εγκρίνει το κλειδί έγκρισής σας σε αυτόν τον υπολογιστή."
+  en: "Your approval key on this computer approves this request."
+  es: "Esta solicitud la aprueba tu llave de aprobación en este ordenador."
+  es-419: "Esta solicitud la aprueba tu llave de aprobación en esta computadora."
+  es-MX: "Esta solicitud la aprueba tu llave de aprobación en esta computadora."
+  fa: "این درخواست را کلید تأیید شما در این رایانه تأیید می‌کند."
+  fr: "C’est votre clé d’approbation sur cet ordinateur qui approuve cette demande."
+  he: "מפתח האישור שלך במחשב הזה הוא שמאשר את הבקשה הזו."
+  hi: "इस अनुरोध को इस कंप्यूटर पर मौजूद आपकी मंज़ूरी की कुंजी मंज़ूरी देती है।"
+  id: "Permintaan ini disetujui oleh kunci persetujuan Anda di komputer ini."
+  it: "Questa richiesta viene approvata dalla tua chiave di approvazione su questo computer."
+  ja: "このリクエストは、このコンピューターにある承認キーで承認します。"
+  ko: "이 요청은 이 컴퓨터에 있는 승인 키로 승인합니다."
+  nl: "Dit verzoek keur je goed met je goedkeuringssleutel op deze computer."
+  pl: "Tę prośbę zatwierdza Twój klucz zatwierdzania na tym komputerze."
+  pt: "Este pedido é aprovado pela sua chave de aprovação neste computador."
+  pt-BR: "Esta solicitação é aprovada pela sua chave de aprovação neste computador."
+  pt-PT: "Este pedido é aprovado pela sua chave de aprovação neste computador."
+  ru: "Этот запрос одобряет ваш ключ подтверждения на этом компьютере."
+  sv: "Den här begäran godkänns av din godkännandenyckel på den här datorn."
+  sw: "Ombi hili linaidhinishwa na ufunguo wako wa idhini kwenye kompyuta hii."
+  th: "คำขอนี้อนุมัติด้วยคีย์อนุมัติของคุณบนคอมพิวเตอร์เครื่องนี้"
+  tr: "Bu isteği bu bilgisayardaki onay anahtarınız onaylar."
+  uk: "Цей запит схвалює ваш ключ підтвердження на цьому комп’ютері."
+  vi: "Yêu cầu này được phê duyệt bằng khóa phê duyệt của bạn trên máy tính này."
+  zh: "此请求由此电脑上的批准密钥批准。"
+  zh-HK: "此請求由此電腦上的批准密鑰批准。"

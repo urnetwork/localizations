@@ -2,8 +2,9 @@ description: "Cloud setup stopped: the device that joined did not match the mach
 source: "The device that joined isn’t the machine you made, so it wasn’t approved."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الجهاز الذي انضم ليس الجهاز الذي أنشأته، لذا لم تتم الموافقة عليه."

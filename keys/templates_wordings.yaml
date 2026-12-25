@@ -3,8 +3,9 @@ source: "With and without the rule"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مع القاعدة ومن دونها"

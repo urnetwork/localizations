@@ -2,8 +2,9 @@ description: "A cloud machine's estimated cost. price is a formatted amount of m
 source: "About {price} a month"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: price

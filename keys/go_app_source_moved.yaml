@@ -2,7 +2,11 @@ description: "Android Go apps (T73, T76 in DESIGN-UI.md): small programs a perso
 source: "The source has changed since this was built."
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "تغيّر المصدر منذ هذا البناء."
   cs: "Zdrojový kód se od tohoto sestavení změnil."

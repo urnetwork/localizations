@@ -2,7 +2,11 @@ description: "Team (TM1). Under the switch “Pay for data on other people’s s
 source: "Some sites ask visitors to pay for their own data. When someone on your team agrees, the team pays. Your team’s own sites aren’t affected."
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "تطلب بعض المواقع من الزوار الدفع مقابل بياناتهم. عندما يوافق أحد أعضاء فريقك، يدفع الفريق. مواقع فريقك نفسه لا تتأثر."
   cs: "Některé weby chtějí, aby návštěvníci platili za svá data. Když s tím někdo z vašeho týmu souhlasí, platí tým. Vlastních webů týmu se to netýká."

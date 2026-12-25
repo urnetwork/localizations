@@ -2,8 +2,9 @@ description: "A step of making a cloud machine: the person approves it as a devi
 source: "Your approval"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "موافقتك"

@@ -3,8 +3,9 @@ source: "Setup download sites"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مواقع تنزيل الإعداد"

@@ -1,0 +1,41 @@
+description: "A program is a set of AI agents that work on a goal; its schedule starts it by itself at set times. On the program's page, beside its next run: the last run failed, because the AI model or the way to it didn't answer. The next run still comes. {time} is the localized date and time that this run was due."
+source: "The run due {time} failed: the AI model couldn’t be reached."
+platforms:
+  - android
+  - apple
+  - linux
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "فشل التشغيل المقرر {time}: تعذّر الوصول إلى نموذج الذكاء الاصطناعي."
+  cs: "Spuštění plánované na {time} selhalo: model AI nebyl dostupný."
+  de: "Der für {time} geplante Lauf ist fehlgeschlagen: Das KI-Modell war nicht erreichbar."
+  el: "Η εκτέλεση για {time} απέτυχε: δεν ήταν δυνατή η επικοινωνία με το μοντέλο AI."
+  en: "The run due {time} failed: the AI model couldn’t be reached."
+  es: "La ejecución prevista para {time} falló: no se pudo acceder al modelo de IA."
+  es-419: "La ejecución prevista para {time} falló: no se pudo acceder al modelo de IA."
+  es-MX: "La ejecución prevista para {time} falló: no se pudo acceder al modelo de IA."
+  fa: "اجرای مقرر در {time} ناموفق بود: دسترسی به مدل هوش مصنوعی ممکن نشد."
+  fr: "L’exécution prévue {time} a échoué : le modèle d’IA était injoignable."
+  he: "ההרצה שתוכננה ל־{time} נכשלה: לא ניתן היה להגיע למודל ה־AI."
+  hi: "{time} के लिए तय रन विफल रहा: AI मॉडल तक नहीं पहुँचा जा सका।"
+  id: "Proses yang dijadwalkan {time} gagal: model AI tidak dapat dijangkau."
+  it: "L’esecuzione prevista per {time} non è riuscita: il modello di IA non era raggiungibile."
+  ja: "{time} に予定されていた実行は失敗しました。AI モデルに接続できませんでした。"
+  ko: "{time}에 예정된 실행이 실패했습니다. AI 모델에 연결할 수 없었습니다."
+  nl: "De uitvoering van {time} is mislukt: het AI-model was niet bereikbaar."
+  pl: "Uruchomienie zaplanowane na {time} nie powiodło się: nie można było połączyć się z modelem AI."
+  pt: "A execução prevista para {time} falhou: não foi possível contactar o modelo de IA."
+  pt-BR: "A execução prevista para {time} falhou: não foi possível acessar o modelo de IA."
+  pt-PT: "A execução prevista para {time} falhou: não foi possível contactar o modelo de IA."
+  ru: "Запуск, назначенный на {time}, не удался: ИИ-модель была недоступна."
+  sv: "Körningen som var planerad till {time} misslyckades: det gick inte att nå AI-modellen."
+  sw: "Uendeshaji uliopangwa {time} umeshindwa: modeli ya AI haikuweza kufikiwa."
+  th: "การรันที่กำหนดไว้ {time} ล้มเหลว: เชื่อมต่อกับโมเดล AI ไม่ได้"
+  tr: "{time} için planlanan çalıştırma başarısız oldu: AI modeline ulaşılamadı."
+  uk: "Запуск, призначений на {time}, не вдався: ШІ-модель була недоступна."
+  vi: "Lần chạy dự kiến lúc {time} thất bại: không thể kết nối với mô hình AI."
+  zh: "原定 {time} 的运行失败：无法连接到 AI 模型。"
+  zh-HK: "原定 {time} 的執行失敗：無法連接到 AI 模型。"

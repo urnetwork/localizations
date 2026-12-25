@@ -2,8 +2,9 @@ description: "Cloud setup: the title of the step, and its button, that signs in 
 source: "Sign in to Google Cloud"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تسجيل الدخول إلى Google Cloud"

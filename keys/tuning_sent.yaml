@@ -2,6 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Sent {day}"
 platforms:
   - android
+  - apple
+  - site
+  - linux
+  - windows
+table: Sidecar
 placeholders:
   - name: day
     type: string

@@ -1,7 +1,11 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): before the person agrees to more seats. {amount} is money, such as $6.45."
 source: "Charged now: {amount}"
 platforms:
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: amount
     type: string

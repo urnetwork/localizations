@@ -2,6 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "A guess: nothing was measured for this model yet."
 platforms:
   - android
+  - apple
+  - site
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "هذا تقدير: لم يُقَس شيء لهذا النموذج بعد."
   cs: "Odhad: pro tento model se zatím nic neměřilo."

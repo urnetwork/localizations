@@ -3,8 +3,9 @@ source: "Payment received"
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تم استلام الدفعة"

@@ -2,8 +2,9 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "You sign in to AWS in its own console, never in this app."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تسجّل الدخول إلى AWS في وحدة التحكم الخاصة بها، وليس في هذا التطبيق أبدًا."

@@ -2,8 +2,9 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "Agents show their last 7 days only."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يظهر إنفاق الوكلاء لآخر سبعة أيام فقط."

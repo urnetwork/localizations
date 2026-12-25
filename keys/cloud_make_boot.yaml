@@ -2,8 +2,9 @@ description: "A step of making a cloud machine: URnetwork's published image star
 source: "Start URnetwork’s image"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "بدء تشغيل صورة URnetwork"

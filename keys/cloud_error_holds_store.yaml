@@ -2,8 +2,9 @@ description: "The confirm before a cloud machine is deleted, and a refusal: the 
 source: "Your network’s storage is on it. Move the storage first."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يوجد تخزين شبكتك على هذا الجهاز. انقله أولًا."

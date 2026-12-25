@@ -2,6 +2,13 @@ description: "When what the person entered can't be a model's name. {provider} i
 source: "Enter the model’s name as {provider} writes it."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "أدخل اسم النموذج كما يكتبه {provider}."
   cs: "Zadejte název modelu tak, jak ho píše {provider}."

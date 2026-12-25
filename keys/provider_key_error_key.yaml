@@ -2,6 +2,10 @@ description: "When what the person typed or pasted as a key can't be one: too sh
 source: "This doesn’t look like a key. Copy the whole key again."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لا يبدو هذا مفتاحًا. انسخ المفتاح كاملاً مرة أخرى."
   cs: "Tohle nevypadá jako klíč. Zkopírujte znovu celý klíč."

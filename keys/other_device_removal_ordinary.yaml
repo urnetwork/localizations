@@ -2,7 +2,11 @@ description: "The kind of removal, as a fact, for a device the person still has:
 source: "Ordinary removal"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "إزالة عادية"
   cs: "Běžné odebrání"

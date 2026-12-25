@@ -2,8 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "{amount} for a call · {budget} had {left} left."
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

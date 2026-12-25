@@ -2,8 +2,9 @@ description: "Cloud setup: the title of the step that chooses the kind of machin
 source: "What to make"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "ما الذي تريد إنشاءه"

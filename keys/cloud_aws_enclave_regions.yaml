@@ -2,8 +2,9 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "Its enclaves run in US East (Ohio) and Europe (Ireland) only."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تعمل جيوبها الآمنة في US East (Ohio) وEurope (Ireland) فقط."

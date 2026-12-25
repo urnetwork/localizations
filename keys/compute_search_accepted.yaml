@@ -3,8 +3,9 @@ source: "Accepted on {date}."
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: date

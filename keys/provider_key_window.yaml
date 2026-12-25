@@ -2,6 +2,10 @@ description: "The label of a field: how many tokens a model can take in one call
 source: "Context window, in tokens"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "نافذة السياق بالرموز"
   cs: "Kontextové okno v tokenech"

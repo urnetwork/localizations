@@ -2,7 +2,11 @@ description: "Android Account and Team: Audit log section; status appears on the
 source: "Audit log"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "سجل التدقيق"
   cs: "Protokol auditu"

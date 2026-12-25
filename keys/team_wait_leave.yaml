@@ -1,8 +1,11 @@
 description: "Team, a waiting device’s request (TM3), under the check of its safety number. No app can refuse a device yet, and this one line says so."
 source: "You can’t refuse a device yet. If you don’t know this one, leave it. It gets no access until someone approves it."
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "لا يمكنك رفض جهاز بعد. إذا كنت لا تعرف هذا الجهاز، فاتركه. لن يحصل على وصول حتى يوافق عليه أحد."
   cs: "Zařízení zatím nejde odmítnout. Pokud ho neznáte, nechte ho být. Bez schválení nezíská přístup."

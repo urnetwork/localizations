@@ -3,8 +3,9 @@ source: "{amount} more per month, prorated"
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

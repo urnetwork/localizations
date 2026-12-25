@@ -3,8 +3,9 @@ source: "Another device runs this and holds the names of the items."
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يتولى جهاز آخر تشغيل هذا ولديه أسماء العناصر."

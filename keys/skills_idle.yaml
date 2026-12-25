@@ -3,8 +3,9 @@ source: "Stop after idle minutes"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "إيقاف بعد دقائق من الخمول"

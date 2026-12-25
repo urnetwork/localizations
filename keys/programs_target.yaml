@@ -3,8 +3,9 @@ source: "Target branch"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "الفرع الهدف"

@@ -1,8 +1,11 @@
 description: "The approval of a new device. The button: the person says that the number is the same, and approves the device with it."
 source: "It matches. Approve"
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "الرقم مطابق. موافقة"
   cs: "Souhlasí. Schválit"

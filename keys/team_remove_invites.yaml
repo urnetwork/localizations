@@ -1,7 +1,12 @@
 description: "Team. Under the question whether to remove a person, after what they lose and keep: invitations into this team that this person sent, or got from others, and that nobody has accepted yet, stop working too."
 source: "Open invites they sent or received end too."
 platforms:
+  - android
+  - apple
   - windows
+  - linux
+  - site
+table: Sidecar
 localizations:
   ar: "تنتهي أيضًا الدعوات المفتوحة التي أرسلها أو تلقاها."
   cs: "Skončí i otevřené pozvánky, které odeslali nebo dostali."

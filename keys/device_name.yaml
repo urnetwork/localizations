@@ -1,9 +1,10 @@
-description: "Used in Main/Account/Settings/SettingsView.swift."
+description: "A device’s name: the label of its field in Settings, and Pending approvals, the name that a new device gave itself."
 source: "Device name"
 platforms:
   - apple
   - linux
   - windows
+  - site
 localizations:
   ar: "اسم الجهاز"
   cs: "Název zařízení"

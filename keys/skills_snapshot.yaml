@@ -3,8 +3,9 @@ source: "Stopping keeps the setup snapshot."
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يحتفظ الإيقاف بلقطة الإعداد."

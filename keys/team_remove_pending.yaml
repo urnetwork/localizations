@@ -1,8 +1,11 @@
 description: "Team. The removal was signed while this device was offline."
 source: "Signed on this device. It takes effect once you’re online."
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "تم التوقيع على هذا الجهاز. يسري المفعول عند اتصالك بالإنترنت."
   cs: "Podepsáno na tomto zařízení. Začne platit, až budete online."

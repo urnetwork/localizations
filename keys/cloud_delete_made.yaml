@@ -2,8 +2,9 @@ description: "After a cloud setup step failed: the button that deletes the machi
 source: "Delete what was made"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "حذف ما تم إنشاؤه"

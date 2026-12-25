@@ -1,7 +1,11 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): why none can be added."
 source: "The last payment failed. Update the payment method to change the seats."
 platforms:
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "فشلت آخر دفعة. حدّث طريقة الدفع لتغيير المقاعد."
   cs: "Poslední platba selhala. Chcete-li změnit místa, aktualizujte platební metodu."

@@ -3,8 +3,9 @@ source: "No device can serve the link now, so it doesn’t answer yet."
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يمكن لأي جهاز تقديم الرابط الآن، لذا فهو لا يستجيب بعد."

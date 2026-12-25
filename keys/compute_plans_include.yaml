@@ -1,6 +1,7 @@
 description: "The plan sheet (T63 in DESIGN-UI.md): one line above the three compute plans to choose from, for what every one of them includes. Pro is UR Pro, the plan without compute. The mail enclave is the protected computer that indexes the person's mail."
 source: "Each includes Pro and your mail enclave all month."
 platforms:
+  - linux
   - android
   - apple
   - windows

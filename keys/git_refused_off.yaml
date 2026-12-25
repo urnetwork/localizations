@@ -2,6 +2,11 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "Your team has turned off git hosts outside URnetwork."
 platforms:
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "أوقف فريقك استخدام خوادم Git خارج URnetwork."
   cs: "Váš tým vypnul servery Git mimo URnetwork."

@@ -3,8 +3,9 @@ source: "9 in 10 runs take up to {time}"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: time

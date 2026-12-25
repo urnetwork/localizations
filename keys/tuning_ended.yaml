@@ -2,6 +2,11 @@ description: "The Tuning page under Settings > Models (DESIGN-THIRD-PASS.md, 55.
 source: "Something it measured has changed since. Tune again."
 platforms:
   - android
+  - apple
+  - site
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تغيّر شيء مما تم قياسه منذ ذلك الحين. أعد الضبط."
   cs: "Něco z toho, co se měřilo, se od té doby změnilo. Spusťte ladění znovu."

@@ -2,8 +2,9 @@ description: "Cloud setup, over the Create button: the cloud's list-price estima
 source: "About {price} a month at {cloud}’s list prices, billed by {cloud}. Traffic comes on top."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: price

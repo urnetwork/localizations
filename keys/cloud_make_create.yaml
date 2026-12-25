@@ -2,8 +2,9 @@ description: "A step of making a cloud machine: the machine, its disk and its ne
 source: "Machine, disk and network"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الجهاز والقرص والشبكة"

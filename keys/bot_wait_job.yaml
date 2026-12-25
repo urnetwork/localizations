@@ -3,8 +3,9 @@ source: "Job"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "مهمة"

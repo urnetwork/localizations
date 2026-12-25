@@ -2,8 +2,9 @@ description: "Cloud setup: the title of the step that chooses the region, size a
 source: "Where and how big"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "المكان والحجم"

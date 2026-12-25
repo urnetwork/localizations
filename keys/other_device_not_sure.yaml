@@ -2,7 +2,11 @@ description: "Other devices, under the date \"When did you last have this device
 source: "Not sure? Choose the last day you’re certain you had it. What it did after that no longer counts."
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "لست متأكدًا؟ اختر آخر يوم أنت متأكد من أنه كان معك فيه. ما فعله بعد ذلك لن يُحتسب."
   cs: "Nejste si jisti? Vyberte poslední den, kdy jste ho určitě měli. Co udělalo potom, už se nepočítá."

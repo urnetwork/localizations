@@ -2,8 +2,9 @@ description: "A cloud machine that is starting."
 source: "Starting"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "قيد التشغيل"

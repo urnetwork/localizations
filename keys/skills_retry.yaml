@@ -3,8 +3,9 @@ source: "Retry the failed step with a fresh check of permissions and costs."
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "أعد محاولة الخطوة الفاشلة بعد فحص الأذونات والتكاليف مجددًا."

@@ -2,7 +2,11 @@ description: "Team. Under a thing the person's role in the team does not allow."
 source: "Your role doesn’t include this."
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "دورك لا يشمل هذا."
   cs: "Vaše role to neumožňuje."

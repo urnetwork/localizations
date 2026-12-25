@@ -2,7 +2,11 @@ description: "Team, audit log (TM7). Under the question whether to remove a webh
 source: "The audit log is no longer sent there."
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "لن يُرسل سجل التدقيق إلى هناك بعد الآن."
   cs: "Protokol auditu se tam už nebude odesílat."

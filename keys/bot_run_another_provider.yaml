@@ -3,6 +3,10 @@ source: "Another provider"
 platforms:
   - android
   - windows
+  - site
+  - apple
+  - linux
+table: Sidecar
 localizations:
   ar: "مزوّد آخر"
   cs: "Jiný poskytovatel"

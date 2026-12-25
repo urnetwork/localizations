@@ -2,8 +2,11 @@ description: "The exact CLI command and the pending visitor approval identifier.
 source: "ur approve · {id}"
 translatable: false
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 placeholders:
   - name: id
     type: string

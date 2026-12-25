@@ -3,8 +3,9 @@ source: "Two checks reserve {amount}"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: amount

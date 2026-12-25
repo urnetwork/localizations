@@ -3,8 +3,9 @@ source: "{model} isn’t allowed here"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: model

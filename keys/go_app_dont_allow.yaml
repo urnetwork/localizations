@@ -2,7 +2,11 @@ description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person wri
 source: "Don’t allow"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "عدم السماح"
   cs: "Nepovolit"

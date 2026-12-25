@@ -3,8 +3,9 @@ source: "Remote models and your mail enclave need compute."
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تحتاج النماذج البعيدة وبيئة بريدك المعزولة إلى الحوسبة."

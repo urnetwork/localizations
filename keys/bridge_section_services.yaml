@@ -2,7 +2,11 @@ description: "Bridge (BR2, BR3). The group of ports a device listens on."
 source: "Services"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "الخدمات"
   cs: "Služby"

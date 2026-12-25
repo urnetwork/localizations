@@ -2,6 +2,9 @@ description: "Writing an email in the Burner tab (B12 in DESIGN-UI.md), in the f
 source: "If you leave, this waits in the Outbox until you send or discard it."
 platforms:
   - android
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "إذا غادرت، تنتظر هذه الرسالة في صندوق الصادر حتى ترسلها أو تتجاهلها."
   cs: "Když odejdete, zpráva počká ve složce K odeslání, dokud ji neodešlete nebo nezahodíte."

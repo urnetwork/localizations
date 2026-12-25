@@ -2,7 +2,11 @@ description: "Team, identity provider (TM8). The button, and the title of its sh
 source: "Connect a provider"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "ربط موفّر"
   cs: "Připojit poskytovatele"

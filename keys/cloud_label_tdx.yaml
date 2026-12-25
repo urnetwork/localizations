@@ -2,8 +2,9 @@ description: "An enclave on Google Cloud with Intel TDX: its label, its holder a
 source: "A1 · Google Cloud. Your devices check everything it boots."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "A1، Google Cloud. تتحقق أجهزتك من كل ما يقلع به."

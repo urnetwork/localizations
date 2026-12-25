@@ -3,8 +3,9 @@ source: "{count} characters you can’t see"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: count

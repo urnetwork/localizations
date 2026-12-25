@@ -2,7 +2,11 @@ description: "Android Go apps (T13, T76 in DESIGN-UI.md): small programs a perso
 source: "The Go apps couldn’t be read."
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة تطبيقات Go."
   cs: "Aplikace v Go se nepodařilo načíst."

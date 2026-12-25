@@ -1,6 +1,7 @@
 description: "Signing out of the desktop app, in place of the question what goes with it: the part of the app or of ur that runs Burner and Bot does not answer, so the app does not know what would stay. The buttons are \"Try again\", \"Sign out and leave it here\" and Cancel."
 source: "Burner and Bot aren’t answering on this computer. If you sign out now, it stays one of your devices, everything stays here, and they may keep running."
 platforms:
+  - linux
   - windows
 localizations:
   ar: "لا يستجيب Burner وBot على هذا الكمبيوتر. إذا سجّلت الخروج الآن، فسيبقى هذا الكمبيوتر أحد أجهزتك، ويبقى كل شيء هنا، وقد يستمران في العمل."

@@ -1,0 +1,42 @@
+description: "A team’s own roles in the apps (TM5 and TM6 in DESIGN-UI.md): a name for people and devices, with the access that rules give it and the rights to manage that it can have. A size to choose for the role’s range of IP addresses."
+source: "Room for {count} devices"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "متسع لعدد {count} من الأجهزة"
+  cs: "Místo pro zařízení: {count}"
+  de: "Platz für {count} Geräte"
+  el: "Χώρος για {count} συσκευές"
+  en: "Room for {count} devices"
+  es: "Sitio para {count} dispositivos"
+  es-419: "Espacio para {count} dispositivos"
+  es-MX: "Espacio para {count} dispositivos"
+  fa: "جا برای {count} دستگاه"
+  fr: "Place pour {count} appareils"
+  he: "מקום ל-{count} מכשירים"
+  hi: "{count} डिवाइस के लिए जगह"
+  id: "Tempat untuk {count} perangkat"
+  it: "Posto per {count} dispositivi"
+  ja: "デバイス {count} 台分"
+  ko: "기기 {count}대 분량"
+  nl: "Plaats voor {count} apparaten"
+  pl: "Miejsce na urządzenia: {count}"
+  pt: "Espaço para {count} dispositivos"
+  pt-BR: "Espaço para {count} dispositivos"
+  pt-PT: "Espaço para {count} dispositivos"
+  ru: "Место для устройств: {count}"
+  sv: "Plats för {count} enheter"
+  sw: "Nafasi ya vifaa {count}"
+  th: "ที่สำหรับอุปกรณ์ {count} เครื่อง"
+  tr: "{count} cihazlık yer"
+  uk: "Місце для пристроїв: {count}"
+  vi: "Chỗ cho {count} thiết bị"
+  zh: "可容纳 {count} 台设备"
+  zh-HK: "可容納 {count} 部裝置"

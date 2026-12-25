@@ -2,8 +2,9 @@ description: "Cloud setup: the machine joined and waits for the person to approv
 source: "The machine is waiting for your approval."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الجهاز ينتظر موافقتك."

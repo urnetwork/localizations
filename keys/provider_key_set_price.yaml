@@ -2,6 +2,10 @@ description: "A button under a chosen model whose price nobody publishes: it ope
 source: "Set the price"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تحديد السعر"
   cs: "Zadat cenu"

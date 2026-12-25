@@ -2,8 +2,9 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "Google Cloud bills you directly, at its own prices. Nothing goes through URnetwork."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تُرسل Google Cloud الفاتورة إليك مباشرة، بأسعارها الخاصة. لا يمر شيء عبر URnetwork."

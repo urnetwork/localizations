@@ -3,8 +3,9 @@ source: "Compute is suspended: remote models are refused and enclaves stopped un
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الحوسبة معلّقة: تُرفض النماذج البعيدة وتتوقف الإنكليفات حتى يُضاف رصيد."

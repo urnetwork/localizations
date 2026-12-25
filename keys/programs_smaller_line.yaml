@@ -3,8 +3,9 @@ source: "A model picks the agents and the instructions the goal needs. You revie
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 localizations:
   ar: "يختار نموذج الوكلاء والتعليمات التي يحتاج إليها الهدف. وتراجعه أنت أولًا."

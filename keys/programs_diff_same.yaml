@@ -3,8 +3,9 @@ source: "{count} lines the same"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: count

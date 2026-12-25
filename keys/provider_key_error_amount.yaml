@@ -2,6 +2,10 @@ description: "When an amount can't be read. It is entered with a point, never a 
 source: "Enter an amount in dollars, such as 4.50."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "أدخل مبلغًا بالدولار، مثل 4.50."
   cs: "Zadejte částku v dolarech, například 4.50."

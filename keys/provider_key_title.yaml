@@ -2,6 +2,13 @@ description: "The title of a key's page and of the pages that add it, and the na
 source: "{provider} key"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
 localizations:
   ar: "مفتاح {provider}"
   cs: "Klíč {provider}"

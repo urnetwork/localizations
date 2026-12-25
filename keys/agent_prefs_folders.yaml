@@ -2,8 +2,10 @@ description: "Android T34, Agents settings for instructions, personal defaults a
 source: "Folders"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "المجلدات"

@@ -1,0 +1,44 @@
+description: "A change by the team’s admins that waits for another admin (TM7), beside a person: their role now and once the change counts, such as Admin and Member. Also two numbers. Each stands as it is, so use a form that needs no ending on it."
+source: "Now {before}, then {after}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: before
+    type: string
+  - name: after
+    type: string
+localizations:
+  ar: "الآن: {before}، ثم: {after}"
+  cs: "Teď: {before}, potom: {after}"
+  de: "Jetzt: {before}, dann: {after}"
+  el: "Τώρα: {before}, μετά: {after}"
+  en: "Now {before}, then {after}"
+  es: "Ahora: {before}; después: {after}"
+  es-419: "Ahora: {before}; después: {after}"
+  es-MX: "Ahora: {before}; después: {after}"
+  fa: "اکنون: {before}، سپس: {after}"
+  fr: "Maintenant : {before}, ensuite : {after}"
+  he: "עכשיו: {before}, אחר כך: {after}"
+  hi: "अभी: {before}, फिर: {after}"
+  id: "Sekarang: {before}, lalu: {after}"
+  it: "Ora: {before}; poi: {after}"
+  ja: "現在: {before}、変更後: {after}"
+  ko: "현재: {before}, 이후: {after}"
+  nl: "Nu: {before}, daarna: {after}"
+  pl: "Teraz: {before}, potem: {after}"
+  pt: "Agora: {before}; depois: {after}"
+  pt-BR: "Agora: {before}; depois: {after}"
+  pt-PT: "Agora: {before}; depois: {after}"
+  ru: "Сейчас: {before}, затем: {after}"
+  sv: "Nu: {before}, sedan: {after}"
+  sw: "Sasa: {before}, kisha: {after}"
+  th: "ตอนนี้: {before} จากนั้น: {after}"
+  tr: "Şimdi: {before}, sonra: {after}"
+  uk: "Зараз: {before}, потім: {after}"
+  vi: "Bây giờ: {before}, sau đó: {after}"
+  zh: "现在：{before}，之后：{after}"
+  zh-HK: "現在：{before}，之後：{after}"

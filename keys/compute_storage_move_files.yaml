@@ -3,8 +3,9 @@ source: "These files are read-only. To move them to local storage islands, run {
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: command

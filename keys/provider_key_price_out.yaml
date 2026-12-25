@@ -2,6 +2,10 @@ description: "The label of a field: what a model costs for a million tokens that
 source: "Output, in dollars per million tokens"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "الإخراج، بالدولار لكل مليون رمز"
   cs: "Výstup, v dolarech za milion tokenů"

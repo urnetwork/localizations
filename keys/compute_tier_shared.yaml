@@ -3,8 +3,9 @@ source: "All plans include IP routing, TLS edge, custom domains, mail and connec
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تشمل كل الخطط توجيه IP وطرف TLS والنطاقات المخصصة والبريد وبيئات التشغيل المتصلة."

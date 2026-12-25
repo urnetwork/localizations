@@ -3,8 +3,9 @@ source: "{time} for each item"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: time

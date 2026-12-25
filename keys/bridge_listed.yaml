@@ -1,8 +1,11 @@
 description: "Android Account Bridge BR1 status for an endpoint that this device publishes in its list."
 source: "Listed"
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مدرج"
   cs: "V seznamu"

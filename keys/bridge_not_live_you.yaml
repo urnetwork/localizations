@@ -1,8 +1,11 @@
 description: "Bridge (BR1). Under “This list isn’t live”, over a button that opens what is shared."
 source: "Changes don’t show here until you agree to share this device’s list."
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "لا تظهر التغييرات هنا حتى توافق على مشاركة قائمة هذا الجهاز."
   cs: "Změny se tu neukážou, dokud nebudete souhlasit se sdílením seznamu tohoto zařízení."

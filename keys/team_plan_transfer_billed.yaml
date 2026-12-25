@@ -1,7 +1,11 @@
 description: "The Team plan (A4 in DESIGN-UI.md): said before the payment by the month, whose transfer goes on past the team's data at a price. {price} is money, such as $3. Keep TiB as it is."
 source: "When the team’s data for the month is used up, transfer goes on at {price} a TiB."
 platforms:
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: price
     type: string

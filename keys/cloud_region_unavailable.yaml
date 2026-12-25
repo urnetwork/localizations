@@ -2,8 +2,9 @@ description: "Cloud region costs and local compute savings on the device. AP is 
 source: "Regional prices and times are unavailable on this device."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "أسعار المناطق وأزمنة الاتصال غير متاحة على هذا الجهاز."

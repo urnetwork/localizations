@@ -2,6 +2,10 @@ description: "An address of the person's own answers anyone, so a check says not
 source: "This address answers without a key, so we couldn’t check yours."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "يستجيب هذا العنوان من دون مفتاح، لذا تعذّر علينا فحص مفتاحك."
   cs: "Tato adresa odpovídá i bez klíče, takže jsme ten váš nemohli ověřit."

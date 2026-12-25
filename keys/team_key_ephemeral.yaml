@@ -2,7 +2,11 @@ description: "Team, auth keys. A key whose devices are removed by themselves whe
 source: "Temporary devices"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "أجهزة مؤقتة"
   cs: "Dočasná zařízení"

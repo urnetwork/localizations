@@ -1,9 +1,10 @@
 description: "Harnesses (T2). In the place of the list of the person's other devices, or under one device: the network has turned it off that people open their own other devices (SidecarHarnessDeniedByFeature). Nothing on this page can change it."
 source: "Your network has this turned off. An Owner or Admin can change it."
 platforms:
-  - apple
-  - windows
   - android
+  - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "أوقفت شبكتك هذه الميزة. يمكن للمالك أو المسؤول تغيير ذلك."

@@ -2,6 +2,11 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "Your agents can read a repository on this list without asking. Each push still asks you."
 platforms:
   - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
 localizations:
   ar: "يمكن لوكلائك قراءة أي مستودع في هذه القائمة دون سؤالك. وسيُطلب منك الإذن عند كل دفع."
   cs: "Repozitáře na tomto seznamu mohou vaši agenti číst bez ptaní. Na každý push se vás dál zeptáme."

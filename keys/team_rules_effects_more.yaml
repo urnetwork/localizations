@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). Under the two lists."
+source: "Not all of them are listed. {count} more"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "لا تظهر كلها هنا. هناك {count} غيرها"
+  cs: "Nejsou tu všechny. Další: {count}"
+  de: "Nicht alle sind aufgeführt. {count} weitere"
+  el: "Δεν εμφανίζονται όλα. {count} ακόμη"
+  en: "Not all of them are listed. {count} more"
+  es: "No aparecen todos. {count} más"
+  es-419: "No aparecen todos. {count} más"
+  es-MX: "No aparecen todos. {count} más"
+  fa: "همه در فهرست نیستند. {count} مورد دیگر"
+  fr: "Tout n’est pas affiché. {count} de plus"
+  he: "לא הכול מופיע ברשימה. עוד {count}"
+  hi: "सभी यहाँ नहीं दिखते। {count} और हैं"
+  id: "Tidak semuanya ditampilkan. {count} lagi"
+  it: "Non sono elencati tutti. Altri {count}"
+  ja: "すべては表示されていません。ほか {count}"
+  ko: "모두 표시되지는 않았습니다. {count}개 더 있음"
+  nl: "Niet alles staat in de lijst. Nog {count}"
+  pl: "Nie wszystkie są na liście. Jeszcze {count}"
+  pt: "Nem todos aparecem na lista. Mais {count}"
+  pt-BR: "Nem todos aparecem na lista. Mais {count}"
+  pt-PT: "Nem todos aparecem na lista. Mais {count}"
+  ru: "Показаны не все. Ещё {count}"
+  sv: "Alla visas inte. {count} till"
+  sw: "Si vyote vimeorodheshwa. {count} zaidi"
+  th: "ไม่ได้แสดงทั้งหมด อีก {count}"
+  tr: "Hepsi listede değil. {count} tane daha"
+  uk: "Показано не всі. Ще {count}"
+  vi: "Chưa hiển thị hết. Còn {count}"
+  zh: "未全部列出。另有 {count} 项"
+  zh-HK: "未全部列出。另有 {count} 項"

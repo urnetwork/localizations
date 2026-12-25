@@ -2,7 +2,11 @@ description: "Team, audit log (TM7). The button, and the title of its sheet."
 source: "Add a webhook"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "إضافة ويب هوك"
   cs: "Přidat webhook"

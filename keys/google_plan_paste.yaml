@@ -2,8 +2,10 @@ description: "Android account plans and the Google AI connection screen. Paste t
 source: "Paste the code Google shows"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "ألصق الرمز الذي تعرضه Google"

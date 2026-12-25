@@ -2,7 +2,11 @@ description: "Team, identity provider (TM8). The team has turned every other way
 source: "Required to sign in"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "مطلوب لتسجيل الدخول"
   cs: "Povinné pro přihlášení"

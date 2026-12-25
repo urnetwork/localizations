@@ -3,8 +3,9 @@ source: "New uploads are paused until you add compute. Everything stored stays r
 platforms:
   - android
   - site
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "توقف الرفع الجديد حتى تضيف رصيدًا. تظل كل الملفات المخزنة قابلة للقراءة."

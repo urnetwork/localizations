@@ -2,8 +2,10 @@ description: "Settings for the model picker and where computing is permitted. TE
 source: "Longer cache where it pays"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "احتفظ بذاكرة التخزين المؤقت مدة أطول عند التوفير"

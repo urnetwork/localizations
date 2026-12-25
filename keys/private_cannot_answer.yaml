@@ -3,6 +3,8 @@ source: "This device can’t check that it’s you, so it can’t answer."
 platforms:
   - android
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لا يستطيع هذا الجهاز التحقق من أنك أنت، لذلك لا يمكنه الرد."

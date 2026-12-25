@@ -2,8 +2,9 @@ description: "Cloud setup stopped: an enclave's evidence of what it runs did not
 source: "The machine didn’t pass this device’s check of what it runs. It won’t be approved."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لم يجتز هذا الجهاز فحص جهازك لما يشغّله، ولن تتم الموافقة عليه."

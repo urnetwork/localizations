@@ -2,8 +2,10 @@ description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT a
 source: "{company} gives this login to one app, and may block your account for using it in another."
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: company

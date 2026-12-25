@@ -1,0 +1,42 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A warning before saving."
+source: "Someone outside the team gets access: {who}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+localizations:
+  ar: "سيحصل شخص من خارج الفريق على الوصول: {who}"
+  cs: "Někdo mimo tým získá přístup: {who}"
+  de: "Jemand außerhalb des Teams bekommt Zugriff: {who}"
+  el: "Κάποιος εκτός της ομάδας αποκτά πρόσβαση: {who}"
+  en: "Someone outside the team gets access: {who}"
+  es: "Alguien de fuera del equipo obtiene acceso: {who}"
+  es-419: "Alguien de fuera del equipo obtiene acceso: {who}"
+  es-MX: "Alguien de fuera del equipo obtiene acceso: {who}"
+  fa: "شخصی بیرون از تیم دسترسی می‌گیرد: {who}"
+  fr: "Quelqu’un hors de l’équipe obtient l’accès : {who}"
+  he: "מישהו מחוץ לצוות מקבל גישה: {who}"
+  hi: "टीम के बाहर के किसी व्यक्ति को पहुँच मिलती है: {who}"
+  id: "Seseorang di luar tim mendapat akses: {who}"
+  it: "Qualcuno fuori dal team ottiene l’accesso: {who}"
+  ja: "チーム外の人がアクセスできるようになります: {who}"
+  ko: "팀 외부의 사람이 접근 권한을 얻습니다: {who}"
+  nl: "Iemand buiten het team krijgt toegang: {who}"
+  pl: "Ktoś spoza zespołu dostaje dostęp: {who}"
+  pt: "Alguém de fora da equipa ganha acesso: {who}"
+  pt-BR: "Alguém de fora da equipe ganha acesso: {who}"
+  pt-PT: "Alguém de fora da equipa ganha acesso: {who}"
+  ru: "Кто-то вне команды получит доступ: {who}"
+  sv: "Någon utanför teamet får åtkomst: {who}"
+  sw: "Mtu wa nje ya timu anapata ufikiaji: {who}"
+  th: "มีคนนอกทีมได้สิทธิ์เข้าถึง: {who}"
+  tr: "Ekip dışından biri erişim kazanıyor: {who}"
+  uk: "Хтось поза командою отримає доступ: {who}"
+  vi: "Có người ngoài nhóm được truy cập: {who}"
+  zh: "团队以外的人将获得访问权限：{who}"
+  zh-HK: "團隊以外的人將獲得存取權限：{who}"

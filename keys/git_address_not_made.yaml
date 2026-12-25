@@ -2,6 +2,10 @@ description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md):
 source: "The name is saved, but the address couldn’t be made. Make it in Burner."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "حُفظ الاسم، لكن تعذّر إنشاء العنوان. أنشئه في Burner."
   cs: "Jméno je uložené, ale adresu se nepodařilo vytvořit. Vytvořte ji v Burneru."

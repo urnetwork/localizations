@@ -2,8 +2,10 @@ description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models th
 source: "These settings couldn’t be read, so no model is allowed."
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة هذه الإعدادات، لذا لا يُسمح بأي نموذج."

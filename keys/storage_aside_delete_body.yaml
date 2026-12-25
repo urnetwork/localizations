@@ -1,0 +1,42 @@
+description: "Under \"Delete this storage for good?\". The storage is this device's own, from before its person went back to an older one. {date} is a day."
+source: "It holds what this device stored until {date}: files, mail, saved logins and sessions."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تحتوي على ما خزّنه هذا الجهاز حتى {date}: الملفات والبريد وبيانات الدخول المحفوظة والجلسات."
+  cs: "Je v něm to, co toto zařízení uložilo do {date}: soubory, pošta, uložená přihlášení i relace."
+  de: "Darin ist, was dieses Gerät bis {date} gespeichert hat: Dateien, E-Mails, gespeicherte Anmeldungen und Sitzungen."
+  el: "Περιέχει όσα αποθήκευσε αυτή η συσκευή έως {date}: αρχεία, αλληλογραφία, αποθηκευμένα στοιχεία σύνδεσης και συνεδρίες."
+  en: "It holds what this device stored until {date}: files, mail, saved logins and sessions."
+  es: "Contiene lo que este dispositivo guardó hasta {date}: archivos, correo, inicios de sesión guardados y sesiones."
+  es-419: "Contiene lo que este dispositivo guardó hasta {date}: archivos, correo, inicios de sesión guardados y sesiones."
+  es-MX: "Contiene lo que este dispositivo guardó hasta {date}: archivos, correo, inicios de sesión guardados y sesiones."
+  fa: "آنچه این دستگاه تا {date} ذخیره کرده بود در آن است: فایل‌ها، ایمیل‌ها، اطلاعات ورود ذخیره‌شده و نشست‌ها."
+  fr: "Il contient ce que cet appareil a enregistré jusqu’à cette date ({date}) : fichiers, e-mails, identifiants enregistrés et sessions."
+  he: "יש בו מה שהמכשיר הזה שמר עד {date}: קבצים, דואר, פרטי כניסה שמורים וסשנים."
+  hi: "इसमें वह सब है जो इस डिवाइस ने {date} तक सहेजा था: फ़ाइलें, मेल, सहेजे गए लॉगिन और सत्र।"
+  id: "Isinya adalah yang disimpan perangkat ini sampai {date}: file, email, info masuk tersimpan, dan sesi."
+  it: "Contiene ciò che questo dispositivo ha salvato fino a questa data ({date}): file, posta, accessi salvati e sessioni."
+  ja: "このデバイスが {date} までに保存した、ファイル、メール、保存したログイン情報、セッションが入っています。"
+  ko: "이 기기가 {date}까지 저장한 파일, 메일, 저장된 로그인 정보, 세션이 들어 있습니다."
+  nl: "Hierin staat wat dit apparaat tot {date} heeft opgeslagen: bestanden, e-mail, opgeslagen inloggegevens en sessies."
+  pl: "Zawiera to, co to urządzenie zapisało do {date}: pliki, pocztę, zapisane loginy i sesje."
+  pt: "Contém o que este dispositivo guardou até {date}: ficheiros, correio, inícios de sessão guardados e sessões."
+  pt-BR: "Ele contém o que este dispositivo armazenou até {date}: arquivos, e-mails, logins salvos e sessões."
+  pt-PT: "Contém o que este dispositivo guardou até {date}: ficheiros, correio, inícios de sessão guardados e sessões."
+  ru: "В нём то, что это устройство сохранило до {date}: файлы, почта, сохранённые логины и сеансы."
+  sv: "Den innehåller det som den här enheten sparade fram till {date}: filer, e-post, sparade inloggningar och sessioner."
+  sw: "Ina kile ambacho kifaa hiki kilihifadhi hadi {date}: faili, barua pepe, taarifa za kuingia zilizohifadhiwa na vipindi."
+  th: "ในนี้มีสิ่งที่อุปกรณ์นี้จัดเก็บไว้จนถึง {date} ได้แก่ ไฟล์ อีเมล ข้อมูลเข้าสู่ระบบที่บันทึกไว้ และเซสชัน"
+  tr: "Bu cihazın {date} tarihine kadar depoladıkları burada: dosyalar, e-postalar, kayıtlı girişler ve oturumlar."
+  uk: "У ньому те, що цей пристрій зберіг до {date}: файли, пошта, збережені логіни та сеанси."
+  vi: "Bộ nhớ này chứa những gì thiết bị này đã lưu đến {date}: tệp, thư, thông tin đăng nhập đã lưu và phiên."
+  zh: "其中是此设备在 {date} 之前存储的内容：文件、邮件、已保存的登录信息和会话。"
+  zh-HK: "其中是此裝置在 {date} 之前儲存的內容：檔案、郵件、已儲存的登入資料和工作階段。"

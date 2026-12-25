@@ -2,7 +2,9 @@ description: "The Bot tab’s program page (T14 in DESIGN-UI.md), in its list of
 source: "Everyone else is refused from now on. What someone already opened or saved can’t be taken back. To share it with any account again, make a new link."
 platforms:
   - android
+  - site
   - apple
+  - linux
 table: Sidecar
 localizations:
   ar: "يُرفض كل من سواهم من الآن فصاعدًا. لا يمكن استرجاع ما فتحه أحد أو حفظه بالفعل. لمشاركته مع أي حساب مرة أخرى، أنشئ رابطًا جديدًا."

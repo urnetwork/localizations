@@ -2,8 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Never charged past a budget"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "لم تتجاوز الرسوم الميزانية قط"

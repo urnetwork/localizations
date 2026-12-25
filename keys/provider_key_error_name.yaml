@@ -2,6 +2,10 @@ description: "Under the field for the name of a web address, and again when the 
 source: "Lowercase letters and digits, beginning with a letter"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "أحرف إنجليزية صغيرة وأرقام، تبدأ بحرف"
   cs: "Malá písmena a–z a číslice, první znak je písmeno"

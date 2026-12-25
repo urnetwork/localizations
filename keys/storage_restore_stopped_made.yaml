@@ -1,0 +1,43 @@
+description: "The page \"Restore from an export\", for a person whose only device is this one: a restore stopped on the way. It says which export goes on with it"
+source: "It was from the export made on {date}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "كانت من النسخة المُنشأة في {date}."
+  cs: "Bylo z exportu vytvořeného {date}."
+  de: "Sie war aus dem Export vom {date}."
+  el: "Ήταν από την εξαγωγή που έγινε στις {date}."
+  en: "It was from the export made on {date}."
+  es: "Era de la exportación del {date}."
+  es-419: "Era de la exportación del {date}."
+  es-MX: "Era de la exportación del {date}."
+  fa: "از برون‌بری ساخته‌شده در {date} بود."
+  fr: "Elle venait de l’exportation du {date}."
+  he: "הוא היה מהייצוא שנוצר ב-{date}."
+  hi: "यह {date} को बने एक्सपोर्ट से था।"
+  id: "Itu dari ekspor yang dibuat pada {date}."
+  it: "Era dall’esportazione del {date}."
+  ja: "{date} に作成した書き出しからの復元でした。"
+  ko: "{date}에 만든 내보내기에서 하던 복원입니다."
+  nl: "Het was vanuit de export van {date}."
+  pl: "Było z eksportu utworzonego {date}."
+  pt: "Era da exportação feita em {date}."
+  pt-BR: "Era da exportação feita em {date}."
+  pt-PT: "Era da exportação feita em {date}."
+  ru: "Оно было из экспорта от {date}."
+  sv: "Den var från exporten som gjordes {date}."
+  sw: "Ulikuwa wa uhamishaji uliofanywa {date}."
+  th: "เป็นการกู้คืนจากข้อมูลที่ส่งออกเมื่อ {date}"
+  tr: "{date} tarihinde yapılan dışa aktarımdandı."
+  uk: "Воно було з експорту від {date}."
+  vi: "Đó là từ bản xuất được tạo vào {date}."
+  zh: "它来自创建于 {date} 的导出。"
+  zh-HK: "它來自建立於 {date} 的匯出。"

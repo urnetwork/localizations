@@ -2,7 +2,11 @@ description: "Android Go apps (T13, T76 in DESIGN-UI.md): small programs a perso
 source: "Building"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "جارٍ البناء"
   cs: "Sestavuje se"

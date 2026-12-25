@@ -2,8 +2,10 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Reservation"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "الحجز"

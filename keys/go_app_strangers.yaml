@@ -2,7 +2,11 @@ description: "Android Go apps (T75 in DESIGN-UI.md): small programs a person wri
 source: "Strangers can reach it, so whatever it sends or spends waits for you."
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "يمكن للغرباء الوصول إليه، لذلك ينتظرك كل ما يرسله أو ينفقه."
   cs: "Dostanou se k ní i cizí lidé, takže to, co odešle nebo utratí, čeká na vás."

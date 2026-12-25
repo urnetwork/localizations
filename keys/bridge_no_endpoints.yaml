@@ -2,7 +2,11 @@ description: "Android Account Bridge BR1, this device published a list with no e
 source: "No endpoints listed"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "لا توجد نقاط نهاية مدرجة"
   cs: "V seznamu nejsou žádné koncové body"

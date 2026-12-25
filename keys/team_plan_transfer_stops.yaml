@@ -1,7 +1,11 @@
 description: "The Team plan (A4 in DESIGN-UI.md): said before the payment for a plan whose transfer stops at the team's data."
 source: "When the team’s data for the month is used up, transfer stops until the next month."
 platforms:
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "عند استهلاك بيانات الفريق لهذا الشهر، يتوقف النقل حتى الشهر التالي."
   cs: "Až tým vyčerpá data na daný měsíc, přenos se zastaví do dalšího měsíce."

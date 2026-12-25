@@ -2,8 +2,9 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Try Bot on 
 source: "Try Bot on this device for free with a local model"
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "جرّب Bot مجانًا على هذا الجهاز بنموذج محلي"

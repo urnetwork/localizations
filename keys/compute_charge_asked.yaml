@@ -1,6 +1,7 @@
 description: "The compute balance page (T7 in DESIGN-UI.md): beside a charge for a model's answer, where another model answered than the one that was asked. {model} is the asked model's name."
 source: "{model} was asked for"
 platforms:
+  - linux
   - android
   - apple
   - windows

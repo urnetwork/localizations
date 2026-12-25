@@ -3,8 +3,9 @@ source: "Every {count} hours"
 platforms:
   - linux
   - android
-  - windows
+  - site
   - apple
+  - windows
 table: Sidecar
 placeholders:
   - name: count

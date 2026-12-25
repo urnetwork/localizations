@@ -2,6 +2,10 @@ description: "Left open > Unsaved work (T85 in DESIGN-UI.md): folders this devic
 source: "Delete this folder?"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "حذف هذا المجلد؟"
   cs: "Smazat tuto složku?"

@@ -2,7 +2,11 @@ description: "Team, the audit log. What an event was, as the title of its row."
 source: "Change proposed"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "اقتُرح تغيير"
   cs: "Změna navržena"

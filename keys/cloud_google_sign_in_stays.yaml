@@ -2,8 +2,9 @@ description: "The cloud setup wizard's first screen (CL1 in DESIGN-UI.md), Choos
 source: "Your Google sign-in stays on this device. URnetwork never sees it."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "يبقى تسجيل دخولك إلى Google على هذا الجهاز. لا يراه URnetwork أبدًا."

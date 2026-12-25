@@ -2,7 +2,11 @@ description: "Android Account Bridge BR1, a suspended device's endpoint list is 
 source: "Device suspended"
 platforms:
   - android
+  - site
+  - linux
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "الجهاز معلّق"
   cs: "Zařízení je pozastaveno"

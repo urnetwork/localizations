@@ -2,7 +2,11 @@ description: "Android Go apps (T76, T77 in DESIGN-UI.md): small programs a perso
 source: "Its data is stored on this device. While this app is closed, what it saves waits, and it can read only what was kept on {devices}."
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: devices
     type: string

@@ -1,7 +1,11 @@
 description: "A Team's seats (TM1 to TM3 in DESIGN-UI.md): more were chosen than one plan can have."
 source: "That’s more seats than a plan can have."
 platforms:
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "هذا العدد أكبر مما تسمح به الخطة."
   cs: "Tolik míst jeden tarif mít nemůže."

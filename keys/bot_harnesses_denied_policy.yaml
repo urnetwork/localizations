@@ -1,9 +1,10 @@
 description: "Harnesses (T2). In the place of the list of the person's other devices, or under one device: the network's access policy leaves it out (SidecarHarnessDeniedByPolicy). It names nobody who could change it."
 source: "This isn’t available in your network."
 platforms:
-  - apple
-  - windows
   - android
+  - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "هذا غير متاح في شبكتك."

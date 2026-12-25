@@ -2,7 +2,11 @@ description: "Android Go apps (T74 in DESIGN-UI.md): small programs a person wri
 source: "Allowed before"
 platforms:
   - android
+  - site
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "ما سُمح به من قبل"
   cs: "Dříve povoleno"

@@ -2,8 +2,9 @@ description: "Cloud setup and a machine's resize: the cloud's price could not be
 source: "The price couldn’t be read."
 platforms:
   - android
-  - windows
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "تعذّرت قراءة السعر."

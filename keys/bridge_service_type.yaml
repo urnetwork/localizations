@@ -1,8 +1,11 @@
 description: "Account Bridge endpoint and device controls. DNS-SD service type"
 source: "DNS-SD service type"
 platforms:
+  - linux
   - android
+  - apple
   - windows
+table: Sidecar
 localizations:
   ar: "نوع خدمة DNS-SD"
   cs: "Typ služby DNS-SD"

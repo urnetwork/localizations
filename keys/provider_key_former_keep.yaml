@@ -2,6 +2,10 @@ description: "A button: the person says that a key which a removed device had is
 source: "Keep this key"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "الاحتفاظ بهذا المفتاح"
   cs: "Ponechat tento klíč"

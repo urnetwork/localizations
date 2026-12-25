@@ -2,8 +2,10 @@ description: "The Bot model picker, T4, T47 to T49. Always qualify a modeled mul
 source: "projected"
 platforms:
   - android
-  - windows
+  - site
   - apple
+  - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "متوقع"
