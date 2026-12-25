@@ -1,0 +1,14 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. The second question’s text. “The move” is the move of the storage. {device} is the name of the lost device."
+source: "Yours go to the trash for 7 days. If you can still turn {device} on, do that instead, and the move goes on by itself."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Yours go to the trash for 7 days. If you can still turn {device} on, do that instead, and the move goes on by itself."

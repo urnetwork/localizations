@@ -1,5 +1,5 @@
-description: "Under a folder of storage_move_left: why it can’t be kept. {device} = the lost device."
-source: "Only {device} could read it"
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under a folder of that list: nobody else has its key. {device} is the name of the lost device."
+source: "Only {device} can read it"
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: device
     type: string
 localizations:
-  en: "Only {device} could read it"
+  en: "Only {device} can read it"
