@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): over the list of what the entered code offers, before anything is accepted. {network} is the other network's name, or netshare_other_network."
+source: "{network} shares this with your network:"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "{network} shares this with your network:"
