@@ -3,4 +3,9 @@ source: "Passes sealed bytes on. Sees the sending server, your network's name, t
 platforms:
   - site
 localizations:
+  ar: "يمرّر بايتات مختومة. يرى الخادم المرسِل واسم شبكتك والوقت والحجم. لا يحمل أي مفتاح ولا يحتفظ بأي رسالة."
+  de: "Reicht versiegelte Bytes weiter. Sieht den sendenden Server, den Namen deines Netzwerks, die Uhrzeit und die Größe. Besitzt keinen Schlüssel und behält keine Nachricht."
   en: "Passes sealed bytes on. Sees the sending server, your network's name, the time and the size. Holds no key and keeps no message."
+  es: "Pasa bytes sellados. Ve el servidor que envía, el nombre de tu red, la hora y el tamaño. No tiene ninguna clave ni guarda ningún mensaje."
+  ru: "Передаёт дальше запечатанные байты. Видит сервер отправителя, имя вашей сети, время и размер. Не имеет ключа и не хранит писем."
+  zh: "转发密封的字节。能看到发送服务器、你的网络名称、时间和大小。不持有密钥，也不保留邮件。"

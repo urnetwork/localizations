@@ -6,4 +6,9 @@ placeholders:
   - name: agent
     type: string
 localizations:
+  ar: "راسل {agent}: «شغّل اختبارات التسابق»"
+  de: "An {agent}: „Lass die Race-Tests laufen“"
   en: "Messaged {agent}: \"run the race tests\""
+  es: "Escribió a {agent}: «ejecuta las pruebas de carrera»"
+  ru: "Сообщение для {agent}: «запусти тесты на гонки»"
+  zh: "发消息给 {agent}：“运行竞态测试”"

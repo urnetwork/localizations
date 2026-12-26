@@ -3,4 +3,9 @@ source: "Every action an agent takes is recorded as it happens: the commands it 
 platforms:
   - site
 localizations:
+  ar: "يُسجَّل كل إجراء يتخذه الوكيل لحظة حدوثه: الأوامر التي شغّلها، والملفات التي غيّرها، وما طلب منك الموافقة عليه، وكل رسالة أرسلها إلى وكيل آخر. السجل مشفّر لأجهزتك، فتراه أنت كله ولا يراه أي أحد آخر، بما في ذلك URnetwork."
+  de: "Jede Aktion eines Agenten wird aufgezeichnet, während sie geschieht: die Befehle, die er ausgeführt hat, die Dateien, die er geändert hat, was du genehmigen solltest und jede Nachricht, die er einem anderen Agenten geschickt hat. Die Aufzeichnung ist für deine Geräte verschlüsselt, du siehst also alles davon und sonst niemand, auch URnetwork nicht."
   en: "Every action an agent takes is recorded as it happens: the commands it ran, the files it changed, what it asked you to approve and every message it sent another agent. The record is encrypted to your devices, so you see all of it and no one else does, URnetwork included."
+  es: "Cada acción de un agente se registra en el momento: los comandos que ejecutó, los archivos que cambió, lo que te pidió aprobar y cada mensaje que envió a otro agente. El registro está cifrado para tus dispositivos, así que tú lo ves todo y nadie más lo ve, tampoco URnetwork."
+  ru: "Каждое действие агента записывается в момент выполнения: какие команды он запускал, какие файлы изменил, что просил вас одобрить и каждое сообщение другому агенту. Запись зашифрована для ваших устройств, поэтому вы видите её целиком, а больше не видит никто, включая URnetwork."
+  zh: "智能体的每个操作都会在发生时被记录：它运行的命令、更改的文件、请你批准的事项，以及它发给其他智能体的每条消息。记录已加密，只供你的设备解密，因此你能看到全部，而其他任何人都看不到，包括 URnetwork。"

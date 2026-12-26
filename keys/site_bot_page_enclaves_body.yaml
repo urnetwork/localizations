@@ -3,4 +3,9 @@ source: "Start a remote harness in a confidential VM. Its keys are made inside i
 platforms:
   - site
 localizations:
+  ar: "ابدأ أداة تشغيل بعيدة في جهاز افتراضي سري. تُنشأ مفاتيحها داخله، وتواصل العمل بينما هاتفك في وضع السكون، وتتصل بها من أي جهاز."
+  de: "Starte einen Remote-Harness in einer vertraulichen VM. Seine Schlüssel entstehen in ihr, er arbeitet weiter, während dein Telefon schläft, und du verbindest dich von jedem Gerät aus."
   en: "Start a remote harness in a confidential VM. Its keys are made inside it, it keeps working while your phone sleeps, and you attach from any device."
+  es: "Inicia un harness remoto en una VM confidencial. Sus claves se crean dentro de ella, sigue trabajando mientras tu teléfono duerme y te conectas desde cualquier dispositivo."
+  ru: "Запустите удалённую оболочку в конфиденциальной ВМ. Её ключи создаются внутри ВМ, она продолжает работать, пока ваш телефон спит, а подключиться можно с любого устройства."
+  zh: "在机密虚拟机中启动远程 harness。它的密钥在虚拟机内部生成，手机休眠时它会继续工作，你可以从任何设备连接。"

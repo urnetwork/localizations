@@ -8,4 +8,9 @@ placeholders:
   - name: approved
     type: string
 localizations:
+  ar: "طلب دفع {branch}؛ {approved} من هاتفك"
+  de: "Wollte {branch} pushen; {approved}, auf deinem Telefon"
   en: "Asked to push {branch}; {approved} on your phone"
+  es: "Pidió hacer push de {branch}; {approved} en tu teléfono"
+  ru: "Запрошен push ветки {branch}; {approved} на телефоне"
+  zh: "请求推送 {branch}；{approved}（在手机上）"

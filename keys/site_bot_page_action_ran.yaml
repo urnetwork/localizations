@@ -6,4 +6,9 @@ placeholders:
   - name: command
     type: string
 localizations:
+  ar: "شغّل {command}، وفشل في 3 من 20 تشغيلًا"
+  de: "{command} ausgeführt, 3 von 20 Läufen schlugen fehl"
   en: "Ran {command}, which failed 3 of 20 runs"
+  es: "Ejecutó {command}, que falló en 3 de 20 ejecuciones"
+  ru: "Выполнена команда {command}, ошибка в 3 запусках из 20"
+  zh: "运行了 {command}，20 次中有 3 次失败"

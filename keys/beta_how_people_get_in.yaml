@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+    one: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+    two: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+    few: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+    many: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+    other: "نضيف أشخاصًا من قائمة الانتظار كل يوم، بمعدل {count} يوميًا، بترتيب طلباتهم، مع اختيار نسبة صغيرة عشوائيًا. النسخة التجريبية مجانية. لا يعتمد الانضمام على خطتك أو على دفع مبلغ أو على دعوة أي شخص."
+  cs:
+    one: "Lidi z čekací listiny přidáváme každý den, {count} denně, v pořadí, v jakém požádali, přičemž malou část vybíráme náhodně. Beta je zdarma. Přijetí nezávisí na vašem tarifu, platbě ani na tom, zda někoho pozvete."
+    few: "Lidi z čekací listiny přidáváme každý den, {count} denně, v pořadí, v jakém požádali, přičemž malou část vybíráme náhodně. Beta je zdarma. Přijetí nezávisí na vašem tarifu, platbě ani na tom, zda někoho pozvete."
+    many: "Lidi z čekací listiny přidáváme každý den, {count} denně, v pořadí, v jakém požádali, přičemž malou část vybíráme náhodně. Beta je zdarma. Přijetí nezávisí na vašem tarifu, platbě ani na tom, zda někoho pozvete."
+    other: "Lidi z čekací listiny přidáváme každý den, {count} denně, v pořadí, v jakém požádali, přičemž malou část vybíráme náhodně. Beta je zdarma. Přijetí nezávisí na vašem tarifu, platbě ani na tom, zda někoho pozvete."
+  de:
+    one: "Wir nehmen jeden Tag Leute von der Warteliste auf, {count} pro Tag, in der Reihenfolge ihrer Anfragen, wobei ein kleiner Teil zufällig ausgewählt wird. Die Beta ist kostenlos. Ob du aufgenommen wirst, hängt nicht von deinem Tarif, einer Zahlung oder davon ab, dass du jemanden einlädst."
+    other: "Wir nehmen jeden Tag Leute von der Warteliste auf, {count} pro Tag, in der Reihenfolge ihrer Anfragen, wobei ein kleiner Teil zufällig ausgewählt wird. Die Beta ist kostenlos. Ob du aufgenommen wirst, hängt nicht von deinem Tarif, einer Zahlung oder davon ab, dass du jemanden einlädst."
+  el:
+    one: "Προσθέτουμε άτομα από τη λίστα αναμονής κάθε μέρα, {count} την ημέρα, με τη σειρά που έκαναν αίτηση, και ένα μικρό μέρος επιλέγεται τυχαία. Η beta είναι δωρεάν. Η είσοδος δεν εξαρτάται από το πρόγραμμά σας, από κάποια πληρωμή ή από το αν θα προσκαλέσετε κάποιον."
+    other: "Προσθέτουμε άτομα από τη λίστα αναμονής κάθε μέρα, {count} την ημέρα, με τη σειρά που έκαναν αίτηση, και ένα μικρό μέρος επιλέγεται τυχαία. Η beta είναι δωρεάν. Η είσοδος δεν εξαρτάται από το πρόγραμμά σας, από κάποια πληρωμή ή από το αν θα προσκαλέσετε κάποιον."
   en:
     one: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn’t depend on your plan, a payment or inviting anyone."
     other: "We add people from the waitlist every day, {count} a day, in the order they asked, with a small share picked at random. The beta is free. Getting in doesn’t depend on your plan, a payment or inviting anyone."
+  es:
+    one: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+    other: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+  es-419:
+    one: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+    other: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+  es-MX:
+    one: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+    other: "Añadimos personas de la lista de espera cada día, {count} al día, en el orden en que lo pidieron, con una pequeña parte elegida al azar. La beta es gratis. Entrar no depende de tu plan, de un pago ni de que invites a nadie."
+  fa:
+    one: "هر روز افرادی را از فهرست انتظار اضافه می‌کنیم، روزی {count} نفر، به ترتیب درخواست، و بخش کوچکی به‌صورت تصادفی انتخاب می‌شوند. نسخهٔ بتا رایگان است. ورود به آن به اشتراک شما، پرداخت یا دعوت از کسی بستگی ندارد."
+    other: "هر روز افرادی را از فهرست انتظار اضافه می‌کنیم، روزی {count} نفر، به ترتیب درخواست، و بخش کوچکی به‌صورت تصادفی انتخاب می‌شوند. نسخهٔ بتا رایگان است. ورود به آن به اشتراک شما، پرداخت یا دعوت از کسی بستگی ندارد."
+  fr:
+    one: "Nous ajoutons des personnes de la liste d’attente chaque jour, {count} par jour, dans l’ordre de leurs demandes, avec une petite part choisie au hasard. La bêta est gratuite. L’accès ne dépend ni de votre forfait, ni d’un paiement, ni du fait d’inviter quelqu’un."
+    other: "Nous ajoutons des personnes de la liste d’attente chaque jour, {count} par jour, dans l’ordre de leurs demandes, avec une petite part choisie au hasard. La bêta est gratuite. L’accès ne dépend ni de votre forfait, ni d’un paiement, ni du fait d’inviter quelqu’un."
+  he:
+    one: "אנחנו מוסיפים אנשים מרשימת ההמתנה בכל יום, {count} ביום, לפי סדר הבקשות, וחלק קטן נבחר באקראי. הבטא בחינם. הכניסה לא תלויה בתוכנית שלכם, בתשלום או בהזמנת מישהו."
+    two: "אנחנו מוסיפים אנשים מרשימת ההמתנה בכל יום, {count} ביום, לפי סדר הבקשות, וחלק קטן נבחר באקראי. הבטא בחינם. הכניסה לא תלויה בתוכנית שלכם, בתשלום או בהזמנת מישהו."
+    many: "אנחנו מוסיפים אנשים מרשימת ההמתנה בכל יום, {count} ביום, לפי סדר הבקשות, וחלק קטן נבחר באקראי. הבטא בחינם. הכניסה לא תלויה בתוכנית שלכם, בתשלום או בהזמנת מישהו."
+    other: "אנחנו מוסיפים אנשים מרשימת ההמתנה בכל יום, {count} ביום, לפי סדר הבקשות, וחלק קטן נבחר באקראי. הבטא בחינם. הכניסה לא תלויה בתוכנית שלכם, בתשלום או בהזמנת מישהו."
+  hi:
+    one: "हम हर दिन प्रतीक्षा सूची से लोगों को जोड़ते हैं, रोज़ {count}, अनुरोध के क्रम में, और एक छोटा हिस्सा बेतरतीब ढंग से चुना जाता है। बीटा मुफ़्त है। शामिल होना आपके प्लान, भुगतान या किसी को आमंत्रित करने पर निर्भर नहीं करता।"
+    other: "हम हर दिन प्रतीक्षा सूची से लोगों को जोड़ते हैं, रोज़ {count}, अनुरोध के क्रम में, और एक छोटा हिस्सा बेतरतीब ढंग से चुना जाता है। बीटा मुफ़्त है। शामिल होना आपके प्लान, भुगतान या किसी को आमंत्रित करने पर निर्भर नहीं करता।"
+  id:
+    other: "Kami menambahkan orang dari daftar tunggu setiap hari, {count} per hari, sesuai urutan permintaan, dengan sebagian kecil dipilih secara acak. Beta ini gratis. Diterima atau tidaknya Anda tidak bergantung pada paket, pembayaran, atau mengundang siapa pun."
+  it:
+    one: "Aggiungiamo persone dalla lista d’attesa ogni giorno, {count} al giorno, nell’ordine in cui l’hanno chiesto, con una piccola parte scelta a caso. La beta è gratuita. Entrare non dipende dal tuo piano, da un pagamento o dall’invitare qualcuno."
+    other: "Aggiungiamo persone dalla lista d’attesa ogni giorno, {count} al giorno, nell’ordine in cui l’hanno chiesto, con una piccola parte scelta a caso. La beta è gratuita. Entrare non dipende dal tuo piano, da un pagamento o dall’invitare qualcuno."
+  ja:
+    other: "毎日、待機リストから 1 日 {count} 人を、リクエスト順に追加しています。一部の少数はランダムに選ばれます。ベータは無料です。参加できるかどうかは、プラン、支払い、他の人の招待とは関係ありません。"
+  ko:
+    other: "매일 대기 명단에서 하루 {count}명씩 신청한 순서대로 추가하며, 소수는 무작위로 선정합니다. 베타는 무료입니다. 참여 여부는 요금제, 결제, 다른 사람 초대와 관계가 없습니다."
+  nl:
+    one: "We voegen elke dag mensen van de wachtlijst toe, {count} per dag, in de volgorde waarin ze het vroegen, waarbij een klein deel willekeurig wordt gekozen. De bèta is gratis. Of je erin komt, hangt niet af van je abonnement, een betaling of het uitnodigen van iemand."
+    other: "We voegen elke dag mensen van de wachtlijst toe, {count} per dag, in de volgorde waarin ze het vroegen, waarbij een klein deel willekeurig wordt gekozen. De bèta is gratis. Of je erin komt, hangt niet af van je abonnement, een betaling of het uitnodigen van iemand."
+  pl:
+    one: "Codziennie dodajemy ludzi z listy oczekujących, {count} dziennie, w kolejności zgłoszeń, przy czym niewielka część jest wybierana losowo. Beta jest bezpłatna. Dostęp nie zależy od Twojego abonamentu, płatności ani od zaproszenia kogokolwiek."
+    few: "Codziennie dodajemy ludzi z listy oczekujących, {count} dziennie, w kolejności zgłoszeń, przy czym niewielka część jest wybierana losowo. Beta jest bezpłatna. Dostęp nie zależy od Twojego abonamentu, płatności ani od zaproszenia kogokolwiek."
+    many: "Codziennie dodajemy ludzi z listy oczekujących, {count} dziennie, w kolejności zgłoszeń, przy czym niewielka część jest wybierana losowo. Beta jest bezpłatna. Dostęp nie zależy od Twojego abonamentu, płatności ani od zaproszenia kogokolwiek."
+    other: "Codziennie dodajemy ludzi z listy oczekujących, {count} dziennie, w kolejności zgłoszeń, przy czym niewielka część jest wybierana losowo. Beta jest bezpłatna. Dostęp nie zależy od Twojego abonamentu, płatności ani od zaproszenia kogokolwiek."
+  pt:
+    one: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, pela ordem dos pedidos, com uma pequena parte escolhida ao acaso. A beta é gratuita. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+    other: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, pela ordem dos pedidos, com uma pequena parte escolhida ao acaso. A beta é gratuita. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+  pt-BR:
+    one: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, na ordem em que pediram, com uma pequena parte escolhida aleatoriamente. O beta é gratuito. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+    other: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, na ordem em que pediram, com uma pequena parte escolhida aleatoriamente. O beta é gratuito. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+  pt-PT:
+    one: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, pela ordem dos pedidos, com uma pequena parte escolhida ao acaso. A beta é gratuita. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+    other: "Adicionamos pessoas da lista de espera todos os dias, {count} por dia, pela ordem dos pedidos, com uma pequena parte escolhida ao acaso. A beta é gratuita. Entrar não depende do seu plano, de um pagamento nem de convidar alguém."
+  ru:
+    one: "Мы добавляем людей из списка ожидания каждый день, по {count} в день, в порядке подачи запросов, причём небольшую часть выбирают случайно. Бета-тестирование бесплатное. Доступ не зависит от вашего тарифа, оплаты или приглашения других людей."
+    few: "Мы добавляем людей из списка ожидания каждый день, по {count} в день, в порядке подачи запросов, причём небольшую часть выбирают случайно. Бета-тестирование бесплатное. Доступ не зависит от вашего тарифа, оплаты или приглашения других людей."
+    many: "Мы добавляем людей из списка ожидания каждый день, по {count} в день, в порядке подачи запросов, причём небольшую часть выбирают случайно. Бета-тестирование бесплатное. Доступ не зависит от вашего тарифа, оплаты или приглашения других людей."
+    other: "Мы добавляем людей из списка ожидания каждый день, по {count} в день, в порядке подачи запросов, причём небольшую часть выбирают случайно. Бета-тестирование бесплатное. Доступ не зависит от вашего тарифа, оплаты или приглашения других людей."
+  sv:
+    one: "Vi lägger till personer från väntelistan varje dag, {count} om dagen, i den ordning de bad om det, med en liten andel som väljs slumpmässigt. Betan är gratis. Att komma in beror inte på din plan, en betalning eller på att du bjuder in någon."
+    other: "Vi lägger till personer från väntelistan varje dag, {count} om dagen, i den ordning de bad om det, med en liten andel som väljs slumpmässigt. Betan är gratis. Att komma in beror inte på din plan, en betalning eller på att du bjuder in någon."
+  sw:
+    one: "Tunaongeza watu kutoka kwenye orodha ya kusubiri kila siku, {count} kwa siku, kwa mpangilio walioomba, huku sehemu ndogo ikichaguliwa kwa nasibu. Beta ni ya bure. Kuingia hakutegemei mpango wako, malipo wala kumwalika mtu yeyote."
+    other: "Tunaongeza watu kutoka kwenye orodha ya kusubiri kila siku, {count} kwa siku, kwa mpangilio walioomba, huku sehemu ndogo ikichaguliwa kwa nasibu. Beta ni ya bure. Kuingia hakutegemei mpango wako, malipo wala kumwalika mtu yeyote."
+  th:
+    other: "เราเพิ่มคนจากรายชื่อรอทุกวัน วันละ {count} คน ตามลำดับที่ขอ โดยมีส่วนน้อยที่สุ่มเลือก เบต้านี้ฟรี การได้เข้าร่วมไม่ขึ้นอยู่กับแพ็กเกจของคุณ การชำระเงิน หรือการเชิญใคร"
+  tr:
+    one: "Bekleme listesinden her gün, günde {count} kişi ekliyoruz; istek sırasına göre ilerliyor, küçük bir bölümü rastgele seçiyoruz. Beta ücretsizdir. Betaya girmek planınıza, bir ödemeye veya birini davet etmenize bağlı değildir."
+    other: "Bekleme listesinden her gün, günde {count} kişi ekliyoruz; istek sırasına göre ilerliyor, küçük bir bölümü rastgele seçiyoruz. Beta ücretsizdir. Betaya girmek planınıza, bir ödemeye veya birini davet etmenize bağlı değildir."
+  uk:
+    one: "Ми додаємо людей зі списку очікування щодня, по {count} на день, у порядку надходження запитів, причому невелику частку обирають випадково. Бета-тестування безкоштовне. Доступ не залежить від вашого плану, оплати чи запрошення інших людей."
+    few: "Ми додаємо людей зі списку очікування щодня, по {count} на день, у порядку надходження запитів, причому невелику частку обирають випадково. Бета-тестування безкоштовне. Доступ не залежить від вашого плану, оплати чи запрошення інших людей."
+    many: "Ми додаємо людей зі списку очікування щодня, по {count} на день, у порядку надходження запитів, причому невелику частку обирають випадково. Бета-тестування безкоштовне. Доступ не залежить від вашого плану, оплати чи запрошення інших людей."
+    other: "Ми додаємо людей зі списку очікування щодня, по {count} на день, у порядку надходження запитів, причому невелику частку обирають випадково. Бета-тестування безкоштовне. Доступ не залежить від вашого плану, оплати чи запрошення інших людей."
+  vi:
+    other: "Chúng tôi thêm người từ danh sách chờ mỗi ngày, {count} người một ngày, theo thứ tự yêu cầu, trong đó một phần nhỏ được chọn ngẫu nhiên. Bản beta miễn phí. Việc được vào không phụ thuộc vào gói của bạn, khoản thanh toán hay việc mời bất kỳ ai."
+  zh:
+    other: "我们每天从等候名单中加入新成员，每天 {count} 位，按申请顺序进行，其中一小部分随机选出。Beta 测试免费。能否加入与你的套餐、付款或邀请他人无关。"
+  zh-HK:
+    other: "我們每天從輪候名單中加入新成員，每天 {count} 位，按申請次序進行，其中一小部分隨機選出。Beta 測試免費。能否加入與你的計劃、付款或邀請他人無關。"

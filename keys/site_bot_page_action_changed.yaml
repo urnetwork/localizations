@@ -6,4 +6,9 @@ placeholders:
   - name: file
     type: string
 localizations:
+  ar: "غيّر {file}"
+  de: "{file} geändert"
   en: "Changed {file}"
+  es: "Cambió {file}"
+  ru: "Изменён файл {file}"
+  zh: "更改了 {file}"

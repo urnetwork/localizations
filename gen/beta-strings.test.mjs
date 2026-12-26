@@ -6,8 +6,10 @@
 // The owner set some of the English on 2026-12-16: the card's title and its
 // button, the channel line (SB-4, word for word) and the place-in-line lines
 // (SB-3). Every other public string is approved in English before anyone
-// translates it (G13 in mmm/GROWTH-GUARDRAILS.md), so until then it is a draft:
-// English alone, its description opening with DRAFT_MARK.
+// translates it (G13 in mmm/GROWTH-GUARDRAILS.md). The owner approved the rest
+// as written on 2026-12-26, so each now carries every locale it needs. One
+// written later is a draft until it is approved: English alone, its
+// description opening with DRAFT_MARK.
 import assert from "node:assert/strict";
 import test from "node:test";
 
@@ -46,15 +48,13 @@ test("the channel line is the owner's, word for word (SB-4)", () => {
 	assert.doesNotMatch(SB4, /https?:|testflight\.apple\.com|play\.google\.com/);
 });
 
-test("the owner's set lines read as set, and only they are out of draft", () => {
+test("the owner's set lines read as set", () => {
 	for (const [id, en] of Object.entries(SET)) {
 		const k = byId.get(id);
 		assert.ok(k, `${id} is in the store`);
 		assert.equal(k.localizations.en, en, id);
 		assert.ok(!isDraft(k), `${id} is owner-set, not a draft`);
 	}
-	const undrafted = beta.filter((k) => !isDraft(k)).map((k) => k.id).sort();
-	assert.deepEqual(undrafted, Object.keys(SET).sort());
 });
 
 test("the set lines are translated into every store locale", () => {
@@ -63,6 +63,13 @@ test("the set lines are translated into every store locale", () => {
 		assert.deepEqual(requiredLocales(k), LOCALES, id);
 		assert.deepEqual(Object.keys(k.localizations).sort(), [...LOCALES].sort(), id);
 	}
+});
+
+test("every approved beta line carries each locale it needs", () => {
+	const approved = beta.filter((k) => !isDraft(k));
+	assert.ok(approved.length >= 62, `${approved.length} approved`);
+	for (const k of approved)
+		assert.deepEqual(Object.keys(k.localizations).sort(), [...requiredLocales(k)].sort(), k.id);
 });
 
 test("no draft key carries a translation", () => {
@@ -77,9 +84,7 @@ test("no draft key carries a translation", () => {
 });
 
 test("a draft needs only English, and stays live for its platforms", () => {
-	const drafts = beta.filter(isDraft);
-	assert.ok(drafts.length > 0);
-	for (const k of drafts) {
+	for (const k of beta.filter(isDraft)) {
 		assert.deepEqual(requiredLocales(k), ["en"], k.id);
 		assert.ok(k.platforms.length > 0 && k.deprecated.length === 0, `${k.id} is tagged and live`);
 		assert.ok(k.translatable, `${k.id} is translatable once approved`);

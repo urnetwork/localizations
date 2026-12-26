@@ -6,4 +6,9 @@ placeholders:
   - name: path
     type: string
 localizations:
+  ar: "عثر على عقد الإيجار الموقّع في {path}"
+  de: "Den unterschriebenen Mietvertrag in {path} gefunden"
   en: "Found the signed lease in {path}"
+  es: "Encontró el contrato de alquiler firmado en {path}"
+  ru: "Найден подписанный договор аренды в {path}"
+  zh: "在 {path} 中找到了已签署的租约"
