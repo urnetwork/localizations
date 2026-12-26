@@ -1,0 +1,8 @@
+description: "A button on the desktop apps, under \"Burner and Bot are locked on this computer.\" (ur_unlock_line). It opens this computer's keys. On Linux the system may then ask for the login password in a window of its own; where the person has set a passphrase, the button takes what they typed."
+source: "Unlock"
+platforms:
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Unlock"
