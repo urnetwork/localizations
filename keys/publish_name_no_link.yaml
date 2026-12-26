@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. Here whoever has a secret link may open it. The address is up and no link could be made, so nobody can open it until the person makes one with the button publish_name_new_link."
+source: "There is no link yet, so nobody can open it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "There is no link yet, so nobody can open it."

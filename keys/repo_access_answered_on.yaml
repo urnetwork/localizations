@@ -1,0 +1,14 @@
+description: "Account > Team > Repositories, where a member of a team finds the git repositories that teammates show and asks for access to one. Also in the sheet to ask and on a repository's page. Only that one device can approve a request. {device} is a device's name."
+source: "Requests for this repository are answered on {device}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Requests for this repository are answered on {device}."
