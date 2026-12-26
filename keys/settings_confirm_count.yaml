@@ -1,0 +1,18 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). The page's one button: keeps as many settings as are chosen, as they are shown. {count} is their number."
+source: "Confirm {count} settings"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Confirm {count} setting"
+    other: "Confirm {count} settings"

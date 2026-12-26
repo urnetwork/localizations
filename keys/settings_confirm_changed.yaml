@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). After Confirm, which wrote nothing: the page shows the settings as they are now."
+source: "These settings changed meanwhile. Look again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "These settings changed meanwhile. Look again."

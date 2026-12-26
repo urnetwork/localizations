@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). In a run that waits: the title over the model settings it shows, with Confirm and Stop under them."
+source: "Confirm your model settings"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Confirm your model settings"

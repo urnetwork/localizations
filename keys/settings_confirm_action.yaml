@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). In a run that waits: the button that keeps the settings as they are shown, and lets the run go on."
+source: "Confirm"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Confirm"

@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). As settings_confirm_unclear, where the device's name can't be read."
+source: "Set differently on a device that was removed, and neither value is clearly the stricter one."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Set differently on a device that was removed, and neither value is clearly the stricter one."

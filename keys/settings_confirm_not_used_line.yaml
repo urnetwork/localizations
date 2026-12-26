@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). Under the list settings_confirm_not_used, which has nothing to press."
+source: "These were chosen on a device that was removed, and they limit nothing. To have one again, set it on its own page."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "These were chosen on a device that was removed, and they limit nothing. To have one again, set it on its own page."

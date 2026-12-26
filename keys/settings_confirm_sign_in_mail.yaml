@@ -1,0 +1,11 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). A setting's name: whether models may see the sign-in codes and links in the person's mail. Its value is Allow or settings_confirm_withheld."
+source: "Sign-in codes in your mail"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Sign-in codes in your mail"

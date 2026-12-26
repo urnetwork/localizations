@@ -1,0 +1,14 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). Why a setting waits: both values are shown, and the person chooses one. {device} is a device's name, as a person wrote it."
+source: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."

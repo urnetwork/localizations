@@ -1,0 +1,14 @@
+description: "Settings that wait for the person since one of their devices was removed (settings_confirm_title; DESIGN-UI.md, D-UI-109). Under a setting's other value: the removed device had set it. {device} is a device's name, as a person wrote it."
+source: "On {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "On {device}"
