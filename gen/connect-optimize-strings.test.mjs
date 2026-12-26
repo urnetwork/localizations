@@ -56,3 +56,20 @@ test("no Optimize text promises speed", () => {
 		}
 	}
 });
+
+// A bare "no providers to remove" reads as if none were connected. So the text
+// says "slow", or, where that is too long for the line, that none was removed.
+const SLOW = {
+	ar: "بطي", cs: "pomal", de: "langsam", en: "slow", es: "lent", "es-419": "lent", "es-MX": "lent",
+	fa: "کند", fr: "lent", he: "איטי", hi: "धीम", id: "lambat", it: "lent", ko: "느린", nl: "trage",
+	pl: "woln", pt: "lent", "pt-BR": "lent", "pt-PT": "lent", sv: "långsam", th: "ช้า", tr: "yavaş",
+	vi: "chậm", zh: "较慢", "zh-HK": "較慢",
+};
+const NONE_REMOVED = { el: "αφαιρέθηκε", ja: "外した", ru: "убран", sw: "aliyeondolewa", uk: "прибрано" };
+
+test("the result without a removal does not read as if there were no providers", () => {
+	const bare = texts("connect_optimize_none")
+		.filter(([loc, s]) => !s.includes(SLOW[loc] ?? NONE_REMOVED[loc] ?? "?"))
+		.map(([loc, s]) => `${loc}: ${s}`);
+	assert.deepEqual(bare, []);
+});
