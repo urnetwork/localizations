@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. Under the row Public names of an enclave, which is off. An enclave is a computer in the cloud whose memory is encrypted."
+source: "An enclave’s ports can’t have public names."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "An enclave’s ports can’t have public names."

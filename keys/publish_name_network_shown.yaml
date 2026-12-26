@@ -1,0 +1,14 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. In the form, before a computer’s first certificate. Public lists of certificates name the network for good, and not the name that the person typed. network is a web address such as acme.ur.network."
+source: "{network} will stay in the public lists of certificates for good. The name before it isn’t listed."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "{network} will stay in the public lists of certificates for good. The name before it isn’t listed."
