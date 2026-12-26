@@ -1,0 +1,14 @@
+description: "A git repository's own page, the part about the team: whether the team sees it, and who has access to it. What is said once, after a person's access ended. {person} is a teammate, by their address."
+source: "{person} no longer has access."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "{person} no longer has access."
