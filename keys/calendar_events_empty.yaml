@@ -9,6 +9,6 @@ platforms:
 table: Sidecar
 placeholders:
   - name: count
-    type: integer
+    type: int
 localizations:
   en: "No events in the next {count} days"
