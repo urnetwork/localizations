@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8). Beside one of these people. {date} is a day."
+source: "Ended {date}"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Ended {date}"
