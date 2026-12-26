@@ -11,4 +11,19 @@ placeholders:
   - name: count
     type: int
 localizations:
+  ar: "المتبقي {count}"
+  cs: "Zbývá {count}"
+  de: "Noch {count}"
+  el: "Απομένουν {count}"
   en: "{count} left"
+  es: "Quedan {count}"
+  es-419: "Quedan {count}"
+  es-MX: "Quedan {count}"
+  fa: "{count} مانده"
+  fr: "{count} restants"
+  he: "נותרו {count}"
+  hi: "{count} बाकी"
+  id: "Sisa {count}"
+  it: "{count} rimasti"
+  ja: "残り {count} 回"
+  ko: "{count}회 남음"

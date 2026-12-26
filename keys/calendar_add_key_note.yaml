@@ -11,4 +11,19 @@ placeholders:
   - name: host
     type: string
 localizations:
+  ar: "قارنه بمفتاح {host}. لا تتابع إلا إذا كانا متطابقين."
+  cs: "Porovnejte ho s klíčem serveru {host}. Pokračujte, jen pokud jsou stejné."
+  de: "Vergleiche ihn mit dem Schlüssel von {host}. Mach nur weiter, wenn beide gleich sind."
+  el: "Συγκρίνετέ το με το κλειδί του {host}. Συνεχίστε μόνο αν είναι ίδια."
   en: "Compare it with the key of {host}. Go on only if they are the same."
+  es: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  es-419: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  es-MX: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  fa: "آن را با کلید {host} مقایسه کنید. فقط اگر یکسان هستند ادامه دهید."
+  fr: "Comparez-la avec la clé de {host}. Ne continuez que si elles sont identiques."
+  he: "השוו אותו למפתח של {host}. המשיכו רק אם הם זהים."
+  hi: "इसकी तुलना {host} की कुंजी से करें। दोनों एक जैसी हों तभी आगे बढ़ें।"
+  id: "Bandingkan dengan kunci {host}. Lanjutkan hanya jika keduanya sama."
+  it: "Confrontala con la chiave di {host}. Continua solo se sono uguali."
+  ja: "{host} の鍵と比べてください。同じ場合にだけ続けてください。"
+  ko: "{host}의 키와 비교하세요. 같을 때만 계속하세요."

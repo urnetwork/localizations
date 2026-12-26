@@ -11,4 +11,19 @@ placeholders:
   - name: amount
     type: string
 localizations:
+  ar: "استُرد {amount}"
+  cs: "Vráceno {amount}"
+  de: "{amount} erstattet"
+  el: "Επιστράφηκαν {amount}"
   en: "{amount} refunded"
+  es: "{amount} reembolsados"
+  es-419: "{amount} reembolsados"
+  es-MX: "{amount} reembolsados"
+  fa: "{amount} بازپرداخت شد"
+  fr: "{amount} remboursés"
+  he: "{amount} הוחזרו"
+  hi: "{amount} रिफ़ंड किया गया"
+  id: "{amount} dikembalikan"
+  it: "{amount} rimborsati"
+  ja: "{amount} を返金済み"
+  ko: "{amount} 환불됨"

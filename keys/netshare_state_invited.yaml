@@ -11,4 +11,19 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "بانتظار الشبكة الأخرى. يعمل الرمز حتى {date}"
+  cs: "Čeká se na druhou síť. Kód funguje do {date}"
+  de: "Wartet auf das andere Netzwerk. Der Code funktioniert bis {date}"
+  el: "Αναμονή για το άλλο δίκτυο. Ο κωδικός λειτουργεί έως {date}"
   en: "Waiting for the other network. The code works until {date}"
+  es: "Esperando a la otra red. El código funciona hasta el {date}"
+  es-419: "Esperando a la otra red. El código funciona hasta el {date}"
+  es-MX: "Esperando a la otra red. El código funciona hasta el {date}"
+  fa: "در انتظار شبکهٔ دیگر. کد تا {date} کار می‌کند"
+  fr: "En attente de l’autre réseau. Le code fonctionne jusqu’au {date}"
+  he: "בהמתנה לרשת האחרת. הקוד פועל עד {date}"
+  hi: "दूसरे नेटवर्क का इंतज़ार है। कोड {date} तक काम करेगा"
+  id: "Menunggu jaringan lain. Kode berfungsi hingga {date}"
+  it: "In attesa dell’altra rete. Il codice funziona fino al {date}"
+  ja: "相手のネットワークを待っています。コードは{date}まで有効です"
+  ko: "상대 네트워크를 기다리는 중입니다. 코드는 {date}까지 작동합니다"

@@ -15,4 +15,19 @@ placeholders:
   - name: available
     type: string
 localizations:
+  ar: "رصيد الحوسبة: {used} مستخدم، {set_aside} محجوز، {available} متاح"
+  cs: "Výpočetní zůstatek: využito {used}, vyhrazeno {set_aside}, k dispozici {available}"
+  de: "Rechenguthaben: {used} verbraucht, {set_aside} zurückgelegt, {available} verfügbar"
+  el: "Υπόλοιπο υπολογισμού: {used} σε χρήση, {set_aside} δεσμευμένα, {available} διαθέσιμα"
   en: "Compute balance: {used} used, {set_aside} set aside, {available} available"
+  es: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  es-419: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  es-MX: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  fa: "موجودی پردازش: {used} مصرف‌شده، {set_aside} کنار گذاشته‌شده، {available} در دسترس"
+  fr: "Solde de calcul : {used} utilisés, {set_aside} mis de côté, {available} disponibles"
+  he: "יתרת מחשוב: {used} בשימוש, {set_aside} שוריינו, {available} זמינים"
+  hi: "कंप्यूट बैलेंस: {used} इस्तेमाल हुआ, {set_aside} अलग रखा गया, {available} उपलब्ध"
+  id: "Saldo komputasi: {used} terpakai, {set_aside} disisihkan, {available} tersedia"
+  it: "Saldo di calcolo: {used} usati, {set_aside} accantonati, {available} disponibili"
+  ja: "コンピュート残高: 使用済み {used}、確保済み {set_aside}、利用可能 {available}"
+  ko: "컴퓨팅 잔액: {used} 사용, {set_aside} 따로 둠, {available} 사용 가능"

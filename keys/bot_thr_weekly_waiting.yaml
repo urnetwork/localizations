@@ -13,6 +13,56 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا شيء ينتظر منذ أكثر من أسبوع"
+    one: "{count} ينتظر منذ أكثر من أسبوع"
+    two: "{count} ينتظران منذ أكثر من أسبوع"
+    few: "{count} تنتظر منذ أكثر من أسبوع"
+    many: "{count} تنتظر منذ أكثر من أسبوع"
+    other: "{count} تنتظر منذ أكثر من أسبوع"
+  cs:
+    one: "{count} čeká déle než týden"
+    few: "{count} čekají déle než týden"
+    many: "{count} čeká déle než týden"
+    other: "{count} čeká déle než týden"
+  de:
+    one: "{count} wartet seit über einer Woche"
+    other: "{count} warten seit über einer Woche"
+  el:
+    one: "{count} σε αναμονή πάνω από μία εβδομάδα"
+    other: "{count} σε αναμονή πάνω από μία εβδομάδα"
   en:
     one: "{count} waiting for over a week"
     other: "{count} waiting for over a week"
+  es:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  es-419:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  es-MX:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  fa:
+    one: "{count} مورد بیش از یک هفته در انتظار"
+    other: "{count} مورد بیش از یک هفته در انتظار"
+  fr:
+    one: "{count} en attente depuis plus d’une semaine"
+    other: "{count} en attente depuis plus d’une semaine"
+  he:
+    one: "אחד ממתין יותר משבוע"
+    two: "{count} ממתינים יותר משבוע"
+    many: "{count} ממתינים יותר משבוע"
+    other: "{count} ממתינים יותר משבוע"
+  hi:
+    one: "{count} एक हफ़्ते से ज़्यादा से इंतज़ार में"
+    other: "{count} एक हफ़्ते से ज़्यादा से इंतज़ार में"
+  id:
+    other: "{count} menunggu lebih dari seminggu"
+  it:
+    one: "{count} in attesa da più di una settimana"
+    other: "{count} in attesa da più di una settimana"
+  ja:
+    other: "{count} 件が 1 週間以上待っています"
+  ko:
+    other: "{count}개가 일주일 넘게 대기 중"
