@@ -1,0 +1,9 @@
+description: "On ur.io in a browser, in the window that asks for the person’s passkey before old versions of files are deleted (old_versions_title), or before such a deletion is stopped: its first line, for one file. {name} is the file’s name with its folders."
+source: "This deletes old versions of {name}."
+platforms:
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "This deletes old versions of {name}."

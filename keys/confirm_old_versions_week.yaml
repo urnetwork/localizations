@@ -1,0 +1,9 @@
+description: "On ur.io in a browser, in the window that asks for the person’s passkey before old versions of files are deleted (old_versions_title), or before such a deletion is stopped: when the deletion runs. {date} is a date with a time."
+source: "On {date}. You can stop it until then."
+platforms:
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "On {date}. You can stop it until then."

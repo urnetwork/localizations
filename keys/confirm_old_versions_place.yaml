@@ -1,0 +1,9 @@
+description: "On ur.io in a browser, in the window that asks for the person’s passkey before old versions of files are deleted (old_versions_title), or before such a deletion is stopped: where that file or folder is kept. {name} is what the person or the Team called the place, such as Notes."
+source: "Place: {name}"
+platforms:
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Place: {name}"
