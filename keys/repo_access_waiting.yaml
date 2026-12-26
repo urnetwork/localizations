@@ -1,0 +1,14 @@
+description: "Account > Team > Repositories, where a member of a team finds the git repositories that teammates show and asks for access to one. In a repository's row: the person asked, and nobody has answered yet. {date} is a date and time."
+source: "You asked. It can be answered until {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "You asked. It can be answered until {date}."
