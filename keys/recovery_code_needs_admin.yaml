@@ -1,5 +1,7 @@
 description: "The page that sets up Burner, Bot and Storage on the first device of an account, in every app. Burner is a product's name, its email and password manager; Bot is a product's name, its coding agents. In a team with several admins: the new recovery code counts only once another one of them approved it."
 source: "Another admin must approve this code. Until then it isn’t active."
+deprecated:
+  - linux
 platforms:
   - web
   - site
