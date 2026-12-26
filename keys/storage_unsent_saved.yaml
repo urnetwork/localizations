@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. After Save as a file."
+source: "Saved. The change still waits for your decision."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تم الحفظ. لا يزال التغيير ينتظر قرارك."
+  cs: "Uloženo. Změna stále čeká na vaše rozhodnutí."
+  de: "Gespeichert. Die Änderung wartet weiter auf deine Entscheidung."
+  el: "Αποθηκεύτηκε. Η αλλαγή περιμένει ακόμη την απόφασή σας."
+  en: "Saved. The change still waits for your decision."
+  es: "Guardado. El cambio sigue pendiente de tu decisión."
+  es-419: "Guardado. El cambio sigue pendiente de tu decisión."
+  es-MX: "Guardado. El cambio sigue pendiente de tu decisión."
+  fa: "ذخیره شد. تغییر همچنان منتظر تصمیم شماست."
+  fr: "Enregistré. La modification attend toujours votre décision."
+  he: "נשמר. השינוי עדיין מחכה להחלטה שלך."
+  hi: "सेव हो गया। बदलाव अब भी आपके फ़ैसले का इंतज़ार कर रहा है।"
+  id: "Tersimpan. Perubahan ini masih menunggu keputusan Anda."
+  it: "Salvato. La modifica è ancora in attesa di una tua decisione."
+  ja: "保存しました。変更はまだあなたの決定を待っています。"
+  ko: "저장되었습니다. 변경 사항은 아직 결정을 기다리고 있습니다."
+  nl: "Opgeslagen. De wijziging wacht nog op je beslissing."
+  pl: "Zapisano. Zmiana nadal czeka na Twoją decyzję."
+  pt: "Guardado. A alteração ainda aguarda a sua decisão."
+  pt-BR: "Salvo. A alteração ainda aguarda sua decisão."
+  pt-PT: "Guardado. A alteração ainda aguarda a sua decisão."
+  ru: "Сохранено. Изменение всё ещё ждёт вашего решения."
+  sv: "Sparat. Ändringen väntar fortfarande på ditt beslut."
+  sw: "Imehifadhiwa. Badiliko bado linasubiri uamuzi wako."
+  th: "บันทึกแล้ว การเปลี่ยนแปลงยังรอการตัดสินใจของคุณ"
+  tr: "Kaydedildi. Değişiklik hâlâ kararınızı bekliyor."
+  uk: "Збережено. Зміна досі чекає на ваше рішення."
+  vi: "Đã lưu. Thay đổi vẫn đang chờ bạn quyết định."
+  zh: "已保存。此更改仍在等待你的决定。"
+  zh-HK: "已儲存。此更改仍在等待你的決定。"

@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The list is empty."
+source: "Nothing here waits for your decision."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا شيء هنا ينتظر قرارك."
+  cs: "Nic tu nečeká na vaše rozhodnutí."
+  de: "Hier wartet nichts auf deine Entscheidung."
+  el: "Τίποτα εδώ δεν περιμένει την απόφασή σας."
+  en: "Nothing here waits for your decision."
+  es: "Aquí no hay nada pendiente de tu decisión."
+  es-419: "Aquí no hay nada pendiente de tu decisión."
+  es-MX: "Aquí no hay nada pendiente de tu decisión."
+  fa: "چیزی اینجا منتظر تصمیم شما نیست."
+  fr: "Rien ici n’attend votre décision."
+  he: "אין כאן שום דבר שמחכה להחלטה שלך."
+  hi: "यहाँ कुछ भी आपके फ़ैसले का इंतज़ार नहीं कर रहा है।"
+  id: "Tidak ada yang menunggu keputusan Anda di sini."
+  it: "Qui non c’è nulla in attesa di una tua decisione."
+  ja: "決定を待っているものはありません。"
+  ko: "결정을 기다리는 항목이 없습니다."
+  nl: "Hier wacht niets op je beslissing."
+  pl: "Nic tu nie czeka na Twoją decyzję."
+  pt: "Nada aqui aguarda a sua decisão."
+  pt-BR: "Nada aqui aguarda sua decisão."
+  pt-PT: "Nada aqui aguarda a sua decisão."
+  ru: "Здесь ничего не ждёт вашего решения."
+  sv: "Inget här väntar på ditt beslut."
+  sw: "Hakuna kinachosubiri uamuzi wako hapa."
+  th: "ไม่มีอะไรที่นี่รอการตัดสินใจของคุณ"
+  tr: "Burada kararınızı bekleyen bir şey yok."
+  uk: "Тут ніщо не чекає на ваше рішення."
+  vi: "Không có gì ở đây đang chờ bạn quyết định."
+  zh: "这里没有等待你决定的内容。"
+  zh-HK: "這裡沒有等待你決定的內容。"

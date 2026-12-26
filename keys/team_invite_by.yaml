@@ -1,0 +1,14 @@
+description: "Team, Open invitations (TM2): under an invitation, who made it. {name} is a colleague's email address."
+source: "Invited by {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Invited by {name}"

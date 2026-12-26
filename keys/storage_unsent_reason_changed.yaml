@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. On a file of the list, why the change isn't in the storage: both devices changed the file."
+source: "The file was changed on another device too."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تغيّر الملف على جهاز آخر أيضًا."
+  cs: "Soubor byl změněn i na jiném zařízení."
+  de: "Die Datei wurde auch auf einem anderen Gerät geändert."
+  el: "Το αρχείο άλλαξε και σε άλλη συσκευή."
+  en: "The file was changed on another device too."
+  es: "El archivo también se cambió en otro dispositivo."
+  es-419: "El archivo también se cambió en otro dispositivo."
+  es-MX: "El archivo también se cambió en otro dispositivo."
+  fa: "فایل در دستگاه دیگری هم تغییر کرده است."
+  fr: "Le fichier a aussi été modifié sur un autre appareil."
+  he: "הקובץ השתנה גם במכשיר אחר."
+  hi: "फ़ाइल किसी दूसरे डिवाइस पर भी बदली गई थी।"
+  id: "File ini juga diubah di perangkat lain."
+  it: "Il file è stato modificato anche su un altro dispositivo."
+  ja: "このファイルは別のデバイスでも変更されました。"
+  ko: "이 파일은 다른 기기에서도 변경되었습니다."
+  nl: "Het bestand is ook op een ander apparaat gewijzigd."
+  pl: "Plik zmieniono też na innym urządzeniu."
+  pt: "O ficheiro também foi alterado noutro dispositivo."
+  pt-BR: "O arquivo também foi alterado em outro dispositivo."
+  pt-PT: "O ficheiro também foi alterado noutro dispositivo."
+  ru: "Файл изменён и на другом устройстве."
+  sv: "Filen ändrades även på en annan enhet."
+  sw: "Faili hii ilibadilishwa pia kwenye kifaa kingine."
+  th: "ไฟล์นี้ถูกเปลี่ยนบนอุปกรณ์อื่นด้วย"
+  tr: "Dosya başka bir cihazda da değiştirildi."
+  uk: "Файл змінено й на іншому пристрої."
+  vi: "Tệp này cũng đã được thay đổi trên thiết bị khác."
+  zh: "此文件在另一台设备上也被更改了。"
+  zh-HK: "此檔案在另一部裝置上也被更改了。"
