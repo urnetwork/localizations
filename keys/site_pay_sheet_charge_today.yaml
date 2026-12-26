@@ -1,0 +1,15 @@
+description: 'Embedded pay page: the line above the form when the app named no amount, and
+  the page read it from Stripe. What follows the charge is not known. {price} amount.'
+source: '{price} billed today. Cancel anytime.'
+platforms:
+- site
+placeholders:
+- name: price
+  type: string
+localizations:
+  ar: '{price} يُحصَّل اليوم. ألغِ في أي وقت.'
+  de: '{price} wird heute abgerechnet. Jederzeit kündbar.'
+  en: '{price} billed today. Cancel anytime.'
+  es: '{price} cobrados hoy. Cancela cuando quieras.'
+  ru: '{price} списывается сегодня. Отменить можно в любой момент.'
+  zh: 今天收取 {price}。可随时取消。
