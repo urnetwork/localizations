@@ -1,0 +1,14 @@
+description: "The sheet where a member of a team asks a teammate for access to a git repository. Its title. {name} is the repository's name."
+source: "Ask for access to {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Ask for access to {name}"

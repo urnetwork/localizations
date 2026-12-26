@@ -1,0 +1,16 @@
+description: "Pending approvals, a teammate's request for access to a git repository, as the person who answers it reads it. The page's first line. {person} is a teammate, by their address. {name} is the repository's name."
+source: "{person} asks for access to {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: name
+    type: string
+localizations:
+  en: "{person} asks for access to {name}"

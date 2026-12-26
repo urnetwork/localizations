@@ -1,0 +1,16 @@
+description: "Pending approvals, a teammate's request for access to a git repository, as the person who answers it reads it. They have access already, with an end. {access} is \"Read\" or \"Read and write\". {date} is a date and time."
+source: "They have access now: {access}, until {date}. If you approve, the new access replaces it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: access
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "They have access now: {access}, until {date}. If you approve, the new access replaces it."
