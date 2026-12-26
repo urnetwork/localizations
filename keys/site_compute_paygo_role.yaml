@@ -1,7 +1,12 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Where the person’s role in the Team can’t change it."
 source: "Only the owner or a billing admin can change these settings."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "يمكن للمالك أو مسؤول الفوترة فقط تغيير هذه الإعدادات."
   de: "Nur der Inhaber oder ein Abrechnungsadmin kann diese Einstellungen ändern."

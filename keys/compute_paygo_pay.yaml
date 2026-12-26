@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After an unpaid invoice stopped it: the button that opens the card company’s page, where the invoice is paid."
+source: "Pay the invoice"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Pay the invoice"

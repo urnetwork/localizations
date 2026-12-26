@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The question before a choice, under its name and the file's: this device's version goes into the storage, and the one there can still be found."
+source: "The other version stays among the file’s old versions."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تبقى النسخة الأخرى ضمن الإصدارات القديمة للملف."
+  cs: "Druhá verze zůstane mezi starými verzemi souboru."
+  de: "Die andere Version bleibt unter den alten Versionen der Datei."
+  el: "Η άλλη έκδοση μένει στις παλιές εκδόσεις του αρχείου."
+  en: "The other version stays among the file’s old versions."
+  es: "La otra versión se conserva entre las versiones antiguas del archivo."
+  es-419: "La otra versión se conserva entre las versiones antiguas del archivo."
+  es-MX: "La otra versión se conserva entre las versiones antiguas del archivo."
+  fa: "نسخهٔ دیگر در میان نسخه‌های قدیمی فایل می‌ماند."
+  fr: "L’autre version reste parmi les anciennes versions du fichier."
+  he: "הגרסה האחרת נשארת בין הגרסאות הישנות של הקובץ."
+  hi: "दूसरा संस्करण फ़ाइल के पुराने संस्करणों में बना रहता है।"
+  id: "Versi yang lain tetap ada di antara versi lama file ini."
+  it: "L’altra versione resta tra le vecchie versioni del file."
+  ja: "もう一方の版は、ファイルの古い版として残ります。"
+  ko: "다른 버전은 파일의 이전 버전으로 남습니다."
+  nl: "De andere versie blijft bij de oude versies van het bestand."
+  pl: "Druga wersja pozostanie wśród starych wersji pliku."
+  pt: "A outra versão fica entre as versões antigas do ficheiro."
+  pt-BR: "A outra versão fica entre as versões antigas do arquivo."
+  pt-PT: "A outra versão fica entre as versões antigas do ficheiro."
+  ru: "Другая версия останется среди старых версий файла."
+  sv: "Den andra versionen finns kvar bland filens gamla versioner."
+  sw: "Toleo lingine linabaki kati ya matoleo ya zamani ya faili."
+  th: "อีกเวอร์ชันจะยังอยู่ในเวอร์ชันเก่าของไฟล์"
+  tr: "Diğer sürüm, dosyanın eski sürümleri arasında kalır."
+  uk: "Інша версія залишиться серед старих версій файлу."
+  vi: "Bản kia vẫn nằm trong các phiên bản cũ của tệp."
+  zh: "另一个版本会保留在文件的旧版本中。"
+  zh-HK: "另一個版本會保留在檔案的舊版本中。"
