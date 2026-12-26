@@ -1,0 +1,18 @@
+description: "A row on Account > Storage, which opens unsent_title. It shows only while there are such changes."
+source: "{count} changes made here aren’t in your storage"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change made here isn’t in your storage"
+    other: "{count} changes made here aren’t in your storage"

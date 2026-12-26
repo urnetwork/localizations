@@ -1,0 +1,16 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): the version of a file that was written on this device. {date} is a date with a time, {size} a size such as 12 KB."
+source: "This device, {date}, {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: size
+    type: string
+localizations:
+  en: "This device, {date}, {size}"

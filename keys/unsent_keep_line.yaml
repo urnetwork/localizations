@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): under unsent_keep_title or unsent_keep_deleted_title."
+source: "The other version stays among the file’s old versions."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "The other version stays among the file’s old versions."

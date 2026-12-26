@@ -1,0 +1,11 @@
+description: "The title of a page, opened from Account > Storage. While the device that holds the person’s storage was away they changed files on this device, and the storage couldn’t take those changes later: the file had changed on another device too, or the storage refused it. They stay on this device until the person decides."
+source: "Changes that aren’t in your storage"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Changes that aren’t in your storage"
