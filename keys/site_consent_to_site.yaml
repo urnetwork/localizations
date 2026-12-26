@@ -1,0 +1,9 @@
+description: "ur.io/authorize: where allowing leads. {host} is a site's address."
+source: "Allowing sends you to {host}."
+platforms:
+  - site
+placeholders:
+  - name: host
+    type: string
+localizations:
+  en: "Allowing sends you to {host}."

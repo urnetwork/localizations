@@ -1,0 +1,9 @@
+description: "ur.io/authorize: where allowing leads, for an app on the person's own device. {host} is its address."
+source: "Allowing returns you to an app on this device ({host})."
+platforms:
+  - site
+placeholders:
+  - name: host
+    type: string
+localizations:
+  en: "Allowing returns you to an app on this device ({host})."

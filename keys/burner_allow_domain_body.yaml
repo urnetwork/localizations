@@ -1,0 +1,43 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. The question behind “Allow sending to {domain}”, over the choice of 1, 7 or 30 days. An edge is one of URnetwork's own servers that mail passes through; URnetwork is a product name. The choice is this device’s alone and holds for every email it sends there, not for this one only."
+source: "Its mail server can’t be authenticated, so an active URnetwork edge could read what you send there. This covers everything this device sends to {domain} until the time is up. For how long?"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "لا يمكن التحقق من هوية خادم بريده، لذا قد يتمكن خادم حافة نشط من URnetwork من قراءة ما ترسله إلى هناك. ينطبق هذا على كل ما يرسله هذا الجهاز إلى {domain} حتى تنتهي المدة. إلى متى؟"
+  cs: "Jeho poštovní server nelze ověřit, takže by aktivní okrajový server URnetwork mohl číst, co tam posíláte. Platí to pro všechno, co toto zařízení pošle na {domain}, dokud doba neskončí. Na jak dlouho?"
+  de: "Der Mailserver lässt sich nicht authentifizieren, daher könnte ein aktiver Edge-Server von URnetwork lesen, was du dorthin sendest. Das gilt für alles, was dieses Gerät an {domain} sendet, bis die Zeit abläuft. Für wie lange?"
+  el: "Ο διακομιστής αλληλογραφίας του δεν μπορεί να πιστοποιηθεί, οπότε ένας ενεργός ακραίος διακομιστής του URnetwork θα μπορούσε να διαβάσει ό,τι στέλνετε εκεί. Ισχύει για ό,τι στέλνει αυτή η συσκευή στο {domain} μέχρι να λήξει ο χρόνος. Για πόσο;"
+  en: "Its mail server can’t be authenticated, so an active URnetwork edge could read what you send there. This covers everything this device sends to {domain} until the time is up. For how long?"
+  es: "Su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer lo que envíes allí. Vale para todo lo que este dispositivo envíe a {domain} hasta que termine el plazo. ¿Por cuánto tiempo?"
+  es-419: "Su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer lo que envíes allí. Vale para todo lo que este dispositivo envíe a {domain} hasta que termine el plazo. ¿Por cuánto tiempo?"
+  es-MX: "Su servidor de correo no se puede autenticar, así que un servidor perimetral activo de URnetwork podría leer lo que envíes allí. Vale para todo lo que este dispositivo envíe a {domain} hasta que termine el plazo. ¿Por cuánto tiempo?"
+  fa: "هویت سرور ایمیل آن قابل تأیید نیست، پس یک سرور لبهٔ فعال URnetwork می‌تواند آنچه را به آنجا می‌فرستید بخواند. این برای همهٔ آنچه این دستگاه به {domain} می‌فرستد تا پایان مدت برقرار است. برای چه مدت؟"
+  fr: "Son serveur de messagerie ne peut pas être authentifié, donc un serveur de périphérie actif d’URnetwork pourrait lire ce que vous y envoyez. Cela vaut pour tout ce que cet appareil envoie à {domain} jusqu’à la fin du délai. Pour combien de temps ?"
+  he: "אי אפשר לאמת את שרת הדואר שלו, ולכן שרת קצה פעיל של URnetwork יכול לקרוא את מה שנשלח לשם. זה חל על כל מה שהמכשיר הזה שולח אל {domain} עד שהזמן נגמר. לכמה זמן?"
+  hi: "उसके मेल सर्वर की पहचान जाँची नहीं जा सकती, इसलिए आप वहाँ जो भेजते हैं उसे URnetwork का कोई सक्रिय एज सर्वर पढ़ सकता है। यह समय पूरा होने तक इस डिवाइस से {domain} को भेजे गए हर मेल पर लागू है। कितने समय के लिए?"
+  id: "Server emailnya tidak dapat diautentikasi, sehingga server tepi URnetwork yang aktif bisa membaca apa yang Anda kirim ke sana. Ini berlaku untuk semua yang dikirim perangkat ini ke {domain} sampai waktunya habis. Untuk berapa lama?"
+  it: "Il suo server di posta non può essere autenticato, quindi un server perimetrale attivo di URnetwork potrebbe leggere ciò che invii lì. Vale per tutto ciò che questo dispositivo invia a {domain} fino alla scadenza. Per quanto tempo?"
+  ja: "メールサーバーを認証できないため、稼働中の URnetwork のエッジサーバーが送信内容を読める可能性があります。期限が切れるまで、このデバイスから {domain} に送るすべてのメールに適用されます。期間を選んでください。"
+  ko: "메일 서버를 인증할 수 없어, 활성 상태의 URnetwork 에지 서버가 보내는 내용을 읽을 수 있습니다. 기간이 끝날 때까지 이 기기에서 {domain}(으)로 보내는 모든 메일에 적용됩니다. 얼마 동안 허용할까요?"
+  nl: "De mailserver is niet te verifiëren, dus een actieve edgeserver van URnetwork zou kunnen lezen wat je daarheen stuurt. Dit geldt voor alles wat dit apparaat naar {domain} stuurt tot de tijd om is. Voor hoelang?"
+  pl: "Nie można uwierzytelnić jego serwera pocztowego, więc aktywny serwer brzegowy URnetwork mógłby odczytać to, co tam wysyłasz. Dotyczy to wszystkiego, co to urządzenie wyśle do {domain}, aż minie wybrany czas. Na jak długo?"
+  pt: "O servidor de correio não pode ser autenticado, por isso um servidor de periferia ativo da URnetwork poderia ler o que enviar para lá. Isto vale para tudo o que este dispositivo enviar para {domain} até o prazo terminar. Durante quanto tempo?"
+  pt-BR: "O servidor de e-mail não pode ser autenticado, então um servidor de borda ativo da URnetwork poderia ler o que você enviar para lá. Isso vale para tudo o que este dispositivo enviar para {domain} até o prazo terminar. Por quanto tempo?"
+  pt-PT: "O servidor de correio não pode ser autenticado, por isso um servidor de periferia ativo da URnetwork poderia ler o que enviar para lá. Isto vale para tudo o que este dispositivo enviar para {domain} até o prazo terminar. Durante quanto tempo?"
+  ru: "Подлинность его почтового сервера нельзя проверить, и активный пограничный сервер URnetwork мог бы прочитать то, что вы туда отправляете. Это касается всего, что это устройство отправит на {domain}, пока не истечёт срок. На какой срок?"
+  sv: "E-postservern kan inte autentiseras, så en aktiv edge-server hos URnetwork skulle kunna läsa det du skickar dit. Det gäller allt som den här enheten skickar till {domain} tills tiden är ute. Hur länge?"
+  sw: "Seva yake ya barua pepe haiwezi kuthibitishwa, kwa hiyo seva ya ukingo inayotumika ya URnetwork ingeweza kusoma unachotuma huko. Hii inahusu kila kitu ambacho kifaa hiki kinatuma kwa {domain} hadi muda uishe. Kwa muda gani?"
+  th: "ยืนยันตัวตนเซิร์ฟเวอร์อีเมลไม่ได้ เซิร์ฟเวอร์ขอบของ URnetwork ที่ทำงานอยู่จึงอาจอ่านสิ่งที่คุณส่งไปที่นั่นได้ มีผลกับทุกอย่างที่อุปกรณ์นี้ส่งถึง {domain} จนกว่าจะหมดเวลา นานเท่าใด"
+  tr: "Posta sunucusu doğrulanamıyor, bu yüzden etkin bir URnetwork uç sunucusu oraya gönderdiklerinizi okuyabilir. Bu, süre dolana kadar bu cihazın {domain} adresine gönderdiği her şey için geçerlidir. Ne kadar süreyle?"
+  uk: "Справжність його поштового сервера не можна перевірити, тож активний граничний сервер URnetwork міг би прочитати те, що ви туди надсилаєте. Це стосується всього, що цей пристрій надішле на {domain}, доки не мине термін. На який термін?"
+  vi: "Không xác thực được máy chủ thư của họ, nên một máy chủ biên đang hoạt động của URnetwork có thể đọc những gì bạn gửi đến đó. Điều này áp dụng cho mọi thư thiết bị này gửi đến {domain} cho đến khi hết hạn. Trong bao lâu?"
+  zh: "无法验证其邮件服务器的身份，因此活动的 URnetwork 边缘服务器可能读到你发送过去的内容。在到期之前，此设备发送到 {domain} 的所有邮件都适用。要允许多久？"
+  zh-HK: "無法驗證其郵件伺服器的身分，因此活動中的 URnetwork 邊緣伺服器可能讀到你傳送過去的內容。在到期之前，此裝置傳送到 {domain} 的所有郵件都適用。要允許多久？"

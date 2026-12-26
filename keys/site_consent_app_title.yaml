@@ -1,0 +1,9 @@
+description: "ur.io/authorize: heading. {app} is the application's own name."
+source: "{app} wants to connect"
+platforms:
+  - site
+placeholders:
+  - name: app
+    type: string
+localizations:
+  en: "{app} wants to connect"

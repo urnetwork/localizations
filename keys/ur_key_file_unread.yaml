@@ -1,0 +1,6 @@
+description: "On the Linux app, with \"Burner and Bot are locked on this computer.\" (ur_unlock_line), where a file holds the key. 0600 and 0700 are Unix file modes and stay as they are."
+source: "The key file can’t be read. The file and its folder must be yours and closed to other users (modes 0600 and 0700)."
+platforms:
+  - linux
+localizations:
+  en: "The key file can’t be read. The file and its folder must be yours and closed to other users (modes 0600 and 0700)."

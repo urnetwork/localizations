@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: beside \"How long\". {place} is the link \"Account › Connected apps\"."
+source: "Each time you visit, until you end this permission on ur.io, under {place}."
+platforms:
+  - site
+placeholders:
+  - name: place
+    type: string
+localizations:
+  en: "Each time you visit, until you end this permission on ur.io, under {place}."

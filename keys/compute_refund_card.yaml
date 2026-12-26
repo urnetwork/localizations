@@ -1,0 +1,14 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. In the question whether to give what is left of one credit back to the card it was paid with. What will happen. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} goes back to the card that paid for it. The card company decides when it shows there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "{amount} goes back to the card that paid for it. The card company decides when it shows there."

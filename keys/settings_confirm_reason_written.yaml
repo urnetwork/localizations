@@ -1,0 +1,14 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): why a setting waits, under its value. {device} is the removed device's name, or settings_confirm_no_device."
+source: "Set on {device}, which was removed. It holds until you confirm it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Set on {device}, which was removed. It holds until you confirm it."

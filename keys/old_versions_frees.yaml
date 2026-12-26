@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): what the deletion frees, before the person agrees. {size} is a size such as 12 MB."
+source: "Makes about {size} of room, about a day after it runs."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Makes about {size} of room, about a day after it runs."
