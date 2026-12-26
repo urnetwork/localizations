@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The question before a choice, under its name and the file's: this device's version replaces the one in the storage, which keeps no old versions of the file, or the app can't tell."
+source: "This replaces the other version, and you may not get it back."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "سيحل هذا محل النسخة الأخرى، وقد لا تتمكن من استعادتها."
+  cs: "Tím se nahradí druhá verze a možná ji už nepůjde získat zpět."
+  de: "Das ersetzt die andere Version, und du bekommst sie vielleicht nicht zurück."
+  el: "Αυτό αντικαθιστά την άλλη έκδοση και ίσως δεν μπορέσετε να την ανακτήσετε."
+  en: "This replaces the other version, and you may not get it back."
+  es: "Esto reemplaza la otra versión y es posible que no puedas recuperarla."
+  es-419: "Esto reemplaza la otra versión y es posible que no puedas recuperarla."
+  es-MX: "Esto reemplaza la otra versión y es posible que no puedas recuperarla."
+  fa: "این جایگزین نسخهٔ دیگر می‌شود و شاید نتوانید آن را برگردانید."
+  fr: "Cela remplace l’autre version, et vous ne pourrez peut-être pas la récupérer."
+  he: "זה מחליף את הגרסה האחרת, וייתכן שלא יהיה אפשר לשחזר אותה."
+  hi: "यह दूसरे संस्करण की जगह ले लेगा और हो सकता है वह आपको वापस न मिले।"
+  id: "Ini menggantikan versi yang lain, dan Anda mungkin tidak bisa mendapatkannya kembali."
+  it: "Questo sostituisce l’altra versione e potresti non riuscire a recuperarla."
+  ja: "もう一方の版は置き換えられ、元に戻せない場合があります。"
+  ko: "다른 버전을 대체하며, 되찾지 못할 수 있습니다."
+  nl: "Dit vervangt de andere versie, en die krijg je mogelijk niet terug."
+  pl: "To zastąpi drugą wersję i może nie dać się jej odzyskać."
+  pt: "Isto substitui a outra versão, e pode não ser possível recuperá-la."
+  pt-BR: "Isso substitui a outra versão, e talvez não seja possível recuperá-la."
+  pt-PT: "Isto substitui a outra versão, e pode não ser possível recuperá-la."
+  ru: "Это заменит другую версию, и вернуть её, возможно, не получится."
+  sv: "Det här ersätter den andra versionen, och du kanske inte får tillbaka den."
+  sw: "Hii inachukua nafasi ya toleo lingine, na huenda usilipate tena."
+  th: "สิ่งนี้จะแทนที่อีกเวอร์ชัน และคุณอาจกู้คืนไม่ได้"
+  tr: "Bu, diğer sürümün yerini alır ve onu geri getiremeyebilirsiniz."
+  uk: "Це замінить іншу версію, і повернути її, можливо, не вдасться."
+  vi: "Thao tác này thay thế bản kia và bạn có thể không lấy lại được."
+  zh: "这会替换另一个版本，你可能无法将其找回。"
+  zh-HK: "這會取代另一個版本，你可能無法將其找回。"

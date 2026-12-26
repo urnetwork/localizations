@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. On a file of the list, why the change isn't in the storage: sending it failed several times, or the storage refused it without a reason that the app knows."
+source: "It couldn’t be sent to the storage."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تعذّر إرساله إلى التخزين."
+  cs: "Do úložiště se ji nepodařilo odeslat."
+  de: "Sie konnte nicht an den Speicher gesendet werden."
+  el: "Δεν ήταν δυνατή η αποστολή της στον χώρο αποθήκευσης."
+  en: "It couldn’t be sent to the storage."
+  es: "No se pudo enviar al almacenamiento."
+  es-419: "No se pudo enviar al almacenamiento."
+  es-MX: "No se pudo enviar al almacenamiento."
+  fa: "ارسال آن به فضای ذخیره‌سازی انجام نشد."
+  fr: "Impossible de l’envoyer au stockage."
+  he: "לא ניתן היה לשלוח אותו לאחסון."
+  hi: "इसे स्टोरेज में भेजा नहीं जा सका।"
+  id: "Perubahan ini tidak dapat dikirim ke penyimpanan."
+  it: "Non è stato possibile inviarla allo spazio di archiviazione."
+  ja: "ストレージに送信できませんでした。"
+  ko: "저장 공간으로 보내지 못했습니다."
+  nl: "De wijziging kon niet naar de opslag worden verzonden."
+  pl: "Nie udało się jej wysłać do pamięci."
+  pt: "Não foi possível enviá-la para o armazenamento."
+  pt-BR: "Não foi possível enviá-la ao armazenamento."
+  pt-PT: "Não foi possível enviá-la para o armazenamento."
+  ru: "Не удалось отправить его в хранилище."
+  sv: "Den kunde inte skickas till lagringen."
+  sw: "Haikuweza kutumwa kwenye hifadhi."
+  th: "ส่งไปยังพื้นที่จัดเก็บไม่ได้"
+  tr: "Depolamaya gönderilemedi."
+  uk: "Не вдалося надіслати її до сховища."
+  vi: "Không thể gửi thay đổi này đến bộ nhớ."
+  zh: "无法将它发送到存储。"
+  zh-HK: "無法將它傳送到儲存空間。"

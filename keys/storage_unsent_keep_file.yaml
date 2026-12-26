@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The button that leaves the file in the storage as it is, although it was deleted on this device. A verb."
+source: "Keep the file"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "الاحتفاظ بالملف"
+  cs: "Ponechat soubor"
+  de: "Datei behalten"
+  el: "Διατήρηση του αρχείου"
+  en: "Keep the file"
+  es: "Conservar el archivo"
+  es-419: "Conservar el archivo"
+  es-MX: "Conservar el archivo"
+  fa: "نگه داشتن فایل"
+  fr: "Conserver le fichier"
+  he: "השארת הקובץ"
+  hi: "फ़ाइल रखें"
+  id: "Pertahankan file"
+  it: "Mantieni il file"
+  ja: "ファイルを残す"
+  ko: "파일 유지"
+  nl: "Bestand behouden"
+  pl: "Zachowaj plik"
+  pt: "Manter o ficheiro"
+  pt-BR: "Manter o arquivo"
+  pt-PT: "Manter o ficheiro"
+  ru: "Оставить файл"
+  sv: "Behåll filen"
+  sw: "Weka faili"
+  th: "เก็บไฟล์ไว้"
+  tr: "Dosyayı tut"
+  uk: "Залишити файл"
+  vi: "Giữ tệp"
+  zh: "保留文件"
+  zh-HK: "保留檔案"
