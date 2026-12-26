@@ -1,0 +1,14 @@
+description: "The page that deletes the person's account, before the delete button (DESIGN-UI.md, TM1). The deletion isn't held up by it. {team} is a Team's name, as a person wrote it. The Team's log couldn't be read."
+source: "We couldn’t check {team} just now. Look there first whether something waits for your signature."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "We couldn’t check {team} just now. Look there first whether something waits for your signature."
