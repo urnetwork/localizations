@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): after the person confirmed a deletion in 7 days. {date} is a date with a time."
+source: "The old versions will be deleted on {date}. You can stop it until then."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "The old versions will be deleted on {date}. You can stop it until then."
