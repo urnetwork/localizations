@@ -1,0 +1,14 @@
+description: "A page of the person’s calendars that their AI agents may use (calendar_links_title). After adding, changing or removing a calendar, where it isn’t known whether that was done. {name} is the person’s name for it."
+source: "No answer came for {name}. The list shows whether it was changed."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "No answer came for {name}. The list shows whether it was changed."
