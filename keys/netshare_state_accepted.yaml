@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: the other network entered the code; an admin here now checks it and turns it on. {network} is the other network's name, or netshare_other_network."
+source: "{network} accepted. Check and turn on"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "{network} accepted. Check and turn on"
