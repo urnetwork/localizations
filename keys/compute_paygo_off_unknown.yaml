@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After \"Turn off\": the answer was lost, so nobody knows yet whether it is off. Below it is the button \"Try again\"."
+source: "We don’t know yet if it was turned off. Trying again is safe."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "We don’t know yet if it was turned off. Trying again is safe."

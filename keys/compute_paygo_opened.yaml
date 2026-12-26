@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After the button \"Set up in Stripe\": the card company Stripe’s page is open in the browser, and what is done there shows here once the person is back. It is not on yet."
+source: "Finish on Stripe’s page. This updates when you come back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Finish on Stripe’s page. This updates when you come back."
