@@ -1,0 +1,14 @@
+description: "Other devices, removing one (PORTING-LOST-DEVICE.md, part B): in place of the question's line, with a button to read again. Only other_device_keep_no can be chosen."
+source: "The notes and settings from {device} couldn’t be read, so they can’t be kept now. Try again, or remove it without them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "The notes and settings from {device} couldn’t be read, so they can’t be kept now. Try again, or remove it without them."

@@ -1,0 +1,14 @@
+description: "Other devices, removing one (PORTING-LOST-DEVICE.md, part B): on the removed device's row, for 30 days."
+source: "The notes and settings from {device} weren’t kept, because another removal of it came first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "The notes and settings from {device} weren’t kept, because another removal of it came first."
