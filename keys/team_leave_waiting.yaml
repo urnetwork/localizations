@@ -1,0 +1,18 @@
+description: "Team, the sheet that opens from the row 'Leave the Team' (DESIGN-UI.md, TM1): a person ends their own membership of a Team. Only for an Owner or Admin: how many changes of the Team wait for their signature."
+source: "{count} changes wait for your signature. Another admin has to sign them."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change waits for your signature. Another admin has to sign it."
+    other: "{count} changes wait for your signature. Another admin has to sign them."

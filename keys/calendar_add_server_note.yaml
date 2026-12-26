@@ -1,0 +1,11 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add). Under the field calendar_add_server. The two names are not translated."
+source: "For example caldav.icloud.com or caldav.fastmail.com"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  en: "For example caldav.icloud.com or caldav.fastmail.com"

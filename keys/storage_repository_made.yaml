@@ -1,0 +1,14 @@
+description: "Account > Storage, the part with the person's git repositories, where they make a new one (DESIGN.md 11.11). It was made. {name} is the repository's name, as the person wrote it."
+source: "{name} is ready."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "{name} is ready."

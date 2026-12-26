@@ -1,0 +1,14 @@
+description: "Account > Storage, the part with the person's git repositories, where they make a new one (DESIGN.md 11.11). In a repository's row: another device of the person began to make it. {device} is that device's name. Nobody knows here whether it goes on."
+source: "Not finished on {device}. It may still be at it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Not finished on {device}. It may still be at it."
