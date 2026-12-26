@@ -2,7 +2,6 @@ description: "ur.io's page for setting up a machine in the person's own cloud: w
 source: "The key stays in this browser. If ur.io’s data here is cleared, this browser can’t manage the machine any more. Sign in to {cloud} again on one of your devices, or manage it in {cloud}’s console."
 platforms:
   - site
-table: Sidecar
 placeholders:
   - name: cloud
     type: string
