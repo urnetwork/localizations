@@ -1,0 +1,9 @@
+description: "ur.io only (ST7 in DESIGN-UI.md). Why the move can't begin or go on now: the page has to start anew for it, and that would cut off the answer of a session that runs in this browser. {name} is that session's name."
+source: "A session in this browser is still answering: {name}. Wait until it’s done or stop it, then try again."
+platforms:
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "A session in this browser is still answering: {name}. Wait until it’s done or stop it, then try again."
