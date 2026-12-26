@@ -1,0 +1,43 @@
+description: "Settings › Other devices and Settings › Connected services: the list of the accounts at services (such as Google or Microsoft) and of the calendars that a device could open before the person removed it from their network. Removing the device ended none of them. The question after “Take off this list”. {name} is the person’s own name for the account or the calendar."
+source: "Take {name} off this list?"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد إزالة {name} من هذه القائمة؟"
+  cs: "Odebrat {name} z tohoto seznamu?"
+  de: "{name} von dieser Liste nehmen?"
+  el: "Αφαίρεση του {name} από αυτή τη λίστα;"
+  en: "Take {name} off this list?"
+  es: "¿Quitar {name} de esta lista?"
+  es-419: "¿Quitar {name} de esta lista?"
+  es-MX: "¿Quitar {name} de esta lista?"
+  fa: "{name} از این فهرست برداشته شود؟"
+  fr: "Retirer {name} de cette liste ?"
+  he: "להסיר את {name} מהרשימה הזאת?"
+  hi: "{name} को इस सूची से हटाएँ?"
+  id: "Hapus {name} dari daftar ini?"
+  it: "Togliere {name} da questo elenco?"
+  ja: "{name} をこのリストから外しますか？"
+  ko: "이 목록에서 {name}을(를) 뺄까요?"
+  nl: "{name} van deze lijst halen?"
+  pl: "Usunąć {name} z tej listy?"
+  pt: "Tirar {name} desta lista?"
+  pt-BR: "Tirar {name} desta lista?"
+  pt-PT: "Tirar {name} desta lista?"
+  ru: "Убрать {name} из этого списка?"
+  sv: "Ta bort {name} från listan?"
+  sw: "Ungependa kuondoa {name} kwenye orodha hii?"
+  th: "นำ {name} ออกจากรายการนี้ไหม"
+  tr: "{name} bu listeden çıkarılsın mı?"
+  uk: "Прибрати {name} з цього списку?"
+  vi: "Bỏ {name} khỏi danh sách này?"
+  zh: "要从此列表中去掉 {name} 吗？"
+  zh-HK: "要從此清單中移走 {name} 嗎？"
