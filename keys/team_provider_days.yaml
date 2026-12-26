@@ -1,0 +1,18 @@
+description: "Team, identity provider (TM8). Under the provider, for a Team without directory sync. How long somebody who was turned off at the provider can keep access. The number comes from the server."
+source: "Someone you turn off at your provider can keep access for up to {days} days. Remove them here too to end it now."
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: days
+    type: int
+plurals:
+  select: days
+localizations:
+  en:
+    one: "Someone you turn off at your provider can keep access for up to {days} day. Remove them here too to end it now."
+    other: "Someone you turn off at your provider can keep access for up to {days} days. Remove them here too to end it now."

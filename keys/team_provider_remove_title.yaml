@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8). The question. {provider} is the provider’s address."
+source: "Remove {provider}?"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  en: "Remove {provider}?"
