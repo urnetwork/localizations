@@ -1,0 +1,39 @@
+description: "Connect screen: the same line for a few seconds after a run that removed no provider. Also used when a slower provider stays, because it is fast enough or too few would be left, so it must not say that every provider is equally fast."
+source: "No slow providers to remove"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+localizations:
+  ar: "لا يوجد مزودون بطيئون لإزالتهم"
+  cs: "Žádní pomalí poskytovatelé k odebrání"
+  de: "Keine langsamen Anbieter zu entfernen"
+  el: "Δεν αφαιρέθηκε κανένας πάροχος"
+  en: "No slow providers to remove"
+  es: "No hay proveedores lentos que quitar"
+  es-419: "No hay proveedores lentos que quitar"
+  es-MX: "No hay proveedores lentos que quitar"
+  fa: "ارائه‌دهندهٔ کندی برای حذف نیست"
+  fr: "Aucun fournisseur lent à retirer"
+  he: "אין ספקים איטיים להסרה"
+  hi: "हटाने के लिए कोई धीमा प्रदाता नहीं"
+  id: "Tidak ada penyedia lambat untuk dihapus"
+  it: "Nessun provider lento da rimuovere"
+  ja: "外したプロバイダーはありません"
+  ko: "제거할 느린 제공업체 없음"
+  nl: "Geen trage providers om te verwijderen"
+  pl: "Brak wolnych dostawców do usunięcia"
+  pt: "Nenhum fornecedor lento para remover"
+  pt-BR: "Nenhum provedor lento para remover"
+  pt-PT: "Nenhum fornecedor lento para remover"
+  ru: "Ни один провайдер не убран"
+  sv: "Inga långsamma leverantörer att ta bort"
+  sw: "Hakuna mtoa huduma aliyeondolewa"
+  th: "ไม่มีผู้ให้บริการที่ช้าให้นำออก"
+  tr: "Kaldırılacak yavaş sağlayıcı yok"
+  uk: "Жодного провайдера не прибрано"
+  vi: "Không có nhà cung cấp chậm cần xóa"
+  zh: "没有需要移除的较慢提供商"
+  zh-HK: "沒有需要移除的較慢供應商"
