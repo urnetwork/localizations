@@ -1,0 +1,11 @@
+description: "The page that deletes the person's account, before the delete button. Whether one of the person's Teams still needs them couldn't be read."
+source: "We couldn’t check your Teams just now. If you are an Owner or Admin of one, look there first whether something waits for your signature."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "We couldn’t check your Teams just now. If you are an Owner or Admin of one, look there first whether something waits for your signature."
