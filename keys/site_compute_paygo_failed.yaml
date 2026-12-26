@@ -1,7 +1,12 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. It is stopped until an invoice is paid."
 source: "An unpaid invoice has paused automatic credit."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "توقف الشحن التلقائي مؤقتًا بسبب فاتورة غير مدفوعة."
   de: "Eine offene Rechnung hat die automatische Aufladung gestoppt."

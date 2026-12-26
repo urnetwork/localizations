@@ -1,0 +1,38 @@
+description: "ur.io's page for setting up a machine in the person's own cloud: where the narrow key for that machine is kept, what is lost with it, and the way back. cloud is the cloud's name, Google Cloud or AWS."
+source: "The key stays in this browser. If ur.io’s data here is cleared, this browser can’t manage the machine any more. Sign in to {cloud} again on one of your devices, or manage it in {cloud}’s console."
+platforms:
+  - site
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "يبقى المفتاح في هذا المتصفح. إذا مُسحت بيانات ur.io هنا، فلن يستطيع هذا المتصفح إدارة الجهاز بعد ذلك. سجّل الدخول إلى {cloud} من جديد على أحد أجهزتك، أو أدره في وحدة تحكم {cloud}."
+  cs: "Klíč zůstává v tomto prohlížeči. Pokud se zde vymažou data ur.io, tento prohlížeč už stroj nemůže spravovat. Přihlaste se znovu do {cloud} na některém ze svých zařízení, nebo ho spravujte v konzoli {cloud}."
+  de: "Der Schlüssel bleibt in diesem Browser. Werden die Daten von ur.io hier gelöscht, kann dieser Browser die Maschine nicht mehr verwalten. Melde dich dann auf einem deiner Geräte neu bei {cloud} an oder verwalte sie in der Konsole von {cloud}."
+  el: "Το κλειδί μένει σε αυτό το πρόγραμμα περιήγησης. Αν διαγραφούν εδώ τα δεδομένα του ur.io, αυτό το πρόγραμμα δεν μπορεί πια να διαχειριστεί το μηχάνημα. Συνδεθείτε ξανά στο {cloud} από κάποια συσκευή σας ή διαχειριστείτε το στην κονσόλα του {cloud}."
+  en: "The key stays in this browser. If ur.io’s data here is cleared, this browser can’t manage the machine any more. Sign in to {cloud} again on one of your devices, or manage it in {cloud}’s console."
+  es: "La clave se queda en este navegador. Si se borran aquí los datos de ur.io, este navegador ya no podrá gestionar la máquina. Vuelve a iniciar sesión en {cloud} en uno de tus dispositivos o gestiónala en la consola de {cloud}."
+  es-419: "La clave se queda en este navegador. Si se borran aquí los datos de ur.io, este navegador ya no podrá gestionar la máquina. Vuelve a iniciar sesión en {cloud} en uno de tus dispositivos o gestiónala en la consola de {cloud}."
+  es-MX: "La clave se queda en este navegador. Si se borran aquí los datos de ur.io, este navegador ya no podrá gestionar la máquina. Vuelve a iniciar sesión en {cloud} en uno de tus dispositivos o gestiónala en la consola de {cloud}."
+  fa: "کلید در همین مرورگر می‌ماند. اگر داده‌های ur.io در اینجا پاک شود، این مرورگر دیگر نمی‌تواند ماشین را مدیریت کند. دوباره در یکی از دستگاه‌هایتان وارد {cloud} شوید یا آن را در کنسول {cloud} مدیریت کنید."
+  fr: "La clé reste dans ce navigateur. Si les données d’ur.io y sont effacées, ce navigateur ne peut plus gérer la machine. Reconnectez-vous à {cloud} sur l’un de vos appareils, ou gérez-la dans la console de {cloud}."
+  he: "המפתח נשאר בדפדפן הזה. אם הנתונים של ur.io יימחקו כאן, הדפדפן הזה לא יוכל עוד לנהל את המכונה. יש להתחבר שוב אל {cloud} באחד המכשירים שלך, או לנהל אותה במסוף של {cloud}."
+  hi: "कुंजी इसी ब्राउज़र में रहती है। अगर यहाँ ur.io का डेटा मिटा दिया जाए, तो यह ब्राउज़र मशीन को प्रबंधित नहीं कर पाएगा। अपने किसी डिवाइस पर {cloud} में फिर से साइन इन करें, या इसे {cloud} के कंसोल में प्रबंधित करें।"
+  id: "Kunci tetap di browser ini. Jika data ur.io di sini dihapus, browser ini tidak bisa lagi mengelola mesin itu. Masuk lagi ke {cloud} di salah satu perangkat Anda, atau kelola di konsol {cloud}."
+  it: "La chiave resta in questo browser. Se i dati di ur.io vengono cancellati qui, questo browser non può più gestire la macchina. Accedi di nuovo a {cloud} su uno dei tuoi dispositivi, o gestiscila nella console di {cloud}."
+  ja: "鍵はこのブラウザーに残ります。ここで ur.io のデータを消去すると、このブラウザーではマシンを管理できなくなります。お使いのいずれかのデバイスで {cloud} にもう一度サインインするか、{cloud} のコンソールで管理してください。"
+  ko: "키는 이 브라우저에 남습니다. 여기에서 ur.io 데이터를 지우면 이 브라우저로는 더 이상 머신을 관리할 수 없습니다. 내 기기 중 하나에서 {cloud}에 다시 로그인하거나 {cloud} 콘솔에서 관리하세요."
+  nl: "De sleutel blijft in deze browser. Worden de gegevens van ur.io hier gewist, dan kan deze browser de machine niet meer beheren. Log op een van je apparaten opnieuw in bij {cloud}, of beheer hem in de console van {cloud}."
+  pl: "Klucz pozostaje w tej przeglądarce. Jeśli dane ur.io zostaną tu wyczyszczone, ta przeglądarka nie będzie mogła zarządzać maszyną. Zaloguj się ponownie do {cloud} na jednym ze swoich urządzeń albo zarządzaj nią w konsoli {cloud}."
+  pt: "A chave fica neste navegador. Se os dados do ur.io forem limpos aqui, este navegador deixa de poder gerir a máquina. Inicie sessão novamente em {cloud} num dos seus dispositivos ou faça a gestão na consola de {cloud}."
+  pt-BR: "A chave fica neste navegador. Se os dados do ur.io forem apagados aqui, este navegador não poderá mais gerenciar a máquina. Entre de novo em {cloud} em um dos seus dispositivos ou gerencie-a no console de {cloud}."
+  pt-PT: "A chave fica neste navegador. Se os dados do ur.io forem limpos aqui, este navegador deixa de poder gerir a máquina. Inicie sessão novamente em {cloud} num dos seus dispositivos ou faça a gestão na consola de {cloud}."
+  ru: "Ключ остаётся в этом браузере. Если данные ur.io здесь удалить, этот браузер больше не сможет управлять машиной. Войдите в {cloud} снова на одном из своих устройств или управляйте ею в консоли {cloud}."
+  sv: "Nyckeln stannar i den här webbläsaren. Om ur.io:s data rensas här kan webbläsaren inte längre hantera maskinen. Logga in på {cloud} igen på en av dina enheter eller hantera den i konsolen för {cloud}."
+  sw: "Ufunguo unabaki kwenye kivinjari hiki. Data ya ur.io ikifutwa hapa, kivinjari hiki hakitaweza tena kusimamia mashine. Ingia tena kwenye {cloud} kwenye mojawapo ya vifaa vyako, au isimamie kwenye konsoli ya {cloud}."
+  th: "คีย์อยู่ในเบราว์เซอร์นี้ หากล้างข้อมูลของ ur.io ที่นี่ เบราว์เซอร์นี้จะจัดการเครื่องไม่ได้อีก ให้ลงชื่อเข้าใช้ {cloud} อีกครั้งบนอุปกรณ์เครื่องใดเครื่องหนึ่งของคุณ หรือจัดการในคอนโซลของ {cloud}"
+  tr: "Anahtar bu tarayıcıda kalır. Buradaki ur.io verileri silinirse bu tarayıcı makineyi artık yönetemez. Cihazlarınızdan birinde {cloud} oturumunu yeniden açın veya makineyi {cloud} konsolunda yönetin."
+  uk: "Ключ залишається в цьому браузері. Якщо дані ur.io тут очистити, цей браузер більше не зможе керувати машиною. Увійдіть у {cloud} знову на одному зі своїх пристроїв або керуйте нею в консолі {cloud}."
+  vi: "Khóa nằm lại trong trình duyệt này. Nếu dữ liệu của ur.io ở đây bị xóa, trình duyệt này không thể quản lý máy nữa. Hãy đăng nhập lại vào {cloud} trên một thiết bị của bạn hoặc quản lý máy trong bảng điều khiển của {cloud}."
+  zh: "密钥保存在此浏览器中。如果在此清除 ur.io 的数据，此浏览器将无法再管理这台机器。请在你的一台设备上重新登录 {cloud}，或在 {cloud} 的控制台中管理它。"
+  zh-HK: "密鑰保存在此瀏覽器中。如果在此清除 ur.io 的資料，此瀏覽器將無法再管理這部機器。請在你的一部裝置上重新登入 {cloud}，或在 {cloud} 的主控台中管理它。"

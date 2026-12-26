@@ -1,0 +1,14 @@
+description: "The sheet where a member of a team asks a teammate for access to a git repository. The person has access already, with an end. {date} is a date and time."
+source: "You have access until {date}. If they approve, the new access replaces it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "You have access until {date}. If they approve, the new access replaces it."

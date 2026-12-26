@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): why a setting waits, under its value."
+source: "Not all older versions of your settings could be read, so a stricter value may be missing here."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Not all older versions of your settings could be read, so a stricter value may be missing here."

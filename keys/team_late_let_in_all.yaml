@@ -1,0 +1,18 @@
+description: "Team, identity provider (TM8). The button for everyone who is listed."
+source: "Let {count} people back in"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Let {count} person back in"
+    other: "Let {count} people back in"
