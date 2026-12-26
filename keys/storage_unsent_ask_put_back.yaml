@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The question before a choice, under its name and the file's: Put the file back. A repository is a folder of files with their versions, which others may use too."
+source: "The file was deleted on another device. It comes back for everyone who uses this repository."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "حُذف الملف على جهاز آخر. سيعود لكل من يستخدم هذا المستودع."
+  cs: "Soubor byl smazán na jiném zařízení. Vrátí se všem, kdo tento repozitář používají."
+  de: "Die Datei wurde auf einem anderen Gerät gelöscht. Sie ist dann für alle wieder da, die dieses Repository nutzen."
+  el: "Το αρχείο διαγράφηκε σε άλλη συσκευή. Θα επανέλθει για όλους όσοι χρησιμοποιούν αυτό το αποθετήριο."
+  en: "The file was deleted on another device. It comes back for everyone who uses this repository."
+  es: "El archivo se eliminó en otro dispositivo. Volverá para todos los que usan este repositorio."
+  es-419: "El archivo se eliminó en otro dispositivo. Volverá para todos los que usan este repositorio."
+  es-MX: "El archivo se eliminó en otro dispositivo. Volverá para todos los que usan este repositorio."
+  fa: "فایل در دستگاه دیگری حذف شده است. برای همهٔ کسانی که از این مخزن استفاده می‌کنند برمی‌گردد."
+  fr: "Le fichier a été supprimé sur un autre appareil. Il reviendra pour toutes les personnes qui utilisent ce dépôt."
+  he: "הקובץ נמחק במכשיר אחר. הוא יחזור לכל מי שמשתמש במאגר הזה."
+  hi: "फ़ाइल किसी दूसरे डिवाइस पर मिटा दी गई थी। यह इस रिपॉज़िटरी का इस्तेमाल करने वाले सभी लोगों के लिए वापस आ जाएगी।"
+  id: "File ini dihapus di perangkat lain. File akan kembali untuk semua orang yang memakai repositori ini."
+  it: "Il file è stato eliminato su un altro dispositivo. Tornerà per tutti coloro che usano questo repository."
+  ja: "このファイルは別のデバイスで削除されました。このリポジトリを使う全員に再び表示されます。"
+  ko: "이 파일은 다른 기기에서 삭제되었습니다. 이 저장소를 사용하는 모든 사람에게 다시 나타납니다."
+  nl: "Het bestand is op een ander apparaat verwijderd. Het komt terug voor iedereen die deze repository gebruikt."
+  pl: "Plik usunięto na innym urządzeniu. Wróci dla wszystkich, którzy korzystają z tego repozytorium."
+  pt: "O ficheiro foi eliminado noutro dispositivo. Volta para todas as pessoas que usam este repositório."
+  pt-BR: "O arquivo foi excluído em outro dispositivo. Ele volta para todas as pessoas que usam este repositório."
+  pt-PT: "O ficheiro foi eliminado noutro dispositivo. Volta para todas as pessoas que usam este repositório."
+  ru: "Файл удалён на другом устройстве. Он вернётся для всех, кто пользуется этим репозиторием."
+  sv: "Filen togs bort på en annan enhet. Den kommer tillbaka för alla som använder det här kodförrådet."
+  sw: "Faili ilifutwa kwenye kifaa kingine. Itarudi kwa kila mtu anayetumia hazina hii."
+  th: "ไฟล์นี้ถูกลบบนอุปกรณ์อื่น และจะกลับมาสำหรับทุกคนที่ใช้ที่เก็บนี้"
+  tr: "Dosya başka bir cihazda silindi. Bu depoyu kullanan herkes için geri gelir."
+  uk: "Файл видалено на іншому пристрої. Він повернеться для всіх, хто користується цим репозиторієм."
+  vi: "Tệp đã bị xóa trên thiết bị khác. Tệp sẽ trở lại cho tất cả những người dùng kho này."
+  zh: "此文件已在另一台设备上删除。放回后，使用此仓库的所有人都会重新看到它。"
+  zh-HK: "此檔案已在另一部裝置上刪除。放回後，使用此儲存庫的所有人都會重新看到它。"

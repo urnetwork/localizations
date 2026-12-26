@@ -1,0 +1,11 @@
+description: "Account > Storage, under where the network’s data lives: the network’s storage is on another device, which this one can’t join yet. Nothing is lost, and there is nothing to press."
+source: "This device keeps its own storage. It can’t join your network’s storage yet, so your other devices don’t show what you save here."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This device keeps its own storage. It can’t join your network’s storage yet, so your other devices don’t show what you save here."

@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. On a file of the list, why the change isn't in the storage: a file with this name or in this folder can't be stored."
+source: "The storage can’t hold a file with this name."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا يمكن للتخزين حفظ ملف بهذا الاسم."
+  cs: "Úložiště nemůže uchovat soubor s tímto názvem."
+  de: "Der Speicher kann keine Datei mit diesem Namen aufnehmen."
+  el: "Ο χώρος αποθήκευσης δεν μπορεί να κρατήσει αρχείο με αυτό το όνομα."
+  en: "The storage can’t hold a file with this name."
+  es: "El almacenamiento no admite un archivo con este nombre."
+  es-419: "El almacenamiento no admite un archivo con este nombre."
+  es-MX: "El almacenamiento no admite un archivo con este nombre."
+  fa: "فضای ذخیره‌سازی نمی‌تواند فایلی با این نام را نگه دارد."
+  fr: "Le stockage ne peut pas contenir un fichier portant ce nom."
+  he: "האחסון לא יכול להכיל קובץ בשם הזה."
+  hi: "स्टोरेज इस नाम की फ़ाइल नहीं रख सकता।"
+  id: "Penyimpanan tidak dapat memuat file dengan nama ini."
+  it: "Lo spazio di archiviazione non può contenere un file con questo nome."
+  ja: "この名前のファイルはストレージに保存できません。"
+  ko: "이 이름의 파일은 저장 공간에 보관할 수 없습니다."
+  nl: "De opslag kan geen bestand met deze naam bevatten."
+  pl: "W pamięci nie można przechować pliku o tej nazwie."
+  pt: "O armazenamento não aceita um ficheiro com este nome."
+  pt-BR: "O armazenamento não aceita um arquivo com este nome."
+  pt-PT: "O armazenamento não aceita um ficheiro com este nome."
+  ru: "Файл с таким именем нельзя сохранить в хранилище."
+  sv: "Lagringen kan inte innehålla en fil med det här namnet."
+  sw: "Hifadhi haiwezi kuhifadhi faili yenye jina hili."
+  th: "พื้นที่จัดเก็บเก็บไฟล์ชื่อนี้ไม่ได้"
+  tr: "Depolama bu adda bir dosyayı tutamaz."
+  uk: "Файл із такою назвою не можна зберегти у сховищі."
+  vi: "Bộ nhớ không thể chứa tệp có tên này."
+  zh: "存储无法保存使用此名称的文件。"
+  zh-HK: "儲存空間無法保存使用此名稱的檔案。"

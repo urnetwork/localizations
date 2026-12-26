@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. In place of the other version, and in the question before this device's version is deleted without having seen the other one."
+source: "The other version can’t be read right now."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا يمكن قراءة النسخة الأخرى الآن."
+  cs: "Druhou verzi teď nelze načíst."
+  de: "Die andere Version kann gerade nicht gelesen werden."
+  el: "Η άλλη έκδοση δεν μπορεί να διαβαστεί αυτήν τη στιγμή."
+  en: "The other version can’t be read right now."
+  es: "La otra versión no se puede leer ahora."
+  es-419: "La otra versión no se puede leer ahora."
+  es-MX: "La otra versión no se puede leer ahora."
+  fa: "نسخهٔ دیگر اکنون خوانده نمی‌شود."
+  fr: "L’autre version ne peut pas être lue pour le moment."
+  he: "אי אפשר לקרוא את הגרסה האחרת כרגע."
+  hi: "दूसरा संस्करण अभी पढ़ा नहीं जा सकता।"
+  id: "Versi yang lain tidak dapat dibaca saat ini."
+  it: "Al momento non è possibile leggere l’altra versione."
+  ja: "もう一方の版は今読み取れません。"
+  ko: "지금은 다른 버전을 읽을 수 없습니다."
+  nl: "De andere versie kan nu niet worden gelezen."
+  pl: "Drugiej wersji nie można teraz odczytać."
+  pt: "A outra versão não pode ser lida neste momento."
+  pt-BR: "A outra versão não pode ser lida agora."
+  pt-PT: "A outra versão não pode ser lida neste momento."
+  ru: "Другую версию сейчас нельзя прочитать."
+  sv: "Den andra versionen kan inte läsas just nu."
+  sw: "Toleo lingine haliwezi kusomwa sasa hivi."
+  th: "ตอนนี้อ่านอีกเวอร์ชันไม่ได้"
+  tr: "Diğer sürüm şu anda okunamıyor."
+  uk: "Іншу версію зараз не можна прочитати."
+  vi: "Hiện không thể đọc bản kia."
+  zh: "目前无法读取另一个版本。"
+  zh-HK: "目前無法讀取另一個版本。"
