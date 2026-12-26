@@ -1,0 +1,6 @@
+description: "File links, in the sheet of filelink_open, before the button filelink_get, in the browser: a link doesn't say how large its file is, so a file that the browser can't hold has used the link once all the same."
+source: "A file that is too large for this browser still counts as one use of the link."
+platforms:
+  - site
+localizations:
+  en: "A file that is too large for this browser still counts as one use of the link."
