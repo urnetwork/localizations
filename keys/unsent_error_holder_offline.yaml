@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): what the person chose for a file didn’t work."
+source: "The device that holds your storage is offline. Nothing changed."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "The device that holds your storage is offline. Nothing changed."
