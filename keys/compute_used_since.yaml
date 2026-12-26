@@ -1,0 +1,14 @@
+description: "The compute balance bar, which stands under the transfer balance bar wherever an app shows that one, and opens the compute balance page. It shows a network's prepaid balance in US dollars in three parts: used in the current period, set aside, and available. What its first part counts from: the day the compute plan last renewed, or 30 days ago. {date} is a day such as \"Dec 14\"."
+source: "Used since {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Used since {date}"

@@ -1,0 +1,18 @@
+description: "The compute balance bar, which stands under the transfer balance bar wherever an app shows that one, and opens the compute balance page. It shows a network's prepaid balance in US dollars in three parts: used in the current period, set aside, and available. What a screen reader says for the whole bar, which is one button. Each placeholder is a dollar amount such as \"$5.00\"."
+source: "Compute balance: {used} used, {set_aside} set aside, {available} available"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: set_aside
+    type: string
+  - name: available
+    type: string
+localizations:
+  en: "Compute balance: {used} used, {set_aside} set aside, {available} available"
