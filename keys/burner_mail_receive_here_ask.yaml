@@ -1,0 +1,40 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. The question behind “Receive mail here”: another device of the network receives the mail and can’t be reached. Only the person can know whether it is gone for good. What it held stays on it: its mail and its addresses don’t move to this device."
+source: "Another device in your network receives your mail, and it can’t be reached. If it’s gone for good, this device can receive from now on. The mail and addresses on the old device don’t come along."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "جهاز آخر في شبكتك يستقبل بريدك، ولا يمكن الوصول إليه. إذا فقدته نهائيًا، فيمكن لهذا الجهاز أن يستقبل البريد من الآن فصاعدًا. لن ينتقل البريد والعناوين الموجودة على الجهاز القديم إلى هنا."
+  cs: "Vaši poštu přijímá jiné zařízení ve vaší síti a je nedostupné. Pokud o něj nadobro přijdete, může ji odteď přijímat toto zařízení. Pošta a adresy na starém zařízení se sem nepřenesou."
+  de: "Ein anderes Gerät in deinem Netzwerk empfängt deine E-Mails und ist nicht erreichbar. Wenn es endgültig weg ist, kann ab jetzt dieses Gerät empfangen. Die E-Mails und Adressen auf dem alten Gerät kommen nicht mit."
+  el: "Μια άλλη συσκευή στο δίκτυό σας λαμβάνει την αλληλογραφία σας και δεν είναι προσβάσιμη. Αν έχει χαθεί οριστικά, από εδώ και πέρα μπορεί να τη λαμβάνει αυτή η συσκευή. Η αλληλογραφία και οι διευθύνσεις της παλιάς συσκευής δεν μεταφέρονται."
+  en: "Another device in your network receives your mail, and it can’t be reached. If it’s gone for good, this device can receive from now on. The mail and addresses on the old device don’t come along."
+  es: "Otro dispositivo de tu red recibe tu correo y no está accesible. Si lo has perdido para siempre, este dispositivo puede recibirlo a partir de ahora. El correo y las direcciones del dispositivo antiguo no se trasladan."
+  es-419: "Otro dispositivo de tu red recibe tu correo y no está accesible. Si lo perdiste para siempre, este dispositivo puede recibirlo a partir de ahora. El correo y las direcciones del dispositivo anterior no se trasladan."
+  es-MX: "Otro dispositivo de tu red recibe tu correo y no está accesible. Si lo perdiste para siempre, este dispositivo puede recibirlo a partir de ahora. El correo y las direcciones del dispositivo anterior no se trasladan."
+  fa: "دستگاه دیگری در شبکه شما ایمیل‌هایتان را دریافت می‌کند و در دسترس نیست. اگر برای همیشه از دست رفته، این دستگاه می‌تواند از این پس دریافت کند. ایمیل‌ها و نشانی‌های دستگاه قدیمی به اینجا منتقل نمی‌شوند."
+  fr: "Un autre appareil de votre réseau reçoit votre courrier et n’est pas joignable. S’il est définitivement perdu, cet appareil peut le recevoir désormais. Le courrier et les adresses de l’ancien appareil ne suivent pas."
+  he: "מכשיר אחר ברשת שלך מקבל את הדואר שלך, ואי אפשר להגיע אליו. אם הוא אבד לתמיד, המכשיר הזה יכול לקבל את הדואר מעכשיו. הדואר והכתובות שבמכשיר הישן לא עוברים לכאן."
+  hi: "आपके नेटवर्क का दूसरा डिवाइस आपका मेल पाता है और उस तक पहुँचा नहीं जा सकता। अगर वह हमेशा के लिए चला गया है, तो अब से यह डिवाइस मेल पा सकता है। पुराने डिवाइस का मेल और पते साथ नहीं आएँगे।"
+  id: "Perangkat lain di jaringan Anda menerima email Anda dan tidak dapat dijangkau. Jika perangkat itu hilang selamanya, perangkat ini dapat menerima mulai sekarang. Email dan alamat di perangkat lama tidak ikut pindah."
+  it: "Un altro dispositivo della tua rete riceve la tua posta e non è raggiungibile. Se è perso per sempre, d’ora in poi può riceverla questo dispositivo. La posta e gli indirizzi del vecchio dispositivo non vengono trasferiti."
+  ja: "ネットワーク内の別のデバイスがメールを受信していますが、接続できません。そのデバイスがもう戻らない場合は、今後このデバイスで受信できます。古いデバイスにあるメールとアドレスは引き継がれません。"
+  ko: "네트워크의 다른 기기가 메일을 받고 있으며, 그 기기에 연결할 수 없습니다. 그 기기를 다시 쓸 수 없다면 이제부터 이 기기가 메일을 받을 수 있습니다. 이전 기기에 있는 메일과 주소는 옮겨지지 않습니다."
+  nl: "Een ander apparaat in je netwerk ontvangt je mail en is niet bereikbaar. Als het voorgoed weg is, kan dit apparaat voortaan ontvangen. De mail en adressen op het oude apparaat komen niet mee."
+  pl: "Twoją pocztę odbiera inne urządzenie w Twojej sieci i jest nieosiągalne. Jeśli przepadło na dobre, od teraz może ją odbierać to urządzenie. Poczta i adresy ze starego urządzenia nie zostaną przeniesione."
+  pt: "Outro dispositivo da sua rede recebe o seu correio e não está acessível. Se o perdeu de vez, este dispositivo pode passar a recebê-lo a partir de agora. O correio e os endereços do dispositivo antigo não são transferidos."
+  pt-BR: "Outro dispositivo da sua rede recebe seus e-mails e não está acessível. Se você o perdeu de vez, este dispositivo pode recebê-los a partir de agora. Os e-mails e endereços do dispositivo antigo não são transferidos."
+  pt-PT: "Outro dispositivo da sua rede recebe o seu correio e não está acessível. Se o perdeu de vez, este dispositivo pode passar a recebê-lo a partir de agora. O correio e os endereços do dispositivo antigo não são transferidos."
+  ru: "Вашу почту принимает другое устройство в вашей сети, и оно недоступно. Если оно утрачено навсегда, теперь её может принимать это устройство. Почта и адреса на старом устройстве сюда не перейдут."
+  sv: "En annan enhet i ditt nätverk tar emot din e-post och går inte att nå. Om den är borta för gott kan den här enheten ta emot från och med nu. E-posten och adresserna på den gamla enheten följer inte med."
+  sw: "Kifaa kingine kwenye mtandao wako hupokea barua pepe yako, na hakifikiki. Ikiwa kimepotea kabisa, kifaa hiki kinaweza kupokea kuanzia sasa. Barua pepe na anwani zilizo kwenye kifaa cha zamani hazitahamia hapa."
+  th: "อุปกรณ์อื่นในเครือข่ายของคุณเป็นเครื่องที่รับอีเมลของคุณ และติดต่อเครื่องนั้นไม่ได้ หากเครื่องนั้นหายไปถาวร อุปกรณ์นี้รับอีเมลแทนได้ตั้งแต่นี้ไป อีเมลและที่อยู่ในอุปกรณ์เก่าจะไม่ย้ายมาด้วย"
+  tr: "E-postalarınızı ağınızdaki başka bir cihaz alıyor ve ona ulaşılamıyor. O cihaz tamamen elden çıktıysa bundan sonra bu cihaz alabilir. Eski cihazdaki e-postalar ve adresler buraya taşınmaz."
+  uk: "Вашу пошту приймає інший пристрій у вашій мережі, і він недоступний. Якщо його втрачено назавжди, відтепер її може приймати цей пристрій. Пошта й адреси на старому пристрої сюди не перейдуть."
+  vi: "Một thiết bị khác trong mạng của bạn nhận thư của bạn và hiện không liên lạc được. Nếu thiết bị đó mất hẳn, từ giờ thiết bị này có thể nhận thư. Thư và địa chỉ trên thiết bị cũ sẽ không được chuyển sang."
+  zh: "你的邮件由网络中的另一台设备接收，而它无法连接。如果它再也找不回来了，今后可以由此设备接收。旧设备上的邮件和地址不会转移过来。"
+  zh-HK: "你的郵件由網絡中的另一部裝置接收，而它無法連線。如果它再也找不回來，今後可以由此裝置接收。舊裝置上的郵件和地址不會轉移過來。"
