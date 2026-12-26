@@ -1,0 +1,14 @@
+description: "The page \"Changes that weren't saved\", opened from Storage. A change made here while the device that holds the storage was away was accepted, and later the storage didn't take it. What was written stays on this device until the person decides: save a copy, try again, or discard. After \"Try again\". {name} is the file's new name, which says when and on which device it was written."
+source: "The newer version stays. This one goes beside it as {name}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "The newer version stays. This one goes beside it as {name}."

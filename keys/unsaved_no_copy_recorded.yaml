@@ -1,0 +1,11 @@
+description: "The page \"Changes that weren't saved\", opened from Storage. A change made here while the device that holds the storage was away was accepted, and later the storage didn't take it. What was written stays on this device until the person decides: save a copy, try again, or discard. In place of the button unsaved_save_copy, for a folder where each opening of a file is recorded for its owner."
+source: "No copy can be saved. Opening a file of this folder is recorded, and that works only once the storage has it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "No copy can be saved. Opening a file of this folder is recorded, and that works only once the storage has it."

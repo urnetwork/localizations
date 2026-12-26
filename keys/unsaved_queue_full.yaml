@@ -1,0 +1,11 @@
+description: "A file was saved while the storage was away or full, and this device can't keep any more changes until it is back. What was to be saved is not kept, so the person must not close it."
+source: "This device has no room for more changes until your storage takes some. This one wasn’t saved."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This device has no room for more changes until your storage takes some. This one wasn’t saved."

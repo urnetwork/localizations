@@ -1,0 +1,11 @@
+description: "The page a device shows after the person's account, or a Team they were in, was deleted, in place of deleted_network_unsaved_changes: the app couldn't count them."
+source: "Changes that were never saved couldn’t be counted. If there are any, they go too."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Changes that were never saved couldn’t be counted. If there are any, they go too."

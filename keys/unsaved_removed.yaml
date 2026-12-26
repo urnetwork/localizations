@@ -1,0 +1,14 @@
+description: "The page \"Changes that weren't saved\", opened from Storage. A change made here while the device that holds the storage was away was accepted, and later the storage didn't take it. What was written stays on this device until the person decides: save a copy, try again, or discard. As unsaved_written, where the change deletes the file."
+source: "Deleted on this device, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Deleted on this device, {date}"
