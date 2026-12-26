@@ -1,0 +1,44 @@
+description: "Settings, under the row \"Recovery code\" (recovery_code), and on the page it opens: when the person made the recovery code that counts now, the 12 words they wrote down. {date} is that date, already formatted by the app (\"Oct 29, 2026\"), inserted as is, so no case ending or preposition can attach to it. Not shown while the date isn't known."
+source: "Created %@"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - web
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تاريخ الإنشاء: {date}"
+  cs: "Vytvořeno: {date}"
+  de: "Erstellt: {date}"
+  el: "Δημιουργήθηκε: {date}"
+  en: "Created {date}"
+  es: "Creado: {date}"
+  es-419: "Creado: {date}"
+  es-MX: "Creado: {date}"
+  fa: "تاریخ ایجاد: {date}"
+  fr: "Créé : {date}"
+  he: "נוצר: {date}"
+  hi: "बनाया गया: {date}"
+  id: "Dibuat {date}"
+  it: "Creato: {date}"
+  ja: "作成日: {date}"
+  ko: "생성일: {date}"
+  nl: "Aangemaakt: {date}"
+  pl: "Utworzono: {date}"
+  pt: "Criado: {date}"
+  pt-BR: "Criado: {date}"
+  pt-PT: "Criado: {date}"
+  ru: "Создан: {date}"
+  sv: "Skapad {date}"
+  sw: "Uliundwa {date}"
+  th: "สร้างเมื่อ {date}"
+  tr: "Oluşturulma tarihi: {date}"
+  uk: "Створено: {date}"
+  vi: "Ngày tạo: {date}"
+  zh: "创建于 {date}"
+  zh-HK: "建立於 {date}"
