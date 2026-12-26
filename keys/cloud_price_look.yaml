@@ -1,0 +1,14 @@
+description: "ur.io, over the button that makes or resizes a machine in the person's own cloud: the cloud's price is not known. cloud is the cloud's name."
+source: "{cloud} gave no price. Look it up there before you go on."
+platforms:
+  - site
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "لم يعطِ {cloud} سعرًا. ابحث عنه هناك قبل المتابعة."
+  de: "{cloud} hat keinen Preis genannt. Sieh dort nach, bevor du weitermachst."
+  en: "{cloud} gave no price. Look it up there before you go on."
+  es: "{cloud} no dio ningún precio. Consúltalo allí antes de continuar."
+  ru: "{cloud} не сообщает цену. Посмотрите её там, прежде чем продолжить."
+  zh: "{cloud} 未提供价格。请先在那里查询，再继续。"

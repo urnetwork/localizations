@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The choice wasn't made."
+source: "The device that holds your storage is offline. Nothing was changed."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "الجهاز الذي يحتفظ بمساحة التخزين لديك غير متصل. لم يتغيّر شيء."
+  cs: "Zařízení, na kterém je vaše úložiště, je offline. Nic se nezměnilo."
+  de: "Das Gerät mit deinem Speicher ist offline. Es wurde nichts geändert."
+  el: "Η συσκευή που έχει τον χώρο αποθήκευσής σας είναι εκτός σύνδεσης. Δεν άλλαξε τίποτα."
+  en: "The device that holds your storage is offline. Nothing was changed."
+  es: "El dispositivo que tiene tu almacenamiento está sin conexión. No se cambió nada."
+  es-419: "El dispositivo que tiene tu almacenamiento está sin conexión. No se cambió nada."
+  es-MX: "El dispositivo que tiene tu almacenamiento está sin conexión. No se cambió nada."
+  fa: "دستگاهی که فضای ذخیره‌سازی شما را نگه می‌دارد آفلاین است. چیزی تغییر نکرد."
+  fr: "L’appareil qui contient votre stockage est hors ligne. Rien n’a été modifié."
+  he: "המכשיר שמחזיק את האחסון שלך לא מקוון. שום דבר לא השתנה."
+  hi: "आपका स्टोरेज रखने वाला डिवाइस ऑफ़लाइन है। कुछ भी नहीं बदला गया।"
+  id: "Perangkat yang menyimpan penyimpanan Anda sedang offline. Tidak ada yang diubah."
+  it: "Il dispositivo che contiene il tuo spazio di archiviazione è offline. Non è stato modificato nulla."
+  ja: "ストレージを保持しているデバイスがオフラインです。何も変更されていません。"
+  ko: "저장 공간이 있는 기기가 오프라인 상태입니다. 아무것도 변경되지 않았습니다."
+  nl: "Het apparaat met je opslag is offline. Er is niets gewijzigd."
+  pl: "Urządzenie z Twoją pamięcią jest offline. Nic nie zostało zmienione."
+  pt: "O dispositivo que tem o seu armazenamento está offline. Nada foi alterado."
+  pt-BR: "O dispositivo que tem seu armazenamento está offline. Nada foi alterado."
+  pt-PT: "O dispositivo que tem o seu armazenamento está offline. Nada foi alterado."
+  ru: "Устройство с вашим хранилищем не в сети. Ничего не изменилось."
+  sv: "Enheten som har din lagring är offline. Inget ändrades."
+  sw: "Kifaa chenye hifadhi yako hakiko mtandaoni. Hakuna kilichobadilishwa."
+  th: "อุปกรณ์ที่มีพื้นที่จัดเก็บของคุณออฟไลน์อยู่ ไม่มีอะไรเปลี่ยนแปลง"
+  tr: "Depolamanızı tutan cihaz çevrimdışı. Hiçbir şey değiştirilmedi."
+  uk: "Пристрій із вашим сховищем не в мережі. Нічого не змінено."
+  vi: "Thiết bị chứa bộ nhớ của bạn đang ngoại tuyến. Không có gì thay đổi."
+  zh: "保存你存储的设备处于离线状态。未做任何更改。"
+  zh-HK: "存放你儲存空間的裝置已離線。未作任何更改。"

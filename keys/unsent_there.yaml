@@ -1,0 +1,16 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): the version of a file that is in the storage. {device} is the name of the device that wrote it, or bot_sessions_another_device (Another device), {date} a date with a time."
+source: "{device}, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "{device}, {date}"
