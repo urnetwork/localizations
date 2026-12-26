@@ -1,0 +1,11 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add). Label of the field for the calendar server’s name."
+source: "Server"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+localizations:
+  en: "Server"

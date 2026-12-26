@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): the reason on a share's line: paused, until that device is online: only it can keep the share going. {device} is a device's name. Sidecar is the product's name."
+source: "Open Sidecar on {device}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Open Sidecar on {device}"

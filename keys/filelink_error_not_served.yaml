@@ -1,0 +1,11 @@
+description: "File links. The device that shares the file isn't reachable, or the link has ended. The two can't be told apart."
+source: "The device that shares this file isn’t online, or the link has ended"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "The device that shares this file isn’t online, or the link has ended"
