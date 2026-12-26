@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8), opened alone for an Owner whom the provider doesn’t let in. The line on top that says why this page opened."
+source: "{team} takes only its provider’s sign-in, so yours didn’t work. As an Owner you can repair the provider here. The rest of the Team opens once you’re signed in."
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "{team} takes only its provider’s sign-in, so yours didn’t work. As an Owner you can repair the provider here. The rest of the Team opens once you’re signed in."
