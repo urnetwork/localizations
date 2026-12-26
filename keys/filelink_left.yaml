@@ -1,0 +1,14 @@
+description: "File links, in the list: how often a link can still be opened."
+source: "{count} left"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "{count} left"
