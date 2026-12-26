@@ -14,3 +14,17 @@ placeholders:
     type: string
 localizations:
   en: "Ends {date} unless {device} comes online"
+  nl: "Eindigt op {date}, tenzij {device} online komt"
+  pl: "Zakończy się {date}, chyba że {device} będzie online"
+  pt: "Termina em {date}, a menos que {device} fique online"
+  pt-BR: "Termina em {date}, a menos que {device} fique online"
+  pt-PT: "Termina em {date}, a menos que {device} fique online"
+  ru: "Закончится {date}, если {device} не появится в сети"
+  sv: "Avslutas {date} om inte {device} kommer online"
+  sw: "Itaisha {date} isipokuwa {device} iingie mtandaoni"
+  th: "สิ้นสุด {date} เว้นแต่ {device} จะออนไลน์"
+  tr: "{device} çevrimiçi olmazsa {date} tarihinde sona erer"
+  uk: "Закінчиться {date}, якщо {device} не з’явиться в мережі"
+  vi: "Kết thúc vào {date} trừ khi {device} trực tuyến"
+  zh: "除非 {device} 上线，否则将于 {date} 终止"
+  zh-HK: "除非 {device} 上線，否則將於 {date} 終止"
