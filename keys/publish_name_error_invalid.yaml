@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. Under the field publish_name_field: what was typed can’t be a name. The letters are a to z of the Latin alphabet."
+source: "Use a to z, 0 to 9 and hyphens, with a letter or digit at both ends."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Use a to z, 0 to 9 and hyphens, with a letter or digit at both ends."
