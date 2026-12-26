@@ -1,0 +1,14 @@
+description: "Team, the sheet that opens from the row 'Leave the Team' (DESIGN-UI.md, TM1): a person ends their own membership of a Team. Its title. {team} is the Team's name, as a person wrote it."
+source: "Leave {team}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "Leave {team}?"
