@@ -1,0 +1,43 @@
+description: "Settings › Other devices and Settings › Connected services: the list of the accounts at services (such as Google or Microsoft) and of the calendars that a device could open before the person removed it from their network. Removing the device ended none of them. Before Replace, and in the question after it, at a service such as Microsoft that lets nobody end one single sign-in. {company} is the service’s name. A button beside it opens the page there, and the button Replace signs in again."
+source: "{company} can’t end just one sign-in. First remove URnetwork in your account there. Then sign in again here."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  ar: "لا يمكن لدى {company} إنهاء تسجيل دخول واحد فقط. أزل URnetwork أولًا من حسابك هناك، ثم سجّل الدخول هنا من جديد."
+  cs: "{company} neumí ukončit jen jedno přihlášení. Nejdřív tam ve svém účtu odeberte URnetwork. Pak se zde znovu přihlaste."
+  de: "Bei {company} lässt sich keine einzelne Anmeldung beenden. Entferne zuerst URnetwork in deinem Konto dort. Melde dich dann hier neu an."
+  el: "Στην {company} δεν τερματίζεται μία μόνο σύνδεση. Αφαιρέστε πρώτα το URnetwork από τον λογαριασμό σας εκεί. Μετά συνδεθείτε ξανά εδώ."
+  en: "{company} can’t end just one sign-in. First remove URnetwork in your account there. Then sign in again here."
+  es: "{company} no permite cerrar una sola sesión. Primero quita URnetwork en tu cuenta de allí. Después vuelve a iniciar sesión aquí."
+  es-419: "{company} no permite cerrar una sola sesión. Primero quita URnetwork en tu cuenta de allí. Después vuelve a iniciar sesión aquí."
+  es-MX: "{company} no permite cerrar una sola sesión. Primero quita URnetwork en tu cuenta de allí. Después vuelve a iniciar sesión aquí."
+  fa: "در {company} نمی‌توان فقط به یک ورود پایان داد. نخست URnetwork را در حسابتان در آنجا حذف کنید. سپس اینجا دوباره وارد شوید."
+  fr: "{company} ne permet pas de mettre fin à une seule connexion. Retirez d’abord URnetwork dans votre compte là-bas. Reconnectez-vous ensuite ici."
+  he: "אצל {company} אי אפשר לסיים כניסה אחת בלבד. קודם יש להסיר את URnetwork בחשבון שלך שם, ואז להיכנס שוב כאן."
+  hi: "{company} पर सिर्फ़ एक साइन-इन खत्म नहीं किया जा सकता। पहले वहाँ अपने खाते से URnetwork हटाएँ। फिर यहाँ दोबारा साइन इन करें।"
+  id: "{company} tidak dapat mengakhiri satu login saja. Hapus dulu URnetwork di akun Anda di sana. Lalu masuk lagi di sini."
+  it: "{company} non permette di terminare un solo accesso. Prima rimuovi URnetwork nel tuo account lì. Poi accedi di nuovo qui."
+  ja: "{company} では 1 つのログインだけを終了できません。先にそちらのアカウントで URnetwork を削除し、そのあとここでもう一度サインインしてください。"
+  ko: "{company}에서는 로그인 하나만 종료할 수 없습니다. 먼저 그곳의 계정에서 URnetwork를 제거하세요. 그런 다음 여기에서 다시 로그인하세요."
+  nl: "Bij {company} kun je niet één aanmelding beëindigen. Verwijder eerst URnetwork in je account daar. Meld je daarna hier opnieuw aan."
+  pl: "{company} nie pozwala zakończyć tylko jednego logowania. Najpierw usuń URnetwork na swoim koncie w tej usłudze. Potem zaloguj się tutaj ponownie."
+  pt: "{company} não permite terminar um só início de sessão. Primeiro remova o URnetwork na sua conta nesse serviço. Depois inicie sessão de novo aqui."
+  pt-BR: "{company} não permite encerrar um só login. Primeiro remova o URnetwork na sua conta nesse serviço. Depois entre de novo aqui."
+  pt-PT: "{company} não permite terminar um só início de sessão. Primeiro remova o URnetwork na sua conta nesse serviço. Depois inicie sessão de novo aqui."
+  ru: "В {company} нельзя завершить только один вход. Сначала удалите URnetwork в своей учётной записи там. Затем снова войдите здесь."
+  sv: "Hos {company} går det inte att avsluta bara en inloggning. Ta först bort URnetwork i ditt konto där. Logga sedan in igen här."
+  sw: "{company} haiwezi kumaliza kuingia kumoja tu. Kwanza ondoa URnetwork kwenye akaunti yako huko. Kisha ingia tena hapa."
+  th: "{company} ไม่สามารถสิ้นสุดการลงชื่อเข้าใช้เพียงรายการเดียว ก่อนอื่นให้นำ URnetwork ออกจากบัญชีของคุณที่นั่น แล้วลงชื่อเข้าใช้ที่นี่อีกครั้ง"
+  tr: "{company} tek bir oturumun sonlandırılmasına izin vermiyor. Önce oradaki hesabınızdan URnetwork’ü kaldırın. Sonra burada yeniden oturum açın."
+  uk: "У {company} не можна завершити лише один вхід. Спершу вилучіть URnetwork у своєму обліковому записі там. Потім увійдіть тут знову."
+  vi: "{company} không cho phép kết thúc chỉ một lần đăng nhập. Trước tiên, hãy gỡ URnetwork trong tài khoản của bạn tại đó. Sau đó đăng nhập lại ở đây."
+  zh: "{company} 无法只结束一个登录。请先在该服务的账户中移除 URnetwork，然后在此处重新登录。"
+  zh-HK: "{company} 無法只結束一個登入。請先在該服務的帳戶中移除 URnetwork，然後在此處重新登入。"
