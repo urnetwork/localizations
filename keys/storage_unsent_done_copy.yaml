@@ -1,0 +1,43 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. After Save mine as a copy. The placeholder {file} is the new file's name, such as notes (copy).md."
+source: "Your version is now {file}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: file
+    type: string
+localizations:
+  ar: "نسختك الآن باسم {file}."
+  cs: "Vaše verze se teď jmenuje {file}."
+  de: "Deine Version heißt jetzt {file}."
+  el: "Η έκδοσή σας είναι τώρα το {file}."
+  en: "Your version is now {file}."
+  es: "Tu versión ahora es {file}."
+  es-419: "Tu versión ahora es {file}."
+  es-MX: "Tu versión ahora es {file}."
+  fa: "نسخهٔ شما اکنون {file} است."
+  fr: "Votre version est maintenant {file}."
+  he: "הגרסה שלך היא עכשיו {file}."
+  hi: "आपका संस्करण अब {file} है।"
+  id: "Versi Anda sekarang bernama {file}."
+  it: "La tua versione ora è {file}."
+  ja: "あなたの版は {file} になりました。"
+  ko: "내 버전은 이제 {file}입니다."
+  nl: "Jouw versie is nu {file}."
+  pl: "Twoja wersja to teraz {file}."
+  pt: "A sua versão é agora {file}."
+  pt-BR: "Sua versão agora é {file}."
+  pt-PT: "A sua versão é agora {file}."
+  ru: "Ваша версия теперь называется {file}."
+  sv: "Din version är nu {file}."
+  sw: "Toleo lako sasa ni {file}."
+  th: "เวอร์ชันของคุณตอนนี้คือ {file}"
+  tr: "Sürümünüz artık {file}."
+  uk: "Ваша версія тепер має назву {file}."
+  vi: "Bản của bạn giờ là {file}."
+  zh: "你的版本现在是 {file}。"
+  zh-HK: "你的版本現在是 {file}。"

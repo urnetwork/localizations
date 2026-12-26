@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The answer was lost, so the app doesn't know whether the choice was made. The list is read again."
+source: "No answer came. The list shows how it is now."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لم يصل أي رد. تعرض القائمة الوضع الحالي."
+  cs: "Nepřišla žádná odpověď. Seznam ukazuje, jak to teď je."
+  de: "Es kam keine Antwort. Die Liste zeigt den aktuellen Stand."
+  el: "Δεν ήρθε απάντηση. Η λίστα δείχνει τι ισχύει τώρα."
+  en: "No answer came. The list shows how it is now."
+  es: "No llegó respuesta. La lista muestra cómo está ahora."
+  es-419: "No llegó respuesta. La lista muestra cómo está ahora."
+  es-MX: "No llegó respuesta. La lista muestra cómo está ahora."
+  fa: "پاسخی نرسید. فهرست وضعیت کنونی را نشان می‌دهد."
+  fr: "Aucune réponse n’est arrivée. La liste montre l’état actuel."
+  he: "לא התקבלה תשובה. הרשימה מציגה את המצב הנוכחי."
+  hi: "कोई जवाब नहीं आया। सूची अभी की स्थिति दिखाती है।"
+  id: "Tidak ada jawaban. Daftar ini menampilkan keadaan sekarang."
+  it: "Nessuna risposta. L’elenco mostra la situazione attuale."
+  ja: "応答がありませんでした。リストに現在の状態が表示されます。"
+  ko: "응답이 없습니다. 목록에 현재 상태가 표시됩니다."
+  nl: "Er kwam geen antwoord. De lijst toont hoe het nu is."
+  pl: "Nie nadeszła odpowiedź. Lista pokazuje obecny stan."
+  pt: "Não chegou resposta. A lista mostra como está agora."
+  pt-BR: "Nenhuma resposta chegou. A lista mostra como está agora."
+  pt-PT: "Não chegou resposta. A lista mostra como está agora."
+  ru: "Ответ не пришёл. В списке видно, как обстоит дело сейчас."
+  sv: "Det kom inget svar. Listan visar hur det är nu."
+  sw: "Hakuna jibu lililokuja. Orodha inaonyesha hali ilivyo sasa."
+  th: "ไม่มีคำตอบกลับมา รายการแสดงสถานะปัจจุบัน"
+  tr: "Yanıt gelmedi. Liste şu anki durumu gösteriyor."
+  uk: "Відповідь не надійшла. Список показує поточний стан."
+  vi: "Không có phản hồi. Danh sách cho thấy tình trạng hiện tại."
+  zh: "没有收到答复。列表显示的是当前状态。"
+  zh-HK: "沒有收到回覆。清單顯示的是目前狀態。"

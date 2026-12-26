@@ -1,0 +1,43 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. The placeholder {name} is the agent's name. It has ended."
+source: "{name} has ended."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "انتهى عمل الوكيل {name}."
+  cs: "Agent {name} byl ukončen."
+  de: "{name} wurde beendet."
+  el: "Ο πράκτορας {name} τερματίστηκε."
+  en: "{name} has ended."
+  es: "{name} ha finalizado."
+  es-419: "{name} finalizó."
+  es-MX: "{name} finalizó."
+  fa: "به {name} پایان داده شد."
+  fr: "L’agent {name} a pris fin."
+  he: "הסוכן {name} הסתיים."
+  hi: "{name} समाप्त हो गया।"
+  id: "{name} telah berakhir."
+  it: "L’agente {name} è terminato."
+  ja: "{name} は終了しました。"
+  ko: "{name} 에이전트가 종료되었습니다."
+  nl: "{name} is beëindigd."
+  pl: "Agent {name} został zakończony."
+  pt: "O agente {name} terminou."
+  pt-BR: "O agente {name} foi encerrado."
+  pt-PT: "O agente {name} terminou."
+  ru: "Агент {name} завершён."
+  sv: "{name} har avslutats."
+  sw: "{name} amemalizwa."
+  th: "ยุติ {name} แล้ว"
+  tr: "{name} sonlandırıldı."
+  uk: "Агента {name} завершено."
+  vi: "{name} đã kết thúc."
+  zh: "{name} 已结束。"
+  zh-HK: "{name} 已結束。"

@@ -1,0 +1,43 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. The placeholder {name} is the agent's name. The answer was lost, so the app doesn't know whether it has ended. The page reads the agent again."
+source: "No answer came. {name} may have ended."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "لم يصل أي رد. ربما انتهى عمل الوكيل {name}."
+  cs: "Nepřišla žádná odpověď. Agent {name} už možná byl ukončen."
+  de: "Es kam keine Antwort. {name} wurde möglicherweise beendet."
+  el: "Δεν ήρθε απάντηση. Ο πράκτορας {name} μπορεί να έχει τερματιστεί."
+  en: "No answer came. {name} may have ended."
+  es: "No llegó respuesta. Es posible que {name} haya finalizado."
+  es-419: "No llegó respuesta. Es posible que {name} haya finalizado."
+  es-MX: "No llegó respuesta. Es posible que {name} haya finalizado."
+  fa: "پاسخی نرسید. شاید به {name} پایان داده شده باشد."
+  fr: "Aucune réponse n’est arrivée. {name} a peut-être pris fin."
+  he: "לא התקבלה תשובה. ייתכן שהסוכן {name} הסתיים."
+  hi: "कोई जवाब नहीं आया। हो सकता है {name} समाप्त हो गया हो।"
+  id: "Tidak ada jawaban. {name} mungkin sudah berakhir."
+  it: "Nessuna risposta. {name} potrebbe essere terminato."
+  ja: "応答がありませんでした。{name} は終了した可能性があります。"
+  ko: "응답이 없습니다. {name} 에이전트가 종료되었을 수 있습니다."
+  nl: "Er kwam geen antwoord. {name} is mogelijk beëindigd."
+  pl: "Nie nadeszła odpowiedź. Agent {name} mógł zostać zakończony."
+  pt: "Não chegou resposta. {name} pode ter terminado."
+  pt-BR: "Nenhuma resposta chegou. {name} pode ter sido encerrado."
+  pt-PT: "Não chegou resposta. {name} pode ter terminado."
+  ru: "Ответ не пришёл. Возможно, агент {name} уже завершён."
+  sv: "Det kom inget svar. {name} kan ha avslutats."
+  sw: "Hakuna jibu lililokuja. Huenda {name} amemalizwa."
+  th: "ไม่มีคำตอบกลับมา {name} อาจถูกยุติแล้ว"
+  tr: "Yanıt gelmedi. {name} sonlandırılmış olabilir."
+  uk: "Відповідь не надійшла. Можливо, агента {name} вже завершено."
+  vi: "Không có phản hồi. Có thể {name} đã kết thúc."
+  zh: "没有收到答复。{name} 可能已结束。"
+  zh-HK: "沒有收到回覆。{name} 可能已結束。"

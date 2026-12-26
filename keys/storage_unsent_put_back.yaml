@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The button that puts this device's version into the storage, where the file was deleted on another device meanwhile. A verb."
+source: "Put the file back"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "استعادة الملف"
+  cs: "Vrátit soubor"
+  de: "Datei wiederherstellen"
+  el: "Επαναφορά του αρχείου"
+  en: "Put the file back"
+  es: "Volver a poner el archivo"
+  es-419: "Volver a poner el archivo"
+  es-MX: "Volver a poner el archivo"
+  fa: "برگرداندن فایل"
+  fr: "Remettre le fichier"
+  he: "החזרת הקובץ"
+  hi: "फ़ाइल वापस रखें"
+  id: "Kembalikan file"
+  it: "Ripristina il file"
+  ja: "ファイルを元に戻す"
+  ko: "파일 되돌려 놓기"
+  nl: "Bestand terugzetten"
+  pl: "Przywróć plik"
+  pt: "Repor o ficheiro"
+  pt-BR: "Restaurar o arquivo"
+  pt-PT: "Repor o ficheiro"
+  ru: "Вернуть файл"
+  sv: "Lägg tillbaka filen"
+  sw: "Rudisha faili"
+  th: "นำไฟล์กลับมา"
+  tr: "Dosyayı geri koy"
+  uk: "Повернути файл"
+  vi: "Khôi phục tệp"
+  zh: "放回文件"
+  zh-HK: "放回檔案"
