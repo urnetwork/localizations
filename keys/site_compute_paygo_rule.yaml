@@ -7,6 +7,9 @@ platforms:
   - linux
   - site
 table: Sidecar
+placeholders:
+  - name: block
+    type: string
 localizations:
   ar: "عندما يقل الرصيد عن الحد نضيف {block} إلى رصيد الحوسبة. تصدر Stripe فاتورة عند بلوغ حد الفوترة أو في نهاية الشهر."
   de: "Sinkt das Guthaben unter deinen Grenzwert, laden wir {block} für Rechenleistung auf. Stripe rechnet beim Erreichen der Abrechnungsschwelle oder am Monatsende ab."

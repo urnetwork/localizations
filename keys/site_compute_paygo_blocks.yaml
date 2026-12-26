@@ -7,6 +7,9 @@ platforms:
   - linux
   - site
 table: Sidecar
+placeholders:
+  - name: block
+    type: string
 localizations:
   ar: "حدّد حد الفوترة والحد الشهري بمضاعفات {block}."
   de: "Lege Abrechnungsschwelle und Monatslimit als Vielfache von {block} fest."

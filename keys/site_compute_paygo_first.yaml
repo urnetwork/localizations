@@ -7,6 +7,9 @@ platforms:
   - linux
   - site
 table: Sidecar
+placeholders:
+  - name: max
+    type: string
 localizations:
   ar: "لا يمكن أن يتجاوز حد الفوترة {max} حتى تُدفع الفاتورة الأولى."
   de: "Bis die erste Rechnung bezahlt ist, beträgt die Abrechnungsschwelle höchstens {max}."
