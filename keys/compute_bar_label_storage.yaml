@@ -1,0 +1,22 @@
+description: "The compute balance bar (compute_bar_label) where the plan includes storage, which is then the bar's first part. What a screen reader says for the whole bar, which is one button. {storage} and {included} are sizes such as \"3.2 GB\" and \"10 GB\"; the others are dollar amounts such as \"$5.00\"."
+source: "Compute balance: {storage} of {included} of included storage used. Then {used} used, {set_aside} set aside, {available} available"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: storage
+    type: string
+  - name: included
+    type: string
+  - name: used
+    type: string
+  - name: set_aside
+    type: string
+  - name: available
+    type: string
+localizations:
+  en: "Compute balance: {storage} of {included} of included storage used. Then {used} used, {set_aside} set aside, {available} available"
