@@ -1,0 +1,43 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. The email was held back because that domain’s mail server could not prove who it is. The button beside that line, and the title of the question behind it: the person lets their mail go there anyway, for 1, 7 or 30 days."
+source: "Allow sending to {domain}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "السماح بالإرسال إلى {domain}"
+  cs: "Povolit odesílání na {domain}"
+  de: "Senden an {domain} zulassen"
+  el: "Να επιτρέπεται η αποστολή στο {domain}"
+  en: "Allow sending to {domain}"
+  es: "Permitir envíos a {domain}"
+  es-419: "Permitir envíos a {domain}"
+  es-MX: "Permitir envíos a {domain}"
+  fa: "اجازهٔ ارسال به {domain}"
+  fr: "Autoriser l’envoi à {domain}"
+  he: "לאפשר שליחה אל {domain}"
+  hi: "{domain} को भेजने की अनुमति दें"
+  id: "Izinkan pengiriman ke {domain}"
+  it: "Consenti l’invio a {domain}"
+  ja: "{domain} への送信を許可"
+  ko: "{domain}(으)로 보내기 허용"
+  nl: "Verzenden naar {domain} toestaan"
+  pl: "Zezwól na wysyłanie do {domain}"
+  pt: "Permitir o envio para {domain}"
+  pt-BR: "Permitir envios para {domain}"
+  pt-PT: "Permitir o envio para {domain}"
+  ru: "Разрешить отправку на {domain}"
+  sv: "Tillåt att skicka till {domain}"
+  sw: "Ruhusu kutuma kwa {domain}"
+  th: "อนุญาตให้ส่งถึง {domain}"
+  tr: "{domain} adresine göndermeye izin ver"
+  uk: "Дозволити надсилання на {domain}"
+  vi: "Cho phép gửi đến {domain}"
+  zh: "允许发送到 {domain}"
+  zh-HK: "允許傳送到 {domain}"
