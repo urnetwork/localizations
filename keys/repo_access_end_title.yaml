@@ -1,0 +1,16 @@
+description: "A git repository's own page, the part about the team: whether the team sees it, and who has access to it. The question before a person's access ends. {person} is a teammate, by their address. {name} is the repository's name."
+source: "End {person}’s access to {name}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: name
+    type: string
+localizations:
+  en: "End {person}’s access to {name}?"
