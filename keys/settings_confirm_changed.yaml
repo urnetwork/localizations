@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): after Confirm, when the settings were written by another device in between. The new ones are shown already."
+source: "These settings changed meanwhile. Look again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "These settings changed meanwhile. Look again."

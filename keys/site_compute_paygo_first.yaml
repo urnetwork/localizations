@@ -1,7 +1,15 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under the field \"Billing threshold (USD)\". {max} is a dollar amount such as \"$50.00\"."
 source: "Until the first invoice is paid, the billing threshold cannot exceed {max}."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
+placeholders:
+  - name: max
+    type: string
 localizations:
   ar: "لا يمكن أن يتجاوز حد الفوترة {max} حتى تُدفع الفاتورة الأولى."
   de: "Bis die erste Rechnung bezahlt ist, beträgt die Abrechnungsschwelle höchstens {max}."

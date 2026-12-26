@@ -1,0 +1,14 @@
+description: "A git repository's own page, the part about the team: whether the team sees it, and who has access to it. Nothing was done. {device} is a device's name."
+source: "This can only be done on {device}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "This can only be done on {device}."

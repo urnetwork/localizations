@@ -1,0 +1,14 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): why a setting waits. Under it are both values, settings_confirm_yours and settings_confirm_theirs, with neither chosen. {device} as in settings_confirm_reason_written."
+source: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."

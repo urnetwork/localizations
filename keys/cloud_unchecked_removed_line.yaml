@@ -1,0 +1,14 @@
+description: "A server in the person's own cloud that only a removed device wrote down (PORTING-LOST-DEVICE.md, part F): in place of cloud_unchecked_line where that device had taken it off its list."
+source: "Set up on {device}, which was removed, and taken off the list there. Nobody has checked it since, and it may still run and cost money."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Set up on {device}, which was removed, and taken off the list there. Nobody has checked it since, and it may still run and cost money."

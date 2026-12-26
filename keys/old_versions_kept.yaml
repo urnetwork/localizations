@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): under old_versions_stays. {size} is a size such as 40 KB."
+source: "{size} stays in storage, but can’t be opened from there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "{size} stays in storage, but can’t be opened from there."

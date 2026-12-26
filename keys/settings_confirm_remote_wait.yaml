@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): a warning over the list, and on the Bot's screen, where only remote models wait."
+source: "Until you confirm these, the Bot uses only models on your devices."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Until you confirm these, the Bot uses only models on your devices."
