@@ -1,0 +1,13 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under the field for the monthly cap, when it is less than what was already added this month. {added} is a dollar amount such as \"$35.00\"."
+source: "{added} was already added this month, so the cap can’t be lower."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: added
+    type: string
+localizations:
+  en: "{added} was already added this month, so the cap can’t be lower."

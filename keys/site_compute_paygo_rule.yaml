@@ -1,7 +1,12 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. What it does. {block} is the dollar amount that is added each time, such as \"$5.00\"."
 source: "When the balance falls below your limit, we add {block} in compute credit. Stripe bills for these credits at the billing threshold or at month end."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "عندما يقل الرصيد عن الحد نضيف {block} إلى رصيد الحوسبة. تصدر Stripe فاتورة عند بلوغ حد الفوترة أو في نهاية الشهر."
   de: "Sinkt das Guthaben unter deinen Grenzwert, laden wir {block} für Rechenleistung auf. Stripe rechnet beim Erreichen der Abrechnungsschwelle oder am Monatsende ab."
