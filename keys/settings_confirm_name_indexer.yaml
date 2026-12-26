@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the name of the setting for what the indexer may read (compute.indexer_grant)."
+source: "Indexer access"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Indexer access"
