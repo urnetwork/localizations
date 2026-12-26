@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. On a file of the list, why the change isn't in the storage: the storage was full."
+source: "The storage had no room for it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لم تكن هناك مساحة كافية له في التخزين."
+  cs: "V úložišti pro ni nebylo místo."
+  de: "Im Speicher war kein Platz dafür."
+  el: "Δεν υπήρχε χώρος για αυτήν στην αποθήκευση."
+  en: "The storage had no room for it."
+  es: "No había espacio para él en el almacenamiento."
+  es-419: "No había espacio para él en el almacenamiento."
+  es-MX: "No había espacio para él en el almacenamiento."
+  fa: "در فضای ذخیره‌سازی جایی برای آن نبود."
+  fr: "Le stockage n’avait pas assez de place."
+  he: "לא היה מקום עבורו באחסון."
+  hi: "स्टोरेज में इसके लिए जगह नहीं थी।"
+  id: "Tidak ada ruang untuknya di penyimpanan."
+  it: "Nello spazio di archiviazione non c’era posto."
+  ja: "ストレージに空きがありませんでした。"
+  ko: "저장 공간에 자리가 없었습니다."
+  nl: "Er was geen ruimte voor in de opslag."
+  pl: "W pamięci nie było na nią miejsca."
+  pt: "Não havia espaço no armazenamento."
+  pt-BR: "Não havia espaço no armazenamento."
+  pt-PT: "Não havia espaço no armazenamento."
+  ru: "В хранилище не хватило места."
+  sv: "Det fanns ingen plats för den i lagringen."
+  sw: "Hifadhi haikuwa na nafasi yake."
+  th: "พื้นที่จัดเก็บไม่มีที่ว่างพอ"
+  tr: "Depolamada bunun için yer yoktu."
+  uk: "У сховищі не вистачило місця."
+  vi: "Bộ nhớ không còn chỗ cho thay đổi này."
+  zh: "存储空间不足，放不下它。"
+  zh-HK: "儲存空間不足，放不下它。"

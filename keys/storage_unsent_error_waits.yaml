@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. The choice can't be made yet: the person or an agent changed the file here again, and that newer change hasn't been sent."
+source: "A newer change to this file hasn’t been sent yet. Decide after that."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "هناك تغيير أحدث لهذا الملف لم يُرسل بعد. قرّر بعد إرساله."
+  cs: "Novější změna tohoto souboru ještě čeká na odeslání. Rozhodněte se až potom."
+  de: "Eine neuere Änderung dieser Datei wartet noch auf das Senden. Entscheide danach."
+  el: "Μια νεότερη αλλαγή αυτού του αρχείου δεν έχει σταλεί ακόμη. Αποφασίστε μετά την αποστολή της."
+  en: "A newer change to this file hasn’t been sent yet. Decide after that."
+  es: "Un cambio más reciente de este archivo aún no se ha enviado. Decide después."
+  es-419: "Un cambio más reciente de este archivo aún no se envió. Decide después."
+  es-MX: "Un cambio más reciente de este archivo aún no se envió. Decide después."
+  fa: "تغییر تازه‌تری از این فایل هنوز ارسال نشده است. پس از آن تصمیم بگیرید."
+  fr: "Une modification plus récente de ce fichier n’a pas encore été envoyée. Décidez ensuite."
+  he: "שינוי חדש יותר של הקובץ הזה עדיין לא נשלח. אפשר להחליט אחרי שיישלח."
+  hi: "इस फ़ाइल का एक नया बदलाव अभी भेजा नहीं गया है। उसके बाद फ़ैसला करें।"
+  id: "Perubahan file ini yang lebih baru belum terkirim. Putuskan setelah itu."
+  it: "Una modifica più recente di questo file non è ancora stata inviata. Decidi dopo."
+  ja: "このファイルのより新しい変更がまだ送信されていません。送信後に決めてください。"
+  ko: "이 파일의 더 새로운 변경 사항이 아직 전송되지 않았습니다. 전송된 후에 결정하세요."
+  nl: "Een nieuwere wijziging van dit bestand is nog niet verzonden. Beslis daarna."
+  pl: "Nowsza zmiana tego pliku nie została jeszcze wysłana. Zdecyduj po jej wysłaniu."
+  pt: "Uma alteração mais recente deste ficheiro ainda não foi enviada. Decida depois disso."
+  pt-BR: "Uma alteração mais recente deste arquivo ainda não foi enviada. Decida depois disso."
+  pt-PT: "Uma alteração mais recente deste ficheiro ainda não foi enviada. Decida depois disso."
+  ru: "Более новое изменение этого файла ещё не отправлено. Решите после этого."
+  sv: "En nyare ändring av filen har inte skickats än. Bestäm dig efter det."
+  sw: "Badiliko jipya zaidi la faili hii bado halijatumwa. Amua baada ya hapo."
+  th: "การเปลี่ยนแปลงล่าสุดของไฟล์นี้ยังไม่ได้ส่ง ให้ตัดสินใจหลังจากนั้น"
+  tr: "Bu dosyanın daha yeni bir değişikliği henüz gönderilmedi. Ondan sonra karar verin."
+  uk: "Новішу зміну цього файлу ще не надіслано. Вирішіть після цього."
+  vi: "Một thay đổi mới hơn của tệp này chưa được gửi. Hãy quyết định sau khi gửi xong."
+  zh: "此文件的较新更改尚未发送。请在发送后再决定。"
+  zh-HK: "此檔案的較新更改尚未傳送。請在傳送後再決定。"

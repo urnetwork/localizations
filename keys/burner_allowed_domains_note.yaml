@@ -1,0 +1,40 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. The line under the title “Allowed domains”. The list is this device’s alone; another device of the person has its own."
+source: "This device sends mail to these domains although their mail servers can’t be authenticated."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "يرسل هذا الجهاز البريد إلى هذه النطاقات مع أنه لا يمكن التحقق من هوية خوادم بريدها."
+  cs: "Toto zařízení na tyto domény posílá poštu, i když jejich poštovní servery nelze ověřit."
+  de: "Dieses Gerät sendet E-Mails an diese Domains, obwohl sich ihre Mailserver nicht authentifizieren lassen."
+  el: "Αυτή η συσκευή στέλνει αλληλογραφία σε αυτούς τους τομείς, παρόλο που οι διακομιστές αλληλογραφίας τους δεν μπορούν να πιστοποιηθούν."
+  en: "This device sends mail to these domains although their mail servers can’t be authenticated."
+  es: "Este dispositivo envía correo a estos dominios aunque sus servidores de correo no se pueden autenticar."
+  es-419: "Este dispositivo envía correo a estos dominios aunque sus servidores de correo no se pueden autenticar."
+  es-MX: "Este dispositivo envía correo a estos dominios aunque sus servidores de correo no se pueden autenticar."
+  fa: "این دستگاه به این دامنه‌ها ایمیل می‌فرستد، هرچند هویت سرورهای ایمیلشان قابل تأیید نیست."
+  fr: "Cet appareil envoie du courrier à ces domaines bien que leurs serveurs de messagerie ne puissent pas être authentifiés."
+  he: "המכשיר הזה שולח דואר לדומיינים האלה אף שאי אפשר לאמת את שרתי הדואר שלהם."
+  hi: "यह डिवाइस इन डोमेन को मेल भेजता है, हालाँकि उनके मेल सर्वर की पहचान जाँची नहीं जा सकती।"
+  id: "Perangkat ini mengirim email ke domain-domain ini meskipun server emailnya tidak dapat diautentikasi."
+  it: "Questo dispositivo invia posta a questi domini anche se i loro server di posta non possono essere autenticati."
+  ja: "このデバイスは、メールサーバーを認証できなくてもこれらのドメインにメールを送信します。"
+  ko: "이 기기는 메일 서버를 인증할 수 없어도 이 도메인으로 메일을 보냅니다."
+  nl: "Dit apparaat stuurt mail naar deze domeinen, ook al zijn hun mailservers niet te verifiëren."
+  pl: "To urządzenie wysyła pocztę do tych domen, chociaż ich serwerów pocztowych nie można uwierzytelnić."
+  pt: "Este dispositivo envia correio para estes domínios, embora os servidores de correio deles não possam ser autenticados."
+  pt-BR: "Este dispositivo envia e-mails para estes domínios, embora os servidores de e-mail deles não possam ser autenticados."
+  pt-PT: "Este dispositivo envia correio para estes domínios, embora os servidores de correio deles não possam ser autenticados."
+  ru: "Это устройство отправляет почту на эти домены, хотя подлинность их почтовых серверов нельзя проверить."
+  sv: "Den här enheten skickar e-post till de här domänerna trots att deras e-postservrar inte kan autentiseras."
+  sw: "Kifaa hiki hutuma barua pepe kwa vikoa hivi ingawa seva zake za barua pepe haziwezi kuthibitishwa."
+  th: "อุปกรณ์นี้ส่งอีเมลถึงโดเมนเหล่านี้แม้ยืนยันตัวตนเซิร์ฟเวอร์อีเมลไม่ได้"
+  tr: "Bu cihaz, posta sunucuları doğrulanamasa da bu alan adlarına e-posta gönderir."
+  uk: "Цей пристрій надсилає пошту на ці домени, хоча справжність їхніх поштових серверів не можна перевірити."
+  vi: "Thiết bị này gửi thư đến các tên miền này dù không xác thực được máy chủ thư của họ."
+  zh: "尽管无法验证这些域名的邮件服务器的身份，此设备仍会向它们发送邮件。"
+  zh-HK: "儘管無法驗證這些網域的郵件伺服器的身分，此裝置仍會向它們傳送郵件。"

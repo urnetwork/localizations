@@ -1,0 +1,43 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. The placeholder {name} is the agent's name. Ending it failed; it goes on."
+source: "{name} couldn’t be ended. Try again."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "تعذّر إنهاء {name}. حاول مرة أخرى."
+  cs: "Agenta {name} se nepodařilo ukončit. Zkuste to znovu."
+  de: "{name} konnte nicht beendet werden. Versuche es erneut."
+  el: "Δεν ήταν δυνατός ο τερματισμός του πράκτορα {name}. Δοκιμάστε ξανά."
+  en: "{name} couldn’t be ended. Try again."
+  es: "No se pudo finalizar {name}. Inténtalo de nuevo."
+  es-419: "No se pudo finalizar {name}. Inténtalo de nuevo."
+  es-MX: "No se pudo finalizar {name}. Inténtalo de nuevo."
+  fa: "پایان دادن به {name} انجام نشد. دوباره امتحان کنید."
+  fr: "Impossible de mettre fin à {name}. Réessayez."
+  he: "לא ניתן היה לסיים את {name}. כדאי לנסות שוב."
+  hi: "{name} को समाप्त नहीं किया जा सका। फिर से कोशिश करें।"
+  id: "{name} tidak dapat diakhiri. Coba lagi."
+  it: "Impossibile terminare {name}. Riprova."
+  ja: "{name} を終了できませんでした。もう一度お試しください。"
+  ko: "{name} 에이전트를 종료하지 못했습니다. 다시 시도하세요."
+  nl: "{name} kon niet worden beëindigd. Probeer het opnieuw."
+  pl: "Nie udało się zakończyć agenta {name}. Spróbuj ponownie."
+  pt: "Não foi possível terminar {name}. Tente novamente."
+  pt-BR: "Não foi possível encerrar {name}. Tente novamente."
+  pt-PT: "Não foi possível terminar {name}. Tente novamente."
+  ru: "Не удалось завершить агента {name}. Попробуйте ещё раз."
+  sv: "Det gick inte att avsluta {name}. Försök igen."
+  sw: "{name} hakuweza kumalizwa. Jaribu tena."
+  th: "ยุติ {name} ไม่ได้ ลองอีกครั้ง"
+  tr: "{name} sonlandırılamadı. Yeniden deneyin."
+  uk: "Не вдалося завершити агента {name}. Спробуйте ще раз."
+  vi: "Không thể kết thúc {name}. Hãy thử lại."
+  zh: "无法结束 {name}。请重试。"
+  zh-HK: "無法結束 {name}。請重試。"

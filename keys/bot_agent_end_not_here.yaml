@@ -1,0 +1,43 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. The placeholder {name} is the agent's name. Nothing happened: only the device that an agent works on can end it."
+source: "{name} doesn’t work on this device. End it on the device it works on."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "لا يعمل {name} على هذا الجهاز. أنهِه على الجهاز الذي يعمل عليه."
+  cs: "Agent {name} na tomto zařízení nepracuje. Ukončete ho na zařízení, na kterém pracuje."
+  de: "{name} arbeitet nicht auf diesem Gerät. Beende ihn auf dem Gerät, auf dem er arbeitet."
+  el: "Ο πράκτορας {name} δεν εργάζεται σε αυτήν τη συσκευή. Τερματίστε τον στη συσκευή όπου εργάζεται."
+  en: "{name} doesn’t work on this device. End it on the device it works on."
+  es: "{name} no trabaja en este dispositivo. Finalízalo en el dispositivo donde trabaja."
+  es-419: "{name} no trabaja en este dispositivo. Finalízalo en el dispositivo donde trabaja."
+  es-MX: "{name} no trabaja en este dispositivo. Finalízalo en el dispositivo donde trabaja."
+  fa: "{name} در این دستگاه کار نمی‌کند. در دستگاهی که در آن کار می‌کند به آن پایان دهید."
+  fr: "{name} ne travaille pas sur cet appareil. Mettez-y fin sur l’appareil où il travaille."
+  he: "{name} לא עובד במכשיר הזה. אפשר לסיים אותו במכשיר שבו הוא עובד."
+  hi: "{name} इस डिवाइस पर काम नहीं करता। इसे उसी डिवाइस पर समाप्त करें जिस पर यह काम करता है।"
+  id: "{name} tidak bekerja di perangkat ini. Akhiri di perangkat tempatnya bekerja."
+  it: "{name} non lavora su questo dispositivo. Terminalo sul dispositivo su cui lavora."
+  ja: "{name} はこのデバイスでは動作していません。動作しているデバイスで終了してください。"
+  ko: "{name} 에이전트는 이 기기에서 작업하지 않습니다. 작업 중인 기기에서 종료하세요."
+  nl: "{name} werkt niet op dit apparaat. Beëindig hem op het apparaat waarop hij werkt."
+  pl: "Agent {name} nie działa na tym urządzeniu. Zakończ go na urządzeniu, na którym działa."
+  pt: "{name} não trabalha neste dispositivo. Termine-o no dispositivo em que trabalha."
+  pt-BR: "{name} não trabalha neste dispositivo. Encerre-o no dispositivo em que ele trabalha."
+  pt-PT: "{name} não trabalha neste dispositivo. Termine-o no dispositivo em que trabalha."
+  ru: "Агент {name} не работает на этом устройстве. Завершите его на том устройстве, где он работает."
+  sv: "{name} arbetar inte på den här enheten. Avsluta den på enheten där den arbetar."
+  sw: "{name} hafanyi kazi kwenye kifaa hiki. Mmalize kwenye kifaa anachofanyia kazi."
+  th: "{name} ไม่ได้ทำงานบนอุปกรณ์นี้ ให้ยุติบนอุปกรณ์ที่เอเจนต์ทำงานอยู่"
+  tr: "{name} bu cihazda çalışmıyor. Çalıştığı cihazda sonlandırın."
+  uk: "Агент {name} не працює на цьому пристрої. Завершіть його на тому пристрої, де він працює."
+  vi: "{name} không làm việc trên thiết bị này. Hãy kết thúc trên thiết bị nơi tác nhân làm việc."
+  zh: "{name} 不在此设备上工作。请在它工作的设备上结束它。"
+  zh-HK: "{name} 不在此裝置上工作。請在它工作的裝置上結束它。"
