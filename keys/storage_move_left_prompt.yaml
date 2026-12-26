@@ -1,0 +1,15 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. The title of the phone's own question for the fingerprint, face or PIN, after the person said yes to storage_move_left_ask: how many folders that can't be kept they give up."
+source: "Continue without {count} folders"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Continue without {count} folder"
+    other: "Continue without {count} folders"
