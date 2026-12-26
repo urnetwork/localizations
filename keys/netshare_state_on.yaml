@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: it works. {date} is a date with its time."
+source: "On until {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "On until {date}"
