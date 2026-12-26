@@ -1,0 +1,40 @@
+description: "Account > Storage, the page Changes that weren't sent (T45 in DESIGN-UI.md). The person's storage is on one of their devices. A file was changed on this device while that one was off, and the change didn't get into the storage: the file was changed there too, or the storage refused it. The person decides which version stays. On a file of the list, why the change isn't in the storage: the person has no right to write to the repository any more."
+source: "You can’t write there any more."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لم يعد بإمكانك الكتابة هناك."
+  cs: "Už tam nemůžete zapisovat."
+  de: "Du darfst dort nicht mehr schreiben."
+  el: "Δεν μπορείτε πλέον να γράψετε εκεί."
+  en: "You can’t write there any more."
+  es: "Ya no puedes escribir ahí."
+  es-419: "Ya no puedes escribir ahí."
+  es-MX: "Ya no puedes escribir ahí."
+  fa: "دیگر نمی‌توانید آنجا بنویسید."
+  fr: "Vous ne pouvez plus y écrire."
+  he: "כבר אין לך אפשרות לכתוב שם."
+  hi: "अब आप वहाँ नहीं लिख सकते।"
+  id: "Anda tidak bisa menulis di sana lagi."
+  it: "Non puoi più scrivere lì."
+  ja: "そこには書き込めなくなりました。"
+  ko: "더 이상 그곳에 쓸 수 없습니다."
+  nl: "Je kunt daar niet meer schrijven."
+  pl: "Nie możesz już tam zapisywać."
+  pt: "Já não pode escrever aí."
+  pt-BR: "Você não pode mais escrever lá."
+  pt-PT: "Já não pode escrever aí."
+  ru: "Вы больше не можете туда записывать."
+  sv: "Du kan inte längre skriva där."
+  sw: "Huwezi tena kuandika hapo."
+  th: "คุณเขียนที่นั่นไม่ได้อีกแล้ว"
+  tr: "Oraya artık yazamazsınız."
+  uk: "Ви більше не можете туди записувати."
+  vi: "Bạn không thể ghi vào đó nữa."
+  zh: "你不能再写入那里。"
+  zh-HK: "你不能再寫入那裡。"
