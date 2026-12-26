@@ -1,9 +1,0 @@
-description: "On ur.io in a browser, in the window that asks for the person’s passkey before old versions of files are deleted (old_versions_title), or before such a deletion is stopped: when the deletion that is stopped would have run. {date} is a date with a time."
-source: "It was set for {date}."
-platforms:
-  - site
-placeholders:
-  - name: date
-    type: string
-localizations:
-  en: "It was set for {date}."

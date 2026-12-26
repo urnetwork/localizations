@@ -1,9 +1,0 @@
-description: "On ur.io in a browser, in the window that asks for the person’s passkey before old versions of files are deleted (old_versions_title), or before such a deletion is stopped: how many old versions are deleted. {count} is a number, as text."
-source: "Old versions: {count}"
-platforms:
-  - site
-placeholders:
-  - name: count
-    type: string
-localizations:
-  en: "Old versions: {count}"
