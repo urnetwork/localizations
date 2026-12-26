@@ -1,8 +1,12 @@
-description: "Team waiting for approval (TM3): deny this device admission."
+description: "Team waiting for approval (TM3): the button that takes a waiting device off the list. It gets no access. Also the button of the question before that (team_wait_refuse_title)."
 source: "Refuse"
-deprecated:
+platforms:
   - android
-platforms: []
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "رفض"
   cs: "Odmítnout"

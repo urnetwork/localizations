@@ -1,0 +1,7 @@
+description: "On ur.io in a browser, in a protected sheet that asks whether to remove a person from the team. The sheet shows the person's email address, their member ID and their role. The team's own signed records hold no address for this person, so the address comes from the website and could be wrong; the member ID and the role are certain."
+source: "This address comes from the website. Your team hasn’t signed an address for this person, so check the member ID too."
+platforms:
+  - site
+table: Sidecar
+localizations:
+  en: "This address comes from the website. Your team hasn’t signed an address for this person, so check the member ID too."
