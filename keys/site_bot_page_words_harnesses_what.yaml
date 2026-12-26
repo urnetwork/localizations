@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, Where your words go, Your own harnesses. Explanation and TEE only restriction. Keep company and product names and the ur install command unchanged."
+description: "ur.io/bot, Where your words go, Your own harnesses. Explanation and TEE only restriction. Keep company and product names and the ur install command unchanged."
 source: "A task you send to your own Claude Code, Codex or other session, after its disclosure, and what that harness reads through ur's tools, which ur install names. TEE only stops both."
 platforms:
   - site
 localizations:
+  ar: "مهمة ترسلها إلى جلستك في Claude Code أو Codex أو غيرهما، بعد الإفصاح الخاص بها، وما تقرؤه أداة التشغيل تلك عبر أدوات ur التي يسمّيها ur install. يوقف «TEE فقط» كليهما."
+  de: "Eine Aufgabe, die du nach dem zugehörigen Hinweis an deine eigene Sitzung in Claude Code, Codex oder einem anderen Harness schickst, und was dieser Harness über die Werkzeuge von ur liest, die ur install nennt. „Nur TEE“ verhindert beides."
   en: "A task you send to your own Claude Code, Codex or other session, after its disclosure, and what that harness reads through ur's tools, which ur install names. TEE only stops both."
+  es: "Una tarea que envías a tu propia sesión de Claude Code, Codex u otra, después de su aviso, y lo que ese harness lee mediante las herramientas de ur, que ur install nombra. «Solo TEE» impide ambas cosas."
+  ru: "Задача, которую вы отправляете в свой сеанс Claude Code, Codex или другой, после соответствующего уведомления, и то, что эта оболочка читает через инструменты ur, которые называет ur install. «Только TEE» блокирует и то, и другое."
+  zh: "你在看过相应的披露说明后，发送给自己的 Claude Code、Codex 或其他会话的任务，以及该 harness 通过 ur 的工具读取的内容，这些工具由 ur install 列出。“仅限 TEE”会阻止这两者。"

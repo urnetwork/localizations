@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'TEE models' card's text."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'TEE models' card's text."
 source: "Larger models run on a provider's TEE hardware, which proves the machine, not the code that reads your words."
 platforms:
   - site
 localizations:
+  ar: "تعمل النماذج الأكبر على عتاد TEE لدى مزوّد، وهو يُثبت هوية الجهاز، لا الشيفرة التي تقرأ كلماتك."
+  de: "Größere Modelle laufen auf der TEE-Hardware eines Anbieters, die die Maschine nachweist, nicht den Code, der deine Worte liest."
   en: "Larger models run on a provider's TEE hardware, which proves the machine, not the code that reads your words."
+  es: "Los modelos más grandes se ejecutan en el hardware TEE de un proveedor, que demuestra cuál es la máquina, no el código que lee tus palabras."
+  ru: "Более крупные модели работают на оборудовании TEE провайдера, которое подтверждает машину, но не код, читающий ваши слова."
+  zh: "更大的模型在提供商的 TEE 硬件上运行，该硬件证明的是机器，而不是读取你文字的代码。"

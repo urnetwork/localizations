@@ -1,0 +1,16 @@
+description: "The amount of the included storage (compute_storage_included), in the compute balance bar's legend and at the end of its line on the compute balance page: what is stored, of what the plan includes. Each placeholder is a size with its unit, such as \"3.2 GB\" and \"10 GB\"."
+source: "{used} of {included}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: included
+    type: string
+localizations:
+  en: "{used} of {included}"

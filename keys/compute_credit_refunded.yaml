@@ -1,0 +1,14 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network's prepaid balance in US dollars for AI models, enclaves and web search. Under one line: this much of that credit was paid back to the card. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} refunded"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "{amount} refunded"

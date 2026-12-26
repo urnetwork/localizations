@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. A note under the mail's path."
+description: "ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. A note under the mail's path."
 source: "If none of your devices is receiving, the sender tries again for hours or days. An indexer, an always-on computer of yours or your own secure enclave, receives at any hour."
 platforms:
   - site
 localizations:
+  ar: "إذا لم يكن أي من أجهزتك يستقبل، يعيد المرسل المحاولة لساعات أو أيام. أما المُفهرِس، وهو حاسوب لك يعمل دائمًا أو بيئتك المعزولة الآمنة، فيستقبل في أي ساعة."
+  de: "Wenn keines deiner Geräte empfängt, versucht es der Absender stunden- oder tagelang erneut. Ein Indexer, also ein Computer von dir, der immer an ist, oder deine eigene sichere Enklave, empfängt zu jeder Uhrzeit."
   en: "If none of your devices is receiving, the sender tries again for hours or days. An indexer, an always-on computer of yours or your own secure enclave, receives at any hour."
+  es: "Si ninguno de tus dispositivos está recibiendo, el remitente lo vuelve a intentar durante horas o días. Un indexador, que es un ordenador tuyo siempre encendido o tu propio enclave seguro, recibe a cualquier hora."
+  ru: "Если ни одно из ваших устройств не принимает почту, отправитель повторяет попытки часами или днями. Индексатор — ваш всегда включённый компьютер или ваш собственный защищённый анклав — принимает почту в любое время."
+  zh: "如果你的设备都没有在接收，发件方会在数小时或数天内反复重试。索引器是你的一台常开计算机或你自己的安全飞地，随时都能接收。"

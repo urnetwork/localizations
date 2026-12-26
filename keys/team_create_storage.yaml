@@ -1,9 +1,10 @@
 description: "Account Team (A4): the per-device storage move from Community to Team."
 source: "On Community, each device keeps using its own storage until its move to hosted Team storage finishes."
+deprecated:
+  - windows
 platforms:
   - android
   - site
-  - windows
   - linux
   - apple
 table: Sidecar

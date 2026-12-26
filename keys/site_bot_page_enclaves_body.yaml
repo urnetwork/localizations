@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Encrypted enclaves' card's text. A harness runs an agent; a confidential VM is a virtual machine whose memory its host cannot read."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Encrypted enclaves' card's text. A harness runs an agent; a confidential VM is a virtual machine whose memory its host cannot read."
 source: "Start a remote harness in a confidential VM. Its keys are made inside it, it keeps working while your phone sleeps, and you attach from any device."
 platforms:
   - site
 localizations:
+  ar: "ابدأ أداة تشغيل بعيدة في جهاز افتراضي سري. تُنشأ مفاتيحها داخله، وتواصل العمل بينما هاتفك في وضع السكون، وتتصل بها من أي جهاز."
+  de: "Starte einen Remote-Harness in einer vertraulichen VM. Seine Schlüssel entstehen in ihr, er arbeitet weiter, während dein Telefon schläft, und du verbindest dich von jedem Gerät aus."
   en: "Start a remote harness in a confidential VM. Its keys are made inside it, it keeps working while your phone sleeps, and you attach from any device."
+  es: "Inicia un harness remoto en una VM confidencial. Sus claves se crean dentro de ella, sigue trabajando mientras tu teléfono duerme y te conectas desde cualquier dispositivo."
+  ru: "Запустите удалённую оболочку в конфиденциальной ВМ. Её ключи создаются внутри ВМ, она продолжает работать, пока ваш телефон спит, а подключиться можно с любого устройства."
+  zh: "在机密虚拟机中启动远程 harness。它的密钥在虚拟机内部生成，手机休眠时它会继续工作，你可以从任何设备连接。"

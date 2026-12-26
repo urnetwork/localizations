@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The third step's text."
+description: "ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The third step's text."
 source: "The TLS session ends here. It checks the sender, files the message and seals it to you."
 platforms:
   - site
 localizations:
+  ar: "تنتهي جلسة TLS هنا. يتحقق الجهاز من المرسل، ويصنّف الرسالة، ويختمها لك."
+  de: "Hier endet die TLS-Sitzung. Es prüft den Absender, ordnet die Nachricht ein und versiegelt sie für dich."
   en: "The TLS session ends here. It checks the sender, files the message and seals it to you."
+  es: "La sesión TLS termina aquí. Comprueba el remitente, archiva el mensaje y lo sella para ti."
+  ru: "Здесь заканчивается сеанс TLS. Устройство проверяет отправителя, раскладывает письмо по местам и запечатывает его для вас."
+  zh: "TLS 会话在这里结束。它会检查发件人、归类邮件，并为你将其密封。"

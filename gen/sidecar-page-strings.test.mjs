@@ -2,14 +2,15 @@
 // site_bot_page_*), drawn from the site mockup (sidecar/design/mocks/
 // ui-site.html #w-burner and #w-bot) for the pages the owner publishes during
 // the Burner and Bot beta (Q16, 2026-12-16). Every public string is approved
-// in English before anyone translates it (G13 in mmm/GROWTH-GUARDRAILS.md), so
-// each is a draft: English alone, its description opening with DRAFT_MARK.
+// in English before anyone translates it (G13 in mmm/GROWTH-GUARDRAILS.md). The
+// owner approved these as written on 2026-12-26, so each carries the site's
+// languages. One written later is a draft until it is approved.
 // The pages' beta line and honesty line are the beta's own keys
 // (gen/beta-strings.test.mjs), never repeated here.
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { DRAFT_MARK, isDraft, loadStore, requiredLocales } from "./store.mjs";
+import { SITE_LOCALES, isDraft, loadStore, requiredLocales } from "./store.mjs";
 
 const keys = loadStore();
 const byId = new Map(keys.map((k) => [k.id, k]));
@@ -22,14 +23,14 @@ test("both pages have their copy in the store", () => {
 	assert.equal(byId.get("site_bot_page_title").localizations.en, "A private bot that remembers");
 });
 
-test("every page key is a draft for the site, carrying English alone until the owner approves it", () => {
+test("every page key is the site's, in each of the site's languages once it is approved", () => {
+	assert.ok(pages.filter((k) => !isDraft(k)).length >= 109);
 	for (const k of pages) {
-		assert.ok(isDraft(k) && k.description.startsWith(`${DRAFT_MARK}. `), `${k.id} is a draft`);
 		assert.deepEqual(k.platforms, ["site"], `${k.id} is the site's`);
 		assert.deepEqual(k.deprecated, [], k.id);
-		assert.ok(k.translatable, `${k.id} is translatable once approved`);
-		assert.deepEqual(Object.keys(k.localizations), ["en"], `${k.id} carries English alone`);
-		assert.deepEqual(requiredLocales(k), ["en"], k.id);
+		assert.ok(k.translatable, `${k.id} is translatable`);
+		assert.deepEqual(requiredLocales(k), isDraft(k) ? ["en"] : SITE_LOCALES, k.id);
+		assert.deepEqual(Object.keys(k.localizations).sort(), [...requiredLocales(k)].sort(), k.id);
 		assert.equal(k.source, k.localizations.en, `${k.id}'s source is its English`);
 	}
 });

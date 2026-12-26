@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The phone illustration: the hint in the message field."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The phone illustration: the hint in the message field."
 source: "Message all agents, or @ one"
 platforms:
   - site
 localizations:
+  ar: "راسل الكل، أو واحدًا عبر @"
+  de: "Nachricht an alle oder an einen mit @"
   en: "Message all agents, or @ one"
+  es: "Escribe a todos, o a uno con @"
+  ru: "Напишите всем или одному через @"
+  zh: "给全部发消息，或 @ 其中一个"
