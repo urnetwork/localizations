@@ -1,15 +1,15 @@
 description: 'Embedded pay page: the line above the form when the app named no amount, and
-  the page read it from Stripe. What follows the charge is not known. {price} amount.'
-source: '{price} billed today. Cancel anytime.'
+  the page read it from Stripe. The plan renews; at which price is not known. {price} amount.'
+source: '{price} billed today. Renews automatically until you cancel.'
 platforms:
 - site
 placeholders:
 - name: price
   type: string
 localizations:
-  ar: '{price} يُحصَّل اليوم. ألغِ في أي وقت.'
-  de: '{price} wird heute abgerechnet. Jederzeit kündbar.'
-  en: '{price} billed today. Cancel anytime.'
-  es: '{price} cobrados hoy. Cancela cuando quieras.'
-  ru: '{price} списывается сегодня. Отменить можно в любой момент.'
-  zh: 今天收取 {price}。可随时取消。
+  ar: '{price} يُحصَّل اليوم. يتجدد الاشتراك تلقائيًا حتى تلغيه.'
+  de: '{price} wird heute abgerechnet. Verlängert sich automatisch, bis du kündigst.'
+  en: '{price} billed today. Renews automatically until you cancel.'
+  es: '{price} cobrados hoy. Se renueva automáticamente hasta que canceles.'
+  ru: '{price} списывается сегодня. Подписка продлевается автоматически, пока вы её не отмените.'
+  zh: 今天收取 {price}。之后自动续订，直至取消。
