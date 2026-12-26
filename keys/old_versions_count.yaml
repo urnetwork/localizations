@@ -1,0 +1,18 @@
+description: "Old versions of files (old_versions_title, Account > Storage): how many old versions a file or a folder has."
+source: "{count} old versions"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} old version"
+    other: "{count} old versions"

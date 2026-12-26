@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): under old_versions_stays. {size} is a size such as 12 MB."
+source: "{size} is also used by versions that stay, so it isn’t freed."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "{size} is also used by versions that stay, so it isn’t freed."

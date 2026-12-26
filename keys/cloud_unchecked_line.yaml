@@ -1,0 +1,14 @@
+description: "A server in the person's own cloud that only a removed device wrote down (PORTING-LOST-DEVICE.md, part F): under cloud_unchecked_title. {device} is the removed device's name, or settings_confirm_no_device."
+source: "Set up on {device}, which was removed. Nobody has checked it since, and it may still run and cost money."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Set up on {device}, which was removed. Nobody has checked it since, and it may still run and cost money."

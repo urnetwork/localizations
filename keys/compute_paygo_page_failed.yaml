@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After the button \"Set up in Stripe\": the card company Stripe’s page could not be made, so nothing was turned on or changed. The button is still below."
+source: "Stripe’s page didn’t open. Nothing was changed."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Stripe’s page didn’t open. Nothing was changed."
