@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): a warning over the list, and on the Bot's screen."
+source: "The Bot can’t use any model until you confirm these."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "The Bot can’t use any model until you confirm these."

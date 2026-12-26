@@ -1,0 +1,14 @@
+description: "A git repository's own page, the part about the team: whether the team sees it, and who has access to it. In a person's row: the access is for one of their devices alone. Also on the page where a request is answered. {device} is a device's name."
+source: "Only on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Only on {device}"

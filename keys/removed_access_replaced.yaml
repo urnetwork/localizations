@@ -1,0 +1,43 @@
+description: "Settings › Other devices and Settings › Connected services: the list of the accounts at services (such as Google or Microsoft) and of the calendars that a device could open before the person removed it from their network. Removing the device ended none of them. The notice after Replace, where the service ended the old sign-ins. {name} is the person’s own name for the account."
+source: "{name}: you’re signed in again, and the old sign-ins have ended."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}: سجّلت الدخول من جديد، وانتهت تسجيلات الدخول القديمة."
+  cs: "{name}: jste znovu přihlášeni a stará přihlášení skončila."
+  de: "{name}: Du bist neu angemeldet, und die alten Anmeldungen sind beendet."
+  el: "{name}: συνδεθήκατε ξανά και οι παλιές συνδέσεις τερματίστηκαν."
+  en: "{name}: you’re signed in again, and the old sign-ins have ended."
+  es: "{name}: has vuelto a iniciar sesión y las sesiones anteriores se han cerrado."
+  es-419: "{name}: has vuelto a iniciar sesión y las sesiones anteriores se han cerrado."
+  es-MX: "{name}: has vuelto a iniciar sesión y las sesiones anteriores se han cerrado."
+  fa: "{name}: دوباره وارد شدید و ورودهای قبلی پایان یافت."
+  fr: "{name} : vous êtes reconnecté, et les anciennes connexions ont pris fin."
+  he: "{name}: נכנסת שוב, והכניסות הישנות הסתיימו."
+  hi: "{name}: आपने फिर से साइन इन कर लिया है, और पुराने साइन-इन खत्म हो गए हैं।"
+  id: "{name}: Anda sudah masuk lagi, dan login lama sudah berakhir."
+  it: "{name}: hai effettuato di nuovo l’accesso e quelli vecchi sono terminati."
+  ja: "{name}: もう一度サインインしました。以前のログインは終了しました。"
+  ko: "{name}: 다시 로그인했고 이전 로그인은 종료되었습니다."
+  nl: "{name}: je bent opnieuw aangemeld en de oude aanmeldingen zijn beëindigd."
+  pl: "{name}: zalogowano ponownie, a stare logowania zostały zakończone."
+  pt: "{name}: iniciou sessão de novo e os inícios de sessão antigos terminaram."
+  pt-BR: "{name}: você entrou de novo, e os logins antigos foram encerrados."
+  pt-PT: "{name}: iniciou sessão de novo e os inícios de sessão antigos terminaram."
+  ru: "{name}: вы снова вошли, прежние входы завершены."
+  sv: "{name}: du är inloggad igen och de gamla inloggningarna har avslutats."
+  sw: "{name}: umeingia tena, na kuingia kwa zamani kumeisha."
+  th: "{name}: คุณลงชื่อเข้าใช้อีกครั้งแล้ว และการลงชื่อเข้าใช้เดิมสิ้นสุดแล้ว"
+  tr: "{name}: yeniden oturum açtınız ve eski oturumlar sona erdi."
+  uk: "{name}: ви ввійшли знову, попередні входи завершено."
+  vi: "{name}: bạn đã đăng nhập lại và các lần đăng nhập cũ đã kết thúc."
+  zh: "{name}：你已重新登录，旧的登录已结束。"
+  zh-HK: "{name}：你已重新登入，舊的登入已結束。"

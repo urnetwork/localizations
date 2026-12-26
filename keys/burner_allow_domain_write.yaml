@@ -1,0 +1,43 @@
+description: "What became of an email the person sent from the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. The placeholder {domain} is the part of an email address after the @, such as example.com. Once the person allowed that domain, a button in place of “Allow sending to {domain}”: it opens the same email again, to the people at that domain only, for the person to look at and send."
+source: "Write to {domain} again"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  ar: "الكتابة إلى {domain} مجددًا"
+  cs: "Napsat na {domain} znovu"
+  de: "Noch einmal an {domain} schreiben"
+  el: "Νέα σύνταξη προς {domain}"
+  en: "Write to {domain} again"
+  es: "Volver a escribir a {domain}"
+  es-419: "Volver a escribir a {domain}"
+  es-MX: "Volver a escribir a {domain}"
+  fa: "نوشتن دوباره به {domain}"
+  fr: "Écrire de nouveau à {domain}"
+  he: "לכתוב שוב אל {domain}"
+  hi: "{domain} को फिर से लिखें"
+  id: "Tulis lagi ke {domain}"
+  it: "Scrivi di nuovo a {domain}"
+  ja: "{domain} にもう一度書く"
+  ko: "{domain}(으)로 다시 쓰기"
+  nl: "Opnieuw schrijven naar {domain}"
+  pl: "Napisz ponownie do {domain}"
+  pt: "Escrever novamente para {domain}"
+  pt-BR: "Escrever novamente para {domain}"
+  pt-PT: "Escrever novamente para {domain}"
+  ru: "Написать на {domain} ещё раз"
+  sv: "Skriv till {domain} igen"
+  sw: "Andika kwa {domain} tena"
+  th: "เขียนถึง {domain} อีกครั้ง"
+  tr: "{domain} adresine yeniden yaz"
+  uk: "Написати на {domain} ще раз"
+  vi: "Viết lại cho {domain}"
+  zh: "再次写信到 {domain}"
+  zh-HK: "再次寫信到 {domain}"

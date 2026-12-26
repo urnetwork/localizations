@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the name of the setting for mail with sign-in codes and links: withheld from agents, or allowed (models.sign_in_mail)."
+source: "Sign-in mail for agents"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Sign-in mail for agents"

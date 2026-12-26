@@ -1,0 +1,43 @@
+description: "A change by the team’s admins that waits for another admin (TM7), about a cloud computer: the day and the time when its access ends by itself, once it is let in. Not the day when the waiting change is dropped, which “Ends by itself” says."
+source: "Let in until {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "مسموح له بالدخول حتى {time}"
+  cs: "Vpuštěn do {time}"
+  de: "Zugelassen bis {time}"
+  el: "Αποδεκτός έως {time}"
+  en: "Let in until {time}"
+  es: "Admitido hasta el {time}"
+  es-419: "Admitida hasta el {time}"
+  es-MX: "Admitida hasta el {time}"
+  fa: "اجازهٔ ورود تا {time}"
+  fr: "Admis jusqu’au {time}"
+  he: "מורשה להיכנס עד {time}"
+  hi: "{time} तक अंदर रहने की अनुमति"
+  id: "Diizinkan masuk hingga {time}"
+  it: "Ammesso fino al {time}"
+  ja: "{time}まで参加"
+  ko: "{time}까지 들임"
+  nl: "Toegelaten tot {time}"
+  pl: "Wpuszczony do {time}"
+  pt: "Admitido até {time}"
+  pt-BR: "Admitido até {time}"
+  pt-PT: "Admitido até {time}"
+  ru: "Допущен до {time}"
+  sv: "Insläppt till {time}"
+  sw: "Imeruhusiwa kuingia hadi {time}"
+  th: "ให้เข้ามาได้ถึง {time}"
+  tr: "İçeride kalma sonu: {time}"
+  uk: "Допущений до {time}"
+  vi: "Được vào đến {time}"
+  zh: "加入有效期至 {time}"
+  zh-HK: "加入有效期至 {time}"

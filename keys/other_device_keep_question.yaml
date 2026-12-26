@@ -1,0 +1,14 @@
+description: "Other devices, removing one (PORTING-LOST-DEVICE.md, part B): the question over its two answers, other_device_keep_yes and other_device_keep_no. Neither is chosen in advance. Never asked of a lost or stolen device. {device} is the device's name."
+source: "Keep the notes and settings from {device}?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Keep the notes and settings from {device}?"

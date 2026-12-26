@@ -1,0 +1,18 @@
+description: "Team, identity provider (TM8). How many were let in."
+source: "{count} people can use the Team again."
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} person can use the Team again."
+    other: "{count} people can use the Team again."

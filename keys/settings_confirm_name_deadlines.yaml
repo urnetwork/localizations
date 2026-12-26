@@ -1,0 +1,11 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the name of the setting for the default deadline, the longest one an agent may propose, and its notification (deadline_defaults)."
+source: "Deadlines"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Deadlines"
