@@ -1,0 +1,11 @@
+description: "Shared with other networks (netshare_title): the reason on a share's line: refused, because one of the shared address ranges is wider than any network can take."
+source: "A shared subnet is too large"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "A shared subnet is too large"
