@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8), opened alone for an Owner whom the provider doesn’t let in. The title. {team} is the Team’s name."
+source: "Repair the sign-in of {team}"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "Repair the sign-in of {team}"

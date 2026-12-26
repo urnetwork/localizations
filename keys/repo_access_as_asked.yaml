@@ -1,0 +1,14 @@
+description: "Pending approvals, a teammate's request for access to a git repository, as the person who answers it reads it. The first choice under \"For how long\": all of the time that was asked for. {date} is a date and time."
+source: "As asked, until {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "As asked, until {date}"

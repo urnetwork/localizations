@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After the row \"Invoices, card and plans\": no card has paid for anything yet, so the card company has no such page for this network."
+source: "No card has paid for anything yet, so there are no invoices."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "No card has paid for anything yet, so there are no invoices."

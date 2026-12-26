@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under a field for one of the limits, when what was typed is no amount of dollars above zero with at most two decimals."
+source: "Enter an amount above $0, such as 5 or 2.50."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Enter an amount above $0, such as 5 or 2.50."

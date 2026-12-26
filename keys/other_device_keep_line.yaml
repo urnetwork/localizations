@@ -1,0 +1,14 @@
+description: "Other devices, removing one (PORTING-LOST-DEVICE.md, part B): under the question. {date} is a date with its time, or a relative one."
+source: "It last changed them {date}. Once it’s removed, they no longer count unless you keep them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "It last changed them {date}. Once it’s removed, they no longer count unless you keep them."

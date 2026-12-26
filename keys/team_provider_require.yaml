@@ -1,0 +1,11 @@
+description: "Team, identity provider (TM8). The switch that allows only the provider’s sign-in."
+source: "Require this sign-in"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  en: "Require this sign-in"

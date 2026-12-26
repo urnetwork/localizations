@@ -1,0 +1,43 @@
+description: "Settings › Other devices and Settings › Connected services: the list of the accounts at services (such as Google or Microsoft) and of the calendars that a device could open before the person removed it from their network. Removing the device ended none of them. The notice after Replace at a service that ends no single sign-in, so that the old one may still work. {name} is the person’s own name for the account."
+source: "{name}: you’re signed in again. If you didn’t remove URnetwork in your account there first, the old sign-in still works. Remove it there, then sign in here once more."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}: سجّلت الدخول من جديد. إن لم تُزل URnetwork من حسابك هناك أولًا، فلا يزال تسجيل الدخول القديم يعمل. أزله هناك، ثم سجّل الدخول هنا مرة أخرى."
+  cs: "{name}: jste znovu přihlášeni. Pokud jste tam ve svém účtu nejdřív neodebrali URnetwork, staré přihlášení stále funguje. Odeberte ho tam a pak se zde přihlaste ještě jednou."
+  de: "{name}: Du bist neu angemeldet. Wenn du URnetwork dort nicht vorher aus deinem Konto entfernt hast, funktioniert die alte Anmeldung noch. Entferne es dort und melde dich hier noch einmal an."
+  el: "{name}: συνδεθήκατε ξανά. Αν δεν αφαιρέσατε πρώτα το URnetwork από τον λογαριασμό σας εκεί, η παλιά σύνδεση λειτουργεί ακόμη. Αφαιρέστε το εκεί και συνδεθείτε εδώ άλλη μία φορά."
+  en: "{name}: you’re signed in again. If you didn’t remove URnetwork in your account there first, the old sign-in still works. Remove it there, then sign in here once more."
+  es: "{name}: has vuelto a iniciar sesión. Si no quitaste antes URnetwork en tu cuenta de allí, la sesión anterior sigue funcionando. Quítalo allí e inicia sesión aquí una vez más."
+  es-419: "{name}: has vuelto a iniciar sesión. Si no quitaste antes URnetwork en tu cuenta de allí, la sesión anterior sigue funcionando. Quítalo allí e inicia sesión aquí una vez más."
+  es-MX: "{name}: has vuelto a iniciar sesión. Si no quitaste antes URnetwork en tu cuenta de allí, la sesión anterior sigue funcionando. Quítalo allí e inicia sesión aquí una vez más."
+  fa: "{name}: دوباره وارد شدید. اگر پیش از آن URnetwork را در حسابتان در آنجا حذف نکرده باشید، ورود قبلی هنوز کار می‌کند. آن را آنجا حذف کنید و یک بار دیگر اینجا وارد شوید."
+  fr: "{name} : vous êtes reconnecté. Si vous n’avez pas d’abord retiré URnetwork dans votre compte là-bas, l’ancienne connexion fonctionne encore. Retirez-le là-bas, puis reconnectez-vous ici une nouvelle fois."
+  he: "{name}: נכנסת שוב. אם לא הסרת קודם את URnetwork בחשבון שלך שם, הכניסה הישנה עדיין פועלת. יש להסיר שם, ואז להיכנס כאן פעם נוספת."
+  hi: "{name}: आपने फिर से साइन इन कर लिया है। अगर आपने पहले वहाँ अपने खाते से URnetwork नहीं हटाया, तो पुराना साइन-इन अब भी काम करता है। उसे वहाँ हटाएँ, फिर यहाँ एक बार और साइन इन करें।"
+  id: "{name}: Anda sudah masuk lagi. Jika Anda belum menghapus URnetwork di akun Anda di sana lebih dulu, login lama masih berfungsi. Hapus di sana, lalu masuk di sini sekali lagi."
+  it: "{name}: hai effettuato di nuovo l’accesso. Se prima non hai rimosso URnetwork nel tuo account lì, il vecchio accesso funziona ancora. Rimuovilo lì, poi accedi qui un’altra volta."
+  ja: "{name}: もう一度サインインしました。先にそちらのアカウントで URnetwork を削除していない場合、以前のログインはまだ有効です。そちらで削除してから、ここでもう一度サインインしてください。"
+  ko: "{name}: 다시 로그인했습니다. 먼저 그곳의 계정에서 URnetwork를 제거하지 않았다면 이전 로그인이 아직 작동합니다. 그곳에서 제거한 뒤 여기에서 한 번 더 로그인하세요."
+  nl: "{name}: je bent opnieuw aangemeld. Als je URnetwork niet eerst in je account daar hebt verwijderd, werkt de oude aanmelding nog. Verwijder het daar en meld je hier nog een keer aan."
+  pl: "{name}: zalogowano ponownie. Jeśli przedtem nie usunięto URnetwork na Twoim koncie w tej usłudze, stare logowanie nadal działa. Usuń go tam, a potem zaloguj się tutaj jeszcze raz."
+  pt: "{name}: iniciou sessão de novo. Se não removeu primeiro o URnetwork na sua conta nesse serviço, o início de sessão antigo ainda funciona. Remova-o lá e inicie sessão aqui mais uma vez."
+  pt-BR: "{name}: você entrou de novo. Se não removeu antes o URnetwork na sua conta nesse serviço, o login antigo ainda funciona. Remova lá e entre aqui mais uma vez."
+  pt-PT: "{name}: iniciou sessão de novo. Se não removeu primeiro o URnetwork na sua conta nesse serviço, o início de sessão antigo ainda funciona. Remova-o lá e inicie sessão aqui mais uma vez."
+  ru: "{name}: вы снова вошли. Если вы сначала не удалили URnetwork в своей учётной записи там, прежний вход ещё действует. Удалите его там, а затем войдите здесь ещё раз."
+  sv: "{name}: du är inloggad igen. Om du inte först tog bort URnetwork i ditt konto där fungerar den gamla inloggningen fortfarande. Ta bort det där och logga sedan in här en gång till."
+  sw: "{name}: umeingia tena. Ikiwa hukuondoa URnetwork kwanza kwenye akaunti yako huko, kuingia kwa zamani bado kunafanya kazi. Iondoe huko, kisha uingie hapa mara moja zaidi."
+  th: "{name}: คุณลงชื่อเข้าใช้อีกครั้งแล้ว หากคุณไม่ได้นำ URnetwork ออกจากบัญชีของคุณที่นั่นก่อน การลงชื่อเข้าใช้เดิมยังใช้งานได้ ให้นำออกที่นั่น แล้วลงชื่อเข้าใช้ที่นี่อีกครั้งหนึ่ง"
+  tr: "{name}: yeniden oturum açtınız. Önce oradaki hesabınızdan URnetwork’ü kaldırmadıysanız eski oturum hâlâ çalışır. Oradan kaldırın, sonra burada bir kez daha oturum açın."
+  uk: "{name}: ви ввійшли знову. Якщо ви спершу не вилучили URnetwork у своєму обліковому записі там, попередній вхід ще діє. Вилучіть його там, а потім увійдіть тут ще раз."
+  vi: "{name}: bạn đã đăng nhập lại. Nếu trước đó bạn chưa gỡ URnetwork trong tài khoản của mình tại đó, lần đăng nhập cũ vẫn hoạt động. Hãy gỡ tại đó, rồi đăng nhập ở đây một lần nữa."
+  zh: "{name}：你已重新登录。如果你没有先在该服务的账户中移除 URnetwork，旧的登录仍然有效。请在那里移除，然后在此处再登录一次。"
+  zh-HK: "{name}：你已重新登入。如果你沒有先在該服務的帳戶中移除 URnetwork，舊的登入仍然有效。請在那裡移除，然後在此處再登入一次。"
