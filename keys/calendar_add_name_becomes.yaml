@@ -1,0 +1,14 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add). Under the field for the name, where what was typed is changed a little, as \"Our Family\" becomes \"our-family\"."
+source: "It will be called {name}."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "It will be called {name}."

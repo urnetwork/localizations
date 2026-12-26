@@ -1,0 +1,14 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add). A note before the calendar is added. {hosts} is one server’s name or more, with commas."
+source: "Your devices will connect to {hosts}."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: hosts
+    type: string
+localizations:
+  en: "Your devices will connect to {hosts}."
