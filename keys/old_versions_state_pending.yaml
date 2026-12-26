@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): how a deletion stands: it waits. {date} is a date with a time."
+source: "Runs on {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Runs on {date}"
