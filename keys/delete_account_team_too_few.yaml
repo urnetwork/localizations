@@ -1,0 +1,14 @@
+description: "The page that deletes the person's account, before the delete button (DESIGN-UI.md, TM1). The deletion isn't held up by it. {team} is a Team's name, as a person wrote it. The button beside it opens that Team."
+source: "Without you, too few admins are left in {team} to change its admins. Let somebody else there become an Owner or Admin first."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "Without you, too few admins are left in {team} to change its admins. Let somebody else there become an Owner or Admin first."

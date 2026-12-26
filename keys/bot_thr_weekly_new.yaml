@@ -1,0 +1,18 @@
+description: "In the weekly notice of open work, whose title is agent_prefs_digest (T72 in DESIGN-UI.md): how many items are new since the last one."
+source: "{count} new"
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} new"
+    other: "{count} new"

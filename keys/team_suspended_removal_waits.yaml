@@ -1,0 +1,11 @@
+description: "Team, one person's page, under team_suspended: the company's identity provider removed the person, which waits since too few admins would be left to sign."
+source: "Your identity provider removed this person. They have no access any more. The removal goes on by itself once enough admins are left to sign."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Your identity provider removed this person. They have no access any more. The removal goes on by itself once enough admins are left to sign."
