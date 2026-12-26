@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): under that list, before the button Accept. {network} is the other network's name, or netshare_other_network."
+source: "Every admin and device of yours sees the share. {network} sees your network’s name. Nothing of yours is shared."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "Every admin and device of yours sees the share. {network} sees your network’s name. Nothing of yours is shared."

@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): the question before a share is turned on, over the list of its targets. {network} is the other network's name, or netshare_other_network."
+source: "{network} can then reach:"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "{network} can then reach:"

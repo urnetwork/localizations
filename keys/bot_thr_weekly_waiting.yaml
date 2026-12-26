@@ -1,0 +1,18 @@
+description: "In the weekly notice of open work, whose title is agent_prefs_digest (T72 in DESIGN-UI.md): how many items have waited for the person for more than a week."
+source: "{count} waiting for over a week"
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} waiting for over a week"
+    other: "{count} waiting for over a week"

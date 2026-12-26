@@ -1,0 +1,14 @@
+description: "A page of the person’s calendars that their AI agents may use (calendar_links_title). Once a calendar was added. {name} is the person’s name for it."
+source: "{name} was added."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "{name} was added."
