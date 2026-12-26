@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): the most room that old versions take, of a file, a folder or a place. {size} is a size such as 12 MB."
+source: "Up to {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Up to {size}"

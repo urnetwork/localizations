@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: beside \"To whom\". {owner} is the name of the network that publishes the site."
+source: "URnetwork, for carrying the traffic. {owner} receives nothing."
+platforms:
+  - site
+placeholders:
+  - name: owner
+    type: string
+localizations:
+  en: "URnetwork, for carrying the traffic. {owner} receives nothing."

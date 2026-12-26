@@ -1,0 +1,10 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. A row that opens the card company Stripe’s page of the network’s invoices, its card and the plans that the card pays."
+source: "Invoices, card and plans"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "Invoices, card and plans"

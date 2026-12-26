@@ -1,0 +1,18 @@
+description: "Old versions of files (old_versions_title, Account > Storage): after the names of the first files of a deletion: how many more files it takes."
+source: "and {count} more"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "and {count} more"
+    other: "and {count} more"

@@ -1,0 +1,13 @@
+description: "Unsaved work in the Bot tab of ur.io/app (DESIGN-UI.md, T85): files and commits that an agent made in this browser and that stand nowhere else. Under a session's list of files, which shows the first 200."
+source: "{count} more files aren’t in this list."
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} more file isn’t in this list."
+    other: "{count} more files aren’t in this list."

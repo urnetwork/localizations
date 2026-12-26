@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: under the buttons, what the choice means now. {owner} is the name of the network that publishes the site."
+source: "{owner} pays for your traffic."
+platforms:
+  - site
+placeholders:
+  - name: owner
+    type: string
+localizations:
+  en: "{owner} pays for your traffic."

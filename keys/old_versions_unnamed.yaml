@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): a place that keeps files, such as a Team’s notes, that nobody gave a name. {id} is the beginning of its number, as text."
+source: "Unnamed ({id})"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: id
+    type: string
+localizations:
+  en: "Unnamed ({id})"

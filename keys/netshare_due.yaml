@@ -1,0 +1,16 @@
+description: "Shared with other networks (netshare_title): a warning on a share that works: only that device can keep it going, and it hasn't been online. {date} is a date with its time. {device} is a device's name."
+source: "Ends {date} unless {device} comes online"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: device
+    type: string
+localizations:
+  en: "Ends {date} unless {device} comes online"

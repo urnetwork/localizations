@@ -1,0 +1,11 @@
+description: "Burner's settings (B21 in DESIGN-UI.md). Under the question 'Turn off mail for the whole network?', after what it does to the addresses: messages that somebody wrote and that no computer has sent yet. 'Outbox' is the page that lists them, and 'take them back' means that they are not sent. It promises nothing of when they go."
+source: "Messages that haven’t gone out yet stay in each person’s Outbox, where they can take them back."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Messages that haven’t gone out yet stay in each person’s Outbox, where they can take them back."

@@ -1,0 +1,14 @@
+description: "Old versions of files (old_versions_title, Account > Storage): the label of a field, before old versions are deleted. {name} is the name of the file or folder, as the person has to type it."
+source: "Type {name} to confirm"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Type {name} to confirm"

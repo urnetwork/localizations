@@ -1,0 +1,11 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. In the question whether to give what is left of one credit back to the card it was paid with. The person’s role in the Team doesn’t let them do it. \"Owner\" and \"Billing admin\" are names of roles."
+source: "Only an Owner or a Billing admin can refund a credit."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Only an Owner or a Billing admin can refund a credit."

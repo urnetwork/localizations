@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. In place of the page: nothing on this device can publish. “ur” is the name of a command; keep it."
+source: "This device can’t give its ports public names. A computer with this app or with ur can."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This device can’t give its ports public names. A computer with this app or with ur can."

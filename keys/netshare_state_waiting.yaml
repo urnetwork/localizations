@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: accepted here; an admin of the other network has to turn it on. {network} is the other network's name, or netshare_other_network."
+source: "Waiting for {network} to turn it on"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "Waiting for {network} to turn it on"

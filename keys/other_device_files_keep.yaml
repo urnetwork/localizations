@@ -1,0 +1,14 @@
+description: "Other devices, removing one that is lost or stolen, where files would no longer open: under the rows, before the button other_device_files_choose. {time} = a date and time, just after the move."
+source: "Did you still have it after the move? Then choose {time} or later, and all of them still open."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Did you still have it after the move? Then choose {time} or later, and all of them still open."

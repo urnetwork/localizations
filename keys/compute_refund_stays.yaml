@@ -1,0 +1,14 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. In the question whether to give what is left of one credit back to the card it was paid with. Shown only when a part of the credit can’t go back, because running work or an enclave’s month uses it. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} stays in the balance, because it’s in use or set aside. A credit can be refunded only once, so this part can’t be refunded later."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "{amount} stays in the balance, because it’s in use or set aside. A credit can be refunded only once, so this part can’t be refunded later."
