@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: the notice \"Your data balance is empty\". {top_up} is the link \"Top up\"."
+source: "You can agree and sign in now. The site opens once you add data. {top_up}"
+platforms:
+  - site
+placeholders:
+  - name: top_up
+    type: string
+localizations:
+  en: "You can agree and sign in now. The site opens once you add data. {top_up}"

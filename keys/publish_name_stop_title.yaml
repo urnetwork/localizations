@@ -1,0 +1,14 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. The question before a public name is ended. name is the whole address."
+source: "Stop publishing {name}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Stop publishing {name}?"

@@ -1,0 +1,9 @@
+description: "ur.io only, the dialog 'Storage cap', under a chosen size that is larger than what the browser has room for. {size} is a size, as 3 GB"
+source: "Your browser has room for {size} now, less than this cap. It can be full before the cap is reached. It may give more once this computer has more free space."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Your browser has room for {size} now, less than this cap. It can be full before the cap is reached. It may give more once this computer has more free space."

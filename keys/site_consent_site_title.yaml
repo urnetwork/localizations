@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site, the heading. {site} is the site's address, or \"this site\"."
+source: "Sign in to {site}"
+platforms:
+  - site
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Sign in to {site}"

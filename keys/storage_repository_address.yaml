@@ -1,0 +1,14 @@
+description: "Account > Storage, the part with the person's git repositories, where they make a new one (DESIGN.md 11.11). What Copy copies, read out by a screen reader: the address that git clones. {name} is the repository's name, or its id where it has no name."
+source: "Address of {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Address of {name}"
