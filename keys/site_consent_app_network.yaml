@@ -1,0 +1,9 @@
+description: "ur.io/authorize: goes on from the heading \"{app} wants to connect\". {network} is the network's name."
+source: "to your network {network}"
+platforms:
+  - site
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "to your network {network}"

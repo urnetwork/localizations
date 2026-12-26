@@ -1,0 +1,9 @@
+description: "ur.io/authorize: where allowing leads, for an app that opens its own kind of link. {links} is that kind, such as \"cursor:\"."
+source: "Allowing opens the app for {links} links."
+platforms:
+  - site
+placeholders:
+  - name: links
+    type: string
+localizations:
+  en: "Allowing opens the app for {links} links."

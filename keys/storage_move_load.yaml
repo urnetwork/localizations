@@ -1,0 +1,9 @@
+description: "ur.io only (ST7 in DESIGN-UI.md). In place of what the move does, before anything of it begins, and beside 'Resume' where a move stands still: this browser holds the storage, and the program that can move it is a download of its own. {size} is what it downloads. The button under it is 'Continue'. Nothing moves by it."
+source: "To move it, this browser first loads a larger version of URnetwork. That’s about {size}, once."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "To move it, this browser first loads a larger version of URnetwork. That’s about {size}, once."

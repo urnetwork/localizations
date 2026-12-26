@@ -1,0 +1,9 @@
+description: "ur.io/authorize and ur.io/authorize/device: heading of the card that shows a command of a terminal. {app} is the program's own name."
+source: "{app} wants to run one command"
+platforms:
+  - site
+placeholders:
+  - name: app
+    type: string
+localizations:
+  en: "{app} wants to run one command"
