@@ -1,0 +1,11 @@
+description: "Team, the sheet that opens from the row 'Leave the Team' (DESIGN-UI.md, TM1): a person ends their own membership of a Team. The Team's encryption keys are not changed yet when the person has left: an admin's device does that later."
+source: "The Team’s keys change once an admin confirms that you left."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "The Team’s keys change once an admin confirms that you left."
