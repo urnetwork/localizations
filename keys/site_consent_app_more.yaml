@@ -1,0 +1,9 @@
+description: "ur.io/authorize: {address} is a link to the application's own page."
+source: "Learn more at {address}"
+platforms:
+  - site
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "Learn more at {address}"

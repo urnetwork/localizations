@@ -1,0 +1,9 @@
+description: "ur.io/authorize and ur.io/authorize/device: goes on from the heading \"{app} wants to run one command\". {network} is the network's name."
+source: "in your network {network}"
+platforms:
+  - site
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "in your network {network}"
