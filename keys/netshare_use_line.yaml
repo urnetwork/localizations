@@ -1,0 +1,11 @@
+description: "Shared with other networks (netshare_title): the question before this device uses a share."
+source: "This device alone can then reach what is shared, for 30 days at most. The other network can’t reach this device."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This device alone can then reach what is shared, for 30 days at most. The other network can’t reach this device."
