@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): stands beside or under the other network's name, which that network chose itself, so that two people can compare it. {id} is the network's number, as text."
+source: "Network ID {id}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: id
+    type: string
+localizations:
+  en: "Network ID {id}"

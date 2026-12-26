@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: the invite's code was made and nobody entered it. {date} is a date with its time."
+source: "Waiting for the other network. The code works until {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Waiting for the other network. The code works until {date}"
