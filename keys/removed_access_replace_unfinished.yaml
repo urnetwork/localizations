@@ -1,0 +1,43 @@
+description: "Settings › Other devices and Settings › Connected services: the list of the accounts at services (such as Google or Microsoft) and of the calendars that a device could open before the person removed it from their network. Removing the device ended none of them. The notice where Replace ended the old sign-ins and the person did not finish the new one. {name} is the person’s own name for the account."
+source: "{name}: the old sign-ins have ended, but you haven’t signed in again. Your agents can’t use it until you do."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name}: انتهت تسجيلات الدخول القديمة، لكنك لم تسجّل الدخول من جديد. لا يمكن لوكلائك استخدامه حتى تفعل ذلك."
+  cs: "{name}: stará přihlášení skončila, ale znovu jste se nepřihlásili. Do té doby to vaši agenti nemohou používat."
+  de: "{name}: Die alten Anmeldungen sind beendet, aber du hast dich nicht neu angemeldet. Bis dahin können deine Agenten es nicht nutzen."
+  el: "{name}: οι παλιές συνδέσεις τερματίστηκαν, αλλά δεν συνδεθήκατε ξανά. Μέχρι τότε οι πράκτορές σας δεν μπορούν να το χρησιμοποιούν."
+  en: "{name}: the old sign-ins have ended, but you haven’t signed in again. Your agents can’t use it until you do."
+  es: "{name}: las sesiones anteriores se han cerrado, pero no has vuelto a iniciar sesión. Hasta entonces, tus agentes no pueden usarlo."
+  es-419: "{name}: las sesiones anteriores se han cerrado, pero no has vuelto a iniciar sesión. Hasta entonces, tus agentes no pueden usarlo."
+  es-MX: "{name}: las sesiones anteriores se han cerrado, pero no has vuelto a iniciar sesión. Hasta entonces, tus agentes no pueden usarlo."
+  fa: "{name}: ورودهای قبلی پایان یافت، اما دوباره وارد نشده‌اید. تا آن زمان عامل‌های شما نمی‌توانند از آن استفاده کنند."
+  fr: "{name} : les anciennes connexions ont pris fin, mais vous ne vous êtes pas reconnecté. D’ici là, vos agents ne peuvent pas l’utiliser."
+  he: "{name}: הכניסות הישנות הסתיימו, אבל לא נכנסת שוב. עד אז הסוכנים שלך לא יכולים להשתמש בו."
+  hi: "{name}: पुराने साइन-इन खत्म हो गए हैं, पर आपने फिर से साइन इन नहीं किया है। तब तक आपके एजेंट इसका इस्तेमाल नहीं कर सकते।"
+  id: "{name}: login lama sudah berakhir, tetapi Anda belum masuk lagi. Sebelum itu, agen Anda tidak dapat memakainya."
+  it: "{name}: i vecchi accessi sono terminati, ma non hai effettuato di nuovo l’accesso. Fino ad allora i tuoi agenti non possono usarlo."
+  ja: "{name}: 以前のログインは終了しましたが、まだサインインし直していません。それまでエージェントは使用できません。"
+  ko: "{name}: 이전 로그인은 종료되었지만 아직 다시 로그인하지 않았습니다. 그때까지 에이전트가 사용할 수 없습니다."
+  nl: "{name}: de oude aanmeldingen zijn beëindigd, maar je hebt je niet opnieuw aangemeld. Tot dan kunnen je agents het niet gebruiken."
+  pl: "{name}: stare logowania zostały zakończone, ale nie zalogowano się ponownie. Do tego czasu Twoi agenci nie mogą z tego korzystać."
+  pt: "{name}: os inícios de sessão antigos terminaram, mas não iniciou sessão de novo. Até lá, os seus agentes não o podem usar."
+  pt-BR: "{name}: os logins antigos foram encerrados, mas você não entrou de novo. Até lá, seus agentes não podem usá-lo."
+  pt-PT: "{name}: os inícios de sessão antigos terminaram, mas não iniciou sessão de novo. Até lá, os seus agentes não o podem usar."
+  ru: "{name}: прежние входы завершены, но вы не вошли снова. До этого ваши агенты не могут этим пользоваться."
+  sv: "{name}: de gamla inloggningarna har avslutats, men du har inte loggat in igen. Tills dess kan dina agenter inte använda den."
+  sw: "{name}: kuingia kwa zamani kumeisha, lakini hujaingia tena. Hadi ufanye hivyo, mawakala wako hawawezi kuitumia."
+  th: "{name}: การลงชื่อเข้าใช้เดิมสิ้นสุดแล้ว แต่คุณยังไม่ได้ลงชื่อเข้าใช้อีกครั้ง เอเจนต์ของคุณจะใช้ไม่ได้จนกว่าคุณจะลงชื่อเข้าใช้"
+  tr: "{name}: eski oturumlar sona erdi, ancak yeniden oturum açmadınız. O zamana kadar ajanlarınız bunu kullanamaz."
+  uk: "{name}: попередні входи завершено, але ви не ввійшли знову. До того часу ваші агенти не можуть цим користуватися."
+  vi: "{name}: các lần đăng nhập cũ đã kết thúc, nhưng bạn chưa đăng nhập lại. Cho đến lúc đó, tác nhân của bạn không dùng được."
+  zh: "{name}：旧的登录已结束，但你尚未重新登录。在此之前，你的智能体无法使用它。"
+  zh-HK: "{name}：舊的登入已結束，但你尚未重新登入。在此之前，你的智能體無法使用它。"
