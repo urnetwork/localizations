@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا فروع يحتفظ بها جهاز واحد فقط"
+    one: "فرع واحد لا يحتفظ به إلا جهاز واحد"
+    two: "فرعان لا يحتفظ بكل منهما إلا جهاز واحد"
+    few: "{count} فروع لا يحتفظ بكل منها إلا جهاز واحد"
+    many: "{count} فرعًا لا يحتفظ بكل منها إلا جهاز واحد"
+    other: "{count} فرع لا يحتفظ بكل منها إلا جهاز واحد"
+  cs:
+    one: "{count} větev, kterou má jen jedno zařízení"
+    few: "{count} větve, které má vždy jen jedno zařízení"
+    many: "{count} větve, které má vždy jen jedno zařízení"
+    other: "{count} větví, které má vždy jen jedno zařízení"
+  de:
+    one: "{count} Branch, den nur ein Gerät hat"
+    other: "{count} Branches, die jeweils nur ein Gerät hat"
+  el:
+    one: "{count} κλάδος που τον έχει μόνο μία συσκευή"
+    other: "{count} κλάδοι που τον καθέναν τον έχει μόνο μία συσκευή"
   en:
     one: "{count} branch that only one device keeps"
     other: "{count} branches that only one device keeps"
+  es:
+    one: "{count} rama que solo tiene un dispositivo"
+    other: "{count} ramas que solo tiene un dispositivo cada una"
+  es-419:
+    one: "{count} rama que solo tiene un dispositivo"
+    other: "{count} ramas que solo tiene un dispositivo cada una"
+  es-MX:
+    one: "{count} rama que solo tiene un dispositivo"
+    other: "{count} ramas que solo tiene un dispositivo cada una"
+  fa:
+    one: "{count} شاخه که فقط یک دستگاه آن را دارد"
+    other: "{count} شاخه که هر کدام را فقط یک دستگاه دارد"
+  fr:
+    one: "{count} branche qu’un seul appareil garde"
+    other: "{count} branches qu’un seul appareil garde"
+  he:
+    one: "ענף אחד שרק מכשיר אחד שומר"
+    two: "שני ענפים שרק מכשיר אחד שומר כל אחד מהם"
+    many: "{count} ענפים שרק מכשיר אחד שומר כל אחד מהם"
+    other: "{count} ענפים שרק מכשיר אחד שומר כל אחד מהם"
+  hi:
+    one: "{count} ब्रांच जो सिर्फ़ एक डिवाइस पर है"
+    other: "{count} ब्रांच जिनमें से हर एक सिर्फ़ एक डिवाइस पर है"
+  id:
+    other: "{count} branch yang hanya ada di satu perangkat"
+  it:
+    one: "{count} branch che solo un dispositivo conserva"
+    other: "{count} branch, ognuno conservato da un solo dispositivo"
+  ja:
+    other: "1 台のデバイスだけにあるブランチ {count} 件"
+  ko:
+    other: "한 기기에만 있는 브랜치 {count}개"
   nl:
     one: "{count} branch die maar één apparaat bewaart"
     other: "{count} branches die maar één apparaat bewaart"

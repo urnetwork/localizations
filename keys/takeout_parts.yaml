@@ -9,7 +9,22 @@ placeholders:
   - name: size
     type: string
 localizations:
+  ar: "تُحفظ كملفات ZIP حجم كل منها نحو {size}. فك ضغطها كلها في المجلد نفسه."
+  cs: "Uloží se jako soubory ZIP, každý asi {size}. Rozbalte je všechny do stejné složky."
+  de: "Sie wird als ZIP-Dateien von je etwa {size} gespeichert. Entpacke sie alle in denselben Ordner."
+  el: "Αποθηκεύεται ως αρχεία ZIP, περίπου {size} το καθένα. Αποσυμπιέστε τα όλα στον ίδιο φάκελο."
   en: "It’s saved as ZIP files of about {size} each. Unpack them all into the same folder."
+  es: "Se guarda como archivos ZIP de unos {size} cada uno. Descomprímelos todos en la misma carpeta."
+  es-419: "Se guarda como archivos ZIP de unos {size} cada uno. Descomprímelos todos en la misma carpeta."
+  es-MX: "Se guarda como archivos ZIP de unos {size} cada uno. Descomprímelos todos en la misma carpeta."
+  fa: "به صورت فایل‌های ZIP، هر کدام حدود {size}، ذخیره می‌شود. همه را در یک پوشه باز کنید."
+  fr: "Elle est enregistrée sous forme de fichiers ZIP d’environ {size} chacun. Décompressez-les tous dans le même dossier."
+  he: "הוא נשמר כקובצי ZIP של בערך {size} כל אחד. חלצו את כולם לאותה תיקייה."
+  hi: "इसे लगभग {size} की ZIP फ़ाइलों में सेव किया जाता है। सभी को एक ही फ़ोल्डर में अनज़िप करें।"
+  id: "Disimpan sebagai file ZIP, masing-masing sekitar {size}. Ekstrak semuanya ke folder yang sama."
+  it: "Viene salvata in file ZIP di circa {size} ciascuno. Estraili tutti nella stessa cartella."
+  ja: "それぞれ約 {size} の ZIP ファイルとして保存されます。すべて同じフォルダーに展開してください。"
+  ko: "각각 약 {size}인 ZIP 파일로 저장됩니다. 모두 같은 폴더에 압축을 푸세요."
   nl: "De kopie wordt opgeslagen als ZIP-bestanden van elk ongeveer {size}. Pak ze allemaal uit in dezelfde map."
   pl: "Kopia jest zapisywana jako pliki ZIP, każdy o rozmiarze około {size}. Rozpakuj wszystkie do tego samego folderu."
   pt: "É guardada como ficheiros ZIP de cerca de {size} cada. Descompacte-os todos na mesma pasta."

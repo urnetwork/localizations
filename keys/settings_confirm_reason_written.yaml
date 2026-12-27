@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "ضُبط على {device}، وقد تمت إزالته. يبقى ساريًا حتى تؤكده."
+  cs: "Nastaveno na zařízení {device}, které bylo odebráno. Platí, dokud to nepotvrdíte."
+  de: "Eingestellt auf {device}, inzwischen entfernt. Es gilt, bis du es bestätigst."
+  el: "Ορίστηκε στη συσκευή {device}, που αφαιρέθηκε. Ισχύει μέχρι να την επιβεβαιώσετε."
   en: "Set on {device}, which was removed. It holds until you confirm it."
+  es: "Configurado en {device}, que se quitó. Vale hasta que lo confirmes."
+  es-419: "Configurado en {device}, que se quitó. Vale hasta que lo confirmes."
+  es-MX: "Configurado en {device}, que se quitó. Vale hasta que lo confirmes."
+  fa: "روی {device} که حذف شده تنظیم شده است. تا وقتی تأییدش کنید برقرار می‌ماند."
+  fr: "Réglé sur {device}, qui a été supprimé. Cela vaut jusqu’à ce que vous le confirmiez."
+  he: "נקבע ב־{device}, שהוסר. זה תקף עד שתאשרו."
+  hi: "{device} पर सेट किया गया, जिसे हटा दिया गया। आपकी पुष्टि तक यही लागू रहता है।"
+  id: "Diatur di {device}, yang sudah dihapus. Ini berlaku sampai Anda mengonfirmasinya."
+  it: "Impostato su {device}, che è stato rimosso. Vale finché non lo confermi."
+  ja: "{device} (削除済み) で設定されました。確認するまで有効です。"
+  ko: "삭제된 {device}에서 설정했습니다. 확인할 때까지 유지됩니다."
   nl: "Ingesteld op {device}, dat is verwijderd. Het geldt tot je het bevestigt."
   pl: "Ustawione na usuniętym urządzeniu {device}. Obowiązuje, dopóki tego nie potwierdzisz."
   pt: "Definido em {device}, que foi removido. Mantém-se até o confirmar."

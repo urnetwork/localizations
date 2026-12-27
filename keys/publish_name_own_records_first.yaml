@@ -8,7 +8,22 @@ platforms:
   - site
 table: Sidecar
 localizations:
+  ar: "اضبط سجلات DNS هذه حيث تدير النطاق. بعد ظهور سجل CAA، يمكنك إضافة العنوان إلى شبكتك هنا."
+  cs: "Nastavte tyto záznamy DNS tam, kde doménu spravujete. Jakmile bude záznam CAA vidět, můžete tu adresu přidat do své sítě."
+  de: "Richte diese DNS-Einträge dort ein, wo du die Domain verwaltest. Sobald der CAA-Eintrag sichtbar ist, kannst du die Adresse hier zu deinem Netzwerk hinzufügen."
+  el: "Ορίστε αυτές τις εγγραφές DNS εκεί όπου διαχειρίζεστε τον τομέα. Μόλις φανεί η εγγραφή CAA, μπορείτε να προσθέσετε εδώ τη διεύθυνση στο δίκτυό σας."
   en: "Set these DNS records where you manage the domain. Once the CAA record is seen, you can add the address to your network here."
+  es: "Configura estos registros DNS donde gestionas el dominio. En cuanto se vea el registro CAA, podrás añadir aquí la dirección a tu red."
+  es-419: "Configura estos registros DNS donde administras el dominio. En cuanto se vea el registro CAA, podrás agregar aquí la dirección a tu red."
+  es-MX: "Configura estos registros DNS donde administras el dominio. En cuanto se vea el registro CAA, podrás agregar aquí la dirección a tu red."
+  fa: "این رکوردهای DNS را جایی که دامنه را مدیریت می‌کنید تنظیم کنید. وقتی رکورد CAA دیده شد، می‌توانید نشانی را اینجا به شبکهٔ خود اضافه کنید."
+  fr: "Définissez ces enregistrements DNS là où vous gérez le domaine. Dès que l’enregistrement CAA est visible, vous pouvez ajouter ici l’adresse à votre réseau."
+  he: "הגדירו את רשומות ה־DNS האלה במקום שבו מנהלים את הדומיין. כשרשומת ה־CAA תופיע, אפשר יהיה להוסיף כאן את הכתובת לרשת שלך."
+  hi: "ये DNS रिकॉर्ड वहाँ सेट करें जहाँ आप डोमेन मैनेज करते हैं। CAA रिकॉर्ड दिखते ही आप यहाँ पता अपने नेटवर्क में जोड़ सकते हैं।"
+  id: "Atur data DNS ini di tempat Anda mengelola domain. Setelah data CAA terlihat, Anda dapat menambahkan alamat ini ke jaringan Anda di sini."
+  it: "Imposta questi record DNS dove gestisci il dominio. Quando il record CAA sarà visibile, potrai aggiungere qui l’indirizzo alla tua rete."
+  ja: "ドメインの管理画面で、これらの DNS レコードを設定してください。CAA レコードが確認されると、ここでアドレスをネットワークに追加できます。"
+  ko: "도메인을 관리하는 곳에서 이 DNS 레코드를 설정하세요. CAA 레코드가 확인되면 여기에서 주소를 네트워크에 추가할 수 있습니다."
   nl: "Stel deze DNS-records in waar je het domein beheert. Zodra het CAA-record zichtbaar is, kun je het adres hier aan je netwerk toevoegen."
   pl: "Ustaw te rekordy DNS tam, gdzie zarządzasz domeną. Gdy rekord CAA będzie widoczny, możesz tu dodać adres do swojej sieci."
   pt: "Defina estes registos DNS onde gere o domínio. Quando o registo CAA for visto, pode adicionar aqui o endereço à sua rede."

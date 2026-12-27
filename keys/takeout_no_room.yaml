@@ -13,7 +13,22 @@ placeholders:
   - name: free
     type: string
 localizations:
+  ar: "لا توجد مساحة كافية هناك. تحتاج النسخة إلى {size}، والمتاح {free}."
+  cs: "Není tam dost místa. Kopie potřebuje {size} a volného je {free}."
+  de: "Dort ist nicht genug Platz. Die Kopie braucht {size}, und {free} sind frei."
+  el: "Δεν υπάρχει αρκετός χώρος εκεί. Το αντίγραφο χρειάζεται {size} και είναι ελεύθερα {free}."
   en: "There isn’t enough room there. The copy needs {size}, and {free} is free."
+  es: "Ahí no hay espacio suficiente. La copia necesita {size} y hay {free} libres."
+  es-419: "Ahí no hay espacio suficiente. La copia necesita {size} y hay {free} libres."
+  es-MX: "Ahí no hay espacio suficiente. La copia necesita {size} y hay {free} libres."
+  fa: "آنجا جای کافی نیست. کپی به {size} نیاز دارد و {free} آزاد است."
+  fr: "Il n’y a pas assez de place à cet endroit. La copie nécessite {size}, et {free} sont libres."
+  he: "אין שם מספיק מקום. העותק צריך {size}, ופנויים {free}."
+  hi: "वहाँ काफ़ी जगह नहीं है। कॉपी को {size} चाहिए और {free} खाली है।"
+  id: "Ruang di sana tidak cukup. Salinan memerlukan {size}, dan yang kosong {free}."
+  it: "Lì non c’è abbastanza posto. La copia richiede {size} e sono liberi {free}."
+  ja: "空きが足りません。コピーには {size} 必要ですが、空きは {free} です。"
+  ko: "공간이 부족합니다. 사본에는 {size}이(가) 필요하고 남은 공간은 {free}입니다."
   nl: "Daar is niet genoeg ruimte. De kopie heeft {size} nodig, en er is {free} vrij."
   pl: "Nie ma tam wystarczająco dużo miejsca. Kopia potrzebuje {size}, a wolne jest {free}."
   pt: "Não há espaço suficiente nesse local. A cópia precisa de {size} e há {free} livres."
