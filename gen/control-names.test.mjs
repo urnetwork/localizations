@@ -28,6 +28,14 @@ const NAMES_CONTROL = {
 	extension_waiting_pick_location: "best_available_provider",
 	// a recovery phrase Generate whose outcome was unknown: the screen offers Regenerate once a phrase exists
 	seedphrase_generate_outcome_unknown: "regenerate",
+	// the connection mode Auto: the note under the provider steppers, and the mode pill's words
+	advanced_providers_note: "window_type_auto",
+	connect_pill_auto_accessibility: "window_type_auto",
+	connect_pill_speed_accessibility: "window_type_auto",
+	connect_pill_toast_auto: "window_type_auto",
+	connect_pill_toast_speed: "window_type_auto",
+	// the line under Dark, Light and Auto
+	appearance_auto_note: "appearance_auto",
 };
 
 test("a line that names a control names it in every locale", () => {
@@ -46,6 +54,19 @@ test("a line that names a control names it in every locale", () => {
 		}
 	}
 	assert.deepEqual(wrong, []);
+});
+
+// Three choices share one row on a phone, so each has a third of its width:
+// where the store's Auto is the short word already (Czech, Dutch), the rows
+// use it too. "Automaticky" and "Automatisch" broke in two on a narrow phone.
+test("Auto in a row of choices is the short word where the language has one", () => {
+	const short = keys.get("auto").localizations;
+	for (const loc of ["cs", "nl"]) {
+		assert.equal(short[loc], "Auto", `auto[${loc}]`);
+		// site_app_mode_auto: ur.io's button, which shares the pill's words with the apps
+		for (const id of ["window_type_auto", "site_app_mode_auto", "appearance_auto"])
+			assert.equal(keys.get(id).localizations[loc], short[loc], `${id}[${loc}]`);
+	}
 });
 
 test("sign-in keeps its own no-wallet words, since it has no manual entry", () => {
