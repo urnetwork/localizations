@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), under a line of takeout_missing_now or takeout_missing_done: roughly how many files, messages or other things of it aren't in the copy."
+source: "About {count} missing"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "About {count} missing"
+    other: "About {count} missing"
