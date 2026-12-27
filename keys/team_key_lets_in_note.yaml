@@ -12,5 +12,9 @@ placeholders:
     type: int
   - name: end
     type: string
+plurals:
+  select: uses
 localizations:
-  en: "Whoever has this key can add up to {uses} devices until {end}, and nobody is asked. They get the role you chose."
+  en:
+    one: "Whoever has this key can add {uses} device until {end}, and nobody is asked. It gets the role you chose."
+    other: "Whoever has this key can add up to {uses} devices until {end}, and nobody is asked. They get the role you chose."

@@ -10,5 +10,9 @@ table: Sidecar
 placeholders:
   - name: count
     type: int
+plurals:
+  select: count
 localizations:
-  en: "{count} Owners and Admins have to sign."
+  en:
+    one: "{count} Owner or Admin has to sign."
+    other: "{count} Owners and Admins have to sign."
