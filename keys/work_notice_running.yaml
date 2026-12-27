@@ -1,0 +1,15 @@
+description: "A phone's notification about sessions that go on after the person left the app. It shows on a locked phone too. It stands while they run."
+source: "{count} sessions go on"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} session goes on"
+    other: "{count} sessions go on"
