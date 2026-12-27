@@ -1,0 +1,16 @@
+description: "Settings > Automatic approvals. The check = a small AI model on this device that looks for hidden instructions in what an agent has read, and then approves routine requests for the person. A line above the choice while it downloads, over a bar. {done} of {size}, both sizes"
+source: "Downloading the check: {done} of {size}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: done
+    type: string
+  - name: size
+    type: string
+localizations:
+  en: "Downloading the check: {done} of {size}"

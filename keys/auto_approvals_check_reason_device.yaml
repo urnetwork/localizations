@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": the model or what runs it does not exist for this kind of device or its system"
+source: "The check isn’t made for this kind of device."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The check isn’t made for this kind of device."

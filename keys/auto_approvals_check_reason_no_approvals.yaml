@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": the network does not let this device approve anything for the person"
+source: "This device can’t approve for you."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This device can’t approve for you."

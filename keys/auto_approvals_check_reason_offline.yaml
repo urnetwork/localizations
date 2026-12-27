@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": no connection"
+source: "There’s no connection to URnetwork."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "There’s no connection to URnetwork."

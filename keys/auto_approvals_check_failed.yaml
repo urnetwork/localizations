@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The check = a small AI model on this device that looks for hidden instructions in what an agent has read, and then approves routine requests for the person. A line above the choice: the download ended without it. The reason follows on its own line"
+source: "The check didn’t download. Until it does, you’re asked every time."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The check didn’t download. Until it does, you’re asked every time."

@@ -1,0 +1,14 @@
+description: "Settings > Automatic approvals. How many requests the check left to the person today. {count} is the number"
+source: "Left to you today: {count}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Left to you today: {count}"
