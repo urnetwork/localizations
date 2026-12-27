@@ -1,0 +1,16 @@
+description: "The page where a person approves or denies a teammate's request to use one of their sessions. The first line. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {person} is a teammate's name or address. {session} is the session's name."
+source: "{person} asks to use your session {session}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: session
+    type: string
+localizations:
+  en: "{person} asks to use your session {session}"
