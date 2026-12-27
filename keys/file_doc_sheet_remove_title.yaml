@@ -1,0 +1,14 @@
+description: "The Bot tab's file page for a file that isn't plain text (T43 to T46 in DESIGN-UI.md): the title of the question before a workbook's sheet is deleted. {name} is the sheet's name."
+source: "Delete “{name}”?"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Delete “{name}”?"

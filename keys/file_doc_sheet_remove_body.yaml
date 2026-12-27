@@ -1,0 +1,11 @@
+description: "The Bot tab's file page for a file that isn't plain text (T43 to T46 in DESIGN-UI.md): the question before a workbook's sheet is deleted."
+source: "Its cells go with it. Formulas in other sheets that use them show an error. You can undo this until you close the file."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Its cells go with it. Formulas in other sheets that use them show an error. You can undo this until you close the file."
