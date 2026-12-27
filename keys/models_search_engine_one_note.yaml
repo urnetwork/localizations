@@ -1,0 +1,14 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Under the choice of one company alone, {provider}, which is its name."
+source: "Searches go to {provider} alone. If it can't take one, there is no search."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  en: "Searches go to {provider} alone. If it can't take one, there is no search."
