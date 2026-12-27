@@ -1,0 +1,18 @@
+description: "Settings > Agents > Assistants: assistants outside URnetwork, such as Claude and ChatGPT, that the person lets use their network through a computer of theirs. How many requests of assistants wait for the person's answer. A link to Approvals."
+source: "{count} requests wait under Approvals"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} request waits under Approvals"
+    other: "{count} requests wait under Approvals"
