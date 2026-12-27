@@ -1,7 +1,15 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. {spent} is what was added so this month, and {cap} is the most it may add in a month, each a dollar amount such as \"$5.00\". On ur.io, and in the versions of the apps from the App Store and Google Play."
 source: "Added this month: {spent} of {cap}."
 platforms:
+  - android
+  - apple
   - site
+table: Sidecar
+placeholders:
+  - name: spent
+    type: string
+  - name: cap
+    type: string
 localizations:
   ar: "أُضيف هذا الشهر {spent} من {cap}."
   de: "Diesen Monat aufgeladen: {spent} von {cap}."
