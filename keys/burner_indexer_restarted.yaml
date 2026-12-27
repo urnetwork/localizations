@@ -1,0 +1,14 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. The notice that every member of the network sees on Burner home (B1 in DESIGN-UI.md) once it is set up, and always on the Indexer status screen (B11). Only Owners and Admins see this: the network's keeper, a device that restarts it after a loss, or another device started it on a new computer."
+source: "{device} started it on a new computer."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} started it on a new computer."
