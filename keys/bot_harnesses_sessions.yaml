@@ -1,0 +1,112 @@
+description: "Bot (T1 and T2 in DESIGN-UI.md) and Account › Bridge. Beside a harness: how many sessions are open there now. On the pill at the head of Bot: how many are active on all devices. A session is the work of one agent and its helpers, which a person starts, opens and stops; the same word as in bot_sessions_title."
+source: "{count} sessions"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا جلسات"
+    one: "جلسة واحدة"
+    two: "جلستان"
+    few: "{count} جلسات"
+    many: "{count} جلسة"
+    other: "{count} جلسة"
+  cs:
+    one: "{count} relace"
+    few: "{count} relace"
+    many: "{count} relace"
+    other: "{count} relací"
+  de:
+    one: "{count} Sitzung"
+    other: "{count} Sitzungen"
+  el:
+    one: "{count} συνεδρία"
+    other: "{count} συνεδρίες"
+  en:
+    one: "{count} session"
+    other: "{count} sessions"
+  es:
+    one: "{count} sesión"
+    other: "{count} sesiones"
+  es-419:
+    one: "{count} sesión"
+    other: "{count} sesiones"
+  es-MX:
+    one: "{count} sesión"
+    other: "{count} sesiones"
+  fa:
+    one: "{count} نشست"
+    other: "{count} نشست"
+  fr:
+    one: "{count} session"
+    other: "{count} sessions"
+  he:
+    one: "סשן אחד"
+    two: "{count} סשנים"
+    many: "{count} סשנים"
+    other: "{count} סשנים"
+  hi:
+    one: "{count} सत्र"
+    other: "{count} सत्र"
+  id:
+    other: "{count} sesi"
+  it:
+    one: "{count} sessione"
+    other: "{count} sessioni"
+  ja:
+    other: "セッション {count} 件"
+  ko:
+    other: "세션 {count}개"
+  nl:
+    one: "{count} sessie"
+    other: "{count} sessies"
+  pl:
+    one: "{count} sesja"
+    few: "{count} sesje"
+    many: "{count} sesji"
+    other: "{count} sesji"
+  pt:
+    one: "{count} sessão"
+    other: "{count} sessões"
+  pt-BR:
+    one: "{count} sessão"
+    other: "{count} sessões"
+  pt-PT:
+    one: "{count} sessão"
+    other: "{count} sessões"
+  ru:
+    one: "{count} сеанс"
+    few: "{count} сеанса"
+    many: "{count} сеансов"
+    other: "{count} сеанса"
+  sv:
+    one: "{count} session"
+    other: "{count} sessioner"
+  sw:
+    one: "kipindi {count}"
+    other: "vipindi {count}"
+  th:
+    other: "{count} เซสชัน"
+  tr:
+    one: "{count} oturum"
+    other: "{count} oturum"
+  uk:
+    one: "{count} сеанс"
+    few: "{count} сеанси"
+    many: "{count} сеансів"
+    other: "{count} сеансу"
+  vi:
+    other: "{count} phiên"
+  zh:
+    other: "{count} 个会话"
+  zh-HK:
+    other: "{count} 個工作階段"
