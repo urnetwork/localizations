@@ -3,8 +3,10 @@ source: "Fallback enabled (temporary)"
 deprecated:
   - linux
   - windows
-platforms:
   - android
+  - apple
+  - site
+platforms:
   - apple
   - site
 localizations:
