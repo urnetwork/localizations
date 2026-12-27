@@ -1,0 +1,11 @@
+description: "Account > Storage, Take everything out (takeout_title): under the switch takeout_logins, always shown."
+source: "Your passwords are written as plain text. Anyone who has the file can sign in as you. Delete it once you’ve moved them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Your passwords are written as plain text. Anyone who has the file can sign in as you. Delete it once you’ve moved them."

@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), takeout_left_title: things that couldn't be read, after the copy ran."
+source: "{count} things that couldn’t be read"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} thing that couldn’t be read"
+    other: "{count} things that couldn’t be read"
