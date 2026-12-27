@@ -1,0 +1,13 @@
+description: "Device list: In the list's place where the search finds nothing. {query} is what was searched."
+source: "No device matches “%@”."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: query
+    type: string
+localizations:
+  en: "No device matches “{query}”."
