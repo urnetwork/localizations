@@ -1,7 +1,8 @@
-description: "Go apps on the web page ur.io/app (T13 and T73 to T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds and runs. \"Go\" is the name of the language, ur.io the name of the site and URnetwork the name of the app; keep them. The title of a question before the first build in this browser, over a sentence with the size of the download. The buttons are Cancel and Build."
+description: "Go apps on the web page ur.io/app (T13 and T73 to T76 in DESIGN-UI.md): small programs a person writes in the Go language, builds and runs. \"Go\" is the name of the language, ur.io the name of the site and URnetwork the name of the app; keep them. The title of a question before the first build in this browser, over a sentence with the size of the download. In the Android app from F-Droid the sentence is go_app_tools_outside and the buttons are Not now and Download; on the web page they are Cancel and Build."
 source: "Download the build tools?"
 platforms:
   - site
+  - android
 localizations:
   ar: "هل تريد تنزيل أدوات البناء؟"
   cs: "Stáhnout nástroje pro sestavení?"
