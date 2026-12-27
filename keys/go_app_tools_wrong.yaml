@@ -1,0 +1,7 @@
+description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. Under a build that failed: what was downloaded isn’t the file that this app expects. The button Build stands beside it."
+source: "What was downloaded isn’t the Go compiler that this app expects, so it was deleted. Build again to download it once more."
+platforms:
+  - android
+table: Sidecar
+localizations:
+  en: "What was downloaded isn’t the Go compiler that this app expects, so it was deleted. Build again to download it once more."
