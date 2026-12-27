@@ -1,0 +1,11 @@
+description: "The Bot tab's file page for a file that isn't plain text (T43 to T46 in DESIGN-UI.md): a line over a workbook's cells: some formulas can't be calculated here. Those cells have a small dot."
+source: "Some results are from before your change. Another app calculates them when it opens the file."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Some results are from before your change. Another app calculates them when it opens the file."

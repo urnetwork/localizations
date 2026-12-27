@@ -1,0 +1,14 @@
+description: "A case about a network name (DESIGN-UI.md, N5): someone claims the name that another network has, and a person at URnetwork decides."
+source: "A mark in use: {mark}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: mark
+    type: string
+localizations:
+  en: "A mark in use: {mark}"

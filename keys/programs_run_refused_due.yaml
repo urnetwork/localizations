@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The person chose a time that the run must end by, and it passed before the run started. The field is marked."
+source: "The time that it must end by has passed. Choose a later one."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "The time that it must end by has passed. Choose a later one."

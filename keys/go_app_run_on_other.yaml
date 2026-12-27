@@ -1,0 +1,11 @@
+description: "Go apps (T77 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. The row and the title of the sheet where another device is picked to run it on, while it doesn’t run on this one. A list of devices follows."
+source: "Run on another device"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Run on another device"

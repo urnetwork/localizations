@@ -1,0 +1,15 @@
+description: "A phone's notification while the app is closed. It shows on a locked phone too, so it names nobody and nothing. Several sessions and programs ended; the tap opens Bot."
+source: "{count} sessions and programs have ended"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} session or program has ended"
+    other: "{count} sessions and programs have ended"

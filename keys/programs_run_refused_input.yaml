@@ -1,0 +1,14 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. What the person gave for one of the things the program asks for can’t be used. The field is marked. input is that thing’s name as the program has it, such as “week”; keep the quotes of your language around it."
+source: "Check “{input}”: the program can’t use what stands there."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: input
+    type: string
+localizations:
+  en: "Check “{input}”: the program can’t use what stands there."

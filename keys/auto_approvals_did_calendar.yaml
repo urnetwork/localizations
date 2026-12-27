@@ -1,0 +1,14 @@
+description: "Settings > Automatic approvals. A row in the list of what the check decided. The check approved it, so an AI agent did it without asking the person: it added, changed or removed events. {place} is the calendar’s name"
+source: "Changed events in {place}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: place
+    type: string
+localizations:
+  en: "Changed events in {place}"

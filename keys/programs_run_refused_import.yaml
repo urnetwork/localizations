@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The program is a skill that was installed from a repository and runs in an enclave of its own. It isn’t run with a form: the person talks to it on its page, which the button programs_run_way_import opens."
+source: "This program is a skill that runs apart from your others. You talk to it on its own page."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This program is a skill that runs apart from your others. You talk to it on its own page."

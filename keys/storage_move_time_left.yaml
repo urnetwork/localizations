@@ -1,0 +1,14 @@
+description: "The move page: how long the rest takes, such as 5 minutes."
+source: "About {duration} left"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  en: "About {duration} left"

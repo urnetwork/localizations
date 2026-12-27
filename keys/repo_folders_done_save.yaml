@@ -1,0 +1,14 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). After a rule was saved. {name} is a person, role or device."
+source: "The rule for {name} holds."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "The rule for {name} holds."

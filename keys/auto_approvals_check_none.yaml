@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The check = a small AI model on this device that looks for hidden instructions in what an agent has read, and then approves routine requests for the person. A line above the choice, before anything can be turned on: this device can’t run it. The reason follows on its own line"
+source: "Automatic approvals can’t run on this device. Agents here ask you every time."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Automatic approvals can’t run on this device. Agents here ask you every time."

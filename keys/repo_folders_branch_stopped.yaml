@@ -1,0 +1,16 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). In a branch's row. {person} is a person's address or name, {path} a file or folder."
+source: "Stopped: {person} pushed a change in {path} that the rules don’t allow."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: path
+    type: string
+localizations:
+  en: "Stopped: {person} pushed a change in {path} that the rules don’t allow."

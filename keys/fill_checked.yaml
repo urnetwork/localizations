@@ -1,0 +1,10 @@
+description: "The page Fill in other apps (B8), under the count of logins: when they were last the same as Burner’s. {time} is a time of day, or a date and a time."
+source: "Updated {time}"
+platforms:
+  - apple
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Updated {time}"

@@ -1,0 +1,14 @@
+description: "As storage_home_offer_reach_phone, for another device."
+source: "Your other devices can open it only while URnetwork is open on {device}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your other devices can open it only while URnetwork is open on {device}."

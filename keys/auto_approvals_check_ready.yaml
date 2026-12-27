@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The check = a small AI model on this device that looks for hidden instructions in what an agent has read, and then approves routine requests for the person. A line above the choice between asking every time and Auto: the check is downloaded and works"
+source: "The check is on this device."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The check is on this device."

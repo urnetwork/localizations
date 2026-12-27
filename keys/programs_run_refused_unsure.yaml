@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The run was asked for and the answer was lost, so nobody knows whether it started. A second start could run it twice. Its runs are listed on the same page."
+source: "The answer didn’t come. It may have started, so look at its runs before you start it again."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "The answer didn’t come. It may have started, so look at its runs before you start it again."
