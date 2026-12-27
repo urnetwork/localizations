@@ -1,0 +1,14 @@
+description: "The page Forwarding of the Burner tab, in the five-tab app: new email to the addresses that the person chose also goes to one address outside their network. Burner, a product name, is the app's private email and password manager. Why it is paused. {address} is the confirmed address."
+source: "Paused, because the mail server of {address} refused the last messages. To start again, send a new code."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "Paused, because the mail server of {address} refused the last messages. To start again, send a new code."
