@@ -1,0 +1,18 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). Under repo_folders_done_put_back. {count} is how many."
+source: "{count} files couldn’t be put back from this device."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} file couldn’t be put back from this device."
+    other: "{count} files couldn’t be put back from this device."

@@ -1,0 +1,14 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). One change of the rules. {person} is a person's address or name."
+source: "{person} changed the rules"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "{person} changed the rules"
