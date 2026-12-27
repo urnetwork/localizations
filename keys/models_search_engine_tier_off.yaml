@@ -1,0 +1,43 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Under a company, {provider}, whose privacy tier the person or their team turned off on the page Who can read your work: no search goes to it."
+source: "{provider} gets no searches while its privacy tier is off."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "لا يتلقى {provider} أي عمليات بحث ما دام مستوى خصوصيته متوقفًا."
+  cs: "{provider} nedostává žádná hledání, dokud je jeho úroveň soukromí vypnutá."
+  de: "{provider} bekommt keine Suchen, solange die Datenschutzstufe dafür aus ist."
+  el: "Η {provider} δεν παίρνει αναζητήσεις όσο το επίπεδο απορρήτου της είναι ανενεργό."
+  en: "{provider} gets no searches while its privacy tier is off."
+  es: "{provider} no recibe búsquedas mientras su nivel de privacidad está desactivado."
+  es-419: "{provider} no recibe búsquedas mientras su nivel de privacidad está desactivado."
+  es-MX: "{provider} no recibe búsquedas mientras su nivel de privacidad está desactivado."
+  fa: "تا وقتی سطح حریم خصوصی {provider} خاموش است، هیچ جستجویی به آن نمی‌رسد."
+  fr: "{provider} ne reçoit aucune recherche tant que son niveau de confidentialité est désactivé."
+  he: "{provider} לא מקבל חיפושים כל עוד רמת הפרטיות שלו כבויה."
+  hi: "जब तक {provider} का निजता स्तर बंद है, उसे कोई खोज नहीं मिलती।"
+  id: "{provider} tidak mendapat pencarian selama tingkat privasinya nonaktif."
+  it: "{provider} non riceve ricerche finché il suo livello di privacy è disattivato."
+  ja: "{provider} のプライバシー階層がオフの間、検索は {provider} に送られません。"
+  ko: "{provider}의 개인정보 보호 등급이 꺼져 있는 동안에는 검색이 전달되지 않습니다."
+  nl: "{provider} krijgt geen zoekopdrachten zolang het privacyniveau ervan uit staat."
+  pl: "{provider} nie dostaje żadnych zapytań, dopóki jego poziom prywatności jest wyłączony."
+  pt: "{provider} não recebe pesquisas enquanto o seu nível de privacidade estiver desativado."
+  pt-BR: "{provider} não recebe pesquisas enquanto seu nível de privacidade estiver desativado."
+  pt-PT: "{provider} não recebe pesquisas enquanto o seu nível de privacidade estiver desativado."
+  ru: "{provider} не получает запросов, пока отключён его уровень конфиденциальности."
+  sv: "{provider} får inga sökningar så länge dess integritetsnivå är avstängd."
+  sw: "{provider} haipati utafutaji wowote wakati kiwango chake cha faragha kimezimwa."
+  th: "{provider} จะไม่ได้รับการค้นหาใด ๆ ขณะที่ระดับความเป็นส่วนตัวของรายนี้ปิดอยู่"
+  tr: "Gizlilik düzeyi kapalıyken {provider} hiçbir arama almaz."
+  uk: "{provider} не отримує запитів, доки вимкнено його рівень конфіденційності."
+  vi: "{provider} không nhận lượt tìm kiếm nào khi mức riêng tư của nhà cung cấp này đang tắt."
+  zh: "{provider} 的隐私级别关闭期间，不会收到任何搜索。"
+  zh-HK: "{provider} 的私隱級別關閉期間，不會收到任何搜尋。"
