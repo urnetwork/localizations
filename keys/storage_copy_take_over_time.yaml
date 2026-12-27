@@ -1,0 +1,16 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question's second line. {old} is the lost device. {time}: a time today, or a date with its time"
+source: "The copy is from {time}. What was saved only on {old} after that is gone."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+  - name: old
+    type: string
+localizations:
+  en: "The copy is from {time}. What was saved only on {old} after that is gone."

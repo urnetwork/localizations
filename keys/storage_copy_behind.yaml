@@ -1,5 +1,5 @@
-description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device whose copy is older and goes on"
-source: "Catching up. Has everything until {time}"
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device whose copy is older and goes on. {time} as in storage_copy_current"
+source: "Catching up. Copied until {time}"
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: time
     type: string
 localizations:
-  en: "Catching up. Has everything until {time}"
+  en: "Catching up. Copied until {time}"

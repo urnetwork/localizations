@@ -1,5 +1,5 @@
-description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device. {time}: a time today or a date"
-source: "Has everything until {time}"
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device. {time}: a time today, or a date with its time. It says up to when it copied, and never that it has everything"
+source: "Copied until {time}"
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: time
     type: string
 localizations:
-  en: "Has everything until {time}"
+  en: "Copied until {time}"
