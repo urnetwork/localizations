@@ -1,0 +1,16 @@
+description: "A thread, under a web search that one company passed on to the next. {first} and {next} are the companies' names. The first had too many at once."
+source: "{first} had too many searches at once, so {next} answered this one. {first} may have read it too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: first
+    type: string
+  - name: next
+    type: string
+localizations:
+  en: "{first} had too many searches at once, so {next} answered this one. {first} may have read it too."
