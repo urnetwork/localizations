@@ -1,0 +1,14 @@
+description: "The migration bar (ST1 and ST17 in DESIGN-UI.md), as migration_bar_countdown, where the app doesn't know which provider holds the storage: the network's storage is deleted {when}, a relative time the system writes, such as \"in 6 days\". The bar's button, Move, opens the migration wizard."
+source: "Your network’s storage ends {when}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  en: "Your network’s storage ends {when}"
