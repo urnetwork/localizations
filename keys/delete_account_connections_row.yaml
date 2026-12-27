@@ -1,0 +1,40 @@
+description: "Android, the delete-account dialog: one sign-in that deleting the account ends: its name, then the account it signs in to."
+source: "{service} ({account})"
+platforms:
+  - android
+placeholders:
+  - name: service
+    type: string
+  - name: account
+    type: string
+localizations:
+  ar: "{service} ({account})"
+  cs: "{service} ({account})"
+  de: "{service} ({account})"
+  el: "{service} ({account})"
+  en: "{service} ({account})"
+  es: "{service} ({account})"
+  es-419: "{service} ({account})"
+  es-MX: "{service} ({account})"
+  fa: "{service} ({account})"
+  fr: "{service} ({account})"
+  he: "{service} ({account})"
+  hi: "{service} ({account})"
+  id: "{service} ({account})"
+  it: "{service} ({account})"
+  ja: "{service}（{account}）"
+  ko: "{service} ({account})"
+  nl: "{service} ({account})"
+  pl: "{service} ({account})"
+  pt: "{service} ({account})"
+  pt-BR: "{service} ({account})"
+  pt-PT: "{service} ({account})"
+  ru: "{service} ({account})"
+  sv: "{service} ({account})"
+  sw: "{service} ({account})"
+  th: "{service} ({account})"
+  tr: "{service} ({account})"
+  uk: "{service} ({account})"
+  vi: "{service} ({account})"
+  zh: "{service}（{account}）"
+  zh-HK: "{service}（{account}）"

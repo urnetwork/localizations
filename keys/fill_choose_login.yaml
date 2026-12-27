@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). The title over the logins that fit. {site} is the site’s host, such as example.com."
+source: "Logins for {site}"
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Logins for {site}"
