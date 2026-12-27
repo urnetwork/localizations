@@ -1,0 +1,18 @@
+description: "Storage (ST2 in DESIGN-UI.md). In place of storage_sync_waiting_for_holder: the storage is full, or its plan, or the disk of the device that holds it. The changes made here wait on this device."
+source: "{count} changes wait until your storage has room"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change waits until your storage has room"
+    other: "{count} changes wait until your storage has room"

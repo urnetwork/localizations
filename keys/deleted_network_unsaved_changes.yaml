@@ -1,0 +1,18 @@
+description: "The page a device shows after the person's account, or a Team they were in, was deleted, under deleted_network_unsaved: how many changes made on this device were never saved in that network's storage. They are erased with the rest."
+source: "{count} changes made here aren’t saved anywhere else. They go too."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change made here isn’t saved anywhere else. It goes too."
+    other: "{count} changes made here aren’t saved anywhere else. They go too."
