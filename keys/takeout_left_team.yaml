@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا مجلدات لفريقك."
+    one: "مجلد واحد لفريقك. يمكن لمالك الفريق أخذه."
+    two: "مجلدان لفريقك. يمكن لمالك الفريق أخذهما."
+    few: "{count} مجلدات لفريقك. يمكن لمالك الفريق أخذها."
+    many: "{count} مجلدًا لفريقك. يمكن لمالك الفريق أخذها."
+    other: "{count} مجلد لفريقك. يمكن لمالك الفريق أخذها."
+  cs:
+    one: "{count} složka vašeho týmu. Vzít si ji může vlastník týmu."
+    few: "{count} složky vašeho týmu. Vzít si je může vlastník týmu."
+    many: "{count} složky vašeho týmu. Vzít si je může vlastník týmu."
+    other: "{count} složek vašeho týmu. Vzít si je může vlastník týmu."
+  de:
+    one: "{count} Ordner deines Teams. Der Inhaber kann ihn mitnehmen."
+    other: "{count} Ordner deines Teams. Der Inhaber kann sie mitnehmen."
+  el:
+    one: "{count} φάκελος της ομάδας σας. Μπορεί να τον πάρει ο ιδιοκτήτης της."
+    other: "{count} φάκελοι της ομάδας σας. Μπορεί να τους πάρει ο ιδιοκτήτης της."
   en:
     one: "{count} folder of your Team. Its Owner can take it out."
     other: "{count} folders of your Team. Its Owner can take them out."
+  es:
+    one: "{count} carpeta de tu equipo. Su propietario puede sacarla."
+    other: "{count} carpetas de tu equipo. Su propietario puede sacarlas."
+  es-419:
+    one: "{count} carpeta de tu equipo. Su propietario puede sacarla."
+    other: "{count} carpetas de tu equipo. Su propietario puede sacarlas."
+  es-MX:
+    one: "{count} carpeta de tu equipo. Su propietario puede sacarla."
+    other: "{count} carpetas de tu equipo. Su propietario puede sacarlas."
+  fa:
+    one: "{count} پوشهٔ تیم شما. مالک تیم می‌تواند آن را بردارد."
+    other: "{count} پوشهٔ تیم شما. مالک تیم می‌تواند آن‌ها را بردارد."
+  fr:
+    one: "{count} dossier de votre équipe. Son propriétaire peut le récupérer."
+    other: "{count} dossiers de votre équipe. Son propriétaire peut les récupérer."
+  he:
+    one: "תיקייה אחת של הצוות שלך. הבעלים שלו יכול לקחת אותה."
+    two: "שתי תיקיות של הצוות שלך. הבעלים שלו יכול לקחת אותן."
+    many: "{count} תיקיות של הצוות שלך. הבעלים שלו יכול לקחת אותן."
+    other: "{count} תיקיות של הצוות שלך. הבעלים שלו יכול לקחת אותן."
+  hi:
+    one: "आपकी टीम का {count} फ़ोल्डर। टीम का मालिक उसे निकाल सकता है।"
+    other: "आपकी टीम के {count} फ़ोल्डर। टीम का मालिक उन्हें निकाल सकता है।"
+  id:
+    other: "{count} folder tim Anda. Pemilik tim dapat mengambilnya."
+  it:
+    one: "{count} cartella del tuo team. Può portarla via il proprietario del team."
+    other: "{count} cartelle del tuo team. Può portarle via il proprietario del team."
+  ja:
+    other: "チームのフォルダー {count} 個。チームのオーナーが取り出せます。"
+  ko:
+    other: "팀 폴더 {count}개. 팀 소유자가 꺼낼 수 있습니다."
   nl:
     one: "{count} map van je team. De eigenaar kan die meenemen."
     other: "{count} mappen van je team. De eigenaar kan ze meenemen."

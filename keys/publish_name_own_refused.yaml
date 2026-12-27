@@ -8,7 +8,22 @@ platforms:
   - site
 table: Sidecar
 localizations:
+  ar: "لم يعد هذا العنوان في شبكتك. ربما تغيّر النطاق أو سجل CAA الخاص به. تحقّق من كليهما، ثم أضفه مجددًا."
+  cs: "Tato adresa už ve vaší síti není. Možná se změnila doména nebo její záznam CAA. Zkontrolujte obojí a přidejte ji znovu."
+  de: "Diese Adresse ist nicht mehr in deinem Netzwerk. Vielleicht hat sich die Domain oder ihr CAA-Eintrag geändert. Prüfe beides und füge sie dann neu hinzu."
+  el: "Αυτή η διεύθυνση δεν είναι πια στο δίκτυό σας. Ίσως άλλαξε ο τομέας ή η εγγραφή CAA του. Ελέγξτε και τα δύο και προσθέστε την ξανά."
   en: "This address is no longer in your network. The domain or its CAA record may have changed. Check both, then add it again."
+  es: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y añádela de nuevo."
+  es-419: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y agrégala de nuevo."
+  es-MX: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y agrégala de nuevo."
+  fa: "این نشانی دیگر در شبکهٔ شما نیست. شاید دامنه یا رکورد CAA آن تغییر کرده باشد. هر دو را بررسی کنید و دوباره اضافه‌اش کنید."
+  fr: "Cette adresse n’est plus dans votre réseau. Le domaine ou son enregistrement CAA a peut-être changé. Vérifiez les deux, puis ajoutez-la à nouveau."
+  he: "הכתובת הזאת כבר לא ברשת שלך. ייתכן שהדומיין או רשומת ה־CAA שלו השתנו. בדקו את שניהם, והוסיפו אותה שוב."
+  hi: "यह पता अब आपके नेटवर्क में नहीं है। हो सकता है डोमेन या उसका CAA रिकॉर्ड बदल गया हो। दोनों जाँचें, फिर इसे दोबारा जोड़ें।"
+  id: "Alamat ini tidak ada lagi di jaringan Anda. Domain atau data CAA-nya mungkin berubah. Periksa keduanya, lalu tambahkan lagi."
+  it: "Questo indirizzo non è più nella tua rete. Forse il dominio o il suo record CAA è cambiato. Verifica entrambi, poi aggiungilo di nuovo."
+  ja: "このアドレスはネットワークから外れています。ドメインまたは CAA レコードが変わった可能性があります。両方を確認してから、もう一度追加してください。"
+  ko: "이 주소는 더 이상 네트워크에 없습니다. 도메인이나 CAA 레코드가 바뀌었을 수 있습니다. 둘 다 확인한 다음 다시 추가하세요."
   nl: "Dit adres hoort niet meer bij je netwerk. Misschien is het domein of het CAA-record ervan gewijzigd. Controleer beide en voeg het dan opnieuw toe."
   pl: "Tego adresu nie ma już w Twojej sieci. Mogła zmienić się domena lub jej rekord CAA. Sprawdź jedno i drugie, a potem dodaj adres ponownie."
   pt: "Este endereço já não está na sua rede. O domínio ou o seu registo CAA pode ter mudado. Verifique ambos e adicione-o novamente."

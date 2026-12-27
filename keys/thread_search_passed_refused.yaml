@@ -13,7 +13,22 @@ placeholders:
   - name: next
     type: string
 localizations:
+  ar: "رفض {first} البحث، لذا أجاب {next} عنه. ربما قرأه {first} أيضًا."
+  cs: "{first} hledání odmítlo, takže na něj odpovědělo {next}. {first} si ho mohlo přečíst také."
+  de: "{first} hat die Suche abgelehnt, daher hat {next} sie beantwortet. {first} hat sie vielleicht auch gelesen."
+  el: "Η υπηρεσία {first} αρνήθηκε την αναζήτηση, οπότε απάντησε η {next}. Η {first} ίσως τη διάβασε επίσης."
   en: "{first} refused the search, so {next} answered it. {first} may have read it too."
+  es: "{first} rechazó la búsqueda, así que la respondió {next}. Puede que {first} también la haya leído."
+  es-419: "{first} rechazó la búsqueda, así que la respondió {next}. Puede que {first} también la haya leído."
+  es-MX: "{first} rechazó la búsqueda, así que la respondió {next}. Puede que {first} también la haya leído."
+  fa: "{first} جست‌وجو را رد کرد، پس {next} به آن پاسخ داد. شاید {first} هم آن را خوانده باشد."
+  fr: "{first} a refusé la recherche, {next} y a donc répondu. {first} l’a peut-être lue aussi."
+  he: "{first} סירב לחיפוש, ולכן {next} ענה עליו. ייתכן שגם {first} קרא אותו."
+  hi: "{first} ने खोज से मना किया, इसलिए इसका जवाब {next} ने दिया। हो सकता है {first} ने भी इसे पढ़ा हो।"
+  id: "{first} menolak penelusuran ini, jadi {next} yang menjawab. {first} mungkin juga sudah membacanya."
+  it: "{first} ha rifiutato la ricerca, quindi ha risposto {next}. Forse l’ha letta anche {first}."
+  ja: "{first} が検索を拒否したため、{next} が回答しました。{first} もこの検索を読んだ可能性があります。"
+  ko: "{first}에서 검색을 거부하여 {next}에서 답변했습니다. {first}도 이 검색을 읽었을 수 있습니다."
   nl: "{first} weigerde de zoekopdracht, dus {next} heeft die beantwoord. {first} heeft die misschien ook gelezen."
   pl: "{first} odmawia wyszukiwania, więc odpowiada {next}. {first} też mógł je przeczytać."
   pt: "{first} recusou a pesquisa, por isso {next} respondeu. {first} também pode tê-la lido."

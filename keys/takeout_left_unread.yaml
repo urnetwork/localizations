@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا أشياء تعذّرت قراءتها"
+    one: "شيء واحد تعذّرت قراءته"
+    two: "شيئان تعذّرت قراءتهما"
+    few: "{count} أشياء تعذّرت قراءتها"
+    many: "{count} شيئًا تعذّرت قراءتها"
+    other: "{count} شيء تعذّرت قراءتها"
+  cs:
+    one: "{count} věc, kterou se nepodařilo načíst"
+    few: "{count} věci, které se nepodařilo načíst"
+    many: "{count} věci, které se nepodařilo načíst"
+    other: "{count} věcí, které se nepodařilo načíst"
+  de:
+    one: "{count} Element, das nicht gelesen werden konnte"
+    other: "{count} Elemente, die nicht gelesen werden konnten"
+  el:
+    one: "{count} στοιχείο που δεν μπόρεσε να διαβαστεί"
+    other: "{count} στοιχεία που δεν μπόρεσαν να διαβαστούν"
   en:
     one: "{count} thing that couldn’t be read"
     other: "{count} things that couldn’t be read"
+  es:
+    one: "{count} elemento que no se pudo leer"
+    other: "{count} elementos que no se pudieron leer"
+  es-419:
+    one: "{count} elemento que no se pudo leer"
+    other: "{count} elementos que no se pudieron leer"
+  es-MX:
+    one: "{count} elemento que no se pudo leer"
+    other: "{count} elementos que no se pudieron leer"
+  fa:
+    one: "{count} مورد که خوانده نشد"
+    other: "{count} مورد که خوانده نشدند"
+  fr:
+    one: "{count} élément qui n’a pas pu être lu"
+    other: "{count} éléments qui n’ont pas pu être lus"
+  he:
+    one: "פריט אחד שלא ניתן היה לקרוא"
+    two: "שני פריטים שלא ניתן היה לקרוא"
+    many: "{count} פריטים שלא ניתן היה לקרוא"
+    other: "{count} פריטים שלא ניתן היה לקרוא"
+  hi:
+    one: "{count} चीज़ जो पढ़ी नहीं जा सकी"
+    other: "{count} चीज़ें जो पढ़ी नहीं जा सकीं"
+  id:
+    other: "{count} hal yang tidak dapat dibaca"
+  it:
+    one: "{count} elemento che non si è potuto leggere"
+    other: "{count} elementi che non si sono potuti leggere"
+  ja:
+    other: "読み取れなかったもの {count} 件"
+  ko:
+    other: "읽을 수 없는 항목 {count}개"
   nl:
     one: "{count} onderdeel dat niet kon worden gelezen"
     other: "{count} onderdelen die niet konden worden gelezen"

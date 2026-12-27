@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "مكتوب بشكل مختلف على {device}، وقد تمت إزالته."
+  cs: "Na zařízení {device}, které bylo odebráno, je to napsané jinak."
+  de: "Anders geschrieben auf {device}, inzwischen entfernt."
+  el: "Γραμμένο διαφορετικά στη συσκευή {device}, που αφαιρέθηκε."
   en: "Written differently on {device}, which was removed."
+  es: "Escrito de otra forma en {device}, que se quitó."
+  es-419: "Escrito de otra forma en {device}, que se quitó."
+  es-MX: "Escrito de otra forma en {device}, que se quitó."
+  fa: "روی {device} که حذف شده، جور دیگری نوشته شده است."
+  fr: "Écrit différemment sur {device}, qui a été supprimé."
+  he: "כתוב אחרת ב־{device}, שהוסר."
+  hi: "{device} पर अलग तरह से लिखा है, जिसे हटा दिया गया।"
+  id: "Ditulis berbeda di {device}, yang sudah dihapus."
+  it: "Scritto diversamente su {device}, che è stato rimosso."
+  ja: "{device} (削除済み) では異なる内容でした。"
+  ko: "삭제된 {device}에는 다르게 작성되어 있습니다."
   nl: "Anders geschreven op {device}, dat is verwijderd."
   pl: "Zapisane inaczej na usuniętym urządzeniu {device}."
   pt: "Escrito de outra forma em {device}, que foi removido."

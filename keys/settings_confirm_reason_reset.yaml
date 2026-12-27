@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "حُفظت إعداداتك آخر مرة على {device}، وقد تمت إزالته، لذا عاد هذا الإعداد إلى قيمته الصارمة، حتى لو لم يتغيّر هناك."
+  cs: "Vaše nastavení se naposledy uložila na zařízení {device}, které bylo odebráno, takže toto je zpět na přísné hodnotě, i když se tam nezměnilo."
+  de: "Deine Einstellungen wurden zuletzt auf {device} gespeichert, inzwischen entfernt. Daher gilt hier wieder der strenge Wert, auch wenn dort nichts daran geändert wurde."
+  el: "Οι ρυθμίσεις σας αποθηκεύτηκαν τελευταία φορά στη συσκευή {device}, που αφαιρέθηκε, οπότε αυτή επέστρεψε στην αυστηρή τιμή της, ακόμα κι αν δεν άλλαξε εκεί."
   en: "Your settings were last saved on {device}, which was removed, so this is back at its strict value, even if it wasn’t changed there."
+  es: "Tus ajustes se guardaron por última vez en {device}, que se quitó, así que este vuelve a su valor estricto, aunque allí no se cambiara."
+  es-419: "Tu configuración se guardó por última vez en {device}, que se quitó, así que esta opción vuelve a su valor estricto, aunque allí no se haya cambiado."
+  es-MX: "Tu configuración se guardó por última vez en {device}, que se quitó, así que esta opción vuelve a su valor estricto, aunque allí no se haya cambiado."
+  fa: "تنظیمات شما آخرین بار روی {device} که حذف شده ذخیره شد، پس این به مقدار سخت‌گیرانه‌اش برگشته، حتی اگر آنجا تغییر نکرده باشد."
+  fr: "Vos paramètres ont été enregistrés pour la dernière fois sur {device}, qui a été supprimé. Celui-ci revient donc à sa valeur stricte, même s’il n’y a pas été modifié."
+  he: "ההגדרות שלך נשמרו לאחרונה ב־{device}, שהוסר, ולכן ההגדרה הזאת חזרה לערך המחמיר שלה, גם אם לא השתנתה שם."
+  hi: "आपकी सेटिंग आखिरी बार {device} पर सेव हुई थीं, जिसे हटा दिया गया, इसलिए यह अपने सख्त मान पर लौट आई है, भले ही वहाँ न बदली गई हो।"
+  id: "Pengaturan Anda terakhir disimpan di {device}, yang sudah dihapus, jadi yang ini kembali ke nilai ketatnya, meskipun tidak diubah di sana."
+  it: "Le tue impostazioni sono state salvate l’ultima volta su {device}, che è stato rimosso, quindi questa è tornata al suo valore rigido, anche se lì non è stata cambiata."
+  ja: "設定が最後に保存されたのは {device} (削除済み) です。そのため、そこで変更されていなくても、この設定は厳しい値に戻っています。"
+  ko: "설정이 마지막으로 저장된 {device}이(가) 삭제되었습니다. 그래서 그곳에서 바꾸지 않았더라도 이 설정은 엄격한 값으로 돌아갔습니다."
   nl: "Je instellingen zijn het laatst opgeslagen op {device}, dat is verwijderd. Daarom staat dit weer op de strenge waarde, ook als het daar niet is gewijzigd."
   pl: "Twoje ustawienia ostatnio zapisano na usuniętym urządzeniu {device}, więc to ma znów rygorystyczną wartość, nawet jeśli nie zmieniono go tam."
   pt: "As suas configurações foram guardadas pela última vez em {device}, que foi removido, por isso isto voltou ao valor restritivo, mesmo que não tenha sido alterado lá."

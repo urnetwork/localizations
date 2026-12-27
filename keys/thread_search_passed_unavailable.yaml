@@ -13,7 +13,22 @@ placeholders:
   - name: next
     type: string
 localizations:
+  ar: "لم يُجب {first}، فأجاب {next}. ربما قرأ {first} البحث أيضًا."
+  cs: "{first} neodpovědělo, takže odpovědělo {next}. {first} si hledání mohlo přečíst také."
+  de: "{first} hat nicht geantwortet, dafür aber {next}. {first} hat die Suche vielleicht auch gelesen."
+  el: "Η υπηρεσία {first} δεν απάντησε, οπότε απάντησε η {next}. Η {first} ίσως διάβασε επίσης την αναζήτηση."
   en: "{first} didn't answer, so {next} did. {first} may have read the search too."
+  es: "{first} no respondió, así que lo hizo {next}. Puede que {first} también haya leído la búsqueda."
+  es-419: "{first} no respondió, así que lo hizo {next}. Puede que {first} también haya leído la búsqueda."
+  es-MX: "{first} no respondió, así que lo hizo {next}. Puede que {first} también haya leído la búsqueda."
+  fa: "{first} پاسخ نداد، پس {next} پاسخ داد. شاید {first} هم جست‌وجو را خوانده باشد."
+  fr: "{first} n’a pas répondu, {next} l’a donc fait. {first} a peut-être aussi lu la recherche."
+  he: "{first} לא ענה, ולכן {next} ענה. ייתכן שגם {first} קרא את החיפוש."
+  hi: "{first} ने जवाब नहीं दिया, इसलिए {next} ने दिया। हो सकता है {first} ने भी खोज पढ़ी हो।"
+  id: "{first} tidak menjawab, jadi {next} yang menjawab. {first} mungkin juga sudah membaca penelusuran ini."
+  it: "{first} non ha risposto, quindi lo ha fatto {next}. Forse la ricerca l’ha letta anche {first}."
+  ja: "{first} の応答がなかったため、{next} が回答しました。{first} もこの検索を読んだ可能性があります。"
+  ko: "{first}에서 답변이 없어 {next}에서 답변했습니다. {first}도 이 검색을 읽었을 수 있습니다."
   nl: "{first} reageerde niet, dus {next} heeft geantwoord. {first} heeft de zoekopdracht misschien ook gelezen."
   pl: "{first} nie odpowiada, więc odpowiada {next}. {first} też mógł przeczytać to wyszukiwanie."
   pt: "{first} não respondeu, por isso {next} respondeu. {first} também pode ter lido a pesquisa."

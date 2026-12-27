@@ -8,7 +8,22 @@ platforms:
   - site
 table: Sidecar
 localizations:
+  ar: "لا تسمح سجلات CAA للنطاق بأن تمنح Let’s Encrypt شهادة لهذا العنوان. أضف إليها السجل أدناه."
+  cs: "Záznamy CAA této domény nedovolují, aby Let’s Encrypt dal této adrese certifikát. Přidejte k nim záznam níže."
+  de: "Die CAA-Einträge der Domain erlauben Let’s Encrypt nicht, dieser Adresse ein Zertifikat zu geben. Füge den Eintrag unten hinzu."
+  el: "Οι εγγραφές CAA του τομέα δεν επιτρέπουν στο Let’s Encrypt να δώσει πιστοποιητικό σε αυτή τη διεύθυνση. Προσθέστε σε αυτές την παρακάτω εγγραφή."
   en: "The domain’s CAA records don’t let Let’s Encrypt give this address a certificate. Add the record below to them."
+  es: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Añádeles el registro de abajo."
+  es-419: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Agrégales el registro de abajo."
+  es-MX: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Agrégales el registro de abajo."
+  fa: "رکوردهای CAA این دامنه نمی‌گذارند Let’s Encrypt به این نشانی گواهی بدهد. رکورد زیر را به آن‌ها اضافه کنید."
+  fr: "Les enregistrements CAA du domaine ne permettent pas à Let’s Encrypt de donner un certificat à cette adresse. Ajoutez-y l’enregistrement ci-dessous."
+  he: "רשומות ה־CAA של הדומיין לא מאפשרות ל־Let’s Encrypt לתת אישור אבטחה לכתובת הזאת. הוסיפו להן את הרשומה שלמטה."
+  hi: "डोमेन के CAA रिकॉर्ड Let’s Encrypt को इस पते के लिए सर्टिफ़िकेट देने की अनुमति नहीं देते। उनमें नीचे दिया रिकॉर्ड जोड़ें।"
+  id: "Data CAA domain ini tidak mengizinkan Let’s Encrypt memberi sertifikat untuk alamat ini. Tambahkan data di bawah ini ke sana."
+  it: "I record CAA del dominio non permettono a Let’s Encrypt di dare un certificato a questo indirizzo. Aggiungi il record qui sotto."
+  ja: "ドメインの CAA レコードでは、Let’s Encrypt がこのアドレスに証明書を発行できません。下のレコードを追加してください。"
+  ko: "도메인의 CAA 레코드가 Let’s Encrypt에서 이 주소에 인증서를 발급하도록 허용하지 않습니다. 아래 레코드를 추가하세요."
   nl: "Door de CAA-records van het domein kan Let’s Encrypt geen certificaat voor dit adres geven. Voeg het record hieronder eraan toe."
   pl: "Rekordy CAA domeny nie pozwalają Let’s Encrypt wystawić certyfikatu dla tego adresu. Dodaj do nich poniższy rekord."
   pt: "Os registos CAA do domínio não permitem que a Let’s Encrypt dê um certificado a este endereço. Acrescente-lhes o registo abaixo."

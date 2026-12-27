@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "ضُبط بشكل مختلف على {device}، وقد تمت إزالته، ولا يتضح أي القيمتين أكثر صرامة."
+  cs: "Na zařízení {device}, které bylo odebráno, je to nastavené jinak a není jasné, která hodnota je přísnější."
+  de: "Anders eingestellt auf {device}, inzwischen entfernt, und keiner der beiden Werte ist eindeutig strenger."
+  el: "Ορίστηκε διαφορετικά στη συσκευή {device}, που αφαιρέθηκε, και καμία τιμή δεν είναι σαφώς αυστηρότερη."
   en: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."
+  es: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  es-419: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  es-MX: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  fa: "روی {device} که حذف شده، جور دیگری تنظیم شده و معلوم نیست کدام مقدار سخت‌گیرانه‌تر است."
+  fr: "Réglé différemment sur {device}, qui a été supprimé, et aucune des deux valeurs n’est clairement la plus stricte."
+  he: "נקבע אחרת ב־{device}, שהוסר, ולא ברור איזה משני הערכים מחמיר יותר."
+  hi: "{device} पर अलग तरह से सेट है, जिसे हटा दिया गया, और साफ़ नहीं है कि कौन सा मान ज़्यादा सख्त है।"
+  id: "Diatur berbeda di {device}, yang sudah dihapus, dan tidak jelas nilai mana yang lebih ketat."
+  it: "Impostato diversamente su {device}, che è stato rimosso, e nessuno dei due valori è chiaramente il più rigido."
+  ja: "{device} (削除済み) では異なる設定でした。どちらの値が厳しいかは明らかではありません。"
+  ko: "삭제된 {device}에는 다르게 설정되어 있으며, 어느 값이 더 엄격한지 분명하지 않습니다."
   nl: "Anders ingesteld op {device}, dat is verwijderd, en geen van beide waarden is duidelijk de strengste."
   pl: "Ustawione inaczej na usuniętym urządzeniu {device} i żadna z wartości nie jest wyraźnie bardziej rygorystyczna."
   pt: "Definido de outra forma em {device}, que foi removido, e nenhum dos valores é claramente o mais restritivo."
