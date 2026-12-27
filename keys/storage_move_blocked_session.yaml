@@ -6,4 +6,9 @@ placeholders:
   - name: name
     type: string
 localizations:
+  ar: "ما زالت جلسة في هذا المتصفح تجيب: {name}. انتظر حتى تنتهي أو أوقفها، ثم حاول مرة أخرى."
+  de: "Eine Sitzung in diesem Browser antwortet noch: {name}. Warte, bis sie fertig ist, oder stoppe sie und versuche es dann erneut."
   en: "A session in this browser is still answering: {name}. Wait until it’s done or stop it, then try again."
+  es: "Una sesión de este navegador aún está respondiendo: {name}. Espera a que termine o detenla e inténtalo de nuevo."
+  ru: "Сеанс в этом браузере ещё отвечает: {name}. Дождитесь, пока он закончит, или остановите его и попробуйте снова."
+  zh: "此浏览器中的一个会话仍在回答：{name}。请等它完成或将其停止，然后重试。"

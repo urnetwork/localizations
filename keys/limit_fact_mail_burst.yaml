@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Emails sent in a short time: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الرسائل المرسَلة في وقت قصير: {used} من {limit}."
+  cs: "E-maily odeslané v krátké době: {used} z {limit}."
+  de: "In kurzer Zeit gesendete E-Mails: {used} von {limit}."
+  el: "Email που στάλθηκαν σε σύντομο χρόνο: {used} από {limit}."
+  en: "Emails sent in a short time: {used} of {limit}."
+  es: "Correos enviados en poco tiempo: {used} de {limit}."
+  es-419: "Correos enviados en poco tiempo: {used} de {limit}."
+  es-MX: "Correos enviados en poco tiempo: {used} de {limit}."
+  fa: "ایمیل‌های ارسال‌شده در زمان کوتاه: {used} از {limit}."
+  fr: "E-mails envoyés en peu de temps : {used} sur {limit}."
+  he: "הודעות דוא״ל שנשלחו בזמן קצר: {used} מתוך {limit}."
+  hi: "कम समय में भेजे गए ईमेल: {limit} में से {used}।"
+  id: "Email terkirim dalam waktu singkat: {used} dari {limit}."
+  it: "E-mail inviate in poco tempo: {used} di {limit}."
+  ja: "短時間に送信したメール：{limit}通中{used}通。"
+  ko: "짧은 시간에 보낸 이메일: {limit}통 중 {used}통."
+  nl: "E-mails verzonden in korte tijd: {used} van {limit}."
+  pl: "E-maile wysłane w krótkim czasie: {used} z {limit}."
+  pt: "E-mails enviados em pouco tempo: {used} de {limit}."
+  pt-BR: "E-mails enviados em pouco tempo: {used} de {limit}."
+  pt-PT: "E-mails enviados em pouco tempo: {used} de {limit}."
+  ru: "Писем отправлено за короткое время: {used} из {limit}."
+  sv: "Mejl skickade på kort tid: {used} av {limit}."
+  sw: "Barua pepe zilizotumwa kwa muda mfupi: {used} kati ya {limit}."
+  th: "อีเมลที่ส่งในเวลาสั้น ๆ: {used} จาก {limit}"
+  tr: "Kısa sürede gönderilen e-postalar: {used} / {limit}."
+  uk: "Листів надіслано за короткий час: {used} з {limit}."
+  vi: "Email đã gửi trong thời gian ngắn: {used} trên {limit}."
+  zh: "短时间内发送的邮件：{used}/{limit}。"
+  zh-HK: "短時間內傳送的電郵：{used}/{limit}。"

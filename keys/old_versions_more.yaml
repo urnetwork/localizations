@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "ولا شيء آخر"
+    one: "وواحد آخر"
+    two: "واثنان آخران"
+    few: "و{count} أخرى"
+    many: "و{count} آخر"
+    other: "و{count} آخر"
+  cs:
+    one: "a {count} další"
+    few: "a {count} další"
+    many: "a {count} dalšího"
+    other: "a {count} dalších"
+  de:
+    one: "und {count} weitere"
+    other: "und {count} weitere"
+  el:
+    one: "και {count} ακόμα"
+    other: "και {count} ακόμα"
   en:
     one: "and {count} more"
     other: "and {count} more"
+  es:
+    one: "y {count} más"
+    other: "y {count} más"
+  es-419:
+    one: "y {count} más"
+    other: "y {count} más"
+  es-MX:
+    one: "y {count} más"
+    other: "y {count} más"
+  fa:
+    one: "و {count} مورد دیگر"
+    other: "و {count} مورد دیگر"
+  fr:
+    one: "et {count} autre"
+    other: "et {count} autres"
+  he:
+    one: "ועוד אחד"
+    two: "ועוד שניים"
+    many: "ועוד {count}"
+    other: "ועוד {count}"
+  hi:
+    one: "और {count} अन्य"
+    other: "और {count} अन्य"
+  id:
+    other: "dan {count} lagi"
+  it:
+    one: "e {count} altro"
+    other: "e altri {count}"
+  ja:
+    other: "ほか {count} 件"
+  ko:
+    other: "외 {count}개"
+  nl:
+    one: "en nog {count}"
+    other: "en nog {count}"
+  pl:
+    one: "i jeszcze {count}"
+    few: "i jeszcze {count}"
+    many: "i jeszcze {count}"
+    other: "i jeszcze {count}"
+  pt:
+    one: "e mais {count}"
+    other: "e mais {count}"
+  pt-BR:
+    one: "e mais {count}"
+    other: "e mais {count}"
+  pt-PT:
+    one: "e mais {count}"
+    other: "e mais {count}"
+  ru:
+    one: "и ещё {count}"
+    few: "и ещё {count}"
+    many: "и ещё {count}"
+    other: "и ещё {count}"
+  sv:
+    one: "och {count} till"
+    other: "och {count} till"
+  sw:
+    one: "na {count} zaidi"
+    other: "na {count} zaidi"
+  th:
+    other: "และอีก {count} รายการ"
+  tr:
+    one: "ve {count} tane daha"
+    other: "ve {count} tane daha"
+  uk:
+    one: "і ще {count}"
+    few: "і ще {count}"
+    many: "і ще {count}"
+    other: "і ще {count}"
+  vi:
+    other: "và {count} mục khác"
+  zh:
+    other: "以及另外 {count} 项"
+  zh-HK:
+    other: "以及另外 {count} 項"

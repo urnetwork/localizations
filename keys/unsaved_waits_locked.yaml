@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا تغييرات تنتظر فتح قفل هذا الجهاز"
+    one: "تغيير واحد ينتظر حتى يُفتح قفل هذا الجهاز"
+    two: "تغييران ينتظران حتى يُفتح قفل هذا الجهاز"
+    few: "{count} تغييرات تنتظر حتى يُفتح قفل هذا الجهاز"
+    many: "{count} تغييرًا تنتظر حتى يُفتح قفل هذا الجهاز"
+    other: "{count} تغيير تنتظر حتى يُفتح قفل هذا الجهاز"
+  cs:
+    one: "{count} změna čeká na odemčení tohoto zařízení"
+    few: "{count} změny čekají na odemčení tohoto zařízení"
+    many: "{count} změny čeká na odemčení tohoto zařízení"
+    other: "{count} změn čeká na odemčení tohoto zařízení"
+  de:
+    one: "{count} Änderung wartet, bis dieses Gerät entsperrt ist"
+    other: "{count} Änderungen warten, bis dieses Gerät entsperrt ist"
+  el:
+    one: "{count} αλλαγή περιμένει να ξεκλειδωθεί αυτή η συσκευή"
+    other: "{count} αλλαγές περιμένουν να ξεκλειδωθεί αυτή η συσκευή"
   en:
     one: "{count} change waits until this device is unlocked"
     other: "{count} changes wait until this device is unlocked"
+  es:
+    one: "{count} cambio espera a que se desbloquee este dispositivo"
+    other: "{count} cambios esperan a que se desbloquee este dispositivo"
+  es-419:
+    one: "{count} cambio espera a que se desbloquee este dispositivo"
+    other: "{count} cambios esperan a que se desbloquee este dispositivo"
+  es-MX:
+    one: "{count} cambio espera a que se desbloquee este dispositivo"
+    other: "{count} cambios esperan a que se desbloquee este dispositivo"
+  fa:
+    one: "{count} تغییر منتظر باز شدن قفل این دستگاه است"
+    other: "{count} تغییر منتظر باز شدن قفل این دستگاه هستند"
+  fr:
+    one: "{count} modification attend le déverrouillage de cet appareil"
+    other: "{count} modifications attendent le déverrouillage de cet appareil"
+  he:
+    one: "שינוי אחד ממתין לביטול הנעילה של המכשיר הזה"
+    two: "שני שינויים ממתינים לביטול הנעילה של המכשיר הזה"
+    many: "{count} שינויים ממתינים לביטול הנעילה של המכשיר הזה"
+    other: "{count} שינויים ממתינים לביטול הנעילה של המכשיר הזה"
+  hi:
+    one: "{count} बदलाव इस डिवाइस के अनलॉक होने का इंतज़ार कर रहा है"
+    other: "{count} बदलाव इस डिवाइस के अनलॉक होने का इंतज़ार कर रहे हैं"
+  id:
+    other: "{count} perubahan menunggu sampai kunci perangkat ini dibuka"
+  it:
+    one: "{count} modifica attende lo sblocco di questo dispositivo"
+    other: "{count} modifiche attendono lo sblocco di questo dispositivo"
+  ja:
+    other: "{count} 件の変更がこのデバイスのロック解除を待っています"
+  ko:
+    other: "변경 {count}개가 이 기기의 잠금 해제를 기다리고 있습니다"
+  nl:
+    one: "{count} wijziging wacht tot dit apparaat is ontgrendeld"
+    other: "{count} wijzigingen wachten tot dit apparaat is ontgrendeld"
+  pl:
+    one: "{count} zmiana czeka na odblokowanie tego urządzenia"
+    few: "{count} zmiany czekają na odblokowanie tego urządzenia"
+    many: "{count} zmian czeka na odblokowanie tego urządzenia"
+    other: "{count} zmiany czeka na odblokowanie tego urządzenia"
+  pt:
+    one: "{count} alteração espera até este dispositivo ser desbloqueado"
+    other: "{count} alterações esperam até este dispositivo ser desbloqueado"
+  pt-BR:
+    one: "{count} alteração espera até este dispositivo ser desbloqueado"
+    other: "{count} alterações esperam até este dispositivo ser desbloqueado"
+  pt-PT:
+    one: "{count} alteração espera até este dispositivo ser desbloqueado"
+    other: "{count} alterações esperam até este dispositivo ser desbloqueado"
+  ru:
+    one: "{count} изменение ждёт разблокировки этого устройства"
+    few: "{count} изменения ждут разблокировки этого устройства"
+    many: "{count} изменений ждут разблокировки этого устройства"
+    other: "{count} изменения ждут разблокировки этого устройства"
+  sv:
+    one: "{count} ändring väntar tills den här enheten låses upp"
+    other: "{count} ändringar väntar tills den här enheten låses upp"
+  sw:
+    one: "Badiliko {count} linasubiri hadi kifaa hiki kifunguliwe"
+    other: "Mabadiliko {count} yanasubiri hadi kifaa hiki kifunguliwe"
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการรอจนกว่าจะปลดล็อกอุปกรณ์นี้"
+  tr:
+    one: "{count} değişiklik, bu cihazın kilidi açılana kadar bekliyor"
+    other: "{count} değişiklik, bu cihazın kilidi açılana kadar bekliyor"
+  uk:
+    one: "{count} зміна чекає на розблокування цього пристрою"
+    few: "{count} зміни чекають на розблокування цього пристрою"
+    many: "{count} змін чекають на розблокування цього пристрою"
+    other: "{count} зміни чекають на розблокування цього пристрою"
+  vi:
+    other: "{count} thay đổi chờ đến khi thiết bị này được mở khóa"
+  zh:
+    other: "{count} 项更改正在等待此设备解锁"
+  zh-HK:
+    other: "{count} 項變更正在等候此裝置解鎖"

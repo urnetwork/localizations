@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Why an address has no certificate. Let’s Encrypt is a name. A CAA record is a DNS record that says who may issue certificates."
+source: "The domain’s CAA records don’t let Let’s Encrypt give this address a certificate. Add the record below to them."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "لا تسمح سجلات CAA للنطاق بأن تمنح Let’s Encrypt شهادة لهذا العنوان. أضف إليها السجل أدناه."
+  cs: "Záznamy CAA této domény nedovolují, aby Let’s Encrypt dal této adrese certifikát. Přidejte k nim záznam níže."
+  de: "Die CAA-Einträge der Domain erlauben Let’s Encrypt nicht, dieser Adresse ein Zertifikat zu geben. Füge den Eintrag unten hinzu."
+  el: "Οι εγγραφές CAA του τομέα δεν επιτρέπουν στο Let’s Encrypt να δώσει πιστοποιητικό σε αυτή τη διεύθυνση. Προσθέστε σε αυτές την παρακάτω εγγραφή."
+  en: "The domain’s CAA records don’t let Let’s Encrypt give this address a certificate. Add the record below to them."
+  es: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Añádeles el registro de abajo."
+  es-419: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Agrégales el registro de abajo."
+  es-MX: "Los registros CAA del dominio no permiten que Let’s Encrypt dé un certificado a esta dirección. Agrégales el registro de abajo."
+  fa: "رکوردهای CAA این دامنه نمی‌گذارند Let’s Encrypt به این نشانی گواهی بدهد. رکورد زیر را به آن‌ها اضافه کنید."
+  fr: "Les enregistrements CAA du domaine ne permettent pas à Let’s Encrypt de donner un certificat à cette adresse. Ajoutez-y l’enregistrement ci-dessous."
+  he: "רשומות ה־CAA של הדומיין לא מאפשרות ל־Let’s Encrypt לתת אישור אבטחה לכתובת הזאת. הוסיפו להן את הרשומה שלמטה."
+  hi: "डोमेन के CAA रिकॉर्ड Let’s Encrypt को इस पते के लिए सर्टिफ़िकेट देने की अनुमति नहीं देते। उनमें नीचे दिया रिकॉर्ड जोड़ें।"
+  id: "Data CAA domain ini tidak mengizinkan Let’s Encrypt memberi sertifikat untuk alamat ini. Tambahkan data di bawah ini ke sana."
+  it: "I record CAA del dominio non permettono a Let’s Encrypt di dare un certificato a questo indirizzo. Aggiungi il record qui sotto."
+  ja: "ドメインの CAA レコードでは、Let’s Encrypt がこのアドレスに証明書を発行できません。下のレコードを追加してください。"
+  ko: "도메인의 CAA 레코드가 Let’s Encrypt에서 이 주소에 인증서를 발급하도록 허용하지 않습니다. 아래 레코드를 추가하세요."
+  nl: "Door de CAA-records van het domein kan Let’s Encrypt geen certificaat voor dit adres geven. Voeg het record hieronder eraan toe."
+  pl: "Rekordy CAA domeny nie pozwalają Let’s Encrypt wystawić certyfikatu dla tego adresu. Dodaj do nich poniższy rekord."
+  pt: "Os registos CAA do domínio não permitem que a Let’s Encrypt dê um certificado a este endereço. Acrescente-lhes o registo abaixo."
+  pt-BR: "Os registros CAA do domínio não permitem que a Let’s Encrypt dê um certificado a este endereço. Adicione a eles o registro abaixo."
+  pt-PT: "Os registos CAA do domínio não permitem que a Let’s Encrypt dê um certificado a este endereço. Acrescente-lhes o registo abaixo."
+  ru: "Записи CAA домена не позволяют Let’s Encrypt выдать сертификат для этого адреса. Добавьте к ним запись ниже."
+  sv: "Domänens CAA-poster låter inte Let’s Encrypt ge den här adressen ett certifikat. Lägg till posten nedan bland dem."
+  sw: "Rekodi za CAA za kikoa haziruhusu Let’s Encrypt kuipa anwani hii cheti. Ongeza rekodi iliyo hapa chini kwenye hizo."
+  th: "ระเบียน CAA ของโดเมนไม่อนุญาตให้ Let’s Encrypt ออกใบรับรองให้ที่อยู่นี้ เพิ่มระเบียนด้านล่างเข้าไปด้วย"
+  tr: "Alan adının CAA kayıtları Let’s Encrypt’in bu adrese sertifika vermesine izin vermiyor. Aşağıdaki kaydı onlara ekleyin."
+  uk: "Записи CAA домену не дозволяють Let’s Encrypt видати сертифікат для цієї адреси. Додайте до них запис нижче."
+  vi: "Các bản ghi CAA của tên miền không cho phép Let’s Encrypt cấp chứng chỉ cho địa chỉ này. Hãy thêm bản ghi dưới đây vào đó."
+  zh: "该域名的 CAA 记录不允许 Let’s Encrypt 为此地址颁发证书。请将以下记录添加到其中。"
+  zh-HK: "該網域的 CAA 記錄不允許 Let’s Encrypt 為此地址簽發憑證。請將以下記錄加入其中。"

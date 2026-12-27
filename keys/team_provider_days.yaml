@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: days
 localizations:
+  ar:
+    zero: "من توقفه لدى موفّرك يفقد وصوله فورًا. أزله هنا أيضًا لإنهائه الآن."
+    one: "من توقفه لدى موفّرك قد يحتفظ بوصوله يومًا واحدًا على الأكثر. أزله هنا أيضًا لإنهائه الآن."
+    two: "من توقفه لدى موفّرك قد يحتفظ بوصوله يومين على الأكثر. أزله هنا أيضًا لإنهائه الآن."
+    few: "من توقفه لدى موفّرك قد يحتفظ بوصوله حتى {days} أيام. أزله هنا أيضًا لإنهائه الآن."
+    many: "من توقفه لدى موفّرك قد يحتفظ بوصوله حتى {days} يومًا. أزله هنا أيضًا لإنهائه الآن."
+    other: "من توقفه لدى موفّرك قد يحتفظ بوصوله حتى {days} يوم. أزله هنا أيضًا لإنهائه الآن."
+  cs:
+    one: "Koho vypnete u svého poskytovatele, tomu může přístup zůstat ještě až {days} den. Chcete-li ho ukončit hned, odeberte ho i tady."
+    few: "Koho vypnete u svého poskytovatele, tomu může přístup zůstat ještě až {days} dny. Chcete-li ho ukončit hned, odeberte ho i tady."
+    many: "Koho vypnete u svého poskytovatele, tomu může přístup zůstat ještě až {days} dne. Chcete-li ho ukončit hned, odeberte ho i tady."
+    other: "Koho vypnete u svého poskytovatele, tomu může přístup zůstat ještě až {days} dní. Chcete-li ho ukončit hned, odeberte ho i tady."
+  de:
+    one: "Wen du bei deinem Anbieter abschaltest, kann noch bis zu {days} Tag Zugriff haben. Entferne die Person auch hier, um ihn sofort zu beenden."
+    other: "Wen du bei deinem Anbieter abschaltest, kann noch bis zu {days} Tage Zugriff haben. Entferne die Person auch hier, um ihn sofort zu beenden."
+  el:
+    one: "Όποιος απενεργοποιηθεί στον πάροχό σας μπορεί να διατηρήσει την πρόσβαση έως {days} ημέρα. Αφαιρέστε τον και εδώ για να τερματιστεί τώρα."
+    other: "Όποιος απενεργοποιηθεί στον πάροχό σας μπορεί να διατηρήσει την πρόσβαση έως {days} ημέρες. Αφαιρέστε τον και εδώ για να τερματιστεί τώρα."
   en:
     one: "Someone you turn off at your provider can keep access for up to {days} day. Remove them here too to end it now."
     other: "Someone you turn off at your provider can keep access for up to {days} days. Remove them here too to end it now."
+  es:
+    one: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} día. Quítalo también aquí para terminarlo ahora."
+    other: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} días. Quítalo también aquí para terminarlo ahora."
+  es-419:
+    one: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} día. Quítalo también aquí para terminarlo ahora."
+    other: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} días. Quítalo también aquí para terminarlo ahora."
+  es-MX:
+    one: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} día. Quítalo también aquí para terminarlo ahora."
+    other: "Quien desactives en tu proveedor puede conservar el acceso hasta {days} días. Quítalo también aquí para terminarlo ahora."
+  fa:
+    one: "کسی که نزد ارائه‌دهنده‌تان غیرفعال می‌کنید ممکن است تا {days} روز دسترسی داشته باشد. برای پایان فوری، او را اینجا هم حذف کنید."
+    other: "کسی که نزد ارائه‌دهنده‌تان غیرفعال می‌کنید ممکن است تا {days} روز دسترسی داشته باشد. برای پایان فوری، او را اینجا هم حذف کنید."
+  fr:
+    one: "Une personne que vous désactivez chez votre fournisseur peut garder l’accès jusqu’à {days} jour. Supprimez-la aussi ici pour y mettre fin maintenant."
+    other: "Une personne que vous désactivez chez votre fournisseur peut garder l’accès jusqu’à {days} jours. Supprimez-la aussi ici pour y mettre fin maintenant."
+  he:
+    one: "מי שתכבו אצל הספק שלכם יכול לשמור על הגישה עד יום אחד. הסירו אותו גם כאן כדי לסיים אותה עכשיו."
+    two: "מי שתכבו אצל הספק שלכם יכול לשמור על הגישה עד יומיים. הסירו אותו גם כאן כדי לסיים אותה עכשיו."
+    many: "מי שתכבו אצל הספק שלכם יכול לשמור על הגישה עד {days} ימים. הסירו אותו גם כאן כדי לסיים אותה עכשיו."
+    other: "מי שתכבו אצל הספק שלכם יכול לשמור על הגישה עד {days} ימים. הסירו אותו גם כאן כדי לסיים אותה עכשיו."
+  hi:
+    one: "जिसे आप अपने प्रदाता के यहाँ बंद करते हैं, उसकी पहुँच {days} दिन तक बनी रह सकती है। इसे अभी खत्म करने के लिए उसे यहाँ भी हटाएँ।"
+    other: "जिसे आप अपने प्रदाता के यहाँ बंद करते हैं, उसकी पहुँच {days} दिन तक बनी रह सकती है। इसे अभी खत्म करने के लिए उसे यहाँ भी हटाएँ।"
+  id:
+    other: "Orang yang Anda nonaktifkan di penyedia Anda dapat tetap punya akses hingga {days} hari. Hapus juga di sini untuk mengakhirinya sekarang."
+  it:
+    one: "Chi disattivi presso il tuo provider può mantenere l’accesso fino a {days} giorno. Rimuovilo anche qui per terminarlo subito."
+    other: "Chi disattivi presso il tuo provider può mantenere l’accesso fino a {days} giorni. Rimuovilo anche qui per terminarlo subito."
+  ja:
+    other: "プロバイダー側で無効にした人のアクセスは、最大 {days} 日間残ることがあります。すぐに終了するには、ここでも削除してください。"
+  ko:
+    other: "공급자에서 비활성화한 사람의 접근 권한이 최대 {days}일 동안 남아 있을 수 있습니다. 지금 끝내려면 여기에서도 삭제하세요."
+  nl:
+    one: "Iemand die je bij je provider uitschakelt, kan nog maximaal {days} dag toegang houden. Verwijder diegene ook hier om de toegang nu te beëindigen."
+    other: "Iemand die je bij je provider uitschakelt, kan nog maximaal {days} dagen toegang houden. Verwijder diegene ook hier om de toegang nu te beëindigen."
+  pl:
+    one: "Osoba, którą wyłączysz u swojego dostawcy, może zachować dostęp jeszcze przez {days} dzień. Usuń ją także tutaj, aby zakończyć go teraz."
+    few: "Osoba, którą wyłączysz u swojego dostawcy, może zachować dostęp jeszcze przez {days} dni. Usuń ją także tutaj, aby zakończyć go teraz."
+    many: "Osoba, którą wyłączysz u swojego dostawcy, może zachować dostęp jeszcze przez {days} dni. Usuń ją także tutaj, aby zakończyć go teraz."
+    other: "Osoba, którą wyłączysz u swojego dostawcy, może zachować dostęp jeszcze przez {days} dnia. Usuń ją także tutaj, aby zakończyć go teraz."
+  pt:
+    one: "Alguém que desative no seu fornecedor pode manter o acesso até {days} dia. Remova também aqui essa pessoa para terminar o acesso agora."
+    other: "Alguém que desative no seu fornecedor pode manter o acesso até {days} dias. Remova também aqui essa pessoa para terminar o acesso agora."
+  pt-BR:
+    one: "Alguém que você desativar no seu provedor pode manter o acesso por até {days} dia. Remova essa pessoa aqui também para encerrar o acesso agora."
+    other: "Alguém que você desativar no seu provedor pode manter o acesso por até {days} dias. Remova essa pessoa aqui também para encerrar o acesso agora."
+  pt-PT:
+    one: "Alguém que desative no seu fornecedor pode manter o acesso até {days} dia. Remova também aqui essa pessoa para terminar o acesso agora."
+    other: "Alguém que desative no seu fornecedor pode manter o acesso até {days} dias. Remova também aqui essa pessoa para terminar o acesso agora."
+  ru:
+    one: "Человек, которого вы отключите у своего поставщика, может сохранять доступ ещё до {days} дня. Чтобы закрыть доступ сейчас, удалите его и здесь."
+    few: "Человек, которого вы отключите у своего поставщика, может сохранять доступ ещё до {days} дней. Чтобы закрыть доступ сейчас, удалите его и здесь."
+    many: "Человек, которого вы отключите у своего поставщика, может сохранять доступ ещё до {days} дней. Чтобы закрыть доступ сейчас, удалите его и здесь."
+    other: "Человек, которого вы отключите у своего поставщика, может сохранять доступ ещё до {days} дня. Чтобы закрыть доступ сейчас, удалите его и здесь."
+  sv:
+    one: "Någon som du stänger av hos din leverantör kan ha kvar åtkomst i upp till {days} dag. Ta bort personen även här för att avsluta den nu."
+    other: "Någon som du stänger av hos din leverantör kan ha kvar åtkomst i upp till {days} dagar. Ta bort personen även här för att avsluta den nu."
+  sw:
+    one: "Mtu unayemzima kwa mtoa huduma wako anaweza kuendelea kuwa na ufikiaji kwa hadi siku {days}. Mwondoe hapa pia ili ukomeshe sasa."
+    other: "Mtu unayemzima kwa mtoa huduma wako anaweza kuendelea kuwa na ufikiaji kwa hadi siku {days}. Mwondoe hapa pia ili ukomeshe sasa."
+  th:
+    other: "คนที่คุณปิดใช้ที่ผู้ให้บริการของคุณอาจยังมีสิทธิ์เข้าถึงได้อีกไม่เกิน {days} วัน นำบุคคลนั้นออกที่นี่ด้วยเพื่อสิ้นสุดสิทธิ์ทันที"
+  tr:
+    one: "Sağlayıcınızda kapattığınız biri {days} güne kadar erişimini koruyabilir. Erişimi şimdi sonlandırmak için kişiyi buradan da kaldırın."
+    other: "Sağlayıcınızda kapattığınız biri {days} güne kadar erişimini koruyabilir. Erişimi şimdi sonlandırmak için kişiyi buradan da kaldırın."
+  uk:
+    one: "Людина, яку ви вимкнете у свого постачальника, може зберігати доступ ще до {days} дня. Щоб закрити доступ зараз, вилучіть її й тут."
+    few: "Людина, яку ви вимкнете у свого постачальника, може зберігати доступ ще до {days} днів. Щоб закрити доступ зараз, вилучіть її й тут."
+    many: "Людина, яку ви вимкнете у свого постачальника, може зберігати доступ ще до {days} днів. Щоб закрити доступ зараз, вилучіть її й тут."
+    other: "Людина, яку ви вимкнете у свого постачальника, може зберігати доступ ще до {days} дня. Щоб закрити доступ зараз, вилучіть її й тут."
+  vi:
+    other: "Người mà bạn tắt ở nhà cung cấp của mình có thể vẫn còn quyền truy cập tối đa {days} ngày. Hãy xóa cả ở đây để kết thúc quyền ngay."
+  zh:
+    other: "你在提供商处停用的人最多可能还会保留 {days} 天的访问权限。请在这里也将其移除，以立即结束访问。"
+  zh-HK:
+    other: "你在提供者處停用的人最多可能仍會保留 {days} 天的存取權。請在這裏亦將其移除，以立即結束存取權。"

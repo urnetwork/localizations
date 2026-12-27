@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under a CAA record, a DNS record that says who may issue certificates."
+source: "Required. It lets only your own certificate account get certificates for this address."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "مطلوب. لا يتيح الحصول على شهادات لهذا العنوان إلا لحساب الشهادات الخاص بك."
+  cs: "Povinný. Certifikáty pro tuto adresu díky němu získá jen váš vlastní certifikační účet."
+  de: "Erforderlich. Damit kann nur dein eigenes Zertifikatskonto Zertifikate für diese Adresse bekommen."
+  el: "Απαιτείται. Επιτρέπει μόνο στον δικό σας λογαριασμό πιστοποιητικών να παίρνει πιστοποιητικά για αυτή τη διεύθυνση."
+  en: "Required. It lets only your own certificate account get certificates for this address."
+  es: "Obligatorio. Solo permite que tu propia cuenta de certificados obtenga certificados para esta dirección."
+  es-419: "Obligatorio. Solo permite que tu propia cuenta de certificados obtenga certificados para esta dirección."
+  es-MX: "Obligatorio. Solo permite que tu propia cuenta de certificados obtenga certificados para esta dirección."
+  fa: "الزامی. فقط به حساب گواهی خود شما اجازه می‌دهد برای این نشانی گواهی بگیرد."
+  fr: "Obligatoire. Il permet uniquement à votre propre compte de certificats d’obtenir des certificats pour cette adresse."
+  he: "חובה. היא מאפשרת רק לחשבון אישורי האבטחה שלך לקבל אישורים לכתובת הזאת."
+  hi: "ज़रूरी। यह सिर्फ़ आपके अपने सर्टिफ़िकेट खाते को इस पते के लिए सर्टिफ़िकेट लेने देता है।"
+  id: "Wajib. Data ini hanya mengizinkan akun sertifikat Anda sendiri memperoleh sertifikat untuk alamat ini."
+  it: "Obbligatorio. Permette solo al tuo account di certificati di ottenere certificati per questo indirizzo."
+  ja: "必須です。このアドレスの証明書を取得できるのは、自分の証明書アカウントだけになります。"
+  ko: "필수입니다. 내 인증서 계정만 이 주소의 인증서를 받을 수 있게 합니다."
+  nl: "Verplicht. Hiermee kan alleen je eigen certificaataccount certificaten voor dit adres krijgen."
+  pl: "Wymagany. Pozwala uzyskiwać certyfikaty dla tego adresu tylko Twojemu własnemu kontu certyfikatów."
+  pt: "Obrigatório. Permite que só a sua própria conta de certificados obtenha certificados para este endereço."
+  pt-BR: "Obrigatório. Permite que somente sua própria conta de certificados obtenha certificados para este endereço."
+  pt-PT: "Obrigatório. Permite que só a sua própria conta de certificados obtenha certificados para este endereço."
+  ru: "Обязательно. Позволяет получать сертификаты для этого адреса только вашему собственному аккаунту сертификатов."
+  sv: "Krävs. Den gör att bara ditt eget certifikatkonto kan få certifikat för den här adressen."
+  sw: "Inahitajika. Inaruhusu akaunti yako mwenyewe ya vyeti pekee kupata vyeti vya anwani hii."
+  th: "จำเป็น ระเบียนนี้ให้เฉพาะบัญชีใบรับรองของคุณเองขอใบรับรองสำหรับที่อยู่นี้ได้"
+  tr: "Gerekli. Bu adres için yalnızca kendi sertifika hesabınızın sertifika almasını sağlar."
+  uk: "Обов’язково. Дозволяє отримувати сертифікати для цієї адреси лише вашому власному обліковому запису сертифікатів."
+  vi: "Bắt buộc. Bản ghi này chỉ cho phép tài khoản chứng chỉ của riêng bạn nhận chứng chỉ cho địa chỉ này."
+  zh: "必需。它只允许你自己的证书账户为此地址获取证书。"
+  zh-HK: "必需。它只允許你自己的憑證帳戶為此地址取得憑證。"

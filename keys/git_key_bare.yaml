@@ -3,4 +3,9 @@ source: "A key file without a passphrase works for anyone who gets the file."
 platforms:
   - site
 localizations:
+  ar: "ملف المفتاح الذي لا عبارة مرور له يعمل لدى أي شخص يحصل على الملف."
+  de: "Eine Schlüsseldatei ohne Passphrase funktioniert bei jedem, der die Datei bekommt."
   en: "A key file without a passphrase works for anyone who gets the file."
+  es: "Un archivo de clave sin frase de contraseña funciona para cualquiera que consiga el archivo."
+  ru: "Файл ключа без парольной фразы сработает у любого, кто его получит."
+  zh: "没有密码短语的密钥文件，任何得到该文件的人都能使用。"

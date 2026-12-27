@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are sizes, such as 9.8 GB."
+source: "Storage used: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "التخزين المستخدَم: {used} من {limit}."
+  cs: "Využité úložiště: {used} z {limit}."
+  de: "Belegter Speicher: {used} von {limit}."
+  el: "Χώρος που χρησιμοποιείται: {used} από {limit}."
+  en: "Storage used: {used} of {limit}."
+  es: "Almacenamiento usado: {used} de {limit}."
+  es-419: "Almacenamiento usado: {used} de {limit}."
+  es-MX: "Almacenamiento usado: {used} de {limit}."
+  fa: "فضای استفاده‌شده: {used} از {limit}."
+  fr: "Stockage utilisé : {used} sur {limit}."
+  he: "אחסון בשימוש: {used} מתוך {limit}."
+  hi: "इस्तेमाल किया गया स्टोरेज: {limit} में से {used}।"
+  id: "Penyimpanan terpakai: {used} dari {limit}."
+  it: "Spazio usato: {used} di {limit}."
+  ja: "使用中のストレージ：{limit}中{used}。"
+  ko: "사용한 저장 공간: {limit} 중 {used}."
+  nl: "Gebruikte opslag: {used} van {limit}."
+  pl: "Wykorzystane miejsce: {used} z {limit}."
+  pt: "Armazenamento utilizado: {used} de {limit}."
+  pt-BR: "Armazenamento usado: {used} de {limit}."
+  pt-PT: "Armazenamento utilizado: {used} de {limit}."
+  ru: "Занято в хранилище: {used} из {limit}."
+  sv: "Använd lagring: {used} av {limit}."
+  sw: "Hifadhi iliyotumika: {used} kati ya {limit}."
+  th: "พื้นที่ที่ใช้: {used} จาก {limit}"
+  tr: "Kullanılan depolama: {used} / {limit}."
+  uk: "Зайнято у сховищі: {used} з {limit}."
+  vi: "Dung lượng đã dùng: {used} trên {limit}."
+  zh: "已用存储空间：{used}/{limit}。"
+  zh-HK: "已用儲存空間：{used}/{limit}。"

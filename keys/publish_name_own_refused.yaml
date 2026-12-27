@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. The state of an address that the server took out, with the button Add address. A CAA record is a DNS record that says who may issue certificates."
+source: "This address is no longer in your network. The domain or its CAA record may have changed. Check both, then add it again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "لم يعد هذا العنوان في شبكتك. ربما تغيّر النطاق أو سجل CAA الخاص به. تحقّق من كليهما، ثم أضفه مجددًا."
+  cs: "Tato adresa už ve vaší síti není. Možná se změnila doména nebo její záznam CAA. Zkontrolujte obojí a přidejte ji znovu."
+  de: "Diese Adresse ist nicht mehr in deinem Netzwerk. Vielleicht hat sich die Domain oder ihr CAA-Eintrag geändert. Prüfe beides und füge sie dann neu hinzu."
+  el: "Αυτή η διεύθυνση δεν είναι πια στο δίκτυό σας. Ίσως άλλαξε ο τομέας ή η εγγραφή CAA του. Ελέγξτε και τα δύο και προσθέστε την ξανά."
+  en: "This address is no longer in your network. The domain or its CAA record may have changed. Check both, then add it again."
+  es: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y añádela de nuevo."
+  es-419: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y agrégala de nuevo."
+  es-MX: "Esta dirección ya no está en tu red. Puede que haya cambiado el dominio o su registro CAA. Comprueba ambos y agrégala de nuevo."
+  fa: "این نشانی دیگر در شبکهٔ شما نیست. شاید دامنه یا رکورد CAA آن تغییر کرده باشد. هر دو را بررسی کنید و دوباره اضافه‌اش کنید."
+  fr: "Cette adresse n’est plus dans votre réseau. Le domaine ou son enregistrement CAA a peut-être changé. Vérifiez les deux, puis ajoutez-la à nouveau."
+  he: "הכתובת הזאת כבר לא ברשת שלך. ייתכן שהדומיין או רשומת ה־CAA שלו השתנו. בדקו את שניהם, והוסיפו אותה שוב."
+  hi: "यह पता अब आपके नेटवर्क में नहीं है। हो सकता है डोमेन या उसका CAA रिकॉर्ड बदल गया हो। दोनों जाँचें, फिर इसे दोबारा जोड़ें।"
+  id: "Alamat ini tidak ada lagi di jaringan Anda. Domain atau data CAA-nya mungkin berubah. Periksa keduanya, lalu tambahkan lagi."
+  it: "Questo indirizzo non è più nella tua rete. Forse il dominio o il suo record CAA è cambiato. Verifica entrambi, poi aggiungilo di nuovo."
+  ja: "このアドレスはネットワークから外れています。ドメインまたは CAA レコードが変わった可能性があります。両方を確認してから、もう一度追加してください。"
+  ko: "이 주소는 더 이상 네트워크에 없습니다. 도메인이나 CAA 레코드가 바뀌었을 수 있습니다. 둘 다 확인한 다음 다시 추가하세요."
+  nl: "Dit adres hoort niet meer bij je netwerk. Misschien is het domein of het CAA-record ervan gewijzigd. Controleer beide en voeg het dan opnieuw toe."
+  pl: "Tego adresu nie ma już w Twojej sieci. Mogła zmienić się domena lub jej rekord CAA. Sprawdź jedno i drugie, a potem dodaj adres ponownie."
+  pt: "Este endereço já não está na sua rede. O domínio ou o seu registo CAA pode ter mudado. Verifique ambos e adicione-o novamente."
+  pt-BR: "Este endereço não está mais na sua rede. O domínio ou o registro CAA dele pode ter mudado. Verifique os dois e adicione-o de novo."
+  pt-PT: "Este endereço já não está na sua rede. O domínio ou o seu registo CAA pode ter mudado. Verifique ambos e adicione-o novamente."
+  ru: "Этого адреса больше нет в вашей сети. Возможно, изменился домен или его запись CAA. Проверьте и то и другое, затем добавьте адрес снова."
+  sv: "Den här adressen finns inte längre i ditt nätverk. Domänen eller dess CAA-post kan ha ändrats. Kontrollera båda och lägg sedan till den igen."
+  sw: "Anwani hii haipo tena kwenye mtandao wako. Huenda kikoa au rekodi yake ya CAA imebadilika. Kagua vyote viwili, kisha uiongeze tena."
+  th: "ที่อยู่นี้ไม่ได้อยู่ในเครือข่ายของคุณอีกแล้ว โดเมนหรือระเบียน CAA ของโดเมนอาจเปลี่ยนไป ตรวจสอบทั้งสองอย่าง แล้วเพิ่มอีกครั้ง"
+  tr: "Bu adres artık ağınızda değil. Alan adı veya CAA kaydı değişmiş olabilir. İkisini de kontrol edin, sonra adresi yeniden ekleyin."
+  uk: "Цієї адреси більше немає у вашій мережі. Можливо, змінився домен або його запис CAA. Перевірте і те, і те, а потім додайте адресу знову."
+  vi: "Địa chỉ này không còn trong mạng của bạn. Tên miền hoặc bản ghi CAA của tên miền có thể đã thay đổi. Hãy kiểm tra cả hai rồi thêm lại."
+  zh: "此地址已不在你的网络中。该域名或其 CAA 记录可能已更改。请检查两者，然后重新添加。"
+  zh-HK: "此地址已不在你的網絡中。該網域或其 CAA 記錄可能已更改。請檢查兩者，然後重新加入。"

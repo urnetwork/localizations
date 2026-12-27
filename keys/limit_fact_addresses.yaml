@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. A public address is a name such as demo.acme.ur.network that opens a program on the person's computer. Addresses on their own domain count only in a network's first seven days."
+source: "Public addresses in use: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "العناوين العامة المستخدَمة: {used} من {limit}."
+  cs: "Používané veřejné adresy: {used} z {limit}."
+  de: "Öffentliche Adressen in Gebrauch: {used} von {limit}."
+  el: "Δημόσιες διευθύνσεις σε χρήση: {used} από {limit}."
+  en: "Public addresses in use: {used} of {limit}."
+  es: "Direcciones públicas en uso: {used} de {limit}."
+  es-419: "Direcciones públicas en uso: {used} de {limit}."
+  es-MX: "Direcciones públicas en uso: {used} de {limit}."
+  fa: "نشانی‌های عمومی در حال استفاده: {used} از {limit}."
+  fr: "Adresses publiques utilisées : {used} sur {limit}."
+  he: "כתובות ציבוריות בשימוש: {used} מתוך {limit}."
+  hi: "इस्तेमाल में सार्वजनिक पते: {limit} में से {used}।"
+  id: "Alamat publik yang dipakai: {used} dari {limit}."
+  it: "Indirizzi pubblici in uso: {used} di {limit}."
+  ja: "使用中の公開アドレス：{limit}件中{used}件。"
+  ko: "사용 중인 공개 주소: {limit}개 중 {used}개."
+  nl: "Openbare adressen in gebruik: {used} van {limit}."
+  pl: "Używane adresy publiczne: {used} z {limit}."
+  pt: "Endereços públicos em utilização: {used} de {limit}."
+  pt-BR: "Endereços públicos em uso: {used} de {limit}."
+  pt-PT: "Endereços públicos em utilização: {used} de {limit}."
+  ru: "Публичные адреса в работе: {used} из {limit}."
+  sv: "Offentliga adresser som används: {used} av {limit}."
+  sw: "Anwani za umma zinazotumika: {used} kati ya {limit}."
+  th: "ที่อยู่สาธารณะที่ใช้อยู่: {used} จาก {limit}"
+  tr: "Kullanılan herkese açık adresler: {used} / {limit}."
+  uk: "Публічні адреси в роботі: {used} з {limit}."
+  vi: "Địa chỉ công khai đang dùng: {used} trên {limit}."
+  zh: "正在使用的公开地址：{used}/{limit}。"
+  zh-HK: "使用中的公開地址：{used}/{limit}。"

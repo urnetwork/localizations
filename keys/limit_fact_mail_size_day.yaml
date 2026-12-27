@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are sizes, such as 9.8 MB."
+source: "Mail sent today: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "حجم البريد المرسَل اليوم: {used} من {limit}."
+  cs: "Objem dnes odeslané pošty: {used} z {limit}."
+  de: "Heute gesendete E-Mail-Menge: {used} von {limit}."
+  el: "Όγκος email που στάλθηκε σήμερα: {used} από {limit}."
+  en: "Mail sent today: {used} of {limit}."
+  es: "Volumen de correo enviado hoy: {used} de {limit}."
+  es-419: "Volumen de correo enviado hoy: {used} de {limit}."
+  es-MX: "Volumen de correo enviado hoy: {used} de {limit}."
+  fa: "حجم ایمیل ارسال‌شدهٔ امروز: {used} از {limit}."
+  fr: "Volume d’e-mails envoyé aujourd’hui : {used} sur {limit}."
+  he: "נפח הדואר שנשלח היום: {used} מתוך {limit}."
+  hi: "आज भेजे गए मेल का आकार: {limit} में से {used}।"
+  id: "Ukuran email terkirim hari ini: {used} dari {limit}."
+  it: "Volume di posta inviato oggi: {used} di {limit}."
+  ja: "今日送信したメールの容量：{limit}中{used}。"
+  ko: "오늘 보낸 메일 용량: {limit} 중 {used}."
+  nl: "Hoeveelheid mail vandaag verzonden: {used} van {limit}."
+  pl: "Ilość poczty wysłanej dzisiaj: {used} z {limit}."
+  pt: "Volume de correio enviado hoje: {used} de {limit}."
+  pt-BR: "Volume de e-mail enviado hoje: {used} de {limit}."
+  pt-PT: "Volume de correio enviado hoje: {used} de {limit}."
+  ru: "Объём отправленной сегодня почты: {used} из {limit}."
+  sv: "Mängd mejl skickad i dag: {used} av {limit}."
+  sw: "Ukubwa wa barua pepe zilizotumwa leo: {used} kati ya {limit}."
+  th: "ขนาดอีเมลที่ส่งวันนี้: {used} จาก {limit}"
+  tr: "Bugün gönderilen e-posta miktarı: {used} / {limit}."
+  uk: "Обсяг надісланої сьогодні пошти: {used} з {limit}."
+  vi: "Dung lượng thư đã gửi hôm nay: {used} trên {limit}."
+  zh: "今日已发送邮件大小：{used}/{limit}。"
+  zh-HK: "今日已傳送電郵大小：{used}/{limit}。"
