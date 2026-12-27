@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device that hasn't begun"
+source: "Starts when {device} is online"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Starts when {device} is online"
