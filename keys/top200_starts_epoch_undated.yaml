@@ -1,0 +1,41 @@
+description: "top200_starts_epoch while the epoch's date isn't known. {epoch} is the epoch's number."
+source: "Your spot starts with epoch %lld."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: epoch
+    type: int
+localizations:
+  ar: "يبدأ مكانك مع الفترة {epoch}."
+  cs: "Vaše místo začne platit od epochy {epoch}."
+  de: "Dein Platz beginnt mit Epoche {epoch}."
+  el: "Η θέση σας ξεκινά με την εποχή {epoch}."
+  en: "Your spot starts with epoch {epoch}."
+  es: "Tu puesto empieza con la época {epoch}."
+  es-419: "Tu lugar empieza con la época {epoch}."
+  es-MX: "Tu lugar empieza con la época {epoch}."
+  fa: "جایگاه شما با دورهٔ {epoch} آغاز می‌شود."
+  fr: "Votre place commence avec l’époque {epoch}."
+  he: "המקום שלכם מתחיל בתקופה {epoch}."
+  hi: "आपकी जगह एपोक {epoch} से शुरू होगी।"
+  id: "Tempat Anda dimulai pada epoch {epoch}."
+  it: "Il tuo posto inizia con l’epoca {epoch}."
+  ja: "あなたの枠はエポック {epoch} から始まります。"
+  ko: "자리는 에포크 {epoch}부터 시작됩니다."
+  nl: "Je plek begint met epoch {epoch}."
+  pl: "Twoje miejsce zaczyna się od epoki {epoch}."
+  pt: "O seu lugar começa com a época {epoch}."
+  pt-BR: "Sua vaga começa com a época {epoch}."
+  pt-PT: "O seu lugar começa com a época {epoch}."
+  ru: "Ваше место начнёт действовать с эпохи {epoch}."
+  sv: "Din plats börjar med epok {epoch}."
+  sw: "Nafasi yako inaanza na kipindi {epoch}."
+  th: "ที่ของคุณจะเริ่มในอีพอค {epoch}"
+  tr: "Yeriniz {epoch} dönemiyle başlar."
+  uk: "Ваше місце почне діяти з епохи {epoch}."
+  vi: "Chỗ của bạn bắt đầu từ epoch {epoch}."
+  zh: "您的席位从第 {epoch} 个周期开始生效。"
+  zh-HK: "你的席位從第 {epoch} 個週期開始生效。"

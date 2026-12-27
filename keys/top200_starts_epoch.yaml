@@ -1,0 +1,43 @@
+description: "Earnings Top 200 tile and the Protocol leaderboard's own card, for a network that claimed a spot which hasn't started (sdk SnTopRow.StartsText). {epoch} is the epoch's number, {date} an estimated local date with its year and without a time; in some languages the date ends in a period itself, so it can't end the sentence there. 'Spot' is the word of claim_your_spot, 'epoch' the word of epoch_row_title."
+source: "Your spot starts with epoch %lld, around %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: epoch
+    type: int
+  - name: date
+    type: string
+localizations:
+  ar: "يبدأ مكانك مع الفترة {epoch}، في حوالي {date}."
+  cs: "Vaše místo začne platit od epochy {epoch}, přibližně {date}."
+  de: "Dein Platz beginnt mit Epoche {epoch}, etwa am {date}."
+  el: "Η θέση σας ξεκινά με την εποχή {epoch}, περίπου στις {date}."
+  en: "Your spot starts with epoch {epoch}, around {date}."
+  es: "Tu puesto empieza con la época {epoch}, aproximadamente el {date}."
+  es-419: "Tu lugar empieza con la época {epoch}, aproximadamente el {date}."
+  es-MX: "Tu lugar empieza con la época {epoch}, aproximadamente el {date}."
+  fa: "جایگاه شما با دورهٔ {epoch} آغاز می‌شود، حدود {date}."
+  fr: "Votre place commence avec l’époque {epoch}, vers le {date}."
+  he: "המקום שלכם מתחיל בתקופה {epoch}, בערך ב-{date}."
+  hi: "आपकी जगह एपोक {epoch} से शुरू होगी, लगभग {date} को।"
+  id: "Tempat Anda dimulai pada epoch {epoch}, sekitar {date}."
+  it: "Il tuo posto inizia con l’epoca {epoch}, intorno al {date}."
+  ja: "あなたの枠はエポック {epoch} から始まります（{date} 頃）。"
+  ko: "자리는 에포크 {epoch}부터 시작됩니다({date}경)."
+  nl: "Je plek begint met epoch {epoch}, rond {date}."
+  pl: "Twoje miejsce zaczyna się od epoki {epoch}, około {date}."
+  pt: "O seu lugar começa com a época {epoch}, por volta de {date}."
+  pt-BR: "Sua vaga começa com a época {epoch}, por volta de {date}."
+  pt-PT: "O seu lugar começa com a época {epoch}, por volta de {date}."
+  ru: "Ваше место начнёт действовать примерно {date}, с эпохи {epoch}."
+  sv: "Din plats börjar med epok {epoch}, omkring {date}."
+  sw: "Nafasi yako inaanza na kipindi {epoch}, karibu {date}."
+  th: "ที่ของคุณจะเริ่มในอีพอค {epoch} ประมาณวันที่ {date}"
+  tr: "Yeriniz {epoch} dönemiyle başlar ({date} civarı)."
+  uk: "Ваше місце почне діяти приблизно {date}, з епохи {epoch}."
+  vi: "Chỗ của bạn bắt đầu từ epoch {epoch}, khoảng {date}."
+  zh: "您的席位从第 {epoch} 个周期开始生效，大约在 {date}。"
+  zh-HK: "你的席位從第 {epoch} 個週期開始生效，大約在 {date}。"
