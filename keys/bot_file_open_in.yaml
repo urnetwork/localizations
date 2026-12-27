@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). A file's card says that the person's 
 source: "Open in {editor} on {device}"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 placeholders:
   - name: editor
     type: string
