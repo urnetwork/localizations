@@ -1,5 +1,5 @@
-description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. An error on a page’s address. It says so too while a network is restricted."
-source: "A new network can’t have a page on its own domain in its first days. Try again after that."
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. An error on a page’s address. time is a date with a time."
+source: "A new network can’t have one more public address before {time}."
 platforms:
   - android
   - apple
@@ -7,5 +7,8 @@ platforms:
   - windows
   - site
 table: Sidecar
+placeholders:
+  - name: time
+    type: string
 localizations:
-  en: "A new network can’t have a page on its own domain in its first days. Try again after that."
+  en: "A new network can’t have one more public address before {time}."

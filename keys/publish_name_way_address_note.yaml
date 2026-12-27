@@ -1,5 +1,5 @@
-description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under the choice A and AAAA records. host is a web address such as www.example.com."
-source: "Only you can get certificates for {host}. If our addresses change, you set the records again."
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under the choice A and AAAA records. A CAA record is a DNS record that says who may issue certificates; the page lists it with the others. host is a web address such as www.example.com."
+source: "With the CAA record beside them, and no other one there, only you can get certificates for {host}. If our addresses change, you set the A and AAAA records again."
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: host
     type: string
 localizations:
-  en: "Only you can get certificates for {host}. If our addresses change, you set the records again."
+  en: "With the CAA record beside them, and no other one there, only you can get certificates for {host}. If our addresses change, you set the A and AAAA records again."

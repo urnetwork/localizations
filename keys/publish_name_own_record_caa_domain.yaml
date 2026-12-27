@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under a CAA record at the domain itself. A CAA record is a DNS record that says who may issue certificates."
+source: "Required. It counts for the domain and every address under it. If another service gets certificates there, add a CAA record for that service too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Required. It counts for the domain and every address under it. If another service gets certificates there, add a CAA record for that service too."
