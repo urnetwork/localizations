@@ -1,0 +1,38 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. After the person deleted an item there, a card offers to erase their own record of it too, which their devices keep sealed in their vault. While the record is being erased, over a progress bar. {entry} is the item's number, such as 100171."
+source: "Erasing your record of #{entry}"
+platforms:
+  - android
+placeholders:
+  - name: entry
+    type: string
+localizations:
+  ar: "يجري مسح سجلك الخاص بـ #{entry}"
+  cs: "Maže se váš záznam o #{entry}"
+  de: "Dein Eintrag zu #{entry} wird gelöscht"
+  el: "Διαγράφεται η εγγραφή σας για το #{entry}"
+  en: "Erasing your record of #{entry}"
+  es: "Borrando tu registro de #{entry}"
+  es-419: "Borrando tu registro de #{entry}"
+  es-MX: "Borrando tu registro de #{entry}"
+  fa: "سابقهٔ شما از #{entry} در حال پاک شدن است"
+  fr: "Effacement de votre trace de #{entry}"
+  he: "הרישום שלך של #{entry} נמחק"
+  hi: "#{entry} का आपका रिकॉर्ड मिटाया जा रहा है"
+  id: "Menghapus catatan Anda tentang #{entry}"
+  it: "Cancellazione della tua registrazione di #{entry}"
+  ja: "#{entry} の自分の記録を消去しています"
+  ko: "#{entry}에 대한 내 기록을 지우는 중"
+  nl: "Je vermelding van #{entry} wordt gewist"
+  pl: "Usuwanie Twojego wpisu o #{entry}"
+  pt: "A apagar o seu registo de #{entry}"
+  pt-BR: "Apagando o seu registro de #{entry}"
+  pt-PT: "A apagar o seu registo de #{entry}"
+  ru: "Ваша запись о #{entry} стирается"
+  sv: "Raderar din post om #{entry}"
+  sw: "Inafuta rekodi yako ya #{entry}"
+  th: "กำลังลบบันทึกของคุณเกี่ยวกับ #{entry}"
+  tr: "#{entry} kaydınız siliniyor"
+  uk: "Ваш запис про #{entry} стирається"
+  vi: "Đang xóa bản ghi của bạn về #{entry}"
+  zh: "正在清除您的 #{entry} 记录"
+  zh-HK: "正在清除你的 #{entry} 記錄"

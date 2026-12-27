@@ -1,11 +1,11 @@
 description: "Account, compute billing"
-source: "Check the limits. The monthly cap must cover credits already added this month."
+source: "Check the limits. One of them can’t be set to this amount."
 platforms:
   - site
 localizations:
-  ar: "تحقّق من الحدود. يجب أن يغطي الحد الشهري المبالغ المضافة هذا الشهر."
-  de: "Prüfe die Grenzwerte. Das Monatslimit muss die Aufladungen dieses Monats abdecken."
-  en: "Check the limits. The monthly cap must cover credits already added this month."
-  es: "Comprueba los límites. El límite mensual debe cubrir los créditos ya añadidos este mes."
-  ru: "Проверьте лимиты. Лимит на месяц должен покрывать уже начисленные средства."
-  zh: "请检查限额，每月上限须涵盖本月已充值的额度。"
+  ar: "تحقّق من الحدود. لا يمكن ضبط أحدها على هذا المبلغ."
+  de: "Prüfe die Grenzwerte. Einer davon lässt sich nicht auf diesen Betrag setzen."
+  en: "Check the limits. One of them can’t be set to this amount."
+  es: "Comprueba los límites. Uno de ellos no puede tener ese importe."
+  ru: "Проверьте лимиты. Для одного из них нельзя указать такую сумму."
+  zh: "请检查限额，其中一项不能设为此金额。"
