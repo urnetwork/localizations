@@ -1,0 +1,11 @@
+description: "Account > Connected apps, after an application was disconnected that was allowed to start the network's own enclave for its MCP server."
+source: "It could start your network’s MCP enclave. If one is running, it keeps running and costs you until someone stops it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "It could start your network’s MCP enclave. If one is running, it keeps running and costs you until someone stops it."
