@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. The state of an address that the server took out, with the button Add address. A CAA record is a DNS record that says who may issue certificates."
+source: "This address is no longer in your network. The domain or its CAA record may have changed. Check both, then add it again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This address is no longer in your network. The domain or its CAA record may have changed. Check both, then add it again."
