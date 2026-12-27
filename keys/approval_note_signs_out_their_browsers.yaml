@@ -1,0 +1,20 @@
+description: "The approval of a new device that is a web browser, shown before the button that approves, below approval_note_does_admit_browser. An admin lets in the browser of a colleague, which also removes several browsers of that colleague. Signs out: the browser loses its access, as a device that is removed does; it can be let in again. They: the colleague. {count} is how many, 2 or more; {days} is a number of days, 14 or more, 90 as a rule. The browsers stand below."
+source: "This also signs out {count} browsers they haven't used for {days} days."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: days
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "This also signs out {count} browser they haven't used for {days} days."
+    other: "This also signs out {count} browsers they haven't used for {days} days."
