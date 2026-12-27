@@ -1,0 +1,11 @@
+description: "Account > Storage, Take everything out (takeout_title), on a phone or tablet without a screen lock: it can't ask for the person's unlock, so they type a word. A text field for the word stands under it. {word} is an English word, in every language, as the person has to type it."
+source: "This device has no screen lock. Type {word} to go on. Saved logins stay out of the copy."
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: word
+    type: string
+localizations:
+  en: "This device has no screen lock. Type {word} to go on. Saved logins stay out of the copy."
