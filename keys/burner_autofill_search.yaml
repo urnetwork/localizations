@@ -2,6 +2,9 @@ description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in)
 source: "Search logins"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
 localizations:
   ar: "البحث في بيانات تسجيل الدخول"
   cs: "Hledat přihlášení"

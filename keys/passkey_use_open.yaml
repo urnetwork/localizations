@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. The button of the page of one saved passkey. It opens the site in the person's web browser."
+source: "Open {site}"
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Open {site}"

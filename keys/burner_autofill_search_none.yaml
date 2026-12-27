@@ -2,6 +2,9 @@ description: "Burner as Android's autofill service (B8 in DESIGN-UI.md, sign-in)
 source: "No login matches."
 platforms:
   - android
+  - windows
+  - linux
+  - apple
 localizations:
   ar: "لا توجد بيانات تسجيل دخول مطابقة."
   cs: "Žádné přihlášení neodpovídá."
