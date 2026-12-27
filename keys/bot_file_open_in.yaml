@@ -1,0 +1,40 @@
+description: "Bot file editor (T43–T46). A file's card says that the person's own editor has the file open. {editor} is the program's name, such as vim, and {device} the computer it runs on."
+source: "Open in {editor} on {device}"
+platforms:
+  - android
+placeholders:
+  - name: editor
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "مفتوح في {editor} على {device}"
+  cs: "Otevřeno v {editor} na {device}"
+  de: "In {editor} auf {device} geöffnet"
+  el: "Ανοιχτό στο {editor} στο {device}"
+  en: "Open in {editor} on {device}"
+  es: "Abierto en {editor} en {device}"
+  es-419: "Abierto en {editor} en {device}"
+  es-MX: "Abierto en {editor} en {device}"
+  fa: "باز در {editor} روی {device}"
+  fr: "Ouvert dans {editor} sur {device}"
+  he: "פתוח ב־{editor} ב־{device}"
+  hi: "{device} पर {editor} में खुला है"
+  id: "Terbuka di {editor} pada {device}"
+  it: "Aperto in {editor} su {device}"
+  ja: "{device} の {editor} で開いています"
+  ko: "{device}의 {editor}에서 열려 있음"
+  nl: "Geopend in {editor} op {device}"
+  pl: "Otwarte w {editor} na {device}"
+  pt: "Aberto em {editor} em {device}"
+  pt-BR: "Aberto em {editor} em {device}"
+  pt-PT: "Aberto em {editor} em {device}"
+  ru: "Открыт в {editor} на {device}"
+  sv: "Öppen i {editor} på {device}"
+  sw: "Imefunguliwa katika {editor} kwenye {device}"
+  th: "เปิดอยู่ใน {editor} บน {device}"
+  tr: "{device} üzerinde {editor} ile açık"
+  uk: "Відкрито в {editor} на {device}"
+  vi: "Đang mở trong {editor} trên {device}"
+  zh: "已在 {device} 上用 {editor} 打开"
+  zh-HK: "已在 {device} 上以 {editor} 開啟"

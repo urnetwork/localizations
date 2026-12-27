@@ -1,0 +1,40 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): the member an email or the id a name of the rules is signed as."
+source: "{name} stands for {id}"
+platforms:
+  - android
+placeholders:
+  - name: name
+    type: string
+  - name: id
+    type: string
+localizations:
+  ar: "{name} يعني {id}"
+  cs: "{name} znamená {id}"
+  de: "{name} steht für {id}"
+  el: "Το {name} αντιστοιχεί στο {id}"
+  en: "{name} stands for {id}"
+  es: "{name} representa a {id}"
+  es-419: "{name} representa a {id}"
+  es-MX: "{name} representa a {id}"
+  fa: "{name} یعنی {id}"
+  fr: "{name} désigne {id}"
+  he: "{name} הוא {id}"
+  hi: "{name} का मतलब {id} है"
+  id: "{name} berarti {id}"
+  it: "{name} indica {id}"
+  ja: "{name} は {id} を指します"
+  ko: "{name}은(는) {id}입니다"
+  nl: "{name} staat voor {id}"
+  pl: "{name} oznacza {id}"
+  pt: "{name} representa {id}"
+  pt-BR: "{name} representa {id}"
+  pt-PT: "{name} representa {id}"
+  ru: "{name} означает {id}"
+  sv: "{name} står för {id}"
+  sw: "{name} ni {id}"
+  th: "{name} หมายถึง {id}"
+  tr: "{name}, {id} anlamına gelir"
+  uk: "{name} означає {id}"
+  vi: "{name} là {id}"
+  zh: "{name} 代表 {id}"
+  zh-HK: "{name} 代表 {id}"
