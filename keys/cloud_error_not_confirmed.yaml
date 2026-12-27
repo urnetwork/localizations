@@ -1,0 +1,11 @@
+description: "A delete of a cloud machine that asked for the person's key (a fingerprint, a passkey, a security key) and didn't get it."
+source: "Your key wasn’t confirmed, so nothing was deleted."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Your key wasn’t confirmed, so nothing was deleted."
