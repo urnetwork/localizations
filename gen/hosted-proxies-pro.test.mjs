@@ -165,7 +165,8 @@ test("the extension has the apps' words for the trial, its price and a payment o
 		offer_terms_first_year:
 			"{days} days free, then {offer_price} for your first year, then {regular_price}/year. Cancel anytime.",
 		plan_terms_yearly_billed_today: "{yearly_price} billed today, then every year. Cancel anytime.",
-		plan_terms_first_year_price: "{first_year_price} for your first year, then {yearly_price}/year. Cancel anytime.",
+		plan_terms_first_year_billed_today:
+			"{first_year_price} billed today for your first year, then {yearly_price}/year. Cancel anytime.",
 		checking_payment: "Checking payment",
 		payment_confirmation_processing:
 			"We're confirming your payment now. Your plan will update automatically — you don't need to do anything.",
