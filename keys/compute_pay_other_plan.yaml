@@ -1,7 +1,12 @@
 description: "The compute plan sheets (T63 in DESIGN-UI.md), while the payment page for a plan is open in the browser: a row that goes back to the list of plans. It first looks whether the payment is in, and pays for nothing."
 source: "Choose another plan"
 platforms:
+  - android
   - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "اختيار خطة أخرى"
   cs: "Vybrat jiný tarif"

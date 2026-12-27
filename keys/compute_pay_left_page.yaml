@@ -1,7 +1,12 @@
 description: "The compute plan sheets (T63 to T65 in DESIGN-UI.md), over the list of plans or the amount of credit, after the person went back from an open payment page to choose something else. That page still takes money, and the app can’t close it. The person is not known to have paid."
 source: "Close the payment page in your browser, because paying there still counts."
 platforms:
+  - android
   - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "أغلق صفحة الدفع في متصفحك، لأن الدفع هناك لا يزال يُحتسب."
   cs: "Zavřete platební stránku v prohlížeči, protože platba na ní stále platí."

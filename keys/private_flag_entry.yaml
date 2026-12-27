@@ -1,0 +1,13 @@
+description: "One flagged entry of the Team’s record, by its id"
+source: "Entry {id}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: id
+    type: string
+localizations:
+  en: "Entry {id}"
