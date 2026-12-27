@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": not enough free storage on the device"
+source: "There isn’t enough free space on this device."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "There isn’t enough free space on this device."

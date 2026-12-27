@@ -1,0 +1,14 @@
+description: "Settings > Automatic approvals. How many requests the check approved today. {count} is the number"
+source: "Approved today: {count}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Approved today: {count}"

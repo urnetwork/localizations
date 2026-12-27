@@ -1,0 +1,14 @@
+description: "Bridge (BR1 and BR2 in DESIGN-UI.md), the person's own private network: their devices and what runs on them. An enclave is a computer in the cloud whose memory is encrypted, where the person's agents keep working. On an enclave's own page, its row Internet access, whose choices are None, Through URnetwork, an exit of the person's network, and Directly from its provider. Under the row, when the enclave can't be reached, so nobody knows what internet access it has at the moment. The person's last choice is named. way: one of those choices, as the row shows it."
+source: "This enclave isn’t answering. Your choice: {way}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: way
+    type: string
+localizations:
+  en: "This enclave isn’t answering. Your choice: {way}."
