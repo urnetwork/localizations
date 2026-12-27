@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "People in this email: {used}, at most {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الأشخاص في هذه الرسالة: {used}، والحد الأقصى {limit}."
+  cs: "Lidé v tomto e-mailu: {used}, nejvýše {limit}."
+  de: "Personen in dieser E-Mail: {used}, höchstens {limit}."
+  el: "Άτομα σε αυτό το email: {used}, το πολύ {limit}."
+  en: "People in this email: {used}, at most {limit}."
+  es: "Personas en este correo: {used}, como máximo {limit}."
+  es-419: "Personas en este correo: {used}, como máximo {limit}."
+  es-MX: "Personas en este correo: {used}, como máximo {limit}."
+  fa: "افراد در این ایمیل: {used}، حداکثر {limit}."
+  fr: "Personnes dans cet e-mail : {used}, {limit} au maximum."
+  he: "אנשים בהודעה הזו: {used}, לכל היותר {limit}."
+  hi: "इस ईमेल में लोग: {used}, ज़्यादा से ज़्यादा {limit}।"
+  id: "Orang di email ini: {used}, paling banyak {limit}."
+  it: "Persone in questa e-mail: {used}, al massimo {limit}."
+  ja: "このメールの宛先：{used}人（最大{limit}人）。"
+  ko: "이 이메일의 받는 사람: {used}명, 최대 {limit}명."
+  nl: "Personen in deze e-mail: {used}, hoogstens {limit}."
+  pl: "Osoby w tym e-mailu: {used}, najwyżej {limit}."
+  pt: "Pessoas neste e-mail: {used}, no máximo {limit}."
+  pt-BR: "Pessoas neste e-mail: {used}, no máximo {limit}."
+  pt-PT: "Pessoas neste e-mail: {used}, no máximo {limit}."
+  ru: "Адресатов в этом письме: {used}, не больше {limit}."
+  sv: "Personer i det här mejlet: {used}, högst {limit}."
+  sw: "Watu katika barua pepe hii: {used}, wasizidi {limit}."
+  th: "จำนวนคนในอีเมลนี้: {used} สูงสุด {limit}"
+  tr: "Bu e-postadaki kişiler: {used}, en fazla {limit}."
+  uk: "Адресатів у цьому листі: {used}, не більше {limit}."
+  vi: "Số người trong email này: {used}, tối đa {limit}."
+  zh: "此邮件的收件人数：{used}，最多 {limit}。"
+  zh-HK: "此電郵的收件人數：{used}，最多 {limit}。"

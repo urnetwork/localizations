@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are numbers of devices. A device counts once, with everything that runs on it."
+source: "Devices connected: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الأجهزة المتصلة: {used} من {limit}."
+  cs: "Připojená zařízení: {used} z {limit}."
+  de: "Verbundene Geräte: {used} von {limit}."
+  el: "Συνδεδεμένες συσκευές: {used} από {limit}."
+  en: "Devices connected: {used} of {limit}."
+  es: "Dispositivos conectados: {used} de {limit}."
+  es-419: "Dispositivos conectados: {used} de {limit}."
+  es-MX: "Dispositivos conectados: {used} de {limit}."
+  fa: "دستگاه‌های متصل: {used} از {limit}."
+  fr: "Appareils connectés : {used} sur {limit}."
+  he: "מכשירים מחוברים: {used} מתוך {limit}."
+  hi: "कनेक्ट डिवाइस: {limit} में से {used}।"
+  id: "Perangkat terhubung: {used} dari {limit}."
+  it: "Dispositivi collegati: {used} di {limit}."
+  ja: "接続中のデバイス：{limit}台中{used}台。"
+  ko: "연결된 기기: {limit}대 중 {used}대."
+  nl: "Verbonden apparaten: {used} van {limit}."
+  pl: "Połączone urządzenia: {used} z {limit}."
+  pt: "Dispositivos ligados: {used} de {limit}."
+  pt-BR: "Dispositivos conectados: {used} de {limit}."
+  pt-PT: "Dispositivos ligados: {used} de {limit}."
+  ru: "Подключённые устройства: {used} из {limit}."
+  sv: "Anslutna enheter: {used} av {limit}."
+  sw: "Vifaa vilivyounganishwa: {used} kati ya {limit}."
+  th: "อุปกรณ์ที่เชื่อมต่อ: {used} จาก {limit}"
+  tr: "Bağlı cihazlar: {used} / {limit}."
+  uk: "Підключені пристрої: {used} з {limit}."
+  vi: "Thiết bị đang kết nối: {used} trên {limit}."
+  zh: "已连接的设备：{used}/{limit}。"
+  zh-HK: "已連接的裝置：{used}/{limit}。"

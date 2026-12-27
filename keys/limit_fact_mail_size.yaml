@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are sizes, such as 9.8 MB."
+source: "Size of this email: {used}, at most {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "حجم هذه الرسالة: {used}، والحد الأقصى {limit}."
+  cs: "Velikost tohoto e-mailu: {used}, nejvýše {limit}."
+  de: "Größe dieser E-Mail: {used}, höchstens {limit}."
+  el: "Μέγεθος αυτού του email: {used}, το πολύ {limit}."
+  en: "Size of this email: {used}, at most {limit}."
+  es: "Tamaño de este correo: {used}, como máximo {limit}."
+  es-419: "Tamaño de este correo: {used}, como máximo {limit}."
+  es-MX: "Tamaño de este correo: {used}, como máximo {limit}."
+  fa: "اندازهٔ این ایمیل: {used}، حداکثر {limit}."
+  fr: "Taille de cet e-mail : {used}, {limit} au maximum."
+  he: "גודל ההודעה הזו: {used}, לכל היותר {limit}."
+  hi: "इस ईमेल का आकार: {used}, ज़्यादा से ज़्यादा {limit}।"
+  id: "Ukuran email ini: {used}, paling besar {limit}."
+  it: "Dimensione di questa e-mail: {used}, al massimo {limit}."
+  ja: "このメールのサイズ：{used}（最大{limit}）。"
+  ko: "이 이메일의 크기: {used}, 최대 {limit}."
+  nl: "Grootte van deze e-mail: {used}, hoogstens {limit}."
+  pl: "Rozmiar tego e-maila: {used}, najwyżej {limit}."
+  pt: "Tamanho deste e-mail: {used}, no máximo {limit}."
+  pt-BR: "Tamanho deste e-mail: {used}, no máximo {limit}."
+  pt-PT: "Tamanho deste e-mail: {used}, no máximo {limit}."
+  ru: "Размер этого письма: {used}, не больше {limit}."
+  sv: "Mejlets storlek: {used}, högst {limit}."
+  sw: "Ukubwa wa barua pepe hii: {used}, usizidi {limit}."
+  th: "ขนาดของอีเมลนี้: {used} สูงสุด {limit}"
+  tr: "Bu e-postanın boyutu: {used}, en fazla {limit}."
+  uk: "Розмір цього листа: {used}, не більше {limit}."
+  vi: "Kích thước email này: {used}, tối đa {limit}."
+  zh: "此邮件的大小：{used}，最大 {limit}。"
+  zh-HK: "此電郵的大小：{used}，最大 {limit}。"

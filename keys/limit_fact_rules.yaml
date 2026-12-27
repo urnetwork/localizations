@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Rules: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "القواعد: {used} من {limit}."
+  cs: "Pravidla: {used} z {limit}."
+  de: "Regeln: {used} von {limit}."
+  el: "Κανόνες: {used} από {limit}."
+  en: "Rules: {used} of {limit}."
+  es: "Reglas: {used} de {limit}."
+  es-419: "Reglas: {used} de {limit}."
+  es-MX: "Reglas: {used} de {limit}."
+  fa: "قوانین: {used} از {limit}."
+  fr: "Règles : {used} sur {limit}."
+  he: "כללים: {used} מתוך {limit}."
+  hi: "नियम: {limit} में से {used}।"
+  id: "Aturan: {used} dari {limit}."
+  it: "Regole: {used} di {limit}."
+  ja: "ルール：{limit}件中{used}件。"
+  ko: "규칙: {limit}개 중 {used}개."
+  nl: "Regels: {used} van {limit}."
+  pl: "Reguły: {used} z {limit}."
+  pt: "Regras: {used} de {limit}."
+  pt-BR: "Regras: {used} de {limit}."
+  pt-PT: "Regras: {used} de {limit}."
+  ru: "Правила: {used} из {limit}."
+  sv: "Regler: {used} av {limit}."
+  sw: "Kanuni: {used} kati ya {limit}."
+  th: "กฎ: {used} จาก {limit}"
+  tr: "Kurallar: {used} / {limit}."
+  uk: "Правила: {used} з {limit}."
+  vi: "Quy tắc: {used} trên {limit}."
+  zh: "规则：{used}/{limit}。"
+  zh-HK: "規則：{used}/{limit}。"
