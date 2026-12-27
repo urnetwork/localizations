@@ -1,0 +1,11 @@
+description: "Under \"Sign out?\", in place of sign_out_unsaved_changes: the app couldn't count them, or not all of them. Never say that nothing is lost."
+source: "Changes that aren’t in your storage yet couldn’t be counted. Signing out deletes them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Changes that aren’t in your storage yet couldn’t be counted. Signing out deletes them."

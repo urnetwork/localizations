@@ -1,5 +1,5 @@
 description: "Sign-in through a Team’s own identity provider. The provider confirmed the person, and they have to sign in to their URnetwork account once, or make one. {team} is the Team’s name."
-source: "{team} confirmed your work account"
+source: "%@ confirmed your work account"
 platforms:
   - linux
   - android

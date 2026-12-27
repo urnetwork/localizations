@@ -1,0 +1,13 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): after unsent_save_both or unsent_save_one. {folder} is the folder’s name."
+source: "Saved in {folder}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: folder
+    type: string
+localizations:
+  en: "Saved in {folder}"

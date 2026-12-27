@@ -1,0 +1,14 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): after bot_file_copy (Save mine as a copy). {name} is the new file’s name."
+source: "Your version is now beside it, as {name}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Your version is now beside it, as {name}."
