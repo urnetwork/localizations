@@ -1,0 +1,40 @@
+description: "Settings > Approvals > Lasting approvals (owner decision 1277): everything the person allowed for longer than one time, on any of their devices, each with a button that takes it back. Under the question, for mail from one device to a domain whose mail server can’t be authenticated."
+source: "Mail to this domain is sent only when its mail server can be authenticated."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "لن يُرسَل البريد إلى هذا النطاق إلا إذا أمكن التحقق من هوية خادم بريده."
+  cs: "Pošta na tuto doménu se odešle, jen když půjde ověřit její poštovní server."
+  de: "E-Mails an diese Domain werden nur noch gesendet, wenn sich ihr Mailserver authentifizieren lässt."
+  el: "Η αλληλογραφία προς αυτόν τον τομέα στέλνεται μόνο όταν ο διακομιστής αλληλογραφίας του μπορεί να πιστοποιηθεί."
+  en: "Mail to this domain is sent only when its mail server can be authenticated."
+  es: "El correo a este dominio solo se envía si su servidor de correo se puede autenticar."
+  es-419: "El correo a este dominio solo se envía si su servidor de correo se puede autenticar."
+  es-MX: "El correo a este dominio solo se envía si su servidor de correo se puede autenticar."
+  fa: "ایمیل به این دامنه فقط وقتی فرستاده می‌شود که هویت سرور ایمیلش قابل تأیید باشد."
+  fr: "Le courrier vers ce domaine n’est envoyé que si son serveur de messagerie peut être authentifié."
+  he: "דואר לדומיין הזה יישלח רק כשאפשר לאמת את שרת הדואר שלו."
+  hi: "इस डोमेन को मेल तभी भेजा जाएगा, जब उसके मेल सर्वर की पहचान जाँची जा सके।"
+  id: "Email ke domain ini hanya dikirim jika server emailnya dapat diautentikasi."
+  it: "La posta verso questo dominio viene inviata solo se il suo server di posta può essere autenticato."
+  ja: "このドメインへのメールは、メールサーバーを認証できる場合にのみ送信されます。"
+  ko: "이 도메인으로 보내는 메일은 메일 서버를 인증할 수 있을 때만 전송됩니다."
+  nl: "Mail naar dit domein wordt alleen verstuurd als de mailserver te verifiëren is."
+  pl: "Poczta do tej domeny jest wysyłana tylko wtedy, gdy można uwierzytelnić jej serwer pocztowy."
+  pt: "O correio para este domínio só é enviado se o servidor de correio puder ser autenticado."
+  pt-BR: "Os e-mails para este domínio só são enviados se o servidor de e-mail puder ser autenticado."
+  pt-PT: "O correio para este domínio só é enviado se o servidor de correio puder ser autenticado."
+  ru: "Почта на этот домен отправляется, только если подлинность его почтового сервера можно проверить."
+  sv: "E-post till den här domänen skickas bara när dess e-postserver kan autentiseras."
+  sw: "Barua pepe kwa kikoa hiki hutumwa tu seva yake ya barua pepe inapoweza kuthibitishwa."
+  th: "อีเมลถึงโดเมนนี้จะส่งก็ต่อเมื่อยืนยันตัวตนเซิร์ฟเวอร์อีเมลของโดเมนได้"
+  tr: "Bu alan adına e-posta, yalnızca posta sunucusu doğrulanabildiğinde gönderilir."
+  uk: "Пошта на цей домен надсилається, лише якщо справжність його поштового сервера можна перевірити."
+  vi: "Thư đến tên miền này chỉ được gửi khi xác thực được máy chủ thư của miền."
+  zh: "只有在能够验证该域名的邮件服务器的身份时，才会向其发送邮件。"
+  zh-HK: "只有在能夠驗證該網域的郵件伺服器的身分時，才會向其傳送郵件。"
