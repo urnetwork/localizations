@@ -1,7 +1,6 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. After the person deleted an item there, a card offers to erase their own record of it too, which their devices keep sealed in their vault. A part of the record was sealed so that this device could not read it, so it could not tell that it belongs to the item and left it."
 source: "This device couldn't read some entries, so they are still in your vault."
 platforms:
-  - android
   - linux
 localizations:
   ar: "تعذّر على هذا الجهاز قراءة بعض المدخلات، فبقيت في خزنتك."
