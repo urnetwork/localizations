@@ -1,0 +1,11 @@
+description: "The Spam folder and a message in it, in Burner (B20 in DESIGN-UI.md). A report to the sender’s mail provider waits until the person approves it under Pending approvals. After that they choose Report spam once more."
+source: "This report waits for your approval. Approve it, then choose Report spam again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This report waits for your approval. Approve it, then choose Report spam again."
