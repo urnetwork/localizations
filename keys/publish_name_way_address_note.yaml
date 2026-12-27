@@ -1,0 +1,14 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under the choice A and AAAA records. host is a web address such as www.example.com."
+source: "Only you can get certificates for {host}. If our addresses change, you set the records again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  en: "Only you can get certificates for {host}. If our addresses change, you set the records again."
