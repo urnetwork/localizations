@@ -1,0 +1,14 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). The question before a stopped branch is set back. {branch} is its name."
+source: "Set {branch} back?"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: branch
+    type: string
+localizations:
+  en: "Set {branch} back?"
