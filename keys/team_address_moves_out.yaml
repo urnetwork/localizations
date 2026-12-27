@@ -1,0 +1,16 @@
+description: "As team_address_moves_to, for a device that belongs in no role's range."
+source: "From {address} into the range for devices without a role, {range}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+  - name: range
+    type: string
+localizations:
+  en: "From {address} into the range for devices without a role, {range}"

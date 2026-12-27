@@ -1,0 +1,11 @@
+description: "As inbox_keys_moved_waiting: another device can sign for it (SidecarInboxKeysOthers)."
+source: "Another device that manages it signs for what was moved into it, by itself, once it’s online. Until then, devices that start or join later can’t read what was moved."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Another device that manages it signs for what was moved into it, by itself, once it’s online. Until then, devices that start or join later can’t read what was moved."

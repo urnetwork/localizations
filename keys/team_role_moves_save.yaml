@@ -1,7 +1,12 @@
 description: "Android Account, Team, a team’s own roles (TM5, TM6): before a save that turns address moves on for the team."
 source: "From this save on, a device’s address moves with its first role. This can’t be turned off again."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "ابتداءً من هذا الحفظ، يتغيّر عنوان الجهاز مع دوره الأول. لا يمكن إيقاف ذلك مرة أخرى."
   cs: "Od tohoto uložení se adresa zařízení mění s jeho první rolí. Tohle už nejde vypnout."

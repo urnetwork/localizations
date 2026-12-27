@@ -1,7 +1,12 @@
 description: "Android Account, Team, a team’s own roles (TM5, TM6): after the listed devices to update, where there are more."
 source: "And more"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "والمزيد"
   cs: "A další"

@@ -1,0 +1,14 @@
+description: "Under the plan that is paid, after compute_monthly_app_store or compute_monthly_google_play: the name of the device whose store account pays for it, since the store changes the plan there alone (paid_device_name)."
+source: "You change it on {device}."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "You change it on {device}."

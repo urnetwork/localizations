@@ -1,0 +1,11 @@
+description: "As inbox_keys_moved_waiting: this device doesn't read the project (SidecarInboxKeysUnread)."
+source: "Nobody who stays manages it, and this device doesn’t read it, so it can’t tell whether something was moved into it. Ask somebody who reads it first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Nobody who stays manages it, and this device doesn’t read it, so it can’t tell whether something was moved into it. Ask somebody who reads it first."
