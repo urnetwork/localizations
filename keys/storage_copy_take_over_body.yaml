@@ -1,0 +1,16 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question's first line, under storage_copy_take_over_title. {old} is the lost device, which is removed from the network"
+source: "{device} keeps your network’s storage from now on, and {old} loses its access to your network."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: old
+    type: string
+localizations:
+  en: "{device} keeps your network’s storage from now on, and {old} loses its access to your network."

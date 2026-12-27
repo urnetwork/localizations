@@ -1,0 +1,16 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. Before the yes: a folder of that name is there already"
+source: "{name} will be called {new_name}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: new_name
+    type: string
+localizations:
+  en: "{name} will be called {new_name}."

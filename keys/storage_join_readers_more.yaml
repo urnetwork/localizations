@@ -1,0 +1,22 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. The same with more people than the three that are named"
+source: "{people} and {count} more people could read {name} in your network’s storage. They can’t now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: people
+    type: string
+  - name: name
+    type: string
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{people} and {count} more person could read {name} in your network’s storage. They can’t now."
+    other: "{people} and {count} more people could read {name} in your network’s storage. They can’t now."

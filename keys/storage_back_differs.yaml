@@ -1,0 +1,18 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. Under the name of a repository or mailbox"
+source: "{count} files differ"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} file differs"
+    other: "{count} files differ"

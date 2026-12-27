@@ -1,0 +1,18 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question, above the names of the repositories that this copy doesn't have"
+source: "{count} repositories aren’t in this copy. If you use the copy, they’re gone."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} repository isn’t in this copy. If you use the copy, it’s gone."
+    other: "{count} repositories aren’t in this copy. If you use the copy, they’re gone."
