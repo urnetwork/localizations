@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "لم يُحتفظ بالملاحظات والإعدادات من {device}، لأن إزالة أخرى له سبقت."
+  cs: "Poznámky a nastavení ze zařízení {device} nezůstaly, protože ho dřív odebral někdo jiný."
+  de: "Die Notizen und Einstellungen von {device} wurden nicht behalten, weil es vorher schon anderswo entfernt wurde."
+  el: "Οι σημειώσεις και οι ρυθμίσεις από τη συσκευή {device} δεν διατηρήθηκαν, επειδή προηγήθηκε άλλη αφαίρεσή της."
   en: "The notes and settings from {device} weren’t kept, because another removal of it came first."
+  es: "Las notas y los ajustes de {device} no se conservaron, porque antes se quitó de otra forma."
+  es-419: "Las notas y la configuración de {device} no se conservaron, porque antes se quitó de otra forma."
+  es-MX: "Las notas y la configuración de {device} no se conservaron, porque antes se quitó de otra forma."
+  fa: "یادداشت‌ها و تنظیمات {device} نگه داشته نشد، چون پیش‌تر حذف دیگری برای آن انجام شده بود."
+  fr: "Les notes et les paramètres de {device} n’ont pas été gardés, car une autre suppression de cet appareil est passée avant."
+  he: "ההערות וההגדרות מ־{device} לא נשמרו, כי הסרה אחרת שלו קדמה."
+  hi: "{device} के नोट्स और सेटिंग नहीं रखे गए, क्योंकि इसे पहले ही कहीं और से हटाया जा चुका था।"
+  id: "Catatan dan pengaturan dari {device} tidak disimpan, karena penghapusan lain atas perangkat itu lebih dulu."
+  it: "Le note e le impostazioni di {device} non sono state conservate, perché un’altra sua rimozione è arrivata prima."
+  ja: "{device} のメモと設定は残されませんでした。先に別の操作でこのデバイスが削除されたためです。"
+  ko: "{device}의 메모와 설정을 보관하지 않았습니다. 이 기기가 먼저 다른 곳에서 삭제되었기 때문입니다."
   nl: "De notities en instellingen van {device} zijn niet behouden, omdat het apparaat al eerder op een andere manier werd verwijderd."
   pl: "Notatek i ustawień z urządzenia {device} nie zachowano, ponieważ wcześniej wykonano inne jego usunięcie."
   pt: "As notas e configurações de {device} não foram mantidas, porque outra remoção do dispositivo aconteceu primeiro."

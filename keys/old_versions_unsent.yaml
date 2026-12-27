@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا توجد تغييرات على ملفات محذوفة لم تصل إلى تخزينك."
+    one: "سيُحذف أيضًا تغيير واحد على ملف محذوف أُجري على هذا الجهاز ولم يصل قط إلى تخزينك. لا يوجد على أي جهاز آخر."
+    two: "سيُحذف أيضًا تغييران على ملفات محذوفة أُجريا على هذا الجهاز ولم يصلا قط إلى تخزينك. لا يوجدان على أي جهاز آخر."
+    few: "ستُحذف أيضًا {count} تغييرات على ملفات محذوفة أُجريت على هذا الجهاز ولم تصل قط إلى تخزينك. لا توجد على أي جهاز آخر."
+    many: "سيُحذف أيضًا {count} تغييرًا على ملفات محذوفة أُجريت على هذا الجهاز ولم تصل قط إلى تخزينك. لا توجد على أي جهاز آخر."
+    other: "سيُحذف أيضًا {count} تغيير على ملفات محذوفة أُجريت على هذا الجهاز ولم تصل قط إلى تخزينك. لا توجد على أي جهاز آخر."
+  cs:
+    one: "Zmizí i {count} změna smazaného souboru, která vznikla na tomto zařízení a nikdy se nedostala do vašeho úložiště. Žádné jiné zařízení ji nemá."
+    few: "Zmizí i {count} změny smazaných souborů, které vznikly na tomto zařízení a nikdy se nedostaly do vašeho úložiště. Žádné jiné zařízení je nemá."
+    many: "Zmizí i {count} změny smazaných souborů, které vznikly na tomto zařízení a nikdy se nedostaly do vašeho úložiště. Žádné jiné zařízení je nemá."
+    other: "Zmizí i {count} změn smazaných souborů, které vznikly na tomto zařízení a nikdy se nedostaly do vašeho úložiště. Žádné jiné zařízení je nemá."
+  de:
+    one: "{count} Änderung an einer gelöschten Datei, die auf diesem Gerät gemacht wurde und nie in deinen Speicher kam, geht mit verloren. Kein anderes Gerät hat sie."
+    other: "{count} Änderungen an gelöschten Dateien, die auf diesem Gerät gemacht wurden und nie in deinen Speicher kamen, gehen mit verloren. Kein anderes Gerät hat sie."
+  el:
+    one: "Χάνεται και {count} αλλαγή σε διαγραμμένο αρχείο που έγινε σε αυτή τη συσκευή και δεν έφτασε ποτέ στον χώρο αποθήκευσής σας. Καμία άλλη συσκευή δεν την έχει."
+    other: "Χάνονται και {count} αλλαγές σε διαγραμμένα αρχεία που έγιναν σε αυτή τη συσκευή και δεν έφτασαν ποτέ στον χώρο αποθήκευσής σας. Καμία άλλη συσκευή δεν τις έχει."
   en:
     one: "{count} change to a deleted file that was made on this device and never got into your storage goes too. No other device has it."
     other: "{count} changes to deleted files that were made on this device and never got into your storage go too. No other device has them."
+  es:
+    one: "También se pierde {count} cambio en un archivo eliminado que se hizo en este dispositivo y nunca llegó a tu almacenamiento. Ningún otro dispositivo lo tiene."
+    other: "También se pierden {count} cambios en archivos eliminados que se hicieron en este dispositivo y nunca llegaron a tu almacenamiento. Ningún otro dispositivo los tiene."
+  es-419:
+    one: "También se pierde {count} cambio en un archivo eliminado que se hizo en este dispositivo y nunca llegó a tu almacenamiento. Ningún otro dispositivo lo tiene."
+    other: "También se pierden {count} cambios en archivos eliminados que se hicieron en este dispositivo y nunca llegaron a tu almacenamiento. Ningún otro dispositivo los tiene."
+  es-MX:
+    one: "También se pierde {count} cambio en un archivo eliminado que se hizo en este dispositivo y nunca llegó a tu almacenamiento. Ningún otro dispositivo lo tiene."
+    other: "También se pierden {count} cambios en archivos eliminados que se hicieron en este dispositivo y nunca llegaron a tu almacenamiento. Ningún otro dispositivo los tiene."
+  fa:
+    one: "{count} تغییر در فایلی حذف‌شده که روی این دستگاه انجام شده و هرگز به فضای ذخیره‌سازی شما نرسیده هم از بین می‌رود. هیچ دستگاه دیگری آن را ندارد."
+    other: "{count} تغییر در فایل‌های حذف‌شده که روی این دستگاه انجام شده و هرگز به فضای ذخیره‌سازی شما نرسیده‌اند هم از بین می‌روند. هیچ دستگاه دیگری آن‌ها را ندارد."
+  fr:
+    one: "{count} modification d’un fichier supprimé, faite sur cet appareil et jamais arrivée dans votre stockage, disparaît aussi. Aucun autre appareil ne l’a."
+    other: "{count} modifications de fichiers supprimés, faites sur cet appareil et jamais arrivées dans votre stockage, disparaissent aussi. Aucun autre appareil ne les a."
+  he:
+    one: "יימחק גם שינוי אחד בקובץ שנמחק, שנעשה במכשיר הזה ומעולם לא הגיע לאחסון שלך. הוא לא נמצא בשום מכשיר אחר."
+    two: "יימחקו גם שני שינויים בקבצים שנמחקו, שנעשו במכשיר הזה ומעולם לא הגיעו לאחסון שלך. הם לא נמצאים בשום מכשיר אחר."
+    many: "יימחקו גם {count} שינויים בקבצים שנמחקו, שנעשו במכשיר הזה ומעולם לא הגיעו לאחסון שלך. הם לא נמצאים בשום מכשיר אחר."
+    other: "יימחקו גם {count} שינויים בקבצים שנמחקו, שנעשו במכשיר הזה ומעולם לא הגיעו לאחסון שלך. הם לא נמצאים בשום מכשיר אחר."
+  hi:
+    one: "मिटाई गई फ़ाइल में किया गया {count} बदलाव भी मिट जाएगा, जो इस डिवाइस पर हुआ था और आपके स्टोरेज में कभी नहीं पहुँचा। यह किसी और डिवाइस पर नहीं है।"
+    other: "मिटाई गई फ़ाइलों में किए गए {count} बदलाव भी मिट जाएँगे, जो इस डिवाइस पर हुए थे और आपके स्टोरेज में कभी नहीं पहुँचे। ये किसी और डिवाइस पर नहीं हैं।"
+  id:
+    other: "{count} perubahan pada file yang dihapus, yang dibuat di perangkat ini dan tidak pernah masuk ke penyimpanan Anda, juga hilang. Tidak ada perangkat lain yang memilikinya."
+  it:
+    one: "Va persa anche {count} modifica a un file eliminato, fatta su questo dispositivo e mai arrivata nel tuo spazio di archiviazione. Nessun altro dispositivo ce l’ha."
+    other: "Vanno perse anche {count} modifiche a file eliminati, fatte su questo dispositivo e mai arrivate nel tuo spazio di archiviazione. Nessun altro dispositivo le ha."
+  ja:
+    other: "削除済みのファイルへの変更 {count} 件も失われます。このデバイスで行われ、ストレージに保存されなかったもので、ほかのデバイスにはありません。"
+  ko:
+    other: "이 기기에서 삭제된 파일에 변경했지만 저장 공간에 들어가지 못한 {count}개도 사라집니다. 다른 기기에는 없습니다."
   nl:
     one: "{count} wijziging aan een verwijderd bestand die op dit apparaat is gemaakt en nooit in je opslag is gekomen, verdwijnt ook. Geen ander apparaat heeft die."
     other: "{count} wijzigingen aan verwijderde bestanden die op dit apparaat zijn gemaakt en nooit in je opslag zijn gekomen, verdwijnen ook. Geen ander apparaat heeft ze."

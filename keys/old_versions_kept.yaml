@@ -11,7 +11,22 @@ placeholders:
   - name: size
     type: string
 localizations:
+  ar: "يبقى {size} في التخزين، لكن لا يمكن فتحه منه."
+  cs: "{size} zůstává v úložišti, ale nejde to odtud otevřít."
+  de: "{size} bleiben im Speicher, lassen sich dort aber nicht öffnen."
+  el: "{size} μένουν στον χώρο αποθήκευσης, αλλά δεν μπορούν να ανοιχτούν από εκεί."
   en: "{size} stays in storage, but can’t be opened from there."
+  es: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  es-419: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  es-MX: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  fa: "{size} در فضای ذخیره‌سازی می‌ماند، اما از آنجا باز نمی‌شود."
+  fr: "{size} restent dans le stockage, mais ne peuvent pas y être ouverts."
+  he: "{size} נשארים באחסון, אבל אי אפשר לפתוח אותם משם."
+  hi: "{size} स्टोरेज में रहता है, पर वहाँ से खोला नहीं जा सकता।"
+  id: "{size} tetap di penyimpanan, tetapi tidak dapat dibuka dari sana."
+  it: "{size} restano nello spazio di archiviazione, ma da lì non si possono aprire."
+  ja: "{size} はストレージに残りますが、そこから開くことはできません。"
+  ko: "{size}이(가) 저장 공간에 남지만 거기에서 열 수는 없습니다."
   nl: "{size} blijft in de opslag, maar kan daar niet worden geopend."
   pl: "{size} pozostaje w przestrzeni, ale nie można tego stamtąd otworzyć."
   pt: "{size} ficam no armazenamento, mas não podem ser abertos a partir dele."

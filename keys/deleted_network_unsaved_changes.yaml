@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا توجد تغييرات هنا غير محفوظة في مكان آخر."
+    one: "تغيير واحد أُجري هنا غير محفوظ في أي مكان آخر. سيُحذف أيضًا."
+    two: "تغييران أُجريا هنا غير محفوظين في أي مكان آخر. سيُحذفان أيضًا."
+    few: "{count} تغييرات أُجريت هنا غير محفوظة في أي مكان آخر. ستُحذف أيضًا."
+    many: "{count} تغييرًا أُجريت هنا غير محفوظة في أي مكان آخر. ستُحذف أيضًا."
+    other: "{count} تغيير أُجريت هنا غير محفوظة في أي مكان آخر. ستُحذف أيضًا."
+  cs:
+    one: "{count} zdejší změna není uložená nikde jinde. Zmizí taky."
+    few: "{count} zdejší změny nejsou uložené nikde jinde. Zmizí taky."
+    many: "{count} zdejší změny není uloženo nikde jinde. Zmizí taky."
+    other: "{count} zdejších změn není uloženo nikde jinde. Zmizí taky."
+  de:
+    one: "{count} Änderung von hier ist nirgendwo sonst gespeichert. Sie geht mit verloren."
+    other: "{count} Änderungen von hier sind nirgendwo sonst gespeichert. Sie gehen mit verloren."
+  el:
+    one: "{count} αλλαγή που έγινε εδώ δεν έχει αποθηκευτεί πουθενά αλλού. Θα χαθεί κι αυτή."
+    other: "{count} αλλαγές που έγιναν εδώ δεν έχουν αποθηκευτεί πουθενά αλλού. Θα χαθούν κι αυτές."
   en:
     one: "{count} change made here isn’t saved anywhere else. It goes too."
     other: "{count} changes made here aren’t saved anywhere else. They go too."
+  es:
+    one: "{count} cambio hecho aquí no está guardado en ningún otro sitio. También se pierde."
+    other: "{count} cambios hechos aquí no están guardados en ningún otro sitio. También se pierden."
+  es-419:
+    one: "{count} cambio hecho aquí no está guardado en ningún otro lugar. También se pierde."
+    other: "{count} cambios hechos aquí no están guardados en ningún otro lugar. También se pierden."
+  es-MX:
+    one: "{count} cambio hecho aquí no está guardado en ningún otro lugar. También se pierde."
+    other: "{count} cambios hechos aquí no están guardados en ningún otro lugar. También se pierden."
+  fa:
+    one: "{count} تغییر که اینجا انجام شده جای دیگری ذخیره نشده است. آن هم از بین می‌رود."
+    other: "{count} تغییر که اینجا انجام شده جای دیگری ذخیره نشده‌اند. آن‌ها هم از بین می‌روند."
+  fr:
+    one: "{count} modification faite ici n’est enregistrée nulle part ailleurs. Elle disparaît aussi."
+    other: "{count} modifications faites ici ne sont enregistrées nulle part ailleurs. Elles disparaissent aussi."
+  he:
+    one: "שינוי אחד שנעשה כאן לא שמור בשום מקום אחר. גם הוא יימחק."
+    two: "שני שינויים שנעשו כאן לא שמורים בשום מקום אחר. גם הם יימחקו."
+    many: "{count} שינויים שנעשו כאן לא שמורים בשום מקום אחר. גם הם יימחקו."
+    other: "{count} שינויים שנעשו כאן לא שמורים בשום מקום אחר. גם הם יימחקו."
+  hi:
+    one: "यहाँ किया गया {count} बदलाव कहीं और सेव नहीं है। वह भी मिट जाएगा।"
+    other: "यहाँ किए गए {count} बदलाव कहीं और सेव नहीं हैं। वे भी मिट जाएँगे।"
+  id:
+    other: "{count} perubahan yang dibuat di sini tidak tersimpan di tempat lain. Perubahan itu juga hilang."
+  it:
+    one: "{count} modifica fatta qui non è salvata altrove. Va persa anche quella."
+    other: "{count} modifiche fatte qui non sono salvate altrove. Vanno perse anche quelle."
+  ja:
+    other: "ここで行った {count} 件の変更は、ほかの場所に保存されていません。これも失われます。"
+  ko:
+    other: "여기에서 변경한 {count}개가 다른 곳에 저장되어 있지 않습니다. 함께 사라집니다."
   nl:
     one: "{count} wijziging die hier is gemaakt, is nergens anders opgeslagen. Die verdwijnt ook."
     other: "{count} wijzigingen die hier zijn gemaakt, zijn nergens anders opgeslagen. Die verdwijnen ook."

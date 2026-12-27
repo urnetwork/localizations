@@ -11,7 +11,22 @@ placeholders:
   - name: size
     type: string
 localizations:
+  ar: "تستخدم إصدارات باقية {size} أيضًا، لذا لا تتوفر هذه المساحة."
+  cs: "{size} používají i verze, které zůstávají, takže se to místo neuvolní."
+  de: "{size} werden auch von Versionen genutzt, die bleiben, und daher nicht frei."
+  el: "{size} χρησιμοποιούνται και από εκδόσεις που μένουν, οπότε δεν ελευθερώνονται."
   en: "{size} is also used by versions that stay, so it isn’t freed."
+  es: "{size} también los usan versiones que se quedan, así que no se liberan."
+  es-419: "{size} también los usan versiones que se quedan, así que no se liberan."
+  es-MX: "{size} también los usan versiones que se quedan, así que no se liberan."
+  fa: "نسخه‌هایی که می‌مانند هم از {size} استفاده می‌کنند، پس آزاد نمی‌شود."
+  fr: "{size} servent aussi à des versions qui restent, et ne sont donc pas libérés."
+  he: "{size} משמשים גם גרסאות שנשארות, ולכן לא מתפנים."
+  hi: "{size} उन संस्करणों में भी इस्तेमाल होता है जो रहते हैं, इसलिए यह खाली नहीं होता।"
+  id: "{size} juga dipakai oleh versi yang tetap ada, jadi tidak dikosongkan."
+  it: "{size} sono usati anche da versioni che restano, quindi non si liberano."
+  ja: "{size} は残るバージョンでも使われているため、解放されません。"
+  ko: "{size}은(는) 남는 버전에서도 사용하므로 비워지지 않습니다."
   nl: "{size} wordt ook gebruikt door versies die blijven, dus dat komt niet vrij."
   pl: "{size} jest używane także przez wersje, które pozostają, więc się nie zwolni."
   pt: "{size} também são usados por versões que ficam, por isso não são libertados."

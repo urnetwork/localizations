@@ -11,7 +11,22 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "حذفه وكيل على هذا الجهاز، {date}"
+  cs: "Smazal agent na tomto zařízení, {date}"
+  de: "Von einem Agenten auf diesem Gerät gelöscht, {date}"
+  el: "Διαγράφηκε από πράκτορα σε αυτή τη συσκευή, {date}"
   en: "Deleted by an agent on this device, {date}"
+  es: "Eliminado por un agente en este dispositivo, {date}"
+  es-419: "Eliminado por un agente en este dispositivo, {date}"
+  es-MX: "Eliminado por un agente en este dispositivo, {date}"
+  fa: "عاملی روی این دستگاه حذفش کرد، {date}"
+  fr: "Supprimé par un agent sur cet appareil, {date}"
+  he: "נמחק על ידי סוכן במכשיר הזה, {date}"
+  hi: "इस डिवाइस पर एक एजेंट ने मिटाई, {date}"
+  id: "Dihapus oleh agen di perangkat ini, {date}"
+  it: "Eliminato da un agente su questo dispositivo, {date}"
+  ja: "このデバイスのエージェントが削除、{date}"
+  ko: "이 기기의 에이전트가 삭제함, {date}"
   nl: "Verwijderd door een agent op dit apparaat, {date}"
   pl: "Usunięte przez agenta na tym urządzeniu, {date}"
   pt: "Eliminado por um agente neste dispositivo, {date}"

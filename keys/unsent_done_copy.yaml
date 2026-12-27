@@ -11,7 +11,22 @@ placeholders:
   - name: name
     type: string
 localizations:
+  ar: "أصبحت نسختك الآن بجانبه باسم {name}."
+  cs: "Vaše verze je teď vedle něj pod názvem {name}."
+  de: "Deine Fassung liegt jetzt daneben, als {name}."
+  el: "Η δική σας έκδοση βρίσκεται τώρα δίπλα του, ως {name}."
   en: "Your version is now beside it, as {name}."
+  es: "Tu versión está ahora al lado, como {name}."
+  es-419: "Tu versión está ahora al lado, como {name}."
+  es-MX: "Tu versión está ahora al lado, como {name}."
+  fa: "نسخهٔ شما اکنون کنار آن است، با نام {name}."
+  fr: "Votre version est maintenant à côté, sous le nom {name}."
+  he: "הגרסה שלך נמצאת עכשיו לצידו, בשם {name}."
+  hi: "आपका संस्करण अब इसके साथ में है, {name} नाम से।"
+  id: "Versi Anda sekarang ada di sebelahnya, sebagai {name}."
+  it: "La tua versione è ora accanto, come {name}."
+  ja: "自分の版は {name} として隣に保存されました。"
+  ko: "내 버전은 이제 옆에 {name}(으)로 있습니다."
   nl: "Jouw versie staat er nu naast, als {name}."
   pl: "Twoja wersja jest teraz obok, jako {name}."
   pt: "A sua versão está agora ao lado, como {name}."

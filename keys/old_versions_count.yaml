@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا إصدارات قديمة"
+    one: "إصدار قديم واحد"
+    two: "إصداران قديمان"
+    few: "{count} إصدارات قديمة"
+    many: "{count} إصدارًا قديمًا"
+    other: "{count} إصدار قديم"
+  cs:
+    one: "{count} stará verze"
+    few: "{count} staré verze"
+    many: "{count} staré verze"
+    other: "{count} starých verzí"
+  de:
+    one: "{count} alte Version"
+    other: "{count} alte Versionen"
+  el:
+    one: "{count} παλιά έκδοση"
+    other: "{count} παλιές εκδόσεις"
   en:
     one: "{count} old version"
     other: "{count} old versions"
+  es:
+    one: "{count} versión antigua"
+    other: "{count} versiones antiguas"
+  es-419:
+    one: "{count} versión antigua"
+    other: "{count} versiones antiguas"
+  es-MX:
+    one: "{count} versión antigua"
+    other: "{count} versiones antiguas"
+  fa:
+    one: "{count} نسخهٔ قدیمی"
+    other: "{count} نسخهٔ قدیمی"
+  fr:
+    one: "{count} ancienne version"
+    other: "{count} anciennes versions"
+  he:
+    one: "גרסה ישנה אחת"
+    two: "שתי גרסאות ישנות"
+    many: "{count} גרסאות ישנות"
+    other: "{count} גרסאות ישנות"
+  hi:
+    one: "{count} पुराना संस्करण"
+    other: "{count} पुराने संस्करण"
+  id:
+    other: "{count} versi lama"
+  it:
+    one: "{count} vecchia versione"
+    other: "{count} vecchie versioni"
+  ja:
+    other: "古いバージョン {count} 件"
+  ko:
+    other: "이전 버전 {count}개"
   nl:
     one: "{count} oude versie"
     other: "{count} oude versies"

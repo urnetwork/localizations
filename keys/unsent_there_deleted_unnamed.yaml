@@ -11,7 +11,22 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "حُذف على جهاز آخر، {date}"
+  cs: "Smazáno na jiném zařízení, {date}"
+  de: "Auf einem anderen Gerät gelöscht, {date}"
+  el: "Διαγράφηκε σε άλλη συσκευή, {date}"
   en: "Deleted on another device, {date}"
+  es: "Eliminado en otro dispositivo, {date}"
+  es-419: "Eliminado en otro dispositivo, {date}"
+  es-MX: "Eliminado en otro dispositivo, {date}"
+  fa: "روی دستگاه دیگری حذف شد، {date}"
+  fr: "Supprimé sur un autre appareil, {date}"
+  he: "נמחק במכשיר אחר, {date}"
+  hi: "किसी दूसरे डिवाइस पर मिटाई गई, {date}"
+  id: "Dihapus di perangkat lain, {date}"
+  it: "Eliminato su un altro dispositivo, {date}"
+  ja: "別のデバイスで削除、{date}"
+  ko: "다른 기기에서 삭제됨, {date}"
   nl: "Verwijderd op een ander apparaat, {date}"
   pl: "Usunięto na innym urządzeniu, {date}"
   pt: "Eliminado noutro dispositivo, {date}"

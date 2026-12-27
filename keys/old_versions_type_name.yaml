@@ -11,7 +11,22 @@ placeholders:
   - name: name
     type: string
 localizations:
+  ar: "اكتب {name} للتأكيد"
+  cs: "Pro potvrzení napište {name}"
+  de: "Gib zum Bestätigen {name} ein"
+  el: "Πληκτρολογήστε {name} για επιβεβαίωση"
   en: "Type {name} to confirm"
+  es: "Escribe {name} para confirmar"
+  es-419: "Escribe {name} para confirmar"
+  es-MX: "Escribe {name} para confirmar"
+  fa: "برای تأیید، {name} را بنویسید"
+  fr: "Saisissez {name} pour confirmer"
+  he: "הקלידו {name} לאישור"
+  hi: "पुष्टि के लिए {name} लिखें"
+  id: "Ketik {name} untuk mengonfirmasi"
+  it: "Scrivi {name} per confermare"
+  ja: "確認のため {name} と入力してください"
+  ko: "확인하려면 {name}을(를) 입력하세요"
   nl: "Typ {name} om te bevestigen"
   pl: "Wpisz {name}, aby potwierdzić"
   pt: "Escreva {name} para confirmar"

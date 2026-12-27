@@ -11,7 +11,22 @@ placeholders:
   - name: id
     type: string
 localizations:
+  ar: "بلا اسم ({id})"
+  cs: "Bez názvu ({id})"
+  de: "Ohne Namen ({id})"
+  el: "Χωρίς όνομα ({id})"
   en: "Unnamed ({id})"
+  es: "Sin nombre ({id})"
+  es-419: "Sin nombre ({id})"
+  es-MX: "Sin nombre ({id})"
+  fa: "بی‌نام ({id})"
+  fr: "Sans nom ({id})"
+  he: "ללא שם ({id})"
+  hi: "बिना नाम ({id})"
+  id: "Tanpa nama ({id})"
+  it: "Senza nome ({id})"
+  ja: "名前なし ({id})"
+  ko: "이름 없음 ({id})"
   nl: "Naamloos ({id})"
   pl: "Bez nazwy ({id})"
   pt: "Sem nome ({id})"

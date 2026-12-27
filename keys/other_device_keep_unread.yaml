@@ -11,7 +11,22 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "تعذّرت قراءة الملاحظات والإعدادات من {device}، لذا لا يمكن الاحتفاظ بها الآن. حاول مرة أخرى، أو أزله من دونها."
+  cs: "Poznámky a nastavení ze zařízení {device} se nepodařilo načíst, takže si je teď nejde nechat. Zkuste to znovu, nebo ho odeberte bez nich."
+  de: "Die Notizen und Einstellungen von {device} konnten nicht gelesen werden und lassen sich jetzt nicht behalten. Versuche es noch einmal oder entferne es ohne sie."
+  el: "Δεν ήταν δυνατή η ανάγνωση των σημειώσεων και των ρυθμίσεων από τη συσκευή {device}, οπότε δεν μπορούν να διατηρηθούν τώρα. Δοκιμάστε ξανά ή αφαιρέστε την χωρίς αυτές."
   en: "The notes and settings from {device} couldn’t be read, so they can’t be kept now. Try again, or remove it without them."
+  es: "No se pudieron leer las notas y los ajustes de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellos."
+  es-419: "No se pudieron leer las notas y la configuración de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellas."
+  es-MX: "No se pudieron leer las notas y la configuración de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellas."
+  fa: "یادداشت‌ها و تنظیمات {device} خوانده نشد، پس اکنون نمی‌توان نگهشان داشت. دوباره امتحان کنید یا دستگاه را بدون آن‌ها حذف کنید."
+  fr: "Les notes et les paramètres de {device} n’ont pas pu être lus, ils ne peuvent donc pas être gardés maintenant. Réessayez, ou supprimez l’appareil sans eux."
+  he: "לא ניתן היה לקרוא את ההערות וההגדרות מ־{device}, ולכן אי אפשר לשמור אותן כרגע. נסו שוב, או הסירו את המכשיר בלעדיהן."
+  hi: "{device} के नोट्स और सेटिंग पढ़े नहीं जा सके, इसलिए इन्हें अभी नहीं रखा जा सकता। फिर से कोशिश करें, या इनके बिना डिवाइस हटाएँ।"
+  id: "Catatan dan pengaturan dari {device} tidak dapat dibaca, jadi tidak dapat disimpan sekarang. Coba lagi, atau hapus perangkat tanpa itu."
+  it: "Non è stato possibile leggere le note e le impostazioni di {device}, quindi ora non si possono conservare. Riprova o rimuovilo senza."
+  ja: "{device} のメモと設定を読み込めなかったため、今は残せません。もう一度試すか、残さずにデバイスを削除してください。"
+  ko: "{device}의 메모와 설정을 읽을 수 없어 지금은 보관할 수 없습니다. 다시 시도하거나 보관하지 않고 기기를 삭제하세요."
   nl: "De notities en instellingen van {device} konden niet worden gelezen en kunnen dus nu niet worden behouden. Probeer het opnieuw of verwijder het apparaat zonder ze."
   pl: "Nie udało się odczytać notatek i ustawień z urządzenia {device}, więc nie można ich teraz zachować. Spróbuj ponownie albo usuń je bez nich."
   pt: "Não foi possível ler as notas e configurações de {device}, por isso não podem ser mantidas agora. Tente novamente ou remova o dispositivo sem elas."
