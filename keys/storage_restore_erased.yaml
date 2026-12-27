@@ -1,0 +1,11 @@
+description: "Restore from an export (Account > Storage), before the person confirms, right after storage_restore_made: things that were erased after the export was made are in it, so they are there again."
+source: "What was erased since then comes back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "What was erased since then comes back."
