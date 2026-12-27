@@ -1,5 +1,5 @@
 description: "Burner, Mail tools, Spam (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Under the switch, and the question that shows before the first report. Say exactly this: it is what the report does."
-source: "When you report spam that was sent through URnetwork, this device sends URnetwork the message’s headers, never its text or attachments. Headers name the sender, the subject, your address and the servers the message passed through. URnetwork uses them only to find the network that sent the message, then deletes them, your address included. The report is not linked to your account. Reporting is on at first; you can turn it off here."
+source: "When you report spam that was sent through URnetwork, this device sends URnetwork the message’s headers, never its text or attachments. Headers name the sender, the subject, your address and the servers the message passed through. URnetwork uses them only to find the network that sent the message, then deletes them, your address included. The report is not linked to your account. Reporting is on at first; you can turn it off here. If you also turn on reporting to the sender’s provider, that provider gets the whole message and your address."
 platforms:
   - android
   - apple
@@ -8,4 +8,4 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "When you report spam that was sent through URnetwork, this device sends URnetwork the message’s headers, never its text or attachments. Headers name the sender, the subject, your address and the servers the message passed through. URnetwork uses them only to find the network that sent the message, then deletes them, your address included. The report is not linked to your account. Reporting is on at first; you can turn it off here."
+  en: "When you report spam that was sent through URnetwork, this device sends URnetwork the message’s headers, never its text or attachments. Headers name the sender, the subject, your address and the servers the message passed through. URnetwork uses them only to find the network that sent the message, then deletes them, your address included. The report is not linked to your account. Reporting is on at first; you can turn it off here. If you also turn on reporting to the sender’s provider, that provider gets the whole message and your address."
