@@ -2,6 +2,7 @@ description: "Android, the delete-account dialog: one sign-in that deleting the 
 source: "{service} ({account})"
 platforms:
   - android
+  - windows
 placeholders:
   - name: service
     type: string

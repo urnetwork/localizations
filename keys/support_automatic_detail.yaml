@@ -2,6 +2,7 @@ description: "The Support tab's settings for the person's AI agents. Under the s
 source: "When the app or an agent fails, support gets the failure's code, how often it happened, and the app's version, with no text, names, or files. Stops after {days} days."
 platforms:
   - android
+  - windows
 placeholders:
   - name: days
     type: int
