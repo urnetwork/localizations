@@ -1,0 +1,18 @@
+description: "What comes into the network's storage, a line each, on Bring this device's files in and Bring files back."
+source: "{count} mail addresses"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} mail address"
+    other: "{count} mail addresses"

@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. The words were right; the old storage waits some days before a new device may read it"
+source: "The words are right. You can open it from {date}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "The words are right. You can open it from {date}."
