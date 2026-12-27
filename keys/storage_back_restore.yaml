@@ -1,0 +1,11 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. On a device with no storage in use. The button opens storage_restore"
+source: "This device has no storage. Restore it from an export instead."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This device has no storage. Restore it from an export instead."

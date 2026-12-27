@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of one piece of work. Why it can't be finished or dropped here: it is on its way back to {device}, the name of a device of the person's, which goes on with the work."
+source: "It’s on its way back to {device}, which goes on with it by itself."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "It’s on its way back to {device}, which goes on with it by itself."

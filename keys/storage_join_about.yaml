@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. The first line. {device} holds the network's storage"
+source: "This device has files of its own. Your network’s storage is on {device}. Bring them in, and all your devices show them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "This device has files of its own. Your network’s storage is on {device}. Bring them in, and all your devices show them."

@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of one piece of work. Why it can't be finished or dropped now: it is in an enclave, a computer in the cloud, that can't be reached. {enclave} is its name."
+source: "The enclave {enclave} can’t be reached now."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: enclave
+    type: string
+localizations:
+  en: "The enclave {enclave} can’t be reached now."

@@ -1,7 +1,12 @@
-description: "Android confirmation of a redaction: where else the value stands, under the matches, runs and exports."
+description: "The confirmation of a redaction: where else the value stands, under the matches, runs and exports."
 source: "{notes} memory notes · {threads} threads · {others} other records"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 placeholders:
   - name: notes
     type: int

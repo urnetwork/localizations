@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device whose copy is older and goes on. {time} as in storage_copy_current"
+source: "Catching up. Copied until {time}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Catching up. Copied until {time}"

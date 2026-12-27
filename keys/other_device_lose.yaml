@@ -1,7 +1,12 @@
 description: "Android Settings L18 other-device revocation review: heads what the device alone holds and may take with it, where the review could not be made at all."
 source: "May be lost with this device"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "قد يُفقد مع هذا الجهاز"
   cs: "Může být s tímto zařízením ztraceno"

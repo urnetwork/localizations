@@ -1,0 +1,11 @@
+description: "As inbox_keys_waiting: others go on reading it, and this device can't tell whether they have its keys (SidecarInboxKeysOthers)."
+source: "This device doesn’t read it, so it can’t tell whether those who do have its keys. Ask one of them first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This device doesn’t read it, so it can’t tell whether those who do have its keys. Ask one of them first."

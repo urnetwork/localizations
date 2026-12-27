@@ -1,0 +1,11 @@
+description: "Under the name of a shared inbox or the Team's record, in the review before a removal, a change of role or a sign-out: this device goes on reading it but has no keys yet (SidecarInboxKeysWaiting)."
+source: "Its keys haven’t reached this device yet, so what it holds may become unreadable for everyone. Keep a device that reads it online, and look again later."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Its keys haven’t reached this device yet, so what it holds may become unreadable for everyone. Keep a device that reads it online, and look again later."

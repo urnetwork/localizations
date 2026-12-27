@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of restoring dropped work. Only the device that dropped it can restore it. {device} is that device's name."
+source: "Only {device} can restore this. Do it there."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Only {device} can restore this. Do it there."
