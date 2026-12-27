@@ -1,0 +1,14 @@
+description: "A short message after a person did something with a shared session. {person} is a teammate's name or address."
+source: "Answer sent to {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "Answer sent to {person}"
