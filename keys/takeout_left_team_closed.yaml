@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), under takeout_left_title: what of the Team its Owner can't open. {count} is how many."
+source: "{count} folders and repositories of your Team that its Owner can’t open. Whoever made them has them in their copy."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} folder or repository of your Team that its Owner can’t open. Whoever made it has it in their copy."
+    other: "{count} folders and repositories of your Team that its Owner can’t open. Whoever made them has them in their copy."
