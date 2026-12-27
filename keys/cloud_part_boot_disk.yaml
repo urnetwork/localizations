@@ -1,5 +1,5 @@
-description: "As cloud_part_vm: the small disk that the machine starts from, of about 20 GB, which comes and goes with it."
-source: "Its small start disk"
+description: "As cloud_part_vm: the disks of the machine's own, which come and go with it: the one that it starts from, of 20 GB, and a sealed computer's scratch disk, of 32 GB."
+source: "Its own disks"
 platforms:
   - android
   - windows
@@ -8,4 +8,4 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "Its small start disk"
+  en: "Its own disks"

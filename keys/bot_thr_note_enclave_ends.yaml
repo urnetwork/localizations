@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review before work is dropped. It can be restored in the enclave {enclave}, a computer in the cloud, only while that one still runs."
+source: "You can restore this only until the enclave {enclave} is stopped."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: enclave
+    type: string
+localizations:
+  en: "You can restore this only until the enclave {enclave} is stopped."

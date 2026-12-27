@@ -1,0 +1,14 @@
+description: "The dialog where the person types a password or another secret that an agent's command asks for, a warning under the address that gets it. {domain} is the well-known domain that this address looks like, for example paypal.com; the address is another one."
+source: "This address looks like {domain}, but it isn’t."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: domain
+    type: string
+localizations:
+  en: "This address looks like {domain}, but it isn’t."

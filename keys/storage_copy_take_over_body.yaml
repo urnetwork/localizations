@@ -1,5 +1,5 @@
-description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question's first line, under storage_copy_take_over_title. {old} is the lost device"
-source: "{device} keeps your network’s storage from now on, and {old} can’t be used for storage again."
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question's first line, under storage_copy_take_over_title. {old} is the lost device, which is removed from the network"
+source: "{device} keeps your network’s storage from now on, and {old} loses its access to your network."
 platforms:
   - android
   - apple
@@ -13,4 +13,4 @@ placeholders:
   - name: old
     type: string
 localizations:
-  en: "{device} keeps your network’s storage from now on, and {old} can’t be used for storage again."
+  en: "{device} keeps your network’s storage from now on, and {old} loses its access to your network."
