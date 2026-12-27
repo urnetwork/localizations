@@ -1,0 +1,14 @@
+description: "Beside storage_stays_people: folders of members none of whose devices is in the network any more. {names} is a list of members."
+source: "Some folders of {names} stay with URnetwork. No device that’s left can open or move them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "Some folders of {names} stay with URnetwork. No device that’s left can open or move them."
