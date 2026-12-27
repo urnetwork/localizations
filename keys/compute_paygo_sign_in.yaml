@@ -1,0 +1,10 @@
+description: "The page of pay as you go in the app (T7 in DESIGN-UI.md), which adds credit by itself when the balance runs low: above the buttons that turn it on or off, while the app holds no sign-in of the account's own. Pressing one opens the app's sign-in to the account, and what was pressed then opens. Also the text of that sign-in."
+source: "To change this, sign in to your account again. No agent on this device can change it for you."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  en: "To change this, sign in to your account again. No agent on this device can change it for you."
