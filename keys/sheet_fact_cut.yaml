@@ -1,0 +1,11 @@
+description: "ur.io, the key origin's own sheet that asks for the passkey (sidecar.ur.io): stands beside a name or a text that is too long to show whole, and warns. {count} is a number."
+source: "{count} characters of it aren’t shown here."
+platforms:
+  - site
+localizations:
+  ar: "لا تظهر هنا {count} من أحرفه."
+  de: "{count} Zeichen davon werden hier nicht gezeigt."
+  en: "{count} characters of it aren’t shown here."
+  es: "Aquí no se muestran {count} caracteres."
+  ru: "Не показано символов: {count}."
+  zh: "其中有 {count} 个字符未在此显示。"

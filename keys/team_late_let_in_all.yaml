@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "إعادة السماح لأي شخص بالدخول"
+    one: "إعادة السماح لشخص واحد بالدخول"
+    two: "إعادة السماح لشخصين بالدخول"
+    few: "إعادة السماح لـ {count} أشخاص بالدخول"
+    many: "إعادة السماح لـ {count} شخصًا بالدخول"
+    other: "إعادة السماح لـ {count} شخص بالدخول"
+  cs:
+    one: "Pustit zpátky {count} člověka"
+    few: "Pustit zpátky {count} lidi"
+    many: "Pustit zpátky {count} člověka"
+    other: "Pustit zpátky {count} lidí"
+  de:
+    one: "{count} Person wieder hereinlassen"
+    other: "{count} Personen wieder hereinlassen"
+  el:
+    one: "Να επιτραπεί ξανά η είσοδος σε {count} άτομο"
+    other: "Να επιτραπεί ξανά η είσοδος σε {count} άτομα"
   en:
     one: "Let {count} person back in"
     other: "Let {count} people back in"
+  es:
+    one: "Dejar entrar de nuevo a {count} persona"
+    other: "Dejar entrar de nuevo a {count} personas"
+  es-419:
+    one: "Dejar entrar de nuevo a {count} persona"
+    other: "Dejar entrar de nuevo a {count} personas"
+  es-MX:
+    one: "Dejar entrar de nuevo a {count} persona"
+    other: "Dejar entrar de nuevo a {count} personas"
+  fa:
+    one: "دوباره راه دادن {count} نفر"
+    other: "دوباره راه دادن {count} نفر"
+  fr:
+    one: "Réadmettre {count} personne"
+    other: "Réadmettre {count} personnes"
+  he:
+    one: "להכניס שוב אדם אחד"
+    two: "להכניס שוב שני אנשים"
+    many: "להכניס שוב {count} אנשים"
+    other: "להכניס שוב {count} אנשים"
+  hi:
+    one: "{count} व्यक्ति को फिर से आने दें"
+    other: "{count} लोगों को फिर से आने दें"
+  id:
+    other: "Izinkan {count} orang masuk lagi"
+  it:
+    one: "Riammetti {count} persona"
+    other: "Riammetti {count} persone"
+  ja:
+    other: "{count} 人を再び許可"
+  ko:
+    other: "{count}명이 다시 들어오도록 허용"
+  nl:
+    one: "{count} persoon weer toelaten"
+    other: "{count} personen weer toelaten"
+  pl:
+    one: "Wpuść z powrotem {count} osobę"
+    few: "Wpuść z powrotem {count} osoby"
+    many: "Wpuść z powrotem {count} osób"
+    other: "Wpuść z powrotem {count} osoby"
+  pt:
+    one: "Readmitir {count} pessoa"
+    other: "Readmitir {count} pessoas"
+  pt-BR:
+    one: "Readmitir {count} pessoa"
+    other: "Readmitir {count} pessoas"
+  pt-PT:
+    one: "Readmitir {count} pessoa"
+    other: "Readmitir {count} pessoas"
+  ru:
+    one: "Впустить обратно {count} человека"
+    few: "Впустить обратно {count} человек"
+    many: "Впустить обратно {count} человек"
+    other: "Впустить обратно {count} человека"
+  sv:
+    one: "Släpp in {count} person igen"
+    other: "Släpp in {count} personer igen"
+  sw:
+    one: "Ruhusu mtu {count} kurudi"
+    other: "Ruhusu watu {count} kurudi"
+  th:
+    other: "ให้ {count} คนกลับเข้ามา"
+  tr:
+    one: "{count} kişiyi yeniden içeri al"
+    other: "{count} kişiyi yeniden içeri al"
+  uk:
+    one: "Впустити назад {count} людину"
+    few: "Впустити назад {count} людини"
+    many: "Впустити назад {count} людей"
+    other: "Впустити назад {count} людини"
+  vi:
+    other: "Cho {count} người vào lại"
+  zh:
+    other: "让 {count} 人重新加入"
+  zh-HK:
+    other: "讓 {count} 人重新加入"

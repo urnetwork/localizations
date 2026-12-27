@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا مجلدات يتعذّر على هذا الجهاز فتحها"
+    one: "مجلد واحد لا يستطيع هذا الجهاز فتحه"
+    two: "مجلدان لا يستطيع هذا الجهاز فتحهما"
+    few: "{count} مجلدات لا يستطيع هذا الجهاز فتحها"
+    many: "{count} مجلدًا لا يستطيع هذا الجهاز فتحها"
+    other: "{count} مجلد لا يستطيع هذا الجهاز فتحها"
+  cs:
+    one: "{count} složka, kterou toto zařízení nemůže otevřít"
+    few: "{count} složky, které toto zařízení nemůže otevřít"
+    many: "{count} složky, které toto zařízení nemůže otevřít"
+    other: "{count} složek, které toto zařízení nemůže otevřít"
+  de:
+    one: "{count} Ordner, den dieses Gerät nicht öffnen kann"
+    other: "{count} Ordner, die dieses Gerät nicht öffnen kann"
+  el:
+    one: "{count} φάκελος που αυτή η συσκευή δεν μπορεί να ανοίξει"
+    other: "{count} φάκελοι που αυτή η συσκευή δεν μπορεί να ανοίξει"
   en:
     one: "{count} folder that this device can’t open"
     other: "{count} folders that this device can’t open"
+  es:
+    one: "{count} carpeta que este dispositivo no puede abrir"
+    other: "{count} carpetas que este dispositivo no puede abrir"
+  es-419:
+    one: "{count} carpeta que este dispositivo no puede abrir"
+    other: "{count} carpetas que este dispositivo no puede abrir"
+  es-MX:
+    one: "{count} carpeta que este dispositivo no puede abrir"
+    other: "{count} carpetas que este dispositivo no puede abrir"
+  fa:
+    one: "{count} پوشه که این دستگاه نمی‌تواند باز کند"
+    other: "{count} پوشه که این دستگاه نمی‌تواند باز کند"
+  fr:
+    one: "{count} dossier que cet appareil ne peut pas ouvrir"
+    other: "{count} dossiers que cet appareil ne peut pas ouvrir"
+  he:
+    one: "תיקייה אחת שהמכשיר הזה לא יכול לפתוח"
+    two: "שתי תיקיות שהמכשיר הזה לא יכול לפתוח"
+    many: "{count} תיקיות שהמכשיר הזה לא יכול לפתוח"
+    other: "{count} תיקיות שהמכשיר הזה לא יכול לפתוח"
+  hi:
+    one: "{count} फ़ोल्डर जिसे यह डिवाइस नहीं खोल सकता"
+    other: "{count} फ़ोल्डर जिन्हें यह डिवाइस नहीं खोल सकता"
+  id:
+    other: "{count} folder yang tidak dapat dibuka perangkat ini"
+  it:
+    one: "{count} cartella che questo dispositivo non può aprire"
+    other: "{count} cartelle che questo dispositivo non può aprire"
+  ja:
+    other: "このデバイスで開けないフォルダー {count} 個"
+  ko:
+    other: "이 기기에서 열 수 없는 폴더 {count}개"
+  nl:
+    one: "{count} map die dit apparaat niet kan openen"
+    other: "{count} mappen die dit apparaat niet kan openen"
+  pl:
+    one: "{count} folder, którego to urządzenie nie może otworzyć"
+    few: "{count} foldery, których to urządzenie nie może otworzyć"
+    many: "{count} folderów, których to urządzenie nie może otworzyć"
+    other: "{count} folderu, których to urządzenie nie może otworzyć"
+  pt:
+    one: "{count} pasta que este dispositivo não consegue abrir"
+    other: "{count} pastas que este dispositivo não consegue abrir"
+  pt-BR:
+    one: "{count} pasta que este dispositivo não consegue abrir"
+    other: "{count} pastas que este dispositivo não consegue abrir"
+  pt-PT:
+    one: "{count} pasta que este dispositivo não consegue abrir"
+    other: "{count} pastas que este dispositivo não consegue abrir"
+  ru:
+    one: "{count} папка, которую это устройство не может открыть"
+    few: "{count} папки, которые это устройство не может открыть"
+    many: "{count} папок, которые это устройство не может открыть"
+    other: "{count} папки, которые это устройство не может открыть"
+  sv:
+    one: "{count} mapp som den här enheten inte kan öppna"
+    other: "{count} mappar som den här enheten inte kan öppna"
+  sw:
+    one: "Folda {count} ambayo kifaa hiki hakiwezi kufungua"
+    other: "Folda {count} ambazo kifaa hiki hakiwezi kufungua"
+  th:
+    other: "{count} โฟลเดอร์ที่อุปกรณ์นี้เปิดไม่ได้"
+  tr:
+    one: "Bu cihazın açamadığı {count} klasör"
+    other: "Bu cihazın açamadığı {count} klasör"
+  uk:
+    one: "{count} папка, яку цей пристрій не може відкрити"
+    few: "{count} папки, які цей пристрій не може відкрити"
+    many: "{count} папок, які цей пристрій не може відкрити"
+    other: "{count} папки, які цей пристрій не може відкрити"
+  vi:
+    other: "{count} thư mục mà thiết bị này không mở được"
+  zh:
+    other: "{count} 个此设备无法打开的文件夹"
+  zh-HK:
+    other: "{count} 個此裝置無法開啟的資料夾"

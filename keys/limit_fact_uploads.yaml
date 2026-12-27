@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are sizes, such as 9.8 GB."
+source: "Uploads today: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "ما رُفع اليوم: {used} من {limit}."
+  cs: "Dnes nahráno: {used} z {limit}."
+  de: "Heute hochgeladen: {used} von {limit}."
+  el: "Μεταφορτώσεις σήμερα: {used} από {limit}."
+  en: "Uploads today: {used} of {limit}."
+  es: "Subido hoy: {used} de {limit}."
+  es-419: "Subido hoy: {used} de {limit}."
+  es-MX: "Subido hoy: {used} de {limit}."
+  fa: "بارگذاری امروز: {used} از {limit}."
+  fr: "Envoyé vers le stockage aujourd’hui : {used} sur {limit}."
+  he: "הועלה היום: {used} מתוך {limit}."
+  hi: "आज के अपलोड: {limit} में से {used}।"
+  id: "Unggahan hari ini: {used} dari {limit}."
+  it: "Caricato oggi: {used} di {limit}."
+  ja: "今日のアップロード：{limit}中{used}。"
+  ko: "오늘 업로드: {limit} 중 {used}."
+  nl: "Vandaag geüpload: {used} van {limit}."
+  pl: "Przesłano dzisiaj: {used} z {limit}."
+  pt: "Carregado hoje: {used} de {limit}."
+  pt-BR: "Enviado ao armazenamento hoje: {used} de {limit}."
+  pt-PT: "Carregado hoje: {used} de {limit}."
+  ru: "Загружено сегодня: {used} из {limit}."
+  sv: "Uppladdat i dag: {used} av {limit}."
+  sw: "Vilivyopakiwa leo: {used} kati ya {limit}."
+  th: "อัปโหลดวันนี้: {used} จาก {limit}"
+  tr: "Bugün yüklenen: {used} / {limit}."
+  uk: "Завантажено сьогодні: {used} з {limit}."
+  vi: "Đã tải lên hôm nay: {used} trên {limit}."
+  zh: "今日上传：{used}/{limit}。"
+  zh-HK: "今日上載：{used}/{limit}。"

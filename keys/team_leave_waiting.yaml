@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا تغييرات تنتظر توقيعك."
+    one: "تغيير واحد ينتظر توقيعك. يجب أن يوقّعه مشرف آخر."
+    two: "تغييران ينتظران توقيعك. يجب أن يوقّعهما مشرف آخر."
+    few: "{count} تغييرات تنتظر توقيعك. يجب أن يوقّعها مشرف آخر."
+    many: "{count} تغييرًا ينتظر توقيعك. يجب أن يوقّعها مشرف آخر."
+    other: "{count} تغيير ينتظر توقيعك. يجب أن يوقّعها مشرف آخر."
+  cs:
+    one: "{count} změna čeká na váš podpis. Musí ji podepsat jiný správce."
+    few: "{count} změny čekají na váš podpis. Musí je podepsat jiný správce."
+    many: "{count} změny čeká na váš podpis. Musí je podepsat jiný správce."
+    other: "{count} změn čeká na váš podpis. Musí je podepsat jiný správce."
+  de:
+    one: "{count} Änderung wartet auf deine Signatur. Ein anderer Admin muss sie signieren."
+    other: "{count} Änderungen warten auf deine Signatur. Ein anderer Admin muss sie signieren."
+  el:
+    one: "{count} αλλαγή περιμένει την υπογραφή σας. Πρέπει να την υπογράψει άλλος διαχειριστής."
+    other: "{count} αλλαγές περιμένουν την υπογραφή σας. Πρέπει να τις υπογράψει άλλος διαχειριστής."
   en:
     one: "{count} change waits for your signature. Another admin has to sign it."
     other: "{count} changes wait for your signature. Another admin has to sign them."
+  es:
+    one: "{count} cambio espera tu firma. Otro administrador tiene que firmarlo."
+    other: "{count} cambios esperan tu firma. Otro administrador tiene que firmarlos."
+  es-419:
+    one: "{count} cambio espera tu firma. Otro administrador tiene que firmarlo."
+    other: "{count} cambios esperan tu firma. Otro administrador tiene que firmarlos."
+  es-MX:
+    one: "{count} cambio espera tu firma. Otro administrador tiene que firmarlo."
+    other: "{count} cambios esperan tu firma. Otro administrador tiene que firmarlos."
+  fa:
+    one: "{count} تغییر منتظر امضای شماست. مدیر دیگری باید آن را امضا کند."
+    other: "{count} تغییر منتظر امضای شماست. مدیر دیگری باید آن‌ها را امضا کند."
+  fr:
+    one: "{count} modification attend votre signature. Un autre administrateur doit la signer."
+    other: "{count} modifications attendent votre signature. Un autre administrateur doit les signer."
+  he:
+    one: "שינוי אחד ממתין לחתימתכם. מנהל אחר צריך לחתום עליו."
+    two: "שני שינויים ממתינים לחתימתכם. מנהל אחר צריך לחתום עליהם."
+    many: "{count} שינויים ממתינים לחתימתכם. מנהל אחר צריך לחתום עליהם."
+    other: "{count} שינויים ממתינים לחתימתכם. מנהל אחר צריך לחתום עליהם."
+  hi:
+    one: "{count} बदलाव आपके हस्ताक्षर के इंतज़ार में है। किसी दूसरे व्यवस्थापक को उस पर हस्ताक्षर करने होंगे।"
+    other: "{count} बदलाव आपके हस्ताक्षर के इंतज़ार में हैं। किसी दूसरे व्यवस्थापक को उन पर हस्ताक्षर करने होंगे।"
+  id:
+    other: "{count} perubahan menunggu tanda tangan Anda. Admin lain harus menandatanganinya."
+  it:
+    one: "{count} modifica attende la tua firma. Un altro amministratore deve firmarla."
+    other: "{count} modifiche attendono la tua firma. Un altro amministratore deve firmarle."
+  ja:
+    other: "{count} 件の変更があなたの署名を待っています。別の管理者が署名する必要があります。"
+  ko:
+    other: "변경 {count}개가 내 서명을 기다리고 있습니다. 다른 관리자가 서명해야 합니다."
+  nl:
+    one: "{count} wijziging wacht op je handtekening. Een andere beheerder moet die ondertekenen."
+    other: "{count} wijzigingen wachten op je handtekening. Een andere beheerder moet ze ondertekenen."
+  pl:
+    one: "{count} zmiana czeka na Twój podpis. Musi ją podpisać inny administrator."
+    few: "{count} zmiany czekają na Twój podpis. Musi je podpisać inny administrator."
+    many: "{count} zmian czeka na Twój podpis. Musi je podpisać inny administrator."
+    other: "{count} zmiany czeka na Twój podpis. Musi je podpisać inny administrator."
+  pt:
+    one: "{count} alteração espera pela sua assinatura. Outro administrador tem de a assinar."
+    other: "{count} alterações esperam pela sua assinatura. Outro administrador tem de as assinar."
+  pt-BR:
+    one: "{count} alteração espera sua assinatura. Outro administrador precisa assiná-la."
+    other: "{count} alterações esperam sua assinatura. Outro administrador precisa assiná-las."
+  pt-PT:
+    one: "{count} alteração espera pela sua assinatura. Outro administrador tem de a assinar."
+    other: "{count} alterações esperam pela sua assinatura. Outro administrador tem de as assinar."
+  ru:
+    one: "Вашей подписи ждёт {count} изменение. Его должен подписать другой администратор."
+    few: "Вашей подписи ждут {count} изменения. Их должен подписать другой администратор."
+    many: "Вашей подписи ждут {count} изменений. Их должен подписать другой администратор."
+    other: "Вашей подписи ждёт {count} изменения. Их должен подписать другой администратор."
+  sv:
+    one: "{count} ändring väntar på din signatur. En annan administratör måste signera den."
+    other: "{count} ändringar väntar på din signatur. En annan administratör måste signera dem."
+  sw:
+    one: "Badiliko {count} linasubiri saini yako. Msimamizi mwingine lazima alitie saini."
+    other: "Mabadiliko {count} yanasubiri saini yako. Msimamizi mwingine lazima ayatie saini."
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการรอลายเซ็นของคุณ ผู้ดูแลระบบคนอื่นต้องลงนามแทน"
+  tr:
+    one: "{count} değişiklik imzanızı bekliyor. Bunu başka bir yöneticinin imzalaması gerekir."
+    other: "{count} değişiklik imzanızı bekliyor. Bunları başka bir yöneticinin imzalaması gerekir."
+  uk:
+    one: "На ваш підпис чекає {count} зміна. Її має підписати інший адміністратор."
+    few: "На ваш підпис чекають {count} зміни. Їх має підписати інший адміністратор."
+    many: "На ваш підпис чекають {count} змін. Їх має підписати інший адміністратор."
+    other: "На ваш підпис чекає {count} зміни. Їх має підписати інший адміністратор."
+  vi:
+    other: "{count} thay đổi đang chờ chữ ký của bạn. Một quản trị viên khác phải ký."
+  zh:
+    other: "有 {count} 项更改等待你签名。必须由另一位管理员签署。"
+  zh-HK:
+    other: "有 {count} 項變更等候你簽署。必須由另一位管理員簽署。"

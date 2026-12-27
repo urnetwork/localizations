@@ -1,11 +1,43 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. {spent} is what was added so this month, and {cap} is the most it may add in a month, each a dollar amount such as \"$5.00\". On ur.io, and in the versions of the apps from the App Store and Google Play."
 source: "Added this month: {spent} of {cap}."
 platforms:
+  - android
+  - apple
   - site
+table: Sidecar
+placeholders:
+  - name: spent
+    type: string
+  - name: cap
+    type: string
 localizations:
   ar: "أُضيف هذا الشهر {spent} من {cap}."
+  cs: "Tento měsíc přidáno: {spent} z {cap}."
   de: "Diesen Monat aufgeladen: {spent} von {cap}."
+  el: "Προστέθηκαν αυτόν τον μήνα: {spent} από {cap}."
   en: "Added this month: {spent} of {cap}."
   es: "Añadido este mes: {spent} de {cap}."
+  es-419: "Agregado este mes: {spent} de {cap}."
+  es-MX: "Agregado este mes: {spent} de {cap}."
+  fa: "اضافه‌شده در این ماه: {spent} از {cap}."
+  fr: "Ajouté ce mois-ci : {spent} sur {cap}."
+  he: "נוספו החודש: {spent} מתוך {cap}."
+  hi: "इस महीने जुड़े: {cap} में से {spent}।"
+  id: "Ditambahkan bulan ini: {spent} dari {cap}."
+  it: "Aggiunti questo mese: {spent} su {cap}."
+  ja: "今月の追加: {cap} のうち {spent}。"
+  ko: "이번 달 추가: {cap} 중 {spent}."
+  nl: "Deze maand toegevoegd: {spent} van {cap}."
+  pl: "Dodano w tym miesiącu: {spent} z {cap}."
+  pt: "Adicionado este mês: {spent} de {cap}."
+  pt-BR: "Adicionado este mês: {spent} de {cap}."
+  pt-PT: "Adicionado este mês: {spent} de {cap}."
   ru: "За месяц пополнено на {spent} из {cap}."
+  sv: "Tillagt den här månaden: {spent} av {cap}."
+  sw: "Zilizoongezwa mwezi huu: {spent} kati ya {cap}."
+  th: "เพิ่มเดือนนี้: {spent} จาก {cap}"
+  tr: "Bu ay eklenen: {spent} / {cap}."
+  uk: "Додано цього місяця: {spent} з {cap}."
+  vi: "Đã thêm trong tháng này: {spent} trên {cap}."
   zh: "本月已充值 {spent}，上限为 {cap}。"
+  zh-HK: "本月已加入：{spent}，上限 {cap}。"

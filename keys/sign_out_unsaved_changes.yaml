@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "كل التغييرات موجودة في تخزينك."
+    one: "تغيير واحد ليس في تخزينك. يؤدي تسجيل الخروج إلى حذفه."
+    two: "تغييران ليسا في تخزينك. يؤدي تسجيل الخروج إلى حذفهما."
+    few: "{count} تغييرات ليست في تخزينك. يؤدي تسجيل الخروج إلى حذفها."
+    many: "{count} تغييرًا ليست في تخزينك. يؤدي تسجيل الخروج إلى حذفها."
+    other: "{count} تغيير ليست في تخزينك. يؤدي تسجيل الخروج إلى حذفها."
+  cs:
+    one: "{count} změna není ve vašem úložišti. Odhlášením se smaže."
+    few: "{count} změny nejsou ve vašem úložišti. Odhlášením se smažou."
+    many: "{count} změny není ve vašem úložišti. Odhlášením se smaže."
+    other: "{count} změn není ve vašem úložišti. Odhlášením se smažou."
+  de:
+    one: "{count} Änderung ist nicht in deinem Speicher. Beim Abmelden wird sie gelöscht."
+    other: "{count} Änderungen sind nicht in deinem Speicher. Beim Abmelden werden sie gelöscht."
+  el:
+    one: "{count} αλλαγή δεν είναι στον χώρο αποθήκευσής σας. Η αποσύνδεση τη διαγράφει."
+    other: "{count} αλλαγές δεν είναι στον χώρο αποθήκευσής σας. Η αποσύνδεση τις διαγράφει."
   en:
     one: "{count} change isn’t in your storage. Signing out deletes it."
     other: "{count} changes aren’t in your storage. Signing out deletes them."
+  es:
+    one: "{count} cambio no está en tu almacenamiento. Al cerrar sesión se elimina."
+    other: "{count} cambios no están en tu almacenamiento. Al cerrar sesión se eliminan."
+  es-419:
+    one: "{count} cambio no está en tu almacenamiento. Al cerrar sesión se elimina."
+    other: "{count} cambios no están en tu almacenamiento. Al cerrar sesión se eliminan."
+  es-MX:
+    one: "{count} cambio no está en tu almacenamiento. Al cerrar sesión se elimina."
+    other: "{count} cambios no están en tu almacenamiento. Al cerrar sesión se eliminan."
+  fa:
+    one: "{count} تغییر در فضای ذخیره‌سازی شما نیست. با خروج از حساب حذف می‌شود."
+    other: "{count} تغییر در فضای ذخیره‌سازی شما نیست. با خروج از حساب حذف می‌شوند."
+  fr:
+    one: "{count} modification n’est pas dans votre stockage. La déconnexion la supprime."
+    other: "{count} modifications ne sont pas dans votre stockage. La déconnexion les supprime."
+  he:
+    one: "שינוי אחד לא נמצא באחסון שלך. יציאה מהחשבון מוחקת אותו."
+    two: "שני שינויים לא נמצאים באחסון שלך. יציאה מהחשבון מוחקת אותם."
+    many: "{count} שינויים לא נמצאים באחסון שלך. יציאה מהחשבון מוחקת אותם."
+    other: "{count} שינויים לא נמצאים באחסון שלך. יציאה מהחשבון מוחקת אותם."
+  hi:
+    one: "{count} बदलाव आपके स्टोरेज में नहीं है। साइन आउट करने पर वह मिट जाता है।"
+    other: "{count} बदलाव आपके स्टोरेज में नहीं हैं। साइन आउट करने पर वे मिट जाते हैं।"
+  id:
+    other: "{count} perubahan tidak ada di penyimpanan Anda. Keluar akan menghapusnya."
+  it:
+    one: "{count} modifica non è nel tuo spazio di archiviazione. Uscendo dall’account viene eliminata."
+    other: "{count} modifiche non sono nel tuo spazio di archiviazione. Uscendo dall’account vengono eliminate."
+  ja:
+    other: "{count} 件の変更がストレージに保存されていません。サインアウトすると削除されます。"
+  ko:
+    other: "변경 {count}개가 저장 공간에 없습니다. 로그아웃하면 삭제됩니다."
+  nl:
+    one: "{count} wijziging staat niet in je opslag. Als je uitlogt, wordt die verwijderd."
+    other: "{count} wijzigingen staan niet in je opslag. Als je uitlogt, worden ze verwijderd."
+  pl:
+    one: "{count} zmiana nie jest w Twojej przestrzeni. Wylogowanie ją usunie."
+    few: "{count} zmiany nie są w Twojej przestrzeni. Wylogowanie je usunie."
+    many: "{count} zmian nie ma w Twojej przestrzeni. Wylogowanie je usunie."
+    other: "{count} zmiany nie ma w Twojej przestrzeni. Wylogowanie je usunie."
+  pt:
+    one: "{count} alteração não está no seu armazenamento. Terminar sessão elimina-a."
+    other: "{count} alterações não estão no seu armazenamento. Terminar sessão elimina-as."
+  pt-BR:
+    one: "{count} alteração não está no seu armazenamento. Sair a exclui."
+    other: "{count} alterações não estão no seu armazenamento. Sair as exclui."
+  pt-PT:
+    one: "{count} alteração não está no seu armazenamento. Terminar sessão elimina-a."
+    other: "{count} alterações não estão no seu armazenamento. Terminar sessão elimina-as."
+  ru:
+    one: "{count} изменения нет в вашем хранилище. При выходе оно будет удалено."
+    few: "{count} изменений нет в вашем хранилище. При выходе они будут удалены."
+    many: "{count} изменений нет в вашем хранилище. При выходе они будут удалены."
+    other: "{count} изменения нет в вашем хранилище. При выходе они будут удалены."
+  sv:
+    one: "{count} ändring finns inte i din lagring. Den raderas om du loggar ut."
+    other: "{count} ändringar finns inte i din lagring. De raderas om du loggar ut."
+  sw:
+    one: "Badiliko {count} halimo kwenye hifadhi yako. Kutoka kunalifuta."
+    other: "Mabadiliko {count} hayamo kwenye hifadhi yako. Kutoka kunayafuta."
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการไม่ได้อยู่ในพื้นที่จัดเก็บของคุณ การออกจากระบบจะลบการเปลี่ยนแปลงเหล่านี้"
+  tr:
+    one: "{count} değişiklik depolama alanınızda değil. Çıkış yapmak onu siler."
+    other: "{count} değişiklik depolama alanınızda değil. Çıkış yapmak onları siler."
+  uk:
+    one: "{count} зміни немає у вашому сховищі. Вихід видалить її."
+    few: "{count} змін немає у вашому сховищі. Вихід видалить їх."
+    many: "{count} змін немає у вашому сховищі. Вихід видалить їх."
+    other: "{count} зміни немає у вашому сховищі. Вихід видалить їх."
+  vi:
+    other: "{count} thay đổi chưa có trong bộ nhớ lưu trữ của bạn. Đăng xuất sẽ xóa chúng."
+  zh:
+    other: "有 {count} 项更改不在你的存储中。退出登录会将其删除。"
+  zh-HK:
+    other: "有 {count} 項變更不在你的儲存空間中。登出會將其刪除。"

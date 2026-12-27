@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "ولا شيء غير ذلك."
+    one: "وواحد آخر. يذكره الملف index.csv في النسخة."
+    two: "واثنان آخران. يذكرهما الملف index.csv في النسخة."
+    few: "و{count} أخرى. يذكرها كلها الملف index.csv في النسخة."
+    many: "و{count} أخرى. يذكرها كلها الملف index.csv في النسخة."
+    other: "و{count} أخرى. يذكرها كلها الملف index.csv في النسخة."
+  cs:
+    one: "A {count} další. Uvádí ji soubor index.csv v kopii."
+    few: "A {count} další. Všechny uvádí soubor index.csv v kopii."
+    many: "A {count} dalších. Všechny uvádí soubor index.csv v kopii."
+    other: "A {count} dalších. Všechny uvádí soubor index.csv v kopii."
+  de:
+    one: "Und {count} weiteres. Die Datei index.csv in der Kopie nennt es."
+    other: "Und {count} weitere. Die Datei index.csv in der Kopie nennt sie alle."
+  el:
+    one: "Και {count} ακόμη. Το αναφέρει το αρχείο index.csv στο αντίγραφο."
+    other: "Και {count} ακόμη. Τα αναφέρει όλα το αρχείο index.csv στο αντίγραφο."
   en:
     one: "And {count} more. The file index.csv in the copy names it."
     other: "And {count} more. The file index.csv in the copy names them all."
+  es:
+    one: "Y {count} más. El archivo index.csv de la copia lo nombra."
+    other: "Y {count} más. El archivo index.csv de la copia los nombra todos."
+  es-419:
+    one: "Y {count} más. El archivo index.csv de la copia lo nombra."
+    other: "Y {count} más. El archivo index.csv de la copia los nombra todos."
+  es-MX:
+    one: "Y {count} más. El archivo index.csv de la copia lo nombra."
+    other: "Y {count} más. El archivo index.csv de la copia los nombra todos."
+  fa:
+    one: "و {count} مورد دیگر. فایل index.csv در کپی نام آن را دارد."
+    other: "و {count} مورد دیگر. فایل index.csv در کپی نام همه را دارد."
+  fr:
+    one: "Et {count} de plus. Le fichier index.csv de la copie l’indique."
+    other: "Et {count} de plus. Le fichier index.csv de la copie les indique tous."
+  he:
+    one: "ועוד אחד. הוא מופיע בקובץ index.csv שבעותק."
+    two: "ועוד שניים. הם מופיעים בקובץ index.csv שבעותק."
+    many: "ועוד {count}. כולם מופיעים בקובץ index.csv שבעותק."
+    other: "ועוד {count}. כולם מופיעים בקובץ index.csv שבעותק."
+  hi:
+    one: "और {count}। कॉपी की index.csv फ़ाइल में उसका नाम है।"
+    other: "और {count}। कॉपी की index.csv फ़ाइल में सबके नाम हैं।"
+  id:
+    other: "Dan {count} lagi. File index.csv di salinan menyebutkan semuanya."
+  it:
+    one: "E {count} altro. Il file index.csv nella copia lo indica."
+    other: "E altri {count}. Il file index.csv nella copia li indica tutti."
+  ja:
+    other: "ほか {count} 件。コピー内の index.csv にすべて記載されています。"
+  ko:
+    other: "그 외 {count}개. 사본의 index.csv 파일에 모두 나와 있습니다."
+  nl:
+    one: "En nog {count}. Het bestand index.csv in de kopie noemt die."
+    other: "En nog {count}. Het bestand index.csv in de kopie noemt ze allemaal."
+  pl:
+    one: "I jeszcze {count}. Wymienia go plik index.csv w kopii."
+    few: "I jeszcze {count}. Wszystkie wymienia plik index.csv w kopii."
+    many: "I jeszcze {count}. Wszystkie wymienia plik index.csv w kopii."
+    other: "I jeszcze {count}. Wszystkie wymienia plik index.csv w kopii."
+  pt:
+    one: "E mais {count}. O ficheiro index.csv na cópia indica-o."
+    other: "E mais {count}. O ficheiro index.csv na cópia indica-os todos."
+  pt-BR:
+    one: "E mais {count}. O arquivo index.csv na cópia informa qual é."
+    other: "E mais {count}. O arquivo index.csv na cópia informa todos."
+  pt-PT:
+    one: "E mais {count}. O ficheiro index.csv na cópia indica-o."
+    other: "E mais {count}. O ficheiro index.csv na cópia indica-os todos."
+  ru:
+    one: "И ещё {count}. Название есть в файле index.csv в копии."
+    few: "И ещё {count}. Все названия есть в файле index.csv в копии."
+    many: "И ещё {count}. Все названия есть в файле index.csv в копии."
+    other: "И ещё {count}. Все названия есть в файле index.csv в копии."
+  sv:
+    one: "Och {count} till. Filen index.csv i kopian anger vad det är."
+    other: "Och {count} till. Filen index.csv i kopian anger alla."
+  sw:
+    one: "Na {count} zaidi. Faili index.csv kwenye nakala inakitaja."
+    other: "Na {count} zaidi. Faili index.csv kwenye nakala inavitaja vyote."
+  th:
+    other: "และอีก {count} รายการ ไฟล์ index.csv ในสำเนาระบุชื่อไว้ทั้งหมด"
+  tr:
+    one: "Ve {count} tane daha. Kopyadaki index.csv dosyasında adı var."
+    other: "Ve {count} tane daha. Kopyadaki index.csv dosyasında hepsinin adı var."
+  uk:
+    one: "І ще {count}. Назва є у файлі index.csv у копії."
+    few: "І ще {count}. Усі назви є у файлі index.csv у копії."
+    many: "І ще {count}. Усі назви є у файлі index.csv у копії."
+    other: "І ще {count}. Усі назви є у файлі index.csv у копії."
+  vi:
+    other: "Và {count} mục nữa. Tệp index.csv trong bản sao ghi tên tất cả."
+  zh:
+    other: "还有 {count} 项。副本中的 index.csv 文件列出了全部名称。"
+  zh-HK:
+    other: "還有 {count} 項。副本中的 index.csv 檔案列出了全部名稱。"

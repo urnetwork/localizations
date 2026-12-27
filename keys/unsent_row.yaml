@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "كل التغييرات التي أُجريت هنا موجودة في تخزينك"
+    one: "تغيير واحد أُجري هنا ليس في تخزينك"
+    two: "تغييران أُجريا هنا ليسا في تخزينك"
+    few: "{count} تغييرات أُجريت هنا ليست في تخزينك"
+    many: "{count} تغييرًا أُجريت هنا ليست في تخزينك"
+    other: "{count} تغيير أُجريت هنا ليست في تخزينك"
+  cs:
+    one: "{count} zdejší změna není ve vašem úložišti"
+    few: "{count} zdejší změny nejsou ve vašem úložišti"
+    many: "{count} zdejší změny není ve vašem úložišti"
+    other: "{count} zdejších změn není ve vašem úložišti"
+  de:
+    one: "{count} Änderung von hier ist nicht in deinem Speicher"
+    other: "{count} Änderungen von hier sind nicht in deinem Speicher"
+  el:
+    one: "{count} αλλαγή που έγινε εδώ δεν είναι στον χώρο αποθήκευσής σας"
+    other: "{count} αλλαγές που έγιναν εδώ δεν είναι στον χώρο αποθήκευσής σας"
   en:
     one: "{count} change made here isn’t in your storage"
     other: "{count} changes made here aren’t in your storage"
+  es:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  es-419:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  es-MX:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  fa:
+    one: "{count} تغییر که اینجا انجام شده در فضای ذخیره‌سازی شما نیست"
+    other: "{count} تغییر که اینجا انجام شده در فضای ذخیره‌سازی شما نیستند"
+  fr:
+    one: "{count} modification faite ici n’est pas dans votre stockage"
+    other: "{count} modifications faites ici ne sont pas dans votre stockage"
+  he:
+    one: "שינוי אחד שנעשה כאן לא נמצא באחסון שלך"
+    two: "שני שינויים שנעשו כאן לא נמצאים באחסון שלך"
+    many: "{count} שינויים שנעשו כאן לא נמצאים באחסון שלך"
+    other: "{count} שינויים שנעשו כאן לא נמצאים באחסון שלך"
+  hi:
+    one: "यहाँ किया गया {count} बदलाव आपके स्टोरेज में नहीं है"
+    other: "यहाँ किए गए {count} बदलाव आपके स्टोरेज में नहीं हैं"
+  id:
+    other: "{count} perubahan yang dibuat di sini tidak ada di penyimpanan Anda"
+  it:
+    one: "{count} modifica fatta qui non è nel tuo spazio di archiviazione"
+    other: "{count} modifiche fatte qui non sono nel tuo spazio di archiviazione"
+  ja:
+    other: "ここで行った {count} 件の変更がストレージにありません"
+  ko:
+    other: "여기에서 변경한 {count}개가 저장 공간에 없습니다"
+  nl:
+    one: "{count} wijziging die hier is gemaakt, staat niet in je opslag"
+    other: "{count} wijzigingen die hier zijn gemaakt, staan niet in je opslag"
+  pl:
+    one: "{count} zmiana dokonana tutaj nie jest w Twojej przestrzeni"
+    few: "{count} zmiany dokonane tutaj nie są w Twojej przestrzeni"
+    many: "{count} zmian dokonanych tutaj nie ma w Twojej przestrzeni"
+    other: "{count} zmiany dokonanej tutaj nie ma w Twojej przestrzeni"
+  pt:
+    one: "{count} alteração feita aqui não está no seu armazenamento"
+    other: "{count} alterações feitas aqui não estão no seu armazenamento"
+  pt-BR:
+    one: "{count} alteração feita aqui não está no seu armazenamento"
+    other: "{count} alterações feitas aqui não estão no seu armazenamento"
+  pt-PT:
+    one: "{count} alteração feita aqui não está no seu armazenamento"
+    other: "{count} alterações feitas aqui não estão no seu armazenamento"
+  ru:
+    one: "{count} сделанного здесь изменения нет в вашем хранилище"
+    few: "{count} сделанных здесь изменений нет в вашем хранилище"
+    many: "{count} сделанных здесь изменений нет в вашем хранилище"
+    other: "{count} сделанного здесь изменения нет в вашем хранилище"
+  sv:
+    one: "{count} ändring som gjorts här finns inte i din lagring"
+    other: "{count} ändringar som gjorts här finns inte i din lagring"
+  sw:
+    one: "Badiliko {count} lililofanywa hapa halimo kwenye hifadhi yako"
+    other: "Mabadiliko {count} yaliyofanywa hapa hayamo kwenye hifadhi yako"
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการที่ทำที่นี่ไม่ได้อยู่ในพื้นที่จัดเก็บของคุณ"
+  tr:
+    one: "Burada yapılan {count} değişiklik depolama alanınızda değil"
+    other: "Burada yapılan {count} değişiklik depolama alanınızda değil"
+  uk:
+    one: "{count} внесеної тут зміни немає у вашому сховищі"
+    few: "{count} внесених тут змін немає у вашому сховищі"
+    many: "{count} внесених тут змін немає у вашому сховищі"
+    other: "{count} внесеної тут зміни немає у вашому сховищі"
+  vi:
+    other: "{count} thay đổi thực hiện ở đây chưa có trong bộ nhớ lưu trữ của bạn"
+  zh:
+    other: "在此处进行的 {count} 项更改不在你的存储中"
+  zh-HK:
+    other: "在此處進行的 {count} 項變更不在你的儲存空間中"

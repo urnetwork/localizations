@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا تغييرات تنتظر مساحة في تخزينك"
+    one: "تغيير واحد ينتظر حتى تتوفر مساحة في تخزينك"
+    two: "تغييران ينتظران حتى تتوفر مساحة في تخزينك"
+    few: "{count} تغييرات تنتظر حتى تتوفر مساحة في تخزينك"
+    many: "{count} تغييرًا تنتظر حتى تتوفر مساحة في تخزينك"
+    other: "{count} تغيير تنتظر حتى تتوفر مساحة في تخزينك"
+  cs:
+    one: "{count} změna čeká, až bude ve vašem úložišti místo"
+    few: "{count} změny čekají, až bude ve vašem úložišti místo"
+    many: "{count} změny čeká, až bude ve vašem úložišti místo"
+    other: "{count} změn čeká, až bude ve vašem úložišti místo"
+  de:
+    one: "{count} Änderung wartet, bis dein Speicher Platz hat"
+    other: "{count} Änderungen warten, bis dein Speicher Platz hat"
+  el:
+    one: "{count} αλλαγή περιμένει να υπάρξει χώρος στην αποθήκευσή σας"
+    other: "{count} αλλαγές περιμένουν να υπάρξει χώρος στην αποθήκευσή σας"
   en:
     one: "{count} change waits until your storage has room"
     other: "{count} changes wait until your storage has room"
+  es:
+    one: "{count} cambio espera a que haya espacio en tu almacenamiento"
+    other: "{count} cambios esperan a que haya espacio en tu almacenamiento"
+  es-419:
+    one: "{count} cambio espera a que haya espacio en tu almacenamiento"
+    other: "{count} cambios esperan a que haya espacio en tu almacenamiento"
+  es-MX:
+    one: "{count} cambio espera a que haya espacio en tu almacenamiento"
+    other: "{count} cambios esperan a que haya espacio en tu almacenamiento"
+  fa:
+    one: "{count} تغییر منتظر جا در فضای ذخیره‌سازی شماست"
+    other: "{count} تغییر منتظر جا در فضای ذخیره‌سازی شما هستند"
+  fr:
+    one: "{count} modification attend que votre stockage ait de la place"
+    other: "{count} modifications attendent que votre stockage ait de la place"
+  he:
+    one: "שינוי אחד ממתין עד שיהיה מקום באחסון שלך"
+    two: "שני שינויים ממתינים עד שיהיה מקום באחסון שלך"
+    many: "{count} שינויים ממתינים עד שיהיה מקום באחסון שלך"
+    other: "{count} שינויים ממתינים עד שיהיה מקום באחסון שלך"
+  hi:
+    one: "{count} बदलाव आपके स्टोरेज में जगह होने का इंतज़ार कर रहा है"
+    other: "{count} बदलाव आपके स्टोरेज में जगह होने का इंतज़ार कर रहे हैं"
+  id:
+    other: "{count} perubahan menunggu sampai penyimpanan Anda punya ruang"
+  it:
+    one: "{count} modifica attende che ci sia posto nel tuo spazio di archiviazione"
+    other: "{count} modifiche attendono che ci sia posto nel tuo spazio di archiviazione"
+  ja:
+    other: "{count} 件の変更がストレージの空きを待っています"
+  ko:
+    other: "변경 {count}개가 저장 공간에 자리가 생기기를 기다리고 있습니다"
+  nl:
+    one: "{count} wijziging wacht tot je opslag ruimte heeft"
+    other: "{count} wijzigingen wachten tot je opslag ruimte heeft"
+  pl:
+    one: "{count} zmiana czeka na miejsce w Twojej przestrzeni"
+    few: "{count} zmiany czekają na miejsce w Twojej przestrzeni"
+    many: "{count} zmian czeka na miejsce w Twojej przestrzeni"
+    other: "{count} zmiany czeka na miejsce w Twojej przestrzeni"
+  pt:
+    one: "{count} alteração espera até haver espaço no seu armazenamento"
+    other: "{count} alterações esperam até haver espaço no seu armazenamento"
+  pt-BR:
+    one: "{count} alteração espera até haver espaço no seu armazenamento"
+    other: "{count} alterações esperam até haver espaço no seu armazenamento"
+  pt-PT:
+    one: "{count} alteração espera até haver espaço no seu armazenamento"
+    other: "{count} alterações esperam até haver espaço no seu armazenamento"
+  ru:
+    one: "{count} изменение ждёт, пока в вашем хранилище появится место"
+    few: "{count} изменения ждут, пока в вашем хранилище появится место"
+    many: "{count} изменений ждут, пока в вашем хранилище появится место"
+    other: "{count} изменения ждут, пока в вашем хранилище появится место"
+  sv:
+    one: "{count} ändring väntar tills din lagring har plats"
+    other: "{count} ändringar väntar tills din lagring har plats"
+  sw:
+    one: "Badiliko {count} linasubiri hadi hifadhi yako iwe na nafasi"
+    other: "Mabadiliko {count} yanasubiri hadi hifadhi yako iwe na nafasi"
+  th:
+    other: "การเปลี่ยนแปลง {count} รายการรอจนกว่าพื้นที่จัดเก็บของคุณจะมีที่ว่าง"
+  tr:
+    one: "{count} değişiklik, depolama alanınızda yer açılana kadar bekliyor"
+    other: "{count} değişiklik, depolama alanınızda yer açılana kadar bekliyor"
+  uk:
+    one: "{count} зміна чекає, доки у вашому сховищі з’явиться місце"
+    few: "{count} зміни чекають, доки у вашому сховищі з’явиться місце"
+    many: "{count} змін чекають, доки у вашому сховищі з’явиться місце"
+    other: "{count} зміни чекають, доки у вашому сховищі з’явиться місце"
+  vi:
+    other: "{count} thay đổi chờ đến khi bộ nhớ lưu trữ của bạn có chỗ"
+  zh:
+    other: "{count} 项更改正在等待你的存储腾出空间"
+  zh-HK:
+    other: "{count} 項變更正在等候你的儲存空間騰出位置"

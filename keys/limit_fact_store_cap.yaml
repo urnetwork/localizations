@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. {used} and {limit} are sizes. The person's network keeps its files on one of their own devices."
+source: "Space on the device that keeps your files: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "المساحة على الجهاز الذي يحفظ ملفاتك: {used} من {limit}."
+  cs: "Místo na zařízení, které uchovává vaše soubory: {used} z {limit}."
+  de: "Platz auf dem Gerät, das deine Dateien aufbewahrt: {used} von {limit}."
+  el: "Χώρος στη συσκευή που φυλάει τα αρχεία σας: {used} από {limit}."
+  en: "Space on the device that keeps your files: {used} of {limit}."
+  es: "Espacio en el dispositivo que guarda tus archivos: {used} de {limit}."
+  es-419: "Espacio en el dispositivo que guarda tus archivos: {used} de {limit}."
+  es-MX: "Espacio en el dispositivo que guarda tus archivos: {used} de {limit}."
+  fa: "فضا در دستگاهی که فایل‌های شما را نگه می‌دارد: {used} از {limit}."
+  fr: "Espace sur l’appareil qui conserve vos fichiers : {used} sur {limit}."
+  he: "מקום במכשיר ששומר את הקבצים שלך: {used} מתוך {limit}."
+  hi: "आपकी फ़ाइलें रखने वाले डिवाइस पर जगह: {limit} में से {used}।"
+  id: "Ruang di perangkat yang menyimpan file Anda: {used} dari {limit}."
+  it: "Spazio sul dispositivo che conserva i tuoi file: {used} di {limit}."
+  ja: "ファイルを保管しているデバイスの容量：{limit}中{used}。"
+  ko: "파일을 보관하는 기기의 공간: {limit} 중 {used}."
+  nl: "Ruimte op het apparaat dat je bestanden bewaart: {used} van {limit}."
+  pl: "Miejsce na urządzeniu, które przechowuje Twoje pliki: {used} z {limit}."
+  pt: "Espaço no dispositivo que guarda os seus ficheiros: {used} de {limit}."
+  pt-BR: "Espaço no dispositivo que guarda seus arquivos: {used} de {limit}."
+  pt-PT: "Espaço no dispositivo que guarda os seus ficheiros: {used} de {limit}."
+  ru: "Место на устройстве, где хранятся ваши файлы: {used} из {limit}."
+  sv: "Utrymme på enheten som förvarar dina filer: {used} av {limit}."
+  sw: "Nafasi kwenye kifaa kinachohifadhi faili zako: {used} kati ya {limit}."
+  th: "พื้นที่บนอุปกรณ์ที่เก็บไฟล์ของคุณ: {used} จาก {limit}"
+  tr: "Dosyalarınızı saklayan cihazdaki alan: {used} / {limit}."
+  uk: "Місце на пристрої, де зберігаються ваші файли: {used} з {limit}."
+  vi: "Dung lượng trên thiết bị lưu tệp của bạn: {used} trên {limit}."
+  zh: "保存您文件的设备上的空间：{used}/{limit}。"
+  zh-HK: "保存你檔案的裝置上的空間：{used}/{limit}。"
