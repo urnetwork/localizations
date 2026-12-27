@@ -1,0 +1,14 @@
+description: "Settings > Agents > Assistants: assistants outside URnetwork, such as Claude and ChatGPT, that the person lets use their network through a computer of theirs. In an assistant's row: when its access ends. {date} is a date."
+source: "Until {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Until {date}"
