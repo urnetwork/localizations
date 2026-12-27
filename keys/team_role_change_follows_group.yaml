@@ -1,0 +1,16 @@
+description: "Team: the question before somebody gets a role by hand, and before people are added to a role. The role follows a group at the sign-in provider. {role} and {group} are names."
+source: "{role} follows the group {group} at your sign-in provider. A person who has left that group loses the role again, usually within minutes. An Admin, Billing admin or Auditor may keep it for up to a day."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: role
+    type: string
+  - name: group
+    type: string
+localizations:
+  en: "{role} follows the group {group} at your sign-in provider. A person who has left that group loses the role again, usually within minutes. An Admin, Billing admin or Auditor may keep it for up to a day."

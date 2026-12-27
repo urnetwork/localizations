@@ -2,6 +2,11 @@ description: "The same button as approval_file_open once the person has seen tha
 source: "Open again"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "فتح مرة أخرى"
   cs: "Otevřít znovu"

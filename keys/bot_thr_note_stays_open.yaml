@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of finishing several pieces of work at once. {name} is one of them, which stays open; opened alone, its own review says why."
+source: "{name} stays open. Open it alone to see why."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "{name} stays open. Open it alone to see why."

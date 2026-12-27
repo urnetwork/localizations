@@ -1,7 +1,12 @@
-description: "Android, the Team page: what the removal of an identity provider does: the directory changes nothing in the team any more."
+description: "Account › Team: what the removal of an identity provider does: the directory changes nothing in the team any more."
 source: "Directory sync ends with it."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تنتهي معه مزامنة الدليل."
   cs: "Skončí s ním i synchronizace adresáře."
