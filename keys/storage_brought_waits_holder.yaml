@@ -1,0 +1,14 @@
+description: "Below the bar of files that come into the network's storage. Nothing is to be done: it goes on by itself."
+source: "Goes on when {device} is online."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Goes on when {device} is online."

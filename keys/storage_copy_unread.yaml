@@ -1,0 +1,18 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Below a device"
+source: "{count} repositories aren’t copied, since this device can’t read them"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} repository isn’t copied, since this device can’t read it"
+    other: "{count} repositories aren’t copied, since this device can’t read them"

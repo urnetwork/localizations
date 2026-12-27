@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device. {time}: a time today or a date"
+source: "Has everything until {time}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Has everything until {time}"
