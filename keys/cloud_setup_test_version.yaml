@@ -1,0 +1,11 @@
+description: "In the cloud setup (CL1), in place of the cloud cards, in a build that isn't a release: it lacks the names that Google and AWS know the released apps by. Nobody with a released app sees it."
+source: "This is a test version, which can’t make a machine in a cloud. The released app can."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This is a test version, which can’t make a machine in a cloud. The released app can."
