@@ -1,5 +1,5 @@
 description: "The page that deletes the person's account, in place of the button takeout_before_delete while they are signed in to a Team: the deletion takes their personal network, and a copy made here would be the Team's."
-source: "You’re signed in to a Team. Switch to your personal network first and take everything out there: a copy made here has nothing from it."
+source: "If you have a personal network, switch to it first and take everything out there: a copy made here has nothing from it."
 platforms:
   - android
   - apple
@@ -8,4 +8,4 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "You’re signed in to a Team. Switch to your personal network first and take everything out there: a copy made here has nothing from it."
+  en: "If you have a personal network, switch to it first and take everything out there: a copy made here has nothing from it."
