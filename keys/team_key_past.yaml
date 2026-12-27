@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8). How a key stands: it was replaced, and stays at the address for a day. {time} is a day and a time."
+source: "Old, readable until {time}"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Old, readable until {time}"

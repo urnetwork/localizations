@@ -1,0 +1,13 @@
+description: "Device list: As manage_devices_filter_connected, for a network with more connected devices than are counted."
+source: "Connected (over %lld)"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Connected (over {count})"
