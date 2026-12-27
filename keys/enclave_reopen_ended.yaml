@@ -1,0 +1,16 @@
+description: "The one line about the network's storage in an enclave (a locked computer) in the person's own Google Cloud project or AWS account, on the first page, the storage page and wherever the storage is missed. The cloud restarts such a computer by itself, and then its disk is locked. State ended: the storage wasn't moved out by {date}, and nothing opens it any more. No button. {cloud} is Google Cloud or AWS. {date} is a day."
+source: "The computer in {cloud} can't open your storage any more. It had to be moved out by {date}."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "The computer in {cloud} can't open your storage any more. It had to be moved out by {date}."
