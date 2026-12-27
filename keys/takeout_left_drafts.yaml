@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), under takeout_left_title: branches of repositories that single devices keep to themselves, with work that may not be on a shared branch. {count} is how many."
+source: "{count} branches that only one device keeps"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} branch that only one device keeps"
+    other: "{count} branches that only one device keeps"
