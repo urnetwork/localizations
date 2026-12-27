@@ -1,0 +1,14 @@
+description: "A session's own page, the part about the team: whether the team sees it, who may use it, and answers for them. The button. {person} is a teammate's name or address."
+source: "Send the answer to {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "Send the answer to {person}"
