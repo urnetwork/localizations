@@ -1,0 +1,40 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. It has ended here, but the network can't be reached now, so the person's other devices still list it."
+source: "It leaves the lists on your other devices once this one is online."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "سيُزال من القوائم على أجهزتك الأخرى عندما يتصل هذا الجهاز بالإنترنت."
+  cs: "Ze seznamů na vašich ostatních zařízeních zmizí, až bude toto zařízení online."
+  de: "Aus den Listen deiner anderen Geräte verschwindet er, sobald dieses Gerät online ist."
+  el: "Θα αφαιρεθεί από τις λίστες στις άλλες συσκευές σας μόλις συνδεθεί αυτή η συσκευή."
+  en: "It leaves the lists on your other devices once this one is online."
+  es: "Desaparecerá de las listas de tus otros dispositivos cuando este esté en línea."
+  es-419: "Desaparecerá de las listas de tus otros dispositivos cuando este esté en línea."
+  es-MX: "Desaparecerá de las listas de tus otros dispositivos cuando este esté en línea."
+  fa: "وقتی این دستگاه آنلاین شود، از فهرست‌های دستگاه‌های دیگر شما هم حذف می‌شود."
+  fr: "Il disparaîtra des listes de vos autres appareils dès que celui-ci sera en ligne."
+  he: "הוא יוסר מהרשימות במכשירים האחרים שלך כשהמכשיר הזה יהיה מקוון."
+  hi: "इस डिवाइस के ऑनलाइन होने पर यह आपके दूसरे डिवाइसों की सूचियों से हट जाएगा।"
+  id: "Agen ini hilang dari daftar di perangkat Anda yang lain setelah perangkat ini online."
+  it: "Scomparirà dagli elenchi degli altri tuoi dispositivi quando questo sarà online."
+  ja: "このデバイスがオンラインになると、ほかのデバイスのリストからも消えます。"
+  ko: "이 기기가 온라인 상태가 되면 다른 기기의 목록에서도 사라집니다."
+  nl: "Hij verdwijnt uit de lijsten op je andere apparaten zodra dit apparaat online is."
+  pl: "Zniknie z list na Twoich innych urządzeniach, gdy to urządzenie będzie online."
+  pt: "Sai das listas dos seus outros dispositivos quando este estiver online."
+  pt-BR: "Ele sai das listas dos seus outros dispositivos quando este estiver online."
+  pt-PT: "Sai das listas dos seus outros dispositivos quando este estiver online."
+  ru: "Из списков на других ваших устройствах он исчезнет, когда это устройство будет в сети."
+  sv: "Den försvinner från listorna på dina andra enheter när den här enheten är online."
+  sw: "Ataondoka kwenye orodha za vifaa vyako vingine kifaa hiki kikiwa mtandaoni."
+  th: "เอเจนต์จะหายไปจากรายการในอุปกรณ์อื่นของคุณเมื่ออุปกรณ์นี้ออนไลน์"
+  tr: "Bu cihaz çevrimiçi olduğunda diğer cihazlarınızdaki listelerden de kaldırılır."
+  uk: "Зі списків на інших ваших пристроях він зникне, коли цей пристрій буде в мережі."
+  vi: "Tác nhân sẽ rời khỏi danh sách trên các thiết bị khác của bạn khi thiết bị này trực tuyến."
+  zh: "此设备在线后，它会从你其他设备的列表中消失。"
+  zh-HK: "此裝置在線後，它會從你其他裝置的清單中消失。"

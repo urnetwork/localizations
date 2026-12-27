@@ -1,0 +1,43 @@
+description: "The Bot tab's page of one agent (T8 in DESIGN-UI.md). An agent is an AI worker of the person's; its name is a lowercase word such as limiter-fix and is never translated. The person can end an agent of theirs for good: it can't be undone. The placeholder {name} is the agent's name. The title of the question before it ends."
+source: "End {name}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد إنهاء {name}؟"
+  cs: "Ukončit agenta {name}?"
+  de: "{name} beenden?"
+  el: "Τερματισμός του πράκτορα {name};"
+  en: "End {name}?"
+  es: "¿Finalizar {name}?"
+  es-419: "¿Finalizar {name}?"
+  es-MX: "¿Finalizar {name}?"
+  fa: "به {name} پایان داده شود؟"
+  fr: "Mettre fin à {name} ?"
+  he: "לסיים את {name}?"
+  hi: "{name} को समाप्त करें?"
+  id: "Akhiri {name}?"
+  it: "Terminare {name}?"
+  ja: "{name} を終了しますか？"
+  ko: "{name} 에이전트를 종료할까요?"
+  nl: "{name} beëindigen?"
+  pl: "Zakończyć agenta {name}?"
+  pt: "Terminar {name}?"
+  pt-BR: "Encerrar {name}?"
+  pt-PT: "Terminar {name}?"
+  ru: "Завершить агента {name}?"
+  sv: "Avsluta {name}?"
+  sw: "Ungependa kumaliza {name}?"
+  th: "ยุติ {name} ไหม"
+  tr: "{name} sonlandırılsın mı?"
+  uk: "Завершити агента {name}?"
+  vi: "Kết thúc {name}?"
+  zh: "要结束 {name} 吗？"
+  zh-HK: "要結束 {name} 嗎？"
