@@ -1,0 +1,14 @@
+description: "A session's conversation, over a text that a teammate wrote. {person} is a teammate's name or address."
+source: "From {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "From {person}"

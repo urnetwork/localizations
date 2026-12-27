@@ -1,0 +1,14 @@
+description: "The sheet where a member of a team asks to use a teammate's session: work with an AI that runs on the teammate's device. The sheet's title. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {person} is a teammate's name or address."
+source: "Ask to use {person}'s session"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "Ask to use {person}'s session"

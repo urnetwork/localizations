@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), takeout_left_title: the copy has each file as it is now."
+source: "{count} older versions of files"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} older version of a file"
+    other: "{count} older versions of files"

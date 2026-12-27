@@ -1,0 +1,14 @@
+description: "The page where a member of a team sees the sessions that teammates share: work with an AI that runs on a teammate's device. Beside the kind of access: what the tasks may cost. {amount} is an amount of money."
+source: "Up to {amount}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "Up to {amount}"
