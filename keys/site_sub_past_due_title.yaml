@@ -1,6 +1,8 @@
-description: "ur.io Manage subscription: title of the notice shown while a Stripe renewal's payment has failed (a declined card, for example) and Stripe is retrying it. Didn't go through = failed."
+description: "ur.io Manage subscription: title of the notice shown while a Stripe renewal's payment has failed (a declined card, for example) and Stripe is retrying it. In the apps from the App Store and Google Play: the whole notice in the plan area after such a payment, which names no way to pay; the other versions show payment_past_due_notice or payment_failed_trial_notice. Didn't go through = failed."
 source: "Your payment didn't go through"
 platforms:
+  - android
+  - apple
   - site
 localizations:
   ar: "لم تنجح عملية الدفع"

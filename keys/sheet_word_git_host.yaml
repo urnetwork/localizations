@@ -3,6 +3,9 @@ source: "Trusts a git host’s key"
 platforms:
   - site
 localizations:
+  ar: "يثق بمفتاح مضيف git"
+  de: "Vertraut dem Schlüssel eines Git-Hosts"
   en: "Trusts a git host’s key"
+  es: "Confía en la clave de un host de git"
   ru: "Отмечает ключ сервера Git как доверенный"
   zh: "信任某个 Git 主机的密钥"
