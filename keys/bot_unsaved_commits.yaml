@@ -1,0 +1,13 @@
+description: "Unsaved work in the Bot tab of ur.io/app (DESIGN-UI.md, T85): files and commits that an agent made in this browser and that stand nowhere else. Under a session's files: git commits that are in no remote repository yet."
+source: "{count} commits aren’t pushed. Ask the agent to push them."
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} commit isn’t pushed. Ask the agent to push it."
+    other: "{count} commits aren’t pushed. Ask the agent to push them."

@@ -1,0 +1,6 @@
+description: "On ur.io in a browser, where a person invites somebody to their team, under team_invite_send. The invited person's first device has to be approved in the same browser that made the invitation; no other device can do it."
+source: "Only this browser can approve it, so don’t remove this browser until they’re in."
+platforms:
+  - site
+localizations:
+  en: "Only this browser can approve it, so don’t remove this browser until they’re in."

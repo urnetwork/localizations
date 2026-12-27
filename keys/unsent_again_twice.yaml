@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): beside unsent_again, only where the reason is unsent_reason_uncertain."
+source: "If you try again, it may arrive twice."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "If you try again, it may arrive twice."

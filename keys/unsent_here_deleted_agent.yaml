@@ -1,0 +1,14 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): as unsent_here_deleted, where an AI agent that works for the person did it."
+source: "Deleted by an agent on this device, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Deleted by an agent on this device, {date}"

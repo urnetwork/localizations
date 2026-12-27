@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): in the place of unsent_keep_line, for a file whose old versions aren’t kept."
+source: "This file keeps no old versions, so the other version can’t be brought back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This file keeps no old versions, so the other version can’t be brought back."

@@ -1,0 +1,13 @@
+description: "Sign-in through a Team’s own identity provider. The person is known, and an admin of the Team has to let them in. {team} is its name."
+source: "Waiting for an admin of {team}"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "Waiting for an admin of {team}"
