@@ -1,5 +1,5 @@
-description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files weren't copied for the team, 1 or more. Only shown when there are any."
-source: "Files left out because of their size: {count}"
+description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files weren't copied for the team, 1 or more: too large, too many, or with a password, key or other secret that the device knows. Only shown when there are any."
+source: "Files left out because of their size, their number, or a secret in them: {count}"
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: count
     type: int
 localizations:
-  en: "Files left out because of their size: {count}"
+  en: "Files left out because of their size, their number, or a secret in them: {count}"
