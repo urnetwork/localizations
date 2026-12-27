@@ -1,0 +1,11 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The same, for a role that manages the team."
+source: "This role manages the team. One Owner’s or Admin’s device can then take it from somebody who left the group."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This role manages the team. One Owner’s or Admin’s device can then take it from somebody who left the group."

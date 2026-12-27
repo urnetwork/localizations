@@ -1,0 +1,11 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. A note while the directory sync is off."
+source: "Without directory sync, a change of a group is known only when the person signs in again."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Without directory sync, a change of a group is known only when the person signs in again."
