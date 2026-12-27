@@ -1,0 +1,16 @@
+description: "The approval of a new device that is a web browser, shown before the button that approves, below approval_note_does_admit_browser. An admin lets in the browser of a colleague, which also removes one browser of that colleague that was not used for a long time. Signs out: the browser loses its access, as a device that is removed does; it can be let in again. Their: the colleague's. {device} is the start of that browser's id, such as 01931f2c, {day} is a day as the app writes one, with no time of day."
+source: "This also signs out their browser {device}, last used on {day}."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: day
+    type: string
+localizations:
+  en: "This also signs out their browser {device}, last used on {day}."
