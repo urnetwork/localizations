@@ -1,0 +1,16 @@
+description: "A device’s page and Other devices: what let the device into the network. An auth key did. {key} is its name, {person} who made it."
+source: "Let in by the key {key}, made by {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: key
+    type: string
+  - name: person
+    type: string
+localizations:
+  en: "Let in by the key {key}, made by {person}"

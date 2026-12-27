@@ -1,0 +1,14 @@
+description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files weren't copied for the team, 1 or more. Only shown when there are any."
+source: "Files left out because of their size: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Files left out because of their size: {count}"
