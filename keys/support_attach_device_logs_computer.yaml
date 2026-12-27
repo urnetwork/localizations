@@ -1,8 +1,9 @@
-description: "Support, adding to a message: the row for the app's own diagnostic logs on this computer. Coming soon is beneath it."
+description: "Support, adding to a message: the row for the app's own logs on this computer, with a switch."
 source: "This computer’s logs"
 platforms:
   - apple
   - linux
+  - windows
 table: Sidecar
 localizations:
   ar: "سجلات هذا الكمبيوتر"
