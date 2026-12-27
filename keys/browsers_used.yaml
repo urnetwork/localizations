@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. Under a browser's name on the page Web browsers."
+source: "Last used {date}"
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Last used {date}"
