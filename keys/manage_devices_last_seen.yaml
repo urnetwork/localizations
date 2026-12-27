@@ -3,8 +3,9 @@ source: "Last seen %@"
 platforms:
   - android
   - apple
-  - windows
   - linux
+  - site
+  - windows
 placeholders:
   - name: time
     type: string
