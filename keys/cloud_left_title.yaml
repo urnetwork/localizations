@@ -1,0 +1,14 @@
+description: "After a delete of a cloud machine, over the list of what may still be in the person's own account. {cloud} is Google Cloud or AWS."
+source: "Still at {cloud}"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "Still at {cloud}"

@@ -1,0 +1,11 @@
+description: "As cloud_part_vm: the role at the cloud that let the person's devices start, stop and delete the machine. It costs nothing."
+source: "Your devices’ access"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Your devices’ access"

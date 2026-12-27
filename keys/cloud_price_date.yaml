@@ -1,0 +1,16 @@
+description: "Under the cloud setup's price: the day of the cloud's published prices that it is counted from. {cloud} is AWS or Google Cloud, {date} a date without a time."
+source: "{cloud}’s prices of {date}"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "{cloud}’s prices of {date}"
