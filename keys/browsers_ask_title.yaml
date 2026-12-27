@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. A question over any page: somebody pressed Connect Burner in a web browser on this computer."
+source: "Let {browser} use Burner?"
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: browser
+    type: string
+localizations:
+  en: "Let {browser} use Burner?"
