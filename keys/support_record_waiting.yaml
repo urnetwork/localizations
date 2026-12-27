@@ -1,7 +1,12 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. After the person deleted an item there, a card offers to erase their own record of it too, which their devices keep sealed in their vault. Under the progress bar, while the device waits before its next try, for example with no connection. The person need do nothing."
 source: "Waiting. Your device tries again by itself."
 platforms:
+  - android
+  - apple
   - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "في الانتظار. سيحاول جهازك مرة أخرى من تلقاء نفسه."
   cs: "Čeká se. Vaše zařízení to zkusí znovu samo."

@@ -1,0 +1,14 @@
+description: "In the section team_rules_repos_moved, under a repository: how many devices may read it now and not after the save"
+source: "Devices that can’t read it any more: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  en: "Devices that can’t read it any more: {count}"
