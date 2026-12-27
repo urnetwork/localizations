@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). The title of the page that asks whether to keep what the person typed into a form. {site} is the site’s host, such as example.com."
+source: "Save this login for {site}?"
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Save this login for {site}?"
