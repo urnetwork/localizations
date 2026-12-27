@@ -1,0 +1,14 @@
+description: "Join a Team (TM2 in DESIGN-UI.md): what an invitation is for, before the person uses their sign-in for it. A warning: the team's name belonged to another network shortly before, so it may not be the team that the person expects."
+source: "This name changed hands on {date}. Make sure that it’s the team you mean."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "This name changed hands on {date}. Make sure that it’s the team you mean."

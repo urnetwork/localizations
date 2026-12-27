@@ -1,0 +1,14 @@
+description: "Join a Team (TM2 in DESIGN-UI.md): what an invitation is for, before the person uses their sign-in for it. The team's name."
+source: "You’re invited to {team}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: team
+    type: string
+localizations:
+  en: "You’re invited to {team}"

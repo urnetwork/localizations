@@ -1,8 +1,8 @@
-description: "A phone's notification about sessions that go on after the person left the app. It shows on a locked phone too. The phone gives the app no time in the background, or took it back."
-source: "Your session is paused because the phone lets no app run on now. Open the app to go on."
+description: "A phone's notification about sessions that go on after the person left the app. It shows on a locked phone too. The phone gives the app no time in the background or took it back, or the person stopped it in the iPhone's own notice."
+source: "Your session is paused. Open the app to go on."
 platforms:
   - android
   - apple
 table: Sidecar
 localizations:
-  en: "Your session is paused because the phone lets no app run on now. Open the app to go on."
+  en: "Your session is paused. Open the app to go on."

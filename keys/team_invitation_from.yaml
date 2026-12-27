@@ -1,0 +1,14 @@
+description: "Join a Team (TM2 in DESIGN-UI.md): what an invitation is for, before the person uses their sign-in for it. The email address of the person who made it."
+source: "Invited by {email}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: email
+    type: string
+localizations:
+  en: "Invited by {email}"
