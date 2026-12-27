@@ -1,0 +1,14 @@
+description: "A case about a network name (DESIGN-UI.md, N5): someone claims the name that another network has, and a person at URnetwork decides. Where it is."
+source: "A person decides by {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "A person decides by {date}."
