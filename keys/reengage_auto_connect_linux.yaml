@@ -1,7 +1,8 @@
-description: "The Linux auto-connect offer, once after a successful connection: its Turn on switches on both 'Launch URnetwork on system startup' and 'Connect automatically when the app starts' (keep the meaning of both settings)."
+description: "The Linux and Windows auto-connect offer, once after a successful connection: its Turn on switches on both 'Launch URnetwork on system startup' and 'Connect automatically when the app starts' (keep the meaning of both settings)."
 source: "Start URnetwork when you sign in, and have it connect automatically when it starts."
 platforms:
   - linux
+  - windows
 localizations:
   en: "Start URnetwork when you sign in, and have it connect automatically when it starts."
   ar: "شغّل URnetwork عند تسجيل الدخول، واجعله يتصل تلقائيًا عند بدء تشغيله."
