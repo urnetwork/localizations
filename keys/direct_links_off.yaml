@@ -1,0 +1,11 @@
+description: "Account > Bridge, under the list of the network's devices (BR1 in DESIGN-UI.md): one switch for the whole network. The line under it while it is off."
+source: "Everything between the devices of this network goes through relays."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Everything between the devices of this network goes through relays."
