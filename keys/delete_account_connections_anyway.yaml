@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: the button that deletes the account though a sign-in at another company could not be ended or read."
+description: "The delete-account dialog: the button that deletes the account though a sign-in at another company could not be ended or read."
 source: "Delete anyway"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "حذف على أي حال"
   cs: "Přesto smazat"

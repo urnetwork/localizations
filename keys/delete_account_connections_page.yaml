@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: the link under a sign-in whose company ends no single one. It opens that company's page, where the person removes URnetwork."
+description: "The delete-account dialog: the link under a sign-in whose company ends no single one. It opens that company's page, where the person removes URnetwork."
 source: "Remove URnetwork’s access on {service}’s page"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: service
     type: string

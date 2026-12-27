@@ -2,7 +2,10 @@ description: "The Support tab's settings for the person's AI agents. Under the s
 source: "On until {date}"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: date
     type: string

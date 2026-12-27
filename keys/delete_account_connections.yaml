@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: the line over the sign-ins at other companies that deleting the account ends, one a line below it."
+description: "The delete-account dialog: the line over the sign-ins at other companies that deleting the account ends, one a line below it."
 source: "Deleting your account also ends these sign-ins:"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "حذف حسابك ينهي أيضًا عمليات تسجيل الدخول هذه:"
   cs: "Smazáním účtu skončí i tato přihlášení:"

@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: shown while the dialog reads the person's sign-ins at other companies. The delete button waits."
+description: "The delete-account dialog: shown while the dialog reads the person's sign-ins at other companies. The delete button waits."
 source: "Checking your connected services…"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "جارٍ التحقق من خدماتك المتصلة…"
   cs: "Kontrolujeme vaše připojené služby…"
