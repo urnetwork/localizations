@@ -1,5 +1,5 @@
 description: "The page where a person approves or denies a teammate's request to use one of their sessions. What it can't do for the teammate, and what it can. Shown directly over Approve. \"Session\" is work with an AI in the Bot area, never a sign-in on a device."
-source: "For them it can't run shell commands, read your mail or calendar, or use your other sessions. It asks you before anything goes to another repository. It can read and change the files it works with, also ones that you or your sessions run later. You read its answer first and decide whether they get it."
+source: "For them it can't run shell commands, open web pages, read your mail or calendar, use your other sessions, or change what others in the team can read. It can read and change the files it works with, also ones that you or your sessions run later. You read its answer first and decide whether they get it."
 platforms:
   - android
   - apple
@@ -8,4 +8,4 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "For them it can't run shell commands, read your mail or calendar, or use your other sessions. It asks you before anything goes to another repository. It can read and change the files it works with, also ones that you or your sessions run later. You read its answer first and decide whether they get it."
+  en: "For them it can't run shell commands, open web pages, read your mail or calendar, use your other sessions, or change what others in the team can read. It can read and change the files it works with, also ones that you or your sessions run later. You read its answer first and decide whether they get it."
