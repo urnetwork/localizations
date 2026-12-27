@@ -1,0 +1,14 @@
+description: "New from template (T51 in DESIGN-UI.md), the form for one template. The person asked for the plan and there is none for the repository they typed; this says why, under the repository’s field, and a button or another repository is the way on. connection is the name the person gave a connection whose service allows only some AI models to read its data. The button templates_repository_connections stands under it."
+source: "{connection} lets only some models read what it answers, so a template can’t work on its repositories."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: connection
+    type: string
+localizations:
+  en: "{connection} lets only some models read what it answers, so a template can’t work on its repositories."
