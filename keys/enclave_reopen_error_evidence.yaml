@@ -1,0 +1,11 @@
+description: "The one line about the network's storage in an enclave (a locked computer) in the person's own Google Cloud project or AWS account, on the first page, the storage page and wherever the storage is missed. The cloud restarts such a computer by itself, and then its disk is locked. ErrorId CLOUD_EVIDENCE on this line."
+source: "The computer couldn't prove what runs on it, so it was stopped. Your storage is still on its disk, and locked."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The computer couldn't prove what runs on it, so it was stopped. Your storage is still on its disk, and locked."
