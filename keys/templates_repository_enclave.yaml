@@ -1,0 +1,14 @@
+description: "New from template (T51 in DESIGN-UI.md), the form for one template. The person asked for the plan and there is none for the repository they typed; this says why, under the repository’s field, and a button or another repository is the way on. The repository is in the person’s own storage. enclave is the name of the cloud computer that their agents run in. The button templates_repository_access stands under it."
+source: "{enclave} can’t write to this repository. Give it access as a writer first."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: enclave
+    type: string
+localizations:
+  en: "{enclave} can’t write to this repository. Give it access as a writer first."
