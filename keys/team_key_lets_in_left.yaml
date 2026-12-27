@@ -1,0 +1,16 @@
+description: "Team, auth keys (TM3, TM4 in DESIGN-UI.md). On the row of a key that lets devices in. {count} is how many more, {time} a date and time."
+source: "{count} more devices until {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+  - name: time
+    type: string
+localizations:
+  en: "{count} more devices until {time}"
