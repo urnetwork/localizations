@@ -1,0 +1,11 @@
+description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md) and the company didn't say when it resets. A choice's button: the run waits, and asks the company again by itself."
+source: "Wait and try again"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Wait and try again"

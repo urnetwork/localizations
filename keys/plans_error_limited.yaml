@@ -1,0 +1,11 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in on each device they want to use it on, and the plan's models then work in the app's Bot (a product name) on that device alone. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Another account can't be connected while this one is at its limit: the companies forbid spreading work over accounts."
+source: "Your plan is at its limit. You can use another account once it resets."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Your plan is at its limit. You can use another account once it resets."
