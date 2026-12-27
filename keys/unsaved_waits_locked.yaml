@@ -1,0 +1,18 @@
+description: "Storage (ST2 in DESIGN-UI.md). In place of storage_sync_waiting_for_holder: this device is locked, so the changes made here can't be sent."
+source: "{count} changes wait until this device is unlocked"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change waits until this device is unlocked"
+    other: "{count} changes wait until this device is unlocked"
