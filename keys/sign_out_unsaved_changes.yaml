@@ -1,0 +1,18 @@
+description: "Under \"Sign out?\": how many changes made on this device the storage doesn't have. They still wait for it, or it didn't take them. Signing out deletes them for good."
+source: "{count} changes aren’t in your storage. Signing out deletes them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} change isn’t in your storage. Signing out deletes it."
+    other: "{count} changes aren’t in your storage. Signing out deletes them."
