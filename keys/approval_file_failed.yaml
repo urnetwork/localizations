@@ -1,7 +1,12 @@
-description: "Android Bot tab, in the sheet that shows one file of an agent's message to support: the file could not be read or drawn, so this phone cannot approve the message."
+description: "Bot tab, in the sheet that shows one file of an agent's message to support: the file could not be read or drawn, so this device can't approve the message."
 source: "This file can’t be shown, so you can’t approve the message here."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "لا يمكن عرض هذا الملف، لذا لا يمكنك الموافقة على الرسالة هنا."
   cs: "Tento soubor nelze zobrazit, takže zprávu tady nemůžete schválit."
