@@ -1,0 +1,16 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Under the choice Automatic. {first} and {next} are the companies' names."
+source: "{first} first. {next} gets a search that {first} can't take, and then both may have read it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: first
+    type: string
+  - name: next
+    type: string
+localizations:
+  en: "{first} first. {next} gets a search that {first} can't take, and then both may have read it."

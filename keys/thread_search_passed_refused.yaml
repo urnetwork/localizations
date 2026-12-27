@@ -1,0 +1,16 @@
+description: "A thread, under a web search that one company passed on to the next. {first} and {next} are the companies' names. The first takes no searches from URnetwork."
+source: "{first} refused the search, so {next} answered it. {first} may have read it too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: first
+    type: string
+  - name: next
+    type: string
+localizations:
+  en: "{first} refused the search, so {next} answered it. {first} may have read it too."
