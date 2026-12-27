@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Under storage_copy_away, where the storage is on the enclave {device}, a cloud computer that locks itself when it restarts. While it may only be locked, no copy takes its place"
+source: "{device} may only be locked, with everything on it. Unlock it. If it’s gone for good, delete it on the device that made it, and use the copy there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} may only be locked, with everything on it. Unlock it. If it’s gone for good, delete it on the device that made it, and use the copy there."
