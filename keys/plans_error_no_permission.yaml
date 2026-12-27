@@ -1,0 +1,11 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in on each device they want to use it on, and the plan's models then work in the app's Bot (a product name) on that device alone. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. After a sign-in in which the person left out the permission to use the plan."
+source: "The sign-in left out permission to use your plan. Connect again and allow it."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The sign-in left out permission to use your plan. Connect again and allow it."

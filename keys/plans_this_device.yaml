@@ -1,0 +1,11 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in on each device they want to use it on, and the plan's models then work in the app's Bot (a product name) on that device alone. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Under the page's title: a sign-in is kept on the device it was made on."
+source: "Your sign-in stays on this device. Sign in on each device where you want to use a plan."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Your sign-in stays on this device. Sign in on each device where you want to use a plan."
