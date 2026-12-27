@@ -1,5 +1,5 @@
 description: "What comes into the network's storage, a line each, on Bring this device's files in and Bring files back."
-source: "{count} agents"
+source: "Agents"
 platforms:
   - android
   - apple
@@ -7,12 +7,5 @@ platforms:
   - linux
   - site
 table: Sidecar
-placeholders:
-  - name: count
-    type: int
-plurals:
-  select: count
 localizations:
-  en:
-    one: "{count} agent"
-    other: "{count} agents"
+  en: "Agents"
