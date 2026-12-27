@@ -1,4 +1,4 @@
-description: "Shown under the question before the person removes another device, whether they lost it or somebody else has it, and with the plan of the removal. Only for a device with an app (signs_out from the sdk), not for a server. The person must sign in to URnetwork again on that device before its VPN and providing work."
+description: "Shown with the plan of another device's removal, before the person confirms it, and under what else it does where an approval removes the device. Only where the sdk says so (sign_out_hint_id is ends): the removal signs the app on that device out of URnetwork too. The person must sign in to URnetwork again on that device before its VPN and providing work."
 source: "It’s also signed out of URnetwork. Its VPN and providing stop until you sign in there again."
 platforms:
   - linux

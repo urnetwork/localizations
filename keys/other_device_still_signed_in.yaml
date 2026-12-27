@@ -1,0 +1,11 @@
+description: "Shown after another device was removed from Sidecar, beside the line that says it was removed, where the server refused to sign the app on that device out of URnetwork (outcome_still_signed_in from the sdk). The person signs it out themselves, on the app's Sessions page, in an app that is signed in to the same account. Account and Sessions are the names of the pages (sessions_title)."
+source: "It’s still signed in to URnetwork, and this device can’t end that. In an app that’s signed in to this account, go to Account > Sessions and sign it out."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "It’s still signed in to URnetwork, and this device can’t end that. In an app that’s signed in to this account, go to Account > Sessions and sign it out."
