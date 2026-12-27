@@ -1,0 +1,14 @@
+description: "The move page, where the storage goes into an enclave: a locked computer in the person’s own Google Cloud project or AWS account. The title of the question that comes after ‘Move your storage’ where the storage has to leave that computer again by a day; its text is storage_device_offer_enclave_ends."
+source: "Your storage has to leave again by {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Your storage has to leave again by {date}"

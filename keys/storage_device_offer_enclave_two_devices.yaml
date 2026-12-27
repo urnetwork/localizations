@@ -1,0 +1,11 @@
+description: "The move page, where the storage goes into an enclave: a locked computer in the person’s own Google Cloud project or AWS account. Before the yes, as a caution, right after storage_device_offer_enclave_locks, whose last sentence says that the storage stays locked after a restart. ‘It’ is that storage. A recovery code is 12 words that let a new device in; it can’t open this storage while it is locked. Two buttons below do what the last sentence says: storage_device_offer_enclave_add_device and storage_home_second_export."
+source: "After a restart, only one of your own devices can unlock it. If you lose your only device, everything on it is lost, and a recovery code doesn’t help. Add a second device or export a copy first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "After a restart, only one of your own devices can unlock it. If you lose your only device, everything on it is lost, and a recovery code doesn’t help. Add a second device or export a copy first."
