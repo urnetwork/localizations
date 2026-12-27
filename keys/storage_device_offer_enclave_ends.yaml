@@ -1,0 +1,16 @@
+description: "The move page, where the storage goes into an enclave: a locked computer in the person’s own Google Cloud project or AWS account. Before the yes, as a caution, only where that computer can’t be brought to a newer version (AWS): on {date}, a day, its version ends, and nobody can open the storage on it any more. The person confirms this sentence once more, by itself, under storage_device_offer_enclave_ends_title."
+source: "{device} can hold your storage only until {date}. Move your storage out by then, or it’s lost for good."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "{device} can hold your storage only until {date}. Move your storage out by then, or it’s lost for good."

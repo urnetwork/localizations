@@ -1,0 +1,14 @@
+description: "Moving the storage. While the move waits for its new place {device}, above the button storage_copy_title that opens the page Full copies"
+source: "If {device} is lost, the device that had your storage before can go on with it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "If {device} is lost, the device that had your storage before can go on with it."
