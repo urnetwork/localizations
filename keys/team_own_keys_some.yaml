@@ -1,6 +1,7 @@
 description: "Team (TM1), the switch that lets the people of a team run AI agents on a key from their own account at an AI provider, such as OpenAI. Under the switch while it is on: the team's access rules have a list of AI providers, and a member's key works for those on it only."
 source: "Your team’s rules allow keys of some providers only."
 platforms:
+  - site
   - android
   - windows
   - apple
