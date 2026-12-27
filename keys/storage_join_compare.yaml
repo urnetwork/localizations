@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. Above a number of 60 digits. The buttons are storage_pair_match and storage_pair_mismatch. The yes to it brings the files in"
+source: "Compare this number with the one on {device}. If they match, your files come in."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Compare this number with the one on {device}. If they match, your files come in."

@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The holder of the storage was removed"
+source: "{device} is no longer in your network."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} is no longer in your network."

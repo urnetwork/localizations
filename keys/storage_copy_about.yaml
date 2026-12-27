@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The first line. {device} holds the network's storage"
+source: "A full copy on another device keeps your files if {device} is lost."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "A full copy on another device keeps your files if {device} is lost."

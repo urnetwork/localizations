@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts."
+source: "Made on {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Made on {date}"
