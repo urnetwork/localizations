@@ -2,6 +2,10 @@ description: "Android Block Wizard, a button: asks for the phone's permission to
 source: "Leave out people in my contacts"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "تجاهل الأشخاص في جهات اتصالي"
   cs: "Vynechat lidi z mých kontaktů"

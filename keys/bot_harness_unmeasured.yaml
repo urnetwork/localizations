@@ -2,6 +2,10 @@ description: "The bench has not yet measured this model, so its harness uses the
 source: "Not yet measured"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "لم تُقَس بعد"
   cs: "Zatím nezměřeno"
