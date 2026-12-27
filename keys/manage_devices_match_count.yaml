@@ -1,0 +1,17 @@
+description: "Device list: above the rows while a search is on. {count} is how many devices it found."
+source: "%lld devices match"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} device matches"
+    other: "{count} devices match"

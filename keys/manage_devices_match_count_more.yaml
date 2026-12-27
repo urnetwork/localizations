@@ -1,0 +1,17 @@
+description: "Device list: as manage_devices_match_count, for a search that finds more devices than are counted."
+source: "Over %lld devices match"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Over {count} device matches"
+    other: "Over {count} devices match"
