@@ -1,0 +1,18 @@
+description: "Settings > Agents > Assistants: assistants outside URnetwork, such as Claude and ChatGPT, that the person lets use their network through a computer of theirs. The question before this computer is turned off, while assistants use it."
+source: "{count} assistants of this computer are removed at once. To use them again, connect them again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} assistant of this computer is removed at once. To use it again, connect it again."
+    other: "{count} assistants of this computer are removed at once. To use them again, connect them again."
