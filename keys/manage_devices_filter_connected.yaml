@@ -1,0 +1,13 @@
+description: "Device list: The filter that shows the devices that are connected now. {count} is how many."
+source: "Connected (%lld)"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Connected ({count})"

@@ -1,0 +1,10 @@
+description: "In the thread of an agent, under a step in which it wanted to add events to the person’s calendar and no linked calendar took them (calendar_not_added): a card for each event, with the buttons Add and No. After Add: this device has no app for calendar files."
+source: "No app on this device opens calendar files."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "No app on this device opens calendar files."

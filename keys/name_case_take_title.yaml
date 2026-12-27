@@ -1,0 +1,14 @@
+description: "A case about a network name (DESIGN-UI.md, N5): someone claims the name that another network has, and a person at URnetwork decides. The question."
+source: "Use {name} for this network?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Use {name} for this network?"

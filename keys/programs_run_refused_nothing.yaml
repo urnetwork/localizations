@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The program’s agents are told nothing and it asks for nothing."
+source: "This program doesn’t say what its agents should do, so there is nothing to run."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This program doesn’t say what its agents should do, so there is nothing to run."

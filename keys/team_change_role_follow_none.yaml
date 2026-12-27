@@ -1,0 +1,14 @@
+description: "A change by the team’s admins that waits for another admin (TM7 in DESIGN-UI.md), of a role that follows a group at the company’s sign-in provider, or stops following it. What it does. {role} is a name."
+source: "{role} stops following a group. Whoever has the role keeps it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: role
+    type: string
+localizations:
+  en: "{role} stops following a group. Whoever has the role keeps it."

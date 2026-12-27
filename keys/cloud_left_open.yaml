@@ -1,0 +1,14 @@
+description: "The button beside a part of that list: opens its page in the cloud's own console. {cloud} is Google Cloud or AWS."
+source: "Open at {cloud}"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "Open at {cloud}"

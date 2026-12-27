@@ -1,0 +1,14 @@
+description: "The card and the bar after a plan’s end, with the day on which everything is deleted, such as 27 March."
+source: "URnetwork keeps what you stored until {date}. Then it’s deleted for good."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "URnetwork keeps what you stored until {date}. Then it’s deleted for good."

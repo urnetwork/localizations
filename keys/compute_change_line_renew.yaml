@@ -1,0 +1,18 @@
+description: "The page “Change plan”, opened from the compute balance (T7 in DESIGN-UI.md): a network pays for one compute plan a month (Compute Mini, Compute Pro or Compute Ultra), and this is where a person changes to another one. The question before a plan that was ended goes on after all. {plan}, {next} and {other} are plans’ names, {date} is a day and {price} an amount with its currency."
+source: "{plan} doesn’t end. It renews on {date}, at {price} a month. Nothing is charged now."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+  - name: date
+    type: string
+  - name: price
+    type: string
+localizations:
+  en: "{plan} doesn’t end. It renews on {date}, at {price} a month. Nothing is charged now."

@@ -1,0 +1,14 @@
+description: "A device’s page and Other devices: what let the device into the network. Under the key: the role that its devices take."
+source: "Role: {role}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: role
+    type: string
+localizations:
+  en: "Role: {role}"

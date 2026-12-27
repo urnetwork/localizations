@@ -1,0 +1,14 @@
+description: "The move page, before the yes: what comes to this device, with its size."
+source: "Your settings, mail, sessions and files come to this device ({size})."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Your settings, mail, sessions and files come to this device ({size})."

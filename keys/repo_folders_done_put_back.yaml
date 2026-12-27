@@ -1,0 +1,18 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). After repo_folders_put_back. {count} is how many."
+source: "{count} files put back"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} file put back"
+    other: "{count} files put back"

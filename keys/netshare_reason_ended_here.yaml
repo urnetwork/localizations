@@ -1,0 +1,14 @@
+description: "Shared with other networks (netshare_title): the reason on an ended share's line: a person of this network ended it while the device that holds the network's storage was offline. It is over for everybody already; only the line stays until that device is back. {device} is that device's name."
+source: "It leaves this list when {device} is online"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "It leaves this list when {device} is online"

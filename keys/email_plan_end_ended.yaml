@@ -1,0 +1,9 @@
+description: "The same mail, first line. Credit is the prepaid amount of a compute plan. {end_date} is a day, formatted by the server."
+source: "Your plan ended on {end_date}, and no credit pays for what you store with us."
+platforms:
+  - email
+placeholders:
+  - name: end_date
+    type: string
+localizations:
+  en: "Your plan ended on {end_date}, and no credit pays for what you store with us."

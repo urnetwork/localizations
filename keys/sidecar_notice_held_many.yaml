@@ -1,0 +1,15 @@
+description: "A phone's notification while the app is closed. It shows on a locked phone too, so it names nobody and nothing. Several mails that agents wrote are held until the person approves them."
+source: "{count} mails wait for your approval"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} mail waits for your approval"
+    other: "{count} mails wait for your approval"

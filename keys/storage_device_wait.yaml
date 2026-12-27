@@ -1,0 +1,14 @@
+description: "The move page: the other device hasn’t answered."
+source: "{device} isn’t online. Open URnetwork there, and the move goes on."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} isn’t online. Open URnetwork there, and the move goes on."

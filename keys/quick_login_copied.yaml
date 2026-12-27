@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a login, after a password or a code was copied. {seconds} is at most 60."
+source: "Copied. It’s taken off the clipboard in {seconds} seconds."
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: seconds
+    type: int
+localizations:
+  en: "Copied. It’s taken off the clipboard in {seconds} seconds."

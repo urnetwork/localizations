@@ -1,0 +1,16 @@
+description: "Where a member of a team asks for a teammate's session or uses it, for a session whose program isn't ours. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {harness} is the program that the person works with, for example Claude Code. {person} is the teammate's address, or their device's name."
+source: "What you ask for is worked on by URnetwork's harness, on a copy of this session. It doesn't know what {person} did in {harness} after the copy was made."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: harness
+    type: string
+localizations:
+  en: "What you ask for is worked on by URnetwork's harness, on a copy of this session. It doesn't know what {person} did in {harness} after the copy was made."

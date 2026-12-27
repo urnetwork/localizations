@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The program was changed, for example on another device, between the moment the person saw it and the start. The page shows the new version now."
+source: "The program was changed meanwhile. Look at it again, then start it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "The program was changed meanwhile. Look at it again, then start it."
