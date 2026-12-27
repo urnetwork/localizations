@@ -2,7 +2,6 @@ description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in t
 source: "This gets the Go compiler from URnetwork: {size}. F-Droid doesn’t check this download."
 platforms:
   - android
-table: Sidecar
 placeholders:
   - name: size
     type: string
