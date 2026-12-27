@@ -1,7 +1,12 @@
-description: "Android, after a redaction: the places no program can take the text back from."
+description: "After a redaction: the places no program can take the text back from."
 source: "Earlier terminal output and logs, paste buffers, notifications, screenshots and pasted copies may still contain the text."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "قد يظل النص موجودًا في مخرجات الطرفية السابقة وسجلاتها، ومخازن اللصق، والإشعارات، ولقطات الشاشة، والنسخ الملصقة."
   cs: "Text mohou stále obsahovat dřívější výstupy a protokoly terminálu, schránky, oznámení, snímky obrazovky a vložené kopie."
