@@ -1,0 +1,16 @@
+description: "Account > Storage, Take everything out (takeout_title): how far it is, and the row's line while it runs."
+source: "{done} of {total}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: done
+    type: string
+  - name: total
+    type: string
+localizations:
+  en: "{done} of {total}"

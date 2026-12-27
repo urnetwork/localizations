@@ -1,5 +1,5 @@
 description: "Sign-in through a Team’s own identity provider. The person is known, and an admin of the Team has to let them in. {team} is its name."
-source: "Waiting for an admin of {team}"
+source: "Waiting for an admin of %@"
 platforms:
   - linux
   - android

@@ -1,0 +1,14 @@
+description: "Account > Storage, Take everything out (takeout_title): under takeout_done; {size} is the copy's size."
+source: "{size}. Start with the file README.txt."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "{size}. Start with the file README.txt."
