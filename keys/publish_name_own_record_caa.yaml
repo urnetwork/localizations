@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under a CAA record, a DNS record that says who may issue certificates."
+source: "Required. It lets only your own certificate account get certificates for this address."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Required. It lets only your own certificate account get certificates for this address."

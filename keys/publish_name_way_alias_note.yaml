@@ -1,0 +1,14 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under the choice One CNAME record, as a caution. Whoever has a certificate for an address could pose as it. host is a web address such as www.example.com."
+source: "This is simpler. It also lets URnetwork get certificates for {host}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  en: "This is simpler. It also lets URnetwork get certificates for {host}."
