@@ -1,0 +1,14 @@
+description: "The move page, before the yes: the chosen device hasn’t been online lately."
+source: "{device} isn’t online. Open URnetwork there, then try again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} isn’t online. Open URnetwork there, then try again."
