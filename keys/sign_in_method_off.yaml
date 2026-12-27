@@ -1,0 +1,41 @@
+description: "Sign-in screen: the line shown when the user taps the greyed button of a sign-in service that URnetwork switched off for now, for example because the service has a security problem. {service} is the service's name: Google, Apple, Microsoft or X. A person whose account has no other sign-in writes to the support address."
+source: "Sign-in with %@ is off right now. Use another sign-in of your account, or write to support@ur.io."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: service
+    type: string
+localizations:
+  ar: "تسجيل الدخول باستخدام {service} متوقف حاليًا. استخدم طريقة تسجيل دخول أخرى لحسابك، أو راسل support@ur.io."
+  cs: "Přihlášení přes {service} je teď vypnuté. Použijte jiné přihlášení ke svému účtu, nebo napište na support@ur.io."
+  de: "Die Anmeldung mit {service} ist gerade abgeschaltet. Nutze eine andere Anmeldung deines Kontos oder schreibe an support@ur.io."
+  el: "Η σύνδεση με {service} είναι απενεργοποιημένη αυτή τη στιγμή. Χρησιμοποιήστε άλλον τρόπο σύνδεσης του λογαριασμού σας ή γράψτε στο support@ur.io."
+  en: "Sign-in with {service} is off right now. Use another sign-in of your account, or write to support@ur.io."
+  es: "El inicio de sesión con {service} está desactivado en este momento. Usa otro inicio de sesión de tu cuenta o escribe a support@ur.io."
+  es-419: "El inicio de sesión con {service} está desactivado en este momento. Usa otro inicio de sesión de tu cuenta o escribe a support@ur.io."
+  es-MX: "El inicio de sesión con {service} está desactivado en este momento. Usa otro inicio de sesión de tu cuenta o escribe a support@ur.io."
+  fa: "ورود با {service} در حال حاضر غیرفعال است. از روش ورود دیگر حساب خود استفاده کنید یا به support@ur.io بنویسید."
+  fr: "La connexion avec {service} est désactivée pour le moment. Utilisez un autre moyen de connexion de votre compte ou écrivez à support@ur.io."
+  he: "הכניסה באמצעות {service} כבויה כרגע. השתמשו בדרך כניסה אחרת של החשבון, או כתבו אל support@ur.io."
+  hi: "{service} से साइन-इन अभी बंद है। अपने खाते का कोई दूसरा साइन-इन इस्तेमाल करें या support@ur.io पर लिखें।"
+  id: "Masuk dengan {service} sedang dinonaktifkan. Gunakan cara masuk lain di akun Anda, atau tulis ke support@ur.io."
+  it: "L’accesso con {service} è disattivato in questo momento. Usa un altro accesso del tuo account o scrivi a support@ur.io."
+  ja: "{service} でのサインインは現在停止しています。アカウントの別のサインイン方法を使うか、support@ur.io までご連絡ください。"
+  ko: "지금은 {service} 로그인이 꺼져 있습니다. 계정의 다른 로그인 방법을 사용하거나 support@ur.io로 문의하세요."
+  nl: "Inloggen met {service} staat nu uit. Gebruik een andere inlogmethode van je account of schrijf naar support@ur.io."
+  pl: "Logowanie przez {service} jest teraz wyłączone. Użyj innego sposobu logowania do swojego konta lub napisz na support@ur.io."
+  pt: "O início de sessão com {service} está desativado de momento. Use outro início de sessão da sua conta ou escreva para support@ur.io."
+  pt-BR: "O login com {service} está desativado no momento. Use outro login da sua conta ou escreva para support@ur.io."
+  pt-PT: "O início de sessão com {service} está desativado de momento. Use outro início de sessão da sua conta ou escreva para support@ur.io."
+  ru: "Вход через {service} сейчас отключён. Используйте другой способ входа в свой аккаунт или напишите на support@ur.io."
+  sv: "Inloggning med {service} är avstängd just nu. Använd en annan inloggning för ditt konto eller skriv till support@ur.io."
+  sw: "Kuingia kwa {service} kumezimwa kwa sasa. Tumia njia nyingine ya kuingia ya akaunti yako, au andika kwa support@ur.io."
+  th: "ขณะนี้ปิดการลงชื่อเข้าใช้ด้วย {service} อยู่ โปรดใช้วิธีลงชื่อเข้าใช้อื่นของบัญชีคุณ หรือเขียนถึง support@ur.io"
+  tr: "{service} ile oturum açma şu anda kapalı. Hesabınızın başka bir oturum açma yöntemini kullanın veya support@ur.io adresine yazın."
+  uk: "Вхід через {service} зараз вимкнено. Скористайтеся іншим способом входу у свій обліковий запис або напишіть на support@ur.io."
+  vi: "Đăng nhập bằng {service} hiện đang tắt. Hãy dùng cách đăng nhập khác của tài khoản hoặc viết thư tới support@ur.io."
+  zh: "目前已关闭使用 {service} 登录。请使用你账户的其他登录方式，或写信至 support@ur.io。"
+  zh-HK: "目前已關閉使用 {service} 登入。請使用你帳戶的其他登入方式，或寫信至 support@ur.io。"
