@@ -1,0 +1,16 @@
+description: "Account › Plans (A6 in DESIGN-UI.md): the person's own ChatGPT and Grok subscription plans (ChatGPT and Grok are product names; OpenAI and xAI are the companies behind them). The person signs in on each device they want to use it on, and the plan's models then work in the app's Bot (a product name) on that device alone. \"Plan\" here is a subscription to that AI product, not a URnetwork plan. Under a limit without a reset time: when we ask the company again. {company} is OpenAI or xAI, {time} is a time of day."
+source: "We’ll ask {company} again at {time}."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+  - name: time
+    type: string
+localizations:
+  en: "We’ll ask {company} again at {time}."

@@ -1,0 +1,14 @@
+description: "Beside the model's name in the message box of a session (T23 in DESIGN-UI.md), while it runs on the person's own subscription. {name} is ChatGPT or Grok. A click opens Account › Plans."
+source: "Using {name} plan"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Using {name} plan"
