@@ -1,5 +1,5 @@
 description: "Account > Storage, Take everything out (takeout_title): where the copy can't be a folder, on phones and in a browser. {size} is the most one file has."
-source: "It’s saved as ZIP files of up to {size}. Unpack them all into the same folder."
+source: "It’s saved as ZIP files of about {size} each. Unpack them all into the same folder."
 platforms:
   - android
   - apple
@@ -9,6 +9,4 @@ placeholders:
   - name: size
     type: string
 localizations:
-  en: "It’s saved as ZIP files of up to {size}. Unpack them all into the same folder."
-  nl: "De kopie wordt opgeslagen als ZIP-bestanden van maximaal {size}. Pak ze allemaal uit in dezelfde map."
-  pl: "Kopia jest zapisywana jako pliki ZIP o rozmiarze do {size}. Rozpakuj wszystkie do tego samego folderu."
+  en: "It’s saved as ZIP files of about {size} each. Unpack them all into the same folder."
