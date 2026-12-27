@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "People emailed today: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الأشخاص الذين راسلتهم اليوم: {used} من {limit}."
+  cs: "Lidé, kterým jste dnes napsali e-mail: {used} z {limit}."
+  de: "Heute per E-Mail angeschriebene Personen: {used} von {limit}."
+  el: "Άτομα στα οποία γράψατε σήμερα: {used} από {limit}."
+  en: "People emailed today: {used} of {limit}."
+  es: "Personas a las que has escrito hoy: {used} de {limit}."
+  es-419: "Personas a las que escribiste hoy: {used} de {limit}."
+  es-MX: "Personas a las que escribiste hoy: {used} de {limit}."
+  fa: "افرادی که امروز به آن‌ها ایمیل زده‌اید: {used} از {limit}."
+  fr: "Personnes contactées par e-mail aujourd’hui : {used} sur {limit}."
+  he: "אנשים שקיבלו ממך דוא״ל היום: {used} מתוך {limit}."
+  hi: "आज जिन लोगों को ईमेल भेजा: {limit} में से {used}।"
+  id: "Orang yang dikirimi email hari ini: {used} dari {limit}."
+  it: "Persone a cui hai scritto oggi: {used} di {limit}."
+  ja: "今日メールを送った相手：{limit}人中{used}人。"
+  ko: "오늘 이메일을 보낸 사람: {limit}명 중 {used}명."
+  nl: "Vandaag gemailde personen: {used} van {limit}."
+  pl: "Osoby, do których dziś napisano: {used} z {limit}."
+  pt: "Pessoas a quem escreveu hoje: {used} de {limit}."
+  pt-BR: "Pessoas para quem você escreveu hoje: {used} de {limit}."
+  pt-PT: "Pessoas a quem escreveu hoje: {used} de {limit}."
+  ru: "Адресатов сегодня: {used} из {limit}."
+  sv: "Personer du mejlat i dag: {used} av {limit}."
+  sw: "Watu uliowatumia barua pepe leo: {used} kati ya {limit}."
+  th: "จำนวนคนที่คุณส่งอีเมลถึงวันนี้: {used} จาก {limit}"
+  tr: "Bugün e-posta gönderilen kişiler: {used} / {limit}."
+  uk: "Адресатів сьогодні: {used} з {limit}."
+  vi: "Số người bạn gửi email hôm nay: {used} trên {limit}."
+  zh: "今日邮件收件人数：{used}/{limit}。"
+  zh-HK: "今日電郵收件人數：{used}/{limit}。"

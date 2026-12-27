@@ -1,0 +1,43 @@
+description: "The second of two sentences a person reads where a limit of their network refuses something: what helps. The first is a limit_fact_ text. A network in its first seven days. {date} is the day they end."
+source: "Your network is new. To prevent abuse, this limit is lower until {date}. To add another before that, remove one."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "شبكتك جديدة. لمنع إساءة الاستخدام، يبقى هذا الحد أقل حتى {date}. لإضافة شيء قبل ذلك، أزل شيئًا آخر."
+  cs: "Vaše síť je nová. Kvůli ochraně před zneužitím je tento limit do {date} nižší. Pokud chcete něco přidat dřív, odeberte něco jiného."
+  de: "Dein Netzwerk ist neu. Zum Schutz vor Missbrauch ist dieses Limit bis {date} niedriger. Um vorher etwas hinzuzufügen, entferne etwas anderes."
+  el: "Το δίκτυό σας είναι νέο. Για την αποτροπή κατάχρησης, αυτό το όριο είναι χαμηλότερο έως {date}. Για να προσθέσετε κάτι νωρίτερα, αφαιρέστε κάτι άλλο."
+  en: "Your network is new. To prevent abuse, this limit is lower until {date}. To add another before that, remove one."
+  es: "Tu red es nueva. Para evitar abusos, este límite es más bajo hasta el {date}. Para añadir algo antes, quita otra cosa."
+  es-419: "Tu red es nueva. Para evitar abusos, este límite es más bajo hasta el {date}. Para agregar algo antes, quita otra cosa."
+  es-MX: "Tu red es nueva. Para evitar abusos, este límite es más bajo hasta el {date}. Para agregar algo antes, quita otra cosa."
+  fa: "شبکهٔ شما تازه است. برای جلوگیری از سوءاستفاده، این محدودیت تا {date} پایین‌تر است. برای افزودن پیش از آن، چیز دیگری را حذف کنید."
+  fr: "Votre réseau est récent. Pour éviter les abus, cette limite est plus basse jusqu’au {date}. Pour en ajouter avant, retirez un élément."
+  he: "הרשת שלך חדשה. כדי למנוע שימוש לרעה, המגבלה הזו נמוכה יותר עד {date}. כדי להוסיף לפני כן, יש להסיר משהו אחר."
+  hi: "आपका नेटवर्क नया है। दुरुपयोग रोकने के लिए यह सीमा {date} तक कम है। उससे पहले कुछ जोड़ने के लिए कुछ और हटाएँ।"
+  id: "Jaringan Anda masih baru. Untuk mencegah penyalahgunaan, batas ini lebih rendah hingga {date}. Untuk menambah sebelum itu, hapus yang lain."
+  it: "La tua rete è nuova. Per evitare abusi, questo limite è più basso fino al {date}. Per aggiungere altro prima, rimuovi qualcosa."
+  ja: "新しいネットワークです。不正利用を防ぐため、{date} まではこの上限が低くなっています。それまでに追加するには、別のものを削除してください。"
+  ko: "새 네트워크입니다. 악용을 막기 위해 {date}까지 이 한도가 더 낮습니다. 그 전에 추가하려면 다른 항목을 제거하세요."
+  nl: "Je netwerk is nieuw. Om misbruik te voorkomen is deze limiet lager tot {date}. Wil je eerder iets toevoegen, verwijder dan iets anders."
+  pl: "Twoja sieć jest nowa. Aby zapobiec nadużyciom, ten limit jest niższy do {date}. Aby dodać coś wcześniej, usuń coś innego."
+  pt: "A sua rede é nova. Para evitar abusos, este limite é mais baixo até {date}. Para adicionar algo antes disso, remova outra coisa."
+  pt-BR: "Sua rede é nova. Para evitar abusos, este limite é menor até {date}. Para adicionar algo antes disso, remova outra coisa."
+  pt-PT: "A sua rede é nova. Para evitar abusos, este limite é mais baixo até {date}. Para adicionar algo antes disso, remova outra coisa."
+  ru: "Ваша сеть новая. Чтобы не допустить злоупотреблений, до {date} этот лимит ниже. Чтобы добавить что-то раньше, удалите что-нибудь другое."
+  sv: "Ditt nätverk är nytt. För att förhindra missbruk är gränsen lägre till {date}. Vill du lägga till något före dess, ta bort något annat."
+  sw: "Mtandao wako ni mpya. Ili kuzuia matumizi mabaya, kikomo hiki ni cha chini hadi {date}. Ili kuongeza kabla ya hapo, ondoa kingine."
+  th: "เครือข่ายของคุณยังใหม่ เพื่อป้องกันการใช้งานในทางที่ผิด ขีดจำกัดนี้จะต่ำกว่าปกติจนถึง {date} หากต้องการเพิ่มก่อนหน้านั้น ให้ลบรายการอื่นออก"
+  tr: "Ağınız yeni. Kötüye kullanımı önlemek için bu sınır {date} tarihine kadar daha düşük. Daha önce bir şey eklemek için başka bir şeyi kaldırın."
+  uk: "Ваша мережа нова. Щоб не допустити зловживань, до {date} цей ліміт нижчий. Щоб додати щось раніше, видаліть щось інше."
+  vi: "Mạng của bạn còn mới. Để ngăn lạm dụng, giới hạn này thấp hơn cho đến {date}. Muốn thêm trước ngày đó, hãy gỡ bỏ thứ khác."
+  zh: "您的网络是新建的。为防止滥用，此上限在 {date} 之前较低。如需在此之前添加，请先移除另一项。"
+  zh-HK: "你的網絡是新建立的。為防止濫用，此上限在 {date} 之前較低。如要在此之前加入，請先移除另一項。"

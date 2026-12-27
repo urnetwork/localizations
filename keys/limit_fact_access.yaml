@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. Everything that was let in by itself is one entry, a device among them."
+source: "Entries in your network’s access list: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "إدخالات قائمة الوصول إلى شبكتك: {used} من {limit}."
+  cs: "Položky v seznamu přístupů k vaší síti: {used} z {limit}."
+  de: "Einträge in der Zugangsliste deines Netzwerks: {used} von {limit}."
+  el: "Εγγραφές στη λίστα πρόσβασης του δικτύου σας: {used} από {limit}."
+  en: "Entries in your network’s access list: {used} of {limit}."
+  es: "Entradas en la lista de acceso de tu red: {used} de {limit}."
+  es-419: "Entradas en la lista de acceso de tu red: {used} de {limit}."
+  es-MX: "Entradas en la lista de acceso de tu red: {used} de {limit}."
+  fa: "موارد فهرست دسترسی شبکهٔ شما: {used} از {limit}."
+  fr: "Entrées dans la liste d’accès de votre réseau : {used} sur {limit}."
+  he: "רשומות ברשימת הגישה של הרשת שלך: {used} מתוך {limit}."
+  hi: "आपके नेटवर्क की पहुँच सूची में एंट्री: {limit} में से {used}।"
+  id: "Entri di daftar akses jaringan Anda: {used} dari {limit}."
+  it: "Voci nell’elenco degli accessi della tua rete: {used} di {limit}."
+  ja: "ネットワークのアクセスリストの登録：{limit}件中{used}件。"
+  ko: "네트워크 접근 목록의 항목: {limit}개 중 {used}개."
+  nl: "Vermeldingen in de toegangslijst van je netwerk: {used} van {limit}."
+  pl: "Wpisy na liście dostępu do Twojej sieci: {used} z {limit}."
+  pt: "Entradas na lista de acesso da sua rede: {used} de {limit}."
+  pt-BR: "Entradas na lista de acesso da sua rede: {used} de {limit}."
+  pt-PT: "Entradas na lista de acesso da sua rede: {used} de {limit}."
+  ru: "Записи в списке доступа вашей сети: {used} из {limit}."
+  sv: "Poster i ditt nätverks åtkomstlista: {used} av {limit}."
+  sw: "Maingizo kwenye orodha ya ufikiaji ya mtandao wako: {used} kati ya {limit}."
+  th: "รายการในรายชื่อการเข้าถึงเครือข่ายของคุณ: {used} จาก {limit}"
+  tr: "Ağınızın erişim listesindeki kayıtlar: {used} / {limit}."
+  uk: "Записи у списку доступу вашої мережі: {used} з {limit}."
+  vi: "Mục trong danh sách truy cập mạng của bạn: {used} trên {limit}."
+  zh: "您网络访问列表中的条目：{used}/{limit}。"
+  zh-HK: "你網絡存取清單中的項目：{used}/{limit}。"

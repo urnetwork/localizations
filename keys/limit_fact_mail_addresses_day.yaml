@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Mail addresses created today: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "عناوين البريد المنشأة اليوم: {used} من {limit}."
+  cs: "E-mailové adresy vytvořené dnes: {used} z {limit}."
+  de: "Heute angelegte E-Mail-Adressen: {used} von {limit}."
+  el: "Διευθύνσεις email που δημιουργήθηκαν σήμερα: {used} από {limit}."
+  en: "Mail addresses created today: {used} of {limit}."
+  es: "Direcciones de correo creadas hoy: {used} de {limit}."
+  es-419: "Direcciones de correo creadas hoy: {used} de {limit}."
+  es-MX: "Direcciones de correo creadas hoy: {used} de {limit}."
+  fa: "نشانی‌های ایمیل ساخته‌شدهٔ امروز: {used} از {limit}."
+  fr: "Adresses e-mail créées aujourd’hui : {used} sur {limit}."
+  he: "כתובות דוא״ל שנוצרו היום: {used} מתוך {limit}."
+  hi: "आज बनाए गए ईमेल पते: {limit} में से {used}।"
+  id: "Alamat email yang dibuat hari ini: {used} dari {limit}."
+  it: "Indirizzi e-mail creati oggi: {used} di {limit}."
+  ja: "今日作成したメールアドレス：{limit}件中{used}件。"
+  ko: "오늘 만든 메일 주소: {limit}개 중 {used}개."
+  nl: "Vandaag aangemaakte e-mailadressen: {used} van {limit}."
+  pl: "Adresy e-mail utworzone dzisiaj: {used} z {limit}."
+  pt: "Endereços de e-mail criados hoje: {used} de {limit}."
+  pt-BR: "Endereços de e-mail criados hoje: {used} de {limit}."
+  pt-PT: "Endereços de e-mail criados hoje: {used} de {limit}."
+  ru: "Почтовых адресов создано сегодня: {used} из {limit}."
+  sv: "E-postadresser skapade i dag: {used} av {limit}."
+  sw: "Anwani za barua pepe zilizoundwa leo: {used} kati ya {limit}."
+  th: "ที่อยู่อีเมลที่สร้างวันนี้: {used} จาก {limit}"
+  tr: "Bugün oluşturulan e-posta adresleri: {used} / {limit}."
+  uk: "Поштових адрес створено сьогодні: {used} з {limit}."
+  vi: "Địa chỉ email tạo hôm nay: {used} trên {limit}."
+  zh: "今日创建的邮箱地址：{used}/{limit}。"
+  zh-HK: "今日建立的電郵地址：{used}/{limit}。"

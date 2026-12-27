@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. Entries of the network's DNS zone, addresses on the person's own domains among them."
+source: "DNS entries: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "إدخالات DNS: {used} من {limit}."
+  cs: "Záznamy DNS: {used} z {limit}."
+  de: "DNS-Einträge: {used} von {limit}."
+  el: "Εγγραφές DNS: {used} από {limit}."
+  en: "DNS entries: {used} of {limit}."
+  es: "Entradas DNS: {used} de {limit}."
+  es-419: "Entradas DNS: {used} de {limit}."
+  es-MX: "Entradas DNS: {used} de {limit}."
+  fa: "رکوردهای DNS: {used} از {limit}."
+  fr: "Entrées DNS : {used} sur {limit}."
+  he: "רשומות DNS: {used} מתוך {limit}."
+  hi: "DNS एंट्री: {limit} में से {used}।"
+  id: "Entri DNS: {used} dari {limit}."
+  it: "Voci DNS: {used} di {limit}."
+  ja: "DNS エントリ：{limit}件中{used}件。"
+  ko: "DNS 항목: {limit}개 중 {used}개."
+  nl: "DNS-vermeldingen: {used} van {limit}."
+  pl: "Wpisy DNS: {used} z {limit}."
+  pt: "Entradas DNS: {used} de {limit}."
+  pt-BR: "Entradas DNS: {used} de {limit}."
+  pt-PT: "Entradas DNS: {used} de {limit}."
+  ru: "Записи DNS: {used} из {limit}."
+  sv: "DNS-poster: {used} av {limit}."
+  sw: "Rekodi za DNS: {used} kati ya {limit}."
+  th: "รายการ DNS: {used} จาก {limit}"
+  tr: "DNS kayıtları: {used} / {limit}."
+  uk: "Записи DNS: {used} з {limit}."
+  vi: "Bản ghi DNS: {used} trên {limit}."
+  zh: "DNS 记录：{used}/{limit}。"
+  zh-HK: "DNS 記錄：{used}/{limit}。"

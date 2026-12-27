@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. Every device that was ever added counts, connected or not, until it is removed."
+source: "Devices added to your network: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الأجهزة المضافة إلى شبكتك: {used} من {limit}."
+  cs: "Zařízení přidaná do vaší sítě: {used} z {limit}."
+  de: "Geräte in deinem Netzwerk: {used} von {limit}."
+  el: "Συσκευές που προστέθηκαν στο δίκτυό σας: {used} από {limit}."
+  en: "Devices added to your network: {used} of {limit}."
+  es: "Dispositivos añadidos a tu red: {used} de {limit}."
+  es-419: "Dispositivos agregados a tu red: {used} de {limit}."
+  es-MX: "Dispositivos agregados a tu red: {used} de {limit}."
+  fa: "دستگاه‌های افزوده‌شده به شبکهٔ شما: {used} از {limit}."
+  fr: "Appareils ajoutés à votre réseau : {used} sur {limit}."
+  he: "מכשירים שנוספו לרשת שלך: {used} מתוך {limit}."
+  hi: "आपके नेटवर्क में जोड़े गए डिवाइस: {limit} में से {used}।"
+  id: "Perangkat yang ditambahkan ke jaringan Anda: {used} dari {limit}."
+  it: "Dispositivi aggiunti alla tua rete: {used} di {limit}."
+  ja: "ネットワークに追加したデバイス：{limit}台中{used}台。"
+  ko: "네트워크에 추가된 기기: {limit}대 중 {used}대."
+  nl: "Apparaten toegevoegd aan je netwerk: {used} van {limit}."
+  pl: "Urządzenia dodane do Twojej sieci: {used} z {limit}."
+  pt: "Dispositivos adicionados à sua rede: {used} de {limit}."
+  pt-BR: "Dispositivos adicionados à sua rede: {used} de {limit}."
+  pt-PT: "Dispositivos adicionados à sua rede: {used} de {limit}."
+  ru: "Устройства, добавленные в вашу сеть: {used} из {limit}."
+  sv: "Enheter som lagts till i ditt nätverk: {used} av {limit}."
+  sw: "Vifaa vilivyoongezwa kwenye mtandao wako: {used} kati ya {limit}."
+  th: "อุปกรณ์ที่เพิ่มในเครือข่ายของคุณ: {used} จาก {limit}"
+  tr: "Ağınıza eklenen cihazlar: {used} / {limit}."
+  uk: "Пристрої, додані до вашої мережі: {used} з {limit}."
+  vi: "Thiết bị đã thêm vào mạng của bạn: {used} trên {limit}."
+  zh: "已添加到您网络的设备：{used}/{limit}。"
+  zh-HK: "已加入你網絡的裝置：{used}/{limit}。"
