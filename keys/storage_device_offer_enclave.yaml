@@ -1,0 +1,14 @@
+description: "The move page, before the yes: the storage goes to a cloud computer of the person’s."
+source: "{device} then holds it, encrypted so that only your devices can read it. Before you delete that cloud computer or stop paying for it, move the storage away, or everything that’s only there is lost."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} then holds it, encrypted so that only your devices can read it. Before you delete that cloud computer or stop paying for it, move the storage away, or everything that’s only there is lost."
