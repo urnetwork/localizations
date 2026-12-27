@@ -12,5 +12,9 @@ placeholders:
     type: int
   - name: time
     type: string
+plurals:
+  select: count
 localizations:
-  en: "{count} more devices until {time}"
+  en:
+    one: "{count} more device until {time}"
+    other: "{count} more devices until {time}"

@@ -10,5 +10,9 @@ table: Sidecar
 placeholders:
   - name: count
     type: int
+plurals:
+  select: count
 localizations:
-  en: "{count} people have the role and were never in the group. They keep it."
+  en:
+    one: "{count} person has the role and was never in the group. They keep it."
+    other: "{count} people have the role and were never in the group. They keep it."
