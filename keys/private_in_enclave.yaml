@@ -1,0 +1,11 @@
+description: "The dialog where the person types a password or another secret that an agent's command asks for, before Submit. The command runs in an enclave, the person's computer in the cloud, and what it stores (a sign-in, for example) stays there."
+source: "What this command stores stays in the enclave, where your agents can use and read it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "What this command stores stays in the enclave, where your agents can use and read it."

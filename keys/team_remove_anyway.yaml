@@ -1,7 +1,12 @@
 description: "The same dialog, a checkbox under the words that name a shared inbox whose mail becomes unreadable once the person is removed."
 source: "I read this. Remove them anyway."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "قرأت هذا. أزل هذا الشخص رغم ذلك."
   cs: "Četl(a) jsem to. Přesto odebrat."

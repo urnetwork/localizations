@@ -1,0 +1,11 @@
+description: "As inbox_keys_waiting: nobody who stays reads it (SidecarInboxKeysNobody)."
+source: "Nobody else reads it, so what it holds becomes unreadable for everyone. Let somebody else read it first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Nobody else reads it, so what it holds becomes unreadable for everyone. Let somebody else read it first."
