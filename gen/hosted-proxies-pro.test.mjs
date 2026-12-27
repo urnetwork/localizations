@@ -42,11 +42,11 @@ const KEYS = {
 		platforms: [...APPS, "site", "web"],
 		kept: ["UR Pro", "10 TiB", "HTTPS", "SOCKS", "WireGuard", "OpenVPN"],
 	},
-	embed_plan_many_proxies: {
-		en: "Running many proxies? Ask about the Embed plan: {address}",
-		source: "Running many proxies? Ask about the Embed plan: %@",
+	special_proxy_needs: {
+		en: "Special proxy needs? Tell us about your use case: {address}",
+		source: "Special proxy needs? Tell us about your use case: %@",
 		platforms: ["apple", "windows", "linux", "site"],
-		kept: ["Embed", "{address}"],
+		kept: ["{address}"],
 	},
 	extension_pro_required: { en: "Connect this browser with UR Pro.", platforms: ["web", "site"], kept: ["UR Pro"] },
 	extension_grace: {
@@ -119,10 +119,20 @@ test("each is translated into every language its surfaces have, keeping names an
 	}
 });
 
-// The store of a phone app restricts pointing at other ways to pay, so the Embed
-// line never reaches the Android app (the Apple and desktop apps decide by build).
-test("the Embed line is not in the Android app", () => {
-	assert.ok(!all.embed_plan_many_proxies.platforms.includes("android"));
+// The store of a phone app restricts pointing at other ways to get what it sells,
+// so the line for special needs never reaches the Android app (the Apple and
+// desktop apps decide by build).
+test("the line for special needs is not in the Android app", () => {
+	assert.ok(!all.special_proxy_needs.platforms.includes("android"));
+});
+
+// Its words ask what somebody wants to do, with an email address at the end, and
+// name no plan.
+test("the line for special needs names no plan and ends with the address", () => {
+	for (const [locale, value] of Object.entries(all.special_proxy_needs.localizations)) {
+		assert.doesNotMatch(value, /embed|ur\.io|\bPro\b/i, `special_proxy_needs[${locale}]`);
+		assert.match(value, /[:：] ?\{address\}$/, `special_proxy_needs[${locale}]`);
+	}
 });
 
 // What pro_features_stopped_grace_message ends with as pro_features_stopped_message
