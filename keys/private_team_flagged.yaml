@@ -1,0 +1,18 @@
+description: "Settings > Privacy: entries of the Team’s shared record hold a value that somebody redacted. This person can erase them, or wrote them, and is told of it."
+source: "{count} entries of the Team’s record that you wrote or can erase hold a value that somebody redacted."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} entry of the Team’s record that you wrote or can erase holds a value that somebody redacted."
+    other: "{count} entries of the Team’s record that you wrote or can erase hold a value that somebody redacted."

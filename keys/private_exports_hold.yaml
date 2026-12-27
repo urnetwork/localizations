@@ -1,0 +1,18 @@
+description: "After a redaction (DESIGN-UI T39): how many exports of runs, files that the person made earlier, hold the value still. A redaction doesn’t change them."
+source: "{count} earlier exports still contain it."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} earlier export still contains it."
+    other: "{count} earlier exports still contain it."
