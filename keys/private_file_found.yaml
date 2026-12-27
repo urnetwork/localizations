@@ -3,7 +3,6 @@ source: "Holds the value in {count} places"
 platforms:
   - linux
   - windows
-table: Sidecar
 placeholders:
   - name: count
     type: int

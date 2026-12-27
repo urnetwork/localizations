@@ -3,7 +3,6 @@ source: "{count} files can be redacted"
 platforms:
   - linux
   - windows
-table: Sidecar
 placeholders:
   - name: count
     type: int
