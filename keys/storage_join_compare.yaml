@@ -1,14 +1,11 @@
-description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. Above a number of 60 digits. The buttons are storage_pair_match and storage_pair_mismatch. The yes to it brings the files in"
-source: "Compare this number with the one on {device}. If they match, your files come in."
+description: "ur.io, the key origin's own sheet (sidecar.ur.io): the number of a store that another device holds, before this browser joins it. Under this stands the number, then that device's id"
+source: "Another device keeps your network’s storage. Compare this number with the one that device shows for this browser."
 platforms:
-  - android
-  - apple
-  - windows
-  - linux
   - site
-table: Sidecar
-placeholders:
-  - name: device
-    type: string
 localizations:
-  en: "Compare this number with the one on {device}. If they match, your files come in."
+  ar: "جهاز آخر يحتفظ بتخزين شبكتك. قارن هذا الرقم بالرقم الذي يعرضه ذلك الجهاز لهذا المتصفح."
+  de: "Ein anderes Gerät hat den Speicher deines Netzwerks. Vergleiche diese Nummer mit der, die jenes Gerät für diesen Browser anzeigt."
+  en: "Another device keeps your network’s storage. Compare this number with the one that device shows for this browser."
+  es: "Otro dispositivo guarda el almacenamiento de tu red. Compara este número con el que ese dispositivo muestra para este navegador."
+  ru: "Хранилище вашей сети находится на другом устройстве. Сравните этот номер с тем, который то устройство показывает для этого браузера."
+  zh: "你的网络存储在另一台设备上。请将此号码与该设备为此浏览器显示的号码进行比较。"
