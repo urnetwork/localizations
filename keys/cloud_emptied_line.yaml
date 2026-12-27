@@ -1,0 +1,14 @@
+description: "On such a machine's page and card. {cloud} is Google Cloud or AWS."
+source: "The machine and its disk are deleted and cost nothing now. Some free parts are left at {cloud}."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "The machine and its disk are deleted and cost nothing now. Some free parts are left at {cloud}."
