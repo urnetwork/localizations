@@ -1,0 +1,18 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The same: people with the role whom the provider never listed in the group."
+source: "{count} people have the role and were never in the group. They keep it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} person has the role and was never in the group. They keep it."
+    other: "{count} people have the role and were never in the group. They keep it."
