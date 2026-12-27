@@ -2,5 +2,10 @@ description: "ur.io/authorize: one line of what an application may do. Bot is a 
 source: "Load pages from a location you choose, using your network's data. URnetwork's server loads each page for the agent and reads it and its cookies, so a site login carries across calls. This tool will be retired when Bot launches."
 platforms:
   - site
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   en: "Load pages from a location you choose, using your network's data. URnetwork's server loads each page for the agent and reads it and its cookies, so a site login carries across calls. This tool will be retired when Bot launches."

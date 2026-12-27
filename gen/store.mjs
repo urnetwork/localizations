@@ -73,12 +73,17 @@ export const APPLE_LOCALE = {
 // about two thousand, which Android looks up by key id and which repeat each
 // other's English with different meanings. Its entries are keyed by the id, so
 // none can collide, and the app looks one up by its id (SidecarWords).
-export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced", "Sidecar"];
+// Fill is the words of the AutoFill extension, keyed by id as well (FillWords).
+// It lies beside the extension's sources, and the app doesn't have it: the
+// system gives that extension little memory, too little for the app's tables.
+export const APPLE_TABLES = ["Localizable", "AppShortcuts", "Advanced", "Sidecar", "Fill"];
 // the tables generated as a string catalog, <table>.xcstrings
-export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced", "Sidecar"];
+export const APPLE_CATALOG_TABLES = ["Localizable", "Advanced", "Sidecar", "Fill"];
+// the folder of apple's repo that a catalog is written to
+export const appleCatalogDir = (table) => (table === "Fill" ? "app/fill" : "app/network/Shared/Resources");
 export const appleTable = (k) => k.table ?? "Localizable";
 // whether apple's catalog names the key by its id, not by its English
-export const isAppleKeyedById = (k) => appleTable(k) === "Sidecar";
+export const isAppleKeyedById = (k) => ["Sidecar", "Fill"].includes(appleTable(k));
 
 // Whether a key's description says that a screen of the five-tab app shows it:
 // DESIGN-UI.md, or one of its screens in brackets, "(T7)" or "(A1, UI-86)". On

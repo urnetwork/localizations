@@ -1,0 +1,14 @@
+description: "Account > Connected apps > an application: allowing it sent the person back to an app, by that app's own address scheme, {address}."
+source: "An app: {address}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "An app: {address}"
