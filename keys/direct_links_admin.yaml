@@ -1,0 +1,11 @@
+description: "Account > Bridge, under the list of the network's devices (BR1 in DESIGN-UI.md): one switch for the whole network. The line below that for a person who can't turn it. Owner and Admin are roles in the network."
+source: "Only an Owner or Admin can change this."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Only an Owner or Admin can change this."
