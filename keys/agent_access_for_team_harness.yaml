@@ -1,0 +1,14 @@
+description: "A session's own page, the part about the team: whether the team sees it, who may use it, and answers for them. In place of the switch, for a session of another maker's program. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {harness} is the program that runs the session, for example Claude Code."
+source: "A session of {harness} can't be shared yet, because what a teammate's tasks cost there can't be limited."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+localizations:
+  en: "A session of {harness} can't be shared yet, because what a teammate's tasks cost there can't be limited."

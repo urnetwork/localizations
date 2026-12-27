@@ -1,0 +1,16 @@
+description: "A session's own page, the part about the team: whether the team sees it, who may use it, and answers for them. The title over an answer that the person reads before a teammate gets it. Also the text of a notification. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {session} is the session's name. {person} is a teammate's name or address."
+source: "{session} has an answer for {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: session
+    type: string
+  - name: person
+    type: string
+localizations:
+  en: "{session} has an answer for {person}"

@@ -1,0 +1,14 @@
+description: "A session's own page, the part about the team: whether the team sees it, who may use it, and answers for them. Under the answer. {date} is a date and time."
+source: "If you don't send it by {date}, they don't get it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "If you don't send it by {date}, they don't get it."
