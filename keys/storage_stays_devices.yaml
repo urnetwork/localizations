@@ -1,0 +1,14 @@
+description: "Beside storage_stays_people: folders of the person’s own that only the devices {names} can move, a list. Opening the app there moves them."
+source: "Some of your own folders stay with URnetwork until you open URnetwork on {names}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "Some of your own folders stay with URnetwork until you open URnetwork on {names}."

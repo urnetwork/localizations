@@ -1,0 +1,14 @@
+description: "As storage_stays_people_device, where a member has no name."
+source: "What only its owner can move stays on {device}: passwords, mail, sessions and folders of other members. It follows by itself once they open URnetwork on a device of theirs."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "What only its owner can move stays on {device}: passwords, mail, sessions and folders of other members. It follows by itself once they open URnetwork on a device of theirs."

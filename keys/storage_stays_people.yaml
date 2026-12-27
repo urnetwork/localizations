@@ -1,0 +1,14 @@
+description: "Before the yes to a move of the network’s storage to a device, and at its end: what other members keep with URnetwork meanwhile. {names} is a list of members."
+source: "What only its owner can move stays with URnetwork: passwords, mail, sessions and folders of {names}. It follows by itself once they open URnetwork on a device of theirs."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "What only its owner can move stays with URnetwork: passwords, mail, sessions and folders of {names}. It follows by itself once they open URnetwork on a device of theirs."
