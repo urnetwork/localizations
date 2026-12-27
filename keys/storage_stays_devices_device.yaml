@@ -1,0 +1,16 @@
+description: "As storage_stays_devices, for a storage that moves away from {device}."
+source: "Some of your own folders stay on {device} until you open URnetwork on {names}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: names
+    type: string
+localizations:
+  en: "Some of your own folders stay on {device} until you open URnetwork on {names}."

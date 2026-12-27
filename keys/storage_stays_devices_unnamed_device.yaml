@@ -1,0 +1,14 @@
+description: "As storage_stays_devices_device, where a device has no name."
+source: "Some of your own folders stay on {device} until you open URnetwork on the device that made them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Some of your own folders stay on {device} until you open URnetwork on the device that made them."

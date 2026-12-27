@@ -1,0 +1,14 @@
+description: "After storage_stays_people_device and storage_stays_devices_device: the device that still holds the folders that stay."
+source: "Keep {device} on until then."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Keep {device} on until then."
