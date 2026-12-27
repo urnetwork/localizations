@@ -3,7 +3,6 @@ source: "{harness} keeps files that URnetwork can’t search. They may hold the 
 platforms:
   - linux
   - windows
-table: Sidecar
 placeholders:
   - name: harness
     type: string

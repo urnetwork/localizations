@@ -3,7 +3,6 @@ source: "Redact in this file of {harness}?"
 platforms:
   - linux
   - windows
-table: Sidecar
 placeholders:
   - name: harness
     type: string
