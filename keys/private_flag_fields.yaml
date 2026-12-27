@@ -1,0 +1,13 @@
+description: "One flagged entry of the Team’s record: the names of its fields that hold the redacted value, as the record writes them"
+source: "In {fields}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: fields
+    type: string
+localizations:
+  en: "In {fields}"

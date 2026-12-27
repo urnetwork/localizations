@@ -1,7 +1,12 @@
 description: "The Bot tab's Programs (T16 in DESIGN-UI.md): sharing a program that was imported from another tool, which has no description of its own. The label of the field in which the person may say what it does; anyone with the link reads it, as the line under the field says."
 source: "Description (optional)"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الوصف (اختياري)"
   cs: "Popis (nepovinný)"

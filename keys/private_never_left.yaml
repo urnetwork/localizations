@@ -1,0 +1,11 @@
+description: "A text or secret that is redacted from history (DESIGN-UI T39): nothing on record says that it was sent anywhere unencrypted."
+source: "It never left your devices in the clear."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "It never left your devices in the clear."

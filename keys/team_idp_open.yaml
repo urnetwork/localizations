@@ -1,7 +1,12 @@
-description: "Android, the Team page: what the removal of an identity provider does. The first people are named below it. The provider may have shut some of them out before; only the Owner can now remove those."
+description: "Account › Team: what the removal of an identity provider does. The first people are named below it. The provider may have shut some of them out before; only the Owner can now remove those."
 source: "People whose access stays open without it: {count}. Remove anyone it had already shut out."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: count
     type: string
