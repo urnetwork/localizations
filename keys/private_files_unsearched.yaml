@@ -1,0 +1,11 @@
+description: "A harness whose files can’t be searched"
+source: "{harness} keeps files that URnetwork can’t search. They may hold the value."
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+localizations:
+  en: "{harness} keeps files that URnetwork can’t search. They may hold the value."

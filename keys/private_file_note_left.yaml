@@ -1,0 +1,15 @@
+description: "With a harness’s file that holds the value or was rewritten, and in the question before"
+source: "{count} places keep the value: the harness reads them itself, as ids, paths or numbers."
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} place keeps the value: the harness reads it itself, as an id, a path or a number."
+    other: "{count} places keep the value: the harness reads them itself, as ids, paths or numbers."

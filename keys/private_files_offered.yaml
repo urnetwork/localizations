@@ -1,0 +1,15 @@
+description: "The row private_files_title: how many files still hold a redacted value and can be rewritten"
+source: "{count} files can be redacted"
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} file can be redacted"
+    other: "{count} files can be redacted"

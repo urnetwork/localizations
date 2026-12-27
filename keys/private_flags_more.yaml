@@ -1,0 +1,17 @@
+description: "Under the flagged entries of the Team’s record that are listed"
+source: "{count} more follow once some of these are erased."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} more follows once some of these are erased."
+    other: "{count} more follow once some of these are erased."

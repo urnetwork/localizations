@@ -1,0 +1,15 @@
+description: "A harness’s file that was rewritten"
+source: "Redacted in {count} places"
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Redacted in {count} place"
+    other: "Redacted in {count} places"
