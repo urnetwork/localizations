@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Once the copy took over, where removing the lost device {old} still needs the person's passkey. Above the button storage_copy_lost_remove"
+source: "{old} still has access to your network. Remove it so that it can’t bring old files back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: old
+    type: string
+localizations:
+  en: "{old} still has access to your network. Remove it so that it can’t bring old files back."
