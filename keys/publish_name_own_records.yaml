@@ -1,0 +1,11 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. The state of an address whose DNS records aren’t there yet. The records follow under it."
+source: "Set these DNS records where you manage the domain. It can take a while until they’re seen everywhere."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Set these DNS records where you manage the domain. It can take a while until they’re seen everywhere."
