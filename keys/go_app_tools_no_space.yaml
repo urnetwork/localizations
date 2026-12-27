@@ -1,0 +1,10 @@
+description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. Under a build that failed: the Go compiler, which the first build downloads, didn’t fit on the device. size is what is still to come, such as “42 MB”."
+source: "The Go compiler needs {size} of free space on this device."
+platforms:
+  - android
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "The Go compiler needs {size} of free space on this device."
