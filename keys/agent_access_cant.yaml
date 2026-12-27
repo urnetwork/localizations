@@ -1,0 +1,14 @@
+description: "The sheet where a member of a team asks to use a teammate's session: work with an AI that runs on the teammate's device. What it can't do for them. Shown before they ask. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {person} is a teammate's name or address."
+source: "For you it can't run shell commands, open web pages, read mail or calendars, use other sessions, or change what others in the team can read. {person} reads its answer first and decides whether you get it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "For you it can't run shell commands, open web pages, read mail or calendars, use other sessions, or change what others in the team can read. {person} reads its answer first and decides whether you get it."

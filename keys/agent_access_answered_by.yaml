@@ -1,0 +1,14 @@
+description: "The sheet where a member of a team asks to use a teammate's session: work with an AI that runs on the teammate's device. Who decides on the request. {person} is a teammate's name or address."
+source: "{person} decides on your request."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "{person} decides on your request."

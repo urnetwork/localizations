@@ -1,0 +1,14 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Under a company that can't be chosen, {provider}."
+source: "Your team doesn't allow searches with {provider}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  en: "Your team doesn't allow searches with {provider}."
