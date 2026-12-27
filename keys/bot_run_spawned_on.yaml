@@ -1,0 +1,16 @@
+description: "The Bot tab's run screen (T1 in DESIGN-UI.md). A line in the run when the agent starts a helper agent that runs somewhere else than the run itself. {name} is the helper's name, written by the agent; {place} is the name of a device or of a cloud computer. The same line for a helper beside it is bot_run_spawned"
+source: "Started {name} on {place}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: place
+    type: string
+localizations:
+  en: "Started {name} on {place}"

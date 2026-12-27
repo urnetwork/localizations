@@ -1,0 +1,16 @@
+description: "The dialog where the person types a password or another secret that an agent's command asks for, under a field. The person saved a value under this name before, for another address, so it isn't filled in here. {name} is the value's name, {address} the address that it is saved for."
+source: "Your saved {name} is for {address} and isn’t used here."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: address
+    type: string
+localizations:
+  en: "Your saved {name} is for {address} and isn’t used here."

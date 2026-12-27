@@ -1,10 +1,10 @@
-description: "In the question before a redaction and under its result: where else the value stands, under the matches, runs and exports (private_counts)."
+description: "The confirmation of a redaction: where else the value stands, under the matches, runs and exports."
 source: "{notes} memory notes · {threads} threads · {others} other records"
 platforms:
-  - linux
   - android
-  - windows
   - apple
+  - linux
+  - windows
   - site
 table: Sidecar
 placeholders:
