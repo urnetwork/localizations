@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "ولا شيء آخر"
+    one: "وواحد آخر"
+    two: "واثنان آخران"
+    few: "و{count} أخرى"
+    many: "و{count} آخر"
+    other: "و{count} آخر"
+  cs:
+    one: "a {count} další"
+    few: "a {count} další"
+    many: "a {count} dalšího"
+    other: "a {count} dalších"
+  de:
+    one: "und {count} weitere"
+    other: "und {count} weitere"
+  el:
+    one: "και {count} ακόμα"
+    other: "και {count} ακόμα"
   en:
     one: "and {count} more"
     other: "and {count} more"
+  es:
+    one: "y {count} más"
+    other: "y {count} más"
+  es-419:
+    one: "y {count} más"
+    other: "y {count} más"
+  es-MX:
+    one: "y {count} más"
+    other: "y {count} más"
+  fa:
+    one: "و {count} مورد دیگر"
+    other: "و {count} مورد دیگر"
+  fr:
+    one: "et {count} autre"
+    other: "et {count} autres"
+  he:
+    one: "ועוד אחד"
+    two: "ועוד שניים"
+    many: "ועוד {count}"
+    other: "ועוד {count}"
+  hi:
+    one: "और {count} अन्य"
+    other: "और {count} अन्य"
+  id:
+    other: "dan {count} lagi"
+  it:
+    one: "e {count} altro"
+    other: "e altri {count}"
+  ja:
+    other: "ほか {count} 件"
+  ko:
+    other: "외 {count}개"
   nl:
     one: "en nog {count}"
     other: "en nog {count}"

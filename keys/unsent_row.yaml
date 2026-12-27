@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "كل التغييرات التي أُجريت هنا موجودة في تخزينك"
+    one: "تغيير واحد أُجري هنا ليس في تخزينك"
+    two: "تغييران أُجريا هنا ليسا في تخزينك"
+    few: "{count} تغييرات أُجريت هنا ليست في تخزينك"
+    many: "{count} تغييرًا أُجريت هنا ليست في تخزينك"
+    other: "{count} تغيير أُجريت هنا ليست في تخزينك"
+  cs:
+    one: "{count} zdejší změna není ve vašem úložišti"
+    few: "{count} zdejší změny nejsou ve vašem úložišti"
+    many: "{count} zdejší změny není ve vašem úložišti"
+    other: "{count} zdejších změn není ve vašem úložišti"
+  de:
+    one: "{count} Änderung von hier ist nicht in deinem Speicher"
+    other: "{count} Änderungen von hier sind nicht in deinem Speicher"
+  el:
+    one: "{count} αλλαγή που έγινε εδώ δεν είναι στον χώρο αποθήκευσής σας"
+    other: "{count} αλλαγές που έγιναν εδώ δεν είναι στον χώρο αποθήκευσής σας"
   en:
     one: "{count} change made here isn’t in your storage"
     other: "{count} changes made here aren’t in your storage"
+  es:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  es-419:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  es-MX:
+    one: "{count} cambio hecho aquí no está en tu almacenamiento"
+    other: "{count} cambios hechos aquí no están en tu almacenamiento"
+  fa:
+    one: "{count} تغییر که اینجا انجام شده در فضای ذخیره‌سازی شما نیست"
+    other: "{count} تغییر که اینجا انجام شده در فضای ذخیره‌سازی شما نیستند"
+  fr:
+    one: "{count} modification faite ici n’est pas dans votre stockage"
+    other: "{count} modifications faites ici ne sont pas dans votre stockage"
+  he:
+    one: "שינוי אחד שנעשה כאן לא נמצא באחסון שלך"
+    two: "שני שינויים שנעשו כאן לא נמצאים באחסון שלך"
+    many: "{count} שינויים שנעשו כאן לא נמצאים באחסון שלך"
+    other: "{count} שינויים שנעשו כאן לא נמצאים באחסון שלך"
+  hi:
+    one: "यहाँ किया गया {count} बदलाव आपके स्टोरेज में नहीं है"
+    other: "यहाँ किए गए {count} बदलाव आपके स्टोरेज में नहीं हैं"
+  id:
+    other: "{count} perubahan yang dibuat di sini tidak ada di penyimpanan Anda"
+  it:
+    one: "{count} modifica fatta qui non è nel tuo spazio di archiviazione"
+    other: "{count} modifiche fatte qui non sono nel tuo spazio di archiviazione"
+  ja:
+    other: "ここで行った {count} 件の変更がストレージにありません"
+  ko:
+    other: "여기에서 변경한 {count}개가 저장 공간에 없습니다"
   nl:
     one: "{count} wijziging die hier is gemaakt, staat niet in je opslag"
     other: "{count} wijzigingen die hier zijn gemaakt, staan niet in je opslag"

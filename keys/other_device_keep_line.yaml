@@ -11,7 +11,22 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "كان آخر تغيير منه لها {date}. بعد إزالته، لا يُعتدّ بها ما لم تحتفظ بها."
+  cs: "Naposledy je změnilo {date}. Po jeho odebrání už neplatí, pokud si je nenecháte."
+  de: "Zuletzt hat es sie {date} geändert. Sobald es entfernt ist, gelten sie nicht mehr, außer du behältst sie."
+  el: "Τις άλλαξε τελευταία φορά {date}. Μόλις αφαιρεθεί, δεν ισχύουν πια, εκτός αν τις κρατήσετε."
   en: "It last changed them {date}. Once it’s removed, they no longer count unless you keep them."
+  es: "Los cambió por última vez {date}. Cuando se quite, dejarán de contar, a menos que los conserves."
+  es-419: "Las cambió por última vez {date}. Cuando se quite, dejarán de contar, a menos que las conserves."
+  es-MX: "Las cambió por última vez {date}. Cuando se quite, dejarán de contar, a menos que las conserves."
+  fa: "آخرین بار {date} آن‌ها را تغییر داد. پس از حذف آن دیگر به حساب نمی‌آیند، مگر اینکه نگهشان دارید."
+  fr: "Il les a modifiés pour la dernière fois {date}. Une fois l’appareil supprimé, ils ne comptent plus, sauf si vous les gardez."
+  he: "השינוי האחרון שלו בהן היה {date}. אחרי שיוסר, הן כבר לא תקפות אלא אם תשמרו אותן."
+  hi: "इसने इन्हें आखिरी बार {date} बदला था। इसे हटाने के बाद ये तभी मायने रखेंगे जब आप इन्हें रखें।"
+  id: "Terakhir diubahnya {date}. Setelah perangkat dihapus, semua itu tidak berlaku lagi kecuali Anda menyimpannya."
+  it: "Le ha modificate l’ultima volta {date}. Quando sarà rimosso non varranno più, a meno che tu non le conservi."
+  ja: "最後の変更: {date}。デバイスを削除すると、残さない限り無効になります。"
+  ko: "마지막 변경: {date}. 기기를 삭제하면 보관하지 않는 한 더 이상 적용되지 않습니다."
   nl: "Het apparaat heeft ze voor het laatst gewijzigd: {date}. Zodra het is verwijderd, tellen ze niet meer mee, tenzij je ze behoudt."
   pl: "Ostatnia zmiana na tym urządzeniu: {date}. Po jego usunięciu przestaną się liczyć, chyba że je zachowasz."
   pt: "O dispositivo alterou-as pela última vez em {date}. Depois de removido, deixam de contar, a não ser que as mantenha."

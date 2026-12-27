@@ -13,7 +13,22 @@ placeholders:
   - name: size
     type: string
 localizations:
+  ar: "هذا الجهاز، {date}، {size}"
+  cs: "Toto zařízení, {date}, {size}"
+  de: "Dieses Gerät, {date}, {size}"
+  el: "Αυτή η συσκευή, {date}, {size}"
   en: "This device, {date}, {size}"
+  es: "Este dispositivo, {date}, {size}"
+  es-419: "Este dispositivo, {date}, {size}"
+  es-MX: "Este dispositivo, {date}, {size}"
+  fa: "این دستگاه، {date}، {size}"
+  fr: "Cet appareil, {date}, {size}"
+  he: "המכשיר הזה, {date}, {size}"
+  hi: "यह डिवाइस, {date}, {size}"
+  id: "Perangkat ini, {date}, {size}"
+  it: "Questo dispositivo, {date}, {size}"
+  ja: "このデバイス、{date}、{size}"
+  ko: "이 기기, {date}, {size}"
   nl: "Dit apparaat, {date}, {size}"
   pl: "To urządzenie, {date}, {size}"
   pt: "Este dispositivo, {date}, {size}"

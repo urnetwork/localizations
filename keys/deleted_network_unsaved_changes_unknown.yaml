@@ -8,7 +8,22 @@ platforms:
   - site
 table: Sidecar
 localizations:
+  ar: "تعذّر عدّ التغييرات التي لم تُحفظ قط. إن وُجدت، فستُحذف أيضًا."
+  cs: "Změny, které se nikdy neuložily, se nepodařilo spočítat. Pokud nějaké jsou, zmizí taky."
+  de: "Änderungen, die nie gespeichert wurden, konnten nicht gezählt werden. Falls es welche gibt, gehen sie mit verloren."
+  el: "Δεν ήταν δυνατή η καταμέτρηση των αλλαγών που δεν αποθηκεύτηκαν ποτέ. Αν υπάρχουν, θα χαθούν κι αυτές."
   en: "Changes that were never saved couldn’t be counted. If there are any, they go too."
+  es: "No se pudieron contar los cambios que nunca se guardaron. Si hay alguno, también se pierde."
+  es-419: "No se pudieron contar los cambios que nunca se guardaron. Si hay alguno, también se pierde."
+  es-MX: "No se pudieron contar los cambios que nunca se guardaron. Si hay alguno, también se pierde."
+  fa: "تغییرهایی که هرگز ذخیره نشده‌اند شمرده نشد. اگر وجود داشته باشند، آن‌ها هم از بین می‌روند."
+  fr: "Les modifications jamais enregistrées n’ont pas pu être comptées. S’il y en a, elles disparaissent aussi."
+  he: "לא ניתן היה לספור שינויים שמעולם לא נשמרו. אם יש כאלה, גם הם יימחקו."
+  hi: "जो बदलाव कभी सेव नहीं हुए, उन्हें गिना नहीं जा सका। अगर कोई हैं, तो वे भी मिट जाएँगे।"
+  id: "Perubahan yang tidak pernah disimpan tidak dapat dihitung. Jika ada, perubahan itu juga hilang."
+  it: "Non è stato possibile contare le modifiche mai salvate. Se ce ne sono, vanno perse anche quelle."
+  ja: "一度も保存されていない変更は数えられませんでした。ある場合は、それも失われます。"
+  ko: "한 번도 저장되지 않은 변경은 셀 수 없었습니다. 있다면 함께 사라집니다."
   nl: "Wijzigingen die nooit zijn opgeslagen, konden niet worden geteld. Als ze er zijn, verdwijnen ze ook."
   pl: "Nie udało się policzyć zmian, których nigdy nie zapisano. Jeśli jakieś są, też znikną."
   pt: "Não foi possível contar as alterações que nunca foram guardadas. Se existirem, também desaparecem."

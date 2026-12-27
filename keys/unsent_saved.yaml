@@ -10,7 +10,22 @@ placeholders:
   - name: folder
     type: string
 localizations:
+  ar: "حُفظ في {folder}"
+  cs: "Uloženo do {folder}"
+  de: "Gespeichert in {folder}"
+  el: "Αποθηκεύτηκε στον φάκελο {folder}"
   en: "Saved in {folder}"
+  es: "Guardado en {folder}"
+  es-419: "Guardado en {folder}"
+  es-MX: "Guardado en {folder}"
+  fa: "در {folder} ذخیره شد"
+  fr: "Enregistré dans {folder}"
+  he: "נשמר ב־{folder}"
+  hi: "{folder} में सेव किया गया"
+  id: "Disimpan di {folder}"
+  it: "Salvato in {folder}"
+  ja: "{folder} に保存しました"
+  ko: "{folder}에 저장됨"
   nl: "Opgeslagen in {folder}"
   pl: "Zapisano w {folder}"
   pt: "Guardado em {folder}"

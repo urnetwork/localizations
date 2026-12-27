@@ -11,7 +11,22 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "التنفيذ في {date}"
+  cs: "Provede se {date}"
+  de: "Läuft am {date}"
+  el: "Εκτελείται {date}"
   en: "Runs on {date}"
+  es: "Se ejecuta el {date}"
+  es-419: "Se ejecuta el {date}"
+  es-MX: "Se ejecuta el {date}"
+  fa: "اجرا در {date}"
+  fr: "S’exécute le {date}"
+  he: "יתבצע ב־{date}"
+  hi: "{date} को चलेगा"
+  id: "Berjalan pada {date}"
+  it: "Verrà eseguita il {date}"
+  ja: "{date} に実行"
+  ko: "{date}에 실행"
   nl: "Wordt uitgevoerd op {date}"
   pl: "Zaplanowane na {date}"
   pt: "Executada em {date}"

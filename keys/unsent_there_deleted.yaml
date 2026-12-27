@@ -13,7 +13,22 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "حُذف على {device}، {date}"
+  cs: "Smazáno na zařízení {device}, {date}"
+  de: "Auf {device} gelöscht, {date}"
+  el: "Διαγράφηκε στη συσκευή {device}, {date}"
   en: "Deleted on {device}, {date}"
+  es: "Eliminado en {device}, {date}"
+  es-419: "Eliminado en {device}, {date}"
+  es-MX: "Eliminado en {device}, {date}"
+  fa: "روی {device} حذف شد، {date}"
+  fr: "Supprimé sur {device}, {date}"
+  he: "נמחק ב־{device}, {date}"
+  hi: "{device} पर मिटाई गई, {date}"
+  id: "Dihapus di {device}, {date}"
+  it: "Eliminato su {device}, {date}"
+  ja: "{device} で削除、{date}"
+  ko: "{device}에서 삭제됨, {date}"
   nl: "Verwijderd op {device}, {date}"
   pl: "Usunięto na urządzeniu {device}, {date}"
   pt: "Eliminado em {device}, {date}"
