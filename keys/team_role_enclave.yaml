@@ -1,0 +1,38 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): an SSH rule whose check this release cannot make."
+source: "The SSH rule to {target} lets nobody into an enclave yet."
+platforms:
+  - android
+placeholders:
+  - name: target
+    type: string
+localizations:
+  ar: "قاعدة SSH إلى {target} لا تسمح لأحد بعد بدخول إنكليف."
+  cs: "Pravidlo SSH pro {target} zatím nikoho do enklávy nepustí."
+  de: "Die SSH-Regel zu {target} lässt noch niemanden in eine Enklave."
+  el: "Ο κανόνας SSH προς {target} δεν αφήνει ακόμη κανέναν να μπει σε enclave."
+  en: "The SSH rule to {target} lets nobody into an enclave yet."
+  es: "La regla SSH hacia {target} aún no deja entrar a nadie en un enclave."
+  es-419: "La regla SSH hacia {target} aún no deja entrar a nadie en un enclave."
+  es-MX: "La regla SSH hacia {target} aún no deja entrar a nadie en un enclave."
+  fa: "قاعدهٔ SSH به {target} هنوز کسی را به انکلیو راه نمی‌دهد."
+  fr: "La règle SSH vers {target} ne laisse encore entrer personne dans une enclave."
+  he: "כלל ה-SSH אל {target} עדיין לא מכניס איש למובלעת."
+  hi: "{target} का SSH नियम अभी किसी को एन्क्लेव में नहीं आने देता।"
+  id: "Aturan SSH ke {target} belum mengizinkan siapa pun masuk ke enclave."
+  it: "La regola SSH verso {target} non fa ancora entrare nessuno in un’enclave."
+  ja: "{target} への SSH ルールでは、まだ誰もエンクレーブに入れません。"
+  ko: "{target}에 대한 SSH 규칙은 아직 아무도 엔클레이브에 들여보내지 않습니다."
+  nl: "De SSH-regel naar {target} laat nog niemand toe tot een enclave."
+  pl: "Reguła SSH do {target} nie wpuszcza jeszcze nikogo do enklawy."
+  pt: "A regra SSH para {target} ainda não deixa ninguém entrar num enclave."
+  pt-BR: "A regra SSH para {target} ainda não deixa ninguém entrar em um enclave."
+  pt-PT: "A regra SSH para {target} ainda não deixa ninguém entrar num enclave."
+  ru: "Правило SSH для {target} пока никого не пускает в анклав."
+  sv: "SSH-regeln till {target} släpper ännu inte in någon i en enklav."
+  sw: "Kanuni ya SSH kwa {target} bado haimruhusu mtu yeyote kuingia kwenye enclave."
+  th: "กฎ SSH ไปยัง {target} ยังไม่ให้ใครเข้า enclave"
+  tr: "{target} için SSH kuralı henüz kimseyi bir enclave’e almıyor."
+  uk: "Правило SSH для {target} ще нікого не пускає в анклав."
+  vi: "Quy tắc SSH tới {target} chưa cho ai vào enclave."
+  zh: "到 {target} 的 SSH 规则还不允许任何人进入隔离区。"
+  zh-HK: "到 {target} 的 SSH 規則仍未允許任何人進入隔離區。"
