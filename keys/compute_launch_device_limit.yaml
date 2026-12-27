@@ -1,0 +1,14 @@
+description: "Before a cloud computer is rented: it counts as one of the devices that the plan lets connect at the same time, and there is no room for one more. Nothing was started and nothing was paid."
+source: "A cloud computer counts as a device. Your plan allows {count} at once, and all are in use. Disconnect one, or change your plan."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  en: "A cloud computer counts as a device. Your plan allows {count} at once, and all are in use. Disconnect one, or change your plan."
