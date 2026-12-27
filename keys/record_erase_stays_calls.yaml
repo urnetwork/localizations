@@ -1,0 +1,18 @@
+description: "Erasing from the record (owner decision 1614), a page of Privacy that is also opened from a session's and a message's menu. The record is what the person's own devices keep of everything their AI agents did: sessions, which are conversations, with messages, files and tool calls. Under This stays. A model call is one question to an AI model; what it was given is erased."
+source: "{count} model calls, without what the model was given"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} model call, without what the model was given"
+    other: "{count} model calls, without what the model was given"
