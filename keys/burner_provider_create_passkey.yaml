@@ -2,6 +2,7 @@ description: "Draft for Android Burner password and passkey provider. The person
 source: "Create a passkey for {site}"
 platforms:
   - android
+  - web
 placeholders:
   - name: site
     type: string
