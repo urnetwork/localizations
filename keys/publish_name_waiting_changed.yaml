@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. The state of an address that was open before ur or the app started again on that computer, and that opens by itself later. Nobody can reach it now. Another program is on the port than the one the person allowed, or the computer can’t tell whether it is the same one."
+source: "Not open: another program is on the port, or one the computer can’t recognize. To give it the name, stop this one and publish again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "غير مفتوح: يوجد برنامج آخر على المنفذ، أو برنامج لا يستطيع الكمبيوتر التعرف عليه. لمنحه الاسم، أوقف هذا وانشر من جديد."
+  cs: "Není otevřeno: na portu je jiný program, nebo takový, který počítač nepozná. Chcete-li mu dát název, zastavte tento a publikujte znovu."
+  de: "Nicht offen: Auf dem Port ist ein anderes Programm oder eines, das der Computer nicht wiedererkennt. Um ihm den Namen zu geben, beende diesen und veröffentliche neu."
+  el: "Δεν είναι ανοιχτό: στη θύρα υπάρχει άλλο πρόγραμμα ή ένα που ο υπολογιστής δεν αναγνωρίζει. Για να του δώσετε το όνομα, διακόψτε αυτό και δημοσιεύστε ξανά."
+  en: "Not open: another program is on the port, or one the computer can’t recognize. To give it the name, stop this one and publish again."
+  es: "No está abierto: hay otro programa en el puerto, o uno que el ordenador no reconoce. Para darle el nombre, detén este y publica de nuevo."
+  es-419: "No está abierto: hay otro programa en el puerto, o uno que la computadora no reconoce. Para darle el nombre, detén este y publica de nuevo."
+  es-MX: "No está abierto: hay otro programa en el puerto, o uno que la computadora no reconoce. Para darle el nombre, detén este y publica de nuevo."
+  fa: "باز نیست: برنامهٔ دیگری روی درگاه است، یا برنامه‌ای که رایانه نمی‌شناسد. برای دادن نام به آن، این را متوقف کنید و دوباره منتشر کنید."
+  fr: "Pas ouvert : un autre programme est sur le port, ou un que l’ordinateur ne reconnaît pas. Pour lui donner le nom, arrêtez celui-ci et publiez à nouveau."
+  he: "לא פתוח: תוכנית אחרת נמצאת בפורט, או כזו שהמחשב לא מזהה. כדי לתת לה את השם, יש לעצור את זה ולפרסם שוב."
+  hi: "खुला नहीं है: पोर्ट पर कोई दूसरा प्रोग्राम है, या ऐसा जिसे कंप्यूटर पहचान नहीं सकता। उसे यह नाम देने के लिए इसे रोकें और फिर से प्रकाशित करें।"
+  id: "Tidak terbuka: ada program lain di port itu, atau program yang tidak dikenali komputer. Untuk memberinya nama ini, hentikan yang ini lalu terbitkan lagi."
+  it: "Non aperto: sulla porta c’è un altro programma, o uno che il computer non riconosce. Per dargli il nome, interrompi questo e pubblica di nuovo."
+  ja: "公開されていません: ポートに別のプログラム、またはコンピューターが確認できないプログラムがあります。そのプログラムに名前を付けるには、これを停止してもう一度公開してください。"
+  ko: "열려 있지 않음: 포트에 다른 프로그램이 있거나 컴퓨터가 알아볼 수 없는 프로그램이 있습니다. 그 프로그램에 이름을 주려면 이것을 중지하고 다시 게시하세요."
+  nl: "Niet open: er draait een ander programma op de poort, of een dat de computer niet herkent. Stop deze en publiceer opnieuw om het de naam te geven."
+  pl: "Nie jest otwarte: na porcie jest inny program lub taki, którego komputer nie rozpoznaje. Aby nadać mu nazwę, zatrzymaj to i opublikuj ponownie."
+  pt: "Não está aberto: há outro programa na porta, ou um que o computador não reconhece. Para lhe dar o nome, pare este e publique novamente."
+  pt-BR: "Não está aberto: há outro programa na porta, ou um que o computador não reconhece. Para dar o nome a ele, pare este e publique de novo."
+  pt-PT: "Não está aberto: há outro programa na porta, ou um que o computador não reconhece. Para lhe dar o nome, pare este e publique novamente."
+  ru: "Не открыто: на порту другая программа или такая, которую компьютер не может узнать. Чтобы дать ей имя, остановите это и опубликуйте снова."
+  sv: "Inte öppen: ett annat program finns på porten, eller ett som datorn inte känner igen. Stoppa den här och publicera igen för att ge det namnet."
+  sw: "Haijafunguliwa: programu nyingine iko kwenye mlango, au ile ambayo kompyuta haiitambui. Ili kuipa jina, simamisha hii na uchapishe tena."
+  th: "ไม่ได้เปิด: มีโปรแกรมอื่นบนพอร์ต หรือโปรแกรมที่คอมพิวเตอร์จำไม่ได้ หากต้องการให้ชื่อแก่โปรแกรมนั้น ให้หยุดรายการนี้แล้วเผยแพร่อีกครั้ง"
+  tr: "Açık değil: bağlantı noktasında başka bir program veya bilgisayarın tanıyamadığı bir program var. Adı ona vermek için bunu durdurup yeniden yayımlayın."
+  uk: "Не відкрито: на порту інша програма або така, яку комп’ютер не може впізнати. Щоб дати їй ім’я, зупиніть це й опублікуйте знову."
+  vi: "Không mở: có chương trình khác trên cổng, hoặc chương trình mà máy tính không nhận ra. Để đặt tên này cho nó, hãy dừng mục này và xuất bản lại."
+  zh: "未开放：该端口上是另一个程序，或电脑无法识别的程序。要将名称给它，请停止此项并重新发布。"
+  zh-HK: "未開放：該連接埠上是另一個程式，或電腦無法識別的程式。要將名稱給它，請停止此項並重新發佈。"
