@@ -1,0 +1,18 @@
+description: "Account > Storage, Take everything out (takeout_title), the last line under takeout_missing_done where the list is longer than what is shown. index.csv is a file in the copy."
+source: "And {count} more. The file index.csv in the copy names them all."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "And {count} more. The file index.csv in the copy names it."
+    other: "And {count} more. The file index.csv in the copy names them all."
