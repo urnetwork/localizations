@@ -1,0 +1,11 @@
+description: "Under a project's name, in the same reviews: content was moved into the project from another one, and only this device could sign for it later (SidecarInboxKindMoved with SidecarInboxKeysWaiting)."
+source: "This device hasn’t read what was moved into it yet, and nobody else can sign for that. Open the project here first. Otherwise, devices that start or join later can’t read what was moved."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This device hasn’t read what was moved into it yet, and nobody else can sign for that. Open the project here first. Otherwise, devices that start or join later can’t read what was moved."

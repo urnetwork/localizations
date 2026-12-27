@@ -1,7 +1,12 @@
 description: "The Agents page of the Bot tab (T5 in DESIGN-UI.md): the feed of the person's AI agents, where an agent's request that waits for the person's approval shows. The device could not read all such requests in time, as while many runs write at once. It reads on by itself, and the line goes once all are read."
 source: "Still reading your agents' requests. Some may be missing here."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "ما زلنا نقرأ طلبات وكلائك. قد ينقص بعضها هنا."
   cs: "Žádosti vašich agentů se ještě načítají. Některé tu mohou chybět."
