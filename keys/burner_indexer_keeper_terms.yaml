@@ -1,0 +1,14 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. Before the person chooses its keeper, their own device that starts it again. Owner and Admin are roles in the network."
+source: "If Cathedral loses this computer, {device} starts a new one by itself, at most twice a week. Owners and Admins are told each time."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "If Cathedral loses this computer, {device} starts a new one by itself, at most twice a week. Owners and Admins are told each time."

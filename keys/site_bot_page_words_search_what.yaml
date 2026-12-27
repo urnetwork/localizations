@@ -1,11 +1,11 @@
-description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. What happens to a web search."
-source: "Goes through URnetwork's network to Parallel, which may keep it and train on it, never knowing who asked. Your history keeps what you searched for, not the results."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Brave, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. What happens to a web search."
+source: "Goes through URnetwork's network to Brave, which may keep it for 90 days, or to Parallel, which may keep it and train on it. Neither knows who asked. Your history keeps what you searched for, not the results."
 platforms:
   - site
 localizations:
-  ar: "يمرّ عبر شبكة URnetwork إلى Parallel، التي قد تحتفظ به وتدرّب نماذجها عليه، دون أن تعرف أبدًا من سأل. يحتفظ سجلّك بما بحثت عنه، لا بالنتائج."
-  de: "Geht über das Netzwerk von URnetwork an Parallel, das die Suche behalten und damit trainieren kann, ohne je zu wissen, wer gefragt hat. Dein Verlauf behält, wonach du gesucht hast, nicht die Ergebnisse."
-  en: "Goes through URnetwork's network to Parallel, which may keep it and train on it, never knowing who asked. Your history keeps what you searched for, not the results."
-  es: "Va por la red de URnetwork hasta Parallel, que puede conservarla y entrenar con ella, sin saber nunca quién preguntó. Tu historial guarda lo que buscaste, no los resultados."
-  ru: "Идёт через сеть URnetwork в Parallel, которая может хранить запрос и обучать на нём модели, но никогда не знает, кто его сделал. В вашей истории остаётся то, что вы искали, но не результаты."
-  zh: "经由 URnetwork 的网络发送给 Parallel，后者可能会保留并用其训练，但永远不知道是谁在搜索。你的历史记录保留你搜索的内容，不保留结果。"
+  ar: "يمر عبر شبكة URnetwork إلى Brave، التي قد تحتفظ به 90 يومًا، أو إلى Parallel، التي قد تحتفظ به وتدرّب نماذجها عليه. لا تعرف أي منهما من سأل. يحتفظ سجلك بما بحثت عنه، لا بالنتائج."
+  de: "Geht über das Netzwerk von URnetwork an Brave, das sie 90 Tage behalten darf, oder an Parallel, das sie behalten und damit trainieren darf. Beide wissen nicht, wer gefragt hat. Dein Verlauf behält, wonach du gesucht hast, nicht die Ergebnisse."
+  en: "Goes through URnetwork's network to Brave, which may keep it for 90 days, or to Parallel, which may keep it and train on it. Neither knows who asked. Your history keeps what you searched for, not the results."
+  es: "Va por la red de URnetwork a Brave, que puede guardarla 90 días, o a Parallel, que puede guardarla y entrenar con ella. Ninguno sabe quién preguntó. Tu historial guarda lo que buscaste, no los resultados."
+  ru: "Идёт через сеть URnetwork в Brave, который может хранить его 90 дней, или в Parallel, который может хранить его и обучать на нём модели. Ни один не знает, кто спрашивал. В вашей истории остаётся то, что вы искали, но не результаты."
+  zh: "经由 URnetwork 的网络发送到 Brave（最多可保留 90 天）或 Parallel（可能保留并用于训练）。两者都不知道是谁在搜索。你的历史记录只保留搜索内容，不保留结果。"
