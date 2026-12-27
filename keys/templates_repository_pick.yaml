@@ -1,0 +1,11 @@
+description: "New from template (T51 in DESIGN-UI.md), the form for one template. The row or button beside the field for the repository. It opens a list of the person’s own git repositories, by name, to pick the one that the template goes into. Once one is picked, its name stands in this place."
+source: "Pick one of yours"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Pick one of yours"
