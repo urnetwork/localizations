@@ -1,0 +1,11 @@
+description: "A Go app’s page and the list of Go apps, in the place of what this device can’t do: an iPhone or iPad neither builds nor runs one, and neither does a browser. Go is a programming language, never translated."
+source: "This device can’t build or run Go apps. Use a computer of yours."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This device can’t build or run Go apps. Use a computer of yours."
