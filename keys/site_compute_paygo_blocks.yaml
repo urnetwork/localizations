@@ -1,7 +1,15 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under the fields. {block} is the dollar amount that is added each time, such as \"$5.00\"."
 source: "Set the threshold for billing and the monthly cap in multiples of {block}."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
+placeholders:
+  - name: block
+    type: string
 localizations:
   ar: "حدّد حد الفوترة والحد الشهري بمضاعفات {block}."
   de: "Lege Abrechnungsschwelle und Monatslimit als Vielfache von {block} fest."

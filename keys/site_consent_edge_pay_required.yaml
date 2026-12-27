@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: a checkbox, off at first, without which nobody enters. {site} is the site's address."
+source: "Pay for your own data on {site} · Required"
+platforms:
+  - site
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Pay for your own data on {site} · Required"
