@@ -1,0 +1,18 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question, under the names of the repositories that this copy doesn't have: further ones without a name here"
+source: "{count} more repositories"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} more repository"
+    other: "{count} more repositories"

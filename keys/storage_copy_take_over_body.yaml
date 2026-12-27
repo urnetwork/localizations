@@ -1,5 +1,5 @@
-description: "Account > Storage > Full copies: further devices that keep everything the network stores. {old} is the lost device. {time}: up to when the copy has everything"
-source: "{device} keeps your network’s storage from now on. The copy has everything until {time}. What was saved only on {old} after that is gone, and {old} can’t be used for storage again."
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question's first line, under storage_copy_take_over_title. {old} is the lost device"
+source: "{device} keeps your network’s storage from now on, and {old} can’t be used for storage again."
 platforms:
   - android
   - apple
@@ -10,9 +10,7 @@ table: Sidecar
 placeholders:
   - name: device
     type: string
-  - name: time
-    type: string
   - name: old
     type: string
 localizations:
-  en: "{device} keeps your network’s storage from now on. The copy has everything until {time}. What was saved only on {old} after that is gone, and {old} can’t be used for storage again."
+  en: "{device} keeps your network’s storage from now on, and {old} can’t be used for storage again."
