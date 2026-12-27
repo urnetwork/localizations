@@ -10,5 +10,9 @@ table: Sidecar
 placeholders:
   - name: count
     type: int
+plurals:
+  select: count
 localizations:
-  en: "{count} more aren’t in this team"
+  en:
+    one: "{count} more isn’t in this team"
+    other: "{count} more aren’t in this team"
