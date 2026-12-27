@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: shown when the person's sign-ins at other companies could not be read. Delete my account reads them again, Delete anyway goes on without the list."
+description: "The delete-account dialog: shown when the person's sign-ins at other companies could not be read. Delete my account reads them again, Delete anyway goes on without the list."
 source: "Couldn’t read your connected services. Try again, since nothing can end their sign-ins once your account is gone."
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "تعذّرت قراءة خدماتك المتصلة. حاول مرة أخرى، فلا شيء يمكنه إنهاء تسجيل الدخول إليها بعد حذف حسابك."
   cs: "Připojené služby se nepodařilo načíst. Zkuste to znovu, protože po smazání účtu už jejich přihlášení nic neukončí."

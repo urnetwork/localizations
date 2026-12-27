@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: one sign-in that deleting the account ends: its name, then the account it signs in to."
+description: "The delete-account dialog: one sign-in that deleting the account ends: its name, then the account it signs in to."
 source: "{service} ({account})"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 placeholders:
   - name: service
     type: string

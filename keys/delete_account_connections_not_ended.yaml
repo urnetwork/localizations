@@ -1,8 +1,11 @@
-description: "Android, the delete-account dialog: the line over the sign-ins that a company did not end, one a line below it. The account still exists: Delete my account tries them again, Delete anyway goes on without them."
+description: "The delete-account dialog: the line over the sign-ins that a company did not end, one a line below it. The account still exists: Delete my account tries them again, Delete anyway goes on without them."
 source: "Your account isn’t deleted yet, because these sign-ins couldn’t be ended. Try again, or delete it anyway and they end after a time unused:"
 platforms:
   - android
+  - apple
+  - linux
   - windows
+table: Sidecar
 localizations:
   ar: "حسابك لم يُحذف بعد، لأن عمليات تسجيل الدخول هذه لم تنتهِ. حاول مرة أخرى، أو احذف حسابك على أي حال وستنتهي بعد فترة من عدم الاستخدام:"
   cs: "Účet zatím není smazaný, protože tato přihlášení se nepodařilo ukončit. Zkuste to znovu, nebo účet přesto smažte a přihlášení skončí, až se nějakou dobu nepoužijí:"
