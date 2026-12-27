@@ -1,0 +1,11 @@
+description: "Support, adding this device's own logs to a message. Above the text of the logs, which is exactly what will be sent."
+source: "This is everything that will be sent. Addresses, ids and secrets are masked. Names of your devices and networks can still be in it."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This is everything that will be sent. Addresses, ids and secrets are masked. Names of your devices and networks can still be in it."

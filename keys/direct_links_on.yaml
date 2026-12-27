@@ -1,0 +1,11 @@
+description: "Account > Bridge, under the list of the network's devices (BR1 in DESIGN-UI.md): one switch for the whole network. The line under it while it is on. A relay is a computer that passes data on and can't read it. A guest is a person of another network that something was shared with."
+source: "Devices of this network connect straight to each other where they can. That’s faster, and each one sees the other’s internet address. Guests always come through relays."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Devices of this network connect straight to each other where they can. That’s faster, and each one sees the other’s internet address. Guests always come through relays."
