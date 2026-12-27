@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا مجلدات أو مستودعات لفريقك يعجز مالكه عن فتحها."
+    one: "مجلد أو مستودع واحد لفريقك لا يستطيع مالك الفريق فتحه. يوجد في نسخة من أنشأه."
+    two: "مجلدان أو مستودعان لفريقك لا يستطيع مالك الفريق فتحهما. يوجدان في نسخة من أنشأهما."
+    few: "{count} مجلدات ومستودعات لفريقك لا يستطيع مالك الفريق فتحها. توجد في نسخة من أنشأها."
+    many: "{count} مجلدًا ومستودعًا لفريقك لا يستطيع مالك الفريق فتحها. توجد في نسخة من أنشأها."
+    other: "{count} مجلد ومستودع لفريقك لا يستطيع مالك الفريق فتحها. توجد في نسخة من أنشأها."
+  cs:
+    one: "{count} složka nebo repozitář vašeho týmu, které jeho vlastník nemůže otevřít. Má je ve své kopii ten, kdo je vytvořil."
+    few: "{count} složky a repozitáře vašeho týmu, které jeho vlastník nemůže otevřít. Má je ve své kopii ten, kdo je vytvořil."
+    many: "{count} složky a repozitáře vašeho týmu, které jeho vlastník nemůže otevřít. Má je ve své kopii ten, kdo je vytvořil."
+    other: "{count} složek a repozitářů vašeho týmu, které jeho vlastník nemůže otevřít. Má je ve své kopii ten, kdo je vytvořil."
+  de:
+    one: "{count} Ordner oder Repository deines Teams, das der Inhaber nicht öffnen kann. Wer es angelegt hat, hat es in der eigenen Kopie."
+    other: "{count} Ordner und Repositorys deines Teams, die der Inhaber nicht öffnen kann. Wer sie angelegt hat, hat sie in der eigenen Kopie."
+  el:
+    one: "{count} φάκελος ή αποθετήριο της ομάδας σας που δεν μπορεί να ανοίξει ο ιδιοκτήτης της. Το έχει στο αντίγραφό του όποιος το δημιούργησε."
+    other: "{count} φάκελοι και αποθετήρια της ομάδας σας που δεν μπορεί να ανοίξει ο ιδιοκτήτης της. Τα έχει στο αντίγραφό του όποιος τα δημιούργησε."
   en:
     one: "{count} folder or repository of your Team that its Owner can’t open. Whoever made it has it in their copy."
     other: "{count} folders and repositories of your Team that its Owner can’t open. Whoever made them has them in their copy."
+  es:
+    one: "{count} carpeta o repositorio de tu equipo que su propietario no puede abrir. Quien lo creó lo tiene en su copia."
+    other: "{count} carpetas y repositorios de tu equipo que su propietario no puede abrir. Quien los creó los tiene en su copia."
+  es-419:
+    one: "{count} carpeta o repositorio de tu equipo que su propietario no puede abrir. Quien lo creó lo tiene en su copia."
+    other: "{count} carpetas y repositorios de tu equipo que su propietario no puede abrir. Quien los creó los tiene en su copia."
+  es-MX:
+    one: "{count} carpeta o repositorio de tu equipo que su propietario no puede abrir. Quien lo creó lo tiene en su copia."
+    other: "{count} carpetas y repositorios de tu equipo que su propietario no puede abrir. Quien los creó los tiene en su copia."
+  fa:
+    one: "{count} پوشه یا مخزن تیم شما که مالک تیم نمی‌تواند باز کند. هر کس آن را ساخته، در کپی خود دارد."
+    other: "{count} پوشه و مخزن تیم شما که مالک تیم نمی‌تواند باز کند. هر کس آن‌ها را ساخته، در کپی خود دارد."
+  fr:
+    one: "{count} dossier ou dépôt de votre équipe que son propriétaire ne peut pas ouvrir. La personne qui l’a créé l’a dans sa copie."
+    other: "{count} dossiers et dépôts de votre équipe que son propriétaire ne peut pas ouvrir. Les personnes qui les ont créés les ont dans leur copie."
+  he:
+    one: "תיקייה או מאגר אחד של הצוות שלך שהבעלים שלו לא יכול לפתוח. הפריט נמצא בעותק של מי שיצר אותו."
+    two: "שתי תיקיות או שני מאגרים של הצוות שלך שהבעלים שלו לא יכול לפתוח. הם נמצאים בעותק של מי שיצר אותם."
+    many: "{count} תיקיות ומאגרים של הצוות שלך שהבעלים שלו לא יכול לפתוח. הם נמצאים בעותק של מי שיצר אותם."
+    other: "{count} תיקיות ומאגרים של הצוות שלך שהבעלים שלו לא יכול לפתוח. הם נמצאים בעותק של מי שיצר אותם."
+  hi:
+    one: "आपकी टीम का {count} फ़ोल्डर या रिपॉज़िटरी जिसे टीम का मालिक नहीं खोल सकता। जिसने उसे बनाया, उसकी कॉपी में वह है।"
+    other: "आपकी टीम के {count} फ़ोल्डर और रिपॉज़िटरी जिन्हें टीम का मालिक नहीं खोल सकता। जिसने उन्हें बनाया, उसकी कॉपी में वे हैं।"
+  id:
+    other: "{count} folder dan repositori tim Anda yang tidak dapat dibuka pemiliknya. Pembuatnya memilikinya di salinannya sendiri."
+  it:
+    one: "{count} cartella o repository del tuo team che il proprietario non può aprire. Chi l’ha creato lo ha nella propria copia."
+    other: "{count} cartelle e repository del tuo team che il proprietario non può aprire. Chi li ha creati li ha nella propria copia."
+  ja:
+    other: "チームのオーナーが開けないフォルダーとリポジトリ {count} 件。作成した人のコピーに含まれます。"
+  ko:
+    other: "팀 소유자가 열 수 없는 팀 폴더와 저장소 {count}개. 만든 사람의 사본에 들어 있습니다."
+  nl:
+    one: "{count} map of repository van je team die de eigenaar niet kan openen. Wie die heeft gemaakt, heeft die in de eigen kopie."
+    other: "{count} mappen en repository’s van je team die de eigenaar niet kan openen. Wie ze heeft gemaakt, heeft ze in de eigen kopie."
+  pl:
+    one: "{count} folder lub repozytorium Twojego zespołu, którego właściciel nie może otworzyć. Ma je w swojej kopii osoba, która je utworzyła."
+    few: "{count} foldery i repozytoria Twojego zespołu, których właściciel nie może otworzyć. Ma je w swojej kopii osoba, która je utworzyła."
+    many: "{count} folderów i repozytoriów Twojego zespołu, których właściciel nie może otworzyć. Ma je w swojej kopii osoba, która je utworzyła."
+    other: "{count} folderu i repozytorium Twojego zespołu, których właściciel nie może otworzyć. Ma je w swojej kopii osoba, która je utworzyła."
+  pt:
+    one: "{count} pasta ou repositório da sua equipa que o proprietário não consegue abrir. Quem o criou tem-no na sua cópia."
+    other: "{count} pastas e repositórios da sua equipa que o proprietário não consegue abrir. Quem os criou tem-nos na sua cópia."
+  pt-BR:
+    one: "{count} pasta ou repositório da sua equipe que o proprietário não consegue abrir. Quem criou tem o item na própria cópia."
+    other: "{count} pastas e repositórios da sua equipe que o proprietário não consegue abrir. Quem criou tem os itens na própria cópia."
+  pt-PT:
+    one: "{count} pasta ou repositório da sua equipa que o proprietário não consegue abrir. Quem o criou tem-no na sua cópia."
+    other: "{count} pastas e repositórios da sua equipa que o proprietário não consegue abrir. Quem os criou tem-nos na sua cópia."
+  ru:
+    one: "{count} папка или репозиторий вашей команды, которые владелец не может открыть. Они есть в копии того, кто их создал."
+    few: "{count} папки и репозитория вашей команды, которые владелец не может открыть. Они есть в копии того, кто их создал."
+    many: "{count} папок и репозиториев вашей команды, которые владелец не может открыть. Они есть в копии того, кто их создал."
+    other: "{count} папки и репозитория вашей команды, которые владелец не может открыть. Они есть в копии того, кто их создал."
+  sv:
+    one: "{count} mapp eller kodförråd i ditt team som ägaren inte kan öppna. Den som skapade innehållet har det i sin kopia."
+    other: "{count} mappar och kodförråd i ditt team som ägaren inte kan öppna. Den som skapade innehållet har det i sin kopia."
+  sw:
+    one: "Folda au hazina {count} ya timu yako ambayo mmiliki wake hawezi kuifungua. Aliyeitengeneza anayo kwenye nakala yake."
+    other: "Folda na hazina {count} za timu yako ambazo mmiliki wake hawezi kuzifungua. Aliyezitengeneza anazo kwenye nakala yake."
+  th:
+    other: "{count} โฟลเดอร์และที่เก็บของทีมคุณที่เจ้าของทีมเปิดไม่ได้ สิ่งเหล่านี้อยู่ในสำเนาของผู้ที่สร้าง"
+  tr:
+    one: "Ekibinize ait, sahibinin açamadığı {count} klasör veya depo. Oluşturan kişinin kopyasında bulunur."
+    other: "Ekibinize ait, sahibinin açamadığı {count} klasör ve depo. Oluşturan kişinin kopyasında bulunur."
+  uk:
+    one: "{count} папка або репозиторій вашої команди, які власник не може відкрити. Вони є в копії того, хто їх створив."
+    few: "{count} папки й репозиторії вашої команди, які власник не може відкрити. Вони є в копії того, хто їх створив."
+    many: "{count} папок і репозиторіїв вашої команди, які власник не може відкрити. Вони є в копії того, хто їх створив."
+    other: "{count} папки й репозиторію вашої команди, які власник не може відкрити. Вони є в копії того, хто їх створив."
+  vi:
+    other: "{count} thư mục và kho của nhóm bạn mà chủ sở hữu không mở được. Người tạo có chúng trong bản sao của mình."
+  zh:
+    other: "你团队中所有者无法打开的 {count} 个文件夹和仓库。创建者的副本中有这些内容。"
+  zh-HK:
+    other: "你團隊中擁有人無法開啟的 {count} 個資料夾和儲存庫。建立者的副本中有這些內容。"

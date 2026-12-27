@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا بريد لمجموعات في فريقك لست عضوًا فيها."
+    one: "بريد مجموعة واحدة في فريقك لست عضوًا فيها. يدخل في نسخ أعضائها."
+    two: "بريد مجموعتين في فريقك لست عضوًا فيهما. يدخل في نسخ أعضائهما."
+    few: "بريد {count} مجموعات في فريقك لست عضوًا فيها. يدخل في نسخ أعضائها."
+    many: "بريد {count} مجموعة في فريقك لست عضوًا فيها. يدخل في نسخ أعضائها."
+    other: "بريد {count} مجموعة في فريقك لست عضوًا فيها. يدخل في نسخ أعضائها."
+  cs:
+    one: "Pošta {count} skupiny ve vašem týmu, ve které nejste. Patří do kopií jejích členů."
+    few: "Pošta {count} skupin ve vašem týmu, ve kterých nejste. Patří do kopií jejich členů."
+    many: "Pošta {count} skupiny ve vašem týmu, ve kterých nejste. Patří do kopií jejich členů."
+    other: "Pošta {count} skupin ve vašem týmu, ve kterých nejste. Patří do kopií jejich členů."
+  de:
+    one: "E-Mails von {count} Gruppe in deinem Team, in der du nicht bist. Sie kommen in die Kopien ihrer Mitglieder."
+    other: "E-Mails von {count} Gruppen in deinem Team, in denen du nicht bist. Sie kommen in die Kopien ihrer Mitglieder."
+  el:
+    one: "Αλληλογραφία {count} ομάδας αλληλογραφίας της ομάδας σας στην οποία δεν ανήκετε. Περιλαμβάνεται στα αντίγραφα των μελών της."
+    other: "Αλληλογραφία {count} ομάδων αλληλογραφίας της ομάδας σας στις οποίες δεν ανήκετε. Περιλαμβάνεται στα αντίγραφα των μελών τους."
   en:
     one: "Mail of {count} group in your Team that you aren’t in. It goes into its members’ copies."
     other: "Mail of {count} groups in your Team that you aren’t in. It goes into their members’ copies."
+  es:
+    one: "Correo de {count} grupo de tu equipo en el que no estás. Va en las copias de sus miembros."
+    other: "Correo de {count} grupos de tu equipo en los que no estás. Va en las copias de sus miembros."
+  es-419:
+    one: "Correo de {count} grupo de tu equipo en el que no estás. Va en las copias de sus miembros."
+    other: "Correo de {count} grupos de tu equipo en los que no estás. Va en las copias de sus miembros."
+  es-MX:
+    one: "Correo de {count} grupo de tu equipo en el que no estás. Va en las copias de sus miembros."
+    other: "Correo de {count} grupos de tu equipo en los que no estás. Va en las copias de sus miembros."
+  fa:
+    one: "ایمیل {count} گروه در تیم شما که عضو آن نیستید. در کپی اعضای آن قرار می‌گیرد."
+    other: "ایمیل {count} گروه در تیم شما که عضو آن‌ها نیستید. در کپی اعضای آن‌ها قرار می‌گیرد."
+  fr:
+    one: "E-mails de {count} groupe de votre équipe dont vous ne faites pas partie. Ils vont dans les copies de ses membres."
+    other: "E-mails de {count} groupes de votre équipe dont vous ne faites pas partie. Ils vont dans les copies de leurs membres."
+  he:
+    one: "דואר של קבוצה אחת בצוות שלך שאינך בה. הוא נכלל בעותקים של חבריה."
+    two: "דואר של שתי קבוצות בצוות שלך שאינך בהן. הוא נכלל בעותקים של חבריהן."
+    many: "דואר של {count} קבוצות בצוות שלך שאינך בהן. הוא נכלל בעותקים של חבריהן."
+    other: "דואר של {count} קבוצות בצוות שלך שאינך בהן. הוא נכלל בעותקים של חבריהן."
+  hi:
+    one: "आपकी टीम के {count} समूह का मेल जिसमें आप नहीं हैं। यह उसके सदस्यों की कॉपी में जाता है।"
+    other: "आपकी टीम के {count} समूहों का मेल जिनमें आप नहीं हैं। यह उनके सदस्यों की कॉपी में जाता है।"
+  id:
+    other: "Email {count} grup di tim Anda yang tidak Anda ikuti. Email itu masuk ke salinan para anggotanya."
+  it:
+    one: "Posta di {count} gruppo del tuo team di cui non fai parte. Va nelle copie dei suoi membri."
+    other: "Posta di {count} gruppi del tuo team di cui non fai parte. Va nelle copie dei loro membri."
+  ja:
+    other: "チームのグループのうち、自分が入っていない {count} 件のメール。各グループのメンバーのコピーに含まれます。"
+  ko:
+    other: "팀에서 내가 속하지 않은 그룹 {count}개의 메일. 그 그룹 구성원의 사본에 들어갑니다."
+  nl:
+    one: "Mail van {count} groep in je team waar je niet in zit. Die komt in de kopieën van de leden."
+    other: "Mail van {count} groepen in je team waar je niet in zit. Die komt in de kopieën van de leden."
+  pl:
+    one: "Poczta {count} grupy w Twoim zespole, do której nie należysz. Trafia do kopii jej członków."
+    few: "Poczta {count} grup w Twoim zespole, do których nie należysz. Trafia do kopii ich członków."
+    many: "Poczta {count} grup w Twoim zespole, do których nie należysz. Trafia do kopii ich członków."
+    other: "Poczta {count} grupy w Twoim zespole, do których nie należysz. Trafia do kopii ich członków."
+  pt:
+    one: "Correio de {count} grupo da sua equipa ao qual não pertence. Vai nas cópias dos seus membros."
+    other: "Correio de {count} grupos da sua equipa aos quais não pertence. Vai nas cópias dos respetivos membros."
+  pt-BR:
+    one: "E-mails de {count} grupo da sua equipe do qual você não participa. Eles vão nas cópias dos membros do grupo."
+    other: "E-mails de {count} grupos da sua equipe dos quais você não participa. Eles vão nas cópias dos membros dos grupos."
+  pt-PT:
+    one: "Correio de {count} grupo da sua equipa ao qual não pertence. Vai nas cópias dos seus membros."
+    other: "Correio de {count} grupos da sua equipa aos quais não pertence. Vai nas cópias dos respetivos membros."
+  ru:
+    one: "Почта {count} группы вашей команды, в которой вы не состоите. Она попадает в копии участников этой группы."
+    few: "Почта {count} групп вашей команды, в которых вы не состоите. Она попадает в копии участников этих групп."
+    many: "Почта {count} групп вашей команды, в которых вы не состоите. Она попадает в копии участников этих групп."
+    other: "Почта {count} группы вашей команды, в которых вы не состоите. Она попадает в копии участников этих групп."
+  sv:
+    one: "E-post i {count} grupp i ditt team som du inte är med i. Den kommer med i medlemmarnas kopior."
+    other: "E-post i {count} grupper i ditt team som du inte är med i. Den kommer med i medlemmarnas kopior."
+  sw:
+    one: "Barua pepe za kikundi {count} katika timu yako ambacho wewe si mwanachama. Zinaingia kwenye nakala za wanachama wake."
+    other: "Barua pepe za vikundi {count} katika timu yako ambavyo wewe si mwanachama. Zinaingia kwenye nakala za wanachama wake."
+  th:
+    other: "อีเมลของ {count} กลุ่มในทีมของคุณที่คุณไม่ได้อยู่ด้วย อีเมลเหล่านี้จะอยู่ในสำเนาของสมาชิกกลุ่ม"
+  tr:
+    one: "Ekibinizde üyesi olmadığınız {count} grubun e-postası. Üyelerinin kopyalarına girer."
+    other: "Ekibinizde üyesi olmadığınız {count} grubun e-postası. Üyelerinin kopyalarına girer."
+  uk:
+    one: "Пошта {count} групи вашої команди, у якій ви не перебуваєте. Вона потрапляє до копій учасників цієї групи."
+    few: "Пошта {count} груп вашої команди, у яких ви не перебуваєте. Вона потрапляє до копій учасників цих груп."
+    many: "Пошта {count} груп вашої команди, у яких ви не перебуваєте. Вона потрапляє до копій учасників цих груп."
+    other: "Пошта {count} групи вашої команди, у яких ви не перебуваєте. Вона потрапляє до копій учасників цих груп."
+  vi:
+    other: "Thư của {count} nhóm thư trong nhóm của bạn mà bạn không tham gia. Thư nằm trong bản sao của các thành viên nhóm thư đó."
+  zh:
+    other: "你团队中 {count} 个你未加入的群组的邮件。这些邮件会包含在群组成员的副本中。"
+  zh-HK:
+    other: "你團隊中 {count} 個你未加入的群組的郵件。這些郵件會包含在群組成員的副本中。"
