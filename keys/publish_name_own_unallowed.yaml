@@ -1,5 +1,5 @@
-description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. The state of an address after its approval, with the button Add address."
-source: "This address isn’t in your network yet."
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. The state of an address that can be added now, with the button Add address."
+source: "Everything is ready. Add this address to your network."
 platforms:
   - android
   - apple
@@ -8,4 +8,4 @@ platforms:
   - site
 table: Sidecar
 localizations:
-  en: "This address isn’t in your network yet."
+  en: "Everything is ready. Add this address to your network."
