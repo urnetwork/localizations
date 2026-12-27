@@ -1,0 +1,14 @@
+description: "The end of storage_part_moving."
+source: "Your own passwords, mail and sessions are on {device} now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your own passwords, mail and sessions are on {device} now."

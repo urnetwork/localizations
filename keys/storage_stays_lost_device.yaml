@@ -1,0 +1,16 @@
+description: "As storage_stays_lost, for a storage that moves away from {device}."
+source: "Some folders of {names} stay on {device}. No device that’s left can open or move them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: names
+    type: string
+localizations:
+  en: "Some folders of {names} stay on {device}. No device that’s left can open or move them."

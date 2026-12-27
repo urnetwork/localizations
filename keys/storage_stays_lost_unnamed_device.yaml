@@ -1,0 +1,14 @@
+description: "As storage_stays_lost_device, where a member has no name."
+source: "Some folders of other members stay on {device}. No device that’s left can open or move them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Some folders of other members stay on {device}. No device that’s left can open or move them."
