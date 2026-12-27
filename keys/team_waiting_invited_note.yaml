@@ -1,0 +1,45 @@
+description: "Team waiting for approval (TM3 in DESIGN-UI.md), the request of an invited person’s first device: directly above the button that approves it. The yes lets the person into the team too, not only the device. {email} is the address that the invitation was written to, as somebody typed it; {role} is the name of the role they get, such as Member."
+source: "Approving this device also lets {email} into the Team as {role}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: email
+    type: string
+  - name: role
+    type: string
+localizations:
+  ar: "الموافقة على هذا الجهاز تسمح أيضًا لـ {email} بدخول الفريق بصفة {role}."
+  cs: "Schválením tohoto zařízení vpustíte do týmu také {email} s rolí {role}."
+  de: "Mit der Genehmigung dieses Geräts wird auch {email} ins Team gelassen, mit der Rolle {role}."
+  el: "Με την έγκριση αυτής της συσκευής μπαίνει στην ομάδα και το άτομο {email}, με ρόλο {role}."
+  en: "Approving this device also lets {email} into the Team as {role}."
+  es: "Al aprobar este dispositivo, también se admite a {email} en el equipo con el rol {role}."
+  es-419: "Al aprobar este dispositivo, también se admite a {email} en el equipo con el rol {role}."
+  es-MX: "Al aprobar este dispositivo, también se admite a {email} en el equipo con el rol {role}."
+  fa: "با تأیید این دستگاه، {email} هم با نقش {role} به تیم راه داده می‌شود."
+  fr: "Approuver cet appareil admet aussi {email} dans l’équipe avec le rôle {role}."
+  he: "אישור המכשיר הזה מכניס גם את {email} לצוות, בתפקיד {role}."
+  hi: "इस डिवाइस को मंज़ूर करने पर {email} को भी {role} के रूप में टीम में आने की अनुमति मिल जाती है।"
+  id: "Menyetujui perangkat ini juga mengizinkan {email} masuk ke tim sebagai {role}."
+  it: "Approvando questo dispositivo si ammette nel team anche {email}, con il ruolo {role}."
+  ja: "このデバイスを承認すると、{email} も {role} としてチームに参加します。"
+  ko: "이 기기를 승인하면 {email}도 {role} 역할로 팀에 들어오게 됩니다."
+  nl: "Door dit apparaat goed te keuren wordt ook {email} in het team toegelaten, met de rol {role}."
+  pl: "Zatwierdzenie tego urządzenia wpuszcza do zespołu także {email} z rolą {role}."
+  pt: "Aprovar este dispositivo também admite {email} na equipa com a função {role}."
+  pt-BR: "Aprovar este dispositivo também admite {email} na equipe com a função {role}."
+  pt-PT: "Aprovar este dispositivo também admite {email} na equipa com a função {role}."
+  ru: "Одобряя это устройство, вы также допускаете {email} в команду с ролью «{role}»."
+  sv: "När enheten godkänns släpps även {email} in i teamet, med rollen {role}."
+  sw: "Kuidhinisha kifaa hiki pia kunamruhusu {email} kuingia kwenye timu kama {role}."
+  th: "การอนุมัติอุปกรณ์นี้จะอนุญาตให้ {email} เข้าทีมในบทบาท {role} ด้วย"
+  tr: "Bu cihazı onaylamak, {email} adresli kişiyi de {role} rolüyle ekibe alır."
+  uk: "Схвалюючи цей пристрій, ви також допускаєте {email} до команди з роллю «{role}»."
+  vi: "Phê duyệt thiết bị này cũng cho {email} vào nhóm với vai trò {role}."
+  zh: "批准此设备也会让 {email} 以“{role}”角色加入团队。"
+  zh-HK: "批准此裝置也會讓 {email} 以「{role}」角色加入團隊。"
