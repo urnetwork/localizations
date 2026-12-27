@@ -1,0 +1,14 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The person chose one of their enclaves for the run, and it doesn’t answer. Nothing was started. place is the enclave’s name."
+source: "{place} can’t be reached now, so nothing was started. Choose another place, or start that enclave."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: place
+    type: string
+localizations:
+  en: "{place} can’t be reached now, so nothing was started. Choose another place, or start that enclave."
