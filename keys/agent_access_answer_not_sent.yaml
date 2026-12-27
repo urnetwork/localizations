@@ -1,0 +1,14 @@
+description: "The page where a member of a team uses a teammate's session, which runs on the teammate's device. The teammate decided not to send it, or didn't decide in time. {person} is a teammate's name or address."
+source: "{person} didn't send the answer"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "{person} didn't send the answer"

@@ -1,0 +1,16 @@
+description: "A thread, under a web search that one company passed on to the next. {first} and {next} are the companies' names. The first asked for more money than allowed, or for it to be paid to an unknown address."
+source: "{first} asked for a payment that isn't allowed, so nothing was paid to it and {next} answered. {first} may have read the search too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: first
+    type: string
+  - name: next
+    type: string
+localizations:
+  en: "{first} asked for a payment that isn't allowed, so nothing was paid to it and {next} answered. {first} may have read the search too."

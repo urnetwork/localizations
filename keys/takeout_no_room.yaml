@@ -1,0 +1,16 @@
+description: "Account > Storage, Take everything out (takeout_title): the chosen place is too full. The button stays off."
+source: "There isn’t enough room there. The copy needs {size}, and {free} is free."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+  - name: free
+    type: string
+localizations:
+  en: "There isn’t enough room there. The copy needs {size}, and {free} is free."

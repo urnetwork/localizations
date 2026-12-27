@@ -1,0 +1,14 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Beside a company: what one search costs, as an amount with its currency."
+source: "{amount} a search"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "{amount} a search"

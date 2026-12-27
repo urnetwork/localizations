@@ -1,0 +1,16 @@
+description: "The page where a member of a team sees the sessions that teammates share: work with an AI that runs on a teammate's device. The heading over the sessions of one program on one device. {harness} is the program that runs the session, for example Claude Code. {device} is a device's name."
+source: "{harness} on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+  - name: device
+    type: string
+localizations:
+  en: "{harness} on {device}"
