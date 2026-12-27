@@ -1,0 +1,16 @@
+description: "Account > Storage, Take everything out (takeout_title): the room the copy needs and what is free in the chosen place."
+source: "Needs {size}. {free} is free there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+  - name: free
+    type: string
+localizations:
+  en: "Needs {size}. {free} is free there."
