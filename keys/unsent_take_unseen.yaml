@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): under unsent_take_title too, where the version in the storage couldn’t be read."
+source: "You haven’t seen the other version: it can’t be read now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "You haven’t seen the other version: it can’t be read now."

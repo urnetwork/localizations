@@ -1,0 +1,11 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): in place of a file’s name, for a message that the person sent while the storage was away and whose copy the storage then refused."
+source: "A message to send"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "A message to send"

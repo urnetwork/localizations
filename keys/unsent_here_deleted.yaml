@@ -1,0 +1,14 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): the change made on this device was that the file was deleted. {date} is a date with a time."
+source: "Deleted on this device, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Deleted on this device, {date}"

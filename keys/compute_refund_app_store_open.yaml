@@ -1,0 +1,11 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. The button under compute_refund_app_store. It opens Apple’s page for refunds in the browser."
+source: "Ask Apple"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Ask Apple"

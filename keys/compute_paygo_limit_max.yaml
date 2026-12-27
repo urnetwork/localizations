@@ -1,0 +1,13 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under a field for one of the limits, when the amount is too high. {max} is a dollar amount such as \"$5.00\"."
+source: "This can be at most {max}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: max
+    type: string
+localizations:
+  en: "This can be at most {max}."

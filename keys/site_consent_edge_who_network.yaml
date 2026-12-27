@@ -1,0 +1,9 @@
+description: "ur.io/authorize for a published site: beside \"Who pays\". {network} is the network's name."
+source: "Your network {network}, from its data balance."
+platforms:
+  - site
+placeholders:
+  - name: network
+    type: string
+localizations:
+  en: "Your network {network}, from its data balance."

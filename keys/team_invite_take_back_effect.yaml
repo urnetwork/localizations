@@ -1,0 +1,14 @@
+description: "Team, Open invitations (TM2): under the question whether to take back an invitation. {email} is the address of the invited person."
+source: "The link for {email} stops working. You can invite this person again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: email
+    type: string
+localizations:
+  en: "The link for {email} stops working. You can invite this person again."

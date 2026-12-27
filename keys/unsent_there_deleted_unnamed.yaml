@@ -1,0 +1,14 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): as unsent_there_deleted, where the device has no name here."
+source: "Deleted on another device, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Deleted on another device, {date}"

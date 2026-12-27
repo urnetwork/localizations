@@ -1,0 +1,14 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. Shown as soon as the refund was made, and not only once the money has reached the card, which nobody here can see. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} refunded. It’s on its way to the card that paid for it. The card company decides when it shows there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  en: "{amount} refunded. It’s on its way to the card that paid for it. The card company decides when it shows there."
