@@ -1,0 +1,16 @@
+description: "Editing a team’s access rules in the apps (TM7 and a group’s people, TM6, in DESIGN-UI.md). A warning before saving. {who} are the people who get a role, {group} the group at the sign-in provider that the role follows."
+source: "{who}: the role follows the group {group} at your sign-in provider. A person who has left that group loses the role again, usually within minutes. An Admin, Billing admin or Auditor may keep it for up to a day."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: who
+    type: string
+  - name: group
+    type: string
+localizations:
+  en: "{who}: the role follows the group {group} at your sign-in provider. A person who has left that group loses the role again, usually within minutes. An Admin, Billing admin or Auditor may keep it for up to a day."
