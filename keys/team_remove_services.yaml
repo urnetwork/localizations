@@ -1,7 +1,12 @@
 description: "The same dialog: what becomes of the person's sign-ins to services such as Google that they connected to the network."
 source: "The network’s copy of their sign-ins to connected services is deleted. Google and Microsoft are not told."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تُحذف نسخة الشبكة من عمليات تسجيل دخوله إلى الخدمات المتصلة. لا يتم إبلاغ Google وMicrosoft."
   cs: "Kopie přihlášení této osoby k připojeným službám se ze sítě smaže. Google a Microsoft se to nedozví."

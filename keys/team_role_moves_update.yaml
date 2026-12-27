@@ -1,7 +1,12 @@
 description: "Android Account, Team, a team’s own roles (TM5, TM6): followed by the devices that must be updated before addresses move with roles."
 source: "Devices keep their addresses until these are updated:"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تحتفظ الأجهزة بعناوينها حتى يتم تحديث هذه:"
   cs: "Zařízení si ponechají adresy, dokud nebudou aktualizována tato:"
