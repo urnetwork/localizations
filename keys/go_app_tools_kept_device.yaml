@@ -1,0 +1,7 @@
+description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. On the Storage page, under the row “Go compiler” with its size, beside the button Delete, only in the Android app that downloaded the compiler."
+source: "It builds your Go apps. If you delete it, the next build asks to download it again."
+platforms:
+  - android
+table: Sidecar
+localizations:
+  en: "It builds your Go apps. If you delete it, the next build asks to download it again."
