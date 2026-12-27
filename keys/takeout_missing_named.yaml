@@ -1,0 +1,16 @@
+description: "Account > Storage, Take everything out (takeout_title), a line under takeout_missing_now or takeout_missing_done: {part} is the part, as takeout_part_files, and {name} the folder's or repository's own name."
+source: "{part}: {name}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: part
+    type: string
+  - name: name
+    type: string
+localizations:
+  en: "{part}: {name}"
