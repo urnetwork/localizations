@@ -1,0 +1,14 @@
+description: "As storage_home_offer_one_copy, for another device."
+source: "From then on {device} alone holds it. If it breaks or gets lost, everything that’s only there is lost too."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "From then on {device} alone holds it. If it breaks or gets lost, everything that’s only there is lost too."
