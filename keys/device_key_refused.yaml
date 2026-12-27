@@ -1,0 +1,11 @@
+description: "A new device that was given an auth key. Over the waiting page: the key let nobody in."
+source: "This key no longer lets devices in. Somebody has to approve this device."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This key no longer lets devices in. Somebody has to approve this device."
