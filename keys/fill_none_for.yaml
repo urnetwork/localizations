@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). In place of the logins, where Burner has none for the site. {site} is the site’s host, such as example.com."
+source: "Burner has nothing for {site}."
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Burner has nothing for {site}."
