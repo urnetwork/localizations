@@ -1,12 +1,12 @@
 description: "Why there is no web search: the privacy tier of the company that answers it was switched off. 'Not private' is that tier's name."
 source: "Web search is off, because Not private is off."
 deprecated:
-  - linux
-  - windows
-platforms:
   - android
   - apple
+  - linux
   - site
+  - windows
+platforms: []
 table: Sidecar
 localizations:
   ar: "البحث على الويب متوقف، لأن «غير خاص» متوقف."
