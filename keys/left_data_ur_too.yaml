@@ -1,0 +1,41 @@
+description: "On a computer, under the networks that the question left_data_title is about to erase, where this computer is still in one of them. {command} is ur, the command line program, which shares its data with the app."
+source: "If you use {command} in the terminal, it is signed out of the chosen networks too."
+platforms:
+  - windows
+  - apple
+  - linux
+table: Sidecar
+placeholders:
+  - name: command
+    type: string
+localizations:
+  ar: "إذا كنت تستخدم {command} في الطرفية، فسيُسجَّل خروجه أيضًا من الشبكات المحددة."
+  cs: "Pokud v terminálu používáte {command}, odhlásí se z vybraných sítí také."
+  de: "Wenn du {command} im Terminal nutzt, wird es auch von den ausgewählten Netzwerken abgemeldet."
+  el: "Αν χρησιμοποιείτε το {command} στο τερματικό, θα αποσυνδεθεί κι αυτό από τα επιλεγμένα δίκτυα."
+  en: "If you use {command} in the terminal, it is signed out of the chosen networks too."
+  es: "Si usas {command} en la terminal, también se cierra su sesión en las redes elegidas."
+  es-419: "Si usas {command} en la terminal, también se cierra su sesión en las redes elegidas."
+  es-MX: "Si usas {command} en la terminal, también se cierra su sesión en las redes elegidas."
+  fa: "اگر از {command} در ترمینال استفاده می‌کنید، آن هم از شبکه‌های انتخاب‌شده خارج می‌شود."
+  fr: "Si vous utilisez {command} dans le terminal, il est aussi déconnecté des réseaux choisis."
+  he: "אם משתמשים ב-{command} במסוף, גם הוא מנותק מהרשתות שנבחרו."
+  hi: "अगर आप टर्मिनल में {command} इस्तेमाल करते हैं, तो वह भी चुने गए नेटवर्क से साइन आउट हो जाता है।"
+  id: "Jika Anda memakai {command} di terminal, ia juga dikeluarkan dari jaringan yang dipilih."
+  it: "Se usi {command} nel terminale, viene disconnesso anche lui dalle reti scelte."
+  ja: "ターミナルで {command} を使っている場合、選んだネットワークからそれもサインアウトされます。"
+  ko: "터미널에서 {command}을(를) 사용한다면 선택한 네트워크에서 함께 로그아웃됩니다."
+  nl: "Als je {command} in de terminal gebruikt, wordt die ook afgemeld bij de gekozen netwerken."
+  pl: "Jeśli używasz {command} w terminalu, też zostanie wylogowany z wybranych sieci."
+  pt: "Se você usa {command} no terminal, ele também é desconectado das redes escolhidas."
+  pt-BR: "Se você usa {command} no terminal, ele também é desconectado das redes escolhidas."
+  pt-PT: "Se usa {command} no terminal, também é terminada a sessão dele nas redes escolhidas."
+  ru: "Если вы пользуетесь {command} в терминале, он тоже выйдет из выбранных сетей."
+  sv: "Om du använder {command} i terminalen loggas det också ut från de valda nätverken."
+  sw: "Ukitumia {command} kwenye terminali, nayo pia inaondolewa kwenye mitandao uliyochagua."
+  th: "หากคุณใช้ {command} ในเทอร์มินัล โปรแกรมนั้นจะออกจากระบบของเครือข่ายที่เลือกด้วย"
+  tr: "Terminalde {command} kullanıyorsanız, seçilen ağlarda onun oturumu da kapatılır."
+  uk: "Якщо ви користуєтеся {command} у терміналі, він теж вийде з вибраних мереж."
+  vi: "Nếu bạn dùng {command} trong terminal, nó cũng bị đăng xuất khỏi các mạng đã chọn."
+  zh: "如果你在终端中使用 {command}，它也会从所选网络退出登录。"
+  zh-HK: "如果你在終端機使用 {command}，它也會登出所選網絡。"
