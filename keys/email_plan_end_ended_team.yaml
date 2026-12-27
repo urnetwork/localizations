@@ -1,0 +1,11 @@
+description: "The same first line for a Team. {team} is the Team's name, {end_date} a day formatted by the server."
+source: "The plan of your Team {team} ended on {end_date}, and no credit pays for what it stores with us."
+platforms:
+  - email
+placeholders:
+  - name: team
+    type: string
+  - name: end_date
+    type: string
+localizations:
+  en: "The plan of your Team {team} ended on {end_date}, and no credit pays for what it stores with us."
