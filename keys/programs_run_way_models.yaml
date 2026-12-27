@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The button under programs_run_refused_model and programs_run_refused_tools, where the model isn’t one that the program’s page can change: it opens the settings with the person’s own rules for models."
+source: "See your rules for models"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "See your rules for models"

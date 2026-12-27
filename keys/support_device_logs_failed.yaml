@@ -1,0 +1,11 @@
+description: "Support, adding this device's own logs to a message. They couldn't be read. Retry is beside it."
+source: "The logs couldn’t be read."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The logs couldn’t be read."

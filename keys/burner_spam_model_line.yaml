@@ -1,0 +1,11 @@
+description: "Burner, Mail tools, Spam (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Under that title."
+source: "Your filter always runs. A model also reads new mail that your filter lets through. It never reads mail with a sign-in code or link. It reads mail from people you wrote to lately only if the sender check failed."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "Your filter always runs. A model also reads new mail that your filter lets through. It never reads mail with a sign-in code or link. It reads mail from people you wrote to lately only if the sender check failed."

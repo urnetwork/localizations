@@ -1,0 +1,18 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The button for the people chosen."
+source: "Give {count} people their role"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Give {count} person their role"
+    other: "Give {count} people their role"

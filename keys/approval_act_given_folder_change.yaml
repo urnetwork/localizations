@@ -1,0 +1,11 @@
+description: "What an agent asks to do: replace or delete a file in a folder of a phone that the person gave to their agents"
+source: "Change a file in a folder"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Change a file in a folder"

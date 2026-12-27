@@ -1,0 +1,14 @@
+description: "The Spam folder and a message in it, in Burner (B20 in DESIGN-UI.md). Why an email is there: the AI model that the person chose said so. The placeholder is the model's name."
+source: "{model} found it"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: model
+    type: string
+localizations:
+  en: "{model} found it"

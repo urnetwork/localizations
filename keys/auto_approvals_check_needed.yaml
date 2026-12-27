@@ -1,0 +1,14 @@
+description: "Settings > Automatic approvals. The check = a small AI model on this device that looks for hidden instructions in what an agent has read, and then approves routine requests for the person. A line above the choice: it is not on this device; it comes by itself when it is first needed. {size} is the size of the download"
+source: "The check downloads when it’s first needed ({size})."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "The check downloads when it’s first needed ({size})."

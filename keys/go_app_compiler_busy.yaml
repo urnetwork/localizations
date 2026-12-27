@@ -1,6 +1,7 @@
 description: "Go apps (ST3 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language, \"ur\" the name of a command; keep both. Why the Go compiler wasn't removed in the settings of the storage: a build uses it now."
 source: "A Go app is being built. Try again after that."
 platforms:
+  - android
   - linux
   - windows
 localizations:

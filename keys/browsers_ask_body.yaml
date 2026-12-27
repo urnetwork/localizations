@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. Under browsers_ask_title. {code} is six digits in two groups."
+source: "Only allow it if you pressed Connect Burner, and the browser shows the number {code}. It can then ask for your logins, and each one asks you to unlock this computer."
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: code
+    type: string
+localizations:
+  en: "Only allow it if you pressed Connect Burner, and the browser shows the number {code}. It can then ask for your logins, and each one asks you to unlock this computer."

@@ -1,0 +1,16 @@
+description: "Account > Connected apps, after an application was disconnected: a pass that it already holds for another address runs out by itself. {time} is a date and time."
+source: "It can still use {address} until {time}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+  - name: time
+    type: string
+localizations:
+  en: "It can still use {address} until {time}."

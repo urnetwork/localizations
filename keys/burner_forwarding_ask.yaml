@@ -1,0 +1,14 @@
+description: "The page Forwarding of the Burner tab, in the five-tab app: new email to the addresses that the person chose also goes to one address outside their network. Burner, a product name, is the app's private email and password manager. The title of the question before the code is sent, and before another choice of addresses is saved. {address} is the address outside the network."
+source: "Forward mail to {address}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "Forward mail to {address}?"

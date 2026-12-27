@@ -1,0 +1,9 @@
+description: "Mail about a network's files after its plan ended, subject and heading of the mails some days before the deletion. {date} is a day in UTC, formatted by the server."
+source: "Your files are deleted on {date}"
+platforms:
+  - email
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Your files are deleted on {date}"
