@@ -1,0 +1,14 @@
+description: "A session's own page, the part about the team: whether the team sees it, who may use it, and answers for them. What the person agrees to by letting the session's own program work for others. Never left out. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {harness} is the program that runs the session, for example Claude Code."
+source: "You agree that {harness} works for teammates with your sign-in there. The terms of a personal plan may not allow work for other people: check them first."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+localizations:
+  en: "You agree that {harness} works for teammates with your sign-in there. The terms of a personal plan may not allow work for other people: check them first."
