@@ -1,0 +1,18 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. On the sheet: more than one signature is needed."
+source: "{count} Owners and Admins have to sign."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} Owner or Admin has to sign."
+    other: "{count} Owners and Admins have to sign."
