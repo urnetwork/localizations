@@ -19,7 +19,8 @@ const BROKEN = [
 const RIGHT = new Set([
 	// helpers can be started from another device too
 	"approval_word_may_run_agents",
-	// the agents of a program, and the boxes of its graph
+	// the agents of one session or program, and the boxes of its graph
+	"bot_harnesses_agents",
 	"bot_work_agents_running", "program_status_agents_running", "programs_row_agents", "approval_field_running_agents",
 	// what a program or an enclave is for
 	"approval_word_runs_agents", "go_app_area_agents",
@@ -31,10 +32,6 @@ const RIGHT = new Set([
 	"email_ob_rl2_p3",
 ]);
 
-// Not right yet: the number behind them, or the card they stand on, still takes in the helpers of a session. Their words
-// change together with it, and then they leave this list.
-const WAITING = new Set(["bot_harnesses_agents", "bot_run_agents_active", "bot_run_agents_waiting", "bot_agent_end"]);
-
 function englishTexts(key) {
 	const english = key.localizations?.en;
 	const texts = [["source", key.source], ["en", english]];
@@ -45,7 +42,7 @@ function englishTexts(key) {
 test("a session is called a session", () => {
 	const hits = [];
 	for (const [id, key] of Object.entries(loadAllKeys({ platform: null }))) {
-		if (RIGHT.has(id) || WAITING.has(id)) continue;
+		if (RIGHT.has(id)) continue;
 		for (const [where, value] of englishTexts(key)) {
 			if (BROKEN.some((pattern) => pattern.test(value))) hits.push(`${id} ${where}: ${value}`);
 		}
