@@ -1,0 +1,16 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. It was set up on Stripe’s page, and the settings or the plan changed after that page was opened, so the setup isn’t used."
+source: "Your last setup in Stripe isn’t used, because the settings or your plan changed after you opened its page. Set it up again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "لم تُستخدم آخر عملية إعداد لك في Stripe لأن الإعدادات أو خطتك تغيّرت بعد فتح الصفحة. أعد الإعداد."
+  de: "Deine letzte Einrichtung bei Stripe wird nicht verwendet, weil sich die Einstellungen oder dein Plan geändert haben, nachdem du die Seite geöffnet hattest. Richte es noch einmal ein."
+  en: "Your last setup in Stripe isn’t used, because the settings or your plan changed after you opened its page. Set it up again."
+  es: "Tu última configuración en Stripe no se usa porque los ajustes o tu plan cambiaron después de abrir la página. Vuelve a configurarlo."
+  ru: "Последняя настройка в Stripe не используется: настройки или ваш план изменились после того, как вы открыли страницу. Настройте ещё раз."
+  zh: "您上次在 Stripe 中的设置未生效，因为打开页面后，相关设置或您的方案发生了变化。请重新设置。"

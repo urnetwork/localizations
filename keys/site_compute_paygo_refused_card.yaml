@@ -1,0 +1,16 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. It was set up on Stripe’s page with a card that can’t be billed, so the setup isn’t used."
+source: "Your last setup in Stripe isn’t used, because its card can’t be billed. Set it up again with another card."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "لم تُستخدم آخر عملية إعداد لك في Stripe لأنه لا يمكن الخصم من البطاقة. أعد الإعداد ببطاقة أخرى."
+  de: "Deine letzte Einrichtung bei Stripe wird nicht verwendet, weil die Karte nicht belastet werden kann. Richte es mit einer anderen Karte noch einmal ein."
+  en: "Your last setup in Stripe isn’t used, because its card can’t be billed. Set it up again with another card."
+  es: "Tu última configuración en Stripe no se usa porque no se puede cobrar a la tarjeta. Vuelve a configurarlo con otra tarjeta."
+  ru: "Последняя настройка в Stripe не используется: с этой карты нельзя списать оплату. Настройте ещё раз с другой картой."
+  zh: "您上次在 Stripe 中的设置未生效，因为无法从该卡扣款。请换一张卡重新设置。"
