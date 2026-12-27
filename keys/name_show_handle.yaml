@@ -1,0 +1,14 @@
+description: "Account, Profile, Name (DESIGN-UI.md, N1 to N4; DESIGN-NAMES.md). A network's name is what others see and can change; the address below it never does. A switch, off at first. {handle} is an X handle with its @."
+source: "Show {handle} to others"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: handle
+    type: string
+localizations:
+  en: "Show {handle} to others"

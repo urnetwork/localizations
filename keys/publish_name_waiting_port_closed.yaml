@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. The state of an address that was open before ur or the app started again on that computer, and that opens by itself later. Nobody can reach it now. What it waits for: no program is on the port."
+source: "Not open: no program is on the port. It opens by itself once the program runs again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "غير مفتوح: لا يوجد برنامج على المنفذ. سيُفتح تلقائيًا عندما يعمل البرنامج من جديد."
+  cs: "Není otevřeno: na portu není žádný program. Otevře se samo, jakmile program znovu poběží."
+  de: "Nicht offen: Auf dem Port läuft kein Programm. Es öffnet sich von selbst, sobald das Programm wieder läuft."
+  el: "Δεν είναι ανοιχτό: δεν υπάρχει πρόγραμμα στη θύρα. Θα ανοίξει αυτόματα μόλις εκτελεστεί ξανά το πρόγραμμα."
+  en: "Not open: no program is on the port. It opens by itself once the program runs again."
+  es: "No está abierto: no hay ningún programa en el puerto. Se abrirá solo cuando el programa vuelva a funcionar."
+  es-419: "No está abierto: no hay ningún programa en el puerto. Se abrirá solo cuando el programa vuelva a funcionar."
+  es-MX: "No está abierto: no hay ningún programa en el puerto. Se abrirá solo cuando el programa vuelva a funcionar."
+  fa: "باز نیست: هیچ برنامه‌ای روی درگاه نیست. وقتی برنامه دوباره اجرا شود، خودش باز می‌شود."
+  fr: "Pas ouvert : aucun programme n’est sur le port. Il s’ouvrira tout seul dès que le programme fonctionnera à nouveau."
+  he: "לא פתוח: אין תוכנית בפורט. זה ייפתח מעצמו כשהתוכנית תפעל שוב."
+  hi: "खुला नहीं है: पोर्ट पर कोई प्रोग्राम नहीं है। प्रोग्राम के फिर से चलने पर यह अपने आप खुल जाएगा।"
+  id: "Tidak terbuka: tidak ada program di port itu. Ini akan terbuka sendiri setelah program berjalan lagi."
+  it: "Non aperto: non c’è alcun programma sulla porta. Si aprirà da solo quando il programma sarà di nuovo in esecuzione."
+  ja: "公開されていません: ポートにプログラムがありません。プログラムが再び動くと自動的に公開されます。"
+  ko: "열려 있지 않음: 포트에 프로그램이 없습니다. 프로그램이 다시 실행되면 자동으로 열립니다."
+  nl: "Niet open: er draait geen programma op de poort. Het gaat vanzelf open zodra het programma weer draait."
+  pl: "Nie jest otwarte: na porcie nie ma programu. Otworzy się samo, gdy program znów będzie działać."
+  pt: "Não está aberto: não há nenhum programa na porta. Abre-se sozinho quando o programa voltar a funcionar."
+  pt-BR: "Não está aberto: não há nenhum programa na porta. Ele se abre sozinho quando o programa voltar a rodar."
+  pt-PT: "Não está aberto: não há nenhum programa na porta. Abre-se sozinho quando o programa voltar a funcionar."
+  ru: "Не открыто: на порту нет программы. Откроется само, когда программа снова заработает."
+  sv: "Inte öppen: inget program finns på porten. Den öppnas av sig själv när programmet körs igen."
+  sw: "Haijafunguliwa: hakuna programu kwenye mlango. Itafunguka yenyewe programu itakapofanya kazi tena."
+  th: "ไม่ได้เปิด: ไม่มีโปรแกรมบนพอร์ต จะเปิดเองเมื่อโปรแกรมทำงานอีกครั้ง"
+  tr: "Açık değil: bağlantı noktasında program yok. Program yeniden çalışınca kendiliğinden açılacak."
+  uk: "Не відкрито: на порту немає програми. Відкриється саме, щойно програма знову запрацює."
+  vi: "Không mở: không có chương trình nào trên cổng. Địa chỉ sẽ tự mở khi chương trình chạy lại."
+  zh: "未开放：该端口上没有程序。程序重新运行后会自动开放。"
+  zh-HK: "未開放：該連接埠上沒有程式。程式重新執行後會自動開放。"

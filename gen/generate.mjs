@@ -14,7 +14,7 @@ import {
 	CLDR_CATEGORIES, CAT_ORDER, GETTEXT_PLURALS, loadStore, lowerAndroid, lowerApple,
 	lowerCpp, androidEscape, xmlText, poEscape, collate, comment, isDead, isCatalogFreeOnly,
 	isTaggedFor,
-	appleTable, isAppleKeyedById, isAppleTableOnly, APPLE_CATALOG_TABLES,
+	appleCatalogDir, appleTable, isAppleKeyedById, isAppleTableOnly, APPLE_CATALOG_TABLES,
 } from "./store.mjs";
 import { releaseNotesFile } from "./release-notes.mjs";
 
@@ -151,7 +151,7 @@ function apple(keys) {
 		const inTable = mine.filter((k) => appleTable(k) === table);
 		// Localizable always; another table once a key names it
 		if (table === "Localizable" || inTable.length)
-			catalogs[`apple/app/network/Shared/Resources/${table}.xcstrings`] = appleCatalog(inTable);
+			catalogs[`apple/${appleCatalogDir(table)}/${table}.xcstrings`] = appleCatalog(inTable);
 	}
 	return {
 		...catalogs,

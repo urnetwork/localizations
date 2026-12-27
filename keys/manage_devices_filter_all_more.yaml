@@ -1,0 +1,13 @@
+description: "Device list: As manage_devices_filter_all, for a network with more devices than are counted."
+source: "All (over %lld)"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "All (over {count})"

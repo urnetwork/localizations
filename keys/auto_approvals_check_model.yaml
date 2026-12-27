@@ -1,0 +1,18 @@
+description: "Settings > Automatic approvals. Small text under \"The check is on this device\": which model it is. {model} is its name, {publisher} who made it, {license} its license, such as Apache-2.0"
+source: "{model} by {publisher}, {license}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: model
+    type: string
+  - name: publisher
+    type: string
+  - name: license
+    type: string
+localizations:
+  en: "{model} by {publisher}, {license}"

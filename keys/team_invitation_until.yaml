@@ -1,0 +1,14 @@
+description: "Join a Team (TM2 in DESIGN-UI.md): what an invitation is for, before the person uses their sign-in for it. The last day it can be used, as a date."
+source: "Until {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Until {date}"

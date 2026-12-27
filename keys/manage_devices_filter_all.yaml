@@ -1,0 +1,13 @@
+description: "Device list: The filter that shows every device. {count} is how many the network has."
+source: "All (%lld)"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "All ({count})"

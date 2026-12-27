@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. The state of an address that was open before ur or the app started again on that computer, and that opens by itself later. Nobody can reach it now. Another device of the network has the same name now."
+source: "Not open: another device has this name. It opens by itself once the name is free."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "غير مفتوح: جهاز آخر لديه هذا الاسم. سيُفتح تلقائيًا عندما يصبح الاسم متاحًا."
+  cs: "Není otevřeno: tento název má jiné zařízení. Otevře se samo, jakmile se název uvolní."
+  de: "Nicht offen: Ein anderes Gerät hat diesen Namen. Es öffnet sich von selbst, sobald der Name frei ist."
+  el: "Δεν είναι ανοιχτό: άλλη συσκευή έχει αυτό το όνομα. Θα ανοίξει αυτόματα μόλις ελευθερωθεί το όνομα."
+  en: "Not open: another device has this name. It opens by itself once the name is free."
+  es: "No está abierto: otro dispositivo tiene este nombre. Se abrirá solo cuando el nombre quede libre."
+  es-419: "No está abierto: otro dispositivo tiene este nombre. Se abrirá solo cuando el nombre quede libre."
+  es-MX: "No está abierto: otro dispositivo tiene este nombre. Se abrirá solo cuando el nombre quede libre."
+  fa: "باز نیست: دستگاه دیگری این نام را دارد. وقتی نام آزاد شود، خودش باز می‌شود."
+  fr: "Pas ouvert : un autre appareil a ce nom. Il s’ouvrira tout seul dès que le nom sera libre."
+  he: "לא פתוח: למכשיר אחר יש את השם הזה. זה ייפתח מעצמו כשהשם יתפנה."
+  hi: "खुला नहीं है: यह नाम किसी दूसरे डिवाइस के पास है। नाम खाली होने पर यह अपने आप खुल जाएगा।"
+  id: "Tidak terbuka: perangkat lain memakai nama ini. Ini akan terbuka sendiri setelah namanya bebas."
+  it: "Non aperto: un altro dispositivo ha questo nome. Si aprirà da solo quando il nome sarà libero."
+  ja: "公開されていません: 別のデバイスがこの名前を使っています。名前が空くと自動的に公開されます。"
+  ko: "열려 있지 않음: 다른 기기가 이 이름을 사용 중입니다. 이름이 비면 자동으로 열립니다."
+  nl: "Niet open: een ander apparaat heeft deze naam. Het gaat vanzelf open zodra de naam vrij is."
+  pl: "Nie jest otwarte: tę nazwę ma inne urządzenie. Otworzy się samo, gdy nazwa będzie wolna."
+  pt: "Não está aberto: outro dispositivo tem este nome. Abre-se sozinho quando o nome ficar livre."
+  pt-BR: "Não está aberto: outro dispositivo tem este nome. Ele se abre sozinho quando o nome ficar livre."
+  pt-PT: "Não está aberto: outro dispositivo tem este nome. Abre-se sozinho quando o nome ficar livre."
+  ru: "Не открыто: это имя занято другим устройством. Откроется само, когда имя освободится."
+  sv: "Inte öppen: en annan enhet har det här namnet. Den öppnas av sig själv när namnet är ledigt."
+  sw: "Haijafunguliwa: kifaa kingine kina jina hili. Itafunguka yenyewe jina litakapokuwa huru."
+  th: "ไม่ได้เปิด: อุปกรณ์อื่นใช้ชื่อนี้อยู่ จะเปิดเองเมื่อชื่อว่าง"
+  tr: "Açık değil: bu ad başka bir cihazda. Ad boşaldığında kendiliğinden açılacak."
+  uk: "Не відкрито: це ім’я має інший пристрій. Відкриється саме, щойно ім’я звільниться."
+  vi: "Không mở: thiết bị khác đang có tên này. Địa chỉ sẽ tự mở khi tên được giải phóng."
+  zh: "未开放：另一台设备正在使用此名称。名称空出后会自动开放。"
+  zh-HK: "未開放：另一部裝置正在使用此名稱。名稱空出後會自動開放。"

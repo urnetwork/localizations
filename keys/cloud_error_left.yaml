@@ -1,0 +1,14 @@
+description: "A delete of a cloud machine that stopped before its end. {cloud} is Google Cloud or AWS."
+source: "The machine and its disk are deleted and cost nothing now. {cloud} kept some free parts. Delete the rest later."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "The machine and its disk are deleted and cost nothing now. {cloud} kept some free parts. Delete the rest later."

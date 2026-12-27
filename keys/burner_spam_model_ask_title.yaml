@@ -1,0 +1,14 @@
+description: "Burner, Mail tools, Spam (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Asks before an AI model that isn't on the device is chosen. The placeholder is the model's name."
+source: "Use {model} to look for spam?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: model
+    type: string
+localizations:
+  en: "Use {model} to look for spam?"

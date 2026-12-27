@@ -1,0 +1,14 @@
+description: "In the thread of an agent, under a step in which it wanted to add events to the person’s calendar and no linked calendar took them (calendar_not_added): a card for each event, with the buttons Add and No. Whom the agent named for the event. people are names or email addresses, joined such as “ana@example.com and Ben”."
+source: "The agent named {people}. Adding the event invites nobody."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: people
+    type: string
+localizations:
+  en: "The agent named {people}. Adding the event invites nobody."

@@ -1,0 +1,14 @@
+description: "The Bot tab's file page for a file that isn't plain text (T43 to T46 in DESIGN-UI.md): the button and the title of a PDF form: opens the list of its fields. {count} is how many fields the form has."
+source: "Fill in ({count})"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Fill in ({count})"

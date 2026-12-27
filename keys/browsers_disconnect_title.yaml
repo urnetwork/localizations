@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. The question before a browser loses its connection. The button is Disconnect."
+source: "Disconnect {browser}?"
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: browser
+    type: string
+localizations:
+  en: "Disconnect {browser}?"

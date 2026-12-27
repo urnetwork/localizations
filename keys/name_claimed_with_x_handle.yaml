@@ -1,0 +1,14 @@
+description: "Account, Profile, Name (DESIGN-UI.md, N1 to N4; DESIGN-NAMES.md). A network's name is what others see and can change; the address below it never does. What others see on invitations and when they sign in somewhere, if the person turned it on. {handle} is an X handle with its @."
+source: "Claimed with X: {handle}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: handle
+    type: string
+localizations:
+  en: "Claimed with X: {handle}"
