@@ -1,0 +1,18 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). Small, with a tag. {count} is how many devices carry it."
+source: "{count} devices"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} device"
+    other: "{count} devices"
