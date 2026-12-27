@@ -1,7 +1,12 @@
-description: "Android, the Team page: the invite is to the Team this device is in already."
+description: "Account › Team: the invite is to the Team this device is in already."
 source: "This device is in that Team already."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "هذا الجهاز في هذا الفريق بالفعل."
   cs: "Toto zařízení už v tomto týmu je."
