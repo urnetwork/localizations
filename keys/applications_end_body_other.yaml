@@ -1,0 +1,14 @@
+description: "Account > Connected apps, for a Team's Owners and Admins: the question before an application that somebody else allowed is disconnected. {person} is that person's mail address."
+source: "It loses its access to {person}’s account at once. To get it back it has to ask them again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  en: "It loses its access to {person}’s account at once. To get it back it has to ask them again."
