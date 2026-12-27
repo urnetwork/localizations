@@ -1,0 +1,14 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. An agent of the program asks for a larger budget than the person allows an agent. agent is its name."
+source: "{agent} asks for a larger budget than you allow an agent."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: agent
+    type: string
+localizations:
+  en: "{agent} asks for a larger budget than you allow an agent."
