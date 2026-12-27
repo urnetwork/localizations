@@ -1,0 +1,16 @@
+description: "The page “Change plan”, opened from the compute balance (T7 in DESIGN-UI.md): a network pays for one compute plan a month (Compute Mini, Compute Pro or Compute Ultra), and this is where a person changes to another one. After a change was made while the month’s renewal was being charged: that renewal is still the old plan’s, so the new plan starts a month later. {plan}, {next} and {other} are plans’ names, {date} is a day and {price} an amount with its currency."
+source: "{next} starts on {date}. Nothing was charged. A renewal was already under way, so this holds from the one after it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: next
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "{next} starts on {date}. Nothing was charged. A renewal was already under way, so this holds from the one after it."

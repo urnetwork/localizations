@@ -1,0 +1,10 @@
+description: "The card for this device's first approval key, where this is the person's only device and they have no recovery code. The text in place of the usual one."
+source: "This is your only device. Make a recovery code first, so that you can get back in if you lose it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "This is your only device. Make a recovery code first, so that you can get back in if you lose it."

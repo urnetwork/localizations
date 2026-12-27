@@ -1,0 +1,14 @@
+description: "The move page, before the yes: how long it takes, such as 20 minutes."
+source: "It takes about {duration}, and you can use everything meanwhile. Near the end, changes wait until it’s done."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: duration
+    type: string
+localizations:
+  en: "It takes about {duration}, and you can use everything meanwhile. Near the end, changes wait until it’s done."

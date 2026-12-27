@@ -1,7 +1,12 @@
-description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On a program's row, where its agents run: this phone or tablet."
+description: "Android Bot Programs (T13 in DESIGN-UI.md), the list of every program the person's agents run; a program is a set of agents with a goal and a schedule, keep it as in bot_programs_title. On a program's row, where its agents run: the device in hand. Also a choice in the form of a new run (programs_run_where)."
 source: "This device"
 platforms:
   - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "هذا الجهاز"
   cs: "Toto zařízení"

@@ -1,0 +1,14 @@
+description: "Writing an email in the Burner tab, in the five-tab app. Burner, a product name, is the app's private email and password manager. A category is one email address with the logins of the sites that use it. Under the address that the message comes from, when the person answers from a category's address: the sender sees that address and not the person's own. {address} is the category's address."
+source: "Sent from {address}. Your own address isn’t shown."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "Sent from {address}. Your own address isn’t shown."

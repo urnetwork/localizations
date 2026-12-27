@@ -1,0 +1,14 @@
+description: "Why something about a network name was not done."
+source: "Too many tries. Try again after {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Too many tries. Try again after {date}."

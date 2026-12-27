@@ -1,0 +1,11 @@
+description: "The page “Change plan”, opened from the compute balance (T7 in DESIGN-UI.md): a network pays for one compute plan a month (Compute Mini, Compute Pro or Compute Ultra), and this is where a person changes to another one. Google Play asks somebody else first, as a parent. Google Play is a name; keep it."
+source: "Google Play waits for someone’s approval of this change."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Google Play waits for someone’s approval of this change."

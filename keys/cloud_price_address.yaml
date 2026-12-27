@@ -1,0 +1,11 @@
+description: "As cloud_price_boot_disk: the machine's public IP address."
+source: "Public address"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Public address"

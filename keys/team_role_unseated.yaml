@@ -1,0 +1,40 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): devices the change lets read a repo that cannot be given its key yet."
+source: "Devices waiting without a key for {repo}: {count}"
+platforms:
+  - android
+placeholders:
+  - name: repo
+    type: string
+  - name: count
+    type: int
+localizations:
+  ar: "الأجهزة المنتظرة بلا مفتاح لـ {repo}: {count}"
+  cs: "Zařízení čekající bez klíče k {repo}: {count}"
+  de: "Geräte, die ohne Schlüssel auf {repo} warten: {count}"
+  el: "Συσκευές που περιμένουν χωρίς κλειδί για το {repo}: {count}"
+  en: "Devices waiting without a key for {repo}: {count}"
+  es: "Dispositivos que esperan sin clave para {repo}: {count}"
+  es-419: "Dispositivos que esperan sin clave para {repo}: {count}"
+  es-MX: "Dispositivos que esperan sin clave para {repo}: {count}"
+  fa: "دستگاه‌هایی که بدون کلید برای {repo} منتظرند: {count}"
+  fr: "Appareils en attente d’une clé pour {repo} : {count}"
+  he: "מכשירים שממתינים בלי מפתח ל-{repo}: {count}"
+  hi: "{repo} की कुंजी के बिना इंतज़ार कर रहे डिवाइस: {count}"
+  id: "Perangkat yang menunggu tanpa kunci untuk {repo}: {count}"
+  it: "Dispositivi in attesa senza chiave per {repo}: {count}"
+  ja: "{repo} の鍵がないまま待っているデバイス：{count}"
+  ko: "{repo}의 키 없이 기다리는 기기: {count}"
+  nl: "Apparaten die zonder sleutel wachten op {repo}: {count}"
+  pl: "Urządzenia czekające bez klucza do {repo}: {count}"
+  pt: "Dispositivos à espera sem chave para {repo}: {count}"
+  pt-BR: "Dispositivos esperando sem chave para {repo}: {count}"
+  pt-PT: "Dispositivos à espera sem chave para {repo}: {count}"
+  ru: "Устройства, ожидающие без ключа к {repo}: {count}"
+  sv: "Enheter som väntar utan nyckel till {repo}: {count}"
+  sw: "Vifaa vinavyosubiri bila ufunguo wa {repo}: {count}"
+  th: "อุปกรณ์ที่รอโดยไม่มีคีย์ของ {repo}: {count}"
+  tr: "{repo} için anahtarsız bekleyen cihazlar: {count}"
+  uk: "Пристрої, що чекають без ключа до {repo}: {count}"
+  vi: "Thiết bị đang chờ mà chưa có khóa cho {repo}: {count}"
+  zh: "没有 {repo} 密钥而等待的设备：{count}"
+  zh-HK: "沒有 {repo} 密鑰而等待的裝置：{count}"

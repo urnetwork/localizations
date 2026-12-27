@@ -1,0 +1,11 @@
+description: "A session of an AI agent that goes on, in the Bot tab or on another device (T25 in DESIGN-UI.md). Stop this job or Take back did nothing: the device where the session runs wasn't reached."
+source: "The other device wasn’t reached. Nothing changed."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "The other device wasn’t reached. Nothing changed."

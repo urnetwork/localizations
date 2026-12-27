@@ -1,0 +1,16 @@
+description: "The approval of a new device that is a web browser, shown before the button that approves, below approval_note_does_admit_browser. Approving also removes one browser of the reader that was not used for a long time. Signs out: the browser loses its access, as a device that is removed does; it can be let in again. {device} is the name of that browser, {day} is a day as the app writes one, with no time of day."
+source: "This also signs out {device}, last used on {day}."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: day
+    type: string
+localizations:
+  en: "This also signs out {device}, last used on {day}."

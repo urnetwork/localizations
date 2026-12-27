@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": the file that came was not the one the app expects, so it was thrown away"
+source: "What arrived wasn’t the right file, so it was deleted."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "What arrived wasn’t the right file, so it was deleted."
