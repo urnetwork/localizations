@@ -1,0 +1,14 @@
+description: "Settings > Agents > Assistants: assistants outside URnetwork, such as Claude and ChatGPT, that the person lets use their network through a computer of theirs. This computer's state: for 15 minutes it takes requests of new assistants. {time} is a time of day. The address is below it, with a Copy button. A connector is what Claude and ChatGPT call it; an MCP server is what others call it."
+source: "Taking new assistants until {time}. Add this address to your assistant as a connector, also called an MCP server, and sign in there. Then approve it here."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Taking new assistants until {time}. Add this address to your assistant as a connector, also called an MCP server, and sign in there. Then approve it here."
