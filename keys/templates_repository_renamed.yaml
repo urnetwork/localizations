@@ -1,0 +1,14 @@
+description: "New from template (T51 in DESIGN-UI.md), the form for one template. The person asked for the plan and there is none for the repository they typed; this says why, under the repository’s field, and a button or another repository is the way on. The repository was renamed or moved on its git host. name is its owner and name there, as in acme/api."
+source: "Its host calls this repository {name} now."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Its host calls this repository {name} now."

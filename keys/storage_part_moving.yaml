@@ -1,0 +1,14 @@
+description: "Title of a move that a member’s device makes by itself after the network’s storage went to {device}."
+source: "Your own passwords, mail and sessions are moving to {device}, where the network’s storage is now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your own passwords, mail and sessions are moving to {device}, where the network’s storage is now."

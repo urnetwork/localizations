@@ -1,0 +1,14 @@
+description: "After storage_stays_people and storage_stays_devices, once a plan has ended: the day on which URnetwork deletes the folders that are still there, such as 27 March."
+source: "URnetwork deletes what’s still there on {date}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "URnetwork deletes what’s still there on {date}."
