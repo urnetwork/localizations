@@ -1,0 +1,14 @@
+description: "A repository's page \"Rules for folders\" (who can change files in which folders). The question before a rule goes. {name} is a person, role or device."
+source: "Take away the rule for {name}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Take away the rule for {name}?"
