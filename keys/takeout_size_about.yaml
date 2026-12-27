@@ -1,0 +1,14 @@
+description: "Account > Storage, Take everything out (takeout_title): how large a part or the whole copy is, where it is known only roughly."
+source: "About {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "About {size}"
