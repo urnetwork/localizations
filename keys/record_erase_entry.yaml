@@ -1,0 +1,14 @@
+description: "Erasing from the record (owner decision 1614), a page of Privacy that is also opened from a session's and a message's menu. The record is what the person's own devices keep of everything their AI agents did: sessions, which are conversations, with messages, files and tool calls. A row for an ID that the person typed. {id} is that ID, which is never translated."
+source: "Entry {id}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: id
+    type: string
+localizations:
+  en: "Entry {id}"
