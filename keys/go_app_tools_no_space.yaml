@@ -2,7 +2,6 @@ description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in t
 source: "The Go compiler needs {size} of free space on this device."
 platforms:
   - android
-table: Sidecar
 placeholders:
   - name: size
     type: string
