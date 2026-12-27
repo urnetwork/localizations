@@ -1,0 +1,14 @@
+description: "The Bot tab's file page for a file that isn't plain text (T43 to T46 in DESIGN-UI.md): the save button for a picture of a kind that can't be written here: it is saved as a new file beside the original. {name} is the new file's name."
+source: "Save as {name}"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Save as {name}"
