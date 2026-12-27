@@ -1,0 +1,18 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The sheet that asks, over the people’s names: they left the group at the provider earlier and still have the role."
+source: "{count} people left the group earlier. They lose the role at once:"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} person left the group earlier. They lose the role at once:"
+    other: "{count} people left the group earlier. They lose the role at once:"
