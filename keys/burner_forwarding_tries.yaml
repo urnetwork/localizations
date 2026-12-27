@@ -1,0 +1,14 @@
+description: "The page Forwarding of the Burner tab, in the five-tab app: new email to the addresses that the person chose also goes to one address outside their network. Burner, a product name, is the app's private email and password manager. Under the field for the code, after a wrong one: how many more can be entered."
+source: "Tries left: {count}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Tries left: {count}"
