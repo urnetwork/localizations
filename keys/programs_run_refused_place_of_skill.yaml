@@ -1,0 +1,14 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The person chose an enclave that a skill they installed has for itself. No other program runs there. place is the enclave’s name."
+source: "{place} belongs to a skill and runs nothing else. Choose another place."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: place
+    type: string
+localizations:
+  en: "{place} belongs to a skill and runs nothing else. Choose another place."

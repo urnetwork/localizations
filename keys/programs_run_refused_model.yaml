@@ -1,0 +1,16 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The person’s own rules for models, or their plan, don’t allow the model that an agent is to use. agent is the agent’s name, model the model’s."
+source: "Your rules or your plan don’t let {agent} use {model}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: agent
+    type: string
+  - name: model
+    type: string
+localizations:
+  en: "Your rules or your plan don’t let {agent} use {model}."
