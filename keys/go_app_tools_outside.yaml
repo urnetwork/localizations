@@ -3,7 +3,6 @@ source: "This gets the Go compiler from URnetwork: {size}. F-Droid doesn’t che
 platforms:
   - apple
   - android
-table: Sidecar
 placeholders:
   - name: size
     type: string

@@ -1,0 +1,11 @@
+description: "A program’s page (T14 in DESIGN-UI.md), of a program that is a skill installed from a repository. Such a program runs in an enclave of its own and isn’t started with a form; the button stands where the others have Run, and opens the page where the person talks to it."
+source: "Open and talk to it"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Open and talk to it"

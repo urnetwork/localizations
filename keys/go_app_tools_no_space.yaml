@@ -3,7 +3,6 @@ source: "The Go compiler needs {size} of free space on this device."
 platforms:
   - apple
   - android
-table: Sidecar
 placeholders:
   - name: size
     type: string
