@@ -1,0 +1,38 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): the team's own tests of its rules stop the save."
+source: "This can’t be saved: {count} of the team’s tests of its access rules would fail."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "يتعذّر الحفظ. اختبارات الفريق لقواعد وصوله التي ستفشل: {count}."
+  cs: "Nelze uložit. Testy pravidel přístupu týmu, které by neprošly: {count}."
+  de: "Das kann nicht gespeichert werden: {count} der Tests des Teams für seine Zugriffsregeln würden fehlschlagen."
+  el: "Δεν γίνεται αποθήκευση. Δοκιμές των κανόνων πρόσβασης της ομάδας που θα αποτύγχαναν: {count}."
+  en: "This can’t be saved: {count} of the team’s tests of its access rules would fail."
+  es: "No se puede guardar: fallarían {count} de las pruebas del equipo sobre sus reglas de acceso."
+  es-419: "No se puede guardar: fallarían {count} de las pruebas del equipo sobre sus reglas de acceso."
+  es-MX: "No se puede guardar: fallarían {count} de las pruebas del equipo sobre sus reglas de acceso."
+  fa: "ذخیره ممکن نیست: {count} آزمون تیم برای قواعد دسترسی‌اش ناموفق می‌شود."
+  fr: "Enregistrement impossible : {count} des tests de l’équipe sur ses règles d’accès échoueraient."
+  he: "אי אפשר לשמור: {count} מהבדיקות של הצוות לכללי הגישה שלו ייכשלו."
+  hi: "इसे सहेजा नहीं जा सकता: एक्सेस के नियमों पर टीम की {count} जाँचें विफल होंगी।"
+  id: "Tidak dapat disimpan: {count} pengujian tim atas aturan aksesnya akan gagal."
+  it: "Impossibile salvare: {count} dei test del team sulle sue regole di accesso fallirebbero."
+  ja: "保存できません。チームのアクセスルールのテストのうち {count} 件が失敗します。"
+  ko: "저장할 수 없습니다. 팀의 액세스 규칙 테스트 중 {count}개가 실패합니다."
+  nl: "Dit kan niet worden opgeslagen: {count} van de tests van het team voor de toegangsregels zouden mislukken."
+  pl: "Nie można zapisać: testy reguł dostępu zespołu, które by się nie powiodły: {count}."
+  pt: "Não é possível guardar: {count} dos testes da equipa às suas regras de acesso falhariam."
+  pt-BR: "Não é possível salvar: {count} dos testes da equipe sobre suas regras de acesso falhariam."
+  pt-PT: "Não é possível guardar: {count} dos testes da equipa às suas regras de acesso falhariam."
+  ru: "Сохранить нельзя. Тесты правил доступа команды, которые не прошли бы: {count}."
+  sv: "Det går inte att spara: {count} av teamets tester av åtkomstreglerna skulle misslyckas."
+  sw: "Haiwezi kuhifadhiwa: majaribio {count} ya timu ya kanuni zake za ufikiaji yangeshindwa."
+  th: "บันทึกไม่ได้: การทดสอบกฎการเข้าถึงของทีม {count} รายการจะไม่ผ่าน"
+  tr: "Kaydedilemez: ekibin erişim kuralı testlerinden {count} tanesi başarısız olurdu."
+  uk: "Зберегти не можна. Тести правил доступу команди, які не пройшли б: {count}."
+  vi: "Không thể lưu: {count} bài kiểm tra quy tắc truy cập của nhóm sẽ không đạt."
+  zh: "无法保存：团队的访问规则测试中有 {count} 项会失败。"
+  zh-HK: "無法儲存：團隊的存取規則測試中有 {count} 項會失敗。"

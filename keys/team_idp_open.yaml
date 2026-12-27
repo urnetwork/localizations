@@ -1,0 +1,38 @@
+description: "Android, the Team page: what the removal of an identity provider does. The first people are named below it. The provider may have shut some of them out before; only the Owner can now remove those."
+source: "People whose access stays open without it: {count}. Remove anyone it had already shut out."
+platforms:
+  - android
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "الأشخاص الذين يبقى وصولهم مفتوحًا من دونه: {count}. أزِل كل من كان الموفّر قد منعه من قبل."
+  cs: "Lidé, kterým bez něj zůstane přístup otevřený: {count}. Odeberte každého, komu ho už dříve ukončil."
+  de: "Personen, deren Zugang ohne ihn offen bleibt: {count}. Entferne alle, die er bereits ausgesperrt hatte."
+  el: "Άτομα των οποίων η πρόσβαση μένει ανοιχτή χωρίς αυτόν: {count}. Καταργήστε όποιον είχε ήδη αποκλείσει."
+  en: "People whose access stays open without it: {count}. Remove anyone it had already shut out."
+  es: "Personas cuyo acceso sigue abierto sin él: {count}. Quita a quien el proveedor ya había dejado fuera."
+  es-419: "Personas cuyo acceso sigue abierto sin él: {count}. Quita a quien el proveedor ya había dejado fuera."
+  es-MX: "Personas cuyo acceso sigue abierto sin él: {count}. Quita a quien el proveedor ya había dejado fuera."
+  fa: "افرادی که دسترسی‌شان بدون آن باز می‌ماند: {count}. هر کسی را که ارائه‌دهنده پیش‌تر دسترسی‌اش را بسته بود حذف کنید."
+  fr: "Personnes dont l’accès reste ouvert sans lui : {count}. Retirez toutes celles qu’il avait déjà exclues."
+  he: "אנשים שהגישה שלהם נשארת פתוחה בלעדיו: {count}. יש להסיר את כל מי שהספק כבר חסם."
+  hi: "जिन लोगों का ऐक्सेस इसके बिना खुला रहेगा: {count}। जिन्हें यह पहले ही बाहर कर चुका था, उन्हें हटाएँ।"
+  id: "Orang yang aksesnya tetap terbuka tanpanya: {count}. Hapus siapa pun yang sudah dikeluarkan oleh penyedia itu."
+  it: "Persone il cui accesso resta aperto senza di esso: {count}. Rimuovi chi era già stato escluso dal provider."
+  ja: "削除後もアクセスが開いたままになる人: {count}。プロバイダーがすでに締め出していた人は削除してください。"
+  ko: "제거 후에도 액세스가 열려 있는 사람: {count}. 공급자가 이미 차단했던 사람은 제거하세요."
+  nl: "Personen van wie de toegang zonder deze provider open blijft: {count}. Verwijder iedereen die de provider al had buitengesloten."
+  pl: "Osoby, których dostęp pozostanie bez niego otwarty: {count}. Usuń każdego, komu dostawca już wcześniej zamknął dostęp."
+  pt: "Pessoas cujo acesso continua aberto sem ele: {count}. Remova quem o provedor já tinha excluído."
+  pt-BR: "Pessoas cujo acesso continua aberto sem ele: {count}. Remova quem o provedor já havia bloqueado."
+  pt-PT: "Pessoas cujo acesso continua aberto sem ele: {count}. Remova quem o fornecedor já tinha excluído."
+  ru: "Люди, чей доступ останется открытым без него: {count}. Удалите тех, кому он уже закрыл доступ."
+  sv: "Personer vars åtkomst förblir öppen utan den: {count}. Ta bort alla som leverantören redan hade stängt ute."
+  sw: "Watu ambao ufikiaji wao unabaki wazi bila yeye: {count}. Mwondoe yeyote ambaye mtoa huduma alikuwa tayari amemfungia nje."
+  th: "คนที่ยังเข้าถึงได้ต่อไปเมื่อไม่มีผู้ให้บริการนี้: {count} นำทุกคนที่ผู้ให้บริการเคยปิดกั้นไว้แล้วออก"
+  tr: "Sağlayıcı olmadan erişimi açık kalan kişiler: {count}. Sağlayıcının daha önce erişimini kapattığı herkesi kaldırın."
+  uk: "Люди, чий доступ залишиться відкритим без нього: {count}. Вилучіть тих, кому він уже закрив доступ."
+  vi: "Những người vẫn còn quyền truy cập khi không có nhà cung cấp này: {count}. Hãy xóa bất kỳ ai đã bị nhà cung cấp chặn trước đó."
+  zh: "移除后访问权限仍然开放的人员：{count}。请移除该提供商此前已禁止访问的人员。"
+  zh-HK: "移除後存取權限仍然開放的人員：{count}。請移除該提供者先前已禁止存取的人員。"

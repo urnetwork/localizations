@@ -1,0 +1,38 @@
+description: "The Support tab's settings for the person's AI agents. Under the switch the support_automatic key names, while it is on: the day it turns itself off."
+source: "On until {date}"
+platforms:
+  - android
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "مفعّل حتى {date}"
+  cs: "Zapnuto do {date}"
+  de: "Aktiv bis {date}"
+  el: "Ενεργό έως {date}"
+  en: "On until {date}"
+  es: "Activado hasta el {date}"
+  es-419: "Activado hasta el {date}"
+  es-MX: "Activado hasta el {date}"
+  fa: "روشن تا {date}"
+  fr: "Activé jusqu’au {date}"
+  he: "פעיל עד {date}"
+  hi: "{date} तक चालू"
+  id: "Aktif hingga {date}"
+  it: "Attivo fino al {date}"
+  ja: "{date}までオン"
+  ko: "{date}까지 켜짐"
+  nl: "Aan tot {date}"
+  pl: "Włączone do {date}"
+  pt: "Ativado até {date}"
+  pt-BR: "Ativado até {date}"
+  pt-PT: "Ativado até {date}"
+  ru: "Включено до {date}"
+  sv: "På till {date}"
+  sw: "Imewashwa hadi {date}"
+  th: "เปิดจนถึง {date}"
+  tr: "{date} tarihine kadar açık"
+  uk: "Увімкнено до {date}"
+  vi: "Bật đến {date}"
+  zh: "开启至 {date}"
+  zh-HK: "開啟至 {date}"

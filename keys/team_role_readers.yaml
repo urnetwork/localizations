@@ -1,0 +1,42 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): how many devices may read a repo from the change on, and how many no longer may."
+source: "Readers of {repo}: {added} added, {removed} removed"
+platforms:
+  - android
+placeholders:
+  - name: repo
+    type: string
+  - name: added
+    type: int
+  - name: removed
+    type: int
+localizations:
+  ar: "قرّاء {repo}: أُضيف {added}، وأُزيل {removed}"
+  cs: "Čtenáři {repo}: přidáno {added}, odebráno {removed}"
+  de: "Leser von {repo}: {added} hinzugefügt, {removed} entfernt"
+  el: "Αναγνώστες του {repo}: προστέθηκαν {added}, αφαιρέθηκαν {removed}"
+  en: "Readers of {repo}: {added} added, {removed} removed"
+  es: "Lectores de {repo}: {added} añadidos, {removed} quitados"
+  es-419: "Lectores de {repo}: {added} añadidos, {removed} quitados"
+  es-MX: "Lectores de {repo}: {added} añadidos, {removed} quitados"
+  fa: "خوانندگان {repo}: {added} افزوده، {removed} برداشته"
+  fr: "Lecteurs de {repo} : {added} ajoutés, {removed} retirés"
+  he: "קוראים של {repo}: {added} נוספו, {removed} הוסרו"
+  hi: "{repo} के पाठक: {added} जोड़े गए, {removed} हटाए गए"
+  id: "Pembaca {repo}: {added} ditambahkan, {removed} dihapus"
+  it: "Lettori di {repo}: {added} aggiunti, {removed} rimossi"
+  ja: "{repo} の閲覧者：追加 {added}、削除 {removed}"
+  ko: "{repo}을(를) 읽는 기기: {added}개 추가, {removed}개 제거"
+  nl: "Lezers van {repo}: {added} toegevoegd, {removed} verwijderd"
+  pl: "Czytelnicy {repo}: dodani {added}, usunięci {removed}"
+  pt: "Leitores de {repo}: {added} adicionados, {removed} removidos"
+  pt-BR: "Leitores de {repo}: {added} adicionados, {removed} removidos"
+  pt-PT: "Leitores de {repo}: {added} adicionados, {removed} removidos"
+  ru: "Читатели {repo}: добавлено {added}, удалено {removed}"
+  sv: "Läsare av {repo}: {added} tillagda, {removed} borttagna"
+  sw: "Wasomaji wa {repo}: {added} wameongezwa, {removed} wameondolewa"
+  th: "ผู้อ่าน {repo}: เพิ่ม {added} นำออก {removed}"
+  tr: "{repo} okuyucuları: {added} eklendi, {removed} kaldırıldı"
+  uk: "Читачі {repo}: додано {added}, вилучено {removed}"
+  vi: "Người đọc {repo}: thêm {added}, gỡ {removed}"
+  zh: "{repo} 的读取者：新增 {added} 个，移除 {removed} 个"
+  zh-HK: "{repo} 的讀取者：新增 {added} 個，移除 {removed} 個"
