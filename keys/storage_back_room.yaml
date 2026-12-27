@@ -1,0 +1,16 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. In place of the button's use where the storage is too small"
+source: "Needs {size}. {free} is free."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+  - name: free
+    type: string
+localizations:
+  en: "Needs {size}. {free} is free."

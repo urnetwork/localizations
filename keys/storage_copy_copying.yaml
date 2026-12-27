@@ -1,0 +1,16 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. Beside a device, two sizes"
+source: "Copying, {done} of {total}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: done
+    type: string
+  - name: total
+    type: string
+localizations:
+  en: "Copying, {done} of {total}"

@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores."
+source: "Your network’s storage is on {device} now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your network’s storage is on {device} now."

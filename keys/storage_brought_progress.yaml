@@ -1,0 +1,16 @@
+description: "What comes into the network's storage, a line each, on Bring this device's files in and Bring files back. Beside the bar, two sizes: 1.2 GB of 3 GB"
+source: "{done} of {total}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: done
+    type: string
+  - name: total
+    type: string
+localizations:
+  en: "{done} of {total}"

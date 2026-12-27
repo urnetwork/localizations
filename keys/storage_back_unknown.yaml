@@ -1,0 +1,18 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts."
+source: "{count} things were made by a newer app and stay out. Update this app to bring them back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} thing was made by a newer app and stays out. Update this app to bring it back."
+    other: "{count} things were made by a newer app and stay out. Update this app to bring them back."

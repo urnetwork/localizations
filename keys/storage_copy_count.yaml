@@ -1,0 +1,18 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. On the row"
+source: "{count} full copies"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} full copy"
+    other: "{count} full copies"
