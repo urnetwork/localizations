@@ -1,0 +1,11 @@
+description: "ur.io, the Bot tab's file page of a PDF: which page of the file is chosen. Both values are numbers."
+source: "Page {number} of {count}"
+platforms:
+  - site
+placeholders:
+  - name: number
+    type: int
+  - name: count
+    type: int
+localizations:
+  en: "Page {number} of {count}"

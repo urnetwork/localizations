@@ -1,5 +1,5 @@
-description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The sheet that asks, over the people’s names: they left the group at the provider earlier and still have the role."
-source: "{count} people left the group earlier. They lose the role at once:"
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): roles that follow a group at the company’s sign-in provider. The sheet that asks, over the people’s names: they left the group at the provider earlier and still have the role. Under the name of one who keeps it for some hours stands team_groups_keys_until."
+source: "{count} people left the group earlier. They lose the role:"
 platforms:
   - android
   - apple
@@ -14,5 +14,5 @@ plurals:
   select: count
 localizations:
   en:
-    one: "{count} person left the group earlier. They lose the role at once:"
-    other: "{count} people left the group earlier. They lose the role at once:"
+    one: "{count} person left the group earlier. They lose the role:"
+    other: "{count} people left the group earlier. They lose the role:"
