@@ -11,4 +11,19 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "مفعّلة لهذا الجهاز حتى {date}"
+  cs: "Pro toto zařízení zapnuto do {date}"
+  de: "Für dieses Gerät eingeschaltet bis {date}"
+  el: "Ενεργή για αυτή τη συσκευή έως {date}"
   en: "On for this device until {date}"
+  es: "Activo para este dispositivo hasta el {date}"
+  es-419: "Activo para este dispositivo hasta el {date}"
+  es-MX: "Activo para este dispositivo hasta el {date}"
+  fa: "برای این دستگاه تا {date} روشن"
+  fr: "Activé pour cet appareil jusqu’au {date}"
+  he: "מופעל במכשיר הזה עד {date}"
+  hi: "इस डिवाइस के लिए {date} तक चालू"
+  id: "Aktif untuk perangkat ini hingga {date}"
+  it: "Attiva per questo dispositivo fino al {date}"
+  ja: "このデバイスで{date}までオン"
+  ko: "이 기기에서 {date}까지 켜짐"

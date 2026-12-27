@@ -11,4 +11,19 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "المستخدم منذ {date}"
+  cs: "Využito od {date}"
+  de: "Verbraucht seit {date}"
+  el: "Χρησιμοποιήθηκαν από {date}"
   en: "Used since {date}"
+  es: "Usado desde el {date}"
+  es-419: "Usado desde el {date}"
+  es-MX: "Usado desde el {date}"
+  fa: "مصرف از {date}"
+  fr: "Utilisé depuis le {date}"
+  he: "שימוש מאז {date}"
+  hi: "{date} से इस्तेमाल"
+  id: "Terpakai sejak {date}"
+  it: "Usato dal {date}"
+  ja: "{date}以降の使用量"
+  ko: "{date}부터 사용량"

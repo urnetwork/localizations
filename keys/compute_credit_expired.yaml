@@ -11,4 +11,19 @@ placeholders:
   - name: amount
     type: string
 localizations:
+  ar: "انتهت صلاحية {amount}"
+  cs: "Propadlo {amount}"
+  de: "{amount} verfallen"
+  el: "Έληξαν {amount}"
   en: "{amount} expired"
+  es: "{amount} caducados"
+  es-419: "{amount} vencidos"
+  es-MX: "{amount} vencidos"
+  fa: "{amount} منقضی شد"
+  fr: "{amount} expirés"
+  he: "{amount} פגו"
+  hi: "{amount} की अवधि खत्म"
+  id: "{amount} kedaluwarsa"
+  it: "{amount} scaduti"
+  ja: "{amount} が期限切れ"
+  ko: "{amount} 만료됨"

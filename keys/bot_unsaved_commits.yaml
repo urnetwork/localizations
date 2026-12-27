@@ -8,6 +8,26 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "كل الإيداعات مُرسلة."
+    one: "لم يُرسل إيداع واحد إلى المستودع البعيد. اطلب من الوكيل إرساله."
+    two: "لم يُرسل إيداعان إلى المستودع البعيد. اطلب من الوكيل إرسالهما."
+    few: "لم تُرسل {count} إيداعات إلى المستودع البعيد. اطلب من الوكيل إرسالها."
+    many: "لم يُرسل {count} إيداعًا إلى المستودع البعيد. اطلب من الوكيل إرسالها."
+    other: "لم يُرسل {count} إيداع إلى المستودع البعيد. اطلب من الوكيل إرسالها."
+  de:
+    one: "{count} Commit ist nicht gepusht. Bitte den Agenten, ihn zu pushen."
+    other: "{count} Commits sind nicht gepusht. Bitte den Agenten, sie zu pushen."
   en:
     one: "{count} commit isn’t pushed. Ask the agent to push it."
     other: "{count} commits aren’t pushed. Ask the agent to push them."
+  es:
+    one: "{count} commit no se ha enviado al repositorio remoto. Pide al agente que haga push."
+    other: "{count} commits no se han enviado al repositorio remoto. Pide al agente que haga push."
+  ru:
+    one: "{count} коммит не отправлен. Попросите агента отправить его."
+    few: "{count} коммита не отправлены. Попросите агента отправить их."
+    many: "{count} коммитов не отправлены. Попросите агента отправить их."
+    other: "{count} коммита не отправлены. Попросите агента отправить их."
+  zh:
+    other: "有 {count} 个提交尚未推送。请让智能体推送。"

@@ -11,4 +11,19 @@ placeholders:
   - name: count
     type: int
 localizations:
+  ar: "لا أحداث خلال الأيام القادمة (عددها {count})"
+  cs: "Žádné události v příštích {count} dnech"
+  de: "Keine Termine in den nächsten {count} Tagen"
+  el: "Κανένα συμβάν τις επόμενες {count} ημέρες"
   en: "No events in the next {count} days"
+  es: "No hay eventos en los próximos {count} días"
+  es-419: "No hay eventos en los próximos {count} días"
+  es-MX: "No hay eventos en los próximos {count} días"
+  fa: "در {count} روز آینده رویدادی نیست"
+  fr: "Aucun événement dans les {count} prochains jours"
+  he: "אין אירועים ב-{count} הימים הקרובים"
+  hi: "अगले {count} दिनों में कोई इवेंट नहीं"
+  id: "Tidak ada acara dalam {count} hari ke depan"
+  it: "Nessun evento nei prossimi {count} giorni"
+  ja: "今後 {count} 日間に予定はありません"
+  ko: "앞으로 {count}일 동안 일정 없음"

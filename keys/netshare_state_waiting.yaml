@@ -11,4 +11,19 @@ placeholders:
   - name: network
     type: string
 localizations:
+  ar: "بانتظار أن تشغّلها {network}"
+  cs: "Čeká se, až to {network} zapne"
+  de: "Wartet, bis {network} die Freigabe einschaltet"
+  el: "Αναμονή για ενεργοποίηση από: {network}"
   en: "Waiting for {network} to turn it on"
+  es: "Esperando a que {network} lo active"
+  es-419: "Esperando a que {network} lo active"
+  es-MX: "Esperando a que {network} lo active"
+  fa: "در انتظار روشن شدن آن از سوی {network}"
+  fr: "En attente de l’activation par {network}"
+  he: "בהמתנה להפעלה על ידי {network}"
+  hi: "{network} के चालू करने का इंतज़ार है"
+  id: "Menunggu {network} mengaktifkannya"
+  it: "In attesa che {network} la attivi"
+  ja: "{network} がオンにするのを待っています"
+  ko: "{network}에서 켜기를 기다리는 중"

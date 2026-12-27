@@ -3,4 +3,19 @@ source: "The key file can’t be read. The file and its folder must be yours and
 platforms:
   - linux
 localizations:
+  ar: "لا يمكن قراءة ملف المفتاح. يجب أن يكون الملف ومجلده ملكك ومغلقين أمام المستخدمين الآخرين (الوضعان 0600 و0700)."
+  cs: "Soubor s klíčem nelze přečíst. Soubor i jeho složka musí patřit vám a být uzavřené pro ostatní uživatele (režimy 0600 a 0700)."
+  de: "Die Schlüsseldatei kann nicht gelesen werden. Die Datei und ihr Ordner müssen dir gehören und für andere Benutzer gesperrt sein (Modi 0600 und 0700)."
+  el: "Το αρχείο κλειδιού δεν μπορεί να διαβαστεί. Το αρχείο και ο φάκελός του πρέπει να είναι δικά σας και κλειστά για άλλους χρήστες (δικαιώματα 0600 και 0700)."
   en: "The key file can’t be read. The file and its folder must be yours and closed to other users (modes 0600 and 0700)."
+  es: "El archivo de clave no se puede leer. El archivo y su carpeta deben ser tuyos y estar cerrados para otros usuarios (modos 0600 y 0700)."
+  es-419: "El archivo de clave no se puede leer. El archivo y su carpeta deben ser tuyos y estar cerrados para otros usuarios (modos 0600 y 0700)."
+  es-MX: "El archivo de clave no se puede leer. El archivo y su carpeta deben ser tuyos y estar cerrados para otros usuarios (modos 0600 y 0700)."
+  fa: "فایل کلید خوانده نمی‌شود. فایل و پوشهٔ آن باید مال شما و برای کاربران دیگر بسته باشد (حالت‌های 0600 و 0700)."
+  fr: "Le fichier de clé ne peut pas être lu. Le fichier et son dossier doivent vous appartenir et être fermés aux autres utilisateurs (modes 0600 et 0700)."
+  he: "אי אפשר לקרוא את קובץ המפתח. הקובץ והתיקייה שלו חייבים להיות שלכם וסגורים למשתמשים אחרים (הרשאות 0600 ו-0700)."
+  hi: "कुंजी फ़ाइल पढ़ी नहीं जा सकती। फ़ाइल और उसका फ़ोल्डर आपके होने चाहिए और दूसरे उपयोगकर्ताओं के लिए बंद होने चाहिए (मोड 0600 और 0700)।"
+  id: "File kunci tidak dapat dibaca. File itu dan foldernya harus milik Anda dan tertutup bagi pengguna lain (mode 0600 dan 0700)."
+  it: "Impossibile leggere il file della chiave. Il file e la sua cartella devono essere tuoi e chiusi agli altri utenti (modi 0600 e 0700)."
+  ja: "鍵ファイルを読み取れません。ファイルとそのフォルダーは、あなたが所有し、ほかのユーザーがアクセスできないようにする必要があります (モード 0600 と 0700)。"
+  ko: "키 파일을 읽을 수 없습니다. 파일과 폴더는 본인 소유여야 하고 다른 사용자에게 닫혀 있어야 합니다(모드 0600 및 0700)."

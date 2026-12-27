@@ -11,4 +11,19 @@ placeholders:
   - name: name
     type: string
 localizations:
+  ar: "لم يصل رد بشأن {name}. تعرض القائمة ما إذا كان قد تغيّر."
+  cs: "Pro {name} nepřišla žádná odpověď. Seznam ukazuje, zda se něco změnilo."
+  de: "Für {name} kam keine Antwort. Die Liste zeigt, ob sich etwas geändert hat."
+  el: "Δεν ήρθε απάντηση για: {name}. Η λίστα δείχνει αν άλλαξε κάτι."
   en: "No answer came for {name}. The list shows whether it was changed."
+  es: "No ha llegado respuesta sobre {name}. La lista muestra si se ha cambiado."
+  es-419: "No llegó respuesta sobre {name}. La lista muestra si cambió."
+  es-MX: "No llegó respuesta sobre {name}. La lista muestra si cambió."
+  fa: "برای {name} پاسخی نرسید. فهرست نشان می‌دهد که تغییر کرده است یا نه."
+  fr: "Aucune réponse pour {name}. La liste indique si une modification a eu lieu."
+  he: "לא התקבלה תשובה לגבי {name}. הרשימה מראה אם משהו השתנה."
+  hi: "{name} के लिए कोई जवाब नहीं आया। सूची में दिखेगा कि बदलाव हुआ या नहीं।"
+  id: "Tidak ada jawaban untuk {name}. Daftar menunjukkan apakah ada yang berubah."
+  it: "Nessuna risposta per {name}. L’elenco mostra se è stato modificato."
+  ja: "{name} について応答がありませんでした。変更されたかどうかはリストで確認できます。"
+  ko: "{name}에 대한 응답이 없습니다. 변경되었는지는 목록에서 확인할 수 있습니다."

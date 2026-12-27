@@ -11,4 +11,19 @@ placeholders:
   - name: amount
     type: string
 localizations:
+  ar: "يبقى {amount} في الرصيد لأنه قيد الاستخدام أو محجوز. لا يمكن استرداد أي رصيد إلا مرة واحدة، لذلك لن يمكن استرداد هذا الجزء لاحقًا."
+  cs: "{amount} zůstane v zůstatku, protože se používá nebo je vyhrazeno. Kredit lze vrátit jen jednou, takže tuto část už později vrátit nepůjde."
+  de: "{amount} bleiben im Guthaben, weil sie in Verwendung oder zurückgelegt sind. Ein Kauf kann nur einmal erstattet werden, dieser Teil also auch später nicht."
+  el: "{amount} μένουν στο υπόλοιπο, επειδή είναι σε χρήση ή δεσμευμένα. Μια πίστωση μπορεί να επιστραφεί μόνο μία φορά, οπότε αυτό το μέρος δεν θα μπορεί να επιστραφεί αργότερα."
   en: "{amount} stays in the balance, because it’s in use or set aside. A credit can be refunded only once, so this part can’t be refunded later."
+  es: "{amount} se quedan en el saldo porque están en uso o apartados. Un crédito solo se puede reembolsar una vez, así que esta parte no se podrá reembolsar más tarde."
+  es-419: "{amount} se quedan en el saldo porque están en uso o apartados. Un crédito solo se puede reembolsar una vez, así que esta parte no se podrá reembolsar más tarde."
+  es-MX: "{amount} se quedan en el saldo porque están en uso o apartados. Un crédito solo se puede reembolsar una vez, así que esta parte no se podrá reembolsar más tarde."
+  fa: "{amount} در موجودی می‌ماند، چون در حال استفاده یا کنار گذاشته شده است. هر اعتبار فقط یک بار بازپرداخت می‌شود، پس این بخش بعداً قابل بازپرداخت نیست."
+  fr: "{amount} restent dans le solde, car ils sont utilisés ou mis de côté. Un crédit ne peut être remboursé qu’une fois : cette partie ne pourra donc pas l’être plus tard."
+  he: "{amount} נשארים ביתרה, כי הם בשימוש או שוריינו. אפשר להחזיר קרדיט רק פעם אחת, ולכן לא יהיה אפשר להחזיר את החלק הזה מאוחר יותר."
+  hi: "{amount} बैलेंस में रहेगा, क्योंकि वह इस्तेमाल में है या अलग रखा गया है। क्रेडिट सिर्फ़ एक बार रिफ़ंड हो सकता है, इसलिए यह हिस्सा बाद में रिफ़ंड नहीं हो सकेगा।"
+  id: "{amount} tetap di saldo karena sedang digunakan atau disisihkan. Dana kredit hanya dapat dikembalikan sekali, jadi bagian ini tidak dapat dikembalikan nanti."
+  it: "{amount} restano nel saldo perché sono in uso o accantonati. Un credito si può rimborsare una sola volta, quindi questa parte non si potrà rimborsare più tardi."
+  ja: "{amount} は使用中または確保済みのため、残高に残ります。クレジットの返金は 1 回だけなので、この分を後から返金することはできません。"
+  ko: "{amount}은(는) 사용 중이거나 따로 두었기 때문에 잔액에 남습니다. 크레딧은 한 번만 환불할 수 있으므로 이 부분은 나중에 환불할 수 없습니다."

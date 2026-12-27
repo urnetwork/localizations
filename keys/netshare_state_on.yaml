@@ -11,4 +11,19 @@ placeholders:
   - name: date
     type: string
 localizations:
+  ar: "مفعّلة حتى {date}"
+  cs: "Zapnuto do {date}"
+  de: "Eingeschaltet bis {date}"
+  el: "Ενεργή έως {date}"
   en: "On until {date}"
+  es: "Activo hasta el {date}"
+  es-419: "Activo hasta el {date}"
+  es-MX: "Activo hasta el {date}"
+  fa: "روشن تا {date}"
+  fr: "Activé jusqu’au {date}"
+  he: "מופעל עד {date}"
+  hi: "{date} तक चालू"
+  id: "Aktif hingga {date}"
+  it: "Attiva fino al {date}"
+  ja: "{date}までオン"
+  ko: "{date}까지 켜짐"

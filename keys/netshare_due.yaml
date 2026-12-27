@@ -13,4 +13,19 @@ placeholders:
   - name: device
     type: string
 localizations:
+  ar: "تنتهي في {date} ما لم يتصل {device}"
+  cs: "Skončí {date}, pokud se {device} do té doby nepřipojí"
+  de: "Endet am {date}, wenn {device} nicht online kommt"
+  el: "Λήγει {date}, εκτός αν συνδεθεί η συσκευή {device}"
   en: "Ends {date} unless {device} comes online"
+  es: "Termina el {date} si {device} no se conecta antes"
+  es-419: "Termina el {date} si {device} no se conecta antes"
+  es-MX: "Termina el {date} si {device} no se conecta antes"
+  fa: "در {date} پایان می‌یابد، مگر آنکه {device} آنلاین شود"
+  fr: "Prend fin le {date} si {device} ne se connecte pas d’ici là"
+  he: "מסתיים ב-{date} אלא אם {device} יתחבר"
+  hi: "{device} ऑनलाइन न आया तो {date} को खत्म होगा"
+  id: "Berakhir {date} kecuali {device} online sebelum itu"
+  it: "Termina il {date} se {device} non torna online"
+  ja: "{device} がオンラインにならない場合、{date}に終了します"
+  ko: "{device}이(가) 온라인 상태가 되지 않으면 {date}에 종료됩니다"
