@@ -1,0 +1,16 @@
+description: "As team_address_moves_to, for a device that belongs in another range and stays where it is until later."
+source: "Keeps {address} for now, since no address in {range} is free or it changed too often lately"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+  - name: range
+    type: string
+localizations:
+  en: "Keeps {address} for now, since no address in {range} is free or it changed too often lately"

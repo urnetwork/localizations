@@ -1,7 +1,12 @@
-description: "Android Bot tab, under the files of an agent's message to support that waits for approval: Approve stays off until the person has opened each file."
+description: "Bot tab, under the files of an agent's message to support that waits for approval: Approve stays off until the person has opened each file."
 source: "Open each file before you approve."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "افتح كل ملف قبل أن توافق."
   cs: "Než žádost schválíte, otevřete každý soubor."

@@ -1,0 +1,11 @@
+description: "As inbox_keys_waiting, before a sign-out alone (SidecarInboxKeysUnhanded)."
+source: "No other device is known to have its keys, so what it holds may become unreadable for everyone. Keep this device signed in until somebody else reads it."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "No other device is known to have its keys, so what it holds may become unreadable for everyone. Keep this device signed in until somebody else reads it."

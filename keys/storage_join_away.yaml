@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers."
+source: "Your network’s storage is on {device}, which isn’t online."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your network’s storage is on {device}, which isn’t online."

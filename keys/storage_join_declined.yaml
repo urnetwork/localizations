@@ -1,35 +1,11 @@
-description: "The same card once the person said the numbers don't match: nothing was joined."
-source: "The numbers didn’t match, so this device keeps its own storage."
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. After a no, with the button storage_join_ask_again"
+source: "This device keeps its own storage. Your other devices don’t show its files."
 platforms:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
 localizations:
-  ar: "لم تتطابق الأرقام، لذا يحتفظ هذا الجهاز بتخزينه الخاص."
-  cs: "Čísla se neshodovala, takže si toto zařízení ponechává vlastní úložiště."
-  de: "Die Zahlen stimmten nicht überein, daher behält dieses Gerät seinen eigenen Speicher."
-  el: "Οι αριθμοί δεν ταίριαζαν, οπότε αυτή η συσκευή κρατά τον δικό της χώρο αποθήκευσης."
-  en: "The numbers didn’t match, so this device keeps its own storage."
-  es: "Los números no coincidían, así que este dispositivo conserva su propio almacenamiento."
-  es-419: "Los números no coincidían, así que este dispositivo conserva su propio almacenamiento."
-  es-MX: "Los números no coincidían, así que este dispositivo conserva su propio almacenamiento."
-  fa: "عددها یکی نبودند، پس این دستگاه فضای ذخیره‌سازی خودش را نگه می‌دارد."
-  fr: "Les numéros ne correspondaient pas : cet appareil garde donc son propre stockage."
-  he: "המספרים לא היו זהים, ולכן המכשיר הזה שומר על האחסון שלו."
-  hi: "नंबर मेल नहीं खाए, इसलिए यह डिवाइस अपना स्टोरेज रखता है।"
-  id: "Angkanya tidak cocok, jadi perangkat ini tetap memakai penyimpanannya sendiri."
-  it: "I numeri non corrispondevano, quindi questo dispositivo mantiene la propria archiviazione."
-  ja: "番号が一致しなかったため、このデバイスは自身のストレージを使い続けます。"
-  ko: "숫자가 일치하지 않아 이 기기는 자체 저장소를 유지합니다."
-  nl: "De nummers kwamen niet overeen, dus dit apparaat houdt zijn eigen opslag."
-  pl: "Numery się nie zgadzały, więc to urządzenie zachowuje własną pamięć."
-  pt: "Os números não coincidiam, por isso este dispositivo mantém o seu próprio armazenamento."
-  pt-BR: "Os números não coincidiram, então este dispositivo mantém o próprio armazenamento."
-  pt-PT: "Os números não coincidiam, por isso este dispositivo mantém o seu próprio armazenamento."
-  ru: "Числа не совпали, поэтому это устройство сохраняет собственное хранилище."
-  sv: "Numren stämde inte, så den här enheten behåller sin egen lagring."
-  sw: "Nambari hazikulingana, kwa hivyo kifaa hiki kinabaki na hifadhi yake."
-  th: "ตัวเลขไม่ตรงกัน อุปกรณ์นี้จึงใช้พื้นที่จัดเก็บของตัวเองต่อไป"
-  tr: "Numaralar eşleşmedi, bu yüzden bu cihaz kendi depolamasını koruyor."
-  uk: "Числа не збіглися, тому цей пристрій зберігає власне сховище."
-  vi: "Các số không khớp, nên thiết bị này giữ bộ nhớ riêng."
-  zh: "数字不一致，因此此设备保留自己的存储。"
-  zh-HK: "數字不一致，因此此裝置保留自己的儲存空間。"
+  en: "This device keeps its own storage. Your other devices don’t show its files."

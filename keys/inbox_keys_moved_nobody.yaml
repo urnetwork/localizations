@@ -1,0 +1,11 @@
+description: "As inbox_keys_moved_waiting: nobody who stays can sign for it (SidecarInboxKeysNobody)."
+source: "Nobody who stays can sign for what was moved into it, so devices that start or join later can’t read that. Make another device its admin first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Nobody who stays can sign for what was moved into it, so devices that start or join later can’t read that. Make another device its admin first."

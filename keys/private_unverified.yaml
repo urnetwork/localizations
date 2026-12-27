@@ -2,6 +2,11 @@ description: "Android secure prompt. Shown above the fields when the person's fi
 source: "Not confirmed. Nothing was sent. Try again."
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "لم يتم التأكيد. لم يُرسل شيء. حاول مرة أخرى."
   cs: "Nepotvrzeno. Nic se neodeslalo. Zkuste to znovu."

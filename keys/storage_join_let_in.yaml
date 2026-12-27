@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. After the yes, above the number again"
+source: "Now let this device in on {device}. It shows the same number."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Now let this device in on {device}. It shows the same number."

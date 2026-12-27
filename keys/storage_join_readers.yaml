@@ -1,0 +1,16 @@
+description: "Account > Storage > Bring this device's files in: this device kept its own storage, and the network has one on another device, an enclave or our servers. People who can't read a folder on this device could read it in the network's storage. {people}: one to three names"
+source: "{people} could read {name} in your network’s storage. They can’t now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: people
+    type: string
+  - name: name
+    type: string
+localizations:
+  en: "{people} could read {name} in your network’s storage. They can’t now."

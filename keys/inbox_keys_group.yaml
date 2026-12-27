@@ -1,0 +1,11 @@
+description: "The name of a thing whose keys may be lost, in the review before a person is removed from a Team or gets another role, before another device is removed, and before a sign-out: an inbox that several people read (SidecarInboxKindGroup). Its own name isn't known there. Under it stands one of inbox_keys_waiting, inbox_keys_nobody, inbox_keys_others or inbox_keys_unhanded."
+source: "A shared inbox"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "A shared inbox"

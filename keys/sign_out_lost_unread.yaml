@@ -1,0 +1,11 @@
+description: "In the question before a sign-out, under what goes with the device: this device couldn't find out whether shared inboxes, the Team's record or projects lose their keys with it (losses_unread). It never says that nothing is lost."
+source: "This device can’t tell whether something will be lost with it, as before it was online for the first time."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This device can’t tell whether something will be lost with it, as before it was online for the first time."
