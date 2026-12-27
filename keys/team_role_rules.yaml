@@ -1,0 +1,40 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): how many access rules the change adds and takes away."
+source: "Access rules: {added} added, {removed} removed"
+platforms:
+  - android
+placeholders:
+  - name: added
+    type: int
+  - name: removed
+    type: int
+localizations:
+  ar: "قواعد الوصول: أُضيف {added}، وأُزيل {removed}"
+  cs: "Pravidla přístupu: přidáno {added}, odebráno {removed}"
+  de: "Zugriffsregeln: {added} hinzugefügt, {removed} entfernt"
+  el: "Κανόνες πρόσβασης: προστέθηκαν {added}, αφαιρέθηκαν {removed}"
+  en: "Access rules: {added} added, {removed} removed"
+  es: "Reglas de acceso: {added} añadidas, {removed} quitadas"
+  es-419: "Reglas de acceso: {added} añadidas, {removed} quitadas"
+  es-MX: "Reglas de acceso: {added} añadidas, {removed} quitadas"
+  fa: "قواعد دسترسی: {added} افزوده، {removed} برداشته"
+  fr: "Règles d’accès : {added} ajoutées, {removed} retirées"
+  he: "כללי גישה: {added} נוספו, {removed} הוסרו"
+  hi: "एक्सेस के नियम: {added} जोड़े गए, {removed} हटाए गए"
+  id: "Aturan akses: {added} ditambahkan, {removed} dihapus"
+  it: "Regole di accesso: {added} aggiunte, {removed} rimosse"
+  ja: "アクセスルール：追加 {added}、削除 {removed}"
+  ko: "액세스 규칙: {added}개 추가, {removed}개 제거"
+  nl: "Toegangsregels: {added} toegevoegd, {removed} verwijderd"
+  pl: "Reguły dostępu: dodane {added}, usunięte {removed}"
+  pt: "Regras de acesso: {added} adicionadas, {removed} removidas"
+  pt-BR: "Regras de acesso: {added} adicionadas, {removed} removidas"
+  pt-PT: "Regras de acesso: {added} adicionadas, {removed} removidas"
+  ru: "Правила доступа: добавлено {added}, удалено {removed}"
+  sv: "Åtkomstregler: {added} tillagda, {removed} borttagna"
+  sw: "Kanuni za ufikiaji: {added} zimeongezwa, {removed} zimeondolewa"
+  th: "กฎการเข้าถึง: เพิ่ม {added} นำออก {removed}"
+  tr: "Erişim kuralları: {added} eklendi, {removed} kaldırıldı"
+  uk: "Правила доступу: додано {added}, вилучено {removed}"
+  vi: "Quy tắc truy cập: thêm {added}, gỡ {removed}"
+  zh: "访问规则：新增 {added} 条，移除 {removed} 条"
+  zh-HK: "存取規則：新增 {added} 條，移除 {removed} 條"

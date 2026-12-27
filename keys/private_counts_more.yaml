@@ -1,0 +1,42 @@
+description: "Android confirmation of a redaction: where else the value stands, under the matches, runs and exports."
+source: "{notes} memory notes · {threads} threads · {others} other records"
+platforms:
+  - android
+placeholders:
+  - name: notes
+    type: int
+  - name: threads
+    type: int
+  - name: others
+    type: int
+localizations:
+  ar: "ملاحظات الذاكرة {notes}، سلاسل المحادثات {threads}، سجلات أخرى {others}"
+  cs: "{notes} poznámek v paměti · {threads} vláken · {others} dalších záznamů"
+  de: "{notes} Speichernotizen · {threads} Threads · {others} weitere Einträge"
+  el: "{notes} σημειώσεις μνήμης · {threads} νήματα · {others} άλλες εγγραφές"
+  en: "{notes} memory notes · {threads} threads · {others} other records"
+  es: "{notes} notas de memoria · {threads} hilos · {others} registros más"
+  es-419: "{notes} notas de memoria · {threads} hilos · {others} registros más"
+  es-MX: "{notes} notas de memoria · {threads} hilos · {others} registros más"
+  fa: "{notes} یادداشت حافظه، {threads} رشته، {others} سابقهٔ دیگر"
+  fr: "{notes} notes de mémoire · {threads} fils · {others} autres enregistrements"
+  he: "{notes} הערות זיכרון · {threads} שרשורים · {others} רשומות אחרות"
+  hi: "{notes} मेमोरी नोट · {threads} थ्रेड · {others} अन्य रिकॉर्ड"
+  id: "{notes} catatan memori · {threads} utas · {others} catatan lain"
+  it: "{notes} note di memoria · {threads} thread · {others} altri record"
+  ja: "メモリのメモ {notes} 件 · スレッド {threads} 件 · その他の記録 {others} 件"
+  ko: "메모리 노트 {notes}개 · 스레드 {threads}개 · 기타 기록 {others}개"
+  nl: "{notes} geheugennotities · {threads} threads · {others} andere records"
+  pl: "Notatki pamięci: {notes} · wątki: {threads} · inne wpisy: {others}"
+  pt: "{notes} notas de memória · {threads} tópicos · {others} outros registos"
+  pt-BR: "{notes} notas de memória · {threads} threads · {others} outros registros"
+  pt-PT: "{notes} notas de memória · {threads} tópicos · {others} outros registos"
+  ru: "Заметок памяти {notes} · веток {threads} · других записей {others}"
+  sv: "{notes} minnesanteckningar · {threads} trådar · {others} andra poster"
+  sw: "Vidokezo vya kumbukumbu {notes} · mazungumzo {threads} · rekodi nyingine {others}"
+  th: "บันทึกความจำ {notes} รายการ · เธรด {threads} รายการ · ระเบียนอื่น {others} รายการ"
+  tr: "{notes} bellek notu · {threads} ileti dizisi · {others} diğer kayıt"
+  uk: "Нотаток пам’яті {notes} · гілок {threads} · інших записів {others}"
+  vi: "{notes} ghi chú bộ nhớ · {threads} luồng · {others} bản ghi khác"
+  zh: "记忆笔记 {notes} 条 · 会话 {threads} 个 · 其他记录 {others} 条"
+  zh-HK: "記憶筆記 {notes} 則 · 討論串 {threads} 個 · 其他記錄 {others} 則"

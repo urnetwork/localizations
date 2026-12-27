@@ -1,0 +1,40 @@
+description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. After the person deleted an item there, a card offers to erase their own record of it too, which their devices keep sealed in their vault. Under the progress bar: how many entries of the record are erased, {erased}, of all of them, {total}."
+source: "{erased} of {total}"
+platforms:
+  - android
+placeholders:
+  - name: erased
+    type: int
+  - name: total
+    type: int
+localizations:
+  ar: "{erased} من {total}"
+  cs: "{erased} z {total}"
+  de: "{erased} von {total}"
+  el: "{erased} από {total}"
+  en: "{erased} of {total}"
+  es: "{erased} de {total}"
+  es-419: "{erased} de {total}"
+  es-MX: "{erased} de {total}"
+  fa: "{erased} از {total}"
+  fr: "{erased} sur {total}"
+  he: "{erased} מתוך {total}"
+  hi: "{total} में से {erased}"
+  id: "{erased} dari {total}"
+  it: "{erased} di {total}"
+  ja: "{erased}/{total} 件"
+  ko: "{total}개 중 {erased}개"
+  nl: "{erased} van {total}"
+  pl: "{erased} z {total}"
+  pt: "{erased} de {total}"
+  pt-BR: "{erased} de {total}"
+  pt-PT: "{erased} de {total}"
+  ru: "{erased} из {total}"
+  sv: "{erased} av {total}"
+  sw: "{erased} kati ya {total}"
+  th: "{erased} จาก {total}"
+  tr: "{erased} / {total}"
+  uk: "{erased} з {total}"
+  vi: "{erased} trên {total}"
+  zh: "{erased}/{total}"
+  zh-HK: "{erased}/{total}"

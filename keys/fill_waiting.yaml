@@ -1,0 +1,14 @@
+description: "The page Fill in other apps (B8). {count} is how many logins the person saved while filling that Burner hasn’t taken over."
+source: "{count} logins that you saved in another app are on their way to Burner. They fill already."
+platforms:
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "{count} login that you saved in another app is on its way to Burner. It fills already."
+    other: "{count} logins that you saved in another app are on their way to Burner. They fill already."

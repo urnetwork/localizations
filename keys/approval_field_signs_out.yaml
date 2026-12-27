@@ -1,0 +1,11 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line, one for each browser that approving also signs out (approval_note_signs_out_browsers). Before the browser's name and the day it was last used."
+source: "Also signs out"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Also signs out"

@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). What the system’s Face ID, Touch ID or password prompt says. A Mac puts \"URnetwork is trying to\" before it. {site} is the site’s host, such as example.com."
+source: "unlock your Burner logins for {site}"
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "unlock your Burner logins for {site}"

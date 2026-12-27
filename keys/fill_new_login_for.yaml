@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). A button that makes a new login for the site, and that page’s title. {site} is the site’s host, such as example.com."
+source: "New login for {site}"
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "New login for {site}"

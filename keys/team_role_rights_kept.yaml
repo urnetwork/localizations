@@ -1,0 +1,40 @@
+description: "Android Account, Team, a team’s own roles (TM5, TM6): a change of the role leaves a person's built-in role as it is."
+source: "{email} stays {role} until given another role."
+platforms:
+  - android
+placeholders:
+  - name: email
+    type: string
+  - name: role
+    type: string
+localizations:
+  ar: "يبقى {email} في دور {role} حتى يُمنح دورًا آخر."
+  cs: "{email} si ponechá roli {role}, dokud nedostane jinou."
+  de: "{email} behält die Rolle {role}, bis eine andere Rolle vergeben wird."
+  el: "Το {email} διατηρεί τον ρόλο {role} μέχρι να πάρει άλλον."
+  en: "{email} stays {role} until given another role."
+  es: "{email} sigue con el rol {role} hasta recibir otro."
+  es-419: "{email} sigue con el rol {role} hasta recibir otro."
+  es-MX: "{email} sigue con el rol {role} hasta recibir otro."
+  fa: "{email} تا گرفتن نقشی دیگر در نقش {role} می‌ماند."
+  fr: "{email} garde le rôle {role} jusqu’à en recevoir un autre."
+  he: "{email} נשאר בתפקיד {role} עד לקבלת תפקיד אחר."
+  hi: "दूसरी भूमिका मिलने तक {email} की भूमिका {role} रहेगी।"
+  id: "{email} tetap {role} sampai diberi peran lain."
+  it: "{email} mantiene il ruolo {role} finché non ne riceve un altro."
+  ja: "{email} は、別のロールが与えられるまで{role}のままです。"
+  ko: "{email}은(는) 다른 역할을 받을 때까지 {role} 역할을 유지합니다."
+  nl: "{email} houdt de rol {role} tot er een andere rol is gegeven."
+  pl: "{email} zachowuje rolę {role} do czasu nadania innej."
+  pt: "{email} mantém a função {role} até receber outra."
+  pt-BR: "{email} mantém a função {role} até receber outra."
+  pt-PT: "{email} mantém a função {role} até receber outra."
+  ru: "{email} сохраняет роль {role}, пока не получит другую."
+  sv: "{email} behåller rollen {role} tills en annan roll ges."
+  sw: "{email} anabaki na jukumu la {role} hadi apewe jingine."
+  th: "{email} ยังคงเป็น {role} จนกว่าจะได้รับบทบาทอื่น"
+  tr: "{email}, başka bir rol verilene kadar {role} rolünde kalır."
+  uk: "{email} зберігає роль {role}, доки не отримає іншу."
+  vi: "{email} vẫn giữ vai trò {role} cho đến khi được giao vai trò khác."
+  zh: "{email} 在获得其他角色之前仍为{role}。"
+  zh-HK: "{email} 在獲得其他角色之前仍為{role}。"
