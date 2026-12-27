@@ -1,0 +1,14 @@
+description: "Settings > Agents > Assistants, the part about the person's cloud computers, which may serve these assistants as a computer of their own does. The title of the question before one is turned on. {name} is the name the person gave it."
+source: "Let assistants use {name}?"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Let assistants use {name}?"
