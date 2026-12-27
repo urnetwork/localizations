@@ -1,0 +1,11 @@
+description: "The page “Change plan”, opened from the compute balance (T7 in DESIGN-UI.md): a network pays for one compute plan a month (Compute Mini, Compute Pro or Compute Ultra), and this is where a person changes to another one. A button beside a plan, and the button that confirms it: the plan starts when the present one renews, and nothing is charged before."
+source: "Start at the renewal"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Start at the renewal"
