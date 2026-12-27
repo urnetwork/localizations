@@ -17,17 +17,17 @@ const SITE_LOCALES = ["ar", "de", "en", "es", "ru", "zh"];
 
 const KEYS = {
 	hosted_proxies: { en: "Hosted proxies", platforms: [...APPS, "site"] },
-	hosted_proxies_pro_required: { en: "Hosted proxies are part of Pro.", platforms: [...APPS, "site"], kept: ["Pro"] },
+	hosted_proxies_pro_required: { en: "Get hosted proxies with UR Pro.", platforms: [...APPS, "site"], kept: ["UR Pro"] },
 	hosted_proxies_pro_required_message: {
-		en: "Hosted proxies are part of Pro. Upgrade to use them again.",
+		en: "Use hosted proxies again with UR Pro: HTTPS, SOCKS, WireGuard and OpenVPN.",
 		platforms: [...APPS, "site"],
-		kept: ["Pro"],
+		kept: ["UR Pro", "HTTPS", "SOCKS", "WireGuard", "OpenVPN"],
 	},
 	hosted_proxies_grace: {
-		en: "Hosted proxies are moving to Pro. Yours works until {date}.",
-		source: "Hosted proxies are moving to Pro. Yours works until %@.",
+		en: "Your hosted proxies work until {date}. Keep them with UR Pro.",
+		source: "Your hosted proxies work until %@. Keep them with UR Pro.",
 		platforms: [...APPS, "site"],
-		kept: ["Pro", "{date}"],
+		kept: ["UR Pro", "{date}"],
 	},
 	pro_features_stopped_grace_message: {
 		en: "SOCKS, WireGuard and OpenVPN are part of Pro, so they no longer work on your proxies. HTTP and HTTPS are moving to Pro too: they work until {date}. Upgrade to keep using all of them. WireGuard can take up to 30 minutes to reconnect, and OpenVPN devices need to connect again.",
@@ -48,17 +48,19 @@ const KEYS = {
 		platforms: ["apple", "windows", "linux", "site"],
 		kept: ["Embed", "{address}"],
 	},
-	extension_pro_required: { en: "The browser extension is part of Pro.", platforms: ["web", "site"], kept: ["Pro"] },
+	extension_pro_required: { en: "Connect this browser with UR Pro.", platforms: ["web", "site"], kept: ["UR Pro"] },
 	extension_grace: {
-		en: "The browser extension is moving to Pro. Yours works until {date}.",
+		en: "Your browser extension works until {date}. Keep it with UR Pro.",
 		platforms: ["web", "site"],
-		kept: ["Pro", "{date}"],
+		kept: ["UR Pro", "{date}"],
 	},
 	extension_traffic_direct_now: {
-		en: "This browser's traffic now goes out directly, without URnetwork.",
+		en: "URnetwork is off in this browser right now, so sites see your own IP address.",
 		platforms: ["web"],
-		kept: ["URnetwork"],
+		kept: ["URnetwork", "IP"],
 	},
+	extension_icon_get_ur_pro: { en: "Get UR Pro to connect this browser", platforms: ["web"], kept: ["UR Pro"] },
+	become_supporter: { en: "Get UR Pro", platforms: ["android", "web"], kept: ["UR Pro"] },
 	extension_pro_trial_cancel: {
 		en: "Cancel at {address} before the trial ends and you won't be charged.",
 		platforms: ["web"],
@@ -140,12 +142,26 @@ test("the text of the 30 days keeps the hint about coming back after an upgrade"
 	}
 });
 
-// It says what to do and not that the proxy of before is still there, which is
-// true only for a while.
-test("the notice of an account that needs Pro starts with the shared sentence", () => {
+// Each is an offer of UR Pro in every language. The two that say it to an
+// account that had something before are not the plain offer again.
+test("the texts of an account that needs Pro offer UR Pro", () => {
 	for (const locale of LOCALES) {
-		const value = all.hosted_proxies_pro_required_message.localizations[locale];
-		assert.ok(value.startsWith(all.hosted_proxies_pro_required.localizations[locale]), `[${locale}]: ${value}`);
+		const text = (id) => all[id].localizations[locale];
+		assert.notEqual(text("hosted_proxies_pro_required_message"), text("hosted_proxies_pro_required"), `[${locale}]`);
+		assert.notEqual(text("extension_grace"), text("extension_pro_required"), `[${locale}]`);
+		// the date comes first: until then nothing changes for the account
+		for (const id of ["hosted_proxies_grace", "extension_grace"]) {
+			const value = text(id);
+			assert.ok(value.indexOf("{date}") < value.indexOf("UR Pro"), `${id}[${locale}]: ${value}`);
+		}
+	}
+});
+
+// The one line about the browser itself says that URnetwork is off and names the
+// address sites see, and it sells nothing.
+test("the line that says URnetwork is off sells nothing", () => {
+	for (const locale of LOCALES) {
+		assert.doesNotMatch(all.extension_traffic_direct_now.localizations[locale], /Pro/, `[${locale}]`);
 	}
 });
 
