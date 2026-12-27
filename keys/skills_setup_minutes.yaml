@@ -1,7 +1,12 @@
-description: "Android personal skill review: the value beside it is the most minutes the skill's setup may take."
+description: "Getting a skill (the review of what it runs with): the value beside it is the most minutes the skill's setup may take."
 source: "Setup time limit in minutes"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الحد الأقصى لمدة الإعداد بالدقائق"
   cs: "Časový limit instalace v minutách"
