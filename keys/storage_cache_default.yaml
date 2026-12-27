@@ -1,35 +1,11 @@
-description: "Account › Storage (ST4): a choice of the cache editor: the size the app sets on phones by itself, 2 GiB."
-source: "This phone's default"
+description: "Account › Storage (ST4): a choice of the sizes a cache may have, above the others: the size this app gives it by itself on a device like this one, which isn't said."
+source: "The usual size"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
-  ar: "الإعداد الافتراضي لهذا الهاتف"
-  cs: "Výchozí nastavení tohoto telefonu"
-  de: "Standard dieses Telefons"
-  el: "Προεπιλογή αυτού του τηλεφώνου"
-  en: "This phone's default"
-  es: "Valor predeterminado de este teléfono"
-  es-419: "Valor predeterminado de este teléfono"
-  es-MX: "Valor predeterminado de este teléfono"
-  fa: "پیش‌فرض این گوشی"
-  fr: "Valeur par défaut de ce téléphone"
-  he: "ברירת המחדל של הטלפון הזה"
-  hi: "इस फ़ोन का डिफ़ॉल्ट"
-  id: "Bawaan ponsel ini"
-  it: "Valore predefinito di questo telefono"
-  ja: "この携帯電話のデフォルト"
-  ko: "이 휴대전화의 기본값"
-  nl: "Standaard van deze telefoon"
-  pl: "Domyślne dla tego telefonu"
-  pt: "Predefinição deste telemóvel"
-  pt-BR: "Padrão deste celular"
-  pt-PT: "Predefinição deste telemóvel"
-  ru: "По умолчанию для этого телефона"
-  sv: "Telefonens standard"
-  sw: "Chaguomsingi la simu hii"
-  th: "ค่าเริ่มต้นของโทรศัพท์นี้"
-  tr: "Bu telefonun varsayılanı"
-  uk: "Типове для цього телефона"
-  vi: "Mặc định của điện thoại này"
-  zh: "此手机的默认值"
-  zh-HK: "此手機的預設值"
+  en: "The usual size"

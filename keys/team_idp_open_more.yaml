@@ -1,7 +1,12 @@
-description: "Android, the Team page: below the people named by team_idp_open, where there are more of them."
+description: "Account › Team: below the people named by team_idp_open, where there are more of them."
 source: "More people keep their access than are named here. The team’s log names all of them."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "يحتفظ بالوصول أشخاص أكثر من المذكورين هنا. يذكرهم سجل الفريق جميعًا."
   cs: "Přístup si ponechá víc lidí, než je zde uvedeno. Všechny uvádí protokol týmu."
