@@ -1,0 +1,11 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md) and the page where a Team and its seats are bought (A4): why nothing was charged. The app writes a purchase down on the device before the payment page or the store opens, so that nothing is ever paid twice. The device couldn’t: its storage is full, or the browser stores nothing for the site. A line above says that nothing was charged."
+source: "This device couldn’t save your purchase, so it didn’t go ahead. Free up some storage and try again."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This device couldn’t save your purchase, so it didn’t go ahead. Free up some storage and try again."
