@@ -1,0 +1,9 @@
+description: "The same mail's subject and heading when it is sent on the day the plan ended. {date} is a day in UTC, formatted by the server."
+source: "Your plan ended. Your files stay until {date}"
+platforms:
+  - email
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Your plan ended. Your files stay until {date}"
