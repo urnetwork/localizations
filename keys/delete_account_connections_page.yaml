@@ -2,6 +2,7 @@ description: "Android, the delete-account dialog: the link under a sign-in whose
 source: "Remove URnetwork’s access on {service}’s page"
 platforms:
   - android
+  - windows
 placeholders:
   - name: service
     type: string
