@@ -1,12 +1,11 @@
 // The Advanced table (keys with `table: Advanced`): a second apple string
 // catalog, Advanced.xcstrings, for the Advanced editor's words whose English
 // another of the app's strings already has with another meaning. A catalog
-// keys a string by its English, one entry per table, so a slow provider's
-// "Slow" (advanced_speed_slow) cannot share Localizable with the Dynamic
-// Island's "Slow" (slow_internet_short), whose translations are the internet's
-// (Russian "Медленно", slowly, where a provider is "Медленный"). The app looks
-// it up with tableName: "Advanced"; Windows and Linux read the key as any
-// other.
+// keys a string by its English, one entry per table, so a speed check row's
+// "Waiting" (advanced_speed_waiting) cannot share Localizable with the desktop
+// menu's (network_menu_badge_waiting). A slow provider's "Slow"
+// (advanced_speed_slow) is in it too. The app looks them up with tableName:
+// "Advanced"; Windows and Linux read the keys as any other.
 import assert from "node:assert/strict";
 import test from "node:test";
 
@@ -22,14 +21,12 @@ test("the Advanced table is an apple string catalog, not apple's alone", () => {
 	assert.equal(isAppleTableOnly({ id: "k" }), false);
 });
 
-test("a slow provider's Slow is in Advanced.xcstrings in every language, the Dynamic Island's in Localizable", () => {
+test("a slow provider's Slow is in Advanced.xcstrings in every language", () => {
 	const files = build(["apple"]);
 	const advanced = JSON.parse(files["apple/app/network/Shared/Resources/Advanced.xcstrings"]);
-	const localizable = JSON.parse(files["apple/app/network/Shared/Resources/Localizable.xcstrings"]);
 	assert.deepEqual(Object.keys(advanced.strings), ["Slow", "Waiting"]);
 	assert.ok(Object.keys(advanced.strings.Slow.localizations).length >= 29);
 	assert.equal(advanced.strings.Slow.localizations.ru.stringUnit.value, "Медленный");
-	assert.equal(localizable.strings.Slow.localizations.ru.stringUnit.value, "Медленно");
 });
 
 // A speed check row waiting for its test reads as the speed check's

@@ -1,0 +1,41 @@
+description: "Advanced provider settings, speed check: in a provider row, in place of the speed after its latency (provide_share_speed_mbps), when the test could measure no more than this, so the provider may be faster. The argument is the number of megabits per second."
+source: "%lld Mbps or more"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "{count} ميغابت/ث أو أكثر"
+  cs: "{count} Mb/s nebo více"
+  de: "{count} Mbit/s oder mehr"
+  el: "{count} Mbps ή περισσότερα"
+  en: "{count} Mbps or more"
+  es: "{count} Mbps o más"
+  es-419: "{count} Mbps o más"
+  es-MX: "{count} Mbps o más"
+  fa: "{count} مگابیت بر ثانیه یا بیشتر"
+  fr: "{count} Mbit/s ou plus"
+  he: "{count} Mbps או יותר"
+  hi: "{count} Mbps या अधिक"
+  id: "{count} Mbps atau lebih"
+  it: "{count} Mbps o più"
+  ja: "{count} Mbps以上"
+  ko: "{count}Mbps 이상"
+  nl: "{count} Mbit/s of meer"
+  pl: "{count} Mb/s lub więcej"
+  pt: "{count} Mbps ou mais"
+  pt-BR: "{count} Mbps ou mais"
+  pt-PT: "{count} Mbps ou mais"
+  ru: "{count} Мбит/с или больше"
+  sv: "{count} Mbit/s eller mer"
+  sw: "{count} Mbps au zaidi"
+  th: "{count} Mbps ขึ้นไป"
+  tr: "{count} Mbps veya daha fazla"
+  uk: "{count} Мбіт/с або більше"
+  vi: "{count} Mbps trở lên"
+  zh: "{count} Mbps 或更高"
+  zh-HK: "{count} Mbps 或以上"
