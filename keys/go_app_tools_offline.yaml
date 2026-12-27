@@ -1,7 +1,6 @@
 description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. Under a build that failed: the Go compiler, which the first build downloads, didn’t come. The button Build stands beside it."
 source: "The Go compiler couldn’t be downloaded. Check the connection and build again: the download goes on where it stopped."
 platforms:
-  - apple
   - android
 localizations:
   en: "The Go compiler couldn’t be downloaded. Check the connection and build again: the download goes on where it stopped."

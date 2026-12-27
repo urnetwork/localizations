@@ -1,7 +1,6 @@
 description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. In the question “Download the build tools?”, only in the Android app from F-Droid or from a downloaded APK file, which comes without the compiler. F-Droid is a store that checks its apps; it must be clear that it doesn’t check this download. size is such as “42 MB”. The buttons are Not now and Download."
 source: "This gets the Go compiler from URnetwork: {size}. F-Droid doesn’t check this download."
 platforms:
-  - apple
   - android
 placeholders:
   - name: size
