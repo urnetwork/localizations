@@ -1,0 +1,10 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), beside the button that buys, on a network that keeps its files on its own devices: there no device buys by itself, only the person signed in to their account. Pressing the button opens the app's sign-in to the account, and the same payment then goes on by itself. Also the text of that sign-in."
+source: "To buy, sign in to your account again. No agent on this device can buy for you."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  en: "To buy, sign in to your account again. No agent on this device can buy for you."
