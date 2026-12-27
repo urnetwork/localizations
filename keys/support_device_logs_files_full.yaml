@@ -1,0 +1,11 @@
+description: "Support, adding this device's own logs to a message. Above the button, which is off: the message holds as many files as it can."
+source: "This message can’t take another file. Remove one first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This message can’t take another file. Remove one first."
