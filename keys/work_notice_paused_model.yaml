@@ -1,0 +1,8 @@
+description: "A phone's notification about sessions that go on after the person left the app. It shows on a locked phone too. The session's model runs on the phone itself, which the phone allows only for the app in front."
+source: "Your session is paused because its model runs on this phone only while the app is open. Open the app to go on."
+platforms:
+  - android
+  - apple
+table: Sidecar
+localizations:
+  en: "Your session is paused because its model runs on this phone only while the app is open. Open the app to go on."
