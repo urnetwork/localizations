@@ -1,0 +1,12 @@
+description: "Account > Storage, Take everything out (takeout_title): where the copy can't be a folder, on phones and in a browser. {size} is the most one file has."
+source: "It’s saved as ZIP files of up to {size}. Unpack them all into the same folder."
+platforms:
+  - android
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "It’s saved as ZIP files of up to {size}. Unpack them all into the same folder."

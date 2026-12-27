@@ -1,0 +1,14 @@
+description: "Account > Storage, Take everything out (takeout_title): it runs; {part} is one of takeout_part_*."
+source: "Copying: {part}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: part
+    type: string
+localizations:
+  en: "Copying: {part}"
