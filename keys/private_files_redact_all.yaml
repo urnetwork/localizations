@@ -1,0 +1,15 @@
+description: "A button at the files of one harness, for all that can be rewritten; two at least"
+source: "Redact in all {count} files"
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Redact in {count} file"
+    other: "Redact in all {count} files"

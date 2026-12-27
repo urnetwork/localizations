@@ -1,7 +1,12 @@
 description: "The compute plan sheets (T65 in DESIGN-UI.md), while the payment page or the invoice for compute credit is open: a row that goes back to the amount and to how it is paid, by card or in a coin. It first looks whether the payment is in, and pays for nothing."
 source: "Choose another amount or way to pay"
 platforms:
+  - android
   - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "اختيار مبلغ آخر أو طريقة دفع أخرى"
   cs: "Vybrat jinou částku nebo způsob platby"

@@ -1,0 +1,15 @@
+description: "A harness’s file holds the redacted value"
+source: "Holds the value in {count} places"
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Holds the value in {count} place"
+    other: "Holds the value in {count} places"

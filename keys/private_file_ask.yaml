@@ -1,0 +1,11 @@
+description: "The question before a harness’s file is rewritten; the file’s kind and path stand under it"
+source: "Redact in this file of {harness}?"
+platforms:
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+localizations:
+  en: "Redact in this file of {harness}?"
