@@ -1,0 +1,14 @@
+description: "As storage_home_offer_reach, for another device."
+source: "Your other devices can open it while {device} is on and online."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your other devices can open it while {device} is on and online."
