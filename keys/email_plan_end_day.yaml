@@ -1,5 +1,5 @@
 description: "The same mail, what is there and when it is deleted. {size} is a size such as 3.2 GiB, {date} a day in UTC, both formatted by the server. Keep 00:00 UTC as it is."
-source: "Our servers still have {size} of your files and mail. You can open them and take them out, but nothing new is saved there. On {date} at 00:00 UTC we delete them. After that, nobody can bring them back."
+source: "Our servers still have {size} of yours: your files and mail, your agents’ sessions and notes, and your saved passwords and keys. You can open all of it and take it out, but nothing new is saved there. On {date} at 00:00 UTC we delete it. After that, nobody can bring it back."
 platforms:
   - email
 placeholders:
@@ -8,4 +8,4 @@ placeholders:
   - name: date
     type: string
 localizations:
-  en: "Our servers still have {size} of your files and mail. You can open them and take them out, but nothing new is saved there. On {date} at 00:00 UTC we delete them. After that, nobody can bring them back."
+  en: "Our servers still have {size} of yours: your files and mail, your agents’ sessions and notes, and your saved passwords and keys. You can open all of it and take it out, but nothing new is saved there. On {date} at 00:00 UTC we delete it. After that, nobody can bring it back."
