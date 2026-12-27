@@ -13,9 +13,59 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا يمكن لأي شخص استخدام الفريق مجددًا."
+    one: "يمكن لشخص واحد استخدام الفريق مجددًا."
+    two: "يمكن لشخصين استخدام الفريق مجددًا."
+    few: "يمكن لـ {count} أشخاص استخدام الفريق مجددًا."
+    many: "يمكن لـ {count} شخصًا استخدام الفريق مجددًا."
+    other: "يمكن لـ {count} شخص استخدام الفريق مجددًا."
+  cs:
+    one: "Tým může znovu používat {count} člověk."
+    few: "Tým můžou znovu používat {count} lidé."
+    many: "Tým může znovu používat {count} člověka."
+    other: "Tým může znovu používat {count} lidí."
+  de:
+    one: "{count} Person kann das Team wieder nutzen."
+    other: "{count} Personen können das Team wieder nutzen."
+  el:
+    one: "{count} άτομο μπορεί να χρησιμοποιεί ξανά την ομάδα."
+    other: "{count} άτομα μπορούν να χρησιμοποιούν ξανά την ομάδα."
   en:
     one: "{count} person can use the Team again."
     other: "{count} people can use the Team again."
+  es:
+    one: "{count} persona puede volver a usar el equipo."
+    other: "{count} personas pueden volver a usar el equipo."
+  es-419:
+    one: "{count} persona puede volver a usar el equipo."
+    other: "{count} personas pueden volver a usar el equipo."
+  es-MX:
+    one: "{count} persona puede volver a usar el equipo."
+    other: "{count} personas pueden volver a usar el equipo."
+  fa:
+    one: "{count} نفر دوباره می‌تواند از تیم استفاده کند."
+    other: "{count} نفر دوباره می‌توانند از تیم استفاده کنند."
+  fr:
+    one: "{count} personne peut de nouveau utiliser l’équipe."
+    other: "{count} personnes peuvent de nouveau utiliser l’équipe."
+  he:
+    one: "אדם אחד יכול להשתמש שוב בצוות."
+    two: "שני אנשים יכולים להשתמש שוב בצוות."
+    many: "{count} אנשים יכולים להשתמש שוב בצוות."
+    other: "{count} אנשים יכולים להשתמש שוב בצוות."
+  hi:
+    one: "{count} व्यक्ति फिर से टीम इस्तेमाल कर सकता है।"
+    other: "{count} लोग फिर से टीम इस्तेमाल कर सकते हैं।"
+  id:
+    other: "{count} orang dapat memakai tim lagi."
+  it:
+    one: "{count} persona può usare di nuovo il team."
+    other: "{count} persone possono usare di nuovo il team."
+  ja:
+    other: "{count} 人がチームを再び使用できます。"
+  ko:
+    other: "{count}명이 팀을 다시 사용할 수 있습니다."
   nl:
     one: "{count} persoon kan het team weer gebruiken."
     other: "{count} personen kunnen het team weer gebruiken."
@@ -24,3 +74,39 @@ localizations:
     few: "{count} osoby mogą znów korzystać z zespołu."
     many: "{count} osób może znów korzystać z zespołu."
     other: "{count} osoby może znów korzystać z zespołu."
+  pt:
+    one: "{count} pessoa pode voltar a usar a equipa."
+    other: "{count} pessoas podem voltar a usar a equipa."
+  pt-BR:
+    one: "{count} pessoa pode usar a equipe de novo."
+    other: "{count} pessoas podem usar a equipe de novo."
+  pt-PT:
+    one: "{count} pessoa pode voltar a usar a equipa."
+    other: "{count} pessoas podem voltar a usar a equipa."
+  ru:
+    one: "{count} человек снова может пользоваться командой."
+    few: "{count} человека снова могут пользоваться командой."
+    many: "{count} человек снова могут пользоваться командой."
+    other: "{count} человека снова могут пользоваться командой."
+  sv:
+    one: "{count} person kan använda teamet igen."
+    other: "{count} personer kan använda teamet igen."
+  sw:
+    one: "Mtu {count} anaweza kutumia timu tena."
+    other: "Watu {count} wanaweza kutumia timu tena."
+  th:
+    other: "{count} คนใช้ทีมได้อีกครั้ง"
+  tr:
+    one: "{count} kişi ekibi yeniden kullanabilir."
+    other: "{count} kişi ekibi yeniden kullanabilir."
+  uk:
+    one: "{count} людина знову може користуватися командою."
+    few: "{count} людини знову можуть користуватися командою."
+    many: "{count} людей знову можуть користуватися командою."
+    other: "{count} людини знову можуть користуватися командою."
+  vi:
+    other: "{count} người có thể dùng lại nhóm."
+  zh:
+    other: "{count} 人可以再次使用团队。"
+  zh-HK:
+    other: "{count} 人可以再次使用團隊。"
