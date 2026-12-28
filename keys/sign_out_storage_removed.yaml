@@ -1,0 +1,10 @@
+description: "Under \"Delete this network's storage?\", in place of sign_out_storage_own on a device that was removed from its network and still has the storage that it kept. storage_export stands beside the buttons \"Delete storage and sign out\" and Cancel, and opens Account > Storage, where the export is"
+source: "This device was removed from your network and still has the storage it kept. Signing out deletes it for good: files, mail, saved logins and sessions. URnetwork has no copy. To keep what was saved only here, export it first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "This device was removed from your network and still has the storage it kept. Signing out deletes it for good: files, mail, saved logins and sessions. URnetwork has no copy. To keep what was saved only here, export it first."
