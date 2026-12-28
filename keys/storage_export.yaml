@@ -1,7 +1,12 @@
-description: "Account > Storage on ur.io/app: the title over the export of the storage this browser holds, a noun"
+description: "Account > Storage: the title over the export of the storage that this device or browser holds, a noun; and the row or button that opens it where a removed device signs out"
 source: "Export"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "التصدير"
   de: "Export"
