@@ -1,0 +1,11 @@
+description: "A warning on top of the Storage screen, in every app: an enclave, a locked computer in the person’s own Google Cloud project or AWS account, has their storage, and this is the only device they have. After a restart only a device that is signed in already can unlock it. A recovery code is 12 words that let a new device in; it doesn’t help here. A tap opens the page of the person’s devices."
+source: "Your storage is in an enclave that only this device can unlock. If you lose this device, everything in it can be lost, and a recovery code doesn’t help. Add a second device."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Your storage is in an enclave that only this device can unlock. If you lose this device, everything in it can be lost, and a recovery code doesn’t help. Add a second device."

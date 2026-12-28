@@ -2,6 +2,9 @@ description: "The dialog the app shows when it starts after it closed unexpected
 source: "The app closed unexpectedly. Send the crash report to help us fix it?"
 platforms:
   - apple
+  - android
+  - windows
+  - linux
 localizations:
   ar: "أُغلق التطبيق بشكل غير متوقع. هل تريد إرسال تقرير التعطل لمساعدتنا في إصلاحه؟"
   cs: "Aplikace se nečekaně zavřela. Odeslat hlášení o pádu, abychom mohli chybu opravit?"

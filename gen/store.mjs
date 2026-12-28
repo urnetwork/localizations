@@ -66,9 +66,10 @@ export const APPLE_LOCALE = {
 // Advanced.xcstrings, for the Advanced editor's words whose English another of
 // the app's strings already has with another meaning: a catalog keys a string
 // by its English, one entry per table, so the same English with its own
-// translations needs its own table (advanced_speed_slow's "Slow", a slow
-// provider, beside the Dynamic Island's slow_internet_short). The app looks it
-// up with tableName: "Advanced"; the other platforms read the key as any other.
+// translations needs its own table (advanced_speed_waiting's "Waiting", a speed
+// check's row, beside the menu badge's network_menu_badge_waiting). The app
+// looks it up with tableName: "Advanced"; the other platforms read the key as
+// any other.
 // Sidecar is a third catalog, Sidecar.xcstrings, for the five-tab app's words:
 // about two thousand, which Android looks up by key id and which repeat each
 // other's English with different meanings. Its entries are keyed by the id, so

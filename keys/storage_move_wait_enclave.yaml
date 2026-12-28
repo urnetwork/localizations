@@ -1,0 +1,14 @@
+description: "The move page, where the storage goes into an enclave: a locked computer in the person’s own Google Cloud project or AWS account. In place of the title while the move waits. With the button enclave_reopen_unlock."
+source: "{device} restarts once, to show that your storage opens there again. After a few minutes, unlock it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} restarts once, to show that your storage opens there again. After a few minutes, unlock it."
