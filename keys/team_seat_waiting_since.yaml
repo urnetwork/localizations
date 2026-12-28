@@ -1,0 +1,14 @@
+description: "A Team's seats: under a person in the list of those who joined while every seat was taken and wait for one (team_seat_waiting is the list's title). The day from which they wait."
+source: "Since {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Since {date}"
