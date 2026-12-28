@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of one piece of work. Why it can't be merged from here: an agent made the repository in its own folder, and it isn't in the network's storage. {folder} is that repository's place in the agent's folder, as in 'book'."
+source: "{folder} isn’t in your network’s storage. Ask the agent that left this to merge it there."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: folder
+    type: string
+localizations:
+  en: "{folder} isn’t in your network’s storage. Ask the agent that left this to merge it there."
