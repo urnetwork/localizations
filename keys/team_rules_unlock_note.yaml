@@ -1,0 +1,40 @@
+description: "Access rules (TM7): the switch for approving with a computer’s own unlock, below the one for own Bot sessions. Below the line, always."
+source: "This is Windows Hello, Touch ID or the computer’s password, for one request at a time. When it’s off, another device of the person has to approve."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This is Windows Hello, Touch ID or the computer’s password, for one request at a time. When it’s off, another device of the person has to approve."
+  ar: "هذا هو Windows Hello أو Touch ID أو كلمة مرور الكمبيوتر، لطلب واحد في كل مرة. وعند إيقافه، يجب أن يوافق جهاز آخر للشخص."
+  cs: "Jde o Windows Hello, Touch ID nebo heslo počítače, vždy pro jednu žádost. Když je to vypnuté, musí schválit jiné zařízení dané osoby."
+  de: "Das ist Windows Hello, Touch ID oder das Passwort des Computers, jeweils für eine einzige Anfrage. Ist es aus, muss ein anderes Gerät der Person genehmigen."
+  el: "Πρόκειται για το Windows Hello, το Touch ID ή τον κωδικό πρόσβασης του υπολογιστή, για ένα αίτημα κάθε φορά. Όταν είναι ανενεργό, πρέπει να εγκρίνει μια άλλη συσκευή του ατόμου."
+  es: "Es Windows Hello, Touch ID o la contraseña del ordenador, para una solicitud cada vez. Cuando está desactivado, tiene que aprobar otro dispositivo de la persona."
+  es-419: "Es Windows Hello, Touch ID o la contraseña de la computadora, para una solicitud cada vez. Cuando está desactivado, tiene que aprobar otro dispositivo de la persona."
+  es-MX: "Es Windows Hello, Touch ID o la contraseña de la computadora, para una solicitud cada vez. Cuando está desactivado, tiene que aprobar otro dispositivo de la persona."
+  fa: "این یعنی Windows Hello، Touch ID یا گذرواژهٔ رایانه، هر بار برای یک درخواست. وقتی خاموش است، دستگاه دیگری از آن شخص باید تأیید کند."
+  fr: "Il s’agit de Windows Hello, de Touch ID ou du mot de passe de l’ordinateur, pour une demande à la fois. Quand c’est désactivé, un autre appareil de la personne doit approuver."
+  he: "זה Windows Hello, Touch ID או הסיסמה של המחשב, לבקשה אחת בכל פעם. כשזה כבוי, מכשיר אחר של האדם צריך לאשר."
+  hi: "यह Windows Hello, Touch ID या कंप्यूटर का पासवर्ड है, एक बार में एक अनुरोध के लिए। जब यह बंद हो, तो उस व्यक्ति के किसी दूसरे डिवाइस को मंज़ूरी देनी होगी।"
+  id: "Ini adalah Windows Hello, Touch ID, atau kata sandi komputer, untuk satu permintaan setiap kali. Jika nonaktif, perangkat lain milik orang itu harus menyetujui."
+  it: "Si tratta di Windows Hello, Touch ID o della password del computer, per una richiesta alla volta. Quando è disattivato, deve approvare un altro dispositivo della persona."
+  ja: "Windows Hello、Touch ID、またはコンピューターのパスワードのことで、1 回につき 1 件のリクエストに使えます。オフのときは、その人の別のデバイスで承認する必要があります。"
+  ko: "Windows Hello, Touch ID 또는 컴퓨터 비밀번호를 말하며, 한 번에 요청 하나에만 쓰입니다. 꺼져 있으면 그 사람의 다른 기기에서 승인해야 합니다."
+  nl: "Dit is Windows Hello, Touch ID of het wachtwoord van de computer, voor één verzoek tegelijk. Als dit uit staat, moet een ander apparaat van de persoon goedkeuren."
+  pl: "Chodzi o Windows Hello, Touch ID lub hasło komputera, za każdym razem dla jednej prośby. Gdy to jest wyłączone, zatwierdzić musi inne urządzenie tej osoby."
+  pt: "É o Windows Hello, o Touch ID ou a palavra-passe do computador, para um pedido de cada vez. Quando está desligado, outro dispositivo da pessoa tem de aprovar."
+  pt-BR: "É o Windows Hello, o Touch ID ou a senha do computador, para uma solicitação de cada vez. Quando está desligado, outro dispositivo da pessoa precisa aprovar."
+  pt-PT: "É o Windows Hello, o Touch ID ou a palavra-passe do computador, para um pedido de cada vez. Quando está desligado, outro dispositivo da pessoa tem de aprovar."
+  ru: "Это Windows Hello, Touch ID или пароль компьютера, каждый раз для одного запроса. Когда это выключено, одобрить должно другое устройство этого человека."
+  sv: "Det här är Windows Hello, Touch ID eller datorns lösenord, för en begäran i taget. När det är av måste en annan av personens enheter godkänna."
+  sw: "Hii ni Windows Hello, Touch ID au nenosiri la kompyuta, kwa ombi moja kwa wakati. Ikiwa imezimwa, kifaa kingine cha mtu huyo lazima kiidhinishe."
+  th: "นี่คือ Windows Hello, Touch ID หรือรหัสผ่านของคอมพิวเตอร์ ใช้กับคำขอครั้งละหนึ่งรายการ เมื่อปิดอยู่ อุปกรณ์อื่นของบุคคลนั้นต้องเป็นผู้อนุมัติ"
+  tr: "Bu, Windows Hello, Touch ID veya bilgisayarın parolasıdır ve her seferinde tek bir istek içindir. Kapalıyken kişinin başka bir cihazı onaylamalıdır."
+  uk: "Це Windows Hello, Touch ID або пароль комп’ютера, щоразу для одного запиту. Коли це вимкнено, схвалити має інший пристрій цієї людини."
+  vi: "Đây là Windows Hello, Touch ID hoặc mật khẩu của máy tính, mỗi lần cho một yêu cầu. Khi tắt, một thiết bị khác của người đó phải phê duyệt."
+  zh: "这是指 Windows Hello、Touch ID 或电脑的密码，每次只用于一个请求。关闭时，必须由此人的另一台设备批准。"
+  zh-HK: "這是指 Windows Hello、Touch ID 或電腦的密碼，每次只用於一個要求。關閉時，必須由此人的另一部裝置批准。"

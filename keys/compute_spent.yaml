@@ -2,6 +2,11 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "{amount} spent"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: amount
     type: string

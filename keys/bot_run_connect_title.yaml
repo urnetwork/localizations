@@ -1,0 +1,14 @@
+description: "The Bot tab: an agent needs a service that the person hasn’t connected, such as a calendar or a mailbox, and its run waits. The title of its request. {service} is the name of the service. Below it stands what the agent may do then, and the agent’s own reason."
+source: "The agent asks you to connect {service}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: service
+    type: string
+localizations:
+  en: "The agent asks you to connect {service}"

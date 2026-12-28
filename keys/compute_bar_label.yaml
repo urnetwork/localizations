@@ -1,0 +1,47 @@
+description: "The compute balance bar, which stands under the transfer balance bar wherever an app shows that one, and opens the compute balance page. It shows a network's prepaid balance in US dollars in three parts: used in the current period, set aside, and available. What a screen reader says for the whole bar, which is one button. Each placeholder is a dollar amount such as \"$5.00\"."
+source: "Compute balance: {used} used, {set_aside} set aside, {available} available"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: set_aside
+    type: string
+  - name: available
+    type: string
+localizations:
+  ar: "رصيد الحوسبة: {used} مستخدم، {set_aside} محجوز، {available} متاح"
+  cs: "Výpočetní zůstatek: využito {used}, vyhrazeno {set_aside}, k dispozici {available}"
+  de: "Rechenguthaben: {used} verbraucht, {set_aside} zurückgelegt, {available} verfügbar"
+  el: "Υπόλοιπο υπολογισμού: {used} σε χρήση, {set_aside} δεσμευμένα, {available} διαθέσιμα"
+  en: "Compute balance: {used} used, {set_aside} set aside, {available} available"
+  es: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  es-419: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  es-MX: "Saldo de cómputo: {used} usados, {set_aside} apartados, {available} disponibles"
+  fa: "موجودی پردازش: {used} مصرف‌شده، {set_aside} کنار گذاشته‌شده، {available} در دسترس"
+  fr: "Solde de calcul : {used} utilisés, {set_aside} mis de côté, {available} disponibles"
+  he: "יתרת מחשוב: {used} בשימוש, {set_aside} שוריינו, {available} זמינים"
+  hi: "कंप्यूट बैलेंस: {used} इस्तेमाल हुआ, {set_aside} अलग रखा गया, {available} उपलब्ध"
+  id: "Saldo komputasi: {used} terpakai, {set_aside} disisihkan, {available} tersedia"
+  it: "Saldo di calcolo: {used} usati, {set_aside} accantonati, {available} disponibili"
+  ja: "コンピュート残高: 使用済み {used}、確保済み {set_aside}、利用可能 {available}"
+  ko: "컴퓨팅 잔액: {used} 사용, {set_aside} 따로 둠, {available} 사용 가능"
+  nl: "Rekentegoed: {used} gebruikt, {set_aside} opzijgezet, {available} beschikbaar"
+  pl: "Saldo obliczeniowe: wykorzystano {used}, odłożono {set_aside}, dostępne {available}"
+  pt: "Saldo de computação: {used} usados, {set_aside} reservados, {available} disponíveis"
+  pt-BR: "Saldo de computação: {used} usados, {set_aside} reservados, {available} disponíveis"
+  pt-PT: "Saldo de computação: {used} usados, {set_aside} reservados, {available} disponíveis"
+  ru: "Баланс вычислений: использовано {used}, отложено {set_aside}, доступно {available}"
+  sv: "Beräkningssaldo: {used} använt, {set_aside} avsatt, {available} tillgängligt"
+  sw: "Salio la kompyuta: {used} imetumika, {set_aside} imetengwa, {available} inapatikana"
+  th: "ยอดเครดิตประมวลผล: ใช้ไป {used} กันไว้ {set_aside} พร้อมใช้งาน {available}"
+  tr: "Hesaplama bakiyesi: {used} kullanıldı, {set_aside} ayrıldı, {available} kullanılabilir"
+  uk: "Баланс обчислень: використано {used}, відкладено {set_aside}, доступно {available}"
+  vi: "Số dư điện toán: đã dùng {used}, đã để riêng {set_aside}, khả dụng {available}"
+  zh: "算力余额：已用 {used}，已预留 {set_aside}，可用 {available}"
+  zh-HK: "算力餘額：已用 {used}，已預留 {set_aside}，可用 {available}"

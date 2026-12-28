@@ -1,14 +1,19 @@
 description: "The Bot run's card when the person's ChatGPT or Grok plan reached its limit (T23 in DESIGN-UI.md): the run stopped, and the person picks wait, a local model, or a paid model with its price; nothing runs or is charged until they pick. ChatGPT and Grok are product names. The card's title: the person's plan at {name}, ChatGPT or Grok, reached its limit."
 source: "Your {name} plan reached its limit"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: name
     type: string
 localizations:
   ar: "بلغت خطة {name} الخاصة بك حدّها"
   cs: "Váš tarif {name} dosáhl limitu"
-  de: "Ihr {name}-Abo hat sein Limit erreicht"
+  de: "Dein {name}-Abo hat sein Limit erreicht"
   el: "Το πρόγραμμά σας {name} έφτασε στο όριό του"
   en: "Your {name} plan reached its limit"
   es: "Tu plan de {name} llegó a su límite"
@@ -32,7 +37,7 @@ localizations:
   sw: "Mpango wako wa {name} umefikia kikomo chake"
   th: "แพ็กเกจ {name} ของคุณถึงขีดจำกัดแล้ว"
   tr: "{name} planınız sınırına ulaştı"
-  uk: "Ваш тариф {name} вичерпав ліміт"
+  uk: "Ваш план {name} вичерпав ліміт"
   vi: "Gói {name} của bạn đã đạt giới hạn"
-  zh: "你的 {name} 方案已达到上限"
+  zh: "你的 {name} 套餐已达到上限"
   zh-HK: "你的 {name} 計劃已達到上限"

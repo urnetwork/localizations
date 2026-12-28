@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A wait holds one attached session."
 source: "Session"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "جلسة"
   cs: "Relace"
@@ -13,7 +18,7 @@ localizations:
   es-MX: "Sesión"
   fa: "نشست"
   fr: "Session"
-  he: "הפעלה"
+  he: "סשן"
   hi: "सत्र"
   id: "Sesi"
   it: "Sessione"

@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): under old_versions_stays. {size} is a size such as 40 KB."
+source: "{size} stays in storage, but can’t be opened from there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يبقى {size} في التخزين، لكن لا يمكن فتحه منه."
+  cs: "{size} zůstává v úložišti, ale nejde to odtud otevřít."
+  de: "{size} bleiben im Speicher, lassen sich dort aber nicht öffnen."
+  el: "{size} μένουν στον χώρο αποθήκευσης, αλλά δεν μπορούν να ανοιχτούν από εκεί."
+  en: "{size} stays in storage, but can’t be opened from there."
+  es: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  es-419: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  es-MX: "{size} se quedan en el almacenamiento, pero no se pueden abrir desde allí."
+  fa: "{size} در فضای ذخیره‌سازی می‌ماند، اما از آنجا باز نمی‌شود."
+  fr: "{size} restent dans le stockage, mais ne peuvent pas y être ouverts."
+  he: "{size} נשארים באחסון, אבל אי אפשר לפתוח אותם משם."
+  hi: "{size} स्टोरेज में रहता है, पर वहाँ से खोला नहीं जा सकता।"
+  id: "{size} tetap di penyimpanan, tetapi tidak dapat dibuka dari sana."
+  it: "{size} restano nello spazio di archiviazione, ma da lì non si possono aprire."
+  ja: "{size} はストレージに残りますが、そこから開くことはできません。"
+  ko: "{size}이(가) 저장 공간에 남지만 거기에서 열 수는 없습니다."
+  nl: "{size} blijft in de opslag, maar kan daar niet worden geopend."
+  pl: "{size} pozostaje w przestrzeni, ale nie można tego stamtąd otworzyć."
+  pt: "{size} ficam no armazenamento, mas não podem ser abertos a partir dele."
+  pt-BR: "{size} ficam no armazenamento, mas não podem ser abertos de lá."
+  pt-PT: "{size} ficam no armazenamento, mas não podem ser abertos a partir dele."
+  ru: "{size} остаётся в хранилище, но открыть это оттуда нельзя."
+  sv: "{size} ligger kvar i lagringen men kan inte öppnas därifrån."
+  sw: "{size} zinabaki kwenye hifadhi, lakini haziwezi kufunguliwa kutoka huko."
+  th: "{size} ยังอยู่ในพื้นที่จัดเก็บ แต่เปิดจากที่นั่นไม่ได้"
+  tr: "{size} depolama alanında kalır ama oradan açılamaz."
+  uk: "{size} залишається у сховищі, але відкрити це звідти не можна."
+  vi: "{size} vẫn ở trong bộ nhớ lưu trữ nhưng không thể mở từ đó."
+  zh: "{size} 会留在存储中，但无法从那里打开。"
+  zh-HK: "{size} 會留在儲存空間中，但無法從那裏開啟。"

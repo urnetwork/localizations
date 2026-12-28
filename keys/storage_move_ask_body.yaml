@@ -1,0 +1,43 @@
+description: "Under storage_move_ask_title. {size} is what the device holds."
+source: "What’s on this device ({size}) then joins what’s already there, encrypted so that only your devices can read it. Your network’s settings count. This device’s own rules, tags and groups don’t come over; you can still read them in a file."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "ينضم ما على هذا الجهاز ({size}) عندئذٍ إلى ما هو موجود هناك، مشفرًا بحيث لا يستطيع قراءته إلا أجهزتك. تسري إعدادات شبكتك. قواعد هذا الجهاز ووسومه ومجموعاته الخاصة لا تُنقل؛ ويمكنك مع ذلك قراءتها في ملف."
+  cs: "To, co je na tomto zařízení ({size}), se pak připojí k tomu, co už tam je, zašifrované tak, že to mohou číst jen vaše zařízení. Platí nastavení vaší sítě. Vlastní pravidla, štítky a skupiny tohoto zařízení se nepřenesou; dál si je můžete přečíst v souboru."
+  de: "Was auf diesem Gerät liegt ({size}), kommt dann zu dem hinzu, was schon dort ist, so verschlüsselt, dass nur deine Geräte es lesen können. Es gelten die Einstellungen deines Netzwerks. Die eigenen Regeln, Tags und Gruppen dieses Geräts kommen nicht mit; du kannst sie weiterhin in einer Datei lesen."
+  el: "Ό,τι βρίσκεται σε αυτήν τη συσκευή ({size}) προστίθεται τότε σε ό,τι υπάρχει ήδη εκεί, κρυπτογραφημένο ώστε να μπορούν να το διαβάσουν μόνο οι συσκευές σας. Ισχύουν οι ρυθμίσεις του δικτύου σας. Οι δικοί της κανόνες, οι ετικέτες και οι ομάδες αυτής της συσκευής δεν μεταφέρονται· μπορείτε ακόμη να τα διαβάσετε σε ένα αρχείο."
+  en: "What’s on this device ({size}) then joins what’s already there, encrypted so that only your devices can read it. Your network’s settings count. This device’s own rules, tags and groups don’t come over; you can still read them in a file."
+  es: "Lo que hay en este dispositivo ({size}) se une entonces a lo que ya está allí, cifrado para que solo tus dispositivos puedan leerlo. Valen los ajustes de tu red. Las reglas, etiquetas y grupos propios de este dispositivo no se trasladan; podrás seguir leyéndolos en un archivo."
+  es-419: "Lo que hay en este dispositivo ({size}) se une entonces a lo que ya está allí, cifrado para que solo tus dispositivos puedan leerlo. Valen los ajustes de tu red. Las reglas, etiquetas y grupos propios de este dispositivo no se trasladan; podrás seguir leyéndolos en un archivo."
+  es-MX: "Lo que hay en este dispositivo ({size}) se une entonces a lo que ya está allí, cifrado para que solo tus dispositivos puedan leerlo. Valen los ajustes de tu red. Las reglas, etiquetas y grupos propios de este dispositivo no se trasladan; podrás seguir leyéndolos en un archivo."
+  fa: "آنچه روی این دستگاه است ({size}) به آنچه آنجا هست افزوده می‌شود و طوری رمزگذاری می‌شود که فقط دستگاه‌های خودتان بتوانند آن را بخوانند. تنظیمات شبکهٔ شما ملاک است. قوانین، برچسب‌ها و گروه‌های خود این دستگاه منتقل نمی‌شوند؛ همچنان می‌توانید آن‌ها را در یک فایل بخوانید."
+  fr: "Ce qui est sur cet appareil ({size}) rejoint alors ce qui s’y trouve déjà, chiffré pour que seuls vos appareils puissent le lire. Les paramètres de votre réseau s’appliquent. Les règles, étiquettes et groupes propres à cet appareil ne sont pas repris ; vous pouvez toujours les lire dans un fichier."
+  he: "מה שנמצא במכשיר הזה ({size}) יצטרף למה שכבר נמצא שם, מוצפן כך שרק המכשירים שלכם יכולים לקרוא אותו. ההגדרות של הרשת שלכם קובעות. הכללים, התגיות והקבוצות של המכשיר הזה לא עוברים; עדיין אפשר לקרוא אותם בקובץ."
+  hi: "इस डिवाइस पर जो है ({size}), वह तब वहाँ पहले से मौजूद सामग्री में जुड़ जाएगा, और इस तरह एन्क्रिप्ट होगा कि उसे केवल आपके डिवाइस पढ़ सकें। आपके नेटवर्क की सेटिंग लागू रहती हैं। इस डिवाइस के अपने नियम, टैग और समूह नहीं ले जाए जाते; आप उन्हें फिर भी एक फ़ाइल में पढ़ सकते हैं।"
+  id: "Yang ada di perangkat ini ({size}) lalu bergabung dengan yang sudah ada di sana, dienkripsi sehingga hanya perangkat Anda yang bisa membacanya. Pengaturan jaringan Anda yang berlaku. Aturan, tag, dan grup milik perangkat ini tidak ikut pindah; Anda tetap bisa membacanya di sebuah file."
+  it: "Quello che è su questo dispositivo ({size}) si aggiunge a ciò che c’è già, crittografato in modo che solo i tuoi dispositivi possano leggerlo. Valgono le impostazioni della tua rete. Le regole, i tag e i gruppi propri di questo dispositivo non vengono trasferiti; puoi ancora leggerli in un file."
+  ja: "このデバイスにあるもの（{size}）は、すでにそこにあるものに加わり、あなたのデバイスだけが読めるように暗号化されます。ネットワークの設定が優先されます。このデバイス独自のルール、タグ、グループは移動しませんが、ファイルで引き続き読めます。"
+  ko: "이 기기에 있는 것({size})은 이미 그곳에 있는 것에 합쳐지며, 내 기기만 읽을 수 있도록 암호화됩니다. 네트워크의 설정이 적용됩니다. 이 기기 자체의 규칙, 태그, 그룹은 옮겨지지 않지만 파일에서 계속 읽을 수 있습니다."
+  nl: "Wat op dit apparaat staat ({size}), komt dan bij wat er al is, zo versleuteld dat alleen jouw apparaten het kunnen lezen. De instellingen van je netwerk gelden. De eigen regels, tags en groepen van dit apparaat gaan niet mee; je kunt ze nog in een bestand lezen."
+  pl: "To, co jest na tym urządzeniu ({size}), dołączy wtedy do tego, co już tam jest, zaszyfrowane tak, że mogą to odczytać tylko Twoje urządzenia. Obowiązują ustawienia Twojej sieci. Własne reguły, tagi i grupy tego urządzenia nie zostaną przeniesione; nadal będzie można je przeczytać w pliku."
+  pt: "O que está neste dispositivo ({size}) junta-se então ao que já lá está, encriptado para que só os seus dispositivos o possam ler. Valem as definições da sua rede. As regras, etiquetas e grupos próprios deste dispositivo não são transferidos; pode continuar a lê-los num ficheiro."
+  pt-BR: "O que está neste dispositivo ({size}) se junta então ao que já está lá, criptografado para que só os seus dispositivos possam ler. Valem as configurações da sua rede. As regras, etiquetas e grupos próprios deste dispositivo não vão junto; você ainda pode lê-los em um arquivo."
+  pt-PT: "O que está neste dispositivo ({size}) junta-se então ao que já lá está, encriptado para que só os seus dispositivos o possam ler. Valem as definições da sua rede. As regras, etiquetas e grupos próprios deste dispositivo não são transferidos; pode continuar a lê-los num ficheiro."
+  ru: "То, что есть на этом устройстве ({size}), добавится тогда к тому, что там уже есть, и будет зашифровано так, что прочитать это смогут только ваши устройства. Действуют настройки вашей сети. Собственные правила, метки и группы этого устройства не переносятся; их по-прежнему можно прочитать в файле."
+  sv: "Det som finns på den här enheten ({size}) läggs då till det som redan finns där, krypterat så att bara dina enheter kan läsa det. Nätverkets inställningar gäller. Den här enhetens egna regler, taggar och grupper följer inte med; du kan fortfarande läsa dem i en fil."
+  sw: "Kilicho kwenye kifaa hiki ({size}) kitajiunga na kilichopo huko tayari, kikiwa kimesimbwa kwa njia fiche ili vifaa vyako pekee viweze kukisoma. Mipangilio ya mtandao wako ndiyo inayotumika. Kanuni, lebo na vikundi vya kifaa hiki chenyewe havihamishwi; bado unaweza kuvisoma kwenye faili."
+  th: "สิ่งที่อยู่ในอุปกรณ์นี้ ({size}) จะรวมกับสิ่งที่มีอยู่แล้วที่นั่น โดยเข้ารหัสไว้เพื่อให้อ่านได้เฉพาะบนอุปกรณ์ของคุณ การตั้งค่าของเครือข่ายของคุณมีผลใช้ กฎ แท็ก และกลุ่มของอุปกรณ์นี้เองจะไม่ย้ายตามไป คุณยังอ่านได้ในไฟล์"
+  tr: "Bu cihazdakiler ({size}) o zaman orada zaten bulunanlara eklenir ve yalnızca cihazlarınız okuyabilecek şekilde şifrelenir. Ağınızın ayarları geçerlidir. Bu cihazın kendi kuralları, etiketleri ve grupları taşınmaz; onları yine de bir dosyada okuyabilirsiniz."
+  uk: "Те, що є на цьому пристрої ({size}), додасться тоді до того, що там уже є, і буде зашифроване так, що прочитати це зможуть лише ваші пристрої. Діють налаштування вашої мережі. Власні правила, теги та групи цього пристрою не переносяться; їх і далі можна прочитати у файлі."
+  vi: "Những gì có trên thiết bị này ({size}) khi đó được gộp với những gì đã có ở đó, được mã hóa để chỉ các thiết bị của bạn đọc được. Cài đặt của mạng bạn được áp dụng. Các quy tắc, thẻ và nhóm riêng của thiết bị này không được chuyển theo; bạn vẫn đọc được chúng trong một tệp."
+  zh: "此设备上的内容（{size}）随后会加入那里已有的内容，并经过加密，只有你的设备能读取。以你网络的设置为准。此设备自己的规则、标签和群组不会一起移动；你仍可以在一个文件中读到它们。"
+  zh-HK: "此裝置上的內容（{size}）隨後會加入那裏已有的內容，並經過加密，只有你的裝置能讀取。以你網絡的設定為準。此裝置自己的規則、標籤和群組不會一起移動；你仍可以在一個檔案中讀到它們。"

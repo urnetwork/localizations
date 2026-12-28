@@ -1,0 +1,14 @@
+description: "Account > Connected apps > an application: the website that the person was sent to when they allowed it. {address} is a host name."
+source: "Goes to {address}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+localizations:
+  en: "Goes to {address}"

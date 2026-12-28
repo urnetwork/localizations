@@ -1,0 +1,43 @@
+description: "As storage_move_offer_no_charge, for Pro. {button} is storage_move_title."
+source: "Nothing goes to URnetwork until you choose “{button}”."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: button
+    type: string
+localizations:
+  ar: "لا يذهب شيء إلى URnetwork حتى تختار «{button}»."
+  cs: "Do URnetwork nic neodejde, dokud nezvolíte „{button}“."
+  de: "Nichts geht an URnetwork, bevor du „{button}“ wählst."
+  el: "Τίποτα δεν πηγαίνει στο URnetwork μέχρι να επιλέξετε «{button}»."
+  en: "Nothing goes to URnetwork until you choose “{button}”."
+  es: "Nada va a URnetwork hasta que elijas «{button}»."
+  es-419: "Nada va a URnetwork hasta que elijas «{button}»."
+  es-MX: "Nada va a URnetwork hasta que elijas «{button}»."
+  fa: "تا وقتی «{button}» را انتخاب نکنید، چیزی به URnetwork نمی‌رود."
+  fr: "Rien n’est envoyé à URnetwork tant que vous n’avez pas choisi « {button} »."
+  he: "שום דבר לא נשלח אל URnetwork עד שתבחרו ”{button}“."
+  hi: "जब तक आप “{button}” नहीं चुनते, URnetwork को कुछ नहीं भेजा जाता।"
+  id: "Tidak ada yang dikirim ke URnetwork sampai Anda memilih “{button}”."
+  it: "Nulla va a URnetwork finché non scegli “{button}”."
+  ja: "「{button}」を選ぶまで、URnetwork には何も送られません。"
+  ko: "‘{button}’을(를) 선택하기 전에는 아무것도 URnetwork로 가지 않습니다."
+  nl: "Er gaat niets naar URnetwork totdat je ‘{button}’ kiest."
+  pl: "Nic nie trafi do URnetwork, dopóki nie wybierzesz „{button}”."
+  pt: "Nada vai para a URnetwork até escolher “{button}”."
+  pt-BR: "Nada vai para a URnetwork até você escolher “{button}”."
+  pt-PT: "Nada vai para a URnetwork até escolher “{button}”."
+  ru: "Ничего не попадёт в URnetwork, пока вы не выберете «{button}»."
+  sv: "Inget går till URnetwork förrän du väljer ”{button}”."
+  sw: "Hakuna kinachoenda kwa URnetwork hadi uchague “{button}”."
+  th: "ไม่มีสิ่งใดส่งไปที่ URnetwork จนกว่าคุณจะเลือก “{button}”"
+  tr: "“{button}” seçeneğini seçene kadar URnetwork’e hiçbir şey gitmez."
+  uk: "Нічого не потрапить до URnetwork, доки ви не виберете «{button}»."
+  vi: "Không có gì được gửi đến URnetwork cho đến khi bạn chọn “{button}”."
+  zh: "在你选择“{button}”之前，不会有任何内容发送到 URnetwork。"
+  zh-HK: "在你選擇「{button}」之前，不會有任何內容傳送到 URnetwork。"

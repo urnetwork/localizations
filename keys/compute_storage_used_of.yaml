@@ -1,0 +1,45 @@
+description: "The amount of the included storage (compute_storage_included), in the compute balance bar's legend and at the end of its line on the compute balance page: what is stored, of what the plan includes. Each placeholder is a size with its unit, such as \"3.2 GB\" and \"10 GB\"."
+source: "{used} of {included}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: included
+    type: string
+localizations:
+  ar: "{used} من {included}"
+  cs: "{used} z {included}"
+  de: "{used} von {included}"
+  el: "{used} από {included}"
+  en: "{used} of {included}"
+  es: "{used} de {included}"
+  es-419: "{used} de {included}"
+  es-MX: "{used} de {included}"
+  fa: "{used} از {included}"
+  fr: "{used} sur {included}"
+  he: "{used} מתוך {included}"
+  hi: "{included} में से {used}"
+  id: "{used} dari {included}"
+  it: "{used} su {included}"
+  ja: "{included} 中 {used}"
+  ko: "{included} 중 {used}"
+  nl: "{used} van {included}"
+  pl: "{used} z {included}"
+  pt: "{used} de {included}"
+  pt-BR: "{used} de {included}"
+  pt-PT: "{used} de {included}"
+  ru: "{used} из {included}"
+  sv: "{used} av {included}"
+  sw: "{used} kati ya {included}"
+  th: "{used} จาก {included}"
+  tr: "{used} / {included}"
+  uk: "{used} з {included}"
+  vi: "{used} trên {included}"
+  zh: "{used} / {included}"
+  zh-HK: "{used} / {included}"

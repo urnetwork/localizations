@@ -1,7 +1,12 @@
 description: "Account Settings, native calendar write approval card. Who will receive email"
 source: "Who will receive email"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "مستلمو البريد الإلكتروني"
   cs: "Komu přijde e-mail"

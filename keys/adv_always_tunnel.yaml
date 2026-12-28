@@ -1,6 +1,7 @@
 description: "Connect page, Advanced Mode, the connection inspector and an Activity row's menu: the button that keeps the connection's host inside the VPN tunnel. It adds a rule for a host that bypassed the tunnel, or removes the bypass rule while one is in force."
 source: "Always tunnel"
 platforms:
+  - android
   - linux
   - windows
 localizations:

@@ -1,7 +1,12 @@
 description: "Label for the most recent readable version of the selected agent's summary."
 source: "Latest summary"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "أحدث ملخص"
   cs: "Nejnovější souhrn"

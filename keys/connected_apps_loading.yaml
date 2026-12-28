@@ -1,7 +1,8 @@
 description: "Accessibility announcement while Account's Connected apps screen (A5) loads the current person's sites."
 source: "Loading connected apps"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جارٍ تحميل التطبيقات المتصلة"
   cs: "Načítají se připojené aplikace"

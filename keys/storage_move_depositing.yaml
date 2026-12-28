@@ -1,0 +1,43 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under “Connect these again afterwards”. {names} is a list of agents and servers."
+source: "Until you’ve connected them again, these can’t deliver into this device’s folders: {names}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "Until you’ve connected them again, these can’t deliver into this device’s folders: {names}"
+  ar: "إلى أن تعيد توصيلها، لا يمكن لهذه تسليم أي شيء إلى مجلدات هذا الجهاز: {names}"
+  cs: "Dokud je znovu nepřipojíte, nemohou do složek tohoto zařízení nic doručovat: {names}"
+  de: "Bis du sie wieder verbunden hast, können diese nichts in die Ordner dieses Geräts liefern: {names}"
+  el: "Μέχρι να τα συνδέσετε ξανά, αυτά δεν μπορούν να παραδώσουν τίποτα στους φακέλους αυτής της συσκευής: {names}"
+  es: "Hasta que los vuelvas a conectar, estos no pueden entregar nada en las carpetas de este dispositivo: {names}"
+  es-419: "Hasta que los vuelvas a conectar, estos no pueden entregar nada en las carpetas de este dispositivo: {names}"
+  es-MX: "Hasta que los vuelvas a conectar, estos no pueden entregar nada en las carpetas de este dispositivo: {names}"
+  fa: "تا وقتی دوباره متصلشان نکرده‌اید، این‌ها نمی‌توانند چیزی به پوشه‌های این دستگاه تحویل دهند: {names}"
+  fr: "Tant que vous ne les avez pas reconnectés, ceux-ci ne peuvent rien livrer dans les dossiers de cet appareil : {names}"
+  he: "עד שתחברו אותם מחדש, אלה לא יכולים למסור דבר לתיקיות של המכשיר הזה: {names}"
+  hi: "जब तक आप इन्हें फिर से कनेक्ट नहीं करते, ये इस डिवाइस के फ़ोल्डर में कुछ भी नहीं पहुँचा सकते: {names}"
+  id: "Sampai Anda menghubungkannya lagi, ini tidak bisa mengirim apa pun ke folder perangkat ini: {names}"
+  it: "Finché non li ricolleghi, questi non possono consegnare nulla nelle cartelle di questo dispositivo: {names}"
+  ja: "もう一度接続するまで、次のものはこのデバイスのフォルダに何も届けられません: {names}"
+  ko: "다시 연결할 때까지 다음은 이 기기의 폴더에 아무것도 전달할 수 없습니다: {names}"
+  nl: "Tot je ze opnieuw hebt verbonden, kunnen deze niets in de mappen van dit apparaat afleveren: {names}"
+  pl: "Dopóki nie połączysz ich ponownie, nie mogą one niczego dostarczać do folderów tego urządzenia: {names}"
+  pt: "Até os voltar a ligar, estes não podem entregar nada nas pastas deste dispositivo: {names}"
+  pt-BR: "Até você conectá-los de novo, estes não podem entregar nada nas pastas deste dispositivo: {names}"
+  pt-PT: "Até os voltar a ligar, estes não podem entregar nada nas pastas deste dispositivo: {names}"
+  ru: "Пока вы не подключите их заново, они не могут ничего доставлять в папки этого устройства: {names}"
+  sv: "Tills du har anslutit dem igen kan de här inte leverera till den här enhetens mappar: {names}"
+  sw: "Hadi utakapoviunganisha tena, hivi haviwezi kuleta chochote kwenye folda za kifaa hiki: {names}"
+  th: "จนกว่าคุณจะเชื่อมต่ออีกครั้ง รายการเหล่านี้จะส่งอะไรเข้าโฟลเดอร์ของอุปกรณ์นี้ไม่ได้: {names}"
+  tr: "Siz yeniden bağlayana kadar bunlar bu cihazın klasörlerine hiçbir şey teslim edemez: {names}"
+  uk: "Доки ви не підключите їх знову, вони не можуть нічого доставляти в папки цього пристрою: {names}"
+  vi: "Cho đến khi bạn kết nối lại, những mục này không thể gửi gì vào các thư mục của thiết bị này: {names}"
+  zh: "在你重新连接之前，这些无法向此设备的文件夹传送任何内容：{names}"
+  zh-HK: "在你重新連接之前，這些無法向此裝置的資料夾傳送任何內容：{names}"

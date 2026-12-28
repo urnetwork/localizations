@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before the id of an agent’s run, whose changes to files would be undone."
+source: "Undoes the changes of"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يتراجع عن تغييرات"
+  cs: "Vrátí změny z běhu"
+  de: "Macht die Änderungen rückgängig von"
+  el: "Αναιρεί τις αλλαγές του"
+  en: "Undoes the changes of"
+  es: "Deshace los cambios de"
+  es-419: "Deshace los cambios de"
+  es-MX: "Deshace los cambios de"
+  fa: "تغییرات این اجرا را برمی‌گرداند"
+  fr: "Annule les modifications de"
+  he: "מבטל את השינויים של"
+  hi: "इसके बदलाव वापस लेता है"
+  id: "Membatalkan perubahan dari"
+  it: "Annulla le modifiche di"
+  ja: "変更を取り消す実行"
+  ko: "변경을 되돌릴 실행"
+  nl: "Draait de wijzigingen terug van"
+  pl: "Cofa zmiany z"
+  pt: "Anula as alterações de"
+  pt-BR: "Desfaz as alterações de"
+  pt-PT: "Anula as alterações de"
+  ru: "Отменяет изменения запуска"
+  sv: "Ångrar ändringarna från"
+  sw: "Hutendua mabadiliko ya"
+  th: "ย้อนการเปลี่ยนแปลงของ"
+  tr: "Şu çalıştırmanın değişikliklerini geri alır"
+  uk: "Скасовує зміни запуску"
+  vi: "Hoàn tác thay đổi của"
+  zh: "撤销此次运行的更改"
+  zh-HK: "復原這次執行的更改"

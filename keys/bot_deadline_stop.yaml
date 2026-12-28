@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. Stop now and keep the last checked result."
 source: "Stop now"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "إيقاف الآن"
   cs: "Zastavit nyní"

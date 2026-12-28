@@ -1,7 +1,8 @@
 description: "Android Programs private checks and evaluation report. No detectable difference."
 source: "No detectable difference"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا فرق قابل للكشف"
   cs: "Žádný zjistitelný rozdíl"
@@ -21,7 +22,7 @@ localizations:
   ko: "감지 가능한 차이 없음"
   nl: "Geen detecteerbaar verschil"
   pl: "Brak wykrywalnej różnicy"
-  pt: "Sem diferença detectável"
+  pt: "Sem diferença detetável"
   pt-BR: "Sem diferença detectável"
   pt-PT: "Sem diferença detetável"
   ru: "Разница не обнаружена"

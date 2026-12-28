@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): how a deletion stands: it waits. {date} is a date with a time."
+source: "Runs on {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "التنفيذ في {date}"
+  cs: "Provede se {date}"
+  de: "Läuft am {date}"
+  el: "Εκτελείται {date}"
+  en: "Runs on {date}"
+  es: "Se ejecuta el {date}"
+  es-419: "Se ejecuta el {date}"
+  es-MX: "Se ejecuta el {date}"
+  fa: "اجرا در {date}"
+  fr: "S’exécute le {date}"
+  he: "יתבצע ב־{date}"
+  hi: "{date} को चलेगा"
+  id: "Berjalan pada {date}"
+  it: "Verrà eseguita il {date}"
+  ja: "{date} に実行"
+  ko: "{date}에 실행"
+  nl: "Wordt uitgevoerd op {date}"
+  pl: "Zaplanowane na {date}"
+  pt: "Executada em {date}"
+  pt-BR: "Executada em {date}"
+  pt-PT: "Executada em {date}"
+  ru: "Запланировано на {date}"
+  sv: "Körs {date}"
+  sw: "Itatekelezwa {date}"
+  th: "จะดำเนินการในวันที่ {date}"
+  tr: "{date} tarihinde çalışır"
+  uk: "Заплановано на {date}"
+  vi: "Chạy vào {date}"
+  zh: "将于 {date} 执行"
+  zh-HK: "將於 {date} 執行"

@@ -1,7 +1,8 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Accessible finite step count. {finished} is already localized. {total} selects the plural form of steps."
 source: "{finished} of {total} steps done"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: finished
     type: string

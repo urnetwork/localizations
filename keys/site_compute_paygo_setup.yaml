@@ -1,11 +1,40 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. The button that opens the card company Stripe’s page, where the person agrees to it with the limits above."
 source: "Set up in Stripe"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "إعداد في Stripe"
+  cs: "Nastavit ve Stripe"
   de: "In Stripe einrichten"
+  el: "Ρύθμιση στο Stripe"
   en: "Set up in Stripe"
   es: "Configurar en Stripe"
+  es-419: "Configurar en Stripe"
+  es-MX: "Configurar en Stripe"
+  fa: "تنظیم در Stripe"
+  fr: "Configurer dans Stripe"
+  he: "הגדרה ב־Stripe"
+  hi: "Stripe में सेट करें"
+  id: "Siapkan di Stripe"
+  it: "Configura in Stripe"
+  ja: "Stripe で設定"
+  ko: "Stripe에서 설정"
+  nl: "Instellen in Stripe"
+  pl: "Skonfiguruj w Stripe"
+  pt: "Configurar na Stripe"
+  pt-BR: "Configurar na Stripe"
+  pt-PT: "Configurar na Stripe"
   ru: "Настроить в Stripe"
+  sv: "Konfigurera i Stripe"
+  sw: "Sanidi katika Stripe"
+  th: "ตั้งค่าใน Stripe"
+  tr: "Stripe’ta kur"
+  uk: "Налаштувати у Stripe"
+  vi: "Thiết lập trong Stripe"
   zh: "在 Stripe 中设置"
+  zh-HK: "在 Stripe 設定"

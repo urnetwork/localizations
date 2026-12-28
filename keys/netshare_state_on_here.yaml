@@ -1,0 +1,43 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: this device may use what the other network shares. {date} is a date with its time."
+source: "On for this device until {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "مفعّلة لهذا الجهاز حتى {date}"
+  cs: "Pro toto zařízení zapnuto do {date}"
+  de: "Für dieses Gerät eingeschaltet bis {date}"
+  el: "Ενεργή για αυτή τη συσκευή έως {date}"
+  en: "On for this device until {date}"
+  es: "Activo para este dispositivo hasta el {date}"
+  es-419: "Activo para este dispositivo hasta el {date}"
+  es-MX: "Activo para este dispositivo hasta el {date}"
+  fa: "برای این دستگاه تا {date} روشن"
+  fr: "Activé pour cet appareil jusqu’au {date}"
+  he: "מופעל במכשיר הזה עד {date}"
+  hi: "इस डिवाइस के लिए {date} तक चालू"
+  id: "Aktif untuk perangkat ini hingga {date}"
+  it: "Attiva per questo dispositivo fino al {date}"
+  ja: "このデバイスで{date}までオン"
+  ko: "이 기기에서 {date}까지 켜짐"
+  nl: "Aan voor dit apparaat tot {date}"
+  pl: "Włączone na tym urządzeniu do {date}"
+  pt: "Ativa para este dispositivo até {date}"
+  pt-BR: "Ativo para este dispositivo até {date}"
+  pt-PT: "Ativa para este dispositivo até {date}"
+  ru: "Включено для этого устройства до {date}"
+  sv: "På för den här enheten till {date}"
+  sw: "Imewashwa kwa kifaa hiki hadi {date}"
+  th: "เปิดสำหรับอุปกรณ์นี้จนถึง {date}"
+  tr: "Bu cihaz için şu tarihe kadar açık: {date}"
+  uk: "Увімкнено для цього пристрою до {date}"
+  vi: "Bật cho thiết bị này đến {date}"
+  zh: "已为此设备开启，至 {date}"
+  zh-HK: "已為此裝置開啟，至 {date}"

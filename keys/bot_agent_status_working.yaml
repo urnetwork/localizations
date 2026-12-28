@@ -1,7 +1,12 @@
 description: "Agent status while it is doing work."
 source: "Working"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "يعمل"
   cs: "Pracuje"

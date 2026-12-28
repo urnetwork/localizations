@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). Keep mine"
 source: "Keep mine"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الاحتفاظ بنسختي"
   cs: "Ponechat moji verzi"
@@ -21,7 +26,7 @@ localizations:
   ko: "내 버전 유지"
   nl: "Mijn versie behouden"
   pl: "Zachowaj moją wersję"
-  pt: "Manter minha versão"
+  pt: "Manter a minha versão"
   pt-BR: "Manter minha versão"
   pt-PT: "Manter a minha versão"
   ru: "Оставить мою версию"

@@ -1,0 +1,41 @@
+description: "Convert SN25α to TAO screen, a note under the numbers. The amount comes with its unit, SN25α."
+source: "This key has too little TAO for the fee, so it pays about %@ instead."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "في هذا المفتاح قدر قليل جدًا من TAO لا يكفي للرسوم، لذلك يدفع نحو {amount} بدلًا من ذلك."
+  cs: "Tento klíč má na poplatek málo TAO, takže místo toho zaplatí asi {amount}."
+  de: "Dieser Schlüssel hat zu wenig TAO für die Gebühr und zahlt stattdessen etwa {amount}."
+  el: "Αυτό το κλειδί έχει πολύ λίγο TAO για τη χρέωση, οπότε πληρώνει περίπου {amount} στη θέση της."
+  en: "This key has too little TAO for the fee, so it pays about {amount} instead."
+  es: "Esta clave tiene muy poco TAO para la comisión, así que paga unos {amount} en su lugar."
+  es-419: "Esta clave tiene muy poco TAO para la comisión, así que paga unos {amount} en su lugar."
+  es-MX: "Esta clave tiene muy poco TAO para la comisión, así que paga unos {amount} en su lugar."
+  fa: "TAO این کلید برای کارمزد خیلی کم است، بنابراین به‌جای آن حدود {amount} می‌پردازد."
+  fr: "Cette clé a trop peu de TAO pour les frais, elle paie donc environ {amount} à la place."
+  he: "במפתח הזה יש מעט מדי TAO לעמלה, ולכן הוא משלם במקום זאת בערך {amount}."
+  hi: "इस कुंजी में शुल्क के लिए TAO बहुत कम है, इसलिए यह उसकी जगह लगभग {amount} देती है।"
+  id: "TAO di kunci ini terlalu sedikit untuk biayanya, jadi kunci ini membayar sekitar {amount} sebagai gantinya."
+  it: "Questa chiave ha troppo poco TAO per la commissione, quindi paga circa {amount} al suo posto."
+  ja: "このキーは手数料に使う TAO が少なすぎるため、代わりに約 {amount} を支払います。"
+  ko: "이 키에는 수수료로 쓸 TAO가 너무 적어 대신 약 {amount}를 냅니다."
+  nl: "Deze sleutel heeft te weinig TAO voor de kosten, dus hij betaalt in plaats daarvan ongeveer {amount}."
+  pl: "Ten klucz ma za mało TAO na opłatę, więc zamiast tego płaci około {amount}."
+  pt: "Esta chave tem muito pouco TAO para a taxa, por isso paga cerca de {amount} em vez disso."
+  pt-BR: "Esta chave tem muito pouco TAO para a taxa, então paga cerca de {amount} no lugar."
+  pt-PT: "Esta chave tem muito pouco TAO para a taxa, por isso paga cerca de {amount} em vez disso."
+  ru: "На этом ключе слишком мало TAO для комиссии, поэтому вместо этого он платит около {amount}."
+  sv: "Den här nyckeln har för lite TAO för avgiften, så den betalar ungefär {amount} i stället."
+  sw: "Ufunguo huu una TAO kidogo mno kwa ada, kwa hivyo unalipa takriban {amount} badala yake."
+  th: "คีย์นี้มี TAO น้อยเกินไปสำหรับค่าธรรมเนียม จึงจ่ายประมาณ {amount} แทน"
+  tr: "Bu anahtarda ücret için çok az TAO var, bu yüzden onun yerine yaklaşık {amount} öder."
+  uk: "На цьому ключі замало TAO для комісії, тому натомість він платить приблизно {amount}."
+  vi: "Khóa này có quá ít TAO để trả phí nên trả khoảng {amount} thay thế."
+  zh: "此密钥上的 TAO 太少，不足以支付费用，因此改为支付约 {amount}。"
+  zh-HK: "此金鑰上的 TAO 太少，不足以支付費用，因此改為支付約 {amount}。"

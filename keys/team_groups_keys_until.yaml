@@ -1,0 +1,14 @@
+description: "Team, groups and roles (TM8 in DESIGN-UI.md): under the name of a person who left the group at the company’s sign-in provider and still is an Admin, Billing admin or Auditor. Another person’s device has to take over the keys that go with the role first. {time} is a time with its date."
+source: "Loses the role once a device that has its keys is on, and at the latest at {time}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Loses the role once a device that has its keys is on, and at the latest at {time}."

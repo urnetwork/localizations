@@ -1,7 +1,8 @@
 description: "Account Settings, native calendar write approval card. Event {index} · {operation} · {title}"
 source: "Event {index} · {operation} · {title}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: index
     type: string
@@ -10,7 +11,7 @@ placeholders:
   - name: title
     type: string
 localizations:
-  ar: "الحدث {index} · {operation} · {title}"
+  ar: "الحدث {index}، {operation}، {title}"
   cs: "Událost {index} · {operation} · {title}"
   de: "Termin {index} · {operation} · {title}"
   el: "Συμβάν {index} · {operation} · {title}"
@@ -18,7 +19,7 @@ localizations:
   es: "Evento {index} · {operation} · {title}"
   es-419: "Evento {index} · {operation} · {title}"
   es-MX: "Evento {index} · {operation} · {title}"
-  fa: "رویداد {index} · {operation} · {title}"
+  fa: "رویداد {index}، {operation}، {title}"
   fr: "Événement {index} · {operation} · {title}"
   he: "אירוע {index} · {operation} · {title}"
   hi: "इवेंट {index} · {operation} · {title}"

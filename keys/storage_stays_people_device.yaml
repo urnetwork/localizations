@@ -1,0 +1,16 @@
+description: "As storage_stays_people, for a storage that moves away from {device}."
+source: "What only its owner can move stays on {device}: passwords, mail, sessions and folders of {names}. It follows by itself once they open URnetwork on a device of theirs."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: names
+    type: string
+localizations:
+  en: "What only its owner can move stays on {device}: passwords, mail, sessions and folders of {names}. It follows by itself once they open URnetwork on a device of theirs."

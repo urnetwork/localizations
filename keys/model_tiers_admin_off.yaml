@@ -1,0 +1,43 @@
+description: "The page \"Who can read your work\" (entry 6 of DESIGN-THIRD-PASS.md): three privacy tiers for AI models and the companies that run them, with a switch for each. A person sees it once before the first use of anything off their own device, and again in Settings, Models. Under a switch that an admin of the team turned off. {name} is the admin's name."
+source: "%@ turned this off for your team."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "أوقف {name} هذا لفريقك."
+  cs: "Pro váš tým to vypnul uživatel {name}."
+  de: "{name} hat das für dein Team ausgeschaltet."
+  el: "Ο χρήστης {name} το απενεργοποίησε για την ομάδα σας."
+  en: "{name} turned this off for your team."
+  es: "{name} ha desactivado esto para tu equipo."
+  es-419: "{name} desactivó esto para tu equipo."
+  es-MX: "{name} desactivó esto para tu equipo."
+  fa: "{name} این را برای تیم شما خاموش کرده است."
+  fr: "{name} a désactivé cela pour votre équipe."
+  he: "האפשרות כובתה עבור הצוות שלך על ידי {name}."
+  hi: "{name} ने इसे आपकी टीम के लिए बंद कर दिया है।"
+  id: "{name} menonaktifkan ini untuk tim Anda."
+  it: "{name} ha disattivato questa opzione per il tuo team."
+  ja: "{name} さんがチームに対してこれをオフにしました。"
+  ko: "{name} 님이 팀에서 이 항목을 껐습니다."
+  nl: "{name} heeft dit voor je team uitgeschakeld."
+  pl: "Dla Twojego zespołu wyłącza to {name}."
+  pt: "{name} desativou isto para a sua equipa."
+  pt-BR: "{name} desativou isto para sua equipe."
+  pt-PT: "{name} desativou isto para a sua equipa."
+  ru: "Для вашей команды это отключено пользователем {name}."
+  sv: "{name} har stängt av det här för ditt team."
+  sw: "{name} amezima hii kwa timu yako."
+  th: "{name} ปิดสิ่งนี้สำหรับทีมของคุณ"
+  tr: "{name} bunu ekibiniz için kapattı."
+  uk: "Для вашої команди це вимкнено користувачем {name}."
+  vi: "{name} đã tắt mục này cho nhóm của bạn."
+  zh: "{name} 已为你的团队关闭此项。"
+  zh-HK: "{name} 已為你的團隊關閉此項。"

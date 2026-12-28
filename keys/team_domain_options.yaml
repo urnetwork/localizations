@@ -1,7 +1,8 @@
 description: "Android Team TM9 unavailable DNS verification and domain controls"
 source: "Add, verify or remove a domain and view its DNS TXT record"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "إضافة نطاق أو التحقّق منه أو إزالته وعرض سجل DNS TXT الخاص به"
   cs: "Přidání, ověření nebo odebrání domény a zobrazení jejího DNS záznamu TXT"
@@ -21,7 +22,7 @@ localizations:
   ko: "도메인을 추가, 확인 또는 삭제하고 DNS TXT 레코드 보기"
   nl: "Een domein toevoegen, verifiëren of verwijderen en het DNS-TXT-record bekijken"
   pl: "Dodanie, weryfikacja lub usunięcie domeny i wyświetlenie jej rekordu DNS TXT"
-  pt: "Adicionar, verificar ou remover um domínio e ver seu registro DNS TXT"
+  pt: "Adicionar, verificar ou remover um domínio e ver o seu registo DNS TXT"
   pt-BR: "Adicionar, verificar ou remover um domínio e ver seu registro DNS TXT"
   pt-PT: "Adicionar, verificar ou remover um domínio e ver o seu registo DNS TXT"
   ru: "Добавление, проверка или удаление домена и просмотр его DNS-записи TXT"

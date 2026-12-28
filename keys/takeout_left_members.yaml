@@ -1,0 +1,112 @@
+description: "Account > Storage, Take everything out (takeout_title), under takeout_left_title: what others in the Team keep to themselves, where this member could open it. {count} is how many."
+source: "{count} folders and repositories that other members keep to themselves"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا مجلدات أو مستودعات يحتفظ بها أعضاء آخرون لأنفسهم"
+    one: "مجلد أو مستودع واحد يحتفظ به عضو آخر لنفسه"
+    two: "مجلدان أو مستودعان يحتفظ بهما أعضاء آخرون لأنفسهم"
+    few: "{count} مجلدات ومستودعات يحتفظ بها أعضاء آخرون لأنفسهم"
+    many: "{count} مجلدًا ومستودعًا يحتفظ بها أعضاء آخرون لأنفسهم"
+    other: "{count} مجلد ومستودع يحتفظ بها أعضاء آخرون لأنفسهم"
+  cs:
+    one: "{count} složka nebo repozitář, které si jiný člen nechává pro sebe"
+    few: "{count} složky a repozitáře, které si jiní členové nechávají pro sebe"
+    many: "{count} složky a repozitáře, které si jiní členové nechávají pro sebe"
+    other: "{count} složek a repozitářů, které si jiní členové nechávají pro sebe"
+  de:
+    one: "{count} Ordner oder Repository, das ein anderes Mitglied für sich behält"
+    other: "{count} Ordner und Repositorys, die andere Mitglieder für sich behalten"
+  el:
+    one: "{count} φάκελος ή αποθετήριο που άλλο μέλος κρατά για τον εαυτό του"
+    other: "{count} φάκελοι και αποθετήρια που άλλα μέλη κρατούν για τον εαυτό τους"
+  en:
+    one: "{count} folder or repository that another member keeps to themselves"
+    other: "{count} folders and repositories that other members keep to themselves"
+  es:
+    one: "{count} carpeta o repositorio que otro miembro guarda para sí"
+    other: "{count} carpetas y repositorios que otros miembros guardan para sí"
+  es-419:
+    one: "{count} carpeta o repositorio que otro miembro guarda para sí"
+    other: "{count} carpetas y repositorios que otros miembros guardan para sí"
+  es-MX:
+    one: "{count} carpeta o repositorio que otro miembro guarda para sí"
+    other: "{count} carpetas y repositorios que otros miembros guardan para sí"
+  fa:
+    one: "{count} پوشه یا مخزن که عضو دیگری برای خودش نگه می‌دارد"
+    other: "{count} پوشه و مخزن که اعضای دیگر برای خودشان نگه می‌دارند"
+  fr:
+    one: "{count} dossier ou dépôt qu’un autre membre garde pour lui"
+    other: "{count} dossiers et dépôts que d’autres membres gardent pour eux"
+  he:
+    one: "תיקייה או מאגר אחד שחבר אחר שומר לעצמו"
+    two: "שתי תיקיות או שני מאגרים שחברים אחרים שומרים לעצמם"
+    many: "{count} תיקיות ומאגרים שחברים אחרים שומרים לעצמם"
+    other: "{count} תיקיות ומאגרים שחברים אחרים שומרים לעצמם"
+  hi:
+    one: "{count} फ़ोल्डर या रिपॉज़िटरी जिसे कोई दूसरा सदस्य अपने तक रखता है"
+    other: "{count} फ़ोल्डर और रिपॉज़िटरी जिन्हें दूसरे सदस्य अपने तक रखते हैं"
+  id:
+    other: "{count} folder dan repositori yang disimpan anggota lain untuk diri sendiri"
+  it:
+    one: "{count} cartella o repository che un altro membro tiene per sé"
+    other: "{count} cartelle e repository che altri membri tengono per sé"
+  ja:
+    other: "ほかのメンバーが自分だけで持っているフォルダーとリポジトリ {count} 件"
+  ko:
+    other: "다른 구성원이 혼자 보관하는 폴더와 저장소 {count}개"
+  nl:
+    one: "{count} map of repository die een ander lid voor zichzelf houdt"
+    other: "{count} mappen en repository’s die andere leden voor zichzelf houden"
+  pl:
+    one: "{count} folder lub repozytorium, które inny członek zachowuje dla siebie"
+    few: "{count} foldery i repozytoria, które inni członkowie zachowują dla siebie"
+    many: "{count} folderów i repozytoriów, które inni członkowie zachowują dla siebie"
+    other: "{count} folderu i repozytorium, które inni członkowie zachowują dla siebie"
+  pt:
+    one: "{count} pasta ou repositório que outro membro reserva para si"
+    other: "{count} pastas e repositórios que outros membros reservam para si"
+  pt-BR:
+    one: "{count} pasta ou repositório que outro membro reserva para si"
+    other: "{count} pastas e repositórios que outros membros reservam para si"
+  pt-PT:
+    one: "{count} pasta ou repositório que outro membro reserva para si"
+    other: "{count} pastas e repositórios que outros membros reservam para si"
+  ru:
+    one: "{count} папка или репозиторий, доступные только другому участнику"
+    few: "{count} папки и репозитория, доступные только другим участникам"
+    many: "{count} папок и репозиториев, доступных только другим участникам"
+    other: "{count} папки и репозитория, доступные только другим участникам"
+  sv:
+    one: "{count} mapp eller kodförråd som en annan medlem har för sig själv"
+    other: "{count} mappar och kodförråd som andra medlemmar har för sig själva"
+  sw:
+    one: "Folda au hazina {count} ambayo mwanachama mwingine anajiwekea mwenyewe"
+    other: "Folda na hazina {count} ambazo wanachama wengine wanajiwekea wenyewe"
+  th:
+    other: "{count} โฟลเดอร์และที่เก็บที่สมาชิกคนอื่นเก็บไว้ใช้เอง"
+  tr:
+    one: "Başka bir üyenin kendine ayırdığı {count} klasör veya depo"
+    other: "Diğer üyelerin kendilerine ayırdığı {count} klasör ve depo"
+  uk:
+    one: "{count} папка або репозиторій, доступні лише іншому учаснику"
+    few: "{count} папки й репозиторії, доступні лише іншим учасникам"
+    many: "{count} папок і репозиторіїв, доступних лише іншим учасникам"
+    other: "{count} папки й репозиторію, доступні лише іншим учасникам"
+  vi:
+    other: "{count} thư mục và kho mà các thành viên khác giữ riêng"
+  zh:
+    other: "{count} 个由其他成员自己保留的文件夹和仓库"
+  zh-HK:
+    other: "{count} 個由其他成員自己保留的資料夾和儲存庫"

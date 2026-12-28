@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. What happens to a prompt to a model in a TEE."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. What happens to a prompt to a model in a TEE."
 source: "Runs on the provider's TEE hardware, which proves the machine, not the code that reads your words. The provider is trusted not to attack it."
 platforms:
   - site
 localizations:
+  ar: "يعمل على عتاد TEE لدى المزوّد، وهو يُثبت هوية الجهاز، لا الشيفرة التي تقرأ كلماتك. والمزوّد موثوق به في ألا يهاجمه."
+  de: "Läuft auf der TEE-Hardware des Anbieters, die die Maschine nachweist, nicht den Code, der deine Worte liest. Es wird darauf vertraut, dass der Anbieter sie nicht angreift."
   en: "Runs on the provider's TEE hardware, which proves the machine, not the code that reads your words. The provider is trusted not to attack it."
+  es: "Se ejecuta en el hardware TEE del proveedor, que demuestra cuál es la máquina, no el código que lee tus palabras. Se confía en que el proveedor no la ataque."
+  ru: "Работает на оборудовании TEE провайдера, которое подтверждает машину, но не код, читающий ваши слова. Провайдеру доверяют в том, что он её не атакует."
+  zh: "在提供商的 TEE 硬件上运行，该硬件证明的是机器，而不是读取你文字的代码。需要信任提供商不会攻击它。"

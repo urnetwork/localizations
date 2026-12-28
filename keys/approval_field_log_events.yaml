@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before a number: entries of the app’s own log, which hold codes and times but no content."
+source: "Events in the app’s log"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "أحداث في سجل التطبيق"
+  cs: "Události v protokolu aplikace"
+  de: "Ereignisse im App-Protokoll"
+  el: "Συμβάντα στο αρχείο καταγραφής"
+  en: "Events in the app’s log"
+  es: "Eventos en el registro de la app"
+  es-419: "Eventos en el registro de la app"
+  es-MX: "Eventos en el registro de la app"
+  fa: "رویدادهای گزارش برنامه"
+  fr: "Événements du journal de l’app"
+  he: "אירועים ביומן האפליקציה"
+  hi: "ऐप लॉग की घटनाएँ"
+  id: "Peristiwa di log aplikasi"
+  it: "Eventi nel log dell’app"
+  ja: "アプリのログの件数"
+  ko: "앱 로그의 이벤트"
+  nl: "Gebeurtenissen in het app-logboek"
+  pl: "Zdarzenia w dzienniku aplikacji"
+  pt: "Eventos no registo da app"
+  pt-BR: "Eventos no log do app"
+  pt-PT: "Eventos no registo da app"
+  ru: "События в логах приложения"
+  sv: "Händelser i appens logg"
+  sw: "Matukio katika kumbukumbu za programu"
+  th: "เหตุการณ์ในบันทึกของแอป"
+  tr: "Uygulama günlüğündeki olaylar"
+  uk: "Події в журналі застосунку"
+  vi: "Sự kiện trong nhật ký ứng dụng"
+  zh: "应用日志中的事件"
+  zh-HK: "應用程式記錄中的事件"

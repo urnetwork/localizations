@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under a field on the auto-renew sheet: the amounts it takes, from {min} to {max}, each a dollar amount such as \"$0.01\" or \"$10,000.00\"."
 source: "{min} to {max}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: min
     type: string

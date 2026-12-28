@@ -1,7 +1,12 @@
 description: "Bot amplifier controls and checked run results. Checked."
 source: "Checked"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تم الفحص"
   cs: "Zkontrolováno"

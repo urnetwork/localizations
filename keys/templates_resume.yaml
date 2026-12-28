@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Resume."
 source: "Resume"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "استئناف"
   cs: "Pokračovat"

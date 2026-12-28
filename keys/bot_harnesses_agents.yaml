@@ -1,7 +1,12 @@
-description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. Beside this device's harness: how many agents it holds now."
+description: "Android Bot Harnesses (T2 in DESIGN-UI.md), opened from the harness pill of the Bot's run screen. A harness is where agents run (this device, another of the person's devices, or an enclave); keep it as in models_harnesses. How many agents one session has, the one that leads it and its helpers, or a folded box of a program's graph. A harness's number of sessions is bot_harnesses_sessions."
 source: "{count} agents"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: count
     type: int
@@ -100,7 +105,7 @@ localizations:
     many: "{count} агентів"
     other: "{count} агента"
   vi:
-    other: "{count} tác tử"
+    other: "{count} tác nhân"
   zh:
     other: "{count} 个智能体"
   zh-HK:

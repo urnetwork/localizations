@@ -1,0 +1,41 @@
+description: "Top 200 screen of the one-tap claim, above the btcli command and its copy button. The amount is a number, like 0.0006."
+source: "Run this btcli command on the computer that holds your payout key. It costs about %@ TAO, which isn't refunded. The app goes on by itself once it's registered."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "شغّل أمر btcli هذا على الكمبيوتر الذي يحتوي على مفتاح الدفع الخاص بك. يكلّف نحو {amount} TAO، وهي لا تُسترد. يتابع التطبيق تلقائيًا بعد اكتمال التسجيل."
+  cs: "Spusťte tento příkaz btcli na počítači, na kterém je váš výplatní klíč. Stojí asi {amount} TAO, které se nevrací. Po registraci aplikace pokračuje sama."
+  de: "Führe diesen btcli-Befehl auf dem Computer aus, der deinen Auszahlungsschlüssel enthält. Er kostet etwa {amount} TAO, die nicht erstattet werden. Nach der Registrierung macht die App von selbst weiter."
+  el: "Εκτελέστε αυτή την εντολή btcli στον υπολογιστή που περιέχει το κλειδί πληρωμής σας. Κοστίζει περίπου {amount} TAO, που δεν επιστρέφονται. Η εφαρμογή συνεχίζει μόνη της μόλις γίνει η εγγραφή."
+  en: "Run this btcli command on the computer that holds your payout key. It costs about {amount} TAO, which isn't refunded. The app goes on by itself once it's registered."
+  es: "Ejecuta este comando de btcli en el ordenador que tiene tu clave de pago. Cuesta unos {amount} TAO, que no se reembolsan. La app sigue sola cuando el registro esté hecho."
+  es-419: "Ejecuta este comando de btcli en la computadora que tiene tu clave de pago. Cuesta unos {amount} TAO, que no se reembolsan. La app sigue sola cuando el registro esté hecho."
+  es-MX: "Ejecuta este comando de btcli en la computadora que tiene tu clave de pago. Cuesta unos {amount} TAO, que no se reembolsan. La app sigue sola cuando el registro esté hecho."
+  fa: "این دستور btcli را روی رایانه‌ای که کلید دریافت پرداخت شما را دارد اجرا کنید. حدود {amount} TAO هزینه دارد که بازگردانده نمی‌شود. پس از ثبت‌نام، برنامه خودش ادامه می‌دهد."
+  fr: "Exécutez cette commande btcli sur l’ordinateur qui contient votre clé de paiement. Elle coûte environ {amount} TAO, non remboursés. L’application continue toute seule une fois l’enregistrement fait."
+  he: "הריצו את פקודת ה-btcli הזו במחשב שמכיל את מפתח התשלום שלכם. היא עולה בערך {amount} TAO, שאינם מוחזרים. האפליקציה ממשיכה בעצמה אחרי הרישום."
+  hi: "यह btcli कमांड उस कंप्यूटर पर चलाएँ जिसमें आपकी पेआउट कुंजी है। इसमें लगभग {amount} TAO लगते हैं, जो वापस नहीं मिलते। रजिस्टर होने के बाद ऐप अपने आप आगे बढ़ता है।"
+  id: "Jalankan perintah btcli ini di komputer yang menyimpan kunci pembayaran Anda. Biayanya sekitar {amount} TAO dan tidak dikembalikan. Aplikasi melanjutkan sendiri setelah pendaftaran selesai."
+  it: "Esegui questo comando btcli sul computer che contiene la tua chiave di pagamento. Costa circa {amount} TAO, non rimborsabili. L’app prosegue da sola a registrazione avvenuta."
+  ja: "支払いキーが入っているコンピューターで、この btcli コマンドを実行してください。約 {amount} TAO かかり、返金されません。登録が済むと、アプリが自動で先に進みます。"
+  ko: "지급 키가 들어 있는 컴퓨터에서 이 btcli 명령을 실행하세요. 약 {amount} TAO가 들며 환불되지 않습니다. 등록되면 앱이 자동으로 계속 진행합니다."
+  nl: "Voer deze btcli-opdracht uit op de computer waarop je uitbetalingssleutel staat. Dit kost ongeveer {amount} TAO, die niet wordt terugbetaald. Na de registratie gaat de app vanzelf verder."
+  pl: "Uruchom to polecenie btcli na komputerze, na którym jest twój klucz wypłat. Kosztuje około {amount} TAO i nie podlega zwrotowi. Po rejestracji aplikacja sama przejdzie dalej."
+  pt: "Execute este comando btcli no computador que tem a sua chave de pagamento. Custa cerca de {amount} TAO, que não são reembolsados. A app continua sozinha depois do registo."
+  pt-BR: "Execute este comando btcli no computador que tem sua chave de pagamento. Ele custa cerca de {amount} TAO, que não são reembolsados. O app continua sozinho depois do registro."
+  pt-PT: "Execute este comando btcli no computador que tem a sua chave de pagamento. Custa cerca de {amount} TAO, que não são reembolsados. A app continua sozinha depois do registo."
+  ru: "Выполните эту команду btcli на компьютере, где находится ваш ключ для выплат. Она стоит около {amount} TAO, и эта сумма не возвращается. После регистрации приложение продолжит само."
+  sv: "Kör det här btcli-kommandot på datorn som har din utbetalningsnyckel. Det kostar ungefär {amount} TAO, som inte återbetalas. Appen fortsätter av sig själv när registreringen är klar."
+  sw: "Endesha amri hii ya btcli kwenye kompyuta iliyo na ufunguo wako wa malipo. Inagharimu takriban TAO {amount}, ambazo hazirudishwi. Programu huendelea yenyewe baada ya usajili."
+  th: "เรียกใช้คำสั่ง btcli นี้บนคอมพิวเตอร์ที่มีคีย์รับยอดจ่ายของคุณ มีค่าใช้จ่ายประมาณ {amount} TAO ซึ่งไม่คืนเงิน แอปจะดำเนินการต่อเองเมื่อลงทะเบียนแล้ว"
+  tr: "Bu btcli komutunu ödeme anahtarınızın bulunduğu bilgisayarda çalıştırın. Yaklaşık {amount} TAO tutar ve iade edilmez. Kayıt tamamlanınca uygulama kendiliğinden devam eder."
+  uk: "Виконайте цю команду btcli на комп’ютері, де є ваш ключ для виплат. Вона коштує приблизно {amount} TAO, і ця сума не повертається. Після реєстрації застосунок продовжить сам."
+  vi: "Chạy lệnh btcli này trên máy tính chứa khóa thanh toán của bạn. Lệnh tốn khoảng {amount} TAO, không được hoàn lại. Ứng dụng tự tiếp tục sau khi đăng ký xong."
+  zh: "请在保存您支付密钥的电脑上运行这条 btcli 命令。费用约为 {amount} TAO，不予退还。注册完成后，应用会自动继续。"
+  zh-HK: "請在儲存你支付金鑰的電腦上執行這個 btcli 指令。費用約為 {amount} TAO，不會退還。註冊完成後，應用程式會自動繼續。"

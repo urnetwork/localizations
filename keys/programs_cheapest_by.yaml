@@ -1,14 +1,18 @@
 description: "Android T18. Wait within the approved deadline. The interval starts at actual run start. Amount is the estimated saving in USD."
 source: "Cheapest by the deadline · {duration} from start · about {amount} less per run"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: duration
     type: string
   - name: amount
     type: string
 localizations:
-  ar: "الأرخص قبل الموعد النهائي · {duration} من البدء · توفير نحو {amount} لكل تشغيل"
+  ar: "الأرخص قبل الموعد النهائي، {duration} من البدء، توفير نحو {amount} لكل تشغيل"
   cs: "Nejlevněji do termínu · {duration} od spuštění · úspora asi {amount} na běh"
   de: "Am günstigsten bis zur Frist · {duration} ab Start · etwa {amount} weniger pro Lauf"
   el: "Φθηνότερα μέχρι τη λήξη · {duration} από την έναρξη · περίπου {amount} λιγότερα ανά εκτέλεση"
@@ -16,7 +20,7 @@ localizations:
   es: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
   es-419: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
   es-MX: "Más barato antes del plazo · {duration} desde el inicio · unos {amount} menos por ejecución"
-  fa: "ارزان‌ترین تا مهلت مقرر · {duration} از شروع · حدود {amount} کمتر در هر اجرا"
+  fa: "ارزان‌ترین تا مهلت مقرر، {duration} از شروع، حدود {amount} کمتر در هر اجرا"
   fr: "Le moins cher avant l’échéance · {duration} après le début · environ {amount} de moins par exécution"
   he: "הזול ביותר עד המועד האחרון · {duration} מההתחלה · כ־{amount} פחות לכל הפעלה"
   hi: "समय सीमा तक सबसे सस्ता · शुरू होने से {duration} · हर बार लगभग {amount} कम"

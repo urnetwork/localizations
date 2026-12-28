@@ -1,0 +1,43 @@
+description: "Other devices, removing one that is lost or stolen, where files would no longer open: under the rows, before the button other_device_files_choose. {time} = a date and time, just after the move."
+source: "Did you still have it after the move? Then choose {time} or later, and all of them still open."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "هل كان لا يزال معك بعد النقل؟ إذن اختر {time} أو بعده، وستبقى كلها قابلة للفتح."
+  cs: "Měli jste ho po přesunu ještě u sebe? Pak zvolte {time} nebo později a všechny půjdou otevřít i dál."
+  de: "Hattest du es nach dem Umzug noch? Dann wähle {time} oder später, und alle lassen sich weiter öffnen."
+  el: "Την είχατε ακόμα μετά τη μεταφορά; Τότε επιλέξτε {time} ή αργότερα, και όλα θα ανοίγουν ακόμα."
+  en: "Did you still have it after the move? Then choose {time} or later, and all of them still open."
+  es: "¿Todavía lo tenías después del traslado? Entonces elige {time} o más tarde, y todos se seguirán abriendo."
+  es-419: "¿Todavía lo tenías después del traslado? Entonces elige {time} o más tarde, y todos se seguirán abriendo."
+  es-MX: "¿Todavía lo tenías después del traslado? Entonces elige {time} o más tarde, y todos se seguirán abriendo."
+  fa: "پس از انتقال هنوز نزد شما بود؟ پس {time} یا دیرتر را انتخاب کنید تا همه همچنان باز شوند."
+  fr: "L’aviez-vous encore après le déplacement ? Choisissez alors {time} ou plus tard, et tous s’ouvriront encore."
+  he: "המכשיר עוד היה אצלך אחרי המעבר? אז בחרו {time} או מאוחר יותר, וכולם ימשיכו להיפתח."
+  hi: "क्या स्टोरेज आने के बाद भी यह आपके पास था? तो {time} या उसके बाद का समय चुनें, और ये सभी खुलती रहेंगी।"
+  id: "Apakah perangkat itu masih ada pada Anda setelah perpindahan? Pilih {time} atau sesudahnya, dan semuanya masih dapat dibuka."
+  it: "Lo avevi ancora dopo il trasferimento? Allora scegli {time} o più tardi, e si apriranno ancora tutti."
+  ja: "移動の後もデバイスが手元にありましたか? その場合は {time} 以降を選ぶと、すべて引き続き開けます。"
+  ko: "옮긴 뒤에도 기기를 가지고 있었나요? 그렇다면 {time} 이후를 선택하세요. 모두 계속 열 수 있습니다."
+  nl: "Had je het na de verplaatsing nog? Kies dan {time} of later, en ze kunnen allemaal nog worden geopend."
+  pl: "Czy po przeniesieniu nadal było u Ciebie? Wybierz więc {time} lub później, a wszystkie nadal będzie można otworzyć."
+  pt: "Ainda o tinha depois da mudança? Então escolha {time} ou mais tarde, e todos continuam a poder ser abertos."
+  pt-BR: "Você ainda estava com ele depois da mudança? Então escolha {time} ou mais tarde, e todos ainda poderão ser abertos."
+  pt-PT: "Ainda o tinha depois da mudança? Então escolha {time} ou mais tarde, e todos continuam a poder ser abertos."
+  ru: "После переноса оно ещё было у вас? Тогда выберите {time} или позже, и все они по-прежнему будут открываться."
+  sv: "Hade du den kvar efter flytten? Välj då {time} eller senare, så går alla fortfarande att öppna."
+  sw: "Je, bado ulikuwa nacho baada ya uhamisho? Basi chagua {time} au baadaye, na zote bado zitafunguka."
+  th: "หลังการย้าย อุปกรณ์ยังอยู่กับคุณหรือไม่ ถ้าใช่ ให้เลือก {time} หรือหลังจากนั้น แล้วไฟล์ทั้งหมดจะยังเปิดได้"
+  tr: "Taşımadan sonra hâlâ sizde miydi? O zaman {time} veya sonrasını seçin; hepsi yine açılır."
+  uk: "Після перенесення він ще був у вас? Тоді виберіть {time} або пізніше, і всі вони й далі відкриватимуться."
+  vi: "Sau khi chuyển, bạn vẫn còn giữ thiết bị chứ? Vậy hãy chọn {time} hoặc muộn hơn, và tất cả các tệp vẫn mở được."
+  zh: "迁移之后你还持有它吗？那就选择 {time} 或更晚的时间，这些文件都仍可打开。"
+  zh-HK: "遷移之後你仍持有它嗎？那就選擇 {time} 或更晚的時間，這些檔案便全部仍可開啟。"

@@ -1,0 +1,43 @@
+description: "Move storage, before the yes: folders that can't be changed while they move. {names} = their names, with commas."
+source: "While these move, you can read them, and changes to them wait until all of it has arrived: {names}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: names
+    type: string
+localizations:
+  en: "While these move, you can read them, and changes to them wait until all of it has arrived: {names}"
+  ar: "أثناء نقل هذه المجلدات يمكنك قراءتها، أما التغييرات عليها فتنتظر حتى يصل كل شيء: {names}"
+  cs: "Během přesunu můžete tyto složky číst a změny v nich počkají, až dorazí všechno: {names}"
+  de: "Diese kannst du lesen, während sie verschoben werden. Änderungen daran warten, bis alles angekommen ist: {names}"
+  el: "Όσο μετακινούνται αυτοί οι φάκελοι, μπορείτε να τους διαβάζετε, και οι αλλαγές τους περιμένουν μέχρι να φτάσουν όλα: {names}"
+  es: "Mientras estas se trasladan, puedes leerlas, y los cambios en ellas esperan hasta que haya llegado todo: {names}"
+  es-419: "Mientras estas se trasladan, puedes leerlas, y los cambios en ellas esperan hasta que haya llegado todo: {names}"
+  es-MX: "Mientras estas se trasladan, puedes leerlas, y los cambios en ellas esperan hasta que haya llegado todo: {names}"
+  fa: "هنگام انتقال این پوشه‌ها می‌توانید آن‌ها را بخوانید و تغییراتشان منتظر می‌ماند تا همه‌چیز برسد: {names}"
+  fr: "Pendant le déplacement de ceux-ci, vous pouvez les lire, et leurs modifications attendent que tout soit arrivé : {names}"
+  he: "בזמן שהתיקיות האלה עוברות אפשר לקרוא אותן, והשינויים בהן ממתינים עד שהכול יגיע: {names}"
+  hi: "जब तक ये ले जाए जा रहे हैं, आप इन्हें पढ़ सकते हैं, और इनमें बदलाव तब तक रुके रहेंगे जब तक सब कुछ पहुँच न जाए: {names}"
+  id: "Selama ini dipindahkan, Anda bisa membacanya, dan perubahannya menunggu sampai semuanya tiba: {names}"
+  it: "Mentre queste si spostano puoi leggerle, e le modifiche aspettano che sia arrivato tutto: {names}"
+  ja: "次のものは移動中も読めます。変更は、すべてが届くまで保留されます: {names}"
+  ko: "다음은 옮기는 동안 읽을 수 있으며, 변경 사항은 모두 도착할 때까지 대기합니다: {names}"
+  nl: "Terwijl deze worden verplaatst, kun je ze lezen. Wijzigingen erin wachten tot alles is aangekomen: {names}"
+  pl: "Podczas przenoszenia możesz czytać te foldery, a zmiany w nich czekają, aż wszystko dotrze: {names}"
+  pt: "Enquanto estas são movidas, pode lê-las, e as alterações esperam até tudo ter chegado: {names}"
+  pt-BR: "Enquanto estas são movidas, você pode lê-las, e as mudanças nelas esperam até que tudo tenha chegado: {names}"
+  pt-PT: "Enquanto estas são movidas, pode lê-las, e as alterações esperam até tudo ter chegado: {names}"
+  ru: "Пока эти папки переносятся, их можно читать, а изменения в них ждут, пока не будет перенесено всё: {names}"
+  sv: "Medan de här flyttas kan du läsa dem, och ändringar i dem väntar tills allt har kommit fram: {names}"
+  sw: "Wakati hizi zinahamishwa, unaweza kuzisoma, na mabadiliko yake yanasubiri hadi vyote vifike: {names}"
+  th: "ระหว่างที่ย้ายโฟลเดอร์เหล่านี้ คุณอ่านได้ ส่วนการเปลี่ยนแปลงจะรอจนกว่าทั้งหมดจะมาถึง: {names}"
+  tr: "Bunlar taşınırken onları okuyabilirsiniz; değişiklikler ise tümü ulaşana kadar bekler: {names}"
+  uk: "Поки ці папки переносяться, їх можна читати, а зміни в них чекають, доки не буде перенесено все: {names}"
+  vi: "Trong lúc các thư mục này được chuyển, bạn đọc được chúng, còn các thay đổi phải chờ đến khi mọi thứ đã đến nơi: {names}"
+  zh: "移动期间你可以读取这些文件夹，对它们的更改要等到全部到达后才会进行：{names}"
+  zh-HK: "移動期間你可以讀取這些資料夾，對它們的變更要等到全部到達後才會進行：{names}"

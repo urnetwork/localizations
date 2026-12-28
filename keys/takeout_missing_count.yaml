@@ -1,0 +1,112 @@
+description: "Account > Storage, Take everything out (takeout_title), under a line of takeout_missing_now or takeout_missing_done: roughly how many files, messages or other things of it aren't in the copy."
+source: "About {count} missing"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا ينقص شيء"
+    one: "ينقص نحو عنصر واحد"
+    two: "ينقص نحو عنصرين"
+    few: "ينقص نحو {count} عناصر"
+    many: "ينقص نحو {count} عنصرًا"
+    other: "ينقص نحو {count} عنصر"
+  cs:
+    one: "Chybí asi {count}"
+    few: "Chybí asi {count}"
+    many: "Chybí asi {count}"
+    other: "Chybí asi {count}"
+  de:
+    one: "Etwa {count} fehlt"
+    other: "Etwa {count} fehlen"
+  el:
+    one: "Λείπει περίπου {count}"
+    other: "Λείπουν περίπου {count}"
+  en:
+    one: "About {count} missing"
+    other: "About {count} missing"
+  es:
+    one: "Falta aproximadamente {count}"
+    other: "Faltan aproximadamente {count}"
+  es-419:
+    one: "Falta aproximadamente {count}"
+    other: "Faltan aproximadamente {count}"
+  es-MX:
+    one: "Falta aproximadamente {count}"
+    other: "Faltan aproximadamente {count}"
+  fa:
+    one: "حدود {count} مورد کم است"
+    other: "حدود {count} مورد کم است"
+  fr:
+    one: "Il en manque environ {count}"
+    other: "Il en manque environ {count}"
+  he:
+    one: "חסר בערך פריט אחד"
+    two: "חסרים בערך שני פריטים"
+    many: "חסרים בערך {count} פריטים"
+    other: "חסרים בערך {count} פריטים"
+  hi:
+    one: "लगभग {count} नहीं है"
+    other: "लगभग {count} नहीं हैं"
+  id:
+    other: "Sekitar {count} tidak ada"
+  it:
+    one: "Ne manca circa {count}"
+    other: "Ne mancano circa {count}"
+  ja:
+    other: "約 {count} 件が不足"
+  ko:
+    other: "약 {count}개 빠짐"
+  nl:
+    one: "Ongeveer {count} ontbreekt"
+    other: "Ongeveer {count} ontbreken"
+  pl:
+    one: "Brakuje około {count}"
+    few: "Brakuje około {count}"
+    many: "Brakuje około {count}"
+    other: "Brakuje około {count}"
+  pt:
+    one: "Falta cerca de {count}"
+    other: "Faltam cerca de {count}"
+  pt-BR:
+    one: "Falta cerca de {count}"
+    other: "Faltam cerca de {count}"
+  pt-PT:
+    one: "Falta cerca de {count}"
+    other: "Faltam cerca de {count}"
+  ru:
+    one: "Не хватает примерно {count}"
+    few: "Не хватает примерно {count}"
+    many: "Не хватает примерно {count}"
+    other: "Не хватает примерно {count}"
+  sv:
+    one: "Ungefär {count} saknas"
+    other: "Ungefär {count} saknas"
+  sw:
+    one: "Takriban {count} hakipo"
+    other: "Takriban {count} havipo"
+  th:
+    other: "ขาดไปประมาณ {count} รายการ"
+  tr:
+    one: "Yaklaşık {count} öğe eksik"
+    other: "Yaklaşık {count} öğe eksik"
+  uk:
+    one: "Бракує приблизно {count}"
+    few: "Бракує приблизно {count}"
+    many: "Бракує приблизно {count}"
+    other: "Бракує приблизно {count}"
+  vi:
+    other: "Thiếu khoảng {count} mục"
+  zh:
+    other: "约缺少 {count} 项"
+  zh-HK:
+    other: "約缺少 {count} 項"

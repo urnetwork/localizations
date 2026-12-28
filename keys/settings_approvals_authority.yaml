@@ -1,7 +1,8 @@
 description: "Pending approvals for the verified member. Authority approvals"
 source: "Authority approvals"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "موافقات جهة التفويض"
   cs: "Schválení autoritou"
@@ -24,12 +25,12 @@ localizations:
   pt: "Aprovações da autoridade"
   pt-BR: "Aprovações da autoridade"
   pt-PT: "Aprovações da autoridade"
-  ru: "Подтверждения центра полномочий"
+  ru: "Одобрения центра полномочий"
   sv: "Behörighetsinstansens godkännanden"
   sw: "Idhini za mamlaka"
   th: "การอนุมัติของหน่วยงานที่มีอำนาจ"
   tr: "Yetkili merci onayları"
-  uk: "Підтвердження центру повноважень"
+  uk: "Схвалення центру повноважень"
   vi: "Phê duyệt của cơ quan có thẩm quyền"
   zh: "授权机构审批"
   zh-HK: "授權機構審批"

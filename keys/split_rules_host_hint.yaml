@@ -2,6 +2,7 @@ description: "Split rules on android, which has a host input above the traffic l
 source: "Add a host above, or tap traffic below to route it locally, bypassing the tunnel."
 platforms:
   - android
+  - linux
 localizations:
   ar: "أضف مضيفًا أعلاه، أو انقر على حركة المرور أدناه لتوجيهها محليًا وتجاوز النفق."
   cs: "Přidejte hostitele výše, nebo klepnutím na provoz níže jej nasměrujte lokálně, mimo tunel."

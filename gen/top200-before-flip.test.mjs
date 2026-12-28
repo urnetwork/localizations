@@ -33,8 +33,8 @@ test("every locale of the customer limits carries their numbers", () => {
 		site_app_top200_limit_timing: [/\b3\b/, /\b7\b/],
 		site_app_top200_limit_republish: [/\b14\b/],
 		site_app_top200_limit_commitment_age: [/\b14\b/],
-		// the head channel: 3% before epoch 8, 5% from it (sn CAPTURETHEFLAG.md §2.1)
-		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /\b8\b/],
+		// ur.io says no share of the emission: the page links the name to the explanation there
+		site_app_top200_limit_pay: [/ur\.xyz/],
 	};
 	for (const [id, patterns] of Object.entries(limits)) {
 		assert.ok(all[id], `${id} is in the store`);
@@ -49,6 +49,13 @@ test("no locale of the pay limit names an α amount, which goes stale", () => {
 	const key = all.site_app_top200_limit_pay;
 	for (const locale of SITE_LOCALES) assert.doesNotMatch(key.localizations[locale], /α/, locale);
 	assert.doesNotMatch(key.source, /α/);
+});
+
+test("no locale of the pay limit names an epoch, a share or a rate", () => {
+	const key = all.site_app_top200_limit_pay;
+	for (const text of [key.source, ...SITE_LOCALES.map((locale) => key.localizations[locale])]) {
+		assert.deepEqual(text.match(/\d+/g), ["25"], text); // SN25
+	}
 });
 
 test("every locale of the authority line names both flags verbatim", () => {

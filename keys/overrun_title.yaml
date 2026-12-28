@@ -1,7 +1,12 @@
 description: "Android Model providers and the charge summary on Compute balance. Model providers"
 source: "Model providers"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "موفرو النماذج"
   cs: "Poskytovatelé modelů"
@@ -16,7 +21,7 @@ localizations:
   he: "ספקי מודלים"
   hi: "मॉडल प्रदाता"
   id: "Penyedia model"
-  it: "Fornitori di modelli"
+  it: "Provider di modelli"
   ja: "モデル提供元"
   ko: "모델 제공업체"
   nl: "Modelaanbieders"
@@ -24,12 +29,12 @@ localizations:
   pt: "Fornecedores de modelos"
   pt-BR: "Fornecedores de modelos"
   pt-PT: "Fornecedores de modelos"
-  ru: "Поставщики моделей"
+  ru: "Провайдеры моделей"
   sv: "Modellleverantörer"
   sw: "Watoa modeli"
   th: "ผู้ให้บริการโมเดล"
   tr: "Model sağlayıcıları"
-  uk: "Постачальники моделей"
+  uk: "Провайдери моделей"
   vi: "Nhà cung cấp mô hình"
   zh: "模型提供商"
   zh-HK: "模型供應商"

@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: why this device does not offer Approve for this request. It stands where the button would be. An agent asks to receive connections under a name, and this device could not confirm which service the name stands for."
+source: "This device couldn’t check the name in this request."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "تعذّر على هذا الجهاز التحقق من الاسم الوارد في هذا الطلب."
+  cs: "Toto zařízení nemohlo ověřit název v této žádosti."
+  de: "Dieses Gerät konnte den Namen in dieser Anfrage nicht prüfen."
+  el: "Αυτή η συσκευή δεν μπόρεσε να ελέγξει το όνομα σε αυτό το αίτημα."
+  en: "This device couldn’t check the name in this request."
+  es: "Este dispositivo no pudo comprobar el nombre de esta solicitud."
+  es-419: "Este dispositivo no pudo comprobar el nombre de esta solicitud."
+  es-MX: "Este dispositivo no pudo comprobar el nombre de esta solicitud."
+  fa: "این دستگاه نتوانست نام این درخواست را بررسی کند."
+  fr: "Cet appareil n’a pas pu vérifier le nom indiqué dans cette demande."
+  he: "המכשיר הזה לא הצליח לבדוק את השם שבבקשה הזו."
+  hi: "यह डिवाइस इस अनुरोध में दिए नाम की जाँच नहीं कर सका।"
+  id: "Perangkat ini tidak dapat memeriksa nama dalam permintaan ini."
+  it: "Questo dispositivo non è riuscito a verificare il nome in questa richiesta."
+  ja: "このデバイスでは、このリクエストの名前を確認できませんでした。"
+  ko: "이 기기에서 이 요청에 있는 이름을 확인할 수 없었습니다."
+  nl: "Dit apparaat kon de naam in dit verzoek niet controleren."
+  pl: "To urządzenie nie mogło sprawdzić nazwy w tej prośbie."
+  pt: "Este dispositivo não conseguiu verificar o nome neste pedido."
+  pt-BR: "Este dispositivo não conseguiu verificar o nome nesta solicitação."
+  pt-PT: "Este dispositivo não conseguiu verificar o nome neste pedido."
+  ru: "Этому устройству не удалось проверить имя в этом запросе."
+  sv: "Den här enheten kunde inte kontrollera namnet i den här begäran."
+  sw: "Kifaa hiki hakikuweza kukagua jina lililo katika ombi hili."
+  th: "อุปกรณ์นี้ตรวจสอบชื่อในคำขอนี้ไม่ได้"
+  tr: "Bu cihaz, bu istekteki adı denetleyemedi."
+  uk: "Цей пристрій не зміг перевірити ім’я в цьому запиті."
+  vi: "Thiết bị này không kiểm tra được tên trong yêu cầu này."
+  zh: "此设备无法核实此请求中的名称。"
+  zh-HK: "此裝置無法核實此請求中的名稱。"

@@ -1,7 +1,12 @@
 description: "Account Settings, native calendar write approval card. Excerpt read on this device"
 source: "Excerpt read on this device"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "المقتطف كما قرأه هذا الجهاز"
   cs: "Úryvek načtený tímto zařízením"

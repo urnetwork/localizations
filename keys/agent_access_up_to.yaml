@@ -1,0 +1,43 @@
+description: "The page where a member of a team sees the sessions that teammates share: work with an AI that runs on a teammate's device. Beside the kind of access: what the tasks may cost. {amount} is an amount of money."
+source: "Up to {amount}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "حتى {amount}"
+  cs: "Až {amount}"
+  de: "Bis zu {amount}"
+  el: "Έως {amount}"
+  en: "Up to {amount}"
+  es: "Hasta {amount}"
+  es-419: "Hasta {amount}"
+  es-MX: "Hasta {amount}"
+  fa: "تا {amount}"
+  fr: "Jusqu’à {amount}"
+  he: "עד {amount}"
+  hi: "{amount} तक"
+  id: "Hingga {amount}"
+  it: "Fino a {amount}"
+  ja: "最大 {amount}"
+  ko: "최대 {amount}"
+  nl: "Tot {amount}"
+  pl: "Do {amount}"
+  pt: "Até {amount}"
+  pt-BR: "Até {amount}"
+  pt-PT: "Até {amount}"
+  ru: "До {amount}"
+  sv: "Upp till {amount}"
+  sw: "Hadi {amount}"
+  th: "ไม่เกิน {amount}"
+  tr: "En fazla {amount}"
+  uk: "До {amount}"
+  vi: "Tối đa {amount}"
+  zh: "最多 {amount}"
+  zh-HK: "最多 {amount}"

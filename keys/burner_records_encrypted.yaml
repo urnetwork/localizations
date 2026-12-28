@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Encrypted delivery · confirms the receiver’s key"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "التسليم المشفّر · يؤكد مفتاح المستلم"
   cs: "Šifrované doručení · potvrzuje klíč příjemce"
@@ -32,4 +37,4 @@ localizations:
   uk: "Зашифрована доставка · підтверджує ключ одержувача"
   vi: "Chuyển thư mã hóa · xác nhận khóa máy nhận"
   zh: "加密投递 · 确认接收端密钥"
-  zh-HK: "加密傳遞 · 確認接收端密鑰"
+  zh-HK: "加密傳遞 · 確認接收端金鑰"

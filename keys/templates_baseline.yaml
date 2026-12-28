@@ -1,7 +1,12 @@
 description: "Android Programs gallery and install review. Baseline."
 source: "Baseline"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "خط الأساس"
   cs: "Výchozí stav"

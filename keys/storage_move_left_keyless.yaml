@@ -1,0 +1,43 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. Under a folder of that list: nobody else has its key. {device} is the name of the lost device."
+source: "Only {device} can read it"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Only {device} can read it"
+  ar: "لا يستطيع قراءته إلا {device}"
+  cs: "Přečíst ji může jen zařízení {device}"
+  de: "Nur {device} kann ihn lesen"
+  el: "Μόνο η συσκευή {device} μπορεί να τον διαβάσει"
+  es: "Solo {device} puede leerla"
+  es-419: "Solo {device} puede leerla"
+  es-MX: "Solo {device} puede leerla"
+  fa: "فقط {device} می‌تواند آن را بخواند"
+  fr: "Seul {device} peut le lire"
+  he: "רק המכשיר {device} יכול לקרוא אותה"
+  hi: "इसे सिर्फ़ {device} पढ़ सकता है"
+  id: "Hanya {device} yang bisa membacanya"
+  it: "Solo {device} può leggerla"
+  ja: "読めるのは {device} だけです"
+  ko: "{device}만 읽을 수 있습니다"
+  nl: "Alleen {device} kan de map lezen"
+  pl: "Może go odczytać tylko urządzenie {device}"
+  pt: "Só {device} a pode ler"
+  pt-BR: "Só {device} pode ler esta pasta"
+  pt-PT: "Só {device} a pode ler"
+  ru: "Прочитать её может только устройство {device}"
+  sv: "Bara {device} kan läsa den"
+  sw: "Ni {device} pekee kinachoweza kuisoma"
+  th: "มีเพียง {device} ที่อ่านได้"
+  tr: "Yalnızca {device} okuyabilir"
+  uk: "Прочитати її може лише пристрій {device}"
+  vi: "Chỉ {device} đọc được thư mục này"
+  zh: "只有 {device} 可以读取它"
+  zh-HK: "只有 {device} 可以讀取它"

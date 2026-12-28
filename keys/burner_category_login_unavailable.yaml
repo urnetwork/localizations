@@ -2,6 +2,11 @@ description: "Burner categories (B6 and B8 in DESIGN-UI.md). The label or status
 source: "Login isn’t available."
 platforms:
   - android
+  - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "بيانات الدخول غير متاحة."
   cs: "Přihlašovací údaje nejsou dostupné."

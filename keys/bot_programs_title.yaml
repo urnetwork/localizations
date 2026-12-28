@@ -3,6 +3,10 @@ source: "Programs"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "البرامج"
   cs: "Programy"
@@ -32,5 +36,5 @@ localizations:
   tr: "Programlar"
   uk: "Програми"
   vi: "Chương trình"
-  zh: "计划"
-  zh-HK: "計劃"
+  zh: "程序"
+  zh-HK: "程式"

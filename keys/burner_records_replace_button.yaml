@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Replace key"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "استبدال المفتاح"
   cs: "Nahradit klíč"
@@ -32,4 +37,4 @@ localizations:
   uk: "Замінити ключ"
   vi: "Thay khóa"
   zh: "替换密钥"
-  zh-HK: "取代密鑰"
+  zh-HK: "取代金鑰"

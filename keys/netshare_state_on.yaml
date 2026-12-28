@@ -1,0 +1,43 @@
+description: "Shared with other networks (netshare_title): a line of one share, where it stands: it works. {date} is a date with its time."
+source: "On until {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "مفعّلة حتى {date}"
+  cs: "Zapnuto do {date}"
+  de: "Eingeschaltet bis {date}"
+  el: "Ενεργή έως {date}"
+  en: "On until {date}"
+  es: "Activo hasta el {date}"
+  es-419: "Activo hasta el {date}"
+  es-MX: "Activo hasta el {date}"
+  fa: "روشن تا {date}"
+  fr: "Activé jusqu’au {date}"
+  he: "מופעל עד {date}"
+  hi: "{date} तक चालू"
+  id: "Aktif hingga {date}"
+  it: "Attiva fino al {date}"
+  ja: "{date}までオン"
+  ko: "{date}까지 켜짐"
+  nl: "Aan tot {date}"
+  pl: "Włączone do {date}"
+  pt: "Ativa até {date}"
+  pt-BR: "Ativo até {date}"
+  pt-PT: "Ativa até {date}"
+  ru: "Включено до {date}"
+  sv: "På till {date}"
+  sw: "Imewashwa hadi {date}"
+  th: "เปิดอยู่จนถึง {date}"
+  tr: "Şu tarihe kadar açık: {date}"
+  uk: "Увімкнено до {date}"
+  vi: "Bật đến {date}"
+  zh: "已开启，至 {date}"
+  zh-HK: "已開啟，至 {date}"

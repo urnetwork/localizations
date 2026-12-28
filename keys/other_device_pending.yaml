@@ -1,11 +1,16 @@
 description: "Android Settings L18 other-device revocation review. Waiting for another admin"
 source: "Waiting for another admin"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "بانتظار مشرف آخر"
   cs: "Čeká na dalšího správce"
-  de: "Wartet auf einen weiteren Administrator"
+  de: "Wartet auf einen weiteren Admin"
   el: "Αναμονή για άλλον διαχειριστή"
   en: "Waiting for another admin"
   es: "En espera de otro administrador"
@@ -21,7 +26,7 @@ localizations:
   ko: "다른 관리자 승인 대기 중"
   nl: "Wacht op een andere beheerder"
   pl: "Oczekiwanie na innego administratora"
-  pt: "Aguardando outro administrador"
+  pt: "A aguardar outro administrador"
   pt-BR: "Aguardando outro administrador"
   pt-PT: "A aguardar outro administrador"
   ru: "Ожидание другого администратора"

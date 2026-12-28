@@ -1,0 +1,43 @@
+description: "Other devices, removing one (PORTING-LOST-DEVICE.md, part B): in place of the question's line, with a button to read again. Only other_device_keep_no can be chosen."
+source: "The notes and settings from {device} couldn’t be read, so they can’t be kept now. Try again, or remove it without them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تعذّرت قراءة الملاحظات والإعدادات من {device}، لذا لا يمكن الاحتفاظ بها الآن. حاول مرة أخرى، أو أزله من دونها."
+  cs: "Poznámky a nastavení ze zařízení {device} se nepodařilo načíst, takže si je teď nejde nechat. Zkuste to znovu, nebo ho odeberte bez nich."
+  de: "Die Notizen und Einstellungen von {device} konnten nicht gelesen werden und lassen sich jetzt nicht behalten. Versuche es noch einmal oder entferne es ohne sie."
+  el: "Δεν ήταν δυνατή η ανάγνωση των σημειώσεων και των ρυθμίσεων από τη συσκευή {device}, οπότε δεν μπορούν να διατηρηθούν τώρα. Δοκιμάστε ξανά ή αφαιρέστε την χωρίς αυτές."
+  en: "The notes and settings from {device} couldn’t be read, so they can’t be kept now. Try again, or remove it without them."
+  es: "No se pudieron leer las notas y los ajustes de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellos."
+  es-419: "No se pudieron leer las notas y la configuración de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellas."
+  es-MX: "No se pudieron leer las notas y la configuración de {device}, así que ahora no se pueden conservar. Inténtalo de nuevo o quítalo sin ellas."
+  fa: "یادداشت‌ها و تنظیمات {device} خوانده نشد، پس اکنون نمی‌توان نگهشان داشت. دوباره امتحان کنید یا دستگاه را بدون آن‌ها حذف کنید."
+  fr: "Les notes et les paramètres de {device} n’ont pas pu être lus, ils ne peuvent donc pas être gardés maintenant. Réessayez, ou supprimez l’appareil sans eux."
+  he: "לא ניתן היה לקרוא את ההערות וההגדרות מ־{device}, ולכן אי אפשר לשמור אותן כרגע. נסו שוב, או הסירו את המכשיר בלעדיהן."
+  hi: "{device} के नोट्स और सेटिंग पढ़े नहीं जा सके, इसलिए इन्हें अभी नहीं रखा जा सकता। फिर से कोशिश करें, या इनके बिना डिवाइस हटाएँ।"
+  id: "Catatan dan pengaturan dari {device} tidak dapat dibaca, jadi tidak dapat disimpan sekarang. Coba lagi, atau hapus perangkat tanpa itu."
+  it: "Non è stato possibile leggere le note e le impostazioni di {device}, quindi ora non si possono conservare. Riprova o rimuovilo senza."
+  ja: "{device} のメモと設定を読み込めなかったため、今は残せません。もう一度試すか、残さずにデバイスを削除してください。"
+  ko: "{device}의 메모와 설정을 읽을 수 없어 지금은 보관할 수 없습니다. 다시 시도하거나 보관하지 않고 기기를 삭제하세요."
+  nl: "De notities en instellingen van {device} konden niet worden gelezen en kunnen dus nu niet worden behouden. Probeer het opnieuw of verwijder het apparaat zonder ze."
+  pl: "Nie udało się odczytać notatek i ustawień z urządzenia {device}, więc nie można ich teraz zachować. Spróbuj ponownie albo usuń je bez nich."
+  pt: "Não foi possível ler as notas e configurações de {device}, por isso não podem ser mantidas agora. Tente novamente ou remova o dispositivo sem elas."
+  pt-BR: "Não foi possível ler as anotações e configurações de {device}, então elas não podem ser mantidas agora. Tente de novo ou remova o dispositivo sem elas."
+  pt-PT: "Não foi possível ler as notas e configurações de {device}, por isso não podem ser mantidas agora. Tente novamente ou remova o dispositivo sem elas."
+  ru: "Не удалось прочитать заметки и настройки с устройства {device}, поэтому сейчас их нельзя сохранить. Повторите попытку или удалите устройство без них."
+  sv: "Anteckningarna och inställningarna från {device} kunde inte läsas, så de kan inte behållas nu. Försök igen eller ta bort enheten utan dem."
+  sw: "Madokezo na mipangilio kutoka {device} haikuweza kusomwa, kwa hivyo haiwezi kuhifadhiwa sasa. Jaribu tena, au ukiondoe bila hiyo."
+  th: "อ่านบันทึกและการตั้งค่าจาก {device} ไม่ได้ จึงเก็บไว้ตอนนี้ไม่ได้ ลองอีกครั้ง หรือนำอุปกรณ์ออกโดยไม่เก็บไว้"
+  tr: "{device} cihazındaki notlar ve ayarlar okunamadı, bu yüzden şu anda saklanamaz. Tekrar deneyin veya cihazı onlar olmadan kaldırın."
+  uk: "Не вдалося прочитати нотатки й налаштування з пристрою {device}, тому зараз їх не можна зберегти. Спробуйте ще раз або вилучіть пристрій без них."
+  vi: "Không đọc được ghi chú và cài đặt từ {device} nên hiện không thể giữ lại. Hãy thử lại hoặc xóa thiết bị mà không giữ chúng."
+  zh: "无法读取 {device} 的备注和设置，因此现在无法保留。请重试，或在不保留它们的情况下移除设备。"
+  zh-HK: "無法讀取 {device} 的備註和設定，因此現在無法保留。請再試一次，或在不保留它們的情況下移除裝置。"

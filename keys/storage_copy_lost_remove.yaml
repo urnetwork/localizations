@@ -1,0 +1,14 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The button under storage_copy_lost_stays: removes the lost device {old} from the network"
+source: "Remove {old}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: old
+    type: string
+localizations:
+  en: "Remove {old}"

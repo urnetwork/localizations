@@ -1,7 +1,9 @@
 description: "Generic default choice label, e.g. the app split rule combo state meaning no rule."
 source: "Default"
 platforms:
+  - android
   - windows
+  - linux
 localizations:
   ar: "افتراضي"
   cs: "Výchozí"

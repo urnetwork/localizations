@@ -1,0 +1,43 @@
+description: "A short message after a person did something with a shared session. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {person} is a teammate's name or address."
+source: "{person} can't use this session any more"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  ar: "لم يعد بإمكان {person} استخدام هذه الجلسة"
+  cs: "{person} už tuto relaci nemůže používat"
+  de: "{person} kann diese Sitzung nicht mehr nutzen"
+  el: "Ο χρήστης {person} δεν μπορεί πια να χρησιμοποιεί αυτή τη συνεδρία"
+  en: "{person} can't use this session any more"
+  es: "{person} ya no puede usar esta sesión"
+  es-419: "{person} ya no puede usar esta sesión"
+  es-MX: "{person} ya no puede usar esta sesión"
+  fa: "{person} دیگر نمی‌تواند از این نشست استفاده کند"
+  fr: "{person} ne peut plus utiliser cette session"
+  he: "השימוש של {person} בסשן הזה הסתיים"
+  hi: "{person} अब यह सत्र इस्तेमाल नहीं कर सकते"
+  id: "{person} tidak dapat memakai sesi ini lagi"
+  it: "{person} non può più usare questa sessione"
+  ja: "{person} さんはこのセッションを使用できなくなりました"
+  ko: "{person} 님은 더 이상 이 세션을 사용할 수 없습니다"
+  nl: "{person} kan deze sessie niet meer gebruiken"
+  pl: "{person} nie może już używać tej sesji"
+  pt: "{person} já não pode usar esta sessão"
+  pt-BR: "{person} não pode mais usar esta sessão"
+  pt-PT: "{person} já não pode usar esta sessão"
+  ru: "{person} больше не может пользоваться этим сеансом"
+  sv: "{person} kan inte använda sessionen längre"
+  sw: "{person} hawezi tena kutumia kipindi hiki"
+  th: "{person} ใช้เซสชันนี้ไม่ได้อีกแล้ว"
+  tr: "{person} artık bu oturumu kullanamaz"
+  uk: "{person} більше не може користуватися цим сеансом"
+  vi: "{person} không thể dùng phiên này nữa"
+  zh: "{person} 不能再使用此会话"
+  zh-HK: "{person} 不能再使用此工作階段"

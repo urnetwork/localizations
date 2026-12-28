@@ -2,6 +2,11 @@ description: "Android Account and Team deletion, A3. Couldn’t confirm Team del
 source: "Couldn’t confirm Team deletion. Check your access before trying again."
 platforms:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
 localizations:
   ar: "تعذر تأكيد حذف الفريق. تحقق من صلاحية وصولك قبل المحاولة مجددًا."
   cs: "Smazání týmu nelze potvrdit. Před dalším pokusem zkontrolujte přístup."
@@ -21,7 +26,7 @@ localizations:
   ko: "팀 삭제를 확인할 수 없습니다. 접근 권한을 확인한 후 다시 시도하세요."
   nl: "Verwijdering van het team kon niet worden bevestigd. Controleer je toegang en probeer het opnieuw."
   pl: "Nie można potwierdzić usunięcia zespołu. Przed kolejną próbą sprawdź dostęp."
-  pt: "Não foi possível confirmar a exclusão da equipe. Confira seu acesso antes de tentar novamente."
+  pt: "Não foi possível confirmar a eliminação da equipa. Verifique o acesso antes de tentar novamente."
   pt-BR: "Não foi possível confirmar a exclusão da equipe. Confira seu acesso antes de tentar novamente."
   pt-PT: "Não foi possível confirmar a eliminação da equipa. Verifique o acesso antes de tentar novamente."
   ru: "Не удалось подтвердить удаление команды. Проверьте доступ перед повторной попыткой."

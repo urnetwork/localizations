@@ -1,0 +1,43 @@
+description: "The Bot tab’s program templates (T50 to T53 in DESIGN-UI.md), on measuring and teaching skills. A skill is a file with instructions that a coding model opens when it judges that it needs it. T53: how much better or worse the runs that opened the skill did than the same tasks without it, in percentage points with a sign."
+source: "In the runs that opened it: {points} points"
+platforms:
+  - linux
+  - android
+  - site
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: points
+    type: string
+localizations:
+  ar: "في عمليات التشغيل التي فتحتها: {points} نقطة مئوية"
+  cs: "V bězích, které ji otevřely: {points} p. b."
+  de: "In den Läufen, die sie geöffnet haben: {points} Punkte"
+  el: "Στις εκτελέσεις που την άνοιξαν: {points} μονάδες"
+  en: "In the runs that opened it: {points} points"
+  es: "En las ejecuciones que la abrieron: {points} puntos"
+  es-419: "En las ejecuciones que la abrieron: {points} puntos"
+  es-MX: "En las ejecuciones que la abrieron: {points} puntos"
+  fa: "در اجراهایی که آن را باز کردند: {points} واحد درصد"
+  fr: "Dans les exécutions qui l’ont ouverte : {points} points"
+  he: "בהרצות שפתחו אותה: {points} נקודות אחוז"
+  hi: "जिन रन ने इसे खोला उनमें: {points} प्रतिशत अंक"
+  id: "Dalam proses yang membukanya: {points} poin persentase"
+  it: "Nelle esecuzioni che l’hanno aperta: {points} punti"
+  ja: "開いた実行では：{points} ポイント"
+  ko: "이를 연 실행에서: {points}퍼센트포인트"
+  nl: "In de uitvoeringen die ze openden: {points} punten"
+  pl: "W uruchomieniach, które ją otworzyły: {points} p.p."
+  pt: "Nas execuções que a abriram: {points} pontos"
+  pt-BR: "Nas execuções que a abriram: {points} pontos"
+  pt-PT: "Nas execuções que a abriram: {points} pontos"
+  ru: "В запусках, где он был открыт: {points} п. п."
+  sv: "I körningarna som öppnade den: {points} poäng"
+  sw: "Katika utekelezaji uliofungua: pointi {points} za asilimia"
+  th: "ในรอบที่เปิดทักษะนี้: {points} จุดเปอร์เซ็นต์"
+  tr: "Onu açan çalıştırmalarda: {points} puan"
+  uk: "У запусках, які її відкрили: {points} в. п."
+  vi: "Trong các lần chạy đã mở kỹ năng: {points} điểm phần trăm"
+  zh: "在打开它的运行中：{points} 个百分点"
+  zh-HK: "在開啟它的執行中：{points} 個百分點"

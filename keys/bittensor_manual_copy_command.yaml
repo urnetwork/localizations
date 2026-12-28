@@ -1,11 +1,39 @@
-description: "Button in ur.io's manual signing form: copies the full btcli command, which contains the message to sign."
+description: "Button that copies a full btcli command: in ur.io's manual signing form, and on the Top 200 screen of the one-tap claim in the apps."
 source: "Copy btcli command"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
 localizations:
   ar: "نسخ أمر btcli"
+  cs: "Kopírovat příkaz btcli"
   de: "btcli-Befehl kopieren"
+  el: "Αντιγραφή εντολής btcli"
   en: "Copy btcli command"
   es: "Copiar comando de btcli"
+  es-419: "Copiar comando de btcli"
+  es-MX: "Copiar comando de btcli"
+  fa: "کپی دستور btcli"
+  fr: "Copier la commande btcli"
+  he: "העתקת פקודת btcli"
+  hi: "btcli कमांड कॉपी करें"
+  id: "Salin perintah btcli"
+  it: "Copia comando btcli"
+  ja: "btcli コマンドをコピー"
+  ko: "btcli 명령 복사"
+  nl: "btcli-opdracht kopiëren"
+  pl: "Kopiuj polecenie btcli"
+  pt: "Copiar comando btcli"
+  pt-BR: "Copiar comando btcli"
+  pt-PT: "Copiar comando btcli"
   ru: "Скопировать команду btcli"
+  sv: "Kopiera btcli-kommando"
+  sw: "Nakili amri ya btcli"
+  th: "คัดลอกคำสั่ง btcli"
+  tr: "btcli komutunu kopyala"
+  uk: "Копіювати команду btcli"
+  vi: "Sao chép lệnh btcli"
   zh: "复制 btcli 命令"
+  zh-HK: "複製 btcli 指令"

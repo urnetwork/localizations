@@ -1,10 +1,13 @@
 description: "Gold pill on the recommended (annual) plan card."
 source: "Best value"
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - linux
+  - site
+platforms:
+  - apple
   - site
 localizations:
   ar: "أفضل قيمة"

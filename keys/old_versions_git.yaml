@@ -1,0 +1,40 @@
+description: "Old versions of files (old_versions_title, Account > Storage): under the list of places, where the person has a git repository. Git LFS is a name and stays as it is."
+source: "Old versions in git repositories can’t be deleted here. They stay until the repository is deleted, large files kept with Git LFS included."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "لا يمكن هنا حذف الإصدارات القديمة في مستودعات git. تبقى حتى يُحذف المستودع، بما فيها الملفات الكبيرة المحفوظة عبر Git LFS."
+  cs: "Staré verze v gitových repozitářích tu smazat nejde. Zůstanou, dokud se repozitář nesmaže, včetně velkých souborů uložených přes Git LFS."
+  de: "Alte Versionen in Git-Repositorys lassen sich hier nicht löschen. Sie bleiben, bis das Repository gelöscht wird, auch große Dateien in Git LFS."
+  el: "Οι παλιές εκδόσεις σε αποθετήρια git δεν μπορούν να διαγραφούν εδώ. Μένουν μέχρι να διαγραφεί το αποθετήριο, μαζί με τα μεγάλα αρχεία που φυλάσσονται με Git LFS."
+  en: "Old versions in git repositories can’t be deleted here. They stay until the repository is deleted, large files kept with Git LFS included."
+  es: "Las versiones antiguas de los repositorios git no se pueden eliminar aquí. Se quedan hasta que se elimine el repositorio, incluidos los archivos grandes guardados con Git LFS."
+  es-419: "Las versiones antiguas de los repositorios git no se pueden eliminar aquí. Se quedan hasta que se elimine el repositorio, incluidos los archivos grandes guardados con Git LFS."
+  es-MX: "Las versiones antiguas de los repositorios git no se pueden eliminar aquí. Se quedan hasta que se elimine el repositorio, incluidos los archivos grandes guardados con Git LFS."
+  fa: "نسخه‌های قدیمی مخزن‌های git را اینجا نمی‌توان حذف کرد. تا وقتی مخزن حذف نشود می‌مانند، از جمله فایل‌های بزرگی که با Git LFS نگه داشته می‌شوند."
+  fr: "Les anciennes versions des dépôts git ne peuvent pas être supprimées ici. Elles restent jusqu’à la suppression du dépôt, y compris les gros fichiers gardés avec Git LFS."
+  he: "אי אפשר למחוק כאן גרסאות ישנות במאגרי git. הן נשארות עד שהמאגר נמחק, כולל קבצים גדולים שנשמרים עם Git LFS."
+  hi: "git रिपॉज़िटरी के पुराने संस्करण यहाँ नहीं मिटाए जा सकते। वे रिपॉज़िटरी मिटने तक रहते हैं, Git LFS से रखी बड़ी फ़ाइलें भी।"
+  id: "Versi lama di repositori git tidak dapat dihapus di sini. Versi itu tetap ada sampai repositorinya dihapus, termasuk file besar yang disimpan dengan Git LFS."
+  it: "Le vecchie versioni nei repository git non si possono eliminare qui. Restano finché il repository non viene eliminato, compresi i file grandi conservati con Git LFS."
+  ja: "git リポジトリの古いバージョンはここでは削除できません。Git LFS で保存した大きいファイルを含め、リポジトリが削除されるまで残ります。"
+  ko: "git 저장소의 이전 버전은 여기에서 삭제할 수 없습니다. Git LFS로 보관한 큰 파일을 포함해 저장소가 삭제될 때까지 남습니다."
+  nl: "Oude versies in Git-repository’s kunnen hier niet worden verwijderd. Ze blijven bestaan tot de repository wordt verwijderd, ook grote bestanden die met Git LFS worden bewaard."
+  pl: "Starych wersji w repozytoriach Git nie można tu usunąć. Pozostają do czasu usunięcia repozytorium, także duże pliki przechowywane przez Git LFS."
+  pt: "As versões antigas em repositórios Git não podem ser eliminadas aqui. Ficam até o repositório ser eliminado, incluindo os ficheiros grandes guardados com Git LFS."
+  pt-BR: "Versões antigas em repositórios Git não podem ser excluídas aqui. Elas ficam até o repositório ser excluído, inclusive os arquivos grandes mantidos com Git LFS."
+  pt-PT: "As versões antigas em repositórios Git não podem ser eliminadas aqui. Ficam até o repositório ser eliminado, incluindo os ficheiros grandes guardados com Git LFS."
+  ru: "Старые версии в репозиториях Git здесь удалить нельзя. Они остаются, пока репозиторий не удалён, в том числе большие файлы, хранящиеся через Git LFS."
+  sv: "Gamla versioner i Git-kodförråd kan inte raderas här. De finns kvar tills kodförrådet raderas, även stora filer som lagras med Git LFS."
+  sw: "Matoleo ya zamani katika hazina za Git hayawezi kufutwa hapa. Yanabaki hadi hazina ifutwe, pamoja na faili kubwa zinazohifadhiwa kwa Git LFS."
+  th: "ลบเวอร์ชันเก่าในที่เก็บ Git ที่นี่ไม่ได้ เวอร์ชันเหล่านั้นจะอยู่จนกว่าที่เก็บจะถูกลบ รวมถึงไฟล์ขนาดใหญ่ที่เก็บด้วย Git LFS"
+  tr: "Git depolarındaki eski sürümler burada silinemez. Git LFS ile tutulan büyük dosyalar dahil, depo silinene kadar kalırlar."
+  uk: "Старі версії в репозиторіях Git тут видалити не можна. Вони залишаються, доки репозиторій не видалено, зокрема великі файли, що зберігаються через Git LFS."
+  vi: "Không thể xóa ở đây các phiên bản cũ trong kho Git. Chúng vẫn còn cho đến khi kho bị xóa, kể cả các tệp lớn được giữ bằng Git LFS."
+  zh: "无法在这里删除 Git 仓库中的旧版本。它们会一直保留到仓库被删除，包括用 Git LFS 保存的大文件。"
+  zh-HK: "無法在這裏刪除 Git 儲存庫中的舊版本。它們會一直保留至儲存庫被刪除，包括用 Git LFS 保存的大檔案。"

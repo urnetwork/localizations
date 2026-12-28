@@ -1,0 +1,16 @@
+description: "As inbox_keys_moved_waiting: nobody who stays can sign for it (SidecarInboxKeysNobody)."
+source: "Nobody who stays can sign for what was moved into it, so devices that start or join later can’t read that. Make another device its admin first."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "لا يمكن لأحد ممن سيبقون التوقيع على ما نُقل إليه، لذا لن تتمكن الأجهزة التي تبدأ أو تنضم لاحقًا من قراءته. اجعل جهازًا آخر مشرفًا عليه أولًا."
+  de: "Niemand, der bleibt, kann für das signieren, was hierher verschoben wurde. Geräte, die später starten oder dazukommen, können es deshalb nicht lesen. Mach zuerst ein anderes Gerät zum Admin des Projekts."
+  en: "Nobody who stays can sign for what was moved into it, so devices that start or join later can’t read that. Make another device its admin first."
+  es: "Nadie de quienes se quedan puede firmar lo que se movió a él, así que los dispositivos que se inicien o se unan más tarde no podrán leerlo. Haz antes administrador a otro dispositivo."
+  ru: "Никто из остающихся не может подписать то, что было сюда перемещено, поэтому устройства, которые запустятся или присоединятся позже, не смогут это прочитать. Сначала сделайте администратором проекта другое устройство."
+  zh: "留下的人中没有人能为移入其中的内容签名，因此以后启动或加入的设备将无法读取这些内容。请先让另一台设备成为其管理员。"

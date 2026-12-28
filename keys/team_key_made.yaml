@@ -1,0 +1,14 @@
+description: "Team, identity provider (TM8). On a key's row. {date} is a day."
+source: "Made {date}"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Made {date}"

@@ -1,0 +1,14 @@
+description: "The page where a person approves or denies a teammate's request to use one of their sessions, for a session whose program isn't ours. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {harness} is the program that the person works with, for example Claude Code."
+source: "Their tasks are worked on by URnetwork's harness, on a copy of your session in {harness}. Your session and your files stay as they are."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: harness
+    type: string
+localizations:
+  en: "Their tasks are worked on by URnetwork's harness, on a copy of your session in {harness}. Your session and your files stay as they are."

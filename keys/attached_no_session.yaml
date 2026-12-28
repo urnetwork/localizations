@@ -1,7 +1,12 @@
 description: "A task sent from Bot to an attached session on a device. No session."
 source: "No session is open for this model."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "لا توجد جلسة مفتوحة لهذا النموذج."
   cs: "Pro tento model není otevřená relace."
@@ -13,7 +18,7 @@ localizations:
   es-MX: "No hay sesiones abiertas para este modelo."
   fa: "نشستی برای این مدل باز نیست."
   fr: "Aucune session ouverte pour ce modèle."
-  he: "אין הפעלה פתוחה לדגם הזה."
+  he: "אין סשן פתוח למודל הזה."
   hi: "इस मॉडल के लिए कोई सत्र खुला नहीं है।"
   id: "Tidak ada sesi terbuka untuk model ini."
   it: "Nessuna sessione aperta per questo modello."

@@ -1,0 +1,112 @@
+description: "Account > Storage, Take everything out (takeout_title), takeout_left_title: the copy has each file as it is now."
+source: "{count} older versions of files"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا إصدارات أقدم من الملفات"
+    one: "إصدار أقدم واحد من ملف"
+    two: "إصداران أقدمان من ملفات"
+    few: "{count} إصدارات أقدم من ملفات"
+    many: "{count} إصدارًا أقدم من ملفات"
+    other: "{count} إصدار أقدم من ملفات"
+  cs:
+    one: "{count} starší verze souboru"
+    few: "{count} starší verze souborů"
+    many: "{count} starší verze souborů"
+    other: "{count} starších verzí souborů"
+  de:
+    one: "{count} ältere Version einer Datei"
+    other: "{count} ältere Versionen von Dateien"
+  el:
+    one: "{count} παλιότερη έκδοση αρχείου"
+    other: "{count} παλιότερες εκδόσεις αρχείων"
+  en:
+    one: "{count} older version of a file"
+    other: "{count} older versions of files"
+  es:
+    one: "{count} versión anterior de un archivo"
+    other: "{count} versiones anteriores de archivos"
+  es-419:
+    one: "{count} versión anterior de un archivo"
+    other: "{count} versiones anteriores de archivos"
+  es-MX:
+    one: "{count} versión anterior de un archivo"
+    other: "{count} versiones anteriores de archivos"
+  fa:
+    one: "{count} نسخهٔ قدیمی‌تر از یک فایل"
+    other: "{count} نسخهٔ قدیمی‌تر از فایل‌ها"
+  fr:
+    one: "{count} ancienne version d’un fichier"
+    other: "{count} anciennes versions de fichiers"
+  he:
+    one: "גרסה ישנה אחת של קובץ"
+    two: "שתי גרסאות ישנות של קבצים"
+    many: "{count} גרסאות ישנות של קבצים"
+    other: "{count} גרסאות ישנות של קבצים"
+  hi:
+    one: "किसी फ़ाइल का {count} पुराना संस्करण"
+    other: "फ़ाइलों के {count} पुराने संस्करण"
+  id:
+    other: "{count} versi lama file"
+  it:
+    one: "{count} versione precedente di un file"
+    other: "{count} versioni precedenti di file"
+  ja:
+    other: "ファイルの古いバージョン {count} 件"
+  ko:
+    other: "파일의 이전 버전 {count}개"
+  nl:
+    one: "{count} oudere versie van een bestand"
+    other: "{count} oudere versies van bestanden"
+  pl:
+    one: "{count} starsza wersja pliku"
+    few: "{count} starsze wersje plików"
+    many: "{count} starszych wersji plików"
+    other: "{count} starszej wersji plików"
+  pt:
+    one: "{count} versão anterior de um ficheiro"
+    other: "{count} versões anteriores de ficheiros"
+  pt-BR:
+    one: "{count} versão anterior de um arquivo"
+    other: "{count} versões anteriores de arquivos"
+  pt-PT:
+    one: "{count} versão anterior de um ficheiro"
+    other: "{count} versões anteriores de ficheiros"
+  ru:
+    one: "{count} старая версия файла"
+    few: "{count} старые версии файлов"
+    many: "{count} старых версий файлов"
+    other: "{count} старой версии файлов"
+  sv:
+    one: "{count} äldre version av en fil"
+    other: "{count} äldre versioner av filer"
+  sw:
+    one: "Toleo {count} la awali la faili"
+    other: "Matoleo {count} ya awali ya faili"
+  th:
+    other: "ไฟล์เวอร์ชันเก่า {count} รายการ"
+  tr:
+    one: "Bir dosyanın {count} eski sürümü"
+    other: "Dosyaların {count} eski sürümü"
+  uk:
+    one: "{count} стара версія файлу"
+    few: "{count} старі версії файлів"
+    many: "{count} старих версій файлів"
+    other: "{count} старої версії файлів"
+  vi:
+    other: "{count} phiên bản cũ của tệp"
+  zh:
+    other: "{count} 个文件旧版本"
+  zh-HK:
+    other: "{count} 個檔案舊版本"

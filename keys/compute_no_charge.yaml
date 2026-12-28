@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the services: what agents do that costs nothing."
 source: "Web fetch, calendars and connected services: no charge."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جلب صفحات الويب والتقويمات والخدمات المتصلة: بلا رسوم."
   cs: "Načítání webu, kalendáře a připojené služby: zdarma."

@@ -1,0 +1,42 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under the field for the monthly cap, when it is less than what was already added this month. {added} is a dollar amount such as \"$35.00\"."
+source: "{added} was already added this month, so the cap can’t be lower."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+placeholders:
+  - name: added
+    type: string
+localizations:
+  ar: "تمت إضافة {added} بالفعل هذا الشهر، لذا لا يمكن أن يكون الحد أقل."
+  cs: "Tento měsíc už bylo přidáno {added}, takže limit nemůže být nižší."
+  de: "Diesen Monat wurden schon {added} aufgeladen, daher kann das Limit nicht niedriger sein."
+  el: "Αυτόν τον μήνα προστέθηκαν ήδη {added}, οπότε το όριο δεν μπορεί να είναι χαμηλότερο."
+  en: "{added} was already added this month, so the cap can’t be lower."
+  es: "Este mes ya se añadieron {added}, así que el límite no puede ser menor."
+  es-419: "Este mes ya se añadieron {added}, así que el límite no puede ser menor."
+  es-MX: "Este mes ya se añadieron {added}, así que el límite no puede ser menor."
+  fa: "این ماه {added} اضافه شده است، پس سقف نمی‌تواند کمتر باشد."
+  fr: "{added} ont déjà été ajoutés ce mois-ci, le plafond ne peut donc pas être plus bas."
+  he: "כבר נוספו {added} החודש, ולכן התקרה לא יכולה להיות נמוכה יותר."
+  hi: "इस महीने {added} पहले ही जुड़ चुके हैं, इसलिए सीमा इससे कम नहीं हो सकती।"
+  id: "{added} sudah ditambahkan bulan ini, jadi batasnya tidak bisa lebih rendah."
+  it: "Questo mese sono già stati aggiunti {added}, quindi il limite non può essere più basso."
+  ja: "今月はすでに {added} が追加されているため、上限をこれより低くできません。"
+  ko: "이번 달에 이미 {added}이(가) 추가되어 한도를 더 낮출 수 없습니다."
+  nl: "Er is deze maand al {added} toegevoegd, dus het maximum kan niet lager zijn."
+  pl: "W tym miesiącu dodano już {added}, więc limit nie może być niższy."
+  pt: "Já foram adicionados {added} este mês, por isso o limite não pode ser inferior."
+  pt-BR: "{added} já foram adicionados este mês, então o limite não pode ser menor."
+  pt-PT: "Já foram adicionados {added} este mês, por isso o limite não pode ser inferior."
+  ru: "В этом месяце уже добавлено {added}, поэтому лимит не может быть ниже."
+  sv: "{added} har redan lagts till den här månaden, så taket kan inte vara lägre."
+  sw: "{added} tayari zimeongezwa mwezi huu, kwa hivyo kikomo hakiwezi kuwa chini zaidi."
+  th: "เดือนนี้เพิ่มไปแล้ว {added} จึงตั้งเพดานต่ำกว่านี้ไม่ได้"
+  tr: "Bu ay zaten {added} eklendi, bu yüzden üst sınır daha düşük olamaz."
+  uk: "Цього місяця вже додано {added}, тому ліміт не може бути нижчим."
+  vi: "Tháng này đã thêm {added} nên mức trần không thể thấp hơn."
+  zh: "本月已添加 {added}，因此上限不能低于此金额。"
+  zh-HK: "本月已加入 {added}，因此上限不能低於此金額。"

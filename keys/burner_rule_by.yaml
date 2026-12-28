@@ -1,0 +1,43 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. Beside Unsubscribed, on a message and in the history: {rule} is the rule's name (burner_rule_unopened_lists)."
+source: "Your rule: {rule}"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: rule
+    type: string
+localizations:
+  ar: "قاعدتك: {rule}"
+  cs: "Vaše pravidlo: {rule}"
+  de: "Deine Regel: {rule}"
+  el: "Ο κανόνας σας: {rule}"
+  en: "Your rule: {rule}"
+  es: "Tu regla: {rule}"
+  es-419: "Tu regla: {rule}"
+  es-MX: "Tu regla: {rule}"
+  fa: "قانون شما: {rule}"
+  fr: "Votre règle : {rule}"
+  he: "הכלל שלך: {rule}"
+  hi: "आपका नियम: {rule}"
+  id: "Aturan Anda: {rule}"
+  it: "La tua regola: {rule}"
+  ja: "あなたのルール：{rule}"
+  ko: "내 규칙: {rule}"
+  nl: "Je regel: {rule}"
+  pl: "Twoja reguła: {rule}"
+  pt: "A sua regra: {rule}"
+  pt-BR: "Sua regra: {rule}"
+  pt-PT: "A sua regra: {rule}"
+  ru: "Ваше правило: {rule}"
+  sv: "Din regel: {rule}"
+  sw: "Sheria yako: {rule}"
+  th: "กฎของคุณ: {rule}"
+  tr: "Kuralınız: {rule}"
+  uk: "Ваше правило: {rule}"
+  vi: "Quy tắc của bạn: {rule}"
+  zh: "你的规则：{rule}"
+  zh-HK: "你的規則：{rule}"

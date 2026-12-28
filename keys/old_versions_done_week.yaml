@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): after the person confirmed a deletion in 7 days. {date} is a date with a time."
+source: "The old versions will be deleted on {date}. You can stop it until then."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "ستُحذف الإصدارات القديمة في {date}. يمكنك إيقاف ذلك حتى ذلك الحين."
+  cs: "Staré verze se smažou {date}. Do té doby to můžete zastavit."
+  de: "Die alten Versionen werden am {date} gelöscht. Bis dahin kannst du es stoppen."
+  el: "Οι παλιές εκδόσεις θα διαγραφούν στις {date}. Μπορείτε να το σταματήσετε μέχρι τότε."
+  en: "The old versions will be deleted on {date}. You can stop it until then."
+  es: "Las versiones antiguas se eliminarán el {date}. Puedes detenerlo hasta entonces."
+  es-419: "Las versiones antiguas se eliminarán el {date}. Puedes detenerlo hasta entonces."
+  es-MX: "Las versiones antiguas se eliminarán el {date}. Puedes detenerlo hasta entonces."
+  fa: "نسخه‌های قدیمی در {date} حذف می‌شوند. تا آن زمان می‌توانید جلوی آن را بگیرید."
+  fr: "Les anciennes versions seront supprimées le {date}. Vous pouvez l’arrêter jusque-là."
+  he: "הגרסאות הישנות יימחקו ב־{date}. אפשר לעצור זאת עד אז."
+  hi: "पुराने संस्करण {date} को मिटाए जाएँगे। तब तक आप इसे रोक सकते हैं।"
+  id: "Versi lama akan dihapus pada {date}. Anda dapat menghentikannya sampai saat itu."
+  it: "Le vecchie versioni verranno eliminate il {date}. Fino ad allora puoi fermarlo."
+  ja: "古いバージョンは {date} に削除されます。それまでは中止できます。"
+  ko: "이전 버전은 {date}에 삭제됩니다. 그때까지 중지할 수 있습니다."
+  nl: "De oude versies worden verwijderd op {date}. Tot dan kun je het stoppen."
+  pl: "Stare wersje zostaną usunięte {date}. Do tego czasu możesz to zatrzymać."
+  pt: "As versões antigas serão eliminadas em {date}. Até lá, pode parar a eliminação."
+  pt-BR: "As versões antigas serão excluídas em {date}. Até lá, você pode parar a exclusão."
+  pt-PT: "As versões antigas serão eliminadas em {date}. Até lá, pode parar a eliminação."
+  ru: "Старые версии будут удалены {date}. До этого удаление можно остановить."
+  sv: "De gamla versionerna raderas {date}. Du kan stoppa det fram till dess."
+  sw: "Matoleo ya zamani yatafutwa {date}. Unaweza kusimamisha hilo hadi wakati huo."
+  th: "เวอร์ชันเก่าจะถูกลบในวันที่ {date} คุณหยุดได้จนถึงเวลานั้น"
+  tr: "Eski sürümler {date} tarihinde silinecek. O zamana kadar durdurabilirsiniz."
+  uk: "Старі версії буде видалено {date}. До того видалення можна зупинити."
+  vi: "Các phiên bản cũ sẽ bị xóa vào {date}. Bạn có thể dừng việc này cho đến lúc đó."
+  zh: "旧版本将于 {date} 删除。在此之前你可以停止删除。"
+  zh-HK: "舊版本將於 {date} 刪除。在此之前你可以停止刪除。"

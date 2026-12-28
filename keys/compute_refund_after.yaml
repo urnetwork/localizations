@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. In the question whether to give what is left of one credit back to the card it was paid with. What the network can still spend after the refund. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} of compute is left after that."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "سيتبقى بعد ذلك {amount} من رصيد الحوسبة."
+  cs: "Potom zbude {amount} výpočetního zůstatku."
+  de: "Danach bleiben {amount} Rechenguthaben übrig."
+  el: "Μετά απομένουν {amount} υπολογισμού."
+  en: "{amount} of compute is left after that."
+  es: "Después quedan {amount} de cómputo."
+  es-419: "Después quedan {amount} de cómputo."
+  es-MX: "Después quedan {amount} de cómputo."
+  fa: "پس از آن {amount} موجودی پردازش می‌ماند."
+  fr: "Il restera ensuite {amount} de calcul."
+  he: "אחרי זה נותרים {amount} למחשוב."
+  hi: "इसके बाद {amount} का कंप्यूट बाकी रहेगा।"
+  id: "Setelah itu tersisa {amount} untuk komputasi."
+  it: "Dopo restano {amount} di calcolo."
+  ja: "返金後のコンピュート残高は {amount} です。"
+  ko: "환불 후 컴퓨팅 잔액은 {amount}입니다."
+  nl: "Daarna is er nog {amount} rekentegoed over."
+  pl: "Po zwrocie na saldzie obliczeniowym zostanie {amount}."
+  pt: "Depois disso, restam {amount} de saldo de computação."
+  pt-BR: "Depois disso, restam {amount} de saldo de computação."
+  pt-PT: "Depois disso, restam {amount} de saldo de computação."
+  ru: "После этого на балансе вычислений останется {amount}."
+  sv: "Därefter finns {amount} kvar i beräkningssaldot."
+  sw: "Baada ya hapo, {amount} itabaki kwenye salio la kompyuta."
+  th: "หลังจากนั้นจะเหลือยอดเครดิตประมวลผล {amount}"
+  tr: "Bundan sonra hesaplama bakiyesinde {amount} kalır."
+  uk: "Після цього на балансі обчислень залишиться {amount}."
+  vi: "Sau đó, số dư điện toán còn lại {amount}."
+  zh: "此后，算力余额剩余 {amount}。"
+  zh-HK: "此後，算力餘額剩餘 {amount}。"

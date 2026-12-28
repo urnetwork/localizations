@@ -1,0 +1,45 @@
+description: "A thread, under a web search that one company passed on to the next. {first} and {next} are the companies' names. URnetwork turned searches with the first off."
+source: "Searches with {first} are turned off, so {next} answered this one. {first} may have read it too."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: first
+    type: string
+  - name: next
+    type: string
+localizations:
+  ar: "عمليات البحث عبر {first} متوقفة، لذا أجاب {next} عن هذا البحث. ربما قرأه {first} أيضًا."
+  cs: "Hledání přes {first} je vypnuté, takže na toto odpovědělo {next}. {first} si ho mohlo přečíst také."
+  de: "Suchen mit {first} sind ausgeschaltet, daher hat {next} diese beantwortet. {first} hat sie vielleicht auch gelesen."
+  el: "Οι αναζητήσεις με {first} είναι απενεργοποιημένες, οπότε σε αυτήν απάντησε η {next}. Η {first} ίσως τη διάβασε επίσης."
+  en: "Searches with {first} are turned off, so {next} answered this one. {first} may have read it too."
+  es: "Las búsquedas con {first} están desactivadas, así que esta la respondió {next}. Puede que {first} también la haya leído."
+  es-419: "Las búsquedas con {first} están desactivadas, así que esta la respondió {next}. Puede que {first} también la haya leído."
+  es-MX: "Las búsquedas con {first} están desactivadas, así que esta la respondió {next}. Puede que {first} también la haya leído."
+  fa: "جست‌وجو با {first} خاموش است، پس {next} به این یکی پاسخ داد. شاید {first} هم آن را خوانده باشد."
+  fr: "Les recherches avec {first} sont désactivées, {next} a donc répondu à celle-ci. {first} l’a peut-être lue aussi."
+  he: "חיפושים עם {first} כבויים, ולכן {next} ענה על החיפוש הזה. ייתכן שגם {first} קרא אותו."
+  hi: "{first} से खोज बंद है, इसलिए इसका जवाब {next} ने दिया। हो सकता है {first} ने भी इसे पढ़ा हो।"
+  id: "Penelusuran lewat {first} dinonaktifkan, jadi {next} yang menjawab ini. {first} mungkin juga sudah membacanya."
+  it: "Le ricerche con {first} sono disattivate, quindi a questa ha risposto {next}. Forse l’ha letta anche {first}."
+  ja: "{first} での検索はオフになっているため、{next} が回答しました。{first} もこの検索を読んだ可能性があります。"
+  ko: "{first} 검색이 꺼져 있어 {next}에서 답변했습니다. {first}도 이 검색을 읽었을 수 있습니다."
+  nl: "Zoeken met {first} staat uit, dus {next} heeft deze zoekopdracht beantwoord. {first} heeft die misschien ook gelezen."
+  pl: "Wyszukiwanie przez {first} jest wyłączone, więc na to odpowiada {next}. {first} też mógł je przeczytać."
+  pt: "As pesquisas com {first} estão desativadas, por isso {next} respondeu a esta. {first} também pode tê-la lido."
+  pt-BR: "As pesquisas com {first} estão desativadas, então {next} respondeu a esta. {first} também pode tê-la lido."
+  pt-PT: "As pesquisas com {first} estão desativadas, por isso {next} respondeu a esta. {first} também pode tê-la lido."
+  ru: "Поиск через {first} отключён, поэтому на этот запрос ответил {next}. {first} тоже мог его прочитать."
+  sv: "Sökningar med {first} är avstängda, så {next} besvarade den här. {first} kan också ha läst den."
+  sw: "Utafutaji kwa {first} umezimwa, kwa hivyo {next} ilijibu huu. Huenda {first} pia iliusoma."
+  th: "ปิดการค้นหาด้วย {first} อยู่ {next} จึงตอบการค้นหานี้ {first} อาจได้อ่านด้วย"
+  tr: "{first} ile aramalar kapalı, bu yüzden bunu {next} yanıtladı. {first} de okumuş olabilir."
+  uk: "Пошук через {first} вимкнено, тому на цей запит відповів {next}. {first} теж міг його прочитати."
+  vi: "Tìm kiếm bằng {first} đang tắt nên {next} đã trả lời lượt này. {first} cũng có thể đã đọc nội dung."
+  zh: "使用 {first} 的搜索已关闭，因此由 {next} 回答了这次搜索。{first} 可能也读取了它。"
+  zh-HK: "使用 {first} 的搜尋已關閉，因此由 {next} 回答了這次搜尋。{first} 可能亦讀取了它。"

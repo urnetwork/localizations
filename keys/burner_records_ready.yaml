@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Your mail records are set"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تم إعداد سجلات البريد"
   cs: "Poštovní záznamy jsou nastavené"

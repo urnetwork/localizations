@@ -1,7 +1,12 @@
 description: "Android T33, a first-write summary by the agent working on a run. Agent’s proposal"
 source: "Agent’s proposal"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "اقتراح الوكيل"
   cs: "Návrh agenta"
@@ -28,8 +33,8 @@ localizations:
   sv: "Agentens förslag"
   sw: "Pendekezo la wakala"
   th: "ข้อเสนอของเอเจนต์"
-  tr: "Aracının önerisi"
+  tr: "Ajanın önerisi"
   uk: "Пропозиція агента"
   vi: "Đề xuất của tác nhân"
   zh: "智能体的建议"
-  zh-HK: "代理程式的建議"
+  zh-HK: "智能體的建議"

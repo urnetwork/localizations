@@ -1,7 +1,12 @@
 description: "Android personal skill review, limit."
 source: "Monthly limit"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الحد الشهري"
   cs: "Měsíční limit"

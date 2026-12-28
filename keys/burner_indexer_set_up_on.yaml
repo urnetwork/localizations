@@ -1,0 +1,43 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. The notice that every member of the network sees on Burner home (B1 in DESIGN-UI.md) once it is set up, and always on the Indexer status screen (B11). Nobody's name is known for who set it up."
+source: "It was set up on {date}."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "أُعدّ في {date}."
+  cs: "Nastaven byl {date}."
+  de: "Er wurde am {date} eingerichtet."
+  el: "Ρυθμίστηκε στις {date}."
+  en: "It was set up on {date}."
+  es: "Se configuró el {date}."
+  es-419: "Se configuró el {date}."
+  es-MX: "Se configuró el {date}."
+  fa: "در {date} راه‌اندازی شد."
+  fr: "Il a été configuré le {date}."
+  he: "הוא הוגדר ב־{date}."
+  hi: "इसे {date} को सेट किया गया।"
+  id: "Disiapkan pada {date}."
+  it: "È stato configurato il {date}."
+  ja: "{date} に設定されました。"
+  ko: "{date}에 설정되었습니다."
+  nl: "De indexer is ingesteld op {date}."
+  pl: "Skonfigurowano {date}."
+  pt: "Foi configurado em {date}."
+  pt-BR: "O indexador foi configurado em {date}."
+  pt-PT: "Foi configurado em {date}."
+  ru: "Индексатор настроен {date}."
+  sv: "Den konfigurerades {date}."
+  sw: "Kilisanidiwa {date}."
+  th: "ตั้งค่าเมื่อ {date}"
+  tr: "{date} tarihinde kuruldu."
+  uk: "Індексатор налаштовано {date}."
+  vi: "Được thiết lập vào {date}."
+  zh: "它于 {date} 设置。"
+  zh-HK: "它於 {date} 設定。"

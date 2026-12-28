@@ -1,0 +1,11 @@
+description: "Under the list of team_rules_closed_enclaves: why, and what to do. \"check\" is the setting of an SSH rule that asks a person to sign in again after a time"
+source: "The rule asks for a sign-in check, and cloud computers can’t make one. Take the check out of the rule to let people in."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "The rule asks for a sign-in check, and cloud computers can’t make one. Take the check out of the rule to let people in."

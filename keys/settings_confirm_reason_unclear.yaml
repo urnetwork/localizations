@@ -1,0 +1,43 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): why a setting waits. Under it are both values, settings_confirm_yours and settings_confirm_theirs, with neither chosen. {device} as in settings_confirm_reason_written."
+source: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "ضُبط بشكل مختلف على {device}، وقد تمت إزالته، ولا يتضح أي القيمتين أكثر صرامة."
+  cs: "Na zařízení {device}, které bylo odebráno, je to nastavené jinak a není jasné, která hodnota je přísnější."
+  de: "Anders eingestellt auf {device}, inzwischen entfernt, und keiner der beiden Werte ist eindeutig strenger."
+  el: "Ορίστηκε διαφορετικά στη συσκευή {device}, που αφαιρέθηκε, και καμία τιμή δεν είναι σαφώς αυστηρότερη."
+  en: "Set differently on {device}, which was removed, and neither value is clearly the stricter one."
+  es: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  es-419: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  es-MX: "Configurado de otra forma en {device}, que se quitó, y no está claro cuál de los dos valores es más estricto."
+  fa: "روی {device} که حذف شده، جور دیگری تنظیم شده و معلوم نیست کدام مقدار سخت‌گیرانه‌تر است."
+  fr: "Réglé différemment sur {device}, qui a été supprimé, et aucune des deux valeurs n’est clairement la plus stricte."
+  he: "נקבע אחרת ב־{device}, שהוסר, ולא ברור איזה משני הערכים מחמיר יותר."
+  hi: "{device} पर अलग तरह से सेट है, जिसे हटा दिया गया, और साफ़ नहीं है कि कौन सा मान ज़्यादा सख्त है।"
+  id: "Diatur berbeda di {device}, yang sudah dihapus, dan tidak jelas nilai mana yang lebih ketat."
+  it: "Impostato diversamente su {device}, che è stato rimosso, e nessuno dei due valori è chiaramente il più rigido."
+  ja: "{device} (削除済み) では異なる設定でした。どちらの値が厳しいかは明らかではありません。"
+  ko: "삭제된 {device}에는 다르게 설정되어 있으며, 어느 값이 더 엄격한지 분명하지 않습니다."
+  nl: "Anders ingesteld op {device}, dat is verwijderd, en geen van beide waarden is duidelijk de strengste."
+  pl: "Ustawione inaczej na usuniętym urządzeniu {device} i żadna z wartości nie jest wyraźnie bardziej rygorystyczna."
+  pt: "Definido de outra forma em {device}, que foi removido, e nenhum dos valores é claramente o mais restritivo."
+  pt-BR: "Definido de outra forma em {device}, que foi removido, e nenhum dos valores é claramente o mais rígido."
+  pt-PT: "Definido de outra forma em {device}, que foi removido, e nenhum dos valores é claramente o mais restritivo."
+  ru: "Задано иначе на устройстве {device}, которое удалили, и ни одно из значений нельзя уверенно назвать более строгим."
+  sv: "Ställdes in på ett annat sätt på {device}, som har tagits bort, och inget av värdena är tydligt det striktare."
+  sw: "Iliwekwa kwa njia tofauti kwenye {device}, ambacho kiliondolewa, na hakuna thamani iliyo kali zaidi waziwazi."
+  th: "ตั้งไว้ต่างกันบน {device} ซึ่งถูกนำออกแล้ว และบอกไม่ได้ชัดเจนว่าค่าใดเข้มงวดกว่า"
+  tr: "Kaldırılmış olan {device} cihazında farklı ayarlanmış ve değerlerden hiçbiri açıkça daha sıkı değil."
+  uk: "Задано інакше на пристрої {device}, який вилучили, і жодне зі значень не можна впевнено назвати суворішим."
+  vi: "Được đặt khác trên {device}, thiết bị đã bị xóa, và không giá trị nào rõ ràng là chặt hơn."
+  zh: "在 {device} 上的设置不同，该设备已被移除，而且无法明确哪个值更严格。"
+  zh-HK: "在 {device} 上的設定不同，該裝置已被移除，而且無法明確哪個值較嚴格。"

@@ -2,6 +2,7 @@ description: "App split rules: rule choice routing the app through the VPN."
 source: "Include in VPN"
 platforms:
   - windows
+  - linux
 localizations:
   ar: "التضمين في VPN"
   cs: "Zahrnout do VPN"

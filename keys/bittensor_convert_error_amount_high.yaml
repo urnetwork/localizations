@@ -1,0 +1,41 @@
+description: "Convert SN25α to TAO screen, an error under the amount. The amount comes with its unit, SN25α."
+source: "You can convert up to %@."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يمكنك تحويل ما يصل إلى {amount}."
+  cs: "Převést můžete nejvýše {amount}."
+  de: "Du kannst bis zu {amount} umwandeln."
+  el: "Μπορείτε να μετατρέψετε έως {amount}."
+  en: "You can convert up to {amount}."
+  es: "Puedes convertir hasta {amount}."
+  es-419: "Puedes convertir hasta {amount}."
+  es-MX: "Puedes convertir hasta {amount}."
+  fa: "می‌توانید تا {amount} تبدیل کنید."
+  fr: "Vous pouvez convertir jusqu’à {amount}."
+  he: "אפשר להמיר עד {amount}."
+  hi: "आप {amount} तक बदल सकते हैं।"
+  id: "Anda dapat mengonversi hingga {amount}."
+  it: "Puoi convertire fino a {amount}."
+  ja: "最大 {amount} まで変換できます。"
+  ko: "최대 {amount}까지 전환할 수 있습니다."
+  nl: "Je kunt tot {amount} omzetten."
+  pl: "Możesz zamienić maksymalnie {amount}."
+  pt: "Pode converter até {amount}."
+  pt-BR: "Você pode converter até {amount}."
+  pt-PT: "Pode converter até {amount}."
+  ru: "Вы можете конвертировать до {amount}."
+  sv: "Du kan konvertera upp till {amount}."
+  sw: "Unaweza kubadilisha hadi {amount}."
+  th: "คุณแปลงได้สูงสุด {amount}"
+  tr: "En fazla {amount} dönüştürebilirsiniz."
+  uk: "Ви можете конвертувати до {amount}."
+  vi: "Bạn có thể chuyển đổi tối đa {amount}."
+  zh: "您最多可以转换 {amount}。"
+  zh-HK: "你最多可以轉換 {amount}。"

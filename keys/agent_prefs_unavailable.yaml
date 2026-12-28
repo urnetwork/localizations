@@ -1,7 +1,12 @@
 description: "Android T34, Agents settings for instructions, personal defaults and open work. These settings couldn’t be verified. Reload them before making changes."
 source: "These settings couldn’t be verified. Reload them before making changes."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تعذر التحقق من هذه الإعدادات. أعد تحميلها قبل التغيير."
   cs: "Nastavení se nepodařilo ověřit. Před změnou je znovu načtěte."
@@ -15,7 +20,7 @@ localizations:
   fr: "Impossible de vérifier ces paramètres. Rechargez-les avant de les modifier."
   he: "לא ניתן לאמת הגדרות אלה. יש לטעון אותן מחדש לפני שינוי."
   hi: "सेटिंग सत्यापित नहीं हो सकीं। बदलाव से पहले फिर लोड करें।"
-  id: "Setelan ini tidak dapat diverifikasi. Muat ulang sebelum mengubahnya."
+  id: "Pengaturan ini tidak dapat diverifikasi. Muat ulang sebelum mengubahnya."
   it: "Impossibile verificare le impostazioni. Ricaricale prima delle modifiche."
   ja: "設定を確認できません。変更前に再読み込みしてください。"
   ko: "설정을 확인할 수 없습니다. 변경하기 전에 새로고침하세요."

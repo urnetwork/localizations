@@ -1,11 +1,40 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Where it can’t be turned on now."
 source: "New automatic credits are unavailable."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "الشحن التلقائي الجديد غير متاح."
+  cs: "Nový automatický kredit není dostupný."
   de: "Neue automatische Aufladungen sind nicht verfügbar."
+  el: "Δεν διατίθενται νέες αυτόματες πιστώσεις."
   en: "New automatic credits are unavailable."
   es: "Las nuevas recargas automáticas no están disponibles."
+  es-419: "Las nuevas recargas automáticas no están disponibles."
+  es-MX: "Las nuevas recargas automáticas no están disponibles."
+  fa: "اعتبار خودکار تازه در دسترس نیست."
+  fr: "Les nouveaux crédits automatiques sont indisponibles."
+  he: "קרדיט אוטומטי חדש אינו זמין."
+  hi: "नए ऑटोमैटिक क्रेडिट उपलब्ध नहीं हैं।"
+  id: "Kredit otomatis baru tidak tersedia."
+  it: "I nuovi crediti automatici non sono disponibili."
+  ja: "新しい自動クレジットは利用できません。"
+  ko: "새 자동 크레딧을 이용할 수 없습니다."
+  nl: "Nieuw automatisch tegoed is niet beschikbaar."
+  pl: "Nowe automatyczne doładowania są niedostępne."
+  pt: "Não estão disponíveis novos créditos automáticos."
+  pt-BR: "Novos créditos automáticos não estão disponíveis."
+  pt-PT: "Não estão disponíveis novos créditos automáticos."
   ru: "Новые автопополнения недоступны."
+  sv: "Nya automatiska krediter är inte tillgängliga."
+  sw: "Salio jipya la kiotomatiki halipatikani."
+  th: "เครดิตอัตโนมัติใหม่ใช้ไม่ได้ในขณะนี้"
+  tr: "Yeni otomatik krediler kullanılamıyor."
+  uk: "Нові автоматичні нарахування недоступні."
+  vi: "Hiện không có tín dụng tự động mới."
   zh: "目前无法新增自动充值。"
+  zh-HK: "目前無法使用新的自動增值。"

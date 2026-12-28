@@ -1,7 +1,12 @@
 description: "Android T33, a first-write summary by the agent working on a run. Done when"
 source: "Done when"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "يكتمل العمل عندما"
   cs: "Hotovo, když"

@@ -1,11 +1,16 @@
-description: "Account › Storage (ST4): a choice of the cap editor, for the store or the cache: no cap at all."
+description: "Account > Storage: this device's storage has no cap"
 source: "No cap"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
-  ar: "بلا حد أقصى"
+  ar: "بلا حد"
   cs: "Bez limitu"
-  de: "Keine Obergrenze"
+  de: "Kein Limit"
   el: "Χωρίς όριο"
   en: "No cap"
   es: "Sin límite"
@@ -24,12 +29,12 @@ localizations:
   pt: "Sem limite"
   pt-BR: "Sem limite"
   pt-PT: "Sem limite"
-  ru: "Без ограничения"
-  sv: "Ingen gräns"
-  sw: "Bila kikomo"
-  th: "ไม่มีขีดจำกัด"
+  ru: "Без лимита"
+  sv: "Inget tak"
+  sw: "Hakuna kikomo"
+  th: "ไม่จำกัด"
   tr: "Sınır yok"
-  uk: "Без обмеження"
+  uk: "Без ліміту"
   vi: "Không giới hạn"
   zh: "无上限"
   zh-HK: "無上限"

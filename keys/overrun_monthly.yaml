@@ -2,6 +2,11 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Monthly budget"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الميزانية الشهرية"
   cs: "Měsíční rozpočet"

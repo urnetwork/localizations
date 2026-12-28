@@ -1,12 +1,13 @@
 description: "Android Settings, signed network disclosure review. Network disclosures are unavailable. An owner or admin needs a device that can approve changes."
 source: "Network disclosures are unavailable. An owner or admin needs a device that can approve changes."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "إفصاحات الشبكة غير متاحة. يحتاج المالك أو المشرف إلى جهاز يمكنه الموافقة على التغييرات."
   cs: "Informace nejsou dostupné. Vlastník nebo správce potřebuje zařízení, které může schvalovat změny."
-  de: "Netzwerkhinweise sind nicht verfügbar. Eigentümer oder Administratoren benötigen ein Gerät, das Änderungen genehmigen kann."
-  el: "Οι ενημερώσεις δικτύου δεν είναι διαθέσιμες. Ο κάτοχος ή ο διαχειριστής χρειάζεται συσκευή που μπορεί να εγκρίνει αλλαγές."
+  de: "Netzwerkhinweise sind nicht verfügbar. Inhaber oder Admins benötigen ein Gerät, das Änderungen genehmigen kann."
+  el: "Οι ενημερώσεις δικτύου δεν είναι διαθέσιμες. Ο ιδιοκτήτης ή ο διαχειριστής χρειάζεται συσκευή που μπορεί να εγκρίνει αλλαγές."
   en: "Network disclosures are unavailable. An owner or admin needs a device that can approve changes."
   es: "Los avisos de la red no están disponibles. El propietario o un administrador necesita un dispositivo que pueda aprobar cambios."
   es-419: "Los avisos de la red no están disponibles. El propietario o un administrador necesita un dispositivo que pueda aprobar cambios."

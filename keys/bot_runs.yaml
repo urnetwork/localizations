@@ -1,7 +1,12 @@
 description: "Heading for the Bot tab area for agent runs."
 source: "Runs"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "عمليات التشغيل"
   cs: "Běhy"

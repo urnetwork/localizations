@@ -1,7 +1,12 @@
 description: "Android Programs. Consent to use a specific plan model for an agent in a derived program."
 source: "Use {model} for {agent} in {program} with my plan"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: model
     type: string
@@ -28,7 +33,7 @@ localizations:
   ko: "내 요금제로 {program}의 {agent}에 {model} 사용"
   nl: "Gebruik {model} voor {agent} in {program} met mijn abonnement"
   pl: "Użyj modelu {model} dla agenta {agent} w programie {program} w ramach mojego planu"
-  pt: "Usar {model} para {agent} em {program} com meu plano"
+  pt: "Utilizar {model} para {agent} em {program} com o meu plano"
   pt-BR: "Usar {model} para {agent} em {program} com meu plano"
   pt-PT: "Utilizar {model} para {agent} em {program} com o meu plano"
   ru: "Использовать {model} для {agent} в {program} по моей подписке"

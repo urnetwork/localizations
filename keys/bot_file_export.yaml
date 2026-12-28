@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). Export"
 source: "Export"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تصدير"
   cs: "Exportovat"

@@ -1,7 +1,9 @@
 description: "Account › Storage (ST3, ST4 in DESIGN-UI.md): this device holds the network's store, {size} (such as 1.2 GB), and has no cap, so it uses what the disk has."
 source: "This device holds {size}, with no cap"
-platforms:
+deprecated:
   - android
+platforms:
+  - site
 placeholders:
   - name: size
     type: string

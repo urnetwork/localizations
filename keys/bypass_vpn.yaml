@@ -1,7 +1,10 @@
-description: "App split rules: rule choice sending the app around the VPN (local route)."
+description: "App split rules: rule choice sending the app around the VPN (local route). Also the DNS lookups list: the source of a lookup a bypass rule answered with the device's own resolver."
 source: "Bypass VPN"
 platforms:
+  - android
+  - apple
   - windows
+  - linux
 localizations:
   ar: "تجاوز VPN"
   cs: "Obejít VPN"

@@ -1,0 +1,51 @@
+description: "The compute balance bar (compute_bar_label) where the plan includes storage, which is then the bar's first part. What a screen reader says for the whole bar, which is one button. {storage} and {included} are sizes such as \"3.2 GB\" and \"10 GB\"; the others are dollar amounts such as \"$5.00\"."
+source: "Compute balance: {storage} of {included} of included storage used. Then {used} used, {set_aside} set aside, {available} available"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: storage
+    type: string
+  - name: included
+    type: string
+  - name: used
+    type: string
+  - name: set_aside
+    type: string
+  - name: available
+    type: string
+localizations:
+  ar: "رصيد الحوسبة: استُخدم {storage} من {included} من التخزين المضمّن. ثم {used} مستخدم، {set_aside} محجوز، {available} متاح"
+  cs: "Výpočetní zůstatek: využito {storage} z {included} zahrnutého úložiště. Potom využito {used}, vyhrazeno {set_aside}, k dispozici {available}"
+  de: "Rechenguthaben: {storage} von {included} des enthaltenen Speichers belegt. Danach {used} verbraucht, {set_aside} zurückgelegt, {available} verfügbar"
+  el: "Υπόλοιπο υπολογισμού: {storage} από {included} περιλαμβανόμενης αποθήκευσης σε χρήση. Έπειτα {used} σε χρήση, {set_aside} δεσμευμένα, {available} διαθέσιμα"
+  en: "Compute balance: {storage} of {included} of included storage used. Then {used} used, {set_aside} set aside, {available} available"
+  es: "Saldo de cómputo: {storage} de {included} de almacenamiento incluido en uso. Después, {used} usados, {set_aside} apartados, {available} disponibles"
+  es-419: "Saldo de cómputo: {storage} de {included} de almacenamiento incluido en uso. Después, {used} usados, {set_aside} apartados, {available} disponibles"
+  es-MX: "Saldo de cómputo: {storage} de {included} de almacenamiento incluido en uso. Después, {used} usados, {set_aside} apartados, {available} disponibles"
+  fa: "موجودی پردازش: {storage} از {included} فضای ذخیره‌سازی موجود در طرح مصرف شده است. سپس {used} مصرف‌شده، {set_aside} کنار گذاشته‌شده، {available} در دسترس"
+  fr: "Solde de calcul : {storage} sur {included} de stockage inclus utilisés. Puis {used} utilisés, {set_aside} mis de côté, {available} disponibles"
+  he: "יתרת מחשוב: {storage} מתוך {included} מהאחסון הכלול בשימוש. לאחר מכן {used} בשימוש, {set_aside} שוריינו, {available} זמינים"
+  hi: "कंप्यूट बैलेंस: शामिल स्टोरेज के {included} में से {storage} इस्तेमाल हुआ। फिर {used} इस्तेमाल हुआ, {set_aside} अलग रखा गया, {available} उपलब्ध"
+  id: "Saldo komputasi: {storage} dari {included} penyimpanan yang disertakan terpakai. Lalu {used} terpakai, {set_aside} disisihkan, {available} tersedia"
+  it: "Saldo di calcolo: {storage} su {included} di spazio di archiviazione incluso in uso. Poi {used} usati, {set_aside} accantonati, {available} disponibili"
+  ja: "コンピュート残高: 付属ストレージ {included} のうち {storage} を使用。続いて使用済み {used}、確保済み {set_aside}、利用可能 {available}"
+  ko: "컴퓨팅 잔액: 포함된 저장 공간 {included} 중 {storage} 사용. 그다음 {used} 사용, {set_aside} 따로 둠, {available} 사용 가능"
+  nl: "Rekentegoed: {storage} van {included} inbegrepen opslag gebruikt. Daarna {used} gebruikt, {set_aside} opzijgezet, {available} beschikbaar"
+  pl: "Saldo obliczeniowe: wykorzystano {storage} z {included} przestrzeni w planie. Następnie wykorzystano {used}, odłożono {set_aside}, dostępne {available}"
+  pt: "Saldo de computação: {storage} de {included} do armazenamento incluído usados. Depois, {used} usados, {set_aside} reservados, {available} disponíveis"
+  pt-BR: "Saldo de computação: {storage} de {included} do armazenamento incluído usados. Depois, {used} usados, {set_aside} reservados, {available} disponíveis"
+  pt-PT: "Saldo de computação: {storage} de {included} do armazenamento incluído usados. Depois, {used} usados, {set_aside} reservados, {available} disponíveis"
+  ru: "Баланс вычислений: занято {storage} из {included} включённого хранилища. Затем использовано {used}, отложено {set_aside}, доступно {available}"
+  sv: "Beräkningssaldo: {storage} av {included} inkluderad lagring använd. Därefter {used} använt, {set_aside} avsatt, {available} tillgängligt"
+  sw: "Salio la kompyuta: {storage} kati ya {included} za hifadhi iliyojumuishwa imetumika. Kisha {used} imetumika, {set_aside} imetengwa, {available} inapatikana"
+  th: "ยอดเครดิตประมวลผล: ใช้พื้นที่จัดเก็บที่รวมอยู่ไป {storage} จาก {included} จากนั้นใช้ไป {used} กันไว้ {set_aside} พร้อมใช้งาน {available}"
+  tr: "Hesaplama bakiyesi: Dahil olan {included} depolamanın {storage} kadarı kullanıldı. Ardından {used} kullanıldı, {set_aside} ayrıldı, {available} kullanılabilir"
+  uk: "Баланс обчислень: зайнято {storage} з {included} включеного сховища. Далі використано {used}, відкладено {set_aside}, доступно {available}"
+  vi: "Số dư điện toán: đã dùng {storage} trên {included} dung lượng lưu trữ đi kèm. Sau đó đã dùng {used}, đã để riêng {set_aside}, khả dụng {available}"
+  zh: "算力余额：已使用套餐内 {included} 存储中的 {storage}。之后已用 {used}，已预留 {set_aside}，可用 {available}"
+  zh-HK: "算力餘額：已使用計劃內 {included} 儲存空間中的 {storage}。之後已用 {used}，已預留 {set_aside}，可用 {available}"

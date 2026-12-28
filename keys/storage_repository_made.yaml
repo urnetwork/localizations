@@ -1,0 +1,43 @@
+description: "Account > Storage, the part with the person's git repositories, where they make a new one (DESIGN.md 11.11). It was made. {name} is the repository's name, as the person wrote it."
+source: "{name} is ready."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "{name} جاهز."
+  cs: "{name} je připraven."
+  de: "{name} ist bereit."
+  el: "Έτοιμο: {name}."
+  en: "{name} is ready."
+  es: "{name} está listo."
+  es-419: "{name} está listo."
+  es-MX: "{name} está listo."
+  fa: "{name} آماده است."
+  fr: "{name} est prêt."
+  he: "{name} מוכן."
+  hi: "{name} तैयार है।"
+  id: "{name} siap."
+  it: "{name} è pronto."
+  ja: "{name} の準備ができました。"
+  ko: "{name}이(가) 준비되었습니다."
+  nl: "{name} is klaar."
+  pl: "{name} jest gotowe."
+  pt: "{name} está pronto."
+  pt-BR: "{name} está pronto."
+  pt-PT: "{name} está pronto."
+  ru: "{name}: готово."
+  sv: "{name} är klart."
+  sw: "{name} iko tayari."
+  th: "{name} พร้อมแล้ว"
+  tr: "{name} hazır."
+  uk: "{name}: готово."
+  vi: "{name} đã sẵn sàng."
+  zh: "{name} 已就绪。"
+  zh-HK: "{name} 已準備好。"

@@ -2,6 +2,11 @@ description: "The Burner tab's first screen (B1 in DESIGN-UI.md), in the five-ta
 source: "One of your agents"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "أحد وكلائك"
   cs: "Jeden z vašich agentů"
@@ -30,6 +35,6 @@ localizations:
   th: "หนึ่งในเอเจนต์ของคุณ"
   tr: "Ajanlarınızdan biri"
   uk: "Один із ваших агентів"
-  vi: "Một trong các tác tử của bạn"
+  vi: "Một trong các tác nhân của bạn"
   zh: "你的一个智能体"
   zh-HK: "你的其中一個智能體"

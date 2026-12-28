@@ -1,7 +1,12 @@
 description: "Android Bridge BR5. Saved"
 source: "Saved"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تم الحفظ"
   cs: "Uloženo"

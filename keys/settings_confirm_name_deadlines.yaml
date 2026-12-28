@@ -1,0 +1,40 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the name of the setting for the default deadline, the longest one an agent may propose, and its notification (deadline_defaults)."
+source: "Deadlines"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "المُهل"
+  cs: "Termíny"
+  de: "Fristen"
+  el: "Προθεσμίες"
+  en: "Deadlines"
+  es: "Plazos"
+  es-419: "Plazos"
+  es-MX: "Plazos"
+  fa: "مهلت‌ها"
+  fr: "Délais"
+  he: "מועדים"
+  hi: "समय-सीमाएँ"
+  id: "Tenggat"
+  it: "Scadenze"
+  ja: "期限"
+  ko: "기한"
+  nl: "Deadlines"
+  pl: "Terminy"
+  pt: "Prazos finais"
+  pt-BR: "Prazos finais"
+  pt-PT: "Prazos finais"
+  ru: "Крайние сроки"
+  sv: "Tidsgränser"
+  sw: "Vikomo vya muda"
+  th: "กำหนดส่ง"
+  tr: "Son tarihler"
+  uk: "Кінцеві терміни"
+  vi: "Thời hạn"
+  zh: "截止时间"
+  zh-HK: "截止時間"

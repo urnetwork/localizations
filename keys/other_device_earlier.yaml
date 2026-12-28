@@ -1,7 +1,8 @@
 description: "Android Settings L18 other-device revocation review. Earlier log position (optional)"
 source: "Earlier log position (optional)"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "موضع سابق في السجل (اختياري)"
   cs: "Dřívější pozice v protokolu (volitelné)"
@@ -21,7 +22,7 @@ localizations:
   ko: "이전 로그 위치(선택 사항)"
   nl: "Eerdere positie in het logboek (optioneel)"
   pl: "Wcześniejsza pozycja w dzienniku (opcjonalnie)"
-  pt: "Posição anterior no registro (opcional)"
+  pt: "Posição anterior no registo (opcional)"
   pt-BR: "Posição anterior no registro (opcional)"
   pt-PT: "Posição anterior no registo (opcional)"
   ru: "Более ранняя позиция в логах (необязательно)"

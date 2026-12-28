@@ -2,6 +2,11 @@ description: "Android mail history. A previous DNS check result shown with the p
 source: "DNS was unreachable"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر الوصول إلى DNS"
   cs: "DNS nebylo dostupné"

@@ -1,11 +1,43 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. Under the field \"Billing threshold (USD)\". {max} is a dollar amount such as \"$50.00\"."
 source: "Until the first invoice is paid, the billing threshold cannot exceed {max}."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
+placeholders:
+  - name: max
+    type: string
 localizations:
   ar: "لا يمكن أن يتجاوز حد الفوترة {max} حتى تُدفع الفاتورة الأولى."
+  cs: "Dokud není zaplacena první faktura, nemůže hranice pro fakturaci přesáhnout {max}."
   de: "Bis die erste Rechnung bezahlt ist, beträgt die Abrechnungsschwelle höchstens {max}."
+  el: "Μέχρι να πληρωθεί το πρώτο τιμολόγιο, το όριο χρέωσης δεν μπορεί να υπερβαίνει τα {max}."
   en: "Until the first invoice is paid, the billing threshold cannot exceed {max}."
   es: "Hasta que se pague la primera factura, el umbral de facturación no puede superar {max}."
+  es-419: "Hasta que se pague la primera factura, el umbral de facturación no puede superar {max}."
+  es-MX: "Hasta que se pague la primera factura, el umbral de facturación no puede superar {max}."
+  fa: "تا وقتی اولین صورت‌حساب پرداخت نشده، آستانهٔ صورت‌حساب نمی‌تواند از {max} بیشتر باشد."
+  fr: "Tant que la première facture n’est pas payée, le seuil de facturation ne peut pas dépasser {max}."
+  he: "עד שתשולם החשבונית הראשונה, סף החיוב לא יכול לעלות על {max}."
+  hi: "पहले इनवॉइस का भुगतान होने तक बिलिंग की सीमा {max} से ज़्यादा नहीं हो सकती।"
+  id: "Sampai faktur pertama dibayar, ambang penagihan tidak boleh melebihi {max}."
+  it: "Finché la prima fattura non è pagata, la soglia di fatturazione non può superare {max}."
+  ja: "最初の請求書が支払われるまで、請求のしきい値は {max} を超えられません。"
+  ko: "첫 청구서를 결제할 때까지 청구 기준액은 {max}을(를) 넘을 수 없습니다."
+  nl: "Tot de eerste factuur is betaald, kan de factureringsdrempel niet hoger zijn dan {max}."
+  pl: "Do czasu zapłaty pierwszej faktury próg rozliczenia nie może przekraczać {max}."
+  pt: "Até a primeira fatura ser paga, o limite de faturação não pode exceder {max}."
+  pt-BR: "Até que a primeira fatura seja paga, o limite de cobrança não pode passar de {max}."
+  pt-PT: "Até a primeira fatura ser paga, o limite de faturação não pode exceder {max}."
   ru: "До оплаты первого счёта порог оплаты не может превышать {max}."
+  sv: "Tills den första fakturan är betald kan faktureringsgränsen inte överstiga {max}."
+  sw: "Hadi ankara ya kwanza ilipwe, kiwango cha kutoza hakiwezi kuzidi {max}."
+  th: "จนกว่าจะชำระใบแจ้งหนี้ใบแรก เกณฑ์การเรียกเก็บเงินต้องไม่เกิน {max}"
+  tr: "İlk fatura ödenene kadar faturalandırma eşiği {max} tutarını aşamaz."
+  uk: "Доки перший рахунок не сплачено, поріг виставлення рахунку не може перевищувати {max}."
+  vi: "Cho đến khi hóa đơn đầu tiên được thanh toán, ngưỡng tính phí không được vượt quá {max}."
   zh: "在首张账单支付前，计费阈值不得超过 {max}。"
+  zh-HK: "在支付首張發票之前，扣款門檻不能超過 {max}。"

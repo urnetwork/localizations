@@ -1,7 +1,12 @@
 description: "A task sent from Bot to an attached session on a device. Title."
 source: "Attached sessions"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الجلسات المتصلة"
   cs: "Připojené relace"
@@ -13,7 +18,7 @@ localizations:
   es-MX: "Sesiones conectadas"
   fa: "نشست‌های متصل"
   fr: "Sessions connectées"
-  he: "הפעלות מחוברות"
+  he: "סשנים מחוברים"
   hi: "जुड़े सत्र"
   id: "Sesi terhubung"
   it: "Sessioni collegate"

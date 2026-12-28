@@ -2,6 +2,11 @@ description: "Screen-reader status while Burner verifies that the selected inbox
 source: "Checking access to mail tools"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ التحقق من الوصول إلى أدوات البريد"
   cs: "Ověřuje se přístup k nástrojům pošty"
@@ -14,7 +19,7 @@ localizations:
   fa: "در حال بررسی دسترسی به ابزارهای ایمیل"
   fr: "Vérification de l’accès aux outils de messagerie"
   he: "בדיקת הגישה לכלי הדואר"
-  hi: "ईमेल टूल का ऐक्सेस जाँचा जा रहा है"
+  hi: "ईमेल टूल का एक्सेस जाँचा जा रहा है"
   id: "Memeriksa akses ke alat email"
   it: "Verifica dell’accesso agli strumenti di posta"
   ja: "メールツールへのアクセスを確認しています"

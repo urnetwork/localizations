@@ -1,0 +1,43 @@
+description: "A session's conversation, over a text that a teammate wrote. {person} is a teammate's name or address."
+source: "From {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  ar: "من {person}"
+  cs: "Od: {person}"
+  de: "Von {person}"
+  el: "Από {person}"
+  en: "From {person}"
+  es: "De {person}"
+  es-419: "De {person}"
+  es-MX: "De {person}"
+  fa: "از {person}"
+  fr: "De {person}"
+  he: "מאת {person}"
+  hi: "{person} की ओर से"
+  id: "Dari {person}"
+  it: "Da {person}"
+  ja: "{person} さんから"
+  ko: "{person} 님에게서"
+  nl: "Van {person}"
+  pl: "Od: {person}"
+  pt: "De {person}"
+  pt-BR: "De {person}"
+  pt-PT: "De {person}"
+  ru: "От: {person}"
+  sv: "Från {person}"
+  sw: "Kutoka kwa {person}"
+  th: "จาก {person}"
+  tr: "Gönderen: {person}"
+  uk: "Від: {person}"
+  vi: "Từ {person}"
+  zh: "来自 {person}"
+  zh-HK: "來自 {person}"

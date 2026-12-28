@@ -1,0 +1,11 @@
+description: "Pending approvals, the page of a device that got in with a recovery code (approval_kind_recovery_unseen), on a device that refuses that recovery because the person or an admin had stopped it. It stands beside the button that removes the new device. Changes to your network = devices, people and what they may do."
+source: "This recovery was stopped, so this device doesn’t accept the new device. Until you remove the new device, this device gets no more changes to your network."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "This recovery was stopped, so this device doesn’t accept the new device. Until you remove the new device, this device gets no more changes to your network."

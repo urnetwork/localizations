@@ -1,7 +1,8 @@
 description: "Android Account Bridge BR1, the button that reloads the existing listener list."
 source: "Reload list"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "إعادة تحميل القائمة"
   cs: "Načíst seznam znovu"

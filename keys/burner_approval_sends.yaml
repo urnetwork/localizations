@@ -2,10 +2,15 @@ description: "Burner email composer. The exact message is waiting for a personal
 source: "Approving sends this message."
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "ستؤدي الموافقة إلى إرسال هذه الرسالة."
   cs: "Schválením tuto zprávu odešlete."
-  de: "Mit der Freigabe wird diese Nachricht gesendet."
+  de: "Mit der Genehmigung wird diese Nachricht gesendet."
   el: "Με την έγκριση θα σταλεί αυτό το μήνυμα."
   en: "Approving sends this message."
   es: "Al aprobar, se enviará este mensaje."

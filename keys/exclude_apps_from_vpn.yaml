@@ -1,7 +1,8 @@
 description: "Settings, Connections: row and sheet title for the apps that get a launcher copy that starts them outside the VPN tunnel (urnetwork-exclude)."
 source: "Exclude apps from the VPN"
-platforms:
+deprecated:
   - linux
+platforms: []
 localizations:
   ar: "استثناء التطبيقات من VPN"
   cs: "Vyloučit aplikace z VPN"

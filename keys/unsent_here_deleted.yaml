@@ -1,0 +1,43 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): the change made on this device was that the file was deleted. {date} is a date with a time."
+source: "Deleted on this device, {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "حُذف على هذا الجهاز، {date}"
+  cs: "Smazáno na tomto zařízení, {date}"
+  de: "Auf diesem Gerät gelöscht, {date}"
+  el: "Διαγράφηκε σε αυτή τη συσκευή, {date}"
+  en: "Deleted on this device, {date}"
+  es: "Eliminado en este dispositivo, {date}"
+  es-419: "Eliminado en este dispositivo, {date}"
+  es-MX: "Eliminado en este dispositivo, {date}"
+  fa: "روی این دستگاه حذف شد، {date}"
+  fr: "Supprimé sur cet appareil, {date}"
+  he: "נמחק במכשיר הזה, {date}"
+  hi: "इस डिवाइस पर मिटाई गई, {date}"
+  id: "Dihapus di perangkat ini, {date}"
+  it: "Eliminato su questo dispositivo, {date}"
+  ja: "このデバイスで削除、{date}"
+  ko: "이 기기에서 삭제됨, {date}"
+  nl: "Verwijderd op dit apparaat, {date}"
+  pl: "Usunięto na tym urządzeniu, {date}"
+  pt: "Eliminado neste dispositivo, {date}"
+  pt-BR: "Excluído neste dispositivo, {date}"
+  pt-PT: "Eliminado neste dispositivo, {date}"
+  ru: "Удалено на этом устройстве, {date}"
+  sv: "Raderad på den här enheten, {date}"
+  sw: "Ilifutwa kwenye kifaa hiki, {date}"
+  th: "ลบบนอุปกรณ์นี้, {date}"
+  tr: "Bu cihazda silindi, {date}"
+  uk: "Видалено на цьому пристрої, {date}"
+  vi: "Đã xóa trên thiết bị này, {date}"
+  zh: "已在此设备上删除，{date}"
+  zh-HK: "已在此裝置上刪除，{date}"

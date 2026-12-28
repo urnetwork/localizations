@@ -1,0 +1,11 @@
+description: "In the place of approval_note_import_price where this device could not read the price"
+source: "This device can’t read its model’s price."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "This device can’t read its model’s price."

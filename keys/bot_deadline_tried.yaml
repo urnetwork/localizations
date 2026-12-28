@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. The outcome of a rejected later attempt."
 source: "Tried, not kept"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "جُرّب ولم يُعتمد"
   cs: "Vyzkoušeno, neponecháno"

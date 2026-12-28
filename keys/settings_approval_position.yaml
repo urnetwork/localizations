@@ -1,7 +1,8 @@
 description: "Account Settings, pending approvals for the enrolled device. Log position"
 source: "Log position"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "الموضع في السجل"
   cs: "Pozice v protokolu"

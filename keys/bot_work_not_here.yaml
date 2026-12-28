@@ -1,0 +1,40 @@
+description: "The Bot tab's plan screen (T25 in DESIGN-UI.md): what an AI agent reports of its work, a goal and its steps. The agent can be on this device, on another of the person's devices or on a computer in the cloud. \"Run\" is one stretch of the agent's work; \"session\" is the conversation it is part of, which the person can open on this device too. In place of the plan, when the run is not on this device and its session isn't open here either, or the run has ended."
+source: "This run isn’t on this device, or it’s over. Open its session here to follow its plan."
+platforms:
+  - android
+  - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  ar: "هذا التشغيل ليس على هذا الجهاز، أو أنه انتهى. افتح جلسته هنا لمتابعة خطته."
+  cs: "Tento běh není v tomto zařízení, nebo už skončil. Pokud chcete sledovat jeho plán, otevřete tady jeho relaci."
+  de: "Dieser Lauf ist nicht auf diesem Gerät oder er ist beendet. Öffne seine Sitzung hier, um seinem Plan zu folgen."
+  el: "Αυτή η εκτέλεση δεν βρίσκεται σε αυτή τη συσκευή ή έχει τελειώσει. Ανοίξτε εδώ τη συνεδρία της για να παρακολουθείτε το πλάνο της."
+  en: "This run isn’t on this device, or it’s over. Open its session here to follow its plan."
+  es: "Esta ejecución no está en este dispositivo o ya terminó. Abre aquí su sesión para seguir su plan."
+  es-419: "Esta ejecución no está en este dispositivo o ya terminó. Abre aquí su sesión para seguir su plan."
+  es-MX: "Esta ejecución no está en este dispositivo o ya terminó. Abre aquí su sesión para seguir su plan."
+  fa: "این اجرا در این دستگاه نیست یا پایان یافته است. برای دنبال کردن طرح آن، نشستش را اینجا باز کنید."
+  fr: "Cette exécution n’est pas sur cet appareil, ou elle est terminée. Ouvrez sa session ici pour suivre son plan."
+  he: "ההרצה הזו לא נמצאת במכשיר הזה, או שהיא הסתיימה. כדי לעקוב אחר התוכנית שלה, יש לפתוח כאן את הסשן שלה."
+  hi: "यह रन इस डिवाइस पर नहीं है, या समाप्त हो चुका है। इसकी योजना देखते रहने के लिए इसका सत्र यहाँ खोलें।"
+  id: "Proses ini tidak ada di perangkat ini, atau sudah berakhir. Buka sesinya di sini untuk mengikuti rencananya."
+  it: "Questa esecuzione non è su questo dispositivo, oppure è terminata. Apri qui la sua sessione per seguirne il piano."
+  ja: "この実行はこのデバイスにないか、すでに終了しています。計画を追うには、ここでそのセッションを開いてください。"
+  ko: "이 실행은 이 기기에 없거나 이미 끝났습니다. 계획을 따라가려면 여기에서 해당 세션을 여세요."
+  nl: "Deze run is niet op dit apparaat, of hij is voorbij. Open de sessie hier om het plan te volgen."
+  pl: "Tego uruchomienia nie ma na tym urządzeniu albo już się zakończyło. Otwórz tutaj jego sesję, aby śledzić plan."
+  pt: "Esta execução não está neste dispositivo ou já terminou. Abra aqui a sua sessão para seguir o plano."
+  pt-BR: "Esta execução não está neste dispositivo ou já terminou. Abra a sessão dela aqui para acompanhar o plano."
+  pt-PT: "Esta execução não está neste dispositivo ou já terminou. Abra aqui a sua sessão para seguir o plano."
+  ru: "Этого запуска нет на этом устройстве, или он завершён. Откройте здесь его сеанс, чтобы следить за планом."
+  sv: "Den här körningen finns inte på den här enheten, eller så är den över. Öppna dess session här för att följa planen."
+  sw: "Uendeshaji huu haupo kwenye kifaa hiki, au umeisha. Fungua kipindi chake hapa ili kufuatilia mpango wake."
+  th: "การทำงานนี้ไม่อยู่ในอุปกรณ์นี้ หรือจบลงแล้ว เปิดเซสชันของการทำงานนี้ที่นี่เพื่อติดตามแผน"
+  tr: "Bu çalıştırma bu cihazda değil ya da sona erdi. Planını izlemek için oturumunu burada açın."
+  uk: "Цього запуску немає на цьому пристрої, або він завершився. Відкрийте тут його сеанс, щоб стежити за планом."
+  vi: "Lần chạy này không có trên thiết bị này hoặc đã kết thúc. Mở phiên của nó tại đây để theo dõi kế hoạch."
+  zh: "这次运行不在这台设备上，或已经结束。在这里打开它的会话即可跟进计划。"
+  zh-HK: "這次執行不在這部裝置上，或已經結束。在這裡打開它的工作階段即可跟進計劃。"

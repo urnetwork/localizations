@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the monthly plan's line: its monthly amount cannot be changed yet."
 source: "Changing the monthly amount isn't available yet."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تغيير المبلغ الشهري غير متاح بعد."
   cs: "Změna měsíční částky zatím není k dispozici."

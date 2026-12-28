@@ -1,0 +1,43 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. The notice that every member of the network sees on Burner home (B1 in DESIGN-UI.md) once it is set up, and always on the Indexer status screen (B11). The person reading it set it up themselves."
+source: "You set it up on {date}."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "أعددته في {date}."
+  cs: "Nastavili jste ho {date}."
+  de: "Du hast ihn am {date} eingerichtet."
+  el: "Τον ρυθμίσατε στις {date}."
+  en: "You set it up on {date}."
+  es: "Lo configuraste el {date}."
+  es-419: "Lo configuraste el {date}."
+  es-MX: "Lo configuraste el {date}."
+  fa: "شما آن را در {date} راه‌اندازی کردید."
+  fr: "Vous l’avez configuré le {date}."
+  he: "הגדרת אותו ב־{date}."
+  hi: "आपने इसे {date} को सेट किया।"
+  id: "Anda menyiapkannya pada {date}."
+  it: "Lo hai configurato il {date}."
+  ja: "あなたが {date} に設定しました。"
+  ko: "{date}에 직접 설정했습니다."
+  nl: "Je hebt de indexer ingesteld op {date}."
+  pl: "Skonfigurowano przez Ciebie {date}."
+  pt: "Configurou-o em {date}."
+  pt-BR: "Você configurou o indexador em {date}."
+  pt-PT: "Configurou-o em {date}."
+  ru: "Вы настроили индексатор {date}."
+  sv: "Du konfigurerade den {date}."
+  sw: "Ulikisanidi {date}."
+  th: "คุณตั้งค่าเมื่อ {date}"
+  tr: "Bunu {date} tarihinde kurdunuz."
+  uk: "Ви налаштували індексатор {date}."
+  vi: "Bạn đã thiết lập vào {date}."
+  zh: "你于 {date} 设置了它。"
+  zh-HK: "你於 {date} 設定了它。"

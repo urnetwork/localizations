@@ -1,0 +1,18 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network's prepaid balance in US dollars for AI models, enclaves and web search. A line of its own among them, with no amount: for some days nobody could spend that credit, since none of the three was available, so all of it expires that many days later than it would have. {days} is how many days later."
+source: "Extended by {days} days while compute was unavailable"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: days
+    type: int
+plurals:
+  select: days
+localizations:
+  en:
+    one: "Extended by {days} day while compute was unavailable"
+    other: "Extended by {days} days while compute was unavailable"

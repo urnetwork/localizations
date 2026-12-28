@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. The person marked the result reviewed."
 source: "Reviewed"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تمت المراجعة"
   cs: "Zkontrolováno"

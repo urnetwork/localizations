@@ -2,6 +2,10 @@ description: "T34 Agents settings while the first authenticated folder scan runs
 source: "Indexing folder…"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ فهرسة المجلد…"
   cs: "Probíhá indexování složky…"
@@ -21,7 +25,7 @@ localizations:
   ko: "폴더 색인 생성 중…"
   nl: "Map wordt geïndexeerd…"
   pl: "Indeksowanie folderu…"
-  pt: "Indexando a pasta…"
+  pt: "A indexar a pasta…"
   pt-BR: "Indexando a pasta…"
   pt-PT: "A indexar a pasta…"
   ru: "Индексация папки…"

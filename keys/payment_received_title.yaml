@@ -2,6 +2,11 @@ description: "Title for the post-purchase overlay and the confirmation-timeout d
 source: "Payment received"
 platforms:
   - android
+  - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "تم استلام الدفعة"
   cs: "Platba přijata"

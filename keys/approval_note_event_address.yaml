@@ -1,0 +1,43 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. {field} is the name of the line it is about as the page writes it, such as Title or Location: it stands first, so that no language has to bend it. An email address on the line has a domain, the part after the @, that is not a valid internet name, so it may pass for another. The address stands on a line of its own under the sentence, never in it."
+source: "{field}: the domain of this address isn’t valid."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: field
+    type: string
+localizations:
+  ar: "{field}: نطاق هذا العنوان غير صالح."
+  cs: "{field}: doména této adresy není platná."
+  de: "{field}: Die Domain dieser Adresse ist ungültig."
+  el: "{field}: ο τομέας αυτής της διεύθυνσης δεν είναι έγκυρος."
+  en: "{field}: the domain of this address isn’t valid."
+  es: "{field}: el dominio de esta dirección no es válido."
+  es-419: "{field}: el dominio de esta dirección no es válido."
+  es-MX: "{field}: el dominio de esta dirección no es válido."
+  fa: "{field}: دامنهٔ این نشانی معتبر نیست."
+  fr: "{field} : le domaine de cette adresse n’est pas valide."
+  he: "{field}: הדומיין של הכתובת הזו אינו תקין."
+  hi: "{field}: इस पते का डोमेन मान्य नहीं है।"
+  id: "{field}: domain alamat ini tidak valid."
+  it: "{field}: il dominio di questo indirizzo non è valido."
+  ja: "{field}：このアドレスのドメインは正しくありません。"
+  ko: "{field}: 이 주소의 도메인이 올바르지 않습니다."
+  nl: "{field}: het domein van dit adres is ongeldig."
+  pl: "{field}: domena tego adresu jest nieprawidłowa."
+  pt: "{field}: o domínio deste endereço não é válido."
+  pt-BR: "{field}: o domínio deste endereço não é válido."
+  pt-PT: "{field}: o domínio deste endereço não é válido."
+  ru: "{field}: недопустимый домен в этом адресе."
+  sv: "{field}: domänen i den här adressen är ogiltig."
+  sw: "{field}: kikoa cha anwani hii si sahihi."
+  th: "{field}: โดเมนของที่อยู่นี้ไม่ถูกต้อง"
+  tr: "{field}: bu adresin alan adı geçerli değil."
+  uk: "{field}: неприпустимий домен у цій адресі."
+  vi: "{field}: tên miền của địa chỉ này không hợp lệ."
+  zh: "{field}：此地址的域名无效。"
+  zh-HK: "{field}：此地址的網域無效。"

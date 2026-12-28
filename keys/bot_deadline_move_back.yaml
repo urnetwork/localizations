@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. Restore this step to the first pass."
 source: "Move back"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "إرجاع"
   cs: "Přesunout zpět"

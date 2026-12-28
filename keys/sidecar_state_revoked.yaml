@@ -2,6 +2,11 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "This device was removed from this network"
 platforms:
   - android
+  - site
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "أُزيل هذا الجهاز من هذه الشبكة"
   cs: "Toto zařízení bylo z této sítě odebráno"

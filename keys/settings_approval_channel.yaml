@@ -1,7 +1,8 @@
 description: "Account Settings, pending approvals for the enrolled device. Signing channel"
 source: "Signing channel"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "قناة التوقيع"
   cs: "Podpisový kanál"

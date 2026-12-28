@@ -1,0 +1,43 @@
+description: "Under cloud_unfinished_title, beside a Delete button. it: the machine whose setup was cut off. cloud is the cloud's name, Google Cloud or AWS."
+source: "Its setup didn’t finish. It may cost money in your {cloud} account until you delete it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  ar: "لم يكتمل إعداده. وقد يكلّفك مالًا في حسابك لدى {cloud} إلى أن تحذفه."
+  cs: "Jeho nastavení nebylo dokončeno. Dokud ho nesmažete, může ve vašem účtu {cloud} stát peníze."
+  de: "Ihre Einrichtung wurde nicht fertig. Bis du sie löschst, kann sie in deinem {cloud}-Konto Geld kosten."
+  el: "Η ρύθμισή του δεν ολοκληρώθηκε. Μπορεί να χρεώνεται στον λογαριασμό σας στο {cloud} μέχρι να το διαγράψετε."
+  en: "Its setup didn’t finish. It may cost money in your {cloud} account until you delete it."
+  es: "Su configuración no terminó. Puede costar dinero en tu cuenta de {cloud} hasta que la elimines."
+  es-419: "Su configuración no terminó. Puede costar dinero en tu cuenta de {cloud} hasta que la elimines."
+  es-MX: "Su configuración no terminó. Puede costar dinero en tu cuenta de {cloud} hasta que la elimines."
+  fa: "راه‌اندازی آن تمام نشد. تا وقتی حذفش نکنید، ممکن است در حساب {cloud} شما هزینه داشته باشد."
+  fr: "Sa configuration n’a pas été terminée. Elle peut coûter de l’argent sur votre compte {cloud} tant que vous ne la supprimez pas."
+  he: "ההגדרה שלה לא הושלמה. היא עשויה לעלות כסף בחשבון {cloud} שלך עד שתימחק."
+  hi: "इसका सेटअप पूरा नहीं हुआ। जब तक आप इसे हटाते नहीं, आपके {cloud} खाते में इसका खर्च लग सकता है।"
+  id: "Penyiapannya tidak selesai. Selama belum dihapus, biayanya mungkin tetap berjalan di akun {cloud} Anda."
+  it: "La sua configurazione non è terminata. Finché non la elimini, può avere un costo sul tuo account {cloud}."
+  ja: "設定が完了しませんでした。削除するまで、{cloud} アカウントで料金がかかることがあります。"
+  ko: "설정이 끝나지 않았습니다. 삭제할 때까지 {cloud} 계정에서 비용이 발생할 수 있습니다."
+  nl: "Het instellen is niet voltooid. Tot je hem verwijdert, kan hij geld kosten in je {cloud}-account."
+  pl: "Jej konfiguracja nie została ukończona. Dopóki jej nie usuniesz, może generować koszty na Twoim koncie {cloud}."
+  pt: "A configuração dela não terminou. Pode custar dinheiro na sua conta {cloud} até a eliminar."
+  pt-BR: "A configuração dela não terminou. Pode custar dinheiro na sua conta {cloud} até você excluí-la."
+  pt-PT: "A configuração dela não terminou. Pode custar dinheiro na sua conta {cloud} até a eliminar."
+  ru: "Её настройка не завершилась. Пока вы её не удалите, она может стоить денег в вашем аккаунте {cloud}."
+  sv: "Konfigurationen blev inte klar. Den kan kosta pengar på ditt {cloud}-konto tills du tar bort den."
+  sw: "Usanidi wake haukukamilika. Inaweza kugharimu pesa kwenye akaunti yako ya {cloud} hadi uifute."
+  th: "การตั้งค่าไม่เสร็จสมบูรณ์ และอาจมีค่าใช้จ่ายในบัญชี {cloud} ของคุณจนกว่าคุณจะลบ"
+  tr: "Kurulumu tamamlanmadı. Siz silene kadar {cloud} hesabınızda ücret doğurabilir."
+  uk: "Її налаштування не завершилося. Доки ви її не видалите, вона може коштувати грошей у вашому обліковому записі {cloud}."
+  vi: "Việc thiết lập máy này chưa hoàn tất. Máy có thể tốn tiền trong tài khoản {cloud} của bạn cho đến khi bạn xóa."
+  zh: "它的设置没有完成。在你删除之前，它可能会在你的 {cloud} 账户中产生费用。"
+  zh-HK: "它的設定沒有完成。在你刪除之前，它可能會在你的 {cloud} 帳戶中產生費用。"

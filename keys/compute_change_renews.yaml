@@ -1,0 +1,18 @@
+description: "The page “Change plan”, opened from the compute balance (T7 in DESIGN-UI.md): a network pays for one compute plan a month (Compute Mini, Compute Pro or Compute Ultra), and this is where a person changes to another one. The first line: the plan goes on as it is. {plan}, {next} and {other} are plans’ names, {date} is a day and {price} an amount with its currency."
+source: "{plan} renews on {date}, at {price} a month."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: plan
+    type: string
+  - name: date
+    type: string
+  - name: price
+    type: string
+localizations:
+  en: "{plan} renews on {date}, at {price} a month."

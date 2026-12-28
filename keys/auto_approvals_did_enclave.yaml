@@ -1,0 +1,14 @@
+description: "Settings > Automatic approvals. A row in the list of what the check decided. The check approved it, so an AI agent did it without asking the person: it sent text or a command to the person’s own cloud computer. {place} is its name"
+source: "Sent something to {place}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: place
+    type: string
+localizations:
+  en: "Sent something to {place}"

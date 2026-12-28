@@ -1,0 +1,43 @@
+description: "Before a cloud computer is rented: it counts as one of the devices that the plan lets connect at the same time, and there is no room for one more. Nothing was started and nothing was paid."
+source: "A cloud computer counts as a device. Your plan allows {count} at once, and all are in use. Disconnect one, or change your plan."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: string
+localizations:
+  ar: "يُحتسب الكمبيوتر السحابي كجهاز. تسمح خطتك بعدد {count} في الوقت نفسه، وكلها مستخدمة. افصل أحد الأجهزة أو غيّر خطتك."
+  cs: "Cloudový počítač se počítá jako zařízení. Váš tarif jich povoluje {count} najednou a všechna jsou obsazená. Některé odpojte, nebo změňte tarif."
+  de: "Ein Cloud-Computer zählt als Gerät. Dein Tarif erlaubt {count} gleichzeitig, und alle sind in Verwendung. Trenne eins oder ändere deinen Tarif."
+  el: "Ένας υπολογιστής στο cloud μετρά ως συσκευή. Το πρόγραμμά σας επιτρέπει {count} ταυτόχρονα και χρησιμοποιούνται όλες. Αποσυνδέστε μία ή αλλάξτε το πρόγραμμά σας."
+  en: "A cloud computer counts as a device. Your plan allows {count} at once, and all are in use. Disconnect one, or change your plan."
+  es: "Un ordenador en la nube cuenta como dispositivo. Tu plan permite {count} a la vez y todos están en uso. Desconecta uno o cambia de plan."
+  es-419: "Una computadora en la nube cuenta como dispositivo. Tu plan permite {count} a la vez y todos están en uso. Desconecta uno o cambia de plan."
+  es-MX: "Una computadora en la nube cuenta como dispositivo. Tu plan permite {count} a la vez y todos están en uso. Desconecta uno o cambia de plan."
+  fa: "رایانهٔ ابری یک دستگاه به حساب می‌آید. طرح شما هم‌زمان {count} دستگاه را مجاز می‌داند و همه در حال استفاده‌اند. اتصال یکی را قطع کنید یا طرح خود را تغییر دهید."
+  fr: "Un ordinateur cloud compte comme un appareil. Votre forfait en permet {count} à la fois, et tous sont utilisés. Déconnectez-en un ou changez de forfait."
+  he: "מחשב ענן נחשב מכשיר. התוכנית שלך מאפשרת {count} בו־זמנית, וכולם בשימוש. נתקו מכשיר אחד או החליפו תוכנית."
+  hi: "क्लाउड कंप्यूटर एक डिवाइस गिना जाता है। आपका प्लान एक साथ {count} की अनुमति देता है, और सभी इस्तेमाल में हैं। किसी एक को डिस्कनेक्ट करें या अपना प्लान बदलें।"
+  id: "Komputer cloud dihitung sebagai perangkat. Paket Anda mengizinkan {count} sekaligus, dan semuanya sedang dipakai. Putuskan salah satu, atau ubah paket Anda."
+  it: "Un computer cloud conta come dispositivo. Il tuo piano ne consente {count} alla volta e sono tutti in uso. Disconnettine uno o cambia piano."
+  ja: "クラウドコンピューターはデバイスとして数えられます。プランで同時に使えるのは {count} 台までで、すべて使用中です。1 台を切断するか、プランを変更してください。"
+  ko: "클라우드 컴퓨터는 기기로 계산됩니다. 요금제에서 동시에 {count}대까지 허용하며 모두 사용 중입니다. 한 대의 연결을 끊거나 요금제를 변경하세요."
+  nl: "Een cloudcomputer telt als een apparaat. Je abonnement staat er {count} tegelijk toe, en die zijn allemaal in gebruik. Verbreek de verbinding met een apparaat of wijzig je abonnement."
+  pl: "Komputer w chmurze liczy się jako urządzenie. Liczba urządzeń, które Twój plan dopuszcza jednocześnie: {count}. Wszystkie są w użyciu. Rozłącz jedno z nich lub zmień plan."
+  pt: "Um computador na nuvem conta como um dispositivo. O seu plano permite {count} em simultâneo, e estão todos em uso. Desconecte um ou mude de plano."
+  pt-BR: "Um computador na nuvem conta como um dispositivo. Seu plano permite {count} ao mesmo tempo, e todos estão em uso. Desconecte um ou mude de plano."
+  pt-PT: "Um computador na nuvem conta como um dispositivo. O seu plano permite {count} em simultâneo, e estão todos em uso. Desconecte um ou mude de plano."
+  ru: "Облачный компьютер считается устройством. Ваш тариф допускает одновременно устройств: {count}, и все заняты. Отключите одно из них или смените тариф."
+  sv: "En molndator räknas som en enhet. Din plan tillåter {count} samtidigt, och alla används. Koppla från en eller ändra din plan."
+  sw: "Kompyuta ya wingu inahesabiwa kama kifaa. Mpango wako unaruhusu {count} kwa wakati mmoja, na vyote vinatumika. Tenganisha kimoja, au ubadilishe mpango wako."
+  th: "คอมพิวเตอร์บนคลาวด์นับเป็นอุปกรณ์หนึ่งเครื่อง แพ็กเกจของคุณอนุญาตพร้อมกันได้ {count} เครื่อง และใช้อยู่ครบแล้ว ตัดการเชื่อมต่อเครื่องใดเครื่องหนึ่ง หรือเปลี่ยนแพ็กเกจ"
+  tr: "Bulut bilgisayarı bir cihaz sayılır. Planınız aynı anda {count} cihaza izin veriyor ve hepsi kullanımda. Birinin bağlantısını kesin veya planınızı değiştirin."
+  uk: "Хмарний комп’ютер вважається пристроєм. Кількість пристроїв, яку ваш план дозволяє одночасно: {count}. Усі зайняті. Відключіть один із них або змініть план."
+  vi: "Máy tính đám mây được tính là một thiết bị. Gói của bạn cho phép {count} thiết bị cùng lúc, và tất cả đều đang được dùng. Hãy ngắt kết nối một thiết bị hoặc đổi gói."
+  zh: "云电脑算作一台设备。你的套餐允许同时使用 {count} 台，目前已全部占用。请断开一台设备的连接，或更换套餐。"
+  zh-HK: "雲端電腦算作一部裝置。你的計劃允許同時使用 {count} 部，目前已全部佔用。請斷開一部裝置的連接，或更改計劃。"

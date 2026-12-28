@@ -1,0 +1,43 @@
+description: "Other devices, removing one: why an ordinary removal is refused. Two rows follow: continue without the device, and lost or stolen. {device} = its name."
+source: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your storage is still moving from {device}. What hasn’t arrived yet is only there, so it can’t be removed now."
+  ar: "لا يزال تخزينك يُنقل من {device}. ما لم يصل بعد موجود هناك فقط، لذا لا يمكن إزالة الجهاز الآن."
+  cs: "Vaše úložiště se ze zařízení {device} ještě přesouvá. Co ještě nedorazilo, je jen tam, proto zařízení teď nejde odebrat."
+  de: "Dein Speicher wird noch von {device} verschoben. Was noch nicht angekommen ist, liegt nur dort. Deshalb kann das Gerät jetzt nicht entfernt werden."
+  el: "Ο αποθηκευτικός σας χώρος μετακινείται ακόμη από τη συσκευή {device}. Ό,τι δεν έχει φτάσει ακόμη βρίσκεται μόνο εκεί, οπότε η συσκευή δεν μπορεί να αφαιρεθεί τώρα."
+  es: "Tu almacenamiento aún se está trasladando desde {device}. Lo que todavía no ha llegado solo está allí, así que ahora no se puede quitar ese dispositivo."
+  es-419: "Tu almacenamiento aún se está trasladando desde {device}. Lo que todavía no ha llegado solo está allí, así que ahora no se puede quitar ese dispositivo."
+  es-MX: "Tu almacenamiento aún se está trasladando desde {device}. Lo que todavía no ha llegado solo está allí, así que ahora no se puede quitar ese dispositivo."
+  fa: "فضای ذخیره‌سازی شما هنوز در حال انتقال از {device} است. آنچه هنوز نرسیده فقط آنجاست، پس این دستگاه را اکنون نمی‌توان حذف کرد."
+  fr: "Votre stockage est encore en cours de déplacement depuis {device}. Ce qui n’est pas encore arrivé ne se trouve que là-bas, donc cet appareil ne peut pas être retiré maintenant."
+  he: "האחסון שלך עדיין עובר מהמכשיר {device}. מה שעוד לא הגיע נמצא רק שם, ולכן אי אפשר להסיר את המכשיר עכשיו."
+  hi: "आपका स्टोरेज अब भी {device} से ले जाया जा रहा है। जो अभी नहीं पहुँचा है, वह सिर्फ़ वहीं है, इसलिए इस डिवाइस को अभी हटाया नहीं जा सकता।"
+  id: "Penyimpanan Anda masih dipindahkan dari {device}. Yang belum sampai hanya ada di sana, jadi perangkat itu belum bisa dihapus sekarang."
+  it: "Il tuo spazio di archiviazione si sta ancora spostando da {device}. Quello che non è ancora arrivato si trova solo lì, quindi ora il dispositivo non può essere rimosso."
+  ja: "ストレージはまだ {device} から移動中です。まだ届いていないものはそこにしかないため、このデバイスは今は削除できません。"
+  ko: "저장 공간을 아직 {device}에서 옮기는 중입니다. 아직 도착하지 않은 것은 그곳에만 있으므로 지금은 이 기기를 제거할 수 없습니다."
+  nl: "Je opslag wordt nog verplaatst vanaf {device}. Wat nog niet is aangekomen, staat alleen daar. Daarom kan het apparaat nu niet worden verwijderd."
+  pl: "Twoja pamięć jest jeszcze przenoszona z urządzenia {device}. To, co jeszcze nie dotarło, jest tylko tam, więc nie można teraz usunąć tego urządzenia."
+  pt: "O seu armazenamento ainda está a ser movido de {device}. O que ainda não chegou só existe lá, por isso o dispositivo não pode ser removido agora."
+  pt-BR: "Seu armazenamento ainda está sendo movido de {device}. O que ainda não chegou só existe lá, por isso o dispositivo não pode ser removido agora."
+  pt-PT: "O seu armazenamento ainda está a ser movido de {device}. O que ainda não chegou só existe lá, por isso o dispositivo não pode ser removido agora."
+  ru: "Ваше хранилище ещё переносится с устройства {device}. То, что ещё не перенесено, есть только там, поэтому сейчас удалить устройство нельзя."
+  sv: "Din lagring flyttas fortfarande från {device}. Det som inte har kommit fram än finns bara där, så enheten kan inte tas bort nu."
+  sw: "Hifadhi yako bado inahamishwa kutoka {device}. Ambacho bado hakijafika kipo huko pekee, kwa hiyo kifaa hicho hakiwezi kuondolewa sasa."
+  th: "พื้นที่จัดเก็บของคุณยังย้ายออกจาก {device} ไม่เสร็จ สิ่งที่ยังมาไม่ถึงมีอยู่ที่นั่นเท่านั้น จึงยังนำอุปกรณ์นี้ออกไม่ได้ในตอนนี้"
+  tr: "Depolamanız hâlâ {device} cihazından taşınıyor. Henüz ulaşmamış olanlar yalnızca orada, bu yüzden cihaz şimdi kaldırılamaz."
+  uk: "Ваше сховище ще переноситься з пристрою {device}. Те, що ще не перенесено, є лише там, тому зараз вилучити пристрій не можна."
+  vi: "Bộ nhớ lưu trữ của bạn vẫn đang được chuyển từ {device}. Những gì chưa đến nơi chỉ có ở đó, nên hiện không thể gỡ thiết bị này."
+  zh: "你的存储仍在从 {device} 移出。尚未到达的内容只在那里，因此现在无法移除该设备。"
+  zh-HK: "你的儲存空間仍在從 {device} 移出。尚未到達的內容只在那裏，因此現在無法移除該裝置。"

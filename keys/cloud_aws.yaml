@@ -3,5 +3,10 @@ source: "AWS"
 translatable: false
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   en: "AWS"

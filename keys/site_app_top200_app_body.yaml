@@ -1,0 +1,16 @@
+description: "App top200: how the URnetwork app claims the spot; {path} is Earnings › Top 200 and {button} the button Claim your spot (claim_your_spot), both in the reader's language. The payout key is the Bittensor key the network is paid to"
+source: "In the newest version of the URnetwork app, open {path} and tap {button}. If your payout key is in your own wallet, you also sign one message and run one btcli command on a computer."
+platforms:
+  - site
+placeholders:
+  - name: path
+    type: string
+  - name: button
+    type: string
+localizations:
+  ar: "في أحدث إصدار من تطبيق URnetwork، افتح {path} واضغط على «{button}». إذا كان مفتاح الدفع الخاص بك في محفظتك، فستوقّع أيضًا رسالة واحدة وتشغّل أمر btcli واحدًا على كمبيوتر."
+  de: "Öffne in der neuesten Version der URnetwork-App {path} und tippe auf „{button}“. Wenn dein Auszahlungsschlüssel in deiner eigenen Wallet liegt, signierst du außerdem eine Nachricht und führst einen btcli-Befehl auf einem Computer aus."
+  en: "In the newest version of the URnetwork app, open {path} and tap {button}. If your payout key is in your own wallet, you also sign one message and run one btcli command on a computer."
+  es: "En la versión más reciente de la app URnetwork, abre {path} y toca «{button}». Si tu clave de pago está en tu propia billetera, también firmas un mensaje y ejecutas un comando de btcli en un ordenador."
+  ru: "В последней версии приложения URnetwork откройте {path} и нажмите «{button}». Если ваш ключ для выплат находится в вашем собственном кошельке, вы также подписываете одно сообщение и выполняете одну команду btcli на компьютере."
+  zh: "在最新版本的 URnetwork 应用中，打开 {path}，然后点按“{button}”。如果您的支付密钥在您自己的钱包中，您还需要签署一条消息，并在电脑上运行一条 btcli 命令。"

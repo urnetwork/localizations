@@ -1,0 +1,45 @@
+description: "Go apps: the question at the first use. {name} = the Go app, {thing} = the name in the network that others connect to."
+source: "{name} wants to take connections as {thing}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: thing
+    type: string
+localizations:
+  en: "{name} wants to take connections as {thing}."
+  ar: "يريد {name} استقبال الاتصالات باسم {thing}."
+  cs: "{name} chce přijímat připojení jako {thing}."
+  de: "{name} möchte als {thing} Verbindungen annehmen."
+  el: "{name}: ζητά να δέχεται συνδέσεις ως {thing}."
+  es: "{name} quiere aceptar conexiones como {thing}."
+  es-419: "{name} quiere aceptar conexiones como {thing}."
+  es-MX: "{name} quiere aceptar conexiones como {thing}."
+  fa: "{name} می‌خواهد با نام {thing} اتصال بپذیرد."
+  fr: "{name} veut accepter des connexions en tant que {thing}."
+  he: "{name} מבקשת לקבל חיבורים בשם {thing}."
+  hi: "{name} {thing} नाम से कनेक्शन स्वीकार करना चाहता है।"
+  id: "{name} ingin menerima koneksi sebagai {thing}."
+  it: "{name} vuole accettare connessioni come {thing}."
+  ja: "{name} が {thing} として接続を受け付けることを求めています。"
+  ko: "{name}이(가) {thing}(이)라는 이름으로 연결을 받으려고 합니다."
+  nl: "{name} wil als {thing} verbindingen accepteren."
+  pl: "{name} chce przyjmować połączenia jako {thing}."
+  pt: "{name} quer aceitar ligações como {thing}."
+  pt-BR: "{name} quer aceitar conexões como {thing}."
+  pt-PT: "{name} quer aceitar ligações como {thing}."
+  ru: "{name} хочет принимать подключения под именем {thing}."
+  sv: "{name} vill ta emot anslutningar som {thing}."
+  sw: "{name} inataka kupokea miunganisho kwa jina {thing}."
+  th: "{name} ต้องการรับการเชื่อมต่อในชื่อ {thing}"
+  tr: "{name}, {thing} adıyla bağlantı kabul etmek istiyor."
+  uk: "{name} хоче приймати підключення під іменем {thing}."
+  vi: "{name} muốn nhận kết nối dưới tên {thing}."
+  zh: "{name} 想要以 {thing} 的名称接受连接。"
+  zh-HK: "{name} 想以 {thing} 的名稱接受連接。"

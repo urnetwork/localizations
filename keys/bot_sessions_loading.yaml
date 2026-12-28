@@ -1,7 +1,8 @@
 description: "Android Bot Sessions (T9 in DESIGN-UI.md). Accessibility announcement while a submitted session search is running."
 source: "Searching sessions"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جارٍ البحث في الجلسات"
   cs: "Hledají se relace"

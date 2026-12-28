@@ -1,0 +1,43 @@
+description: "Pending approvals, a teammate's request for access to a git repository, as the person who answers it reads it. They have access already, with no end. {access} is \"Read\" or \"Read and write\"."
+source: "They have access now: {access}, with no end. If you approve, the new access replaces it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: access
+    type: string
+localizations:
+  ar: "لدى هذا الشخص وصول الآن: {access}، بلا نهاية. إذا وافقت، يحل الوصول الجديد محله."
+  cs: "Tato osoba teď má přístup: {access}, bez konce. Pokud žádost schválíte, nový přístup ho nahradí."
+  de: "Diese Person hat jetzt Zugriff: {access}, ohne Ende. Wenn du genehmigst, ersetzt der neue Zugriff den alten."
+  el: "Το άτομο αυτό έχει τώρα πρόσβαση: {access}, χωρίς λήξη. Αν εγκρίνετε, η νέα πρόσβαση την αντικαθιστά."
+  en: "They have access now: {access}, with no end. If you approve, the new access replaces it."
+  es: "Ahora tiene acceso: {access}, sin fin. Si lo apruebas, el nuevo acceso lo sustituye."
+  es-419: "Ahora tiene acceso: {access}, sin fin. Si lo apruebas, el nuevo acceso lo reemplaza."
+  es-MX: "Ahora tiene acceso: {access}, sin fin. Si lo apruebas, el nuevo acceso lo reemplaza."
+  fa: "این شخص اکنون دسترسی دارد: {access}، بدون پایان. اگر تأیید کنید، دسترسی تازه جای آن را می‌گیرد."
+  fr: "Cette personne a accès actuellement : {access}, sans fin. Si vous approuvez, le nouvel accès le remplace."
+  he: "לאדם הזה יש עכשיו גישה: {access}, בלי סוף. אם תאשרו, הגישה החדשה תחליף אותה."
+  hi: "इस व्यक्ति के पास अभी पहुँच है: {access}, बिना किसी अंत के। अगर आप स्वीकृति देते हैं, तो नई पहुँच उसकी जगह ले लेगी।"
+  id: "Orang ini punya akses sekarang: {access}, tanpa batas waktu. Jika Anda menyetujui, akses baru menggantikannya."
+  it: "Questa persona ora ha accesso: {access}, senza scadenza. Se approvi, il nuovo accesso lo sostituisce."
+  ja: "相手は現在アクセスできます: {access}、期限なし。承認すると、新しいアクセスに置き換わります。"
+  ko: "상대방에게 지금 접근 권한이 있습니다: {access}, 기한 없음. 승인하면 새 접근 권한으로 바뀝니다."
+  nl: "De ander heeft nu toegang: {access}, zonder einddatum. Als je goedkeurt, vervangt de nieuwe toegang die."
+  pl: "Ta osoba ma teraz dostęp: {access}, bezterminowo. Jeśli zatwierdzisz, nowy dostęp zastąpi obecny."
+  pt: "Essa pessoa tem acesso agora: {access}, sem data de fim. Se aprovar, o novo acesso substitui-o."
+  pt-BR: "Essa pessoa tem acesso agora: {access}, sem data de término. Se você aprovar, o novo acesso substitui o atual."
+  pt-PT: "Essa pessoa tem acesso agora: {access}, sem data de fim. Se aprovar, o novo acesso substitui-o."
+  ru: "У этого человека сейчас есть доступ: {access}, бессрочно. Если вы одобрите запрос, новый доступ заменит нынешний."
+  sv: "Personen har åtkomst nu: {access}, utan slutdatum. Om du godkänner ersätts den av den nya åtkomsten."
+  sw: "Ana ufikiaji sasa: {access}, bila mwisho. Ukiidhinisha, ufikiaji mpya unachukua nafasi yake."
+  th: "ตอนนี้บุคคลนี้มีสิทธิ์เข้าถึง: {access} โดยไม่มีกำหนดสิ้นสุด หากคุณอนุมัติ สิทธิ์ใหม่จะแทนที่สิทธิ์เดิม"
+  tr: "Kişinin şu anda erişimi var: {access}, süresiz. Onaylarsanız yeni erişim bunun yerini alır."
+  uk: "Ця людина зараз має доступ: {access}, безстроково. Якщо ви схвалите запит, новий доступ замінить теперішній."
+  vi: "Người này hiện có quyền truy cập: {access}, không có ngày kết thúc. Nếu bạn phê duyệt, quyền truy cập mới sẽ thay thế quyền này."
+  zh: "对方目前有访问权限：{access}，没有结束日期。如果你批准，新的访问权限会取代它。"
+  zh-HK: "對方目前有存取權：{access}，沒有結束日期。如果你批准，新的存取權會取代它。"

@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. Under a credit that was paid by card: until this day what is left of it can be given back to the card. {date} is a date in the reader’s own way to write it, such as \"Jan 25, 2027\"."
+source: "Can be refunded until {date}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "يمكن استرداده حتى {date}"
+  cs: "Lze vrátit do {date}"
+  de: "Erstattung möglich bis {date}"
+  el: "Μπορεί να επιστραφεί έως {date}"
+  en: "Can be refunded until {date}"
+  es: "Se puede reembolsar hasta el {date}"
+  es-419: "Se puede reembolsar hasta el {date}"
+  es-MX: "Se puede reembolsar hasta el {date}"
+  fa: "قابل بازپرداخت تا {date}"
+  fr: "Remboursable jusqu’au {date}"
+  he: "אפשר להחזיר עד {date}"
+  hi: "{date} तक रिफ़ंड हो सकता है"
+  id: "Dapat dikembalikan hingga {date}"
+  it: "Rimborsabile fino al {date}"
+  ja: "{date}まで返金できます"
+  ko: "{date}까지 환불 가능"
+  nl: "Kan worden terugbetaald tot {date}"
+  pl: "Można zwrócić do {date}"
+  pt: "Pode ser reembolsado até {date}"
+  pt-BR: "Pode ser reembolsado até {date}"
+  pt-PT: "Pode ser reembolsado até {date}"
+  ru: "Возврат возможен до {date}"
+  sv: "Kan återbetalas till {date}"
+  sw: "Pesa zinaweza kurejeshwa hadi {date}"
+  th: "คืนเงินได้จนถึง {date}"
+  tr: "Şu tarihe kadar iade edilebilir: {date}"
+  uk: "Повернення можливе до {date}"
+  vi: "Có thể hoàn tiền đến {date}"
+  zh: "可在 {date} 之前退款"
+  zh-HK: "可於 {date} 前退款"

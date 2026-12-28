@@ -1,0 +1,43 @@
+description: "Burner's settings (B21 in DESIGN-UI.md), in the five-tab app. Burner, a product name, is the app's private email and password manager. Under a domain in the list “Allowed domains”: the day and time at which this device stops sending mail to it by itself."
+source: "Allowed until {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "مسموح به حتى {date}"
+  cs: "Povoleno do {date}"
+  de: "Zugelassen bis {date}"
+  el: "Επιτρέπεται έως {date}"
+  en: "Allowed until {date}"
+  es: "Permitido hasta el {date}"
+  es-419: "Permitido hasta el {date}"
+  es-MX: "Permitido hasta el {date}"
+  fa: "مجاز تا {date}"
+  fr: "Autorisé jusqu’au {date}"
+  he: "מותר עד {date}"
+  hi: "{date} तक अनुमति है"
+  id: "Diizinkan hingga {date}"
+  it: "Consentito fino al {date}"
+  ja: "{date}まで許可"
+  ko: "{date}까지 허용"
+  nl: "Toegestaan tot {date}"
+  pl: "Dozwolone do {date}"
+  pt: "Permitido até {date}"
+  pt-BR: "Permitido até {date}"
+  pt-PT: "Permitido até {date}"
+  ru: "Разрешено до {date}"
+  sv: "Tillåten till {date}"
+  sw: "Imeruhusiwa hadi {date}"
+  th: "อนุญาตถึง {date}"
+  tr: "İzin bitişi: {date}"
+  uk: "Дозволено до {date}"
+  vi: "Được phép đến {date}"
+  zh: "允许至 {date}"
+  zh-HK: "允許至 {date}"

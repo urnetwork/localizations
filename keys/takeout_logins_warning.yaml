@@ -1,0 +1,40 @@
+description: "Account > Storage, Take everything out (takeout_title): under the switch takeout_logins, always shown."
+source: "Your passwords are written as plain text. Anyone who has the file can sign in as you. Delete it once you’ve moved them."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "تُكتب كلمات مرورك كنص عادي. يمكن لأي شخص لديه الملف تسجيل الدخول باسمك. احذفه بعد نقلها."
+  cs: "Vaše hesla se zapíšou jako prostý text. Kdo má ten soubor, může se přihlásit za vás. Až je přesunete, smažte ho."
+  de: "Deine Passwörter werden als Klartext geschrieben. Wer die Datei hat, kann sich als du anmelden. Lösche sie, sobald du die Passwörter übertragen hast."
+  el: "Οι κωδικοί πρόσβασής σας γράφονται ως απλό κείμενο. Όποιος έχει το αρχείο μπορεί να συνδεθεί ως εσείς. Διαγράψτε το μόλις τους μεταφέρετε."
+  en: "Your passwords are written as plain text. Anyone who has the file can sign in as you. Delete it once you’ve moved them."
+  es: "Tus contraseñas se escriben como texto sin cifrar. Quien tenga el archivo puede iniciar sesión como tú. Elimínalo cuando las hayas pasado."
+  es-419: "Tus contraseñas se escriben como texto sin cifrar. Quien tenga el archivo puede iniciar sesión como tú. Elimínalo cuando las pases."
+  es-MX: "Tus contraseñas se escriben como texto sin cifrar. Quien tenga el archivo puede iniciar sesión como tú. Elimínalo cuando las pases."
+  fa: "گذرواژه‌های شما به صورت متن ساده نوشته می‌شوند. هرکس فایل را داشته باشد می‌تواند به جای شما وارد شود. پس از انتقال آن‌ها، فایل را حذف کنید."
+  fr: "Vos mots de passe sont écrits en clair. Quiconque a le fichier peut se connecter à votre place. Supprimez-le une fois qu’ils sont transférés."
+  he: "הסיסמאות שלך נכתבות כטקסט רגיל. כל מי שיש לו הקובץ יכול להיכנס בשמך. מחקו אותו אחרי שתעבירו אותן."
+  hi: "आपके पासवर्ड सादे टेक्स्ट में लिखे जाते हैं। जिसके पास यह फ़ाइल है वह आपके नाम से साइन इन कर सकता है। पासवर्ड कहीं और ले जाने के बाद इसे मिटा दें।"
+  id: "Kata sandi Anda ditulis sebagai teks biasa. Siapa pun yang punya file ini dapat masuk sebagai Anda. Hapus setelah kata sandinya Anda pindahkan."
+  it: "Le tue password vengono scritte come testo in chiaro. Chi ha il file può accedere al posto tuo. Eliminalo dopo averle trasferite."
+  ja: "パスワードは暗号化されずに書き出されます。ファイルを持つ人はだれでも、あなたとしてサインインできます。移し終えたら削除してください。"
+  ko: "비밀번호가 암호화되지 않은 텍스트로 기록됩니다. 파일이 있으면 누구나 나로 로그인할 수 있습니다. 옮긴 뒤에는 파일을 삭제하세요."
+  nl: "Je wachtwoorden worden als leesbare tekst weggeschreven. Iedereen die het bestand heeft, kan als jou inloggen. Verwijder het zodra je ze hebt overgezet."
+  pl: "Twoje hasła zostaną zapisane zwykłym tekstem. Każdy, kto ma ten plik, może zalogować się jako Ty. Usuń go, gdy tylko je przeniesiesz."
+  pt: "As suas palavras-passe são escritas como texto simples. Quem tiver o ficheiro pode iniciar sessão em seu nome. Elimine-o assim que as tiver transferido."
+  pt-BR: "Suas senhas são gravadas como texto simples. Quem tiver o arquivo pode entrar como se fosse você. Exclua-o assim que tiver transferido as senhas."
+  pt-PT: "As suas palavras-passe são escritas como texto simples. Quem tiver o ficheiro pode iniciar sessão em seu nome. Elimine-o assim que as tiver transferido."
+  ru: "Ваши пароли будут записаны обычным текстом. Любой, у кого есть этот файл, сможет войти от вашего имени. Удалите его, как только перенесёте их."
+  sv: "Dina lösenord skrivs som vanlig text. Alla som har filen kan logga in som du. Radera den så snart du har flyttat dem."
+  sw: "Manenosiri yako yanaandikwa kama maandishi ya kawaida. Yeyote mwenye faili anaweza kuingia kama wewe. Ifute mara tu ukiyahamisha."
+  th: "รหัสผ่านของคุณจะถูกเขียนเป็นข้อความธรรมดา ใครก็ตามที่มีไฟล์นี้ลงชื่อเข้าใช้ในชื่อคุณได้ ลบไฟล์เมื่อคุณย้ายรหัสผ่านแล้ว"
+  tr: "Parolalarınız düz metin olarak yazılır. Dosyaya sahip olan herkes sizin adınıza giriş yapabilir. Parolaları taşıdıktan sonra dosyayı silin."
+  uk: "Ваші паролі буде записано звичайним текстом. Кожен, хто має цей файл, зможе увійти від вашого імені. Видаліть його, щойно перенесете їх."
+  vi: "Mật khẩu của bạn được ghi dưới dạng văn bản thuần túy. Bất kỳ ai có tệp này đều có thể đăng nhập với tư cách của bạn. Hãy xóa tệp ngay khi bạn chuyển xong mật khẩu."
+  zh: "你的密码会以纯文本写入。任何持有该文件的人都能以你的身份登录。转移密码后，请立即删除该文件。"
+  zh-HK: "你的密碼會以純文字寫入。任何持有該檔案的人都能以你的身分登入。轉移密碼後，請立即刪除該檔案。"

@@ -3,6 +3,10 @@ source: "Untrusted content"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "محتوى غير موثوق"
   cs: "Nedůvěryhodný obsah"
@@ -22,7 +26,7 @@ localizations:
   ko: "신뢰할 수 없는 콘텐츠"
   nl: "Niet-vertrouwde inhoud"
   pl: "Niezaufana treść"
-  pt: "Conteúdo não confiável"
+  pt: "Conteúdo não fidedigno"
   pt-BR: "Conteúdo não confiável"
   pt-PT: "Conteúdo não fidedigno"
   ru: "Ненадёжное содержимое"

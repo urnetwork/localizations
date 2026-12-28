@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). The title of the page that asks whether to create a passkey. {site} is the site’s host, such as example.com."
+source: "Create a passkey for {site}"
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Create a passkey for {site}"

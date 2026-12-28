@@ -1,0 +1,14 @@
+description: "ur.io create-proxy flow: the note under the proxy-type picker (site_proxy_type) once hosted proxies are part of Pro, for an account without Pro that picks a type it cannot create now. {type} is the picked protocol's name, SOCKS5, WireGuard or OpenVPN, inserted as it is: never translate it. The second sentence of site_proxy_type_pro_note, which stands before then. Keep UR Pro as it is."
+source: "{type} proxies are part of UR Pro."
+platforms:
+  - site
+placeholders:
+  - name: type
+    type: string
+localizations:
+  ar: "وكلاء {type} جزء من UR Pro."
+  de: "{type}-Proxys sind Teil von UR Pro."
+  en: "{type} proxies are part of UR Pro."
+  es: "Los proxies {type} forman parte de UR Pro."
+  ru: "Прокси {type} входят в UR Pro."
+  zh: "{type} 代理是 UR Pro 的一部分。"

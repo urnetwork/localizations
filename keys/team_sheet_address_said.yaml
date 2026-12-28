@@ -1,0 +1,11 @@
+description: "On ur.io in a browser, in a protected sheet that asks whether to remove a person from the team. The sheet shows the person's email address, their member ID and their role. The team's own signed records hold no address for this person, so the address comes from the website and could be wrong; the member ID and the role are certain."
+source: "This address comes from the website. Your team hasn’t signed an address for this person, so check the member ID too."
+platforms:
+  - site
+localizations:
+  ar: "هذا العنوان من موقع الويب. لم يوقّع فريقك عنوانًا لهذا الشخص، لذلك تحقق من معرّف العضو أيضًا."
+  de: "Diese Adresse kommt von der Website. Dein Team hat für diese Person keine Adresse signiert. Prüfe deshalb auch die Mitglieds-ID."
+  en: "This address comes from the website. Your team hasn’t signed an address for this person, so check the member ID too."
+  es: "Esta dirección viene del sitio web. Tu equipo no ha firmado ninguna dirección para esta persona, así que comprueba también el ID de miembro."
+  ru: "Этот адрес пришёл с сайта. Ваша команда не подписала адрес этого человека, поэтому проверьте и ID участника."
+  zh: "此地址来自网站。你的团队尚未为此人签署地址，因此请同时核对成员 ID。"

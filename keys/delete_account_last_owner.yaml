@@ -2,6 +2,7 @@ description: "Android Account and Team deletion, A3. Open {team} ({id}) and make
 source: "Open {team} ({id}) and make another member an Owner before deleting your account."
 platforms:
   - android
+  - linux
 placeholders:
   - name: team
     type: string
@@ -11,7 +12,7 @@ localizations:
   ar: "افتح {team} ({id}) وعيّن عضوًا آخر مالكًا قبل حذف حسابك."
   cs: "Otevřete {team} ({id}) a před smazáním účtu určete jako vlastníka dalšího člena."
   de: "Öffne {team} ({id}) und mache vor dem Löschen deines Kontos ein anderes Mitglied zum Inhaber."
-  el: "Ανοίξτε το {team} ({id}) και ορίστε άλλο μέλος ως κάτοχο πριν διαγράψετε τον λογαριασμό σας."
+  el: "Ανοίξτε το {team} ({id}) και ορίστε άλλο μέλος ως ιδιοκτήτη πριν διαγράψετε τον λογαριασμό σας."
   en: "Open {team} ({id}) and make another member an Owner before deleting your account."
   es: "Abre {team} ({id}) y nombra propietario a otro miembro antes de eliminar tu cuenta."
   es-419: "Abre {team} ({id}) y nombra propietario a otro miembro antes de eliminar tu cuenta."
@@ -26,7 +27,7 @@ localizations:
   ko: "계정을 삭제하기 전에 {team}({id})을 열고 다른 멤버를 소유자로 지정하세요."
   nl: "Open {team} ({id}) en maak een ander lid eigenaar voordat je je account verwijdert."
   pl: "Otwórz {team} ({id}) i nadaj innemu członkowi rolę właściciela przed usunięciem konta."
-  pt: "Abra {team} ({id}) e torne outro membro proprietário antes de excluir sua conta."
+  pt: "Abra {team} ({id}) e torne outro membro proprietário antes de apagar a sua conta."
   pt-BR: "Abra {team} ({id}) e torne outro membro proprietário antes de excluir sua conta."
   pt-PT: "Abra {team} ({id}) e torne outro membro proprietário antes de apagar a sua conta."
   ru: "Откройте {team} ({id}) и назначьте другого владельца перед удалением аккаунта."

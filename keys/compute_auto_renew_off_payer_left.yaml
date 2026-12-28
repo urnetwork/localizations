@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. Under the auto-renew switch: it turned itself off because the member whose card paid left the network."
 source: "Auto-renew stopped: the person who paid for it left the network."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "توقف التجديد التلقائي: غادر الشخص الذي كان يدفع الشبكة."
   cs: "Automatické dobíjení se zastavilo: osoba, která za něj platila, opustila síť."

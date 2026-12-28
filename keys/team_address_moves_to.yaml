@@ -1,0 +1,18 @@
+description: "In the same list, under a device's name: it leaves its address for one in the range of its role."
+source: "From {address} into the range of {role}, {range}"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: address
+    type: string
+  - name: role
+    type: string
+  - name: range
+    type: string
+localizations:
+  en: "From {address} into the range of {role}, {range}"

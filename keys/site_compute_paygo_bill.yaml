@@ -1,11 +1,40 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. The label of a field: the card is charged once this much credit was added, and at the end of the month."
 source: "Billing threshold (USD)"
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "حد الفوترة (دولار أمريكي)"
+  cs: "Hranice pro fakturaci (USD)"
   de: "Abrechnungsschwelle (USD)"
+  el: "Όριο χρέωσης (USD)"
   en: "Billing threshold (USD)"
   es: "Umbral de facturación (USD)"
+  es-419: "Umbral de facturación (USD)"
+  es-MX: "Umbral de facturación (USD)"
+  fa: "آستانهٔ صورت‌حساب (USD)"
+  fr: "Seuil de facturation (USD)"
+  he: "סף חיוב (USD)"
+  hi: "बिलिंग की सीमा (USD)"
+  id: "Ambang penagihan (USD)"
+  it: "Soglia di fatturazione (USD)"
+  ja: "請求のしきい値 (USD)"
+  ko: "청구 기준액 (USD)"
+  nl: "Factureringsdrempel (USD)"
+  pl: "Próg rozliczenia (USD)"
+  pt: "Limite de faturação (USD)"
+  pt-BR: "Limite de cobrança (USD)"
+  pt-PT: "Limite de faturação (USD)"
   ru: "Порог оплаты (USD)"
+  sv: "Faktureringsgräns (USD)"
+  sw: "Kiwango cha kutoza (USD)"
+  th: "เกณฑ์การเรียกเก็บเงิน (USD)"
+  tr: "Faturalandırma eşiği (USD)"
+  uk: "Поріг виставлення рахунку (USD)"
+  vi: "Ngưỡng tính phí (USD)"
   zh: "计费阈值（美元）"
+  zh-HK: "扣款門檻（USD）"

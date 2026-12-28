@@ -1,0 +1,43 @@
+description: "The page where a member of a team uses a teammate's session, which runs on the teammate's device. The teammate decided not to send it, or didn't decide in time. {person} is a teammate's name or address."
+source: "{person} didn't send the answer"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  ar: "لم يرسل {person} الإجابة"
+  cs: "{person} odpověď neposlal(a)"
+  de: "{person} hat die Antwort nicht gesendet"
+  el: "Ο χρήστης {person} δεν έστειλε την απάντηση"
+  en: "{person} didn't send the answer"
+  es: "{person} no envió la respuesta"
+  es-419: "{person} no envió la respuesta"
+  es-MX: "{person} no envió la respuesta"
+  fa: "{person} پاسخ را نفرستاد"
+  fr: "{person} n’a pas envoyé la réponse"
+  he: "התשובה לא נשלחה על ידי {person}"
+  hi: "{person} ने जवाब नहीं भेजा"
+  id: "{person} tidak mengirim jawaban"
+  it: "{person} non ha inviato la risposta"
+  ja: "{person} さんは回答を送信しませんでした"
+  ko: "{person} 님이 답변을 보내지 않았습니다"
+  nl: "{person} heeft het antwoord niet verzonden"
+  pl: "Odpowiedź nie została wysłana. Decyzja: {person}"
+  pt: "{person} não enviou a resposta"
+  pt-BR: "{person} não enviou a resposta"
+  pt-PT: "{person} não enviou a resposta"
+  ru: "Ответ не отправлен. Решение: {person}"
+  sv: "{person} skickade inte svaret"
+  sw: "{person} hakutuma jibu"
+  th: "{person} ไม่ได้ส่งคำตอบ"
+  tr: "{person} yanıtı göndermedi"
+  uk: "Відповідь не надіслано. Рішення: {person}"
+  vi: "{person} đã không gửi câu trả lời"
+  zh: "{person} 没有发送回答"
+  zh-HK: "{person} 沒有傳送回覆"

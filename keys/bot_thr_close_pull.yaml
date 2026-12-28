@@ -3,6 +3,10 @@ source: "Close the pull request too"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "إغلاق طلب السحب أيضًا"
   cs: "Zavřít i pull request"
@@ -22,7 +26,7 @@ localizations:
   ko: "풀 리퀘스트도 닫기"
   nl: "Pull request ook sluiten"
   pl: "Zamknij też pull request"
-  pt: "Fechar também o pull request"
+  pt: "Fechar também o pedido de integração"
   pt-BR: "Fechar também o pull request"
   pt-PT: "Fechar também o pedido de integração"
   ru: "Также закрыть запрос на слияние"

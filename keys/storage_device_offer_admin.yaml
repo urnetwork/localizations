@@ -1,0 +1,14 @@
+description: "As storage_home_offer_admin, for another device that takes the storage."
+source: "{device} will also be able to manage what your other devices made, and your Team’s mail settings if nobody else can anymore. That stays so after the move."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} will also be able to manage what your other devices made, and your Team’s mail settings if nobody else can anymore. That stays so after the move."

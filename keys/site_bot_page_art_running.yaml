@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The phone illustration: an agent's status line. build1 is a computer's name."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The phone illustration: an agent's status line. build1 is a computer's name."
 source: "Running the limiter tests on build1"
 platforms:
   - site
 localizations:
+  ar: "يشغّل اختبارات limiter على build1"
+  de: "Führt die Limiter-Tests auf build1 aus"
   en: "Running the limiter tests on build1"
+  es: "Ejecutando las pruebas de limiter en build1"
+  ru: "Выполняет тесты limiter на build1"
+  zh: "正在 build1 上运行 limiter 测试"

@@ -48,7 +48,8 @@ test("the interface's fourteen strings, in the android form it gives", () => {
 test("every string is in the four apps and every locale", () => {
 	for (const id of Object.keys(INTERFACE)) {
 		const k = keys.get(id);
-		const platforms = [...k.platforms].sort();
+		// ur.io shows some of them too
+		const platforms = k.platforms.filter((name) => name !== "site").sort();
 		if (APPLE_SHARED[id]) {
 			assert.deepEqual(platforms, ["android", "linux", "windows"], `${id} platforms`);
 		} else {

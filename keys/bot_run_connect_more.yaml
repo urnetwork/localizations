@@ -1,0 +1,14 @@
+description: "The Bot tab: an agent needs more of a service that the person connected already, and its run waits. The title of its request. {name} is the person’s own name for that connection. Below it stands what the agent may do then, and the agent’s own reason."
+source: "The agent asks for more from {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "The agent asks for more from {name}"

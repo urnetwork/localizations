@@ -1,0 +1,43 @@
+description: "Pending approvals, the page of a recovery that somebody started, and of the device that it wants to let in: the last sentence. {time} is a date and a time as the app writes them, three days after the recovery started. The device can’t get in before it; it may take signatures too, which another sentence says."
+source: "The device can get in from {time}."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكن للجهاز الحصول على الوصول بدءًا من {time}."
+  cs: "Zařízení může získat přístup nejdříve: {time}."
+  de: "Das Gerät kann frühestens zu diesem Zeitpunkt Zugang bekommen: {time}."
+  el: "Η συσκευή μπορεί να αποκτήσει πρόσβαση από: {time}."
+  en: "The device can get in from {time}."
+  es: "El dispositivo podrá tener acceso a partir de: {time}."
+  es-419: "El dispositivo podrá tener acceso a partir de: {time}."
+  es-MX: "El dispositivo podrá tener acceso a partir de: {time}."
+  fa: "دستگاه از این زمان می‌تواند دسترسی پیدا کند: {time}."
+  fr: "L’appareil pourra avoir accès à partir de : {time}."
+  he: "המכשיר יוכל לקבל גישה החל מ: {time}."
+  hi: "डिवाइस को इस समय से एक्सेस मिल सकता है: {time}।"
+  id: "Perangkat bisa mendapat akses mulai {time}."
+  it: "Il dispositivo potrà avere accesso a partire da: {time}."
+  ja: "デバイスがアクセスできるようになるのは、早くて {time} です。"
+  ko: "기기가 접근할 수 있는 가장 이른 시각: {time}."
+  nl: "Het apparaat kan toegang krijgen vanaf {time}."
+  pl: "Urządzenie może dostać dostęp najwcześniej: {time}."
+  pt: "O dispositivo pode passar a ter acesso a partir de: {time}."
+  pt-BR: "O dispositivo pode passar a ter acesso a partir de: {time}."
+  pt-PT: "O dispositivo pode passar a ter acesso a partir de: {time}."
+  ru: "Устройство может получить доступ не раньше: {time}."
+  sv: "Enheten kan få tillgång tidigast: {time}."
+  sw: "Kifaa kinaweza kupata ufikiaji kuanzia {time}."
+  th: "อุปกรณ์จะเข้าถึงได้ตั้งแต่ {time}"
+  tr: "Cihazın erişim kazanabileceği en erken zaman: {time}."
+  uk: "Пристрій може отримати доступ не раніше: {time}."
+  vi: "Thiết bị có thể có quyền truy cập từ {time}."
+  zh: "该设备最早可在以下时间获得访问权限：{time}。"
+  zh-HK: "該裝置最早可於以下時間獲得存取權：{time}。"

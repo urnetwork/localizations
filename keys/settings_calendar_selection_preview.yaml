@@ -1,7 +1,8 @@
 description: "Shown before the calendar event switches in Settings while native submission is unavailable."
 source: "Preview selection. These choices do not approve or change events."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "معاينة التحديد. لن تؤدي هذه الاختيارات إلى الموافقة على الأحداث أو تغييرها."
   cs: "Náhled výběru. Tento výběr události neschválí ani nezmění."

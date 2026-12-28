@@ -1,0 +1,11 @@
+description: "On ur.io in a browser, where a person invites somebody to their team, under team_invite_send. The invited person's first device has to be approved in the same browser that made the invitation; no other device can do it."
+source: "Only this browser can approve it, so don’t remove this browser until they’re in."
+platforms:
+  - site
+localizations:
+  ar: "لا يمكن الموافقة عليها إلا من هذا المتصفح، لذلك لا تُزل هذا المتصفح حتى ينضم الشخص."
+  de: "Nur dieser Browser kann das genehmigen. Entferne ihn also nicht, bevor die Person im Team ist."
+  en: "Only this browser can approve it, so don’t remove this browser until they’re in."
+  es: "Solo este navegador puede aprobarlo, así que no lo quites hasta que la persona esté dentro."
+  ru: "Одобрить это может только этот браузер, поэтому не удаляйте его, пока человек не войдёт в команду."
+  zh: "只有此浏览器可以批准，因此在对方加入之前，请不要移除此浏览器。"

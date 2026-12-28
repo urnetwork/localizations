@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Stop managing"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "إيقاف الإدارة"
   cs: "Ukončit správu"

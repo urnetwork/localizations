@@ -1,0 +1,16 @@
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The holder of the storage isn't heard of"
+source: "{device} hasn’t been online since {time}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+  - name: time
+    type: string
+localizations:
+  en: "{device} hasn’t been online since {time}."

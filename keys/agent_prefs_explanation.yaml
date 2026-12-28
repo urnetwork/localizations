@@ -1,7 +1,12 @@
 description: "Android T34, Agents settings for instructions, personal defaults and open work. Your instructions start every run. They and your preferences go to the model named for that run. The agent also reads the repository’s AGENTS.md and trusts it only if it came from your own devices or clean runs."
 source: "Your instructions start every run. They and your preferences go to the model named for that run. The agent also reads the repository’s AGENTS.md and trusts it only if it came from your own devices or clean runs."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تبدأ كل عملية بتعليماتك. تُرسل مع تفضيلاتك إلى النموذج المسمى للعملية. يقرأ الوكيل أيضًا AGENTS.md في المستودع ولا يثق به إلا إذا جاء من أجهزتك أو عمليات سليمة."
   cs: "Vaše pokyny zahajují každý běh. Spolu s předvolbami je dostane model uvedený pro běh. Agent čte i AGENTS.md repozitáře a důvěřuje mu pouze z vašich zařízení nebo čistých běhů."
@@ -27,9 +32,9 @@ localizations:
   ru: "Каждый запуск начинается с ваших инструкций. Они и настройки передаются указанной модели. Агент читает и AGENTS.md из репозитория, но доверяет лишь версиям с ваших устройств или из чистых запусков."
   sv: "Varje körning börjar med dina instruktioner. De och dina inställningar skickas till den angivna modellen. Agenten läser också kodförrådets AGENTS.md och litar bara på versioner från dina egna enheter eller rena körningar."
   sw: "Kila utekelezaji huanza na maagizo yako. Maagizo na mapendeleo hutumwa kwa modeli iliyoonyeshwa. Wakala pia husoma AGENTS.md ya hazina na huiamini tu ikitoka kwenye vifaa vyako au utekelezaji safi."
-  th: "ทุกครั้งจะเริ่มด้วยคำสั่งของคุณ คำสั่งและค่ากำหนดจะส่งให้โมเดลที่ระบุไว้ ตัวแทนยังอ่าน AGENTS.md ของคลังโค้ดและเชื่อถือเฉพาะที่มาจากอุปกรณ์ของคุณหรือการทำงานที่ปลอดการปนเปื้อน"
-  tr: "Her çalıştırma talimatlarınızla başlar. Bunlar ve tercihleriniz belirtilen modele gönderilir. Aracı deponun AGENTS.md dosyasını da okur ve yalnızca kendi cihazlarınızdan veya temiz çalıştırmalardan geliyorsa güvenir."
+  th: "ทุกครั้งจะเริ่มด้วยคำสั่งของคุณ คำสั่งและค่ากำหนดจะส่งให้โมเดลที่ระบุไว้ เอเจนต์ยังอ่าน AGENTS.md ของคลังโค้ดและเชื่อถือเฉพาะที่มาจากอุปกรณ์ของคุณหรือการทำงานที่ปลอดการปนเปื้อน"
+  tr: "Her çalıştırma talimatlarınızla başlar. Bunlar ve tercihleriniz belirtilen modele gönderilir. Ajan, deponun AGENTS.md dosyasını da okur ve yalnızca kendi cihazlarınızdan veya temiz çalıştırmalardan geliyorsa güvenir."
   uk: "Кожен запуск починається з ваших інструкцій. Вони та налаштування передаються вказаній моделі. Агент також читає AGENTS.md репозиторію та довіряє лише версіям із ваших пристроїв або чистих запусків."
   vi: "Mỗi lần chạy bắt đầu với chỉ dẫn của bạn. Chỉ dẫn và tùy chọn được gửi đến mô hình ghi trên lần chạy đó. Tác nhân cũng đọc AGENTS.md của kho và chỉ tin bản từ thiết bị của bạn hoặc lần chạy sạch."
   zh: "每次运行都从你的指令开始。指令和偏好设置会发给该次运行标明的模型。智能体也读取仓库的 AGENTS.md，但只信任来自你自己设备或无污染运行的版本。"
-  zh-HK: "每次執行都由你的指示開始。指示和偏好設定會傳送至該次執行標示的模型。代理亦會讀取儲存庫的 AGENTS.md，但只信任來自你自己裝置或無污染執行的版本。"
+  zh-HK: "每次執行都由你的指示開始。指示和偏好設定會傳送至該次執行標示的模型。智能體亦會讀取儲存庫的 AGENTS.md，但只信任來自你自己裝置或無污染執行的版本。"

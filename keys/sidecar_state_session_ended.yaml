@@ -2,6 +2,10 @@ description: "The app's sidecar host (sidecar/SidecarStatePresentation.kt): one 
 source: "Signed out from another device. Sign in again to use this."
 platforms:
   - android
+  - linux
+  - apple
+  - windows
+table: Sidecar
 localizations:
   ar: "تم تسجيل الخروج من جهاز آخر. سجّل الدخول من جديد لاستخدام هذه الميزة."
   cs: "Odhlášeno z jiného zařízení. Pro použití se znovu přihlaste."

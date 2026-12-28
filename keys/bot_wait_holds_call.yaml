@@ -1,7 +1,8 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. A wait is holding this tool call."
 source: "Call"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "استدعاء"
   cs: "Volání"

@@ -1,0 +1,40 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): in place of a file’s name, for a message that the person sent while the storage was away and whose copy the storage then refused."
+source: "A message to send"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "رسالة للإرسال"
+  cs: "Zpráva k odeslání"
+  de: "Eine Nachricht zum Senden"
+  el: "Μήνυμα προς αποστολή"
+  en: "A message to send"
+  es: "Un mensaje para enviar"
+  es-419: "Un mensaje para enviar"
+  es-MX: "Un mensaje para enviar"
+  fa: "پیامی برای فرستادن"
+  fr: "Un message à envoyer"
+  he: "הודעה לשליחה"
+  hi: "भेजने के लिए एक संदेश"
+  id: "Pesan yang akan dikirim"
+  it: "Un messaggio da inviare"
+  ja: "送信するメッセージ"
+  ko: "보낼 메시지"
+  nl: "Een bericht om te verzenden"
+  pl: "Wiadomość do wysłania"
+  pt: "Uma mensagem para enviar"
+  pt-BR: "Uma mensagem para enviar"
+  pt-PT: "Uma mensagem para enviar"
+  ru: "Сообщение для отправки"
+  sv: "Ett meddelande att skicka"
+  sw: "Ujumbe wa kutuma"
+  th: "ข้อความที่จะส่ง"
+  tr: "Gönderilecek bir mesaj"
+  uk: "Повідомлення для надсилання"
+  vi: "Một tin nhắn cần gửi"
+  zh: "一条待发送的消息"
+  zh-HK: "一則待傳送的訊息"

@@ -1,0 +1,39 @@
+description: "What ur.io and the browser extension say to an account without Pro that keeps using the extension for a while: the extension is becoming a Pro feature, and it works for this account until {date}. Get Pro is the button beside it. {date} is the date the server sent, formatted in the reader's language; the text never names a date of its own. Keep Pro as it is."
+source: "The browser extension is moving to Pro. Yours works until {date}."
+platforms:
+  - web
+  - site
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "تنتقل إضافة المتصفح إلى Pro. تعمل إضافتك حتى {date}."
+  cs: "Rozšíření prohlížeče se přesouvá do Pro. Vaše funguje do {date}."
+  de: "Die Browsererweiterung wird Teil von Pro. Deine funktioniert bis {date}."
+  el: "Η επέκταση προγράμματος περιήγησης μεταφέρεται στο Pro. Η δική σας λειτουργεί έως {date}."
+  en: "The browser extension is moving to Pro. Yours works until {date}."
+  es: "La extensión del navegador pasa a Pro. La tuya funciona hasta el {date}."
+  es-419: "La extensión del navegador pasa a Pro. La tuya funciona hasta el {date}."
+  es-MX: "La extensión del navegador pasa a Pro. La tuya funciona hasta el {date}."
+  fa: "افزونهٔ مرورگر به Pro منتقل می‌شود. افزونهٔ شما تا {date} کار می‌کند."
+  fr: "L’extension de navigateur passe dans Pro. La vôtre fonctionne jusqu’au {date}."
+  he: "תוסף הדפדפן עובר ל-Pro. התוסף שלך פועל עד {date}."
+  hi: "ब्राउज़र एक्सटेंशन Pro में जा रहा है। आपका एक्सटेंशन {date} तक काम करेगा।"
+  id: "Ekstensi browser akan pindah ke Pro. Ekstensi Anda berfungsi hingga {date}."
+  it: "L’estensione del browser passa a Pro. La tua funziona fino al {date}."
+  ja: "ブラウザ拡張機能は Pro の機能になります。お使いの拡張機能は{date}まで使えます。"
+  ko: "브라우저 확장 프로그램이 Pro 기능으로 바뀝니다. 사용 중인 확장 프로그램은 {date}까지 작동합니다."
+  nl: "De browserextensie gaat bij Pro horen. Die van jou werkt tot {date}."
+  pl: "Rozszerzenie przeglądarki przechodzi do Pro. Twoje działa do {date}."
+  pt: "A extensão do navegador vai passar para o Pro. A sua funciona até {date}."
+  pt-BR: "A extensão do navegador vai passar para o Pro. A sua funciona até {date}."
+  pt-PT: "A extensão do navegador vai passar para o Pro. A sua funciona até {date}."
+  ru: "Расширение браузера переходит в Pro. Ваше работает до {date}."
+  sv: "Webbläsartillägget flyttas till Pro. Ditt fungerar till {date}."
+  sw: "Kiendelezi cha kivinjari kinahamia Pro. Chako kinafanya kazi hadi {date}."
+  th: "ส่วนขยายเบราว์เซอร์กำลังย้ายไปอยู่ใน Pro ส่วนขยายของคุณใช้ได้ถึง {date}"
+  tr: "Tarayıcı uzantısı Pro'ya taşınıyor. Sizinki {date} tarihine kadar çalışır."
+  uk: "Розширення браузера переходить до Pro. Ваше працює до {date}."
+  vi: "Tiện ích mở rộng trình duyệt sẽ chuyển sang gói Pro. Tiện ích của bạn hoạt động đến {date}."
+  zh: "浏览器扩展将改为 Pro 功能。您的扩展可使用至 {date}。"
+  zh-HK: "瀏覽器擴充功能將改為 Pro 功能。你的擴充功能可使用至 {date}。"

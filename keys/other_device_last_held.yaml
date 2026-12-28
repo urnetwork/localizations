@@ -1,7 +1,12 @@
 description: "Android Settings L18 other-device revocation review. When did you last have this device?"
 source: "When did you last have this device?"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "متى كان هذا الجهاز بحوزتك آخر مرة؟"
   cs: "Kdy jste toto zařízení měli naposledy?"
@@ -21,7 +26,7 @@ localizations:
   ko: "이 기기를 마지막으로 가지고 있던 때는 언제인가요?"
   nl: "Wanneer had je dit apparaat voor het laatst?"
   pl: "Kiedy ostatnio to urządzenie było w Twoim posiadaniu?"
-  pt: "Quando foi a última vez que você esteve com este dispositivo?"
+  pt: "Quando teve este dispositivo consigo pela última vez?"
   pt-BR: "Quando foi a última vez que você esteve com este dispositivo?"
   pt-PT: "Quando teve este dispositivo consigo pela última vez?"
   ru: "Когда это устройство в последний раз было у вас?"

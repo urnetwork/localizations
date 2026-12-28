@@ -2,6 +2,11 @@ description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also op
 source: "By agent"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "حسب الوكيل"
   cs: "Podle agenta"
@@ -30,6 +35,6 @@ localizations:
   th: "ตามเอเจนต์"
   tr: "Ajana göre"
   uk: "За агентами"
-  vi: "Theo tác tử"
+  vi: "Theo tác nhân"
   zh: "按智能体"
-  zh-HK: "按代理"
+  zh-HK: "按智能體"

@@ -1,0 +1,11 @@
+description: "Shown in the place of other_device_signs_out where the sdk can't tell whether the person set up Sidecar on that device again after it was lost or reset (sign_out_hint_id is unless). If they did, the app there stays signed in to URnetwork; if not, it is signed out with the removal."
+source: "It’s also signed out of URnetwork, unless you’ve set up Sidecar there again. Its VPN and providing then stop until you sign in there again."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "It’s also signed out of URnetwork, unless you’ve set up Sidecar there again. Its VPN and providing then stop until you sign in there again."

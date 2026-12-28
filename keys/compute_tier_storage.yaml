@@ -1,12 +1,13 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Reserved for storage retention · the first value credits"
 source: "Reserved for storage retention · {amount} credits"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "محجوز للاحتفاظ بالملفات · {amount} وحدة رصيد"
+  ar: "محجوز للاحتفاظ بالملفات، {amount} وحدة رصيد"
   cs: "Kredity na uchování dat · {amount}"
   de: "Für die Speicherung reserviert · {amount} Guthabenpunkte"
   el: "Δέσμευση για αποθήκευση · {amount} μονάδες"
@@ -14,7 +15,7 @@ localizations:
   es: "Reserva de almacenamiento · {amount} créditos"
   es-419: "Reserva de almacenamiento · {amount} créditos"
   es-MX: "Reserva de almacenamiento · {amount} créditos"
-  fa: "رزرو برای نگهداری فایل · {amount} اعتبار"
+  fa: "رزرو برای نگهداری فایل، {amount} اعتبار"
   fr: "Réserve de conservation · {amount} crédits"
   he: "שמירה לצורך אחסון · {amount} נקודות"
   hi: "स्टोरेज के लिए आरक्षित · {amount} क्रेडिट"

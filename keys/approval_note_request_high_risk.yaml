@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning above the buttons Deny and Approve. The network’s rules, or the agent that asks, count this request as high risk."
+source: "This request counts as high risk."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يُعدّ هذا الطلب عالي المخاطر."
+  cs: "Tato žádost se považuje za vysoce rizikovou."
+  de: "Diese Anfrage gilt als hohes Risiko."
+  el: "Αυτό το αίτημα θεωρείται υψηλού κινδύνου."
+  en: "This request counts as high risk."
+  es: "Esta solicitud se considera de alto riesgo."
+  es-419: "Esta solicitud se considera de alto riesgo."
+  es-MX: "Esta solicitud se considera de alto riesgo."
+  fa: "این درخواست پرخطر به شمار می‌آید."
+  fr: "Cette demande est considérée comme à haut risque."
+  he: "הבקשה הזו נחשבת לסיכון גבוה."
+  hi: "यह अनुरोध उच्च जोखिम वाला माना जाता है।"
+  id: "Permintaan ini tergolong berisiko tinggi."
+  it: "Questa richiesta è considerata ad alto rischio."
+  ja: "このリクエストは高リスクと見なされます。"
+  ko: "이 요청은 고위험으로 간주됩니다."
+  nl: "Dit verzoek geldt als hoog risico."
+  pl: "Ta prośba jest uznawana za obarczoną wysokim ryzykiem."
+  pt: "Este pedido é considerado de alto risco."
+  pt-BR: "Esta solicitação é considerada de alto risco."
+  pt-PT: "Este pedido é considerado de alto risco."
+  ru: "Этот запрос считается очень рискованным."
+  sv: "Den här begäran räknas som hög risk."
+  sw: "Ombi hili linahesabiwa kuwa na hatari kubwa."
+  th: "คำขอนี้ถือว่ามีความเสี่ยงสูง"
+  tr: "Bu istek yüksek riskli sayılıyor."
+  uk: "Цей запит вважається дуже ризикованим."
+  vi: "Yêu cầu này được xem là rủi ro cao."
+  zh: "此请求属于高风险。"
+  zh-HK: "此請求屬高風險。"

@@ -1,0 +1,45 @@
+description: "Pending approvals, a teammate's request for access to a git repository, as the person who answers it reads it. The page's first line. {person} is a teammate, by their address. {name} is the repository's name."
+source: "{person} asks for access to {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+  - name: name
+    type: string
+localizations:
+  ar: "يطلب {person} الوصول إلى {name}"
+  cs: "{person} žádá o přístup k {name}"
+  de: "{person} fragt Zugriff auf {name} an"
+  el: "Ο χρήστης {person} ζητά πρόσβαση στο {name}"
+  en: "{person} asks for access to {name}"
+  es: "{person} pide acceso a {name}"
+  es-419: "{person} pide acceso a {name}"
+  es-MX: "{person} pide acceso a {name}"
+  fa: "{person} دسترسی به {name} را درخواست می‌کند"
+  fr: "{person} demande l’accès à {name}"
+  he: "בקשת גישה אל {name} מאת {person}"
+  hi: "{person} {name} तक पहुँच माँग रहे हैं"
+  id: "{person} meminta akses ke {name}"
+  it: "{person} chiede l’accesso a {name}"
+  ja: "{person} さんが {name} へのアクセスをリクエストしています"
+  ko: "{person} 님이 {name} 접근 권한을 요청합니다"
+  nl: "{person} vraagt om toegang tot {name}"
+  pl: "{person} prosi o dostęp do {name}"
+  pt: "{person} pede acesso a {name}"
+  pt-BR: "{person} pede acesso a {name}"
+  pt-PT: "{person} pede acesso a {name}"
+  ru: "{person} запрашивает доступ к {name}"
+  sv: "{person} ber om åtkomst till {name}"
+  sw: "{person} anaomba ufikiaji wa {name}"
+  th: "{person} ขอสิทธิ์เข้าถึง {name}"
+  tr: "{person}, {name} için erişim istiyor"
+  uk: "{person} просить про доступ до {name}"
+  vi: "{person} xin quyền truy cập {name}"
+  zh: "{person} 请求访问 {name}"
+  zh-HK: "{person} 要求 {name} 的存取權"

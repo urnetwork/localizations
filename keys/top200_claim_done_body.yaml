@@ -1,0 +1,110 @@
+description: "Top 200 screen of the one-tap claim, under top200_claim_done_title: how many devices are in the spot. The count selects the plural form."
+source: "%lld devices are in it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا توجد فيه أي أجهزة ({count})."
+    one: "فيه جهاز واحد ({count})."
+    two: "فيه جهازان ({count})."
+    few: "فيه {count} أجهزة."
+    many: "فيه {count} جهازًا."
+    other: "فيه {count} جهاز."
+  cs:
+    one: "Je v něm {count} zařízení."
+    few: "Jsou v něm {count} zařízení."
+    many: "Je v něm {count} zařízení."
+    other: "Je v něm {count} zařízení."
+  de:
+    one: "{count} Gerät ist dabei."
+    other: "{count} Geräte sind dabei."
+  el:
+    one: "{count} συσκευή συμμετέχει."
+    other: "{count} συσκευές συμμετέχουν."
+  en:
+    one: "{count} device is in it."
+    other: "{count} devices are in it."
+  es:
+    one: "{count} dispositivo está en él."
+    other: "{count} dispositivos están en él."
+  es-419:
+    one: "{count} dispositivo está en él."
+    other: "{count} dispositivos están en él."
+  es-MX:
+    one: "{count} dispositivo está en él."
+    other: "{count} dispositivos están en él."
+  fa:
+    one: "{count} دستگاه در آن است."
+    other: "{count} دستگاه در آن هستند."
+  fr:
+    one: "{count} appareil en fait partie."
+    other: "{count} appareils en font partie."
+  he:
+    one: "מכשיר {count} נמצא בו."
+    two: "{count} מכשירים נמצאים בו."
+    many: "{count} מכשירים נמצאים בו."
+    other: "{count} מכשירים נמצאים בו."
+  hi:
+    one: "इसमें {count} डिवाइस है।"
+    other: "इसमें {count} डिवाइस हैं।"
+  id:
+    other: "{count} perangkat ada di dalamnya."
+  it:
+    one: "{count} dispositivo ne fa parte."
+    other: "{count} dispositivi ne fanno parte."
+  ja:
+    other: "{count} 台のデバイスが入っています。"
+  ko:
+    other: "기기 {count}대가 들어 있습니다."
+  nl:
+    one: "Er doet {count} apparaat mee."
+    other: "Er doen {count} apparaten mee."
+  pl:
+    one: "Jest w nim {count} urządzenie."
+    few: "Są w nim {count} urządzenia."
+    many: "Jest w nim {count} urządzeń."
+    other: "Jest w nim {count} urządzenia."
+  pt:
+    one: "{count} dispositivo faz parte dele."
+    other: "{count} dispositivos fazem parte dele."
+  pt-BR:
+    one: "{count} dispositivo faz parte dela."
+    other: "{count} dispositivos fazem parte dela."
+  pt-PT:
+    one: "{count} dispositivo faz parte dele."
+    other: "{count} dispositivos fazem parte dele."
+  ru:
+    one: "В нём {count} устройство."
+    few: "В нём {count} устройства."
+    many: "В нём {count} устройств."
+    other: "В нём {count} устройства."
+  sv:
+    one: "{count} enhet är med."
+    other: "{count} enheter är med."
+  sw:
+    one: "Kifaa {count} kimo ndani yake."
+    other: "Vifaa {count} vimo ndani yake."
+  th:
+    other: "มีอุปกรณ์ {count} เครื่องอยู่ในที่นี้"
+  tr:
+    one: "{count} cihaz bu yerde."
+    other: "{count} cihaz bu yerde."
+  uk:
+    one: "У ньому {count} пристрій."
+    few: "У ньому {count} пристрої."
+    many: "У ньому {count} пристроїв."
+    other: "У ньому {count} пристрою."
+  vi:
+    other: "{count} thiết bị đang ở trong đó."
+  zh:
+    other: "其中有 {count} 台设备。"
+  zh-HK:
+    other: "其中有 {count} 部裝置。"

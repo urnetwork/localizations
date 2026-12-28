@@ -1,0 +1,11 @@
+description: "Team, identity provider (TM8). In the question, for a key that was made less than a day ago."
+source: "This key is less than a day old. A provider that reads your key address may still have the old one."
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+localizations:
+  en: "This key is less than a day old. A provider that reads your key address may still have the old one."

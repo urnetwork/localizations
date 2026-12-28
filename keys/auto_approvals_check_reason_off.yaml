@@ -1,0 +1,11 @@
+description: "Settings > Automatic approvals. The reason under \"The check didn’t download\" or \"Automatic approvals can’t run on this device\": this version of the app was released with the check turned off"
+source: "The check is turned off in this version of the app."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "The check is turned off in this version of the app."

@@ -1,7 +1,8 @@
 description: "Exclude apps from the VPN sheet: error when a launcher copy could not be written or removed in the user's applications folder."
 source: "Couldn't change the launcher. Check that your applications folder can be written."
-platforms:
+deprecated:
   - linux
+platforms: []
 localizations:
   ar: "تعذّر تغيير المشغّل. تحقّق من إمكانية الكتابة في مجلد التطبيقات."
   cs: "Spouštěč se nepodařilo změnit. Zkontrolujte, zda lze zapisovat do složky aplikací."

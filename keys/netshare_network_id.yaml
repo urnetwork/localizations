@@ -1,0 +1,43 @@
+description: "Shared with other networks (netshare_title): stands beside or under the other network's name, which that network chose itself, so that two people can compare it. {id} is the network's number, as text."
+source: "Network ID {id}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: id
+    type: string
+localizations:
+  ar: "معرّف الشبكة {id}"
+  cs: "ID sítě {id}"
+  de: "Netzwerk-ID {id}"
+  el: "Αναγνωριστικό δικτύου {id}"
+  en: "Network ID {id}"
+  es: "ID de red {id}"
+  es-419: "ID de red {id}"
+  es-MX: "ID de red {id}"
+  fa: "شناسهٔ شبکه {id}"
+  fr: "ID de réseau {id}"
+  he: "מזהה רשת {id}"
+  hi: "नेटवर्क ID {id}"
+  id: "ID jaringan {id}"
+  it: "ID di rete {id}"
+  ja: "ネットワーク ID {id}"
+  ko: "네트워크 ID {id}"
+  nl: "Netwerk-ID {id}"
+  pl: "ID sieci {id}"
+  pt: "ID da rede {id}"
+  pt-BR: "ID da rede {id}"
+  pt-PT: "ID da rede {id}"
+  ru: "ID сети {id}"
+  sv: "Nätverks-ID {id}"
+  sw: "Kitambulisho cha mtandao {id}"
+  th: "รหัสเครือข่าย {id}"
+  tr: "Ağ kimliği {id}"
+  uk: "ID мережі {id}"
+  vi: "ID mạng {id}"
+  zh: "网络 ID {id}"
+  zh-HK: "網絡 ID {id}"

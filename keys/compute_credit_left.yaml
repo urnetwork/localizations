@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network's prepaid balance in US dollars for AI models, enclaves and web search. Under one line: what is left of that credit. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} left"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "المتبقي {amount}"
+  cs: "Zbývá {amount}"
+  de: "{amount} übrig"
+  el: "Απομένουν {amount}"
+  en: "{amount} left"
+  es: "Quedan {amount}"
+  es-419: "Quedan {amount}"
+  es-MX: "Quedan {amount}"
+  fa: "{amount} مانده"
+  fr: "{amount} restants"
+  he: "נותרו {amount}"
+  hi: "{amount} बाकी"
+  id: "Sisa {amount}"
+  it: "{amount} rimasti"
+  ja: "残り {amount}"
+  ko: "{amount} 남음"
+  nl: "{amount} over"
+  pl: "Zostało {amount}"
+  pt: "Restam {amount}"
+  pt-BR: "Restam {amount}"
+  pt-PT: "Restam {amount}"
+  ru: "Осталось: {amount}"
+  sv: "{amount} kvar"
+  sw: "{amount} imebaki"
+  th: "เหลือ {amount}"
+  tr: "{amount} kaldı"
+  uk: "Залишилося: {amount}"
+  vi: "Còn lại {amount}"
+  zh: "剩余 {amount}"
+  zh-HK: "剩餘 {amount}"

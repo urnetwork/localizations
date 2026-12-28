@@ -1,0 +1,14 @@
+description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. The button, with the size of what is ticked"
+source: "Bring back {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  en: "Bring back {size}"

@@ -1,7 +1,12 @@
 description: "Account Bridge endpoint and device controls. Destination"
 source: "Destination"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الوجهة"
   cs: "Cíl"

@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): the most room that old versions take, of a file, a folder or a place. {size} is a size such as 12 MB."
+source: "Up to {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "حتى {size}"
+  cs: "Až {size}"
+  de: "Bis zu {size}"
+  el: "Έως {size}"
+  en: "Up to {size}"
+  es: "Hasta {size}"
+  es-419: "Hasta {size}"
+  es-MX: "Hasta {size}"
+  fa: "تا {size}"
+  fr: "Jusqu’à {size}"
+  he: "עד {size}"
+  hi: "{size} तक"
+  id: "Hingga {size}"
+  it: "Fino a {size}"
+  ja: "最大 {size}"
+  ko: "최대 {size}"
+  nl: "Tot {size}"
+  pl: "Do {size}"
+  pt: "Até {size}"
+  pt-BR: "Até {size}"
+  pt-PT: "Até {size}"
+  ru: "До {size}"
+  sv: "Upp till {size}"
+  sw: "Hadi {size}"
+  th: "ไม่เกิน {size}"
+  tr: "En fazla {size}"
+  uk: "До {size}"
+  vi: "Tối đa {size}"
+  zh: "最多 {size}"
+  zh-HK: "最多 {size}"

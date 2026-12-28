@@ -1,0 +1,45 @@
+description: "Changes that aren’t in your storage (unsent_title, Account > Storage): as unsent_here, where an AI agent that works for the person wrote it."
+source: "An agent on this device, {date}, {size}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "وكيل على هذا الجهاز، {date}، {size}"
+  cs: "Agent na tomto zařízení, {date}, {size}"
+  de: "Ein Agent auf diesem Gerät, {date}, {size}"
+  el: "Πράκτορας σε αυτή τη συσκευή, {date}, {size}"
+  en: "An agent on this device, {date}, {size}"
+  es: "Un agente en este dispositivo, {date}, {size}"
+  es-419: "Un agente en este dispositivo, {date}, {size}"
+  es-MX: "Un agente en este dispositivo, {date}, {size}"
+  fa: "عاملی روی این دستگاه، {date}، {size}"
+  fr: "Un agent sur cet appareil, {date}, {size}"
+  he: "סוכן במכשיר הזה, {date}, {size}"
+  hi: "इस डिवाइस पर एक एजेंट, {date}, {size}"
+  id: "Agen di perangkat ini, {date}, {size}"
+  it: "Un agente su questo dispositivo, {date}, {size}"
+  ja: "このデバイスのエージェント、{date}、{size}"
+  ko: "이 기기의 에이전트, {date}, {size}"
+  nl: "Een agent op dit apparaat, {date}, {size}"
+  pl: "Agent na tym urządzeniu, {date}, {size}"
+  pt: "Um agente neste dispositivo, {date}, {size}"
+  pt-BR: "Um agente neste dispositivo, {date}, {size}"
+  pt-PT: "Um agente neste dispositivo, {date}, {size}"
+  ru: "Агент на этом устройстве, {date}, {size}"
+  sv: "En agent på den här enheten, {date}, {size}"
+  sw: "Wakala kwenye kifaa hiki, {date}, {size}"
+  th: "เอเจนต์บนอุปกรณ์นี้, {date}, {size}"
+  tr: "Bu cihazdaki bir ajan, {date}, {size}"
+  uk: "Агент на цьому пристрої, {date}, {size}"
+  vi: "Một tác nhân trên thiết bị này, {date}, {size}"
+  zh: "此设备上的智能体，{date}，{size}"
+  zh-HK: "此裝置上的智能體，{date}，{size}"

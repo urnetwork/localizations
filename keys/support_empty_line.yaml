@@ -1,7 +1,11 @@
 description: "The Support tab's conversation with URnetwork's support team (S1 in DESIGN-UI.md), in the five-tab app. Support is the support team, not backing. Shown while the person has written nothing yet. Logs as in the app's diagnostic logs."
 source: "Ask anything, report a problem or attach logs. Replies show up here."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "اسأل عن أي شيء، أو أبلغ عن مشكلة، أو أرفق السجلات. تظهر الردود هنا."
   cs: "Zeptejte se na cokoli, nahlaste problém nebo přiložte logy. Odpovědi se objeví tady."

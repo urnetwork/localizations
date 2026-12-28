@@ -1,0 +1,43 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. The notice that every member of the network sees on Burner home (B1 in DESIGN-UI.md) once it is set up, and always on the Indexer status screen (B11). Only Owners and Admins see this: the network's keeper, a device that restarts it after a loss, or another device started it on a new computer."
+source: "{device} started it on a new computer."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "شغّله {device} على كمبيوتر جديد."
+  cs: "{device} ho spustil na novém počítači."
+  de: "{device} hat ihn auf einem neuen Computer gestartet."
+  el: "Η συσκευή {device} τον ξεκίνησε σε νέο υπολογιστή."
+  en: "{device} started it on a new computer."
+  es: "{device} lo inició en un ordenador nuevo."
+  es-419: "{device} lo inició en una computadora nueva."
+  es-MX: "{device} lo inició en una computadora nueva."
+  fa: "{device} آن را روی رایانه‌ای تازه راه انداخت."
+  fr: "{device} l’a démarré sur un nouvel ordinateur."
+  he: "{device} הפעיל אותו במחשב חדש."
+  hi: "{device} ने इसे नए कंप्यूटर पर शुरू किया।"
+  id: "{device} memulainya di komputer baru."
+  it: "{device} lo ha avviato su un nuovo computer."
+  ja: "{device} が新しいコンピューターで起動しました。"
+  ko: "{device}이(가) 새 컴퓨터에서 시작했습니다."
+  nl: "{device} heeft de indexer op een nieuwe computer gestart."
+  pl: "Indekser uruchomiono na nowym komputerze. Zrobiło to urządzenie {device}."
+  pt: "{device} iniciou-o num computador novo."
+  pt-BR: "{device} iniciou o indexador em um computador novo."
+  pt-PT: "{device} iniciou-o num computador novo."
+  ru: "Устройство {device} запустило индексатор на новом компьютере."
+  sv: "{device} startade den på en ny dator."
+  sw: "{device} kilikianzisha kwenye kompyuta mpya."
+  th: "{device} เริ่มตัวทำดัชนีบนคอมพิวเตอร์เครื่องใหม่"
+  tr: "{device} bunu yeni bir bilgisayarda başlattı."
+  uk: "Пристрій {device} запустив індексатор на новому комп’ютері."
+  vi: "{device} đã khởi động trình lập chỉ mục trên một máy tính mới."
+  zh: "{device} 已在一台新电脑上启动它。"
+  zh-HK: "{device} 已在一部新電腦上啟動它。"

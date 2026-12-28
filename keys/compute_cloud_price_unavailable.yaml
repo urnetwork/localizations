@@ -1,7 +1,8 @@
 description: "The verified prices for a person's connected cloud accounts cannot be displayed. This does not block opening the cloud setup wizard."
 source: "Prices for your connected clouds are unavailable."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "أسعار خدماتك السحابية المتصلة غير متاحة."
   cs: "Ceny vašich připojených cloudů nejsou k dispozici."
@@ -21,7 +22,7 @@ localizations:
   ko: "연결된 클라우드의 요금을 확인할 수 없습니다."
   nl: "Prijzen voor je gekoppelde clouddiensten zijn niet beschikbaar."
   pl: "Ceny podłączonych usług w chmurze są niedostępne."
-  pt: "Os preços das suas nuvens conectadas não estão disponíveis."
+  pt: "Os preços dos serviços na nuvem associados não estão disponíveis."
   pt-BR: "Os preços das suas nuvens conectadas não estão disponíveis."
   pt-PT: "Os preços dos serviços na nuvem associados não estão disponíveis."
   ru: "Цены для подключённых облачных сервисов недоступны."

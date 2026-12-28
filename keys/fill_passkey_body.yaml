@@ -1,0 +1,10 @@
+description: "The page that Burner shows over another app or Safari when it fills there, on iPhone, iPad and Mac (AutoFill). Under fill_passkey_title. {site} is the site’s host, such as example.com."
+source: "It signs you in to {site} without a password."
+platforms:
+  - apple
+table: Fill
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "It signs you in to {site} without a password."

@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Day"
 source: "Day"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "اليوم"
   cs: "Den"

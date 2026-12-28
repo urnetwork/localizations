@@ -1,0 +1,110 @@
+description: "Top 200 screen of the one-tap claim, a line under any state: devices of the network that can't be picked for the spot. The count selects the plural form."
+source: "%lld devices can't be picked yet. They may need an update."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا توجد أجهزة ({count}) يتعذّر اختيارها."
+    one: "لا يمكن اختيار جهاز واحد ({count}) بعد. قد يحتاج إلى تحديث."
+    two: "لا يمكن اختيار جهازين ({count}) بعد. قد يحتاجان إلى تحديث."
+    few: "لا يمكن اختيار {count} أجهزة بعد. قد تحتاج إلى تحديث."
+    many: "لا يمكن اختيار {count} جهازًا بعد. قد تحتاج إلى تحديث."
+    other: "لا يمكن اختيار {count} جهاز بعد. قد تحتاج إلى تحديث."
+  cs:
+    one: "{count} zařízení zatím nelze vybrat. Možná potřebuje aktualizaci."
+    few: "{count} zařízení zatím nelze vybrat. Možná potřebují aktualizaci."
+    many: "{count} zařízení zatím nelze vybrat. Možná potřebují aktualizaci."
+    other: "{count} zařízení zatím nelze vybrat. Možná potřebují aktualizaci."
+  de:
+    one: "{count} Gerät kann noch nicht ausgewählt werden. Es braucht möglicherweise ein Update."
+    other: "{count} Geräte können noch nicht ausgewählt werden. Sie brauchen möglicherweise ein Update."
+  el:
+    one: "{count} συσκευή δεν μπορεί να επιλεγεί ακόμη. Ίσως χρειάζεται ενημέρωση."
+    other: "{count} συσκευές δεν μπορούν να επιλεγούν ακόμη. Ίσως χρειάζονται ενημέρωση."
+  en:
+    one: "{count} device can't be picked yet. It may need an update."
+    other: "{count} devices can't be picked yet. They may need an update."
+  es:
+    one: "{count} dispositivo aún no se puede elegir. Puede que necesite una actualización."
+    other: "{count} dispositivos aún no se pueden elegir. Puede que necesiten una actualización."
+  es-419:
+    one: "{count} dispositivo aún no se puede elegir. Puede que necesite una actualización."
+    other: "{count} dispositivos aún no se pueden elegir. Puede que necesiten una actualización."
+  es-MX:
+    one: "{count} dispositivo aún no se puede elegir. Puede que necesite una actualización."
+    other: "{count} dispositivos aún no se pueden elegir. Puede que necesiten una actualización."
+  fa:
+    one: "{count} دستگاه هنوز قابل انتخاب نیست. ممکن است به به‌روزرسانی نیاز داشته باشد."
+    other: "{count} دستگاه هنوز قابل انتخاب نیستند. ممکن است به به‌روزرسانی نیاز داشته باشند."
+  fr:
+    one: "{count} appareil ne peut pas encore être choisi. Il a peut-être besoin d’une mise à jour."
+    other: "{count} appareils ne peuvent pas encore être choisis. Ils ont peut-être besoin d’une mise à jour."
+  he:
+    one: "עדיין לא ניתן לבחור מכשיר {count}. ייתכן שהוא זקוק לעדכון."
+    two: "עדיין לא ניתן לבחור {count} מכשירים. ייתכן שהם זקוקים לעדכון."
+    many: "עדיין לא ניתן לבחור {count} מכשירים. ייתכן שהם זקוקים לעדכון."
+    other: "עדיין לא ניתן לבחור {count} מכשירים. ייתכן שהם זקוקים לעדכון."
+  hi:
+    one: "{count} डिवाइस अभी नहीं चुना जा सकता। उसे अपडेट की ज़रूरत हो सकती है।"
+    other: "{count} डिवाइस अभी नहीं चुने जा सकते। उन्हें अपडेट की ज़रूरत हो सकती है।"
+  id:
+    other: "{count} perangkat belum dapat dipilih. Mungkin perlu diperbarui."
+  it:
+    one: "{count} dispositivo non può ancora essere scelto. Potrebbe aver bisogno di un aggiornamento."
+    other: "{count} dispositivi non possono ancora essere scelti. Potrebbero aver bisogno di un aggiornamento."
+  ja:
+    other: "{count} 台のデバイスはまだ選べません。アップデートが必要な可能性があります。"
+  ko:
+    other: "기기 {count}대는 아직 선택할 수 없습니다. 업데이트가 필요할 수 있습니다."
+  nl:
+    one: "{count} apparaat kan nog niet worden gekozen. Het heeft misschien een update nodig."
+    other: "{count} apparaten kunnen nog niet worden gekozen. Ze hebben misschien een update nodig."
+  pl:
+    one: "{count} urządzenia nie można jeszcze wybrać. Może wymagać aktualizacji."
+    few: "{count} urządzeń nie można jeszcze wybrać. Mogą wymagać aktualizacji."
+    many: "{count} urządzeń nie można jeszcze wybrać. Mogą wymagać aktualizacji."
+    other: "{count} urządzenia nie można jeszcze wybrać. Mogą wymagać aktualizacji."
+  pt:
+    one: "{count} dispositivo ainda não pode ser escolhido. Pode precisar de uma atualização."
+    other: "{count} dispositivos ainda não podem ser escolhidos. Podem precisar de uma atualização."
+  pt-BR:
+    one: "{count} dispositivo ainda não pode ser escolhido. Talvez ele precise de uma atualização."
+    other: "{count} dispositivos ainda não podem ser escolhidos. Talvez eles precisem de uma atualização."
+  pt-PT:
+    one: "{count} dispositivo ainda não pode ser escolhido. Pode precisar de uma atualização."
+    other: "{count} dispositivos ainda não podem ser escolhidos. Podem precisar de uma atualização."
+  ru:
+    one: "{count} устройство пока нельзя выбрать. Возможно, ему нужно обновление."
+    few: "{count} устройства пока нельзя выбрать. Возможно, им нужно обновление."
+    many: "{count} устройств пока нельзя выбрать. Возможно, им нужно обновление."
+    other: "{count} устройства пока нельзя выбрать. Возможно, им нужно обновление."
+  sv:
+    one: "{count} enhet kan inte väljas ännu. Den kan behöva en uppdatering."
+    other: "{count} enheter kan inte väljas ännu. De kan behöva en uppdatering."
+  sw:
+    one: "Kifaa {count} bado hakiwezi kuchaguliwa. Huenda kinahitaji sasisho."
+    other: "Vifaa {count} bado haviwezi kuchaguliwa. Huenda vinahitaji sasisho."
+  th:
+    other: "ยังเลือกอุปกรณ์ {count} เครื่องไม่ได้ อาจต้องอัปเดต"
+  tr:
+    one: "{count} cihaz henüz seçilemiyor. Güncellenmesi gerekebilir."
+    other: "{count} cihaz henüz seçilemiyor. Güncellenmeleri gerekebilir."
+  uk:
+    one: "{count} пристрій поки не можна вибрати. Можливо, йому потрібне оновлення."
+    few: "{count} пристрої поки не можна вибрати. Можливо, їм потрібне оновлення."
+    many: "{count} пристроїв поки не можна вибрати. Можливо, їм потрібне оновлення."
+    other: "{count} пристрою поки не можна вибрати. Можливо, їм потрібне оновлення."
+  vi:
+    other: "{count} thiết bị chưa thể được chọn. Có thể cần cập nhật."
+  zh:
+    other: "{count} 台设备暂时无法被选中，可能需要更新。"
+  zh-HK:
+    other: "{count} 部裝置暫時無法被選中，可能需要更新。"

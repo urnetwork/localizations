@@ -1,0 +1,14 @@
+description: "A program’s page (T14 in DESIGN-UI.md), the form of a new run. The run didn’t start; this says why, above the form’s button, and a button or a marked field says what to do. The person chose an enclave for the run, and one of the program’s agents is made for the person’s own devices. agent is its name."
+source: "{agent} runs only on one of your own devices, not in an enclave."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: agent
+    type: string
+localizations:
+  en: "{agent} runs only on one of your own devices, not in an enclave."

@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Not useful."
 source: "Not useful"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "غير مفيد"
   cs: "Nepomohlo"

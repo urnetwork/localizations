@@ -1,7 +1,12 @@
 description: "Android privacy settings and secure prompts. The title text."
 source: "Privacy"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "الخصوصية"
   cs: "Soukromí"

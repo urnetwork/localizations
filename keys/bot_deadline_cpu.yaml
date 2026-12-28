@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. Combined processor usage across the authorized hosts."
 source: "CPU {load}% on {count} hosts"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: load
     type: int

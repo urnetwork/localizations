@@ -1,7 +1,12 @@
 description: "An older detector requires a scan of already held entries."
 source: "Checking older history on this device."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "جارٍ التحقق من السجل السابق على هذا الجهاز."
   cs: "Probíhá kontrola starší historie na tomto zařízení."

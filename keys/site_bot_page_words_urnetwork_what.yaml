@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The table's last row, for URnetwork itself: what it does with a prompt or a search."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The table's last row, for URnetwork itself: what it does with a prompt or a search."
 source: "Routes and bills each call and search without seeing its content."
 platforms:
   - site
 localizations:
+  ar: "يوجّه كل استدعاء وبحث ويحتسب تكلفته دون رؤية محتواه."
+  de: "Leitet jeden Aufruf und jede Suche weiter und rechnet sie ab, ohne den Inhalt zu sehen."
   en: "Routes and bills each call and search without seeing its content."
+  es: "Encamina y cobra cada llamada y cada búsqueda sin ver su contenido."
+  ru: "Направляет и тарифицирует каждый вызов и каждый поиск, не видя их содержимого."
+  zh: "为每次调用和搜索进行路由和计费，但看不到其内容。"

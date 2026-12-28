@@ -2,6 +2,11 @@ description: "Burner categories (B6 and B8 in DESIGN-UI.md). The label or status
 source: "Add site"
 platforms:
   - android
+  - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "إضافة موقع"
   cs: "Přidat web"

@@ -1,0 +1,9 @@
+description: "ur.io/authorize and ur.io/authorize/device: what a sign-in on a terminal lets it do, above the command and its code. {minutes} is a whole number from 1 to 60. What it says must stay as strict as it is."
+source: "Until its command ends, and no longer than {minutes} minutes, it can do in your account what ur can do for you: read, change, buy and delete, even the whole account. What it changes or makes stays, also a new key to your network."
+platforms:
+  - site
+placeholders:
+  - name: minutes
+    type: int
+localizations:
+  en: "Until its command ends, and no longer than {minutes} minutes, it can do in your account what ur can do for you: read, change, buy and delete, even the whole account. What it changes or makes stays, also a new key to your network."

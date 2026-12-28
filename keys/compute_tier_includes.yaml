@@ -2,6 +2,11 @@ description: "Compute plans, balance and storage (T7 and T63–T68). Includes Pr
 source: "Includes Pro and your mail enclave all month"
 platforms:
   - android
+  - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "يشمل Pro وبيئة البريد المعزولة طوال الشهر"
   cs: "Zahrnuje Pro a poštovní enklávu na celý měsíc"
@@ -11,7 +16,7 @@ localizations:
   es: "Incluye Pro y tu enclave de correo todo el mes"
   es-419: "Incluye Pro y tu enclave de correo todo el mes"
   es-MX: "Incluye Pro y tu enclave de correo todo el mes"
-  fa: "شامل Pro و محیط ایزولهٔ ایمیل برای کل ماه"
+  fa: "شامل Pro و محفظهٔ امن ایمیل برای کل ماه"
   fr: "Pro et votre enclave de messagerie inclus tout le mois"
   he: "כולל Pro וסביבת דואר מבודדת לכל החודש"
   hi: "पूरे महीने के लिए Pro और आपका मेल एन्क्लेव शामिल"
@@ -31,5 +36,5 @@ localizations:
   tr: "Tüm ay boyunca Pro ve posta enklavın dahil"
   uk: "Включає Pro та поштовий анклав на весь місяць"
   vi: "Bao gồm Pro và vùng bảo mật thư suốt tháng"
-  zh: "包含 Pro 和整月邮件安全区"
-  zh-HK: "包括 Pro 和整月郵件安全區"
+  zh: "包含 Pro 和整月邮件飞地"
+  zh-HK: "包括 Pro 和整月郵件安全飛地"

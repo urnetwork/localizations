@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Tasks."
 source: "Tasks"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "المهام"
   cs: "Úlohy"

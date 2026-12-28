@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): the label of a line. Before a number of seconds: for how long other computers remember a DNS record before they ask again."
+source: "Remembered for (seconds)"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "مدة التذكّر (بالثواني)"
+  cs: "Pamatuje se (sekundy)"
+  de: "Wird gemerkt für (Sekunden)"
+  el: "Απομνημόνευση για (δευτερόλεπτα)"
+  en: "Remembered for (seconds)"
+  es: "Se recuerda durante (segundos)"
+  es-419: "Se recuerda durante (segundos)"
+  es-MX: "Se recuerda durante (segundos)"
+  fa: "مدت به‌خاطرسپاری (ثانیه)"
+  fr: "Mémorisé pendant (secondes)"
+  he: "נזכר למשך (שניות)"
+  hi: "याद रहने का समय (सेकंड)"
+  id: "Diingat selama (detik)"
+  it: "Ricordato per (secondi)"
+  ja: "記憶される時間（秒）"
+  ko: "기억되는 시간(초)"
+  nl: "Onthouden gedurende (seconden)"
+  pl: "Pamiętany przez (sekundy)"
+  pt: "Lembrado durante (segundos)"
+  pt-BR: "Lembrado por (segundos)"
+  pt-PT: "Lembrado durante (segundos)"
+  ru: "Хранится в памяти (секунды)"
+  sv: "Sparas i minnet (sekunder)"
+  sw: "Hukumbukwa kwa (sekunde)"
+  th: "จำไว้นาน (วินาที)"
+  tr: "Hatırlanma süresi (saniye)"
+  uk: "Запам’ятовується на (секунди)"
+  vi: "Được nhớ trong (giây)"
+  zh: "记住时长（秒）"
+  zh-HK: "記住時間（秒）"

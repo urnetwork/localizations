@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a line’s value. After Allows: other devices’ traffic to these addresses goes through this device."
+source: "Carry traffic to these addresses"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "نقل البيانات إلى هذه العناوين"
+  cs: "Přenášet provoz na tyto adresy"
+  de: "Datenverkehr zu diesen Adressen weiterleiten"
+  el: "Να μεταφέρει κίνηση προς αυτές τις διευθύνσεις"
+  en: "Carry traffic to these addresses"
+  es: "Llevar tráfico a estas direcciones"
+  es-419: "Llevar tráfico a estas direcciones"
+  es-MX: "Llevar tráfico a estas direcciones"
+  fa: "رساندن ترافیک به این نشانی‌ها"
+  fr: "Acheminer le trafic vers ces adresses"
+  he: "להעביר תעבורה לכתובות האלה"
+  hi: "इन पतों तक ट्रैफ़िक पहुँचाना"
+  id: "Meneruskan lalu lintas ke alamat ini"
+  it: "Inoltrare il traffico a questi indirizzi"
+  ja: "これらのアドレスへの通信を中継する"
+  ko: "이 주소로 트래픽 전달"
+  nl: "Verkeer naar deze adressen doorgeven"
+  pl: "Przekazywanie ruchu do tych adresów"
+  pt: "Encaminhar tráfego para estes endereços"
+  pt-BR: "Encaminhar tráfego para estes endereços"
+  pt-PT: "Encaminhar tráfego para estes endereços"
+  ru: "Передавать трафик на эти адреса"
+  sv: "Vidarebefordra trafik till adresserna"
+  sw: "Kupitisha data kwenda anwani hizi"
+  th: "ส่งทราฟฟิกไปยังที่อยู่เหล่านี้"
+  tr: "Bu adreslere trafik taşıma"
+  uk: "Передавати трафік на ці адреси"
+  vi: "Chuyển lưu lượng tới các địa chỉ này"
+  zh: "将流量转发到这些地址"
+  zh-HK: "將流量轉送到這些位址"

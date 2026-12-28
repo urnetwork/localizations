@@ -1,0 +1,43 @@
+description: "The sheet where a member of a team asks a teammate for access to a git repository. The person has access already, with an end. {date} is a date and time."
+source: "You have access until {date}. If they approve, the new access replaces it."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "لديك وصول حتى {date}. إذا تمت الموافقة، يحل الوصول الجديد محله."
+  cs: "Máte přístup do {date}. Pokud bude žádost schválena, nový přístup ho nahradí."
+  de: "Du hast Zugriff bis {date}. Wenn genehmigt wird, ersetzt der neue Zugriff den alten."
+  el: "Έχετε πρόσβαση έως {date}. Αν εγκριθεί το αίτημα, η νέα πρόσβαση την αντικαθιστά."
+  en: "You have access until {date}. If they approve, the new access replaces it."
+  es: "Tienes acceso hasta el {date}. Si se aprueba, el nuevo acceso lo sustituye."
+  es-419: "Tienes acceso hasta el {date}. Si se aprueba, el nuevo acceso lo reemplaza."
+  es-MX: "Tienes acceso hasta el {date}. Si se aprueba, el nuevo acceso lo reemplaza."
+  fa: "شما تا {date} دسترسی دارید. اگر تأیید شود، دسترسی تازه جای آن را می‌گیرد."
+  fr: "Vous avez accès jusqu’au {date}. Si la demande est approuvée, le nouvel accès le remplace."
+  he: "יש לך גישה עד {date}. אם הבקשה תאושר, הגישה החדשה תחליף אותה."
+  hi: "आपके पास {date} तक पहुँच है। स्वीकृति मिलने पर नई पहुँच उसकी जगह ले लेगी।"
+  id: "Anda punya akses sampai {date}. Jika disetujui, akses baru menggantikannya."
+  it: "Hai accesso fino al {date}. Se viene approvato, il nuovo accesso lo sostituisce."
+  ja: "{date} までアクセスできます。承認されると、新しいアクセスに置き換わります。"
+  ko: "{date}까지 접근 권한이 있습니다. 승인되면 새 접근 권한으로 바뀝니다."
+  nl: "Je hebt toegang tot {date}. Als de ander goedkeurt, vervangt de nieuwe toegang die."
+  pl: "Masz dostęp do {date}. Jeśli ta osoba zatwierdzi prośbę, nowy dostęp zastąpi obecny."
+  pt: "Tem acesso até {date}. Se essa pessoa aprovar, o novo acesso substitui-o."
+  pt-BR: "Você tem acesso até {date}. Se a outra pessoa aprovar, o novo acesso substitui o atual."
+  pt-PT: "Tem acesso até {date}. Se essa pessoa aprovar, o novo acesso substitui-o."
+  ru: "У вас есть доступ до {date}. Если запрос одобрят, новый доступ заменит нынешний."
+  sv: "Du har åtkomst till {date}. Om begäran godkänns ersätts den av den nya åtkomsten."
+  sw: "Una ufikiaji hadi {date}. Akiidhinisha, ufikiaji mpya unachukua nafasi yake."
+  th: "คุณมีสิทธิ์เข้าถึงจนถึง {date} หากได้รับอนุมัติ สิทธิ์ใหม่จะแทนที่สิทธิ์เดิม"
+  tr: "{date} tarihine kadar erişiminiz var. Onaylanırsa yeni erişim bunun yerini alır."
+  uk: "Ви маєте доступ до {date}. Якщо запит схвалять, новий доступ замінить теперішній."
+  vi: "Bạn có quyền truy cập đến {date}. Nếu được phê duyệt, quyền truy cập mới sẽ thay thế quyền này."
+  zh: "你的访问有效期至 {date}。如果对方批准，新的访问权限会取代它。"
+  zh-HK: "你的存取權有效至 {date}。如果對方批准，新的存取權會取代它。"

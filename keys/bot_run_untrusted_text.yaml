@@ -1,7 +1,12 @@
 description: "A program run reports a broken task or environment. Label for Untrusted text."
 source: "Untrusted text"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "نص غير موثوق"
   cs: "Nedůvěryhodný text"
@@ -21,7 +26,7 @@ localizations:
   ko: "신뢰할 수 없는 텍스트"
   nl: "Onbetrouwbare tekst"
   pl: "Niezaufany tekst"
-  pt: "Texto não confiável"
+  pt: "Texto não fidedigno"
   pt-BR: "Texto não confiável"
   pt-PT: "Texto não fidedigno"
   ru: "Недоверенный текст"

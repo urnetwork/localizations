@@ -1,8 +1,9 @@
 description: "transfer stats and split rules; Linux: the header over the apps already excluded in Settings > Exclude apps from the VPN."
 source: "Excluded"
+deprecated:
+  - linux
 platforms:
   - android
-  - linux
 localizations:
   ar: "مستثنى"
   cs: "Vyloučeno"

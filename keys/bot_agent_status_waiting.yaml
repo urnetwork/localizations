@@ -1,7 +1,12 @@
 description: "Agent status while it is waiting. The reason may not be known."
 source: "Waiting"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "قيد الانتظار"
   cs: "Čeká"

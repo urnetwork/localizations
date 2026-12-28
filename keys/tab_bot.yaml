@@ -3,5 +3,10 @@ source: "Bot"
 translatable: false
 platforms:
   - android
+  - linux
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   en: "Bot"

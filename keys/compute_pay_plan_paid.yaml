@@ -1,0 +1,11 @@
+description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md): why nothing was charged. A plan for the same account was just paid for on another payment page, on another device or by another member, so a second plan wasn’t sold. That plan shows on this sheet once its payment is recorded, within a minute. A line above says that nothing was charged."
+source: "A plan for this account was just paid for on another page, so a second one wasn’t sold. It shows here in a moment."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "A plan for this account was just paid for on another page, so a second one wasn’t sold. It shows here in a moment."

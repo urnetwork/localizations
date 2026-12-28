@@ -1,0 +1,16 @@
+description: "As inbox_keys_group, for the inbox that a Team's Owners and Admins read (SidecarInboxKindAdmin)."
+source: "The admins’ inbox"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "صندوق وارد المشرفين"
+  de: "Der Posteingang der Admins"
+  en: "The admins’ inbox"
+  es: "La bandeja de los administradores"
+  ru: "Папка входящих администраторов"
+  zh: "管理员的收件箱"

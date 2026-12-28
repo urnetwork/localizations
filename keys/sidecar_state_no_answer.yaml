@@ -1,0 +1,40 @@
+description: "Why Burner, Bot, Storage or Support can't open on this device yet: the device has a network, but URnetwork's server gave no answer while this device was being set up. The app asks again by itself, and the page has a Retry button beside it for somebody who doesn't want to wait. The server is one of ours, not a mail or web server of the person's."
+source: "The server didn’t answer. This tries again by itself."
+platforms:
+  - android
+  - apple
+  - windows
+  - web
+  - site
+table: Sidecar
+localizations:
+  ar: "لم يستجب الخادم. ستُعاد المحاولة تلقائيًا."
+  cs: "Server neodpověděl. Pokus se bude sám opakovat."
+  de: "Der Server hat nicht geantwortet. Es wird von selbst erneut versucht."
+  el: "Ο διακομιστής δεν απάντησε. Η προσπάθεια θα επαναληφθεί αυτόματα."
+  en: "The server didn’t answer. This tries again by itself."
+  es: "El servidor no ha respondido. Se volverá a intentar automáticamente."
+  es-419: "El servidor no respondió. Se volverá a intentar automáticamente."
+  es-MX: "El servidor no respondió. Se volverá a intentar automáticamente."
+  fa: "سرور پاسخ نداد. به‌طور خودکار دوباره تلاش می‌شود."
+  fr: "Le serveur n’a pas répondu. Une nouvelle tentative aura lieu automatiquement."
+  he: "השרת לא הגיב. ייעשה ניסיון נוסף באופן אוטומטי."
+  hi: "सर्वर ने जवाब नहीं दिया। अपने-आप दोबारा कोशिश होगी।"
+  id: "Server tidak menjawab. Percobaan akan diulang secara otomatis."
+  it: "Il server non ha risposto. Verrà fatto un nuovo tentativo automaticamente."
+  ja: "サーバーから応答がありませんでした。自動的に再試行します。"
+  ko: "서버가 응답하지 않았습니다. 자동으로 다시 시도합니다."
+  nl: "De server gaf geen antwoord. Dit wordt vanzelf opnieuw geprobeerd."
+  pl: "Serwer nie odpowiedział. Próba zostanie ponowiona automatycznie."
+  pt: "O servidor não respondeu. Será feita uma nova tentativa automaticamente."
+  pt-BR: "O servidor não respondeu. Uma nova tentativa será feita automaticamente."
+  pt-PT: "O servidor não respondeu. Será feita uma nova tentativa automaticamente."
+  ru: "Сервер не ответил. Попытка повторится автоматически."
+  sv: "Servern svarade inte. Ett nytt försök görs automatiskt."
+  sw: "Seva haikujibu. Jaribio litarudiwa lenyewe."
+  th: "เซิร์ฟเวอร์ไม่ตอบสนอง ระบบจะลองอีกครั้งโดยอัตโนมัติ"
+  tr: "Sunucu yanıt vermedi. Otomatik olarak yeniden denenecek."
+  uk: "Сервер не відповів. Спроба повториться автоматично."
+  vi: "Máy chủ không phản hồi. Hệ thống sẽ tự động thử lại."
+  zh: "服务器没有响应。系统会自动重试。"
+  zh-HK: "伺服器沒有回應。系統會自動重試。"

@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Mail is on"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "البريد مفعّل"
   cs: "Pošta je zapnutá"

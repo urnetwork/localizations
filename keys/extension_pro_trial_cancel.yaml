@@ -1,0 +1,38 @@
+description: "The Pro step of the browser extension's sign-in, under the terms of a plan that starts with a free trial: where to cancel, and that a trial cancelled before its end costs nothing. {address} is the web address of the subscription page, ur.io/app/subscription, and is a link. No date: the server sends the length of the trial, not its end."
+source: "Cancel at {address} before the trial ends and you won't be charged."
+platforms:
+  - web
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "ألغِ على {address} قبل انتهاء التجربة ولن يتم تحصيل أي رسوم منك."
+  cs: "Zrušte to na {address} před koncem zkušebního období a nic vám nebude účtováno."
+  de: "Kündige vor Ende der Testphase auf {address}, und dir wird nichts berechnet."
+  el: "Ακυρώστε στο {address} πριν λήξει η δοκιμή και δεν θα χρεωθείτε."
+  en: "Cancel at {address} before the trial ends and you won't be charged."
+  es: "Cancela en {address} antes de que termine la prueba y no se te cobrará."
+  es-419: "Cancela en {address} antes de que termine la prueba y no se te cobrará."
+  es-MX: "Cancela en {address} antes de que termine la prueba y no se te cobrará."
+  fa: "پیش از پایان دورهٔ آزمایشی در {address} لغو کنید تا هیچ مبلغی از شما دریافت نشود."
+  fr: "Annulez sur {address} avant la fin de l’essai et rien ne vous sera facturé."
+  he: "בטלו בכתובת {address} לפני שתקופת הניסיון מסתיימת ולא תחויבו."
+  hi: "ट्रायल खत्म होने से पहले {address} पर रद्द करें और आपसे कोई शुल्क नहीं लिया जाएगा।"
+  id: "Batalkan di {address} sebelum uji coba berakhir dan Anda tidak akan ditagih."
+  it: "Annulla su {address} prima che la prova finisca e non ti verrà addebitato nulla."
+  ja: "トライアルが終わる前に {address} でキャンセルすれば、請求されません。"
+  ko: "체험이 끝나기 전에 {address}에서 취소하면 요금이 청구되지 않습니다."
+  nl: "Zeg op via {address} voordat de proefperiode eindigt en je betaalt niets."
+  pl: "Anuluj na {address} przed końcem okresu próbnego, a nic nie zapłacisz."
+  pt: "Cancele em {address} antes de o teste terminar e não lhe será cobrado nada."
+  pt-BR: "Cancele em {address} antes do fim do teste e nada será cobrado."
+  pt-PT: "Cancele em {address} antes de o teste terminar e não lhe será cobrado nada."
+  ru: "Отмените на {address} до конца пробного периода, и с вас ничего не спишут."
+  sv: "Avsluta på {address} innan provperioden är slut, så debiteras du ingenting."
+  sw: "Ghairi kwenye {address} kabla ya jaribio kuisha na hutatozwa chochote."
+  th: "ยกเลิกที่ {address} ก่อนช่วงทดลองใช้สิ้นสุด แล้วคุณจะไม่ถูกเรียกเก็บเงิน"
+  tr: "Deneme sona ermeden {address} adresinden iptal edin, sizden ücret alınmaz."
+  uk: "Скасуйте на {address} до кінця пробного періоду, і з вас нічого не спишуть."
+  vi: "Hủy tại {address} trước khi thời gian dùng thử kết thúc và bạn sẽ không bị tính phí."
+  zh: "在试用结束前到 {address} 取消，就不会向您收费。"
+  zh-HK: "在試用結束前到 {address} 取消，就不會向你收費。"

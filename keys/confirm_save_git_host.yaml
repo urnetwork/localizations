@@ -1,0 +1,11 @@
+description: "ur.io, the key origin's own sheet that asks for the passkey (sidecar.ur.io): the sentence over the lines that say which SSH key is made or added, which git repository agents may use, or which git host is trusted."
+source: "Your agents can use git outside URnetwork with this. Each push still asks you."
+platforms:
+  - site
+localizations:
+  ar: "يمكن لوكلائك بهذا استخدام git خارج URnetwork. ولا يزال كل دفع يتطلب موافقتك."
+  de: "Deine Agenten können damit git außerhalb von URnetwork nutzen. Bei jedem Push wirst du weiterhin gefragt."
+  en: "Your agents can use git outside URnetwork with this. Each push still asks you."
+  es: "Con esto, tus agentes pueden usar git fuera de URnetwork. Cada push te sigue pidiendo permiso."
+  ru: "С этим ваши агенты смогут использовать git вне URnetwork. Перед каждым push вас всё равно спросят."
+  zh: "你的智能体可以借此在 URnetwork 之外使用 git。每次推送仍会询问你。"

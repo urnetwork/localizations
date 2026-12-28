@@ -1,0 +1,14 @@
+description: "On a cloud machine's page (CL10), over the list of what it consists of in the person's own account. {cloud} is Google Cloud or AWS."
+source: "What it has at {cloud}"
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "What it has at {cloud}"

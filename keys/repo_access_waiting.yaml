@@ -1,0 +1,43 @@
+description: "Account > Team > Repositories, where a member of a team finds the git repositories that teammates show and asks for access to one. In a repository's row: the person asked, and nobody has answered yet. {date} is a date and time."
+source: "You asked. It can be answered until {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "أرسلت طلبًا. يمكن الرد عليه حتى {date}."
+  cs: "Požádali jste. Odpovědět jde do {date}."
+  de: "Du hast angefragt. Eine Antwort ist bis {date} möglich."
+  el: "Στείλατε αίτημα. Μπορεί να απαντηθεί έως {date}."
+  en: "You asked. It can be answered until {date}."
+  es: "Lo pediste. Se puede responder hasta el {date}."
+  es-419: "Lo pediste. Se puede responder hasta el {date}."
+  es-MX: "Lo pediste. Se puede responder hasta el {date}."
+  fa: "درخواست دادید. تا {date} می‌توان به آن پاسخ داد."
+  fr: "Vous avez fait une demande. Une réponse est possible jusqu’au {date}."
+  he: "ביקשת. אפשר לענות עד {date}."
+  hi: "आपने अनुरोध किया है। इसका जवाब {date} तक दिया जा सकता है।"
+  id: "Anda sudah meminta. Permintaan dapat dijawab sampai {date}."
+  it: "Hai chiesto. Si può rispondere fino al {date}."
+  ja: "リクエスト済みです。{date} まで回答できます。"
+  ko: "요청했습니다. {date}까지 답변할 수 있습니다."
+  nl: "Je hebt het gevraagd. Het kan worden beantwoord tot {date}."
+  pl: "Prośba wysłana. Można na nią odpowiedzieć do {date}."
+  pt: "Fez o pedido. Pode ser respondido até {date}."
+  pt-BR: "Você fez o pedido. Ele pode ser respondido até {date}."
+  pt-PT: "Fez o pedido. Pode ser respondido até {date}."
+  ru: "Вы отправили запрос. На него можно ответить до {date}."
+  sv: "Du har frågat. Begäran kan besvaras till {date}."
+  sw: "Umeomba. Linaweza kujibiwa hadi {date}."
+  th: "คุณส่งคำขอแล้ว ตอบได้จนถึง {date}"
+  tr: "İstekte bulundunuz. {date} tarihine kadar yanıtlanabilir."
+  uk: "Ви надіслали запит. На нього можна відповісти до {date}."
+  vi: "Bạn đã gửi yêu cầu. Yêu cầu có thể được trả lời đến {date}."
+  zh: "你已发出请求。对方可以在 {date} 前答复。"
+  zh-HK: "你已提出要求。對方可以在 {date} 前回覆。"

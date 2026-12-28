@@ -1,7 +1,12 @@
 description: "Android Settings L18 other-device revocation review. Registered key"
 source: "Registered key"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "مفتاح مسجّل"
   cs: "Registrovaný klíč"
@@ -21,7 +26,7 @@ localizations:
   ko: "등록된 키"
   nl: "Geregistreerde sleutel"
   pl: "Zarejestrowany klucz"
-  pt: "Chave registrada"
+  pt: "Chave registada"
   pt-BR: "Chave registrada"
   pt-PT: "Chave registada"
   ru: "Зарегистрированный ключ"
@@ -32,4 +37,4 @@ localizations:
   uk: "Зареєстрований ключ"
   vi: "Khóa đã đăng ký"
   zh: "已注册的密钥"
-  zh-HK: "已登記的密鑰"
+  zh-HK: "已登記的金鑰"

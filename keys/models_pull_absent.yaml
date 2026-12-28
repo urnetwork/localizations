@@ -1,0 +1,39 @@
+description: "Bot, Models: where the download of a local AI model stopped because the network's own servers don't have the model's file yet. The app takes the file from nowhere else, so trying again at once changes nothing. Not for servers that can't be reached: that is models_pull_unavailable."
+source: "This model isn’t available yet. Try again later."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "هذا النموذج غير متاح بعد. حاول مرة أخرى لاحقًا."
+  cs: "Tento model zatím není k dispozici. Zkuste to později."
+  de: "Dieses Modell ist noch nicht verfügbar. Versuche es später erneut."
+  el: "Αυτό το μοντέλο δεν είναι ακόμη διαθέσιμο. Δοκιμάστε ξανά αργότερα."
+  en: "This model isn’t available yet. Try again later."
+  es: "Este modelo aún no está disponible. Inténtalo más tarde."
+  es-419: "Este modelo aún no está disponible. Inténtalo más tarde."
+  es-MX: "Este modelo aún no está disponible. Inténtalo más tarde."
+  fa: "این مدل هنوز در دسترس نیست. بعداً دوباره امتحان کنید."
+  fr: "Ce modèle n’est pas encore disponible. Réessayez plus tard."
+  he: "המודל הזה עדיין לא זמין. נסו שוב מאוחר יותר."
+  hi: "यह मॉडल अभी तक उपलब्ध नहीं है। बाद में फिर से कोशिश करें।"
+  id: "Model ini belum tersedia. Coba lagi nanti."
+  it: "Questo modello non è ancora disponibile. Riprova più tardi."
+  ja: "このモデルはまだ利用できません。しばらくしてからもう一度お試しください。"
+  ko: "이 모델은 아직 사용할 수 없습니다. 나중에 다시 시도하세요."
+  nl: "Dit model is nog niet beschikbaar. Probeer het later opnieuw."
+  pl: "Ten model nie jest jeszcze dostępny. Spróbuj ponownie później."
+  pt: "Este modelo ainda não está disponível. Tente novamente mais tarde."
+  pt-BR: "Este modelo ainda não está disponível. Tente novamente mais tarde."
+  pt-PT: "Este modelo ainda não está disponível. Tente novamente mais tarde."
+  ru: "Эта модель пока недоступна. Повторите попытку позже."
+  sv: "Den här modellen är inte tillgänglig än. Försök igen senare."
+  sw: "Modeli hii bado haipatikani. Jaribu tena baadaye."
+  th: "โมเดลนี้ยังไม่พร้อมใช้งาน ลองอีกครั้งภายหลัง"
+  tr: "Bu model henüz kullanılamıyor. Daha sonra tekrar deneyin."
+  uk: "Ця модель поки недоступна. Спробуйте ще раз пізніше."
+  vi: "Mô hình này chưa khả dụng. Hãy thử lại sau."
+  zh: "该模型尚不可用。请稍后重试。"
+  zh-HK: "此模型尚未推出。請稍後再試。"

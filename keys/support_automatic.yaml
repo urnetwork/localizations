@@ -2,6 +2,10 @@ description: "The Support tab's settings for the person's AI agents. A switch: w
 source: "Send failure reports automatically"
 platforms:
   - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "إرسال تقارير الأعطال تلقائيًا"
   cs: "Odesílat hlášení o selhání automaticky"

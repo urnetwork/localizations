@@ -1,7 +1,12 @@
 description: "Account Settings, native calendar write approval card. Sender read on this device"
 source: "Sender read on this device"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "المرسل كما قرأه هذا الجهاز"
   cs: "Odesílatel načtený tímto zařízením"

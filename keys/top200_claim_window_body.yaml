@@ -1,0 +1,41 @@
+description: "Top 200 screen of the one-tap claim, under top200_claim_window_title. The date has a time too, in the user's format."
+source: "Open the app after %@ and it goes on by itself. Registering earlier could lose the spot before it starts. The registration cost isn't paid yet."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "افتح التطبيق بعد هذا الموعد وسيتابع تلقائيًا: {date}. قد يؤدي التسجيل قبل ذلك إلى فقدان المكان قبل أن يبدأ. لم تُدفع تكلفة التسجيل بعد."
+  cs: "Otevřete aplikaci po tomto termínu a bude pokračovat sama: {date}. Při dřívější registraci byste mohli o místo přijít, než začne. Náklady na registraci ještě nejsou zaplacené."
+  de: "Öffne die App nach diesem Zeitpunkt, dann macht sie von selbst weiter: {date}. Bei einer früheren Registrierung könnte der Platz verloren gehen, bevor er beginnt. Die Registrierungskosten sind noch nicht bezahlt."
+  el: "Ανοίξτε την εφαρμογή μετά από αυτή την ώρα και θα συνεχίσει μόνη της: {date}. Με νωρίτερη εγγραφή η θέση θα μπορούσε να χαθεί πριν ξεκινήσει. Το κόστος εγγραφής δεν έχει πληρωθεί ακόμη."
+  en: "Open the app after {date} and it goes on by itself. Registering earlier could lose the spot before it starts. The registration cost isn't paid yet."
+  es: "Abre la app después de esta fecha y seguirá sola: {date}. Si te registras antes, el puesto podría perderse antes de empezar. El costo de registro aún no se ha pagado."
+  es-419: "Abre la app después de esta fecha y seguirá sola: {date}. Si te registras antes, el lugar podría perderse antes de empezar. El costo de registro aún no se ha pagado."
+  es-MX: "Abre la app después de esta fecha y seguirá sola: {date}. Si te registras antes, el lugar podría perderse antes de empezar. El costo de registro aún no se ha pagado."
+  fa: "برنامه را پس از این زمان باز کنید تا خودش ادامه دهد: {date}. ثبت‌نام زودتر ممکن است باعث شود جایگاه پیش از شروع از دست برود. هزینهٔ ثبت‌نام هنوز پرداخت نشده است."
+  fr: "Ouvrez l’application après cette date et elle continuera toute seule : {date}. Un enregistrement plus tôt pourrait faire perdre la place avant son début. Le coût d’enregistrement n’est pas encore payé."
+  he: "פתחו את האפליקציה אחרי המועד הזה והיא תמשיך בעצמה: {date}. רישום מוקדם יותר עלול לגרום לאובדן המקום לפני שהוא מתחיל. עלות הרישום עדיין לא שולמה."
+  hi: "इस समय के बाद ऐप खोलें और वह अपने आप आगे बढ़ेगा: {date}। इससे पहले रजिस्टर करने पर जगह शुरू होने से पहले ही जा सकती है। रजिस्ट्रेशन की लागत अभी नहीं दी गई है।"
+  id: "Buka aplikasi setelah waktu ini dan aplikasi akan melanjutkan sendiri: {date}. Mendaftar lebih awal dapat membuat tempat hilang sebelum dimulai. Biaya pendaftaran belum dibayar."
+  it: "Apri l’app dopo questa data e proseguirà da sola: {date}. Registrarsi prima potrebbe far perdere il posto prima che inizi. Il costo di registrazione non è ancora stato pagato."
+  ja: "この日時を過ぎてからアプリを開くと、自動で先に進みます: {date}。それより早く登録すると、開始前に枠を失うことがあります。登録費用はまだ支払われていません。"
+  ko: "이 시각 이후에 앱을 열면 자동으로 계속 진행됩니다: {date}. 더 일찍 등록하면 시작하기 전에 자리를 잃을 수 있습니다. 등록 비용은 아직 지불되지 않았습니다."
+  nl: "Open de app na deze datum, dan gaat hij vanzelf verder: {date}. Als je eerder registreert, kun je de plek verliezen voordat die begint. De registratiekosten zijn nog niet betaald."
+  pl: "Otwórz aplikację po tym terminie, a sama przejdzie dalej: {date}. Przy wcześniejszej rejestracji miejsce mogłoby przepaść, zanim się zacznie. Koszt rejestracji nie został jeszcze zapłacony."
+  pt: "Abra a app depois desta data e ela continua sozinha: {date}. Um registo mais cedo poderia fazer perder o lugar antes de começar. O custo de registo ainda não foi pago."
+  pt-BR: "Abra o app depois desta data e ele continua sozinho: {date}. Um registro antes disso poderia fazer você perder a vaga antes de ela começar. O custo de registro ainda não foi pago."
+  pt-PT: "Abra a app depois desta data e ela continua sozinha: {date}. Um registo mais cedo poderia fazer perder o lugar antes de começar. O custo de registo ainda não foi pago."
+  ru: "Откройте приложение после этого времени, и оно продолжит само: {date}. Если зарегистрироваться раньше, место можно потерять до его начала. Регистрация ещё не оплачена."
+  sv: "Öppna appen efter den här tiden så fortsätter den av sig själv: {date}. En tidigare registrering kan göra att platsen förloras innan den börjar. Registreringskostnaden är inte betald ännu."
+  sw: "Fungua programu baada ya wakati huu na itaendelea yenyewe: {date}. Kusajili mapema zaidi kunaweza kupoteza nafasi kabla haijaanza. Gharama ya usajili bado haijalipwa."
+  th: "เปิดแอปหลังเวลานี้ แล้วแอปจะดำเนินการต่อเอง: {date} การลงทะเบียนเร็วกว่านี้อาจทำให้เสียที่ก่อนที่จะเริ่ม ยังไม่ได้จ่ายค่าลงทะเบียน"
+  tr: "Uygulamayı bu tarihten sonra açın, kendiliğinden devam eder: {date}. Daha erken kaydolmak, yerin başlamadan kaybedilmesine yol açabilir. Kayıt ücreti henüz ödenmedi."
+  uk: "Відкрийте застосунок після цього часу, і він продовжить сам: {date}. Якщо зареєструватися раніше, місце можна втратити ще до його початку. Реєстрацію ще не оплачено."
+  vi: "Hãy mở ứng dụng sau thời điểm này và ứng dụng sẽ tự tiếp tục: {date}. Đăng ký sớm hơn có thể làm mất chỗ trước khi chỗ bắt đầu. Chi phí đăng ký chưa được trả."
+  zh: "请在此时间之后打开应用，它会自动继续：{date}。提前注册可能会使席位在开始之前就丢失。注册费用尚未支付。"
+  zh-HK: "請在此時間之後開啟應用程式，它會自動繼續：{date}。提早註冊可能會令席位在開始之前就失去。註冊費用尚未支付。"

@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of one piece of work. Why it can't be merged: its changes are on no branch of their own. {folder} is the folder they are in."
+source: "The changes in {folder} aren’t on a branch of their own, so they can’t be merged yet."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: folder
+    type: string
+localizations:
+  en: "The changes in {folder} aren’t on a branch of their own, so they can’t be merged yet."

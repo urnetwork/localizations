@@ -1,0 +1,43 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. Under the choice A and AAAA records. A CAA record is a DNS record that says who may issue certificates; the page lists it with the others. host is a web address such as www.example.com."
+source: "With the CAA record beside them, and no other one there, only you can get certificates for {host}. If our addresses change, you set the A and AAAA records again."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "مع وجود سجل CAA بجانبها، وعدم وجود سجل آخر منه هناك، لا يمكن لأحد سواك الحصول على شهادات لـ {host}. إذا تغيّرت عناويننا، فعليك ضبط سجلات A وAAAA مجددًا."
+  cs: "Když je vedle nich záznam CAA a žádný další tam není, můžete certifikáty pro {host} získat jen vy. Pokud se naše adresy změní, nastavíte záznamy A a AAAA znovu."
+  de: "Mit dem CAA-Eintrag daneben, und ohne einen weiteren dort, kannst nur du Zertifikate für {host} bekommen. Wenn sich unsere Adressen ändern, richtest du die A- und AAAA-Einträge neu ein."
+  el: "Με την εγγραφή CAA δίπλα τους και καμία άλλη εκεί, μόνο εσείς μπορείτε να πάρετε πιστοποιητικά για {host}. Αν αλλάξουν οι διευθύνσεις μας, ορίζετε ξανά τις εγγραφές A και AAAA."
+  en: "With the CAA record beside them, and no other one there, only you can get certificates for {host}. If our addresses change, you set the A and AAAA records again."
+  es: "Con el registro CAA junto a ellos, y ningún otro ahí, solo tú puedes obtener certificados para {host}. Si cambian nuestras direcciones, configuras de nuevo los registros A y AAAA."
+  es-419: "Con el registro CAA junto a ellos, y ningún otro ahí, solo tú puedes obtener certificados para {host}. Si cambian nuestras direcciones, configuras de nuevo los registros A y AAAA."
+  es-MX: "Con el registro CAA junto a ellos, y ningún otro ahí, solo tú puedes obtener certificados para {host}. Si cambian nuestras direcciones, configuras de nuevo los registros A y AAAA."
+  fa: "با رکورد CAA کنار آن‌ها و نبودن رکورد CAA دیگری آنجا، فقط شما می‌توانید برای {host} گواهی بگیرید. اگر نشانی‌های ما تغییر کند، رکوردهای A و AAAA را دوباره تنظیم می‌کنید."
+  fr: "Avec l’enregistrement CAA à côté, et aucun autre à cet endroit, personne d’autre que vous ne peut obtenir de certificats pour {host}. Si nos adresses changent, vous définissez à nouveau les enregistrements A et AAAA."
+  he: "עם רשומת ה־CAA לצידן, ובלי רשומה אחרת כזאת שם, רק לך אפשר לקבל אישורי אבטחה עבור {host}. אם הכתובות שלנו ישתנו, מגדירים שוב את רשומות A ו־AAAA."
+  hi: "साथ में CAA रिकॉर्ड हो और वहाँ कोई दूसरा CAA रिकॉर्ड न हो, तो सिर्फ़ आप {host} के लिए सर्टिफ़िकेट ले सकते हैं। अगर हमारे पते बदलते हैं, तो आप A और AAAA रिकॉर्ड फिर से सेट करते हैं।"
+  id: "Dengan data CAA di sampingnya, dan tanpa data CAA lain di sana, hanya Anda yang dapat memperoleh sertifikat untuk {host}. Jika alamat kami berubah, Anda mengatur data A dan AAAA lagi."
+  it: "Con il record CAA accanto, e nessun altro lì, solo tu puoi ottenere certificati per {host}. Se i nostri indirizzi cambiano, imposti di nuovo i record A e AAAA."
+  ja: "CAA レコードがあり、ほかの CAA レコードがなければ、{host} の証明書を取得できるのは自分だけです。当社のアドレスが変わった場合は、A レコードと AAAA レコードをもう一度設定します。"
+  ko: "옆에 CAA 레코드가 있고 다른 CAA 레코드가 없으면 나만 {host}의 인증서를 받을 수 있습니다. URnetwork의 주소가 바뀌면 A 및 AAAA 레코드를 다시 설정합니다."
+  nl: "Met het CAA-record ernaast, en zonder een ander CAA-record daar, kun alleen jij certificaten voor {host} krijgen. Als onze adressen veranderen, stel je de A- en AAAA-records opnieuw in."
+  pl: "Z rekordem CAA obok nich, gdy nie ma tam innego takiego rekordu, tylko Ty możesz uzyskać certyfikaty dla {host}. Jeśli nasze adresy się zmienią, trzeba będzie ustawić rekordy A i AAAA ponownie."
+  pt: "Com o registo CAA ao lado, e sem outro registo CAA aí, só o próprio utilizador pode obter certificados para {host}. Se os nossos endereços mudarem, terá de definir novamente os registos A e AAAA."
+  pt-BR: "Com o registro CAA ao lado deles, e sem outro registro CAA ali, somente você pode obter certificados para {host}. Se nossos endereços mudarem, você configura os registros A e AAAA de novo."
+  pt-PT: "Com o registo CAA ao lado, e sem outro registo CAA aí, só o próprio utilizador pode obter certificados para {host}. Se os nossos endereços mudarem, terá de definir novamente os registos A e AAAA."
+  ru: "Если рядом с ними стоит запись CAA и других записей CAA там нет, получать сертификаты для {host} можете только вы. Если наши адреса изменятся, задайте записи A и AAAA снова."
+  sv: "Med CAA-posten bredvid dem, och ingen annan sådan där, kan bara du få certifikat för {host}. Om våra adresser ändras anger du A- och AAAA-posterna igen."
+  sw: "Rekodi ya CAA ikiwa kando yake, na bila nyingine ya aina hiyo huko, ni wewe pekee unayeweza kupata vyeti vya {host}. Anwani zetu zikibadilika, unaweka rekodi za A na AAAA tena."
+  th: "เมื่อมีระเบียน CAA อยู่คู่กัน และไม่มีระเบียน CAA อื่นที่นั่น จะมีเพียงคุณที่ขอใบรับรองสำหรับ {host} ได้ หากที่อยู่ของเราเปลี่ยน คุณต้องตั้งค่าระเบียน A และ AAAA อีกครั้ง"
+  tr: "Yanlarında CAA kaydı varken ve orada başka CAA kaydı yokken {host} için yalnızca siz sertifika alabilirsiniz. Adreslerimiz değişirse A ve AAAA kayıtlarını yeniden ayarlarsınız."
+  uk: "Якщо поруч із ними є запис CAA, а інших записів CAA там немає, отримувати сертифікати для {host} можете лише ви. Якщо наші адреси зміняться, задайте записи A та AAAA знову."
+  vi: "Khi có bản ghi CAA đi kèm và không có bản ghi CAA nào khác ở đó, chỉ bạn mới có thể nhận chứng chỉ cho {host}. Nếu địa chỉ của chúng tôi thay đổi, bạn phải đặt lại các bản ghi A và AAAA."
+  zh: "如果旁边有这条 CAA 记录，并且那里没有其他 CAA 记录，就只有你可以为 {host} 获取证书。如果我们的地址发生变化，你需要重新设置 A 和 AAAA 记录。"
+  zh-HK: "如果旁邊有這條 CAA 記錄，並且那裏沒有其他 CAA 記錄，便只有你可以為 {host} 取得憑證。如果我們的地址有變更，你需要重新設定 A 和 AAAA 記錄。"

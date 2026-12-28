@@ -2,6 +2,11 @@ description: "Status shown on the actual default linked calendar in Android B18.
 source: "Default calendar"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "التقويم الافتراضي"
   cs: "Výchozí kalendář"

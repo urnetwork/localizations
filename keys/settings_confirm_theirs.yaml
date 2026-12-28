@@ -1,0 +1,43 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the label of the value from the removed device, the other of the two. {device} as in settings_confirm_reason_written."
+source: "Set on {device}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "ضُبط على {device}"
+  cs: "Nastaveno na zařízení {device}"
+  de: "Eingestellt auf {device}"
+  el: "Ορίστηκε στη συσκευή {device}"
+  en: "Set on {device}"
+  es: "Configurado en {device}"
+  es-419: "Configurado en {device}"
+  es-MX: "Configurado en {device}"
+  fa: "تنظیم‌شده روی {device}"
+  fr: "Réglé sur {device}"
+  he: "נקבע ב־{device}"
+  hi: "{device} पर सेट किया गया"
+  id: "Diatur di {device}"
+  it: "Impostato su {device}"
+  ja: "{device} での設定"
+  ko: "{device}에서 설정됨"
+  nl: "Ingesteld op {device}"
+  pl: "Ustawione na urządzeniu {device}"
+  pt: "Definido em {device}"
+  pt-BR: "Definido em {device}"
+  pt-PT: "Definido em {device}"
+  ru: "Задано на устройстве {device}"
+  sv: "Ställdes in på {device}"
+  sw: "Iliwekwa kwenye {device}"
+  th: "ตั้งค่าบน {device}"
+  tr: "{device} cihazında ayarlandı"
+  uk: "Задано на пристрої {device}"
+  vi: "Được đặt trên {device}"
+  zh: "在 {device} 上设置"
+  zh-HK: "在 {device} 上設定"

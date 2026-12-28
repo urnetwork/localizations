@@ -1,0 +1,43 @@
+description: "The Bot tab, a run of an AI agent (T1, T11 and T26 in DESIGN-UI.md): a quiet line that says how long the run waited, or has been waiting so far. It waits, and this version of the app doesn’t know for what. {time} is a finished length of time, such as “4 min”. The sentence has no full stop."
+source: "Waited {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "انتظر {time}"
+  cs: "Čekání: {time}"
+  de: "{time} gewartet"
+  el: "Αναμονή {time}"
+  en: "Waited {time}"
+  es: "Esperó {time}"
+  es-419: "Esperó {time}"
+  es-MX: "Esperó {time}"
+  fa: "{time} منتظر ماند"
+  fr: "A attendu {time}"
+  he: "המתין {time}"
+  hi: "{time} इंतज़ार किया"
+  id: "Menunggu selama {time}"
+  it: "Ha atteso per {time}"
+  ja: "{time}待機"
+  ko: "{time} 동안 기다림"
+  nl: "{time} gewacht"
+  pl: "Czekanie: {time}"
+  pt: "Aguardou {time}"
+  pt-BR: "Aguardou {time}"
+  pt-PT: "Aguardou {time}"
+  ru: "Ожидание: {time}"
+  sv: "Väntade {time}"
+  sw: "Ilisubiri kwa {time}"
+  th: "รอเป็นเวลา {time}"
+  tr: "{time} bekledi"
+  uk: "Очікування: {time}"
+  vi: "Đã chờ trong {time}"
+  zh: "等待了{time}"
+  zh-HK: "等候了{time}"

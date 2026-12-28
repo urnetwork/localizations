@@ -2,10 +2,15 @@ description: "Writing an email in the Burner tab, in the five-tab app: a new one
 source: "Nothing was sent yet. After you approve it there, send it again."
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُرسل شيء بعد. بعد الموافقة هناك، أعد الإرسال."
   cs: "Zatím se nic neodeslalo. Až to tam schválíte, odešlete zprávu znovu."
-  de: "Es wurde noch nichts gesendet. Sende erneut, sobald du es dort freigegeben hast."
+  de: "Es wurde noch nichts gesendet. Sende erneut, sobald du es dort genehmigt hast."
   el: "Δεν στάλθηκε τίποτα ακόμη. Αφού το εγκρίνετε εκεί, στείλτε το ξανά."
   en: "Nothing was sent yet. After you approve it there, send it again."
   es: "Todavía no se envió nada. Cuando lo apruebes allí, envíalo de nuevo."

@@ -1,0 +1,14 @@
+description: "ur.io only, the dialog 'Storage cap', under a chosen size that is larger than what the browser has room for. {size} is a size, as 3 GB"
+source: "Your browser has room for {size} now, less than this cap. It can be full before the cap is reached. It may give more once this computer has more free space."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "لدى متصفحك الآن مساحة تتسع لـ {size}، وهي أقل من هذا الحد. قد يمتلئ قبل بلوغ الحد. وقد يمنح المزيد عندما تتوفر مساحة أكبر على هذا الكمبيوتر."
+  de: "Dein Browser hat jetzt Platz für {size}, weniger als dieses Limit. Er kann voll sein, bevor das Limit erreicht ist. Mit mehr freiem Platz auf diesem Computer gibt er vielleicht mehr."
+  en: "Your browser has room for {size} now, less than this cap. It can be full before the cap is reached. It may give more once this computer has more free space."
+  es: "Tu navegador tiene ahora espacio para {size}, menos que este límite. Puede llenarse antes de llegar al límite. Quizá dé más cuando este ordenador tenga más espacio libre."
+  ru: "Сейчас в браузере есть место для {size}, это меньше этого лимита. Место может закончиться раньше, чем будет достигнут лимит. Возможно, браузер даст больше, когда на компьютере станет свободнее."
+  zh: "你的浏览器现在有 {size} 的空间，小于此上限。它可能在达到上限之前就已存满。这台电脑有更多可用空间后，浏览器可能会提供更多。"

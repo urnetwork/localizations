@@ -3,6 +3,10 @@ source: "{running} of {total} agents running"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: running
     type: int
@@ -95,8 +99,8 @@ localizations:
   th:
     other: "เอเจนต์ที่ทำงานอยู่ {running} จาก {total} ตัว"
   tr:
-    one: "{total} aracıdan {running} tanesi çalışıyor"
-    other: "{total} aracıdan {running} tanesi çalışıyor"
+    one: "{total} ajandan {running} tanesi çalışıyor"
+    other: "{total} ajandan {running} tanesi çalışıyor"
   uk:
     one: "Працюючі агенти: {running} з {total}"
     few: "Працюючі агенти: {running} з {total}"
@@ -105,6 +109,6 @@ localizations:
   vi:
     other: "{running}/{total} tác nhân đang chạy"
   zh:
-    other: "{total} 个代理中有 {running} 个正在运行"
+    other: "{total} 个智能体中有 {running} 个正在运行"
   zh-HK:
-    other: "{total} 個代理程式中有 {running} 個正在執行"
+    other: "{total} 個智能體中有 {running} 個正在執行"

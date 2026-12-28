@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). Waiting to save"
 source: "Waiting to save"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "في انتظار الحفظ"
   cs: "Čeká na uložení"
@@ -21,7 +26,7 @@ localizations:
   ko: "저장 대기 중"
   nl: "Wachten op opslaan"
   pl: "Oczekiwanie na zapis"
-  pt: "Aguardando para salvar"
+  pt: "A aguardar gravação"
   pt-BR: "Aguardando para salvar"
   pt-PT: "A aguardar gravação"
   ru: "Ожидание сохранения"

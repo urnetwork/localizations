@@ -1,0 +1,40 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): why a setting waits, under its value."
+source: "Not all older versions of your settings could be read, so a stricter value may be missing here."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "تعذّرت قراءة بعض الإصدارات الأقدم من إعداداتك، لذا قد تنقص هنا قيمة أكثر صرامة."
+  cs: "Některé starší verze vašich nastavení se nepodařilo načíst, takže tu může přísnější hodnota chybět."
+  de: "Nicht alle älteren Versionen deiner Einstellungen konnten gelesen werden, daher fehlt hier vielleicht ein strengerer Wert."
+  el: "Δεν ήταν δυνατή η ανάγνωση όλων των παλιότερων εκδόσεων των ρυθμίσεών σας, οπότε ίσως λείπει εδώ μια αυστηρότερη τιμή."
+  en: "Not all older versions of your settings could be read, so a stricter value may be missing here."
+  es: "No se pudieron leer todas las versiones anteriores de tus ajustes, así que aquí puede faltar un valor más estricto."
+  es-419: "No se pudieron leer todas las versiones anteriores de tu configuración, así que aquí puede faltar un valor más estricto."
+  es-MX: "No se pudieron leer todas las versiones anteriores de tu configuración, así que aquí puede faltar un valor más estricto."
+  fa: "همهٔ نسخه‌های قدیمی‌تر تنظیمات شما خوانده نشد، پس شاید مقدار سخت‌گیرانه‌تری اینجا نباشد."
+  fr: "Les anciennes versions de vos paramètres n’ont pas toutes pu être lues, il manque peut-être ici une valeur plus stricte."
+  he: "לא ניתן היה לקרוא את כל הגרסאות הישנות של ההגדרות שלך, ולכן ייתכן שחסר כאן ערך מחמיר יותר."
+  hi: "आपकी सेटिंग के सभी पुराने संस्करण पढ़े नहीं जा सके, इसलिए हो सकता है यहाँ कोई ज़्यादा सख्त मान न हो।"
+  id: "Tidak semua versi lama pengaturan Anda dapat dibaca, jadi mungkin ada nilai yang lebih ketat yang tidak tampil di sini."
+  it: "Non è stato possibile leggere tutte le versioni precedenti delle tue impostazioni, quindi qui potrebbe mancare un valore più rigido."
+  ja: "設定の古いバージョンをすべては読み込めなかったため、より厳しい値がここにない可能性があります。"
+  ko: "설정의 이전 버전을 모두 읽을 수 없어 더 엄격한 값이 여기에 빠져 있을 수 있습니다."
+  nl: "Niet alle oudere versies van je instellingen konden worden gelezen, dus hier ontbreekt misschien een strengere waarde."
+  pl: "Nie udało się odczytać wszystkich starszych wersji Twoich ustawień, więc może tu brakować bardziej rygorystycznej wartości."
+  pt: "Não foi possível ler todas as versões anteriores das suas configurações, por isso pode faltar aqui um valor mais restritivo."
+  pt-BR: "Não foi possível ler todas as versões anteriores das suas configurações, então pode faltar aqui um valor mais rígido."
+  pt-PT: "Não foi possível ler todas as versões anteriores das suas configurações, por isso pode faltar aqui um valor mais restritivo."
+  ru: "Не удалось прочитать все прежние версии ваших настроек, поэтому здесь может не хватать более строгого значения."
+  sv: "Alla äldre versioner av dina inställningar kunde inte läsas, så ett striktare värde kan saknas här."
+  sw: "Si matoleo yote ya awali ya mipangilio yako yaliyoweza kusomwa, kwa hivyo huenda thamani kali zaidi haipo hapa."
+  th: "อ่านเวอร์ชันเก่าของการตั้งค่าของคุณได้ไม่ครบ จึงอาจมีค่าที่เข้มงวดกว่าขาดหายไปที่นี่"
+  tr: "Ayarlarınızın eski sürümlerinin tümü okunamadı, bu yüzden burada daha sıkı bir değer eksik olabilir."
+  uk: "Не вдалося прочитати всі попередні версії ваших налаштувань, тому тут може бракувати суворішого значення."
+  vi: "Không đọc được mọi phiên bản cũ của cài đặt nên ở đây có thể thiếu một giá trị chặt hơn."
+  zh: "无法读取你设置的所有旧版本，因此这里可能缺少一个更严格的值。"
+  zh-HK: "無法讀取你設定的所有舊版本，因此這裏可能缺少一個較嚴格的值。"

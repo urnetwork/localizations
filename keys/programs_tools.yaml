@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Tools"
 source: "Tools"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الأدوات"
   cs: "Nástroje"

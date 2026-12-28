@@ -2,6 +2,11 @@ description: "Draft for Android Burner password and passkey provider. Fallback i
 source: "another device"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جهاز آخر"
   cs: "jiném zařízení"

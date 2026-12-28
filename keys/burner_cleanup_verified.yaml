@@ -1,7 +1,12 @@
 description: "Draft Android Burner cleanup text for email owners. Preserve all placeholders."
 source: "Verified"
 platforms:
+  - linux
   - android
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تم التحقق"
   cs: "Ověřeno"

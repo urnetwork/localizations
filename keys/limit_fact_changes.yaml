@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Changes so far: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "التغييرات حتى الآن: {used} من {limit}."
+  cs: "Dosavadní změny: {used} z {limit}."
+  de: "Änderungen bisher: {used} von {limit}."
+  el: "Αλλαγές μέχρι τώρα: {used} από {limit}."
+  en: "Changes so far: {used} of {limit}."
+  es: "Cambios hasta ahora: {used} de {limit}."
+  es-419: "Cambios hasta ahora: {used} de {limit}."
+  es-MX: "Cambios hasta ahora: {used} de {limit}."
+  fa: "تغییرات تا این لحظه: {used} از {limit}."
+  fr: "Modifications jusqu’ici : {used} sur {limit}."
+  he: "שינויים עד כה: {used} מתוך {limit}."
+  hi: "अब तक के बदलाव: {limit} में से {used}।"
+  id: "Perubahan sejauh ini: {used} dari {limit}."
+  it: "Modifiche finora: {used} di {limit}."
+  ja: "これまでの変更：{limit}件中{used}件。"
+  ko: "지금까지의 변경: {limit}개 중 {used}개."
+  nl: "Wijzigingen tot nu toe: {used} van {limit}."
+  pl: "Dotychczasowe zmiany: {used} z {limit}."
+  pt: "Alterações até agora: {used} de {limit}."
+  pt-BR: "Alterações até agora: {used} de {limit}."
+  pt-PT: "Alterações até agora: {used} de {limit}."
+  ru: "Изменений на данный момент: {used} из {limit}."
+  sv: "Ändringar hittills: {used} av {limit}."
+  sw: "Mabadiliko hadi sasa: {used} kati ya {limit}."
+  th: "การเปลี่ยนแปลงจนถึงตอนนี้: {used} จาก {limit}"
+  tr: "Şimdiye kadarki değişiklikler: {used} / {limit}."
+  uk: "Змін на цей час: {used} з {limit}."
+  vi: "Số thay đổi đến lúc này: {used} trên {limit}."
+  zh: "目前的更改次数：{used}/{limit}。"
+  zh-HK: "目前的更改次數：{used}/{limit}。"

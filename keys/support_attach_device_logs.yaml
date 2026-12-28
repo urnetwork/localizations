@@ -1,7 +1,9 @@
-description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The row for the app's own diagnostic logs, which is not built yet: Coming soon is beneath it."
+description: "The Support tab's sheet for adding to a message (S2 in DESIGN-UI.md), opened by the paperclip. The row for the app's own logs, with a switch."
 source: "This phone’s logs"
 platforms:
   - android
+  - apple
+table: Sidecar
 localizations:
   ar: "سجلات هذا الهاتف"
   cs: "Logy tohoto telefonu"

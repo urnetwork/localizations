@@ -1,0 +1,38 @@
+description: "Split rules screen: note that a block rule covers every host in the same network cluster (related hosts of one site or service), while every other rule applies only to the values it lists."
+source: "A block covers the whole co-associated network cluster, so related traffic is caught together. Other rules apply only to the hosts and addresses they name."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+localizations:
+  ar: "يشمل الحظر مجموعة الشبكة المرتبطة بالكامل، لذا تُحظر حركة المرور ذات الصلة معًا. أما القواعد الأخرى فتنطبق فقط على المضيفين والعناوين المذكورة فيها."
+  cs: "Blokování platí pro celý propojený síťový cluster, takže související provoz je zachycen společně. Ostatní pravidla platí jen pro hostitele a adresy, které uvádějí."
+  de: "Eine Sperre gilt für den gesamten zusammengehörigen Netzwerk-Cluster, sodass verwandter Datenverkehr gemeinsam erfasst wird. Andere Regeln gelten nur für die Hosts und Adressen, die sie nennen."
+  el: "Ο αποκλεισμός καλύπτει ολόκληρο το συσχετισμένο σύμπλεγμα δικτύων, ώστε η σχετική κίνηση να καλύπτεται μαζί. Οι άλλοι κανόνες ισχύουν μόνο για τους hosts και τις διευθύνσεις που αναφέρουν."
+  en: "A block covers the whole co-associated network cluster, so related traffic is caught together. Other rules apply only to the hosts and addresses they name."
+  es: "Un bloqueo cubre todo el clúster de red asociado, así que el tráfico relacionado queda cubierto en conjunto. Las demás reglas se aplican solo a los hosts y direcciones que indican."
+  es-419: "Un bloqueo cubre todo el clúster de red asociado, así que el tráfico relacionado queda cubierto en conjunto. Las demás reglas se aplican solo a los hosts y direcciones que indican."
+  es-MX: "Un bloqueo cubre todo el clúster de red asociado, así que el tráfico relacionado queda cubierto en conjunto. Las demás reglas se aplican solo a los hosts y direcciones que indican."
+  fa: "مسدودسازی کل خوشهٔ شبکه‌ای مرتبط را در بر می‌گیرد، بنابراین ترافیک مرتبط یکجا مسدود می‌شود. قوانین دیگر فقط بر میزبان‌ها و نشانی‌هایی اعمال می‌شوند که نام می‌برند."
+  fr: "Un blocage couvre tout le groupe de réseaux associés, afin que le trafic lié soit pris en compte ensemble. Les autres règles s’appliquent uniquement aux hôtes et adresses qu’elles indiquent."
+  he: "חסימה חלה על כל אשכול הרשת המשויך, כך שתעבורה קשורה נתפסת יחד. כללים אחרים חלים רק על המארחים והכתובות שהם מציינים."
+  hi: "ब्लॉक पूरे संबद्ध नेटवर्क क्लस्टर पर लागू होता है, इसलिए संबंधित ट्रैफ़िक एक साथ शामिल हो जाता है। अन्य नियम केवल उन्हीं होस्ट और पतों पर लागू होते हैं जिनका वे नाम देते हैं।"
+  id: "Pemblokiran berlaku untuk seluruh klaster jaringan terkait, sehingga lalu lintas yang berhubungan tercakup bersama. Aturan lain hanya berlaku untuk host dan alamat yang disebutkannya."
+  it: "Un blocco si applica all’intero gruppo di reti associate, così il traffico correlato viene gestito insieme. Le altre regole si applicano solo agli host e agli indirizzi che indicano."
+  ja: "ブロックは関連するネットワーククラスタ全体に適用されるため、関連するトラフィックもまとめて対象になります。その他のルールは、指定したホストとアドレスにのみ適用されます。"
+  ko: "차단은 연관된 네트워크 클러스터 전체에 적용되므로 관련 트래픽이 함께 처리됩니다. 다른 규칙은 지정한 호스트와 주소에만 적용됩니다."
+  nl: "Een blokkering geldt voor het hele samenhangende netwerkcluster, zodat gerelateerd verkeer samen wordt meegenomen. Andere regels gelden alleen voor de hosts en adressen die ze noemen."
+  pl: "Blokada obejmuje cały powiązany klaster sieciowy, więc pokrewny ruch jest obejmowany razem. Pozostałe reguły dotyczą tylko hostów i adresów, które wymieniają."
+  pt: "Um bloqueio abrange todo o cluster de rede coassociado, para que o tráfego relacionado seja capturado em conjunto. As outras regras se aplicam apenas aos hosts e endereços que indicam."
+  pt-BR: "Um bloqueio abrange todo o cluster de rede coassociado, para que o tráfego relacionado seja capturado em conjunto. As outras regras se aplicam apenas aos hosts e endereços que indicam."
+  pt-PT: "Um bloqueio abrange todo o cluster de rede coassociado, para que o tráfego relacionado seja abrangido em conjunto. As outras regras aplicam-se apenas aos hosts e endereços que indicam."
+  ru: "Блокировка действует на весь связанный сетевой кластер, поэтому сопутствующий трафик учитывается вместе. Остальные правила применяются только к указанным в них хостам и адресам."
+  sv: "En blockering gäller hela det sammankopplade nätverksklustret, så relaterad trafik fångas upp tillsammans. Andra regler gäller bara de värdar och adresser de anger."
+  sw: "Kuzuia hutumika kwa kundi zima la mtandao linalohusiana, hivyo trafiki inayohusiana hunaswa pamoja. Sheria nyingine hutumika tu kwa wapangishi na anwani zinazotajwa."
+  th: "การบล็อกจะครอบคลุมคลัสเตอร์เครือข่ายที่เกี่ยวข้องทั้งหมด ทราฟฟิกที่เกี่ยวข้องจึงถูกจัดการไปพร้อมกัน ส่วนกฎอื่นจะใช้กับโฮสต์และที่อยู่ที่ระบุไว้เท่านั้น"
+  tr: "Engelleme, birbiriyle ilişkili ağ kümesinin tamamını kapsar; böylece ilgili trafik birlikte yakalanır. Diğer kurallar yalnızca belirttikleri ana bilgisayarlara ve adreslere uygulanır."
+  uk: "Блокування діє на весь пов’язаний мережевий кластер, тож супутній трафік враховується разом. Інші правила застосовуються лише до вказаних у них хостів і адрес."
+  vi: "Lệnh chặn áp dụng cho toàn bộ cụm mạng liên quan, nên lưu lượng liên quan được gộp chung. Các quy tắc khác chỉ áp dụng cho các host và địa chỉ mà chúng nêu."
+  zh: "阻止会应用到整个关联网络集群，因此相关流量会被一并处理。其他规则只适用于其中列出的主机和地址。"
+  zh-HK: "封鎖會套用至整個關聯網絡叢集，因此相關流量會一併處理。其他規則只適用於其中列出的主機和位址。"

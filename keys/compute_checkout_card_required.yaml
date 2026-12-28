@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. On the Add credit sheet, opened because auto-renew could not turn on without a saved card."
 source: "To turn auto-renew on, buy credit with it on: the card you pay with is saved for it."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لتشغيل التجديد التلقائي، اشترِ رصيدًا وهو مُفعّل: تُحفظ البطاقة التي تدفع بها لذلك."
   cs: "Chcete-li zapnout automatické dobíjení, kupte kredit se zapnutým dobíjením: karta, kterou zaplatíte, se pro něj uloží."

@@ -1,7 +1,12 @@
-description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. Under the title: how many of the agents are active."
+description: "The Bot tab's agents screens (T5, T6 and T8 in DESIGN-UI.md). T5 is a feed of what the member's AI agents do: each active agent with its state and the device or client it runs on, their updates newest first, and the approvals waiting for the person, with a chat at the bottom that writes to every agent or to the ones @mentioned (T6 is the @mention list). T8 is one agent's card, opened by tapping the agent. Agent names are lowercase words such as limiter-fix and are never translated. Under the title, Active sessions (bot_feed_title): how many sessions are active. In a language with genders it agrees with the word for session."
 source: "{count} active"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: count
     type: int
@@ -9,41 +14,41 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا وكلاء نشطون"
-    one: "وكيل واحد نشط"
-    two: "وكيلان نشطان"
-    few: "{count} وكلاء نشطون"
-    many: "{count} وكيلًا نشطًا"
-    other: "{count} وكيل نشط"
+    zero: "لا جلسات نشطة"
+    one: "جلسة واحدة نشطة"
+    two: "جلستان نشطتان"
+    few: "{count} جلسات نشطة"
+    many: "{count} جلسة نشطة"
+    other: "{count} جلسة نشطة"
   cs:
     one: "{count} aktivní"
     few: "{count} aktivní"
-    many: "{count} aktivního"
+    many: "{count} aktivní"
     other: "{count} aktivních"
   de:
     one: "{count} aktiv"
     other: "{count} aktiv"
   el:
-    one: "{count} ενεργός"
-    other: "{count} ενεργοί"
+    one: "{count} ενεργή"
+    other: "{count} ενεργές"
   en:
     one: "{count} active"
     other: "{count} active"
   es:
-    one: "{count} activo"
-    other: "{count} activos"
+    one: "{count} activa"
+    other: "{count} activas"
   es-419:
-    one: "{count} activo"
-    other: "{count} activos"
+    one: "{count} activa"
+    other: "{count} activas"
   es-MX:
-    one: "{count} activo"
-    other: "{count} activos"
+    one: "{count} activa"
+    other: "{count} activas"
   fa:
     one: "{count} فعال"
     other: "{count} فعال"
   fr:
-    one: "{count} actif"
-    other: "{count} actifs"
+    one: "{count} active"
+    other: "{count} actives"
   he:
     one: "אחד פעיל"
     two: "{count} פעילים"
@@ -55,8 +60,8 @@ localizations:
   id:
     other: "{count} aktif"
   it:
-    one: "{count} attivo"
-    other: "{count} attivi"
+    one: "{count} attiva"
+    other: "{count} attive"
   ja:
     other: "稼働中: {count}"
   ko:
@@ -65,19 +70,19 @@ localizations:
     one: "{count} actief"
     other: "{count} actief"
   pl:
-    one: "{count} aktywny"
+    one: "{count} aktywna"
     few: "{count} aktywne"
     many: "{count} aktywnych"
-    other: "{count} aktywnego"
+    other: "{count} aktywnej"
   pt:
-    one: "{count} ativo"
-    other: "{count} ativos"
+    one: "{count} ativa"
+    other: "{count} ativas"
   pt-BR:
-    one: "{count} ativo"
-    other: "{count} ativos"
+    one: "{count} ativa"
+    other: "{count} ativas"
   pt-PT:
-    one: "{count} ativo"
-    other: "{count} ativos"
+    one: "{count} ativa"
+    other: "{count} ativas"
   ru:
     one: "{count} активный"
     few: "{count} активных"
@@ -87,8 +92,8 @@ localizations:
     one: "{count} aktiv"
     other: "{count} aktiva"
   sw:
-    one: "{count} aliye hai"
-    other: "{count} walio hai"
+    one: "{count} kilicho hai"
+    other: "{count} vilivyo hai"
   th:
     other: "ทำงานอยู่ {count}"
   tr:

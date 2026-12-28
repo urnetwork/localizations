@@ -1,7 +1,12 @@
 description: "Title of Connected services in Account Settings, where the person can browse service integrations for their agents."
 source: "Connected services"
 platforms:
+  - linux
   - android
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "الخدمات المتصلة"
   cs: "Připojené služby"

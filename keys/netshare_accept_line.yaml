@@ -1,0 +1,43 @@
+description: "Shared with other networks (netshare_title): under that list, before the button Accept. {network} is the other network's name, or netshare_other_network."
+source: "Every admin and device of yours sees the share. {network} sees your network’s name. Nothing of yours is shared."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  ar: "يرى جميع مشرفيك وأجهزتك هذه المشاركة. ترى {network} اسم شبكتك. لا يُشارَك أي شيء يخصك."
+  cs: "Sdílení uvidí všichni vaši správci a všechna vaše zařízení. {network} uvidí název vaší sítě. Nic vašeho se nesdílí."
+  de: "Alle deine Admins und Geräte sehen die Freigabe. {network} sieht den Namen deines Netzwerks. Von dir wird nichts geteilt."
+  el: "Όλοι οι διαχειριστές και όλες οι συσκευές σας βλέπουν την κοινή χρήση. {network}: βλέπει το όνομα του δικτύου σας. Τίποτα δικό σας δεν κοινοποιείται."
+  en: "Every admin and device of yours sees the share. {network} sees your network’s name. Nothing of yours is shared."
+  es: "Todos tus administradores y dispositivos ven lo compartido. {network} ve el nombre de tu red. No se comparte nada tuyo."
+  es-419: "Todos tus administradores y dispositivos ven lo compartido. {network} ve el nombre de tu red. No se comparte nada tuyo."
+  es-MX: "Todos tus administradores y dispositivos ven lo compartido. {network} ve el nombre de tu red. No se comparte nada tuyo."
+  fa: "همهٔ مدیران و دستگاه‌های شما این هم‌رسانی را می‌بینند. {network} نام شبکهٔ شما را می‌بیند. چیزی از شما هم‌رسانی نمی‌شود."
+  fr: "Tous vos administrateurs et appareils voient le partage. {network} voit le nom de votre réseau. Rien de ce qui est à vous n’est partagé."
+  he: "כל המנהלים והמכשירים שלכם רואים את השיתוף. {network} רואה את שם הרשת שלכם. שום דבר שלכם לא משותף."
+  hi: "यह शेयर आपके सभी व्यवस्थापकों और डिवाइस को दिखता है। {network} को आपके नेटवर्क का नाम दिखता है। आपका कुछ भी शेयर नहीं होता।"
+  id: "Semua admin dan perangkat Anda melihat pembagian ini. {network} melihat nama jaringan Anda. Tidak ada milik Anda yang dibagikan."
+  it: "Tutti i tuoi amministratori e dispositivi vedono la condivisione. {network} vede il nome della tua rete. Non viene condiviso nulla di tuo."
+  ja: "この共有は、あなたのすべての管理者とデバイスに表示されます。{network} にはあなたのネットワークの名前が表示されます。あなたのものは何も共有されません。"
+  ko: "내 모든 관리자와 기기가 이 공유를 볼 수 있습니다. {network}에는 내 네트워크의 이름이 표시됩니다. 내 것은 아무것도 공유되지 않습니다."
+  nl: "Elke beheerder en elk apparaat van jou ziet wat er wordt gedeeld. {network} ziet de naam van je netwerk. Er wordt niets van jou gedeeld."
+  pl: "Każdy Twój administrator i każde urządzenie zobaczy to, co jest udostępniane. {network} zobaczy nazwę Twojej sieci. Nic Twojego nie jest udostępniane."
+  pt: "Todos os seus administradores e dispositivos veem o que é partilhado. {network} vê o nome da sua rede. Nada seu é partilhado."
+  pt-BR: "Todos os seus administradores e dispositivos veem o que é compartilhado. {network} vê o nome da sua rede. Nada seu é compartilhado."
+  pt-PT: "Todos os seus administradores e dispositivos veem o que é partilhado. {network} vê o nome da sua rede. Nada seu é partilhado."
+  ru: "То, чем с вами делятся, увидят все ваши администраторы и устройства. {network} увидит имя вашей сети. Ничего вашего при этом не открывается."
+  sv: "Alla dina administratörer och enheter ser det som delas. {network} ser ditt nätverks namn. Inget av ditt delas."
+  sw: "Kila msimamizi na kifaa chako kitaona kinachoshirikiwa. {network} itaona jina la mtandao wako. Hakuna chako kinachoshirikiwa."
+  th: "ผู้ดูแลระบบและอุปกรณ์ทั้งหมดของคุณจะเห็นสิ่งที่แชร์ {network} จะเห็นชื่อเครือข่ายของคุณ จะไม่มีการแชร์สิ่งใดของคุณ"
+  tr: "Tüm yöneticileriniz ve cihazlarınız paylaşılanları görür. {network} ağınızın adını görür. Size ait hiçbir şey paylaşılmaz."
+  uk: "Те, чим із вами діляться, побачать усі ваші адміністратори та пристрої. {network} побачить ім’я вашої мережі. Нічого вашого при цьому не відкривається."
+  vi: "Mọi quản trị viên và thiết bị của bạn đều thấy những gì được chia sẻ. {network} thấy tên mạng của bạn. Không có gì của bạn được chia sẻ."
+  zh: "你的所有管理员和设备都会看到共享内容。{network} 会看到你的网络名称。你的任何内容都不会被共享。"
+  zh-HK: "你的所有管理員和裝置都會看到分享的內容。{network} 會看到你的網絡名稱。你的任何內容都不會被分享。"

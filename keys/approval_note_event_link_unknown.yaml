@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: a warning about what an AI agent asks to write to the person’s calendar, above the buttons Deny and Approve. On the event’s own card. Its title, location or description holds a link, and the app could not work out which host it leads to. The link stands on a line of its own under the sentence, never in it."
+source: "This event has a link, and this device can’t tell where it leads."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يحتوي هذا الحدث على رابط، ولا يستطيع هذا الجهاز معرفة وجهته."
+  cs: "Tato událost obsahuje odkaz a toto zařízení nepozná, kam vede."
+  de: "Dieser Termin enthält einen Link, und dieses Gerät kann nicht erkennen, wohin er führt."
+  el: "Αυτό το συμβάν έχει έναν σύνδεσμο και αυτή η συσκευή δεν μπορεί να καταλάβει πού οδηγεί."
+  en: "This event has a link, and this device can’t tell where it leads."
+  es: "Este evento tiene un enlace y este dispositivo no puede saber adónde lleva."
+  es-419: "Este evento tiene un enlace y este dispositivo no puede saber adónde lleva."
+  es-MX: "Este evento tiene un enlace y este dispositivo no puede saber adónde lleva."
+  fa: "این رویداد پیوندی دارد و این دستگاه نمی‌تواند تشخیص دهد به کجا می‌رود."
+  fr: "Cet événement contient un lien, et cet appareil ne peut pas savoir où il mène."
+  he: "באירוע הזה יש קישור, והמכשיר הזה לא יכול לדעת לאן הוא מוביל."
+  hi: "इस इवेंट में एक लिंक है और यह डिवाइस नहीं बता सकता कि वह कहाँ ले जाता है।"
+  id: "Acara ini berisi tautan, dan perangkat ini tidak dapat mengetahui arahnya."
+  it: "Questo evento contiene un link e questo dispositivo non riesce a capire dove porta."
+  ja: "この予定にはリンクがありますが、このデバイスでは行き先がわかりません。"
+  ko: "이 일정에는 링크가 있지만 이 기기에서는 어디로 연결되는지 알 수 없습니다."
+  nl: "Deze afspraak bevat een link, en dit apparaat kan niet zien waar die heen leidt."
+  pl: "To wydarzenie zawiera link, a to urządzenie nie potrafi ustalić, dokąd prowadzi."
+  pt: "Este evento tem uma ligação e este dispositivo não consegue saber para onde leva."
+  pt-BR: "Este evento tem um link e este dispositivo não consegue saber para onde ele leva."
+  pt-PT: "Este evento tem uma ligação e este dispositivo não consegue saber para onde leva."
+  ru: "В этом событии есть ссылка, и это устройство не может определить, куда она ведёт."
+  sv: "Den här händelsen har en länk, och den här enheten kan inte avgöra vart den leder."
+  sw: "Tukio hili lina kiungo, na kifaa hiki hakiwezi kujua kinaelekea wapi."
+  th: "กิจกรรมนี้มีลิงก์ และอุปกรณ์นี้บอกไม่ได้ว่าลิงก์นำไปที่ใด"
+  tr: "Bu etkinlikte bir bağlantı var ve bu cihaz nereye gittiğini anlayamıyor."
+  uk: "У цій події є посилання, і цей пристрій не може визначити, куди воно веде."
+  vi: "Sự kiện này có một liên kết và thiết bị này không biết nó dẫn đến đâu."
+  zh: "此日程含有一个链接，但此设备无法判断它指向何处。"
+  zh-HK: "此日程含有一個連結，但此裝置無法判斷它指向何處。"

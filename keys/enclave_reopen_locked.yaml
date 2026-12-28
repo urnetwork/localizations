@@ -1,0 +1,14 @@
+description: "The one line about the network's storage in an enclave (a locked computer) in the person's own Google Cloud project or AWS account, on the first page, the storage page and wherever the storage is missed. The cloud restarts such a computer by itself, and then its disk is locked. State locked, with the button enclave_reopen_unlock. {cloud} is Google Cloud or AWS."
+source: "The computer in {cloud} that holds your storage has restarted and is locked. Your storage opens again once you unlock it on one of your devices."
+platforms:
+  - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: cloud
+    type: string
+localizations:
+  en: "The computer in {cloud} that holds your storage has restarted and is locked. Your storage opens again once you unlock it on one of your devices."

@@ -1,0 +1,43 @@
+description: "The second of two sentences a person reads where a limit of their network refuses something: what helps. The first is a limit_fact_ text. {time} is a day with its time."
+source: "You can go on from {time}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكنك المتابعة ابتداءً من {time}."
+  cs: "Pokračovat můžete od {time}."
+  de: "Ab {time} geht es weiter."
+  el: "Μπορείτε να συνεχίσετε από {time}."
+  en: "You can go on from {time}."
+  es: "Podrás continuar a partir de {time}."
+  es-419: "Podrás continuar a partir de {time}."
+  es-MX: "Podrás continuar a partir de {time}."
+  fa: "از {time} می‌توانید ادامه دهید."
+  fr: "Vous pourrez continuer à partir de {time}."
+  he: "אפשר להמשיך החל מ־{time}."
+  hi: "आप {time} से आगे बढ़ सकते हैं।"
+  id: "Anda bisa melanjutkan mulai {time}."
+  it: "Potrai continuare a partire da {time}."
+  ja: "{time} から続けられます。"
+  ko: "{time}부터 계속할 수 있습니다."
+  nl: "Je kunt verder vanaf {time}."
+  pl: "Możesz kontynuować od {time}."
+  pt: "Pode continuar a partir de {time}."
+  pt-BR: "Você pode continuar a partir de {time}."
+  pt-PT: "Pode continuar a partir de {time}."
+  ru: "Продолжить можно с {time}."
+  sv: "Du kan fortsätta från {time}."
+  sw: "Unaweza kuendelea kuanzia {time}."
+  th: "คุณทำต่อได้ตั้งแต่ {time}"
+  tr: "{time} itibarıyla devam edebilirsiniz."
+  uk: "Продовжити можна з {time}."
+  vi: "Bạn có thể tiếp tục từ {time}."
+  zh: "您可以从 {time} 起继续。"
+  zh-HK: "你可以由 {time} 起繼續。"

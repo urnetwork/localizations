@@ -1,7 +1,12 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. On the approval card when this device may not decide it: where the person can. A presence key is a hardware security key; ur approve is a command typed as written."
 source: "Decide on another of your devices, with a presence key, or with ur approve. The run waits until then."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "اتخذ القرار على جهاز آخر من أجهزتك، أو بمفتاح حضور، أو باستخدام ur approve. ينتظر التشغيل حتى ذلك الحين."
   cs: "Rozhodněte na jiném svém zařízení, klíčem přítomnosti nebo příkazem ur approve. Do té doby běh čeká."
@@ -32,4 +37,4 @@ localizations:
   uk: "Вирішіть на іншому своєму пристрої, ключем присутності або командою ur approve. Доти запуск чекає."
   vi: "Hãy quyết định trên một thiết bị khác của bạn, bằng khóa hiện diện hoặc bằng ur approve. Lần chạy sẽ chờ đến lúc đó."
   zh: "请在你的其他设备上、用在场密钥或用 ur approve 做决定。在此之前运行会等待。"
-  zh-HK: "請在你的其他裝置上、用在場密鑰或用 ur approve 作決定。在此之前執行會等待。"
+  zh-HK: "請在你的其他裝置上、用在場金鑰或用 ur approve 作決定。在此之前執行會等待。"

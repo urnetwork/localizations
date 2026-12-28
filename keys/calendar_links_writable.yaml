@@ -2,6 +2,11 @@ description: "Capability of a linked calendar on Android B18 that permits readin
 source: "Reads and adds events"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "يتيح قراءة الأحداث وإضافتها"
   cs: "Umožňuje číst a přidávat události"

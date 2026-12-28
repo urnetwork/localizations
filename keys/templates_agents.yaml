@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Draft: how the agents work."
 source: "Draft: how the agents work"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "مسودة: كيفية عمل الوكلاء"
   cs: "Návrh: jak agenti pracují"
@@ -21,15 +26,15 @@ localizations:
   ko: "초안: 에이전트의 작업 방식"
   nl: "Concept: hoe de agents werken"
   pl: "Projekt: jak pracują agenci"
-  pt: "Rascunho: como os agentes trabalham"
+  pt: "Rascunho: como trabalham os agentes"
   pt-BR: "Rascunho: como os agentes trabalham"
   pt-PT: "Rascunho: como trabalham os agentes"
   ru: "Черновик: как работают агенты"
   sv: "Utkast: så arbetar agenterna"
   sw: "Rasimu: jinsi mawakala wanavyofanya kazi"
   th: "ร่าง: วิธีทำงานของเอเจนต์"
-  tr: "Taslak: aracıların çalışma şekli"
+  tr: "Taslak: ajanların çalışma şekli"
   uk: "Чернетка: як працюють агенти"
   vi: "Bản nháp: cách các tác nhân làm việc"
   zh: "草稿：智能体的工作方式"
-  zh-HK: "草稿：代理的工作方式"
+  zh-HK: "草稿：智能體的工作方式"

@@ -1,0 +1,43 @@
+description: "Burner, a product name, is the app's private email and password manager. Its indexer is a cloud computer that the network rents from the company Cathedral through URnetwork. It receives the network's mail. The notice that every member of the network sees on Burner home (B1 in DESIGN-UI.md) once it is set up, and always on the Indexer status screen (B11). When that computer last answered this device. It says nothing about what runs on it: never say checked or verified."
+source: "It last answered this device {time}."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر مرة ردّ فيها على هذا الجهاز: {time}."
+  cs: "Naposledy tomuto zařízení odpověděl {time}."
+  de: "Er hat diesem Gerät zuletzt {time} geantwortet."
+  el: "Απάντησε τελευταία φορά σε αυτή τη συσκευή {time}."
+  en: "It last answered this device {time}."
+  es: "Respondió por última vez a este dispositivo {time}."
+  es-419: "Respondió por última vez a este dispositivo {time}."
+  es-MX: "Respondió por última vez a este dispositivo {time}."
+  fa: "آخرین پاسخ آن به این دستگاه: {time}."
+  fr: "Il a répondu à cet appareil pour la dernière fois {time}."
+  he: "הוא ענה למכשיר הזה לאחרונה {time}."
+  hi: "इसने इस डिवाइस को आखिरी बार {time} जवाब दिया।"
+  id: "Terakhir menjawab perangkat ini {time}."
+  it: "Ha risposto a questo dispositivo l’ultima volta {time}."
+  ja: "このデバイスへの最後の応答: {time}。"
+  ko: "이 기기에 마지막으로 응답한 때: {time}."
+  nl: "De indexer heeft dit apparaat {time} voor het laatst geantwoord."
+  pl: "Ostatnia odpowiedź dla tego urządzenia: {time}."
+  pt: "Respondeu a este dispositivo pela última vez: {time}."
+  pt-BR: "Última resposta a este dispositivo: {time}."
+  pt-PT: "Respondeu a este dispositivo pela última vez: {time}."
+  ru: "Последний ответ этому устройству: {time}."
+  sv: "Den svarade den här enheten senast {time}."
+  sw: "Kilijibu kifaa hiki mara ya mwisho {time}."
+  th: "ตอบกลับอุปกรณ์นี้ครั้งล่าสุด {time}"
+  tr: "Bu cihaza son yanıtı: {time}."
+  uk: "Остання відповідь цьому пристрою: {time}."
+  vi: "Lần gần nhất trả lời thiết bị này: {time}."
+  zh: "它上次响应此设备：{time}。"
+  zh-HK: "它上次回應此裝置：{time}。"

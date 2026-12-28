@@ -1,0 +1,109 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. The title of the phone's own question for the fingerprint, face or PIN, after the person said yes to storage_move_left_ask: how many folders that can't be kept they give up."
+source: "Continue without {count} folders"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Continue without {count} folder"
+    other: "Continue without {count} folders"
+  ar:
+    zero: "المتابعة من دون {count} مجلد"
+    one: "المتابعة من دون مجلد واحد"
+    two: "المتابعة من دون مجلدين"
+    few: "المتابعة من دون {count} مجلدات"
+    many: "المتابعة من دون {count} مجلدًا"
+    other: "المتابعة من دون {count} مجلد"
+  cs:
+    one: "Pokračovat bez {count} složky"
+    few: "Pokračovat bez {count} složek"
+    many: "Pokračovat bez {count} složky"
+    other: "Pokračovat bez {count} složek"
+  de:
+    one: "Ohne {count} Ordner fortfahren"
+    other: "Ohne {count} Ordner fortfahren"
+  el:
+    one: "Συνέχεια χωρίς {count} φάκελο"
+    other: "Συνέχεια χωρίς {count} φακέλους"
+  es:
+    one: "Continuar sin {count} carpeta"
+    other: "Continuar sin {count} carpetas"
+  es-419:
+    one: "Continuar sin {count} carpeta"
+    other: "Continuar sin {count} carpetas"
+  es-MX:
+    one: "Continuar sin {count} carpeta"
+    other: "Continuar sin {count} carpetas"
+  fa:
+    one: "ادامه بدون {count} پوشه"
+    other: "ادامه بدون {count} پوشه"
+  fr:
+    one: "Continuer sans {count} dossier"
+    other: "Continuer sans {count} dossiers"
+  he:
+    one: "המשך בלי תיקייה אחת"
+    two: "המשך בלי {count} תיקיות"
+    many: "המשך בלי {count} תיקיות"
+    other: "המשך בלי {count} תיקיות"
+  hi:
+    one: "{count} फ़ोल्डर के बिना जारी रखें"
+    other: "{count} फ़ोल्डर के बिना जारी रखें"
+  id:
+    other: "Lanjutkan tanpa {count} folder"
+  it:
+    one: "Continua senza {count} cartella"
+    other: "Continua senza {count} cartelle"
+  ja:
+    other: "{count} 個のフォルダなしで続ける"
+  ko:
+    other: "폴더 {count}개 없이 계속"
+  nl:
+    one: "Doorgaan zonder {count} map"
+    other: "Doorgaan zonder {count} mappen"
+  pl:
+    one: "Kontynuuj bez {count} folderu"
+    few: "Kontynuuj bez {count} folderów"
+    many: "Kontynuuj bez {count} folderów"
+    other: "Kontynuuj bez {count} folderu"
+  pt:
+    one: "Continuar sem {count} pasta"
+    other: "Continuar sem {count} pastas"
+  pt-BR:
+    one: "Continuar sem {count} pasta"
+    other: "Continuar sem {count} pastas"
+  pt-PT:
+    one: "Continuar sem {count} pasta"
+    other: "Continuar sem {count} pastas"
+  ru:
+    one: "Продолжить без {count} папки"
+    few: "Продолжить без {count} папок"
+    many: "Продолжить без {count} папок"
+    other: "Продолжить без {count} папки"
+  sv:
+    one: "Fortsätt utan {count} mapp"
+    other: "Fortsätt utan {count} mappar"
+  sw:
+    one: "Endelea bila folda {count}"
+    other: "Endelea bila folda {count}"
+  th:
+    other: "ดำเนินการต่อโดยไม่มี {count} โฟลเดอร์"
+  tr:
+    one: "{count} klasör olmadan devam et"
+    other: "{count} klasör olmadan devam et"
+  uk:
+    one: "Продовжити без {count} папки"
+    few: "Продовжити без {count} папок"
+    many: "Продовжити без {count} папок"
+    other: "Продовжити без {count} папки"
+  vi:
+    other: "Tiếp tục mà không có {count} thư mục"
+  zh:
+    other: "不带 {count} 个文件夹继续"
+  zh-HK:
+    other: "不帶 {count} 個資料夾繼續"

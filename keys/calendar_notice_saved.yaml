@@ -1,0 +1,43 @@
+description: "A page of the person’s calendars that their AI agents may use (calendar_links_title). Once a calendar was added. {name} is the person’s name for it."
+source: "{name} was added."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "أُضيف {name}."
+  cs: "Přidáno: {name}."
+  de: "{name} wurde hinzugefügt."
+  el: "Προστέθηκε: {name}."
+  en: "{name} was added."
+  es: "Se ha añadido {name}."
+  es-419: "Se agregó {name}."
+  es-MX: "Se agregó {name}."
+  fa: "{name} افزوده شد."
+  fr: "{name} a été ajouté."
+  he: "{name} נוסף."
+  hi: "{name} जोड़ा गया।"
+  id: "{name} telah ditambahkan."
+  it: "{name} è stato aggiunto."
+  ja: "{name} を追加しました。"
+  ko: "{name}이(가) 추가되었습니다."
+  nl: "{name} is toegevoegd."
+  pl: "Dodano {name}."
+  pt: "{name} foi adicionado."
+  pt-BR: "{name} foi adicionado."
+  pt-PT: "{name} foi adicionado."
+  ru: "Добавлено: {name}."
+  sv: "{name} lades till."
+  sw: "{name} imeongezwa."
+  th: "เพิ่ม {name} แล้ว"
+  tr: "{name} eklendi."
+  uk: "Додано: {name}."
+  vi: "Đã thêm {name}."
+  zh: "已添加 {name}。"
+  zh-HK: "已加入 {name}。"

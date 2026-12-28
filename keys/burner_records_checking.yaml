@@ -2,6 +2,11 @@ description: "Draft Android Burner records text for email owners. Preserve all p
 source: "Checking your mail records…"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "جارٍ التحقق من سجلات البريد…"
   cs: "Kontrolují se poštovní záznamy…"

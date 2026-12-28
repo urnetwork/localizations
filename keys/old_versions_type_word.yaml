@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): the label of a second field, where the person chose old_versions_when_now. {word} is the English word now, in every language, as the person has to type it."
+source: "Type {word} to delete without waiting"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: word
+    type: string
+localizations:
+  ar: "اكتب {word} للحذف دون انتظار"
+  cs: "Chcete-li mazat bez čekání, napište {word}"
+  de: "Gib {word} ein, um ohne Warten zu löschen"
+  el: "Πληκτρολογήστε {word} για διαγραφή χωρίς αναμονή"
+  en: "Type {word} to delete without waiting"
+  es: "Escribe {word} para eliminar sin esperar"
+  es-419: "Escribe {word} para eliminar sin esperar"
+  es-MX: "Escribe {word} para eliminar sin esperar"
+  fa: "برای حذف بدون انتظار، {word} را بنویسید"
+  fr: "Saisissez {word} pour supprimer sans attendre"
+  he: "הקלידו {word} כדי למחוק בלי להמתין"
+  hi: "बिना इंतज़ार मिटाने के लिए {word} लिखें"
+  id: "Ketik {word} untuk menghapus tanpa menunggu"
+  it: "Scrivi {word} per eliminare senza attendere"
+  ja: "待たずに削除するには {word} と入力してください"
+  ko: "기다리지 않고 삭제하려면 {word}을(를) 입력하세요"
+  nl: "Typ {word} om te verwijderen zonder te wachten"
+  pl: "Wpisz {word}, aby usunąć bez czekania"
+  pt: "Escreva {word} para eliminar sem esperar"
+  pt-BR: "Digite {word} para excluir sem esperar"
+  pt-PT: "Escreva {word} para eliminar sem esperar"
+  ru: "Введите {word}, чтобы удалить без ожидания"
+  sv: "Skriv {word} för att radera utan att vänta"
+  sw: "Andika {word} ili kufuta bila kusubiri"
+  th: "พิมพ์ {word} เพื่อลบโดยไม่ต้องรอ"
+  tr: "Beklemeden silmek için {word} yazın"
+  uk: "Введіть {word}, щоб видалити без очікування"
+  vi: "Nhập {word} để xóa mà không cần chờ"
+  zh: "输入 {word} 以立即删除，无需等待"
+  zh-HK: "輸入 {word} 以立即刪除，無需等候"

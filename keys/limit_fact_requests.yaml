@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text. Requests to be let in to something, which another person answers."
+source: "Access requests: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "طلبات الوصول: {used} من {limit}."
+  cs: "Žádosti o přístup: {used} z {limit}."
+  de: "Zugangsanfragen: {used} von {limit}."
+  el: "Αιτήματα πρόσβασης: {used} από {limit}."
+  en: "Access requests: {used} of {limit}."
+  es: "Solicitudes de acceso: {used} de {limit}."
+  es-419: "Solicitudes de acceso: {used} de {limit}."
+  es-MX: "Solicitudes de acceso: {used} de {limit}."
+  fa: "درخواست‌های دسترسی: {used} از {limit}."
+  fr: "Demandes d’accès : {used} sur {limit}."
+  he: "בקשות גישה: {used} מתוך {limit}."
+  hi: "पहुँच के अनुरोध: {limit} में से {used}।"
+  id: "Permintaan akses: {used} dari {limit}."
+  it: "Richieste di accesso: {used} di {limit}."
+  ja: "アクセスのリクエスト：{limit}件中{used}件。"
+  ko: "접근 요청: {limit}개 중 {used}개."
+  nl: "Toegangsverzoeken: {used} van {limit}."
+  pl: "Prośby o dostęp: {used} z {limit}."
+  pt: "Pedidos de acesso: {used} de {limit}."
+  pt-BR: "Solicitações de acesso: {used} de {limit}."
+  pt-PT: "Pedidos de acesso: {used} de {limit}."
+  ru: "Запросы доступа: {used} из {limit}."
+  sv: "Åtkomstförfrågningar: {used} av {limit}."
+  sw: "Maombi ya ufikiaji: {used} kati ya {limit}."
+  th: "คำขอเข้าถึง: {used} จาก {limit}"
+  tr: "Erişim istekleri: {used} / {limit}."
+  uk: "Запити на доступ: {used} з {limit}."
+  vi: "Yêu cầu truy cập: {used} trên {limit}."
+  zh: "访问请求：{used}/{limit}。"
+  zh-HK: "存取要求：{used}/{limit}。"

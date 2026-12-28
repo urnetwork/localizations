@@ -1,7 +1,12 @@
 description: "Android Programs gallery and install review. Review only."
 source: "Review only"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "للمراجعة فقط"
   cs: "Pouze ke kontrole"

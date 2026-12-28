@@ -1,0 +1,38 @@
+description: "The page that sets up Burner, Bot and Storage on the first device of an account, on a computer. It can't ask for the person's password, fingerprint or face there, which making a recovery code needs. \"The words\" are the 12 words of that code, and the button is set_up_without_words."
+source: "This computer can’t check that it’s you, and a recovery code needs that. Continue without the words for now, and make a code later on another device."
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+localizations:
+  ar: "لا يستطيع هذا الكمبيوتر التأكد من هويتك، ورمز الاسترداد يتطلب ذلك. تابع الآن من دون الكلمات. لإنشاء رمز هنا لاحقًا، عيّن كلمة مرور لحسابك على هذا الكمبيوتر، أو ثبّت حزمة URnetwork على Linux."
+  cs: "Tento počítač nedokáže ověřit, že jste to vy, a kód pro obnovu to vyžaduje. Pokračujte zatím bez slov. Chcete-li tu kód vytvořit později, nastavte svému účtu v tomto počítači heslo, nebo v Linuxu nainstalujte balíček URnetwork."
+  de: "Dieser Computer kann nicht prüfen, ob du es bist, und ein Wiederherstellungscode braucht das. Mach erst einmal ohne die Wörter weiter. Um hier später einen Code zu erstellen, gib deinem Konto auf diesem Computer ein Passwort oder installiere unter Linux das Paket von URnetwork."
+  el: "Αυτός ο υπολογιστής δεν μπορεί να ελέγξει ότι είστε εσείς, και ο κωδικός ανάκτησης το χρειάζεται. Συνεχίστε προς το παρόν χωρίς τις λέξεις. Για να δημιουργήσετε κωδικό εδώ αργότερα, ορίστε κωδικό πρόσβασης για τον λογαριασμό σας σε αυτόν τον υπολογιστή ή, στο Linux, εγκαταστήστε το πακέτο του URnetwork."
+  en: "This computer can’t check that it’s you, and a recovery code needs that. Continue without the words for now. To make a code here later, give your account on this computer a password, or on Linux install URnetwork’s package."
+  es: "Este ordenador no puede comprobar que eres tú, y un código de recuperación lo necesita. Continúa por ahora sin las palabras. Para crear un código aquí más tarde, ponle una contraseña a tu cuenta en este ordenador o, en Linux, instala el paquete de URnetwork."
+  es-419: "Esta computadora no puede comprobar que eres tú, y un código de recuperación lo necesita. Continúa por ahora sin las palabras. Para crear un código aquí más tarde, ponle una contraseña a tu cuenta en esta computadora o, en Linux, instala el paquete de URnetwork."
+  es-MX: "Esta computadora no puede comprobar que eres tú, y un código de recuperación lo necesita. Continúa por ahora sin las palabras. Para crear un código aquí más tarde, ponle una contraseña a tu cuenta en esta computadora o, en Linux, instala el paquete de URnetwork."
+  fa: "این رایانه نمی‌تواند هویت شما را تأیید کند و کد بازیابی به آن نیاز دارد. فعلاً بدون کلمه‌ها ادامه دهید. برای ساختن کد در همین‌جا در آینده، برای حساب خود در این رایانه گذرواژه بگذارید یا در لینوکس بستهٔ URnetwork را نصب کنید."
+  fr: "Cet ordinateur ne peut pas vérifier que c’est bien vous, et un code de récupération l’exige. Continuez sans les mots pour l’instant. Pour créer un code ici plus tard, donnez un mot de passe à votre compte sur cet ordinateur ou, sous Linux, installez le paquet d’URnetwork."
+  he: "המחשב הזה לא יכול לוודא שזה אתם, וקוד שחזור דורש זאת. אפשר להמשיך בינתיים בלי המילים. כדי ליצור כאן קוד מאוחר יותר, הגדירו סיסמה לחשבון שלכם במחשב הזה, או התקינו ב-Linux את החבילה של URnetwork."
+  hi: "यह कंप्यूटर जाँच नहीं सकता कि यह आप ही हैं, और रिकवरी कोड के लिए यह ज़रूरी है। अभी शब्दों के बिना जारी रखें। बाद में यहाँ कोड बनाने के लिए, इस कंप्यूटर पर अपने खाते का पासवर्ड सेट करें, या Linux पर URnetwork का पैकेज इंस्टॉल करें।"
+  id: "Komputer ini tidak bisa memastikan bahwa ini Anda, padahal kode pemulihan memerlukannya. Lanjutkan dulu tanpa kata-kata itu. Untuk membuat kode di sini nanti, beri kata sandi pada akun Anda di komputer ini, atau di Linux instal paket URnetwork."
+  it: "Questo computer non può verificare che sia tu, e un codice di recupero lo richiede. Per ora continua senza le parole. Per creare un codice qui più tardi, imposta una password per il tuo account su questo computer o, su Linux, installa il pacchetto di URnetwork."
+  ja: "このコンピューターでは本人確認ができませんが、復元コードには本人確認が必要です。今は単語なしで続けてください。後でここでコードを作成するには、このコンピューターのアカウントにパスワードを設定するか、Linuxの場合はURnetworkのパッケージをインストールしてください。"
+  ko: "이 컴퓨터에서는 본인 확인을 할 수 없는데, 복구 코드를 만들려면 본인 확인이 필요합니다. 지금은 단어 없이 계속하세요. 나중에 여기에서 코드를 만들려면 이 컴퓨터의 계정에 비밀번호를 설정하거나, Linux에서는 URnetwork 패키지를 설치하세요."
+  nl: "Deze computer kan niet controleren of jij het bent, en een herstelcode heeft dat nodig. Ga nu verder zonder de woorden. Wil je hier later een code maken, geef je account op deze computer dan een wachtwoord, of installeer op Linux het pakket van URnetwork."
+  pl: "Ten komputer nie może sprawdzić, że to Ty, a kod odzyskiwania tego wymaga. Na razie kontynuuj bez słów. Aby później utworzyć tu kod, ustaw hasło do swojego konta na tym komputerze albo w systemie Linux zainstaluj pakiet URnetwork."
+  pt: "Este computador não consegue confirmar que é você, e um código de recuperação precisa disso. Continue por agora sem as palavras. Para criar um código aqui mais tarde, defina uma palavra-passe para a sua conta neste computador ou, no Linux, instale o pacote da URnetwork."
+  pt-BR: "Este computador não consegue confirmar que é você, e um código de recuperação precisa disso. Continue sem as palavras por enquanto. Para criar um código aqui depois, defina uma senha para a sua conta neste computador ou, no Linux, instale o pacote da URnetwork."
+  pt-PT: "Este computador não consegue confirmar que é você, e um código de recuperação precisa disso. Continue por agora sem as palavras. Para criar um código aqui mais tarde, defina uma palavra-passe para a sua conta neste computador ou, no Linux, instale o pacote da URnetwork."
+  ru: "Этот компьютер не может проверить, что это вы, а для кода восстановления это нужно. Пока продолжите без слов. Чтобы создать код здесь позже, задайте пароль своей учётной записи на этом компьютере или, если это Linux, установите пакет URnetwork."
+  sv: "Den här datorn kan inte kontrollera att det är du, och det krävs för en återställningskod. Fortsätt utan orden så länge. Om du vill skapa en kod här senare ger du ditt konto på datorn ett lösenord, eller installerar URnetworks paket på Linux."
+  sw: "Kompyuta hii haiwezi kuthibitisha kuwa ni wewe, na msimbo wa urejeshaji unahitaji hilo. Endelea bila maneno kwa sasa. Ili kutengeneza msimbo hapa baadaye, weka nenosiri kwenye akaunti yako katika kompyuta hii, au kwenye Linux sakinisha kifurushi cha URnetwork."
+  th: "คอมพิวเตอร์นี้ตรวจสอบไม่ได้ว่าเป็นคุณ แต่รหัสกู้คืนต้องใช้การตรวจสอบนี้ ดำเนินการต่อโดยไม่มีคำเหล่านี้ไปก่อน หากต้องการสร้างรหัสที่นี่ภายหลัง ให้ตั้งรหัสผ่านสำหรับบัญชีของคุณในคอมพิวเตอร์นี้ หรือบน Linux ให้ติดตั้งแพ็กเกจของ URnetwork"
+  tr: "Bu bilgisayar siz olduğunuzu doğrulayamıyor, kurtarma kodu ise bunu gerektiriyor. Şimdilik kelimeler olmadan devam edin. Daha sonra burada kod oluşturmak için bu bilgisayardaki hesabınıza parola koyun veya Linux’ta URnetwork paketini yükleyin."
+  uk: "Цей комп’ютер не може перевірити, що це ви, а для коду відновлення це потрібно. Поки продовжте без слів. Щоб створити код тут пізніше, установіть пароль для свого облікового запису на цьому комп’ютері або, якщо це Linux, установіть пакет URnetwork."
+  vi: "Máy tính này không thể kiểm tra đó có phải là bạn không, mà mã khôi phục thì cần điều đó. Tạm thời hãy tiếp tục mà không cần các từ. Để tạo mã tại đây sau này, hãy đặt mật khẩu cho tài khoản của bạn trên máy tính này, hoặc cài đặt gói URnetwork trên Linux."
+  zh: "此电脑无法确认是你本人，而恢复码需要确认。请先不使用单词继续。如果以后要在这里创建恢复码，请为你在此电脑上的账户设置密码；如果是 Linux，请安装 URnetwork 的软件包。"
+  zh-HK: "此電腦無法確認是你本人，而復原碼需要確認。請先不使用單字繼續。如要日後在此建立復原碼，請為你在此電腦上的帳戶設定密碼；如使用 Linux，請安裝 URnetwork 的套件。"

@@ -1,0 +1,45 @@
+description: "Shared with other networks (netshare_title): a warning on a share that works: only that device can keep it going, and it hasn't been online. {date} is a date with its time. {device} is a device's name."
+source: "Ends {date} unless {device} comes online"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "تنتهي في {date} ما لم يتصل {device}"
+  cs: "Skončí {date}, pokud se {device} do té doby nepřipojí"
+  de: "Endet am {date}, wenn {device} nicht online kommt"
+  el: "Λήγει {date}, εκτός αν συνδεθεί η συσκευή {device}"
+  en: "Ends {date} unless {device} comes online"
+  es: "Termina el {date} si {device} no se conecta antes"
+  es-419: "Termina el {date} si {device} no se conecta antes"
+  es-MX: "Termina el {date} si {device} no se conecta antes"
+  fa: "در {date} پایان می‌یابد، مگر آنکه {device} آنلاین شود"
+  fr: "Prend fin le {date} si {device} ne se connecte pas d’ici là"
+  he: "מסתיים ב-{date} אלא אם {device} יתחבר"
+  hi: "{device} ऑनलाइन न आया तो {date} को खत्म होगा"
+  id: "Berakhir {date} kecuali {device} online sebelum itu"
+  it: "Termina il {date} se {device} non torna online"
+  ja: "{device} がオンラインにならない場合、{date}に終了します"
+  ko: "{device}이(가) 온라인 상태가 되지 않으면 {date}에 종료됩니다"
+  nl: "Eindigt op {date}, tenzij {device} online komt"
+  pl: "Zakończy się {date}, chyba że {device} będzie online"
+  pt: "Termina em {date}, a menos que {device} fique online"
+  pt-BR: "Termina em {date}, a menos que {device} fique online"
+  pt-PT: "Termina em {date}, a menos que {device} fique online"
+  ru: "Закончится {date}, если {device} не появится в сети"
+  sv: "Avslutas {date} om inte {device} kommer online"
+  sw: "Itaisha {date} isipokuwa {device} iingie mtandaoni"
+  th: "สิ้นสุด {date} เว้นแต่ {device} จะออนไลน์"
+  tr: "{device} çevrimiçi olmazsa {date} tarihinde sona erer"
+  uk: "Закінчиться {date}, якщо {device} не з’явиться в мережі"
+  vi: "Kết thúc vào {date} trừ khi {device} trực tuyến"
+  zh: "除非 {device} 上线，否则将于 {date} 终止"
+  zh-HK: "除非 {device} 上線，否則將於 {date} 終止"

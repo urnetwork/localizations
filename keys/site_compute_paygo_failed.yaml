@@ -1,11 +1,40 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. It is stopped until an invoice is paid."
 source: "An unpaid invoice has paused automatic credit."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "توقف الشحن التلقائي مؤقتًا بسبب فاتورة غير مدفوعة."
+  cs: "Automatický kredit pozastavila nezaplacená faktura."
   de: "Eine offene Rechnung hat die automatische Aufladung gestoppt."
+  el: "Ένα απλήρωτο τιμολόγιο έχει διακόψει την αυτόματη πίστωση."
   en: "An unpaid invoice has paused automatic credit."
   es: "Una factura pendiente ha pausado el crédito automático."
+  es-419: "Una factura pendiente pausó el crédito automático."
+  es-MX: "Una factura pendiente pausó el crédito automático."
+  fa: "یک صورت‌حساب پرداخت‌نشده اعتبار خودکار را متوقف کرده است."
+  fr: "Une facture impayée a suspendu le crédit automatique."
+  he: "חשבונית שלא שולמה השהתה את הקרדיט האוטומטי."
+  hi: "एक बकाया इनवॉइस ने ऑटोमैटिक क्रेडिट रोक दिया है।"
+  id: "Faktur yang belum dibayar menjeda kredit otomatis."
+  it: "Una fattura non pagata ha sospeso il credito automatico."
+  ja: "未払いの請求書があるため、自動クレジットは停止しています。"
+  ko: "미납 청구서가 있어 자동 크레딧이 일시 중지되었습니다."
+  nl: "Door een onbetaalde factuur is het automatische tegoed gepauzeerd."
+  pl: "Niezapłacona faktura wstrzymała automatyczne doładowania."
+  pt: "Uma fatura por pagar suspendeu o crédito automático."
+  pt-BR: "Uma fatura não paga pausou o crédito automático."
+  pt-PT: "Uma fatura por pagar suspendeu o crédito automático."
   ru: "Автопополнение приостановлено из-за неоплаченного счёта."
+  sv: "En obetald faktura har pausat automatisk kredit."
+  sw: "Ankara ambayo haijalipwa imesitisha salio la kiotomatiki."
+  th: "ใบแจ้งหนี้ที่ยังไม่ชำระทำให้เครดิตอัตโนมัติหยุดชั่วคราว"
+  tr: "Ödenmemiş bir fatura otomatik krediyi duraklattı."
+  uk: "Несплачений рахунок призупинив автоматичні нарахування."
+  vi: "Một hóa đơn chưa thanh toán đã tạm dừng tín dụng tự động."
   zh: "账单尚未支付，自动充值已暂停。"
+  zh-HK: "一張未付發票已令自動增值暫停。"

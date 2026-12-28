@@ -1,11 +1,16 @@
-description: "Account › Storage (ST4 in DESIGN-UI.md): the button that opens the editor of this device's cap on the store it holds."
+description: "Account > Storage: opens the page that sets the storage cap"
 source: "Change cap"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
-  ar: "تغيير الحد الأقصى"
+  ar: "تغيير الحد"
   cs: "Změnit limit"
-  de: "Obergrenze ändern"
+  de: "Limit ändern"
   el: "Αλλαγή ορίου"
   en: "Change cap"
   es: "Cambiar límite"
@@ -16,7 +21,7 @@ localizations:
   he: "שינוי התקרה"
   hi: "सीमा बदलें"
   id: "Ubah batas"
-  it: "Modifica limite"
+  it: "Cambia limite"
   ja: "上限を変更"
   ko: "한도 변경"
   nl: "Limiet wijzigen"
@@ -24,12 +29,12 @@ localizations:
   pt: "Alterar limite"
   pt-BR: "Alterar limite"
   pt-PT: "Alterar limite"
-  ru: "Изменить ограничение"
-  sv: "Ändra gränsen"
+  ru: "Изменить лимит"
+  sv: "Ändra tak"
   sw: "Badilisha kikomo"
   th: "เปลี่ยนขีดจำกัด"
   tr: "Sınırı değiştir"
-  uk: "Змінити обмеження"
-  vi: "Thay đổi giới hạn"
+  uk: "Змінити ліміт"
+  vi: "Đổi giới hạn"
   zh: "更改上限"
-  zh-HK: "更改上限"
+  zh-HK: "變更上限"

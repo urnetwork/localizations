@@ -1,10 +1,11 @@
-description: "Device list: the line above the list. A slot is one of the plan's concurrent connections (2 on the free plan); a connected device or hosted proxy takes one."
+description: "Device list: the line above the list. A slot is one of the plan's concurrent connections (4 on the free plan); a connected device or hosted proxy takes one."
 source: "Each connected device or proxy uses a slot of your plan. Remove one you no longer use to free its slot."
 platforms:
   - android
   - apple
-  - windows
   - linux
+  - site
+  - windows
 localizations:
   ar: "يستخدم كل جهاز أو وكيل متصل مكانًا من خطتك. أزل ما لم تعد تستخدمه لتحرير مكانه."
   cs: "Každé připojené zařízení nebo proxy zabírá jedno místo vašeho tarifu. Odeberte to, které už nepoužíváte, a uvolněte jeho místo."

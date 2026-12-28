@@ -1,0 +1,43 @@
+description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. After “Continue without it” (storage_move_lost_go_on): the title over the list of folders that can’t be kept. {device} is the name of the lost device."
+source: "These folders from {device} can’t be kept"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "These folders from {device} can’t be kept"
+  ar: "لا يمكن الاحتفاظ بهذه المجلدات من {device}"
+  cs: "Tyto složky ze zařízení {device} nejde zachovat"
+  de: "Diese Ordner von {device} können nicht behalten werden"
+  el: "Αυτοί οι φάκελοι από τη συσκευή {device} δεν μπορούν να διατηρηθούν"
+  es: "Estas carpetas de {device} no se pueden conservar"
+  es-419: "Estas carpetas de {device} no se pueden conservar"
+  es-MX: "Estas carpetas de {device} no se pueden conservar"
+  fa: "این پوشه‌های {device} را نمی‌توان نگه داشت"
+  fr: "Ces dossiers de {device} ne peuvent pas être conservés"
+  he: "אי אפשר לשמור את התיקיות האלה מהמכשיר {device}"
+  hi: "{device} के ये फ़ोल्डर रखे नहीं जा सकते"
+  id: "Folder-folder dari {device} ini tidak bisa disimpan"
+  it: "Queste cartelle di {device} non si possono conservare"
+  ja: "{device} のこれらのフォルダは残せません"
+  ko: "{device}의 다음 폴더는 보관할 수 없습니다"
+  nl: "Deze mappen van {device} kunnen niet worden bewaard"
+  pl: "Tych folderów z urządzenia {device} nie można zachować"
+  pt: "Estas pastas de {device} não podem ser mantidas"
+  pt-BR: "Estas pastas de {device} não podem ser mantidas"
+  pt-PT: "Estas pastas de {device} não podem ser mantidas"
+  ru: "Эти папки с устройства {device} сохранить нельзя"
+  sv: "De här mapparna från {device} kan inte behållas"
+  sw: "Folda hizi kutoka {device} haziwezi kubaki"
+  th: "เก็บโฟลเดอร์เหล่านี้จาก {device} ไว้ไม่ได้"
+  tr: "{device} cihazındaki bu klasörler korunamaz"
+  uk: "Ці папки з пристрою {device} зберегти не можна"
+  vi: "Không thể giữ lại các thư mục này từ {device}"
+  zh: "无法保留 {device} 上的这些文件夹"
+  zh-HK: "無法保留 {device} 上的這些資料夾"

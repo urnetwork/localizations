@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): what the deletion frees, before the person agrees. {size} is a size such as 12 MB."
+source: "Makes about {size} of room, about a day after it runs."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "يوفّر نحو {size} من المساحة، بعد يوم تقريبًا من تنفيذه."
+  cs: "Uvolní asi {size} místa, zhruba den po provedení."
+  de: "Schafft etwa {size} Platz, ungefähr einen Tag nach der Ausführung."
+  el: "Ελευθερώνει περίπου {size} χώρου, περίπου μία ημέρα αφού εκτελεστεί."
+  en: "Makes about {size} of room, about a day after it runs."
+  es: "Libera unos {size} de espacio, más o menos un día después de ejecutarse."
+  es-419: "Libera unos {size} de espacio, más o menos un día después de ejecutarse."
+  es-MX: "Libera unos {size} de espacio, más o menos un día después de ejecutarse."
+  fa: "حدود {size} فضا آزاد می‌کند، تقریباً یک روز پس از اجرا."
+  fr: "Libère environ {size}, à peu près un jour après son exécution."
+  he: "מפנה בערך {size}, כיום אחד אחרי הביצוע."
+  hi: "चलने के लगभग एक दिन बाद करीब {size} जगह खाली करता है।"
+  id: "Mengosongkan sekitar {size}, kira-kira sehari setelah dijalankan."
+  it: "Libera circa {size}, più o meno un giorno dopo l’esecuzione."
+  ja: "実行から約 1 日後に、約 {size} の空きができます。"
+  ko: "실행하고 약 하루 뒤에 약 {size}의 공간이 생깁니다."
+  nl: "Maakt ongeveer {size} ruimte vrij, ongeveer een dag nadat het is uitgevoerd."
+  pl: "Zwolni około {size} miejsca, mniej więcej dobę po wykonaniu."
+  pt: "Liberta cerca de {size}, mais ou menos um dia depois de ser executada."
+  pt-BR: "Libera cerca de {size}, mais ou menos um dia depois de ser executada."
+  pt-PT: "Liberta cerca de {size}, mais ou menos um dia depois de ser executada."
+  ru: "Освободит около {size} примерно через сутки после выполнения."
+  sv: "Frigör ungefär {size}, omkring ett dygn efter att den har körts."
+  sw: "Huachilia nafasi ya takribani {size}, siku moja hivi baada ya kutekelezwa."
+  th: "คืนพื้นที่ประมาณ {size} หลังดำเนินการแล้วราวหนึ่งวัน"
+  tr: "Çalıştıktan yaklaşık bir gün sonra yaklaşık {size} yer açar."
+  uk: "Звільнить близько {size} приблизно через добу після виконання."
+  vi: "Giải phóng khoảng {size}, chừng một ngày sau khi chạy."
+  zh: "执行约一天后，可释放约 {size} 空间。"
+  zh-HK: "執行約一天後，可釋放約 {size} 空間。"

@@ -2,6 +2,11 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Couldn’t deliver the unsubscribe request"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر إيصال طلب إلغاء الاشتراك"
   cs: "Žádost o zrušení odběru se nepodařilo doručit"

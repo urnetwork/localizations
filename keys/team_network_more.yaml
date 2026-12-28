@@ -1,7 +1,11 @@
-description: "Android, the Team page: under the list of the person's networks, which shows only the first ones."
+description: "Account > Team > the page to go to another network: under the list of the person's networks, which shows only the first ones."
 source: "You have more networks than are shown here."
 platforms:
   - android
+  - linux
+  - windows
+  - apple
+table: Sidecar
 localizations:
   ar: "لديك شبكات أخرى لا تظهر هنا."
   cs: "Máte další sítě, které tu nejsou vidět."

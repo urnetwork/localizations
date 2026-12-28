@@ -2,6 +2,11 @@ description: "Android Model providers and the charge summary on Compute balance.
 source: "Stopping {provider} moves your network’s calls to the other providers you set, or stops them."
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: provider
     type: string
@@ -19,7 +24,7 @@ localizations:
   he: "הפסקת השימוש ב־{provider} תעביר את הקריאות לחלופות שהגדרת או תעצור אותן."
   hi: "{provider} रोकने पर कॉल चुने गए दूसरे प्रदाताओं पर जाएँगे या रुक जाएँगे।"
   id: "Menghentikan {provider} mengalihkan panggilan ke penyedia lain pilihan Anda atau menghentikannya."
-  it: "Senza {provider} le chiamate passano agli altri fornitori scelti o si fermano."
+  it: "Senza {provider} le chiamate passano agli altri provider scelti o si fermano."
   ja: "{provider} を停止すると、呼び出しは設定した他の提供元に移るか停止します。"
   ko: "{provider} 사용을 중지하면 호출이 설정된 다른 제공업체로 이동하거나 중지됩니다."
   nl: "Zonder {provider} gaan oproepen naar je ingestelde alternatieven of stoppen ze."

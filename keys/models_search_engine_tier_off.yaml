@@ -1,0 +1,43 @@
+description: "Settings of the bot's models, the row that says which company web searches go to. Under a company whose privacy tier the person or their team turned off, so that no search goes to it. {tier} is that tier's name, as in 'Off while Not private is off'. 'Who can read your work' is the name of the page with the tiers' switches (model_tiers_title)."
+source: "Off while %@ is off. The setting is in Who can read your work."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: tier
+    type: string
+localizations:
+  ar: "متوقف ما دام «{tier}» متوقفًا. تجد الإعداد في «من يمكنه قراءة عملك»."
+  cs: "Vypnuto, dokud je vypnutá úroveň „{tier}“. Nastavení je na stránce „Kdo může číst vaši práci“."
+  de: "Aus, solange „{tier}“ aus ist. Die Einstellung steht unter „Wer deine Arbeit lesen kann“."
+  el: "Ανενεργό όσο το «{tier}» είναι ανενεργό. Η ρύθμιση βρίσκεται στη σελίδα «Ποιος μπορεί να διαβάσει την εργασία σας»."
+  en: "Off while {tier} is off. The setting is in Who can read your work."
+  es: "Desactivado mientras «{tier}» esté desactivado. El ajuste está en «Quién puede leer tu trabajo»."
+  es-419: "Desactivado mientras «{tier}» esté desactivado. El ajuste está en «Quién puede leer tu trabajo»."
+  es-MX: "Desactivado mientras «{tier}» esté desactivado. El ajuste está en «Quién puede leer tu trabajo»."
+  fa: "تا وقتی «{tier}» خاموش است، این هم خاموش است. این تنظیم در «چه کسی می‌تواند کار شما را بخواند» است."
+  fr: "Désactivé tant que « {tier} » est désactivé. Le réglage se trouve dans « Qui peut lire votre travail »."
+  he: "כבוי כל עוד ״{tier}״ כבוי. ההגדרה נמצאת בדף ״מי יכול לקרוא את העבודה שלך״."
+  hi: "जब तक “{tier}” बंद है, यह भी बंद है। यह सेटिंग “आपका काम कौन पढ़ सकता है” में है।"
+  id: "Nonaktif selama “{tier}” nonaktif. Setelannya ada di “Siapa yang dapat membaca pekerjaan Anda”."
+  it: "Disattivato finché «{tier}» è disattivato. L’impostazione è in «Chi può leggere il tuo lavoro»."
+  ja: "「{tier}」がオフの間はオフです。設定は「あなたの作業を読める相手」にあります。"
+  ko: "‘{tier}’ 등급이 꺼져 있는 동안 꺼져 있습니다. 설정은 ‘내 작업을 읽을 수 있는 대상’에 있습니다."
+  nl: "Uit zolang ‘{tier}’ uit staat. De instelling staat in ‘Wie je werk kan lezen’."
+  pl: "Wyłączone, dopóki poziom „{tier}” jest wyłączony. To ustawienie jest na stronie „Kto może czytać Twoją pracę”."
+  pt: "Desativado enquanto «{tier}» estiver desativado. A definição está em «Quem pode ler o seu trabalho»."
+  pt-BR: "Desativado enquanto “{tier}” estiver desativado. A configuração está em “Quem pode ler seu trabalho”."
+  pt-PT: "Desativado enquanto «{tier}» estiver desativado. A definição está em «Quem pode ler o seu trabalho»."
+  ru: "Отключено, пока отключён уровень «{tier}». Настройка находится на странице «Кто может читать вашу работу»."
+  sv: "Av så länge ”{tier}” är av. Inställningen finns i ”Vem som kan läsa ditt arbete”."
+  sw: "Imezimwa wakati “{tier}” imezimwa. Mpangilio huu uko kwenye “Nani anaweza kusoma kazi yako”."
+  th: "ปิดอยู่ตราบใดที่ “{tier}” ปิดอยู่ การตั้งค่านี้อยู่ใน “ใครอ่านงานของคุณได้บ้าง”"
+  tr: "“{tier}” kapalıyken bu da kapalıdır. Ayar, “İşinizi kimler okuyabilir” sayfasındadır."
+  uk: "Вимкнено, доки вимкнено рівень «{tier}». Налаштування — на сторінці «Хто може читати вашу роботу»."
+  vi: "Tắt khi “{tier}” đang tắt. Cài đặt này nằm trong “Ai có thể đọc công việc của bạn”."
+  zh: "“{tier}”关闭期间，此项也关闭。可在“谁能读到你的工作内容”中找到该设置。"
+  zh-HK: "「{tier}」關閉期間，此項也關閉。可在「誰能讀到你的工作內容」中找到該設定。"

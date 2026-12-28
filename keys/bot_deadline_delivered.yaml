@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. When the first pass became available."
 source: "Delivered at {time}"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: time
     type: string

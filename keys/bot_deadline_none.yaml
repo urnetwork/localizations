@@ -1,7 +1,12 @@
 description: "The Bot tab shows the run's deadline. A run without a deadline."
 source: "No deadline"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "بلا موعد نهائي"
   cs: "Bez termínu"

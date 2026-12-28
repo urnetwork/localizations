@@ -1,0 +1,42 @@
+description: "Sign-in through a Team’s own identity provider. The provider confirmed the person, and they have to sign in to their URnetwork account once, or make one. {team} is the Team’s name."
+source: "%@ confirmed your work account"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+placeholders:
+  - name: team
+    type: string
+localizations:
+  ar: "أكّد {team} حساب عملك"
+  cs: "{team} potvrdil váš pracovní účet"
+  de: "{team} hat dein Arbeitskonto bestätigt"
+  el: "Η ομάδα {team} επιβεβαίωσε τον λογαριασμό εργασίας σας"
+  en: "{team} confirmed your work account"
+  es: "{team} confirmó tu cuenta de trabajo"
+  es-419: "{team} confirmó tu cuenta de trabajo"
+  es-MX: "{team} confirmó tu cuenta de trabajo"
+  fa: "{team} حساب کاری شما را تأیید کرد"
+  fr: "{team} a confirmé votre compte professionnel"
+  he: "{team} אישר את חשבון העבודה שלך"
+  hi: "{team} ने आपके काम के खाते की पुष्टि की"
+  id: "{team} mengonfirmasi akun kerja Anda"
+  it: "{team} ha confermato il tuo account di lavoro"
+  ja: "{team} が仕事用アカウントを確認しました"
+  ko: "{team}에서 업무용 계정을 확인했습니다"
+  nl: "{team} heeft je werkaccount bevestigd"
+  pl: "{team}: potwierdzono Twoje konto służbowe"
+  pt: "{team} confirmou a sua conta de trabalho"
+  pt-BR: "{team} confirmou sua conta de trabalho"
+  pt-PT: "{team} confirmou a sua conta de trabalho"
+  ru: "{team}: ваша рабочая учётная запись подтверждена"
+  sv: "{team} bekräftade ditt arbetskonto"
+  sw: "{team} imethibitisha akaunti yako ya kazi"
+  th: "{team} ยืนยันบัญชีงานของคุณแล้ว"
+  tr: "{team} iş hesabınızı onayladı"
+  uk: "{team}: ваш робочий обліковий запис підтверджено"
+  vi: "{team} đã xác nhận tài khoản công việc của bạn"
+  zh: "{team} 已确认你的工作账户"
+  zh-HK: "{team} 已確認你的工作帳戶"

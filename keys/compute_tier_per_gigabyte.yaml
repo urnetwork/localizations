@@ -2,6 +2,11 @@ description: "Price per decimal gigabyte, used within the existing monthly price
 source: "{amount}/GB"
 platforms:
   - android
+  - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 placeholders:
   - name: amount
     type: string

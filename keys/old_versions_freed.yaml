@@ -1,0 +1,43 @@
+description: "Old versions of files (old_versions_title, Account > Storage): a deletion that ran, and the room it made. {size} is a size such as 12 MB."
+source: "{size} freed"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "توفّر {size}"
+  cs: "Uvolněno {size}"
+  de: "{size} frei geworden"
+  el: "Ελευθερώθηκαν {size}"
+  en: "{size} freed"
+  es: "{size} liberados"
+  es-419: "{size} liberados"
+  es-MX: "{size} liberados"
+  fa: "{size} آزاد شد"
+  fr: "{size} libérés"
+  he: "התפנו {size}"
+  hi: "{size} जगह खाली हुई"
+  id: "{size} dikosongkan"
+  it: "{size} liberati"
+  ja: "{size} を解放しました"
+  ko: "{size} 비워짐"
+  nl: "{size} vrijgemaakt"
+  pl: "Zwolniono {size}"
+  pt: "{size} libertados"
+  pt-BR: "{size} liberados"
+  pt-PT: "{size} libertados"
+  ru: "Освобождено {size}"
+  sv: "{size} frigjordes"
+  sw: "{size} zimeachiliwa"
+  th: "คืนพื้นที่แล้ว {size}"
+  tr: "{size} boşaltıldı"
+  uk: "Звільнено {size}"
+  vi: "Đã giải phóng {size}"
+  zh: "已释放 {size}"
+  zh-HK: "已釋放 {size}"

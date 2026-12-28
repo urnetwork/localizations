@@ -1,7 +1,12 @@
 description: "Android personal skill review, reach."
 source: "What an import can reach"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "ما يمكن للعنصر المستورد الوصول إليه"
   cs: "K čemu má import přístup"
@@ -21,7 +26,7 @@ localizations:
   ko: "가져온 항목의 접근 범위"
   nl: "Waar een import toegang toe heeft"
   pl: "Dostęp importowanego elementu"
-  pt: "O que uma importação pode acessar"
+  pt: "A que pode aceder uma importação"
   pt-BR: "O que uma importação pode acessar"
   pt-PT: "A que pode aceder uma importação"
   ru: "К чему получит доступ импортированный навык"

@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Mail addresses: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "عناوين البريد: {used} من {limit}."
+  cs: "E-mailové adresy: {used} z {limit}."
+  de: "E-Mail-Adressen: {used} von {limit}."
+  el: "Διευθύνσεις email: {used} από {limit}."
+  en: "Mail addresses: {used} of {limit}."
+  es: "Direcciones de correo: {used} de {limit}."
+  es-419: "Direcciones de correo: {used} de {limit}."
+  es-MX: "Direcciones de correo: {used} de {limit}."
+  fa: "نشانی‌های ایمیل: {used} از {limit}."
+  fr: "Adresses e-mail : {used} sur {limit}."
+  he: "כתובות דוא״ל: {used} מתוך {limit}."
+  hi: "ईमेल पते: {limit} में से {used}।"
+  id: "Alamat email: {used} dari {limit}."
+  it: "Indirizzi e-mail: {used} di {limit}."
+  ja: "メールアドレス：{limit}件中{used}件。"
+  ko: "메일 주소: {limit}개 중 {used}개."
+  nl: "E-mailadressen: {used} van {limit}."
+  pl: "Adresy e-mail: {used} z {limit}."
+  pt: "Endereços de e-mail: {used} de {limit}."
+  pt-BR: "Endereços de e-mail: {used} de {limit}."
+  pt-PT: "Endereços de e-mail: {used} de {limit}."
+  ru: "Почтовые адреса: {used} из {limit}."
+  sv: "E-postadresser: {used} av {limit}."
+  sw: "Anwani za barua pepe: {used} kati ya {limit}."
+  th: "ที่อยู่อีเมล: {used} จาก {limit}"
+  tr: "E-posta adresleri: {used} / {limit}."
+  uk: "Поштові адреси: {used} з {limit}."
+  vi: "Địa chỉ email: {used} trên {limit}."
+  zh: "邮箱地址：{used}/{limit}。"
+  zh-HK: "電郵地址：{used}/{limit}。"

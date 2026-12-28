@@ -2,6 +2,11 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Bulk mail"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "بريد جماعي"
   cs: "Hromadná pošta"

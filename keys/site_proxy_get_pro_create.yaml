@@ -1,0 +1,14 @@
+description: "ur.io create-proxy flow: the create button's label for an account on the free plan that picked a type the free plan does not create (site_proxy_type_pro_note); it opens the Pro purchase and then creates the proxy. {type} is the picked protocol's name, SOCKS5, WireGuard or OpenVPN, inserted as it is: never translate it. Get Pro is the site's Get Pro (site_pay_sheet_title). English approved by the owner 2026-12-21."
+source: "Get Pro and create {type} proxy"
+platforms:
+  - site
+placeholders:
+  - name: type
+    type: string
+localizations:
+  en: "Get Pro and create {type} proxy"
+  ar: "احصل على Pro وأنشئ وكيل {type}"
+  de: "Pro holen und {type}-Proxy erstellen"
+  es: "Obtener Pro y crear proxy {type}"
+  ru: "Получить Pro и создать прокси {type}"
+  zh: "获取 Pro 并创建 {type} 代理"

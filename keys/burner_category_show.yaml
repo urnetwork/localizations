@@ -1,7 +1,12 @@
 description: "Burner categories (B6 in DESIGN-UI.md). The label or status reads Show"
 source: "Show"
 platforms:
+  - linux
   - android
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "إظهار"
   cs: "Ukázat"

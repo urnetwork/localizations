@@ -1,7 +1,12 @@
 description: "Android Programs, T13 through T18. Goal"
 source: "Goal"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الهدف"
   cs: "Cíl"

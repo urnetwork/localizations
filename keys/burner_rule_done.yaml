@@ -1,0 +1,112 @@
+description: "Rules in Burner's Mail tools (B18 in DESIGN-UI.md). Burner, a product name, is the app's private email and password manager. On a rule: how many lists it left so far. A tap opens them in the history."
+source: "Unsubscribed from {count} lists"
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لم يُلغَ أي اشتراك بعد"
+    one: "أُلغي الاشتراك في قائمة واحدة"
+    two: "أُلغي الاشتراك في قائمتين"
+    few: "أُلغي الاشتراك في {count} قوائم"
+    many: "أُلغي الاشتراك في {count} قائمة"
+    other: "أُلغي الاشتراك في {count} قائمة"
+  cs:
+    one: "Odběr zrušen u {count} seznamu"
+    few: "Odběr zrušen u {count} seznamů"
+    many: "Odběr zrušen u {count} seznamu"
+    other: "Odběr zrušen u {count} seznamů"
+  de:
+    one: "Von {count} Verteiler abgemeldet"
+    other: "Von {count} Verteilern abgemeldet"
+  el:
+    one: "Κατάργηση εγγραφής από {count} λίστα"
+    other: "Κατάργηση εγγραφής από {count} λίστες"
+  en:
+    one: "Unsubscribed from {count} list"
+    other: "Unsubscribed from {count} lists"
+  es:
+    one: "Suscripción cancelada en {count} lista"
+    other: "Suscripción cancelada en {count} listas"
+  es-419:
+    one: "Suscripción cancelada en {count} lista"
+    other: "Suscripción cancelada en {count} listas"
+  es-MX:
+    one: "Suscripción cancelada en {count} lista"
+    other: "Suscripción cancelada en {count} listas"
+  fa:
+    one: "اشتراک {count} فهرست لغو شد"
+    other: "اشتراک {count} فهرست لغو شد"
+  fr:
+    one: "Désabonnement de {count} liste"
+    other: "Désabonnement de {count} listes"
+  he:
+    one: "בוטל המינוי לרשימה אחת"
+    two: "בוטל המינוי ל־{count} רשימות"
+    many: "בוטל המינוי ל־{count} רשימות"
+    other: "בוטל המינוי ל־{count} רשימות"
+  hi:
+    one: "{count} सूची की सदस्यता रद्द हुई"
+    other: "{count} सूचियों की सदस्यता रद्द हुई"
+  id:
+    other: "Berhenti berlangganan dari {count} milis"
+  it:
+    one: "Iscrizione annullata a {count} lista"
+    other: "Iscrizione annullata a {count} liste"
+  ja:
+    other: "{count} 件のリストを登録解除済み"
+  ko:
+    other: "목록 {count}개 구독 취소됨"
+  nl:
+    one: "Afgemeld bij {count} lijst"
+    other: "Afgemeld bij {count} lijsten"
+  pl:
+    one: "Wypisano z {count} listy"
+    few: "Wypisano z {count} list"
+    many: "Wypisano z {count} list"
+    other: "Wypisano z {count} listy"
+  pt:
+    one: "Subscrição cancelada em {count} lista"
+    other: "Subscrição cancelada em {count} listas"
+  pt-BR:
+    one: "Inscrição cancelada em {count} lista"
+    other: "Inscrição cancelada em {count} listas"
+  pt-PT:
+    one: "Subscrição cancelada em {count} lista"
+    other: "Subscrição cancelada em {count} listas"
+  ru:
+    one: "Подписка отменена на {count} рассылку"
+    few: "Подписка отменена на {count} рассылки"
+    many: "Подписка отменена на {count} рассылок"
+    other: "Подписка отменена на {count} рассылки"
+  sv:
+    one: "Prenumerationen avslutad på {count} lista"
+    other: "Prenumerationen avslutad på {count} listor"
+  sw:
+    one: "Umeondolewa kwenye orodha {count}"
+    other: "Umeondolewa kwenye orodha {count}"
+  th:
+    other: "ยกเลิกการรับข่าวสารแล้ว {count} รายชื่อ"
+  tr:
+    one: "{count} listenin aboneliği iptal edildi"
+    other: "{count} listenin aboneliği iptal edildi"
+  uk:
+    one: "Підписку скасовано на {count} розсилку"
+    few: "Підписку скасовано на {count} розсилки"
+    many: "Підписку скасовано на {count} розсилок"
+    other: "Підписку скасовано на {count} розсилки"
+  vi:
+    other: "Đã hủy đăng ký {count} danh sách"
+  zh:
+    other: "已退订 {count} 个列表"
+  zh-HK:
+    other: "已取消訂閱 {count} 個清單"

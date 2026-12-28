@@ -1,0 +1,43 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add). Under calendar_add_key_title. {host} is the server’s name."
+source: "Compare it with the key of {host}. Go on only if they are the same."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: host
+    type: string
+localizations:
+  ar: "قارنه بمفتاح {host}. لا تتابع إلا إذا كانا متطابقين."
+  cs: "Porovnejte ho s klíčem serveru {host}. Pokračujte, jen pokud jsou stejné."
+  de: "Vergleiche ihn mit dem Schlüssel von {host}. Mach nur weiter, wenn beide gleich sind."
+  el: "Συγκρίνετέ το με το κλειδί του {host}. Συνεχίστε μόνο αν είναι ίδια."
+  en: "Compare it with the key of {host}. Go on only if they are the same."
+  es: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  es-419: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  es-MX: "Compárala con la clave de {host}. Continúa solo si son iguales."
+  fa: "آن را با کلید {host} مقایسه کنید. فقط اگر یکسان هستند ادامه دهید."
+  fr: "Comparez-la avec la clé de {host}. Ne continuez que si elles sont identiques."
+  he: "השוו אותו למפתח של {host}. המשיכו רק אם הם זהים."
+  hi: "इसकी तुलना {host} की कुंजी से करें। दोनों एक जैसी हों तभी आगे बढ़ें।"
+  id: "Bandingkan dengan kunci {host}. Lanjutkan hanya jika keduanya sama."
+  it: "Confrontala con la chiave di {host}. Continua solo se sono uguali."
+  ja: "{host} の鍵と比べてください。同じ場合にだけ続けてください。"
+  ko: "{host}의 키와 비교하세요. 같을 때만 계속하세요."
+  nl: "Vergelijk hem met de sleutel van {host}. Ga alleen verder als ze hetzelfde zijn."
+  pl: "Porównaj go z kluczem serwera {host}. Kontynuuj tylko wtedy, gdy są takie same."
+  pt: "Compare-a com a chave de {host}. Continue apenas se forem iguais."
+  pt-BR: "Compare com a chave de {host}. Continue só se forem iguais."
+  pt-PT: "Compare-a com a chave de {host}. Continue apenas se forem iguais."
+  ru: "Сравните его с ключом {host}. Продолжайте, только если они совпадают."
+  sv: "Jämför den med nyckeln för {host}. Fortsätt bara om de är likadana."
+  sw: "Ulinganishe na ufunguo wa {host}. Endelea tu ikiwa zinafanana."
+  th: "เปรียบเทียบกับคีย์ของ {host} ดำเนินการต่อเมื่อเหมือนกันเท่านั้น"
+  tr: "Bunu {host} anahtarıyla karşılaştırın. Yalnızca aynılarsa devam edin."
+  uk: "Порівняйте його з ключем {host}. Продовжуйте, лише якщо вони однакові."
+  vi: "Hãy so sánh với khóa của {host}. Chỉ tiếp tục nếu hai khóa giống nhau."
+  zh: "请将它与 {host} 的密钥进行比较。只有两者相同时才能继续。"
+  zh-HK: "請將它與 {host} 的金鑰比較。只有兩者相同時才繼續。"

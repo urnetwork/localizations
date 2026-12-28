@@ -1,7 +1,12 @@
 description: "Program refinement, T14. Refine runs"
 source: "Refine runs"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تحسين عمليات التشغيل"
   cs: "Vylepšovat běhy"

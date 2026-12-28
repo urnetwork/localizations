@@ -2,6 +2,11 @@ description: "Account > Settings: the row, and the title of the screen it opens,
 source: "Rate URnetwork"
 platforms:
   - android
+  - linux
+  - apple
+  - windows
+  - site
+table: Sidecar
 localizations:
   ar: "قيّم URnetwork"
   cs: "Ohodnoťte URnetwork"
@@ -28,7 +33,7 @@ localizations:
   sv: "Betygsätt URnetwork"
   sw: "Kadiria URnetwork"
   th: "ให้คะแนน URnetwork"
-  tr: "URnetwork'ü değerlendirin"
+  tr: "URnetwork’ü değerlendirin"
   uk: "Оцініть URnetwork"
   vi: "Đánh giá URnetwork"
   zh: "为 URnetwork 评分"

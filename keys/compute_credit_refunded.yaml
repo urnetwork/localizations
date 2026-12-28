@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network's prepaid balance in US dollars for AI models, enclaves and web search. Under one line: this much of that credit was paid back to the card. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} refunded"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "استُرد {amount}"
+  cs: "Vráceno {amount}"
+  de: "{amount} erstattet"
+  el: "Επιστράφηκαν {amount}"
+  en: "{amount} refunded"
+  es: "{amount} reembolsados"
+  es-419: "{amount} reembolsados"
+  es-MX: "{amount} reembolsados"
+  fa: "{amount} بازپرداخت شد"
+  fr: "{amount} remboursés"
+  he: "{amount} הוחזרו"
+  hi: "{amount} रिफ़ंड किया गया"
+  id: "{amount} dikembalikan"
+  it: "{amount} rimborsati"
+  ja: "{amount} を返金済み"
+  ko: "{amount} 환불됨"
+  nl: "{amount} terugbetaald"
+  pl: "Zwrócono {amount}"
+  pt: "{amount} reembolsados"
+  pt-BR: "{amount} reembolsados"
+  pt-PT: "{amount} reembolsados"
+  ru: "Возвращено: {amount}"
+  sv: "{amount} återbetalt"
+  sw: "{amount} imerejeshwa"
+  th: "คืนเงินแล้ว {amount}"
+  tr: "{amount} iade edildi"
+  uk: "Повернено: {amount}"
+  vi: "Đã hoàn {amount}"
+  zh: "已退款 {amount}"
+  zh-HK: "已退款 {amount}"

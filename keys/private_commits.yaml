@@ -1,0 +1,40 @@
+description: "Redacting a password, key or other text (T39, Settings > Privacy): beside Redact before the person decides, and after it is redacted. A commit is a git commit, whose history a redaction never rewrites."
+source: "Commits aren’t changed. If this text is in one, change the password or key."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "لا تتغير الإيداعات. إذا كان هذا النص في أحدها، فغيّر كلمة المرور أو المفتاح."
+  cs: "Commity se nemění. Pokud je tento text v některém z nich, změňte heslo nebo klíč."
+  de: "Commits werden nicht geändert. Steht dieser Text in einem, ändere das Passwort oder den Schlüssel."
+  el: "Τα commits δεν αλλάζουν. Αν αυτό το κείμενο υπάρχει σε κάποιο, αλλάξτε τον κωδικό ή το κλειδί."
+  en: "Commits aren’t changed. If this text is in one, change the password or key."
+  es: "Los commits no cambian. Si este texto está en alguno, cambia la contraseña o la clave."
+  es-419: "Los commits no cambian. Si este texto está en alguno, cambia la contraseña o la clave."
+  es-MX: "Los commits no cambian. Si este texto está en alguno, cambia la contraseña o la clave."
+  fa: "کامیت‌ها تغییر نمی‌کنند. اگر این متن در یکی از آن‌هاست، گذرواژه یا کلید را عوض کنید."
+  fr: "Les commits ne sont pas modifiés. Si ce texte figure dans l’un d’eux, changez le mot de passe ou la clé."
+  he: "הקומיטים לא משתנים. אם הטקסט הזה נמצא באחד מהם, יש להחליף את הסיסמה או את המפתח."
+  hi: "कमिट नहीं बदलते। अगर यह टेक्स्ट किसी कमिट में है, तो पासवर्ड या कुंजी बदलें।"
+  id: "Commit tidak diubah. Jika teks ini ada di salah satunya, ganti kata sandi atau kuncinya."
+  it: "I commit non vengono modificati. Se questo testo è in uno di essi, cambia la password o la chiave."
+  ja: "コミットは変更されません。この文字列がコミットに含まれている場合は、パスワードまたは鍵を変更してください。"
+  ko: "커밋은 변경되지 않습니다. 이 텍스트가 커밋에 있으면 비밀번호나 키를 변경하세요."
+  nl: "Commits veranderen niet. Staat deze tekst in een commit, wijzig dan het wachtwoord of de sleutel."
+  pl: "Commity się nie zmieniają. Jeśli ten tekst jest w którymś z nich, zmień hasło lub klucz."
+  pt: "Os commits não são alterados. Se este texto estiver num deles, altere a palavra-passe ou a chave."
+  pt-BR: "Os commits não são alterados. Se este texto estiver em um deles, troque a senha ou a chave."
+  pt-PT: "Os commits não são alterados. Se este texto estiver num deles, altere a palavra-passe ou a chave."
+  ru: "Коммиты не изменяются. Если этот текст есть в одном из них, смените пароль или ключ."
+  sv: "Commits ändras inte. Om texten finns i en av dem, byt lösenordet eller nyckeln."
+  sw: "Commit hazibadilishwi. Ikiwa maandishi haya yako kwenye mojawapo, badilisha nenosiri au ufunguo."
+  th: "คอมมิตจะไม่เปลี่ยนแปลง หากข้อความนี้อยู่ในคอมมิตใด โปรดเปลี่ยนรหัสผ่านหรือกุญแจ"
+  tr: "Commit’ler değişmez. Bu metin bir commit’te varsa parolayı veya anahtarı değiştirin."
+  uk: "Коміти не змінюються. Якщо цей текст є в одному з них, змініть пароль або ключ."
+  vi: "Commit không thay đổi. Nếu văn bản này nằm trong một commit, hãy đổi mật khẩu hoặc khóa."
+  zh: "Git 提交不会更改。如果其中包含此文本，请更改密码或密钥。"
+  zh-HK: "Git 提交不會更改。如果其中包含此文字，請更改密碼或金鑰。"

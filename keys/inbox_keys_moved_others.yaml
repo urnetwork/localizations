@@ -1,0 +1,16 @@
+description: "As inbox_keys_moved_waiting: another device can sign for it (SidecarInboxKeysOthers)."
+source: "Another device that manages it signs for what was moved into it, by itself, once it’s online. Until then, devices that start or join later can’t read what was moved."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "سيوقّع جهاز آخر يديره على ما نُقل إليه تلقائيًا عندما يتصل. وحتى ذلك الحين، لن تتمكن الأجهزة التي تبدأ أو تنضم لاحقًا من قراءة ما نُقل."
+  de: "Ein anderes Gerät, das es verwaltet, signiert von selbst für das, was hierher verschoben wurde, sobald es online ist. Bis dahin können Geräte, die später starten oder dazukommen, das Verschobene nicht lesen."
+  en: "Another device that manages it signs for what was moved into it, by itself, once it’s online. Until then, devices that start or join later can’t read what was moved."
+  es: "Otro dispositivo que lo administra firmará por sí solo lo que se movió a él cuando esté en línea. Hasta entonces, los dispositivos que se inicien o se unan más tarde no podrán leer lo que se movió."
+  ru: "Другое устройство, которое им управляет, само подпишет то, что было сюда перемещено, когда выйдет в сеть. До тех пор устройства, которые запустятся или присоединятся позже, не смогут прочитать перемещённое."
+  zh: "另一台管理它的设备上线后会自动为移入其中的内容签名。在此之前，以后启动或加入的设备无法读取移入的内容。"

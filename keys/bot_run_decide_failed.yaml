@@ -1,7 +1,8 @@
 description: "The Bot tab's run screen (T1 in DESIGN-UI.md): the person gives an AI agent on this device work to do and watches it happen, like a terminal. A red line above the message field: the person's Approve or Deny did not go through; the system's reason shows below it."
 source: "Your decision wasn’t taken"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لم يُعتمد قرارك"
   cs: "Vaše rozhodnutí nebylo přijato"

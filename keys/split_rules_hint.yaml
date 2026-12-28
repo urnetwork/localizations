@@ -1,10 +1,11 @@
 description: "A description of how to route traffic locally."
 description_auto: true
 source: "Tap traffic below to route it locally, bypassing the tunnel."
+deprecated:
+  - linux
 platforms:
   - android
   - apple
-  - linux
   - windows
 localizations:
   ar: "انقر على حركة المرور أدناه لتوجيهها محليًا وتجاوز النفق."

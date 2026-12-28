@@ -1,0 +1,14 @@
+description: "ur.io create-proxy flow: the note under the proxy-type picker (site_proxy_type) for an account on the free plan, when it picks a type the free plan does not create. {type} is the picked protocol's name, SOCKS5, WireGuard or OpenVPN, inserted as it is: never translate it. HTTPS is the one type the free plan creates. Keep HTTPS and UR Pro as they are. English approved by the owner 2026-12-21."
+source: "The free plan creates HTTPS hosted proxies. {type} proxies are part of UR Pro."
+platforms:
+  - site
+placeholders:
+  - name: type
+    type: string
+localizations:
+  en: "The free plan creates HTTPS hosted proxies. {type} proxies are part of UR Pro."
+  ar: "تُنشئ الخطة المجانية وكلاء HTTPS مستضافين. وكلاء {type} جزء من UR Pro."
+  de: "Der kostenlose Plan erstellt gehostete HTTPS-Proxys. {type}-Proxys sind Teil von UR Pro."
+  es: "El plan gratuito crea proxies alojados HTTPS. Los proxies {type} forman parte de UR Pro."
+  ru: "Бесплатный тариф создаёт размещённые прокси HTTPS. Прокси {type} входят в UR Pro."
+  zh: "免费方案可创建 HTTPS 托管代理。{type} 代理是 UR Pro 的一部分。"

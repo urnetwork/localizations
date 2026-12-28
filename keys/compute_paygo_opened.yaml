@@ -1,0 +1,39 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. After the button \"Set up in Stripe\": the card company Stripe’s page is open in the browser, and what is done there shows here once the person is back. It is not on yet."
+source: "Finish on Stripe’s page. This updates when you come back."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  ar: "أكمل العملية على صفحة Stripe. سيتم التحديث هنا عند عودتك."
+  cs: "Dokončete to na stránce Stripe. Až se vrátíte, tady se to aktualizuje."
+  de: "Schließe es auf der Seite von Stripe ab. Hier wird es aktualisiert, wenn du zurückkommst."
+  el: "Ολοκληρώστε στη σελίδα του Stripe. Εδώ θα ενημερωθεί όταν επιστρέψετε."
+  en: "Finish on Stripe’s page. This updates when you come back."
+  es: "Termina en la página de Stripe. Esto se actualiza cuando vuelvas."
+  es-419: "Termina en la página de Stripe. Esto se actualiza cuando vuelvas."
+  es-MX: "Termina en la página de Stripe. Esto se actualiza cuando vuelvas."
+  fa: "در صفحهٔ Stripe کار را تمام کنید. وقتی برگردید، اینجا به‌روز می‌شود."
+  fr: "Terminez sur la page de Stripe. Ceci sera à jour à votre retour."
+  he: "סיימו בעמוד של Stripe. כאן זה יתעדכן כשתחזרו."
+  hi: "Stripe के पेज पर पूरा करें। आपके लौटने पर यह अपडेट हो जाएगा।"
+  id: "Selesaikan di halaman Stripe. Ini diperbarui saat Anda kembali."
+  it: "Completa nella pagina di Stripe. Qui si aggiorna quando torni."
+  ja: "Stripe のページで完了してください。戻るとここが更新されます。"
+  ko: "Stripe 페이지에서 마치세요. 돌아오면 여기가 업데이트됩니다."
+  nl: "Rond het af op de pagina van Stripe. Dit wordt bijgewerkt als je terugkomt."
+  pl: "Dokończ na stronie Stripe. Po powrocie wszystko się zaktualizuje."
+  pt: "Termine na página da Stripe. Isto atualiza-se quando voltar."
+  pt-BR: "Termine na página da Stripe. Isto é atualizado quando você voltar."
+  pt-PT: "Termine na página da Stripe. Isto atualiza-se quando voltar."
+  ru: "Завершите на странице Stripe. Здесь всё обновится, когда вы вернётесь."
+  sv: "Slutför på Stripes sida. Det här uppdateras när du kommer tillbaka."
+  sw: "Kamilisha kwenye ukurasa wa Stripe. Hapa patasasishwa utakaporudi."
+  th: "ทำให้เสร็จในหน้าของ Stripe หน้านี้จะอัปเดตเมื่อคุณกลับมา"
+  tr: "Stripe sayfasında tamamlayın. Döndüğünüzde burası güncellenir."
+  uk: "Завершіть на сторінці Stripe. Тут усе оновиться, коли ви повернетеся."
+  vi: "Hãy hoàn tất trên trang của Stripe. Mục này sẽ cập nhật khi bạn quay lại."
+  zh: "请在 Stripe 页面上完成。你返回后，此处会更新。"
+  zh-HK: "請在 Stripe 頁面上完成。你返回後，此處會更新。"

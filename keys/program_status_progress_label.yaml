@@ -1,7 +1,8 @@
 description: "Android Programs (T13 in DESIGN-UI.md). Spoken progress introduction. {progress} is the localized progress and its available counts."
 source: "Progress: {progress}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: progress
     type: string

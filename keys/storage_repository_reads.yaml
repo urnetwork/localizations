@@ -1,0 +1,40 @@
+description: "Account > Storage, the part with the person's git repositories, where they make a new one (DESIGN.md 11.11). In a repository's row: this device can read it and not write to it."
+source: "This device can only read it"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "يمكن لهذا الجهاز قراءته فقط"
+  cs: "Toto zařízení ho může jen číst"
+  de: "Dieses Gerät kann es nur lesen"
+  el: "Αυτή η συσκευή μπορεί μόνο να το διαβάσει"
+  en: "This device can only read it"
+  es: "Este dispositivo solo puede leerlo"
+  es-419: "Este dispositivo solo puede leerlo"
+  es-MX: "Este dispositivo solo puede leerlo"
+  fa: "این دستگاه فقط می‌تواند آن را بخواند"
+  fr: "Cet appareil peut seulement le lire"
+  he: "המכשיר הזה יכול רק לקרוא אותו"
+  hi: "यह डिवाइस इसे सिर्फ़ पढ़ सकता है"
+  id: "Perangkat ini hanya dapat membacanya"
+  it: "Questo dispositivo può solo leggerlo"
+  ja: "このデバイスでは読み取りのみできます"
+  ko: "이 기기에서는 읽기만 가능합니다"
+  nl: "Dit apparaat kan het alleen lezen"
+  pl: "To urządzenie może je tylko odczytywać"
+  pt: "Este dispositivo só o pode ler"
+  pt-BR: "Este dispositivo só pode lê-lo"
+  pt-PT: "Este dispositivo só o pode ler"
+  ru: "Это устройство может только читать его"
+  sv: "Den här enheten kan bara läsa det"
+  sw: "Kifaa hiki kinaweza kuisoma tu"
+  th: "อุปกรณ์นี้อ่านได้อย่างเดียว"
+  tr: "Bu cihaz yalnızca okuyabilir"
+  uk: "Цей пристрій може лише читати його"
+  vi: "Thiết bị này chỉ có thể đọc kho"
+  zh: "此设备只能读取它"
+  zh-HK: "此裝置只能讀取它"

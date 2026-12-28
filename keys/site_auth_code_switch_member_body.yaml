@@ -1,0 +1,14 @@
+description: "ur.io: body of the switch-accounts prompt for a sign-in link of another member of the team this browser is signed in to. {network} is the team's network name, shown as typed."
+source: "This link signs in as another member of {network}."
+platforms:
+  - site
+placeholders:
+  - name: network
+    type: string
+localizations:
+  ar: "هذا الرابط يسجّل الدخول باسم عضو آخر في {network}."
+  de: "Dieser Link meldet ein anderes Mitglied von {network} an."
+  en: "This link signs in as another member of {network}."
+  es: "Este enlace inicia sesión como otro miembro de {network}."
+  ru: "Эта ссылка выполняет вход от имени другого участника сети {network}."
+  zh: "此链接将以 {network} 的另一位成员身份登录。"

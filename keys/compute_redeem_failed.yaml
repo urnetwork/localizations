@@ -1,13 +1,18 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A promotion code was not redeemed for another reason."
-source: "The code wasn't redeemed. Try again."
+source: "The code wasn’t redeemed. Try again."
 platforms:
   - android
+  - site
+  - windows
+  - linux
+  - apple
+table: Sidecar
 localizations:
   ar: "لم يُسترد الرمز. حاول مرة أخرى."
   cs: "Kód nebyl uplatněn. Zkuste to znovu."
   de: "Der Code wurde nicht eingelöst. Versuche es erneut."
   el: "Ο κωδικός δεν εξαργυρώθηκε. Δοκιμάστε ξανά."
-  en: "The code wasn't redeemed. Try again."
+  en: "The code wasn’t redeemed. Try again."
   es: "No se canjeó el código. Inténtalo de nuevo."
   es-419: "No se canjeó el código. Inténtalo de nuevo."
   es-MX: "No se canjeó el código. Inténtalo de nuevo."
@@ -28,7 +33,7 @@ localizations:
   sv: "Koden löstes inte in. Försök igen."
   sw: "Msimbo haukutumika. Jaribu tena."
   th: "แลกรหัสไม่สำเร็จ ลองอีกครั้ง"
-  tr: "Kod kullanılamadı. Tekrar dene."
+  tr: "Kod kullanılamadı. Tekrar deneyin."
   uk: "Код не активовано. Спробуйте ще раз."
   vi: "Chưa đổi được mã. Hãy thử lại."
   zh: "兑换码未能使用。请重试。"

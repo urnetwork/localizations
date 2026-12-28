@@ -1,0 +1,45 @@
+description: "Old versions of files (old_versions_title, Account > Storage): when the old versions that would be deleted were made. Both are dates."
+source: "From {oldest} to {newest}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: oldest
+    type: string
+  - name: newest
+    type: string
+localizations:
+  ar: "من {oldest} إلى {newest}"
+  cs: "Od {oldest} do {newest}"
+  de: "Von {oldest} bis {newest}"
+  el: "Από {oldest} έως {newest}"
+  en: "From {oldest} to {newest}"
+  es: "Del {oldest} al {newest}"
+  es-419: "Del {oldest} al {newest}"
+  es-MX: "Del {oldest} al {newest}"
+  fa: "از {oldest} تا {newest}"
+  fr: "Du {oldest} au {newest}"
+  he: "מ־{oldest} עד {newest}"
+  hi: "{oldest} से {newest} तक"
+  id: "Dari {oldest} sampai {newest}"
+  it: "Dal {oldest} al {newest}"
+  ja: "{oldest} から {newest} まで"
+  ko: "{oldest}부터 {newest}까지"
+  nl: "Van {oldest} tot {newest}"
+  pl: "Od {oldest} do {newest}"
+  pt: "De {oldest} a {newest}"
+  pt-BR: "De {oldest} a {newest}"
+  pt-PT: "De {oldest} a {newest}"
+  ru: "С {oldest} по {newest}"
+  sv: "Från {oldest} till {newest}"
+  sw: "Kuanzia {oldest} hadi {newest}"
+  th: "ตั้งแต่ {oldest} ถึง {newest}"
+  tr: "{oldest} ile {newest} arası"
+  uk: "Від {oldest} до {newest}"
+  vi: "Từ {oldest} đến {newest}"
+  zh: "从 {oldest} 到 {newest}"
+  zh-HK: "由 {oldest} 至 {newest}"

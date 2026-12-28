@@ -1,11 +1,40 @@
-description: "Account, compute billing"
+description: "The compute balance page (T7 in DESIGN-UI.md), under \"Pay as you go\", which charges the card a set amount each time a network’s prepaid balance in US dollars for AI models, enclaves and web search runs low. In the question whether to turn it off."
 source: "Turning this off stops new credits. You still pay for credits already added."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
+table: Sidecar
 localizations:
   ar: "يؤدي الإيقاف إلى منع الشحن الجديد. وتبقى المبالغ المضافة سابقًا مستحقة الدفع."
+  cs: "Po vypnutí se nový kredit nepřidává. Už přidaný kredit ještě zaplatíte."
   de: "Nach dem Ausschalten wird kein neues Guthaben aufgeladen. Bereits erfolgte Aufladungen werden noch abgerechnet."
+  el: "Αν το απενεργοποιήσετε, σταματούν οι νέες πιστώσεις. Όσες έχουν ήδη προστεθεί τις πληρώνετε κανονικά."
   en: "Turning this off stops new credits. You still pay for credits already added."
   es: "Al desactivarlo se detienen las recargas nuevas. Los créditos ya añadidos se siguen cobrando."
+  es-419: "Al desactivarlo se detienen las recargas nuevas. Los créditos ya agregados se siguen cobrando."
+  es-MX: "Al desactivarlo se detienen las recargas nuevas. Los créditos ya agregados se siguen cobrando."
+  fa: "با خاموش کردن آن، اعتبار تازه اضافه نمی‌شود. هزینهٔ اعتبارهایی را که قبلاً اضافه شده‌اند همچنان می‌پردازید."
+  fr: "La désactivation arrête les nouveaux crédits. Vous payez encore les crédits déjà ajoutés."
+  he: "כיבוי עוצר קרדיט חדש. על קרדיט שכבר נוסף עדיין משלמים."
+  hi: "इसे बंद करने पर नए क्रेडिट नहीं जुड़ते। जो क्रेडिट जुड़ चुके हैं, उनका भुगतान आपको फिर भी करना होगा।"
+  id: "Menonaktifkan ini menghentikan kredit baru. Anda tetap membayar kredit yang sudah ditambahkan."
+  it: "Se lo disattivi, non si aggiungono altri crediti. Paghi comunque quelli già aggiunti."
+  ja: "オフにすると新しいクレジットは追加されません。追加済みのクレジットの支払いは残ります。"
+  ko: "끄면 새 크레딧이 추가되지 않습니다. 이미 추가된 크레딧은 그대로 결제됩니다."
+  nl: "Als je dit uitschakelt, wordt er geen nieuw tegoed toegevoegd. Je betaalt nog wel voor tegoed dat al is toegevoegd."
+  pl: "Wyłączenie zatrzymuje nowe doładowania. Za środki już dodane nadal płacisz."
+  pt: "Desativar isto impede novos créditos. Continua a pagar os créditos já adicionados."
+  pt-BR: "Desativar isto interrompe novos créditos. Você ainda paga pelos créditos já adicionados."
+  pt-PT: "Desativar isto impede novos créditos. Continua a pagar os créditos já adicionados."
   ru: "Новые пополнения прекратятся. Уже начисленные средства останется оплатить."
+  sv: "Om du stänger av det här läggs inga nya krediter till. Du betalar fortfarande för krediter som redan har lagts till."
+  sw: "Kuzima hili kunasimamisha salio jipya. Bado unalipia salio ambalo tayari limeongezwa."
+  th: "การปิดรายการนี้จะหยุดเครดิตใหม่ คุณยังต้องจ่ายสำหรับเครดิตที่เพิ่มไปแล้ว"
+  tr: "Bunu kapatmak yeni kredileri durdurur. Zaten eklenmiş krediler için yine ödeme yaparsınız."
+  uk: "Вимкнення зупиняє нові нарахування. За вже додані кошти ви все одно платите."
+  vi: "Tắt mục này sẽ dừng tín dụng mới. Bạn vẫn phải trả cho tín dụng đã thêm."
   zh: "关闭后将停止新充值，已充值的额度仍须付款。"
+  zh-HK: "關閉此項會停止新的增值。你仍需支付已加入的額度。"

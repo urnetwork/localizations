@@ -2,6 +2,11 @@ description: "The Burner tab, in the five-tab app. Burner, a product name, is th
 source: "Couldn’t change the message."
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "تعذّر تغيير الرسالة."
   cs: "Zprávu se nepodařilo změnit."

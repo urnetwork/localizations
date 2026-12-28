@@ -2,6 +2,11 @@ description: "Android privacy settings and secure prompts. The prompt text."
 source: "Your agent requests private input"
 platforms:
   - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
 localizations:
   ar: "يطلب وكيلك إدخال بيانات خاصة"
   cs: "Agent žádá o soukromé údaje"
@@ -28,8 +33,8 @@ localizations:
   sv: "Din agent ber om privata uppgifter"
   sw: "Wakala wako anaomba taarifa za faragha"
   th: "เอเจนต์ของคุณขอให้ป้อนข้อมูลส่วนตัว"
-  tr: "Aracınız özel bilgi istiyor"
+  tr: "Ajanınız özel bilgi istiyor"
   uk: "Агент запитує приватні дані"
   vi: "Tác nhân yêu cầu bạn nhập thông tin riêng tư"
   zh: "你的智能体请求输入隐私信息"
-  zh-HK: "你的代理程式要求輸入私人資料"
+  zh-HK: "你的智能體要求輸入私人資料"

@@ -1,0 +1,43 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, such as demo.acme.ur.network. In the form, before a computer’s first certificate. Public lists of certificates name the network for good, and not the name that the person typed. network is a web address such as acme.ur.network."
+source: "{network} will stay in the public lists of certificates for good. The name before it isn’t listed."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: network
+    type: string
+localizations:
+  ar: "سيبقى {network} في قوائم الشهادات العامة نهائيًا. أما الاسم الذي يسبقه فلا يظهر فيها."
+  cs: "{network} zůstane ve veřejných seznamech certifikátů natrvalo. Název před ním v nich uveden není."
+  de: "{network} steht dann dauerhaft in den öffentlichen Listen der Zertifikate. Der Name davor wird nicht aufgeführt."
+  el: "{network}: θα μείνει για πάντα στις δημόσιες λίστες πιστοποιητικών. Το όνομα πριν από αυτό δεν αναγράφεται."
+  en: "{network} will stay in the public lists of certificates for good. The name before it isn’t listed."
+  es: "{network} quedará para siempre en las listas públicas de certificados. El nombre que va delante no aparece."
+  es-419: "{network} quedará para siempre en las listas públicas de certificados. El nombre que va delante no aparece."
+  es-MX: "{network} quedará para siempre en las listas públicas de certificados. El nombre que va delante no aparece."
+  fa: "{network} برای همیشه در فهرست‌های عمومی گواهی‌ها می‌ماند. نام پیش از آن در فهرست نمی‌آید."
+  fr: "{network} restera définitivement dans les listes publiques de certificats. Le nom qui le précède n’y figure pas."
+  he: "{network} יישאר לתמיד ברשימות הציבוריות של אישורי האבטחה. השם שלפניו לא מופיע בהן."
+  hi: "{network} सर्टिफ़िकेट की सार्वजनिक सूचियों में हमेशा रहेगा। उससे पहले वाला नाम सूची में नहीं आता।"
+  id: "{network} akan tetap ada di daftar sertifikat publik untuk selamanya. Nama di depannya tidak dicantumkan."
+  it: "{network} resterà per sempre negli elenchi pubblici dei certificati. Il nome che lo precede non compare."
+  ja: "{network} は、証明書の公開リストに永久に残ります。その前に付く名前は載りません。"
+  ko: "{network}은(는) 공개 인증서 목록에 영구적으로 남습니다. 그 앞의 이름은 목록에 나오지 않습니다."
+  nl: "{network} blijft voorgoed in de openbare lijsten met certificaten staan. De naam ervoor wordt niet vermeld."
+  pl: "{network} pozostanie na publicznych listach certyfikatów na zawsze. Nazwy przed nią na nich nie ma."
+  pt: "{network} ficará para sempre nas listas públicas de certificados. O nome que vem antes não aparece nelas."
+  pt-BR: "{network} ficará para sempre nas listas públicas de certificados. O nome que vem antes não aparece nelas."
+  pt-PT: "{network} ficará para sempre nas listas públicas de certificados. O nome que vem antes não aparece nelas."
+  ru: "{network} навсегда останется в публичных списках сертификатов. Имя перед ним там не указывается."
+  sv: "{network} kommer att finnas kvar för gott i de offentliga certifikatlistorna. Namnet framför visas inte där."
+  sw: "{network} itabaki kwenye orodha za umma za vyeti daima. Jina lililo kabla yake haliorodheshwi."
+  th: "{network} จะอยู่ในรายการใบรับรองสาธารณะตลอดไป ส่วนชื่อที่อยู่ข้างหน้าจะไม่ปรากฏในรายการ"
+  tr: "{network}, herkese açık sertifika listelerinde kalıcı olarak yer alacak. Önündeki ad listelenmez."
+  uk: "{network} назавжди залишиться в публічних списках сертифікатів. Ім’я перед ним там не вказується."
+  vi: "{network} sẽ nằm vĩnh viễn trong danh sách chứng chỉ công khai. Tên đứng trước không được liệt kê."
+  zh: "{network} 将永久保留在公开的证书列表中。它前面的名称不会列出。"
+  zh-HK: "{network} 將永久保留在公開的憑證清單中。它前面的名稱不會列出。"

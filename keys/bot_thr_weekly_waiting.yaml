@@ -1,0 +1,112 @@
+description: "In the weekly notice of open work, whose title is agent_prefs_digest (T72 in DESIGN-UI.md): how many items have waited for the person for more than a week."
+source: "{count} waiting for over a week"
+platforms:
+  - android
+  - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "لا شيء ينتظر منذ أكثر من أسبوع"
+    one: "{count} ينتظر منذ أكثر من أسبوع"
+    two: "{count} ينتظران منذ أكثر من أسبوع"
+    few: "{count} تنتظر منذ أكثر من أسبوع"
+    many: "{count} تنتظر منذ أكثر من أسبوع"
+    other: "{count} تنتظر منذ أكثر من أسبوع"
+  cs:
+    one: "{count} čeká déle než týden"
+    few: "{count} čekají déle než týden"
+    many: "{count} čeká déle než týden"
+    other: "{count} čeká déle než týden"
+  de:
+    one: "{count} wartet seit über einer Woche"
+    other: "{count} warten seit über einer Woche"
+  el:
+    one: "{count} σε αναμονή πάνω από μία εβδομάδα"
+    other: "{count} σε αναμονή πάνω από μία εβδομάδα"
+  en:
+    one: "{count} waiting for over a week"
+    other: "{count} waiting for over a week"
+  es:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  es-419:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  es-MX:
+    one: "{count} en espera desde hace más de una semana"
+    other: "{count} en espera desde hace más de una semana"
+  fa:
+    one: "{count} مورد بیش از یک هفته در انتظار"
+    other: "{count} مورد بیش از یک هفته در انتظار"
+  fr:
+    one: "{count} en attente depuis plus d’une semaine"
+    other: "{count} en attente depuis plus d’une semaine"
+  he:
+    one: "אחד ממתין יותר משבוע"
+    two: "{count} ממתינים יותר משבוע"
+    many: "{count} ממתינים יותר משבוע"
+    other: "{count} ממתינים יותר משבוע"
+  hi:
+    one: "{count} एक हफ़्ते से ज़्यादा से इंतज़ार में"
+    other: "{count} एक हफ़्ते से ज़्यादा से इंतज़ार में"
+  id:
+    other: "{count} menunggu lebih dari seminggu"
+  it:
+    one: "{count} in attesa da più di una settimana"
+    other: "{count} in attesa da più di una settimana"
+  ja:
+    other: "{count} 件が 1 週間以上待っています"
+  ko:
+    other: "{count}개가 일주일 넘게 대기 중"
+  nl:
+    one: "{count} wacht al langer dan een week"
+    other: "{count} wachten al langer dan een week"
+  pl:
+    one: "{count} czeka ponad tydzień"
+    few: "{count} czekają ponad tydzień"
+    many: "{count} czeka ponad tydzień"
+    other: "{count} czeka ponad tydzień"
+  pt:
+    one: "{count} à espera há mais de uma semana"
+    other: "{count} à espera há mais de uma semana"
+  pt-BR:
+    one: "{count} esperando há mais de uma semana"
+    other: "{count} esperando há mais de uma semana"
+  pt-PT:
+    one: "{count} à espera há mais de uma semana"
+    other: "{count} à espera há mais de uma semana"
+  ru:
+    one: "{count} ждёт больше недели"
+    few: "{count} ждут больше недели"
+    many: "{count} ждут больше недели"
+    other: "{count} ждёт больше недели"
+  sv:
+    one: "{count} har väntat i över en vecka"
+    other: "{count} har väntat i över en vecka"
+  sw:
+    one: "{count} linasubiri kwa zaidi ya wiki"
+    other: "{count} yanasubiri kwa zaidi ya wiki"
+  th:
+    other: "รอมานานกว่าหนึ่งสัปดาห์ {count} รายการ"
+  tr:
+    one: "{count} öğe bir haftadan uzun süredir bekliyor"
+    other: "{count} öğe bir haftadan uzun süredir bekliyor"
+  uk:
+    one: "{count} чекає понад тиждень"
+    few: "{count} чекають понад тиждень"
+    many: "{count} чекають понад тиждень"
+    other: "{count} чекає понад тиждень"
+  vi:
+    other: "{count} mục chờ hơn một tuần"
+  zh:
+    other: "{count} 项已等待超过一周"
+  zh-HK:
+    other: "{count} 項已等候超過一星期"

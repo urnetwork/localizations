@@ -1,0 +1,14 @@
+description: "Bot tab, Left open: the review of one piece of work. Why it can't be merged yet: other work is merged into the same branch before it. {branch} is the branch's name."
+source: "Other work goes into {branch} first."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: branch
+    type: string
+localizations:
+  en: "Other work goes into {branch} first."

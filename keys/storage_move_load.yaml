@@ -1,0 +1,14 @@
+description: "ur.io only (ST7 in DESIGN-UI.md). In place of what the move does, before anything of it begins, and beside 'Resume' where a move stands still: this browser holds the storage, and the program that can move it is a download of its own. {size} is what it downloads. The button under it is 'Continue'. Nothing moves by it."
+source: "To move it, this browser first loads a larger version of URnetwork. That’s about {size}, once."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+localizations:
+  ar: "لنقله، يحمّل هذا المتصفح أولًا إصدارًا أكبر من URnetwork. يبلغ حجمه نحو {size}، ولمرة واحدة."
+  de: "Zum Verschieben lädt dieser Browser zuerst eine größere Version von URnetwork. Das sind einmalig etwa {size}."
+  en: "To move it, this browser first loads a larger version of URnetwork. That’s about {size}, once."
+  es: "Para moverlo, este navegador carga primero una versión más grande de URnetwork. Son unos {size}, una sola vez."
+  ru: "Для переноса браузер сначала загрузит более крупную версию URnetwork. Это примерно {size}, один раз."
+  zh: "要移动存储，此浏览器需先加载更大的 URnetwork 版本。大小约为 {size}，仅需一次。"

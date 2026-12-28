@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network’s prepaid balance in US dollars for AI models, enclaves and web search. In the question whether to give what is left of one credit back to the card it was paid with. What will happen. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} goes back to the card that paid for it. The card company decides when it shows there."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "يعود مبلغ {amount} إلى البطاقة التي دُفع بها. تحدّد شركة البطاقة وقت ظهوره فيها."
+  cs: "{amount} se vrátí na kartu, kterou se platilo. Kdy se tam částka objeví, určuje vydavatel karty."
+  de: "{amount} gehen zurück auf die Karte, mit der bezahlt wurde. Wann das dort erscheint, bestimmt die Kartenfirma."
+  el: "Το ποσό {amount} επιστρέφει στην κάρτα με την οποία πληρώθηκε. Το πότε θα εμφανιστεί εκεί το αποφασίζει η εταιρεία της κάρτας."
+  en: "{amount} goes back to the card that paid for it. The card company decides when it shows there."
+  es: "{amount} vuelven a la tarjeta con la que se pagó. La empresa de la tarjeta decide cuándo aparecen allí."
+  es-419: "{amount} vuelven a la tarjeta con la que se pagó. La empresa de la tarjeta decide cuándo aparecen allí."
+  es-MX: "{amount} vuelven a la tarjeta con la que se pagó. La empresa de la tarjeta decide cuándo aparecen allí."
+  fa: "{amount} به کارتی که با آن پرداخت شده برمی‌گردد. زمان نمایش آن را شرکت کارت تعیین می‌کند."
+  fr: "{amount} retournent sur la carte qui a servi à payer. L’émetteur de la carte décide du moment où ils y apparaissent."
+  he: "{amount} חוזרים לכרטיס ששולם בו. חברת הכרטיס קובעת מתי זה יופיע שם."
+  hi: "{amount} उसी कार्ड पर लौटते हैं जिससे भुगतान हुआ था। वहाँ ये कब दिखेंगे, यह कार्ड कंपनी तय करती है।"
+  id: "{amount} kembali ke kartu yang dipakai membayar. Perusahaan kartu menentukan kapan jumlah itu muncul di sana."
+  it: "{amount} tornano sulla carta con cui è stato pagato. La società della carta decide quando compaiono lì."
+  ja: "{amount} は支払いに使ったカードに戻ります。いつ表示されるかはカード会社が決めます。"
+  ko: "{amount}이(가) 결제한 카드로 돌아갑니다. 언제 표시될지는 카드사가 정합니다."
+  nl: "{amount} gaat terug naar de kaart waarmee het is betaald. De kaartmaatschappij bepaalt wanneer het daar zichtbaar is."
+  pl: "{amount} wróci na kartę, którą zapłacono. O tym, kiedy zwrot będzie tam widoczny, decyduje wydawca karty."
+  pt: "{amount} voltam para o cartão com que foi pago. A empresa do cartão decide quando aparece lá."
+  pt-BR: "{amount} voltam para o cartão usado no pagamento. A empresa do cartão decide quando o valor aparece lá."
+  pt-PT: "{amount} voltam para o cartão com que foi pago. A empresa do cartão decide quando aparece lá."
+  ru: "{amount} вернётся на карту, с которой была оплата. Когда возврат появится там, решает компания, выпустившая карту."
+  sv: "{amount} går tillbaka till kortet som betalningen gjordes med. Kortföretaget avgör när det syns där."
+  sw: "{amount} zinarudi kwenye kadi iliyotumika kulipa. Kampuni ya kadi huamua zitaonekana lini huko."
+  th: "{amount} จะคืนไปยังบัตรที่ใช้จ่าย บริษัทบัตรเป็นผู้กำหนดว่าจะแสดงที่นั่นเมื่อใด"
+  tr: "{amount}, ödemenin yapıldığı karta iade edilir. Orada ne zaman görüneceğine kart şirketi karar verir."
+  uk: "{amount} повернеться на картку, з якої було оплачено. Коли повернення з’явиться там, вирішує компанія, що випустила картку."
+  vi: "{amount} sẽ được trả về thẻ đã dùng để thanh toán. Công ty thẻ quyết định khi nào khoản này hiển thị ở đó."
+  zh: "{amount} 将退回到付款时使用的卡。何时显示由发卡公司决定。"
+  zh-HK: "{amount} 將退回到付款時使用的卡。何時顯示由發卡公司決定。"

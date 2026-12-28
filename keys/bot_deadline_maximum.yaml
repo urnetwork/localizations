@@ -2,6 +2,11 @@ description: "The Bot tab shows the run's deadline. The upper limit on an automa
 source: "Longest deadline an agent may propose"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "أطول مهلة يمكن للوكيل اقتراحها"
   cs: "Nejdelší lhůta, kterou může agent navrhnout"
@@ -28,8 +33,8 @@ localizations:
   sv: "Längsta tidsgräns en agent får föreslå"
   sw: "Muda mrefu zaidi ambao wakala anaweza kupendekeza"
   th: "กำหนดส่งนานที่สุดที่เอเจนต์เสนอได้"
-  tr: "Aracının önerebileceği en uzun süre"
+  tr: "Ajanın önerebileceği en uzun süre"
   uk: "Найдовший термін, який може запропонувати агент"
   vi: "Thời hạn dài nhất tác nhân có thể đề xuất"
   zh: "智能体可提议的最长期限"
-  zh-HK: "代理可建議的最長期限"
+  zh-HK: "智能體可建議的最長期限"

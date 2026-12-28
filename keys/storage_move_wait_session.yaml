@@ -1,0 +1,43 @@
+description: "On the second device. A session is a piece of work with an AI agent; {name} is its title."
+source: "This device changes over once this session is paused or finished: {name}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "ينتقل هذا الجهاز إلى التخزين الجديد عندما تتوقف هذه الجلسة مؤقتًا أو تنتهي: {name}"
+  cs: "Toto zařízení přejde na nové úložiště, až bude tato relace pozastavená nebo dokončená: {name}"
+  de: "Dieses Gerät wechselt, sobald diese Sitzung pausiert oder beendet ist: {name}"
+  el: "Αυτή η συσκευή περνά στον νέο χώρο αποθήκευσης μόλις τεθεί σε παύση ή ολοκληρωθεί αυτή η συνεδρία: {name}"
+  en: "This device changes over once this session is paused or finished: {name}"
+  es: "Este dispositivo pasará al nuevo almacenamiento cuando esta sesión esté en pausa o terminada: {name}"
+  es-419: "Este dispositivo pasará al nuevo almacenamiento cuando esta sesión esté en pausa o terminada: {name}"
+  es-MX: "Este dispositivo pasará al nuevo almacenamiento cuando esta sesión esté en pausa o terminada: {name}"
+  fa: "وقتی این نشست مکث یا تمام شود، این دستگاه به فضای ذخیره‌سازی جدید می‌رود: {name}"
+  fr: "Cet appareil bascule dès que cette session est en pause ou terminée : {name}"
+  he: "המכשיר הזה יעבור לאחסון החדש כשהסשן הזה יושהה או יסתיים: {name}"
+  hi: "यह सत्र रुकने या पूरा होने पर यह डिवाइस नए स्टोरेज पर चला जाएगा: {name}"
+  id: "Perangkat ini beralih setelah sesi ini dijeda atau selesai: {name}"
+  it: "Questo dispositivo passa al nuovo spazio quando questa sessione è in pausa o finita: {name}"
+  ja: "このセッションが一時停止または終了すると、このデバイスは切り替わります: {name}"
+  ko: "이 세션이 일시중지되거나 끝나면 이 기기가 전환됩니다: {name}"
+  nl: "Dit apparaat stapt over zodra deze sessie is gepauzeerd of afgerond: {name}"
+  pl: "To urządzenie przełączy się, gdy ta sesja będzie wstrzymana lub zakończona: {name}"
+  pt: "Este dispositivo faz a troca quando esta sessão estiver em pausa ou terminada: {name}"
+  pt-BR: "Este dispositivo faz a troca quando esta sessão estiver pausada ou concluída: {name}"
+  pt-PT: "Este dispositivo faz a troca quando esta sessão estiver em pausa ou terminada: {name}"
+  ru: "Это устройство перейдёт на новое хранилище, когда этот сеанс будет приостановлен или завершён: {name}"
+  sv: "Den här enheten byter till den nya lagringen när den här sessionen är pausad eller klar: {name}"
+  sw: "Kifaa hiki kitahamia kwenye hifadhi mpya kipindi hiki kikisitishwa au kikimalizika: {name}"
+  th: "อุปกรณ์นี้จะสลับเมื่อเซสชันนี้หยุดชั่วคราวหรือเสร็จสิ้น: {name}"
+  tr: "Bu oturum duraklatıldığında veya bittiğinde bu cihaz geçiş yapar: {name}"
+  uk: "Цей пристрій перейде на нове сховище, коли цей сеанс буде призупинено або завершено: {name}"
+  vi: "Thiết bị này sẽ chuyển đổi khi phiên này tạm dừng hoặc kết thúc: {name}"
+  zh: "此会话暂停或完成后，此设备就会切换：{name}"
+  zh-HK: "此工作階段暫停或完成後，此裝置就會切換：{name}"

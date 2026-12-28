@@ -1,7 +1,8 @@
 description: "The Bot tab shows the run's waits on the terminal and plan screens. Count of personal approvals or questions while other work continues."
 source: "{count} waiting on you"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: count
     type: int

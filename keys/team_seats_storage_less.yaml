@@ -1,0 +1,45 @@
+description: "A Team's seats, before the person agrees to fewer seats: what the seats that stay include. {date} is a date, such as 24 January, {size} a size such as 30 GB"
+source: "From {date} on, {size} of storage is included. If more is stored, the rest is paid from compute credits. Without credits, new mail and files aren’t accepted."
+platforms:
+  - android
+  - site
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+  - name: size
+    type: string
+localizations:
+  ar: "اعتبارًا من {date} تشمل الخطة {size} من مساحة التخزين. إذا خُزّن أكثر من ذلك، يُدفع الزائد من وحدات الحوسبة. ومن دون وحدات لا يُقبل بريد جديد ولا ملفات جديدة."
+  cs: "Od {date} je zahrnuto {size} úložiště. Je-li uloženo víc, platí se zbytek z výpočetních kreditů. Bez kreditů se nová pošta ani soubory nepřijímají."
+  de: "Ab {date} sind {size} Speicher enthalten. Ist mehr gespeichert, wird der Rest mit Rechenpunkten bezahlt. Ohne Rechenpunkte werden neue E-Mails und Dateien nicht angenommen."
+  el: "Από {date} περιλαμβάνονται {size} χώρου αποθήκευσης. Αν είναι αποθηκευμένα περισσότερα, τα υπόλοιπα πληρώνονται από τις μονάδες υπολογισμού. Χωρίς μονάδες, νέα μηνύματα και αρχεία δεν γίνονται δεκτά."
+  en: "From {date} on, {size} of storage is included. If more is stored, the rest is paid from compute credits. Without credits, new mail and files aren’t accepted."
+  es: "Desde el {date} se incluyen {size} de almacenamiento. Si hay más guardado, el resto se paga con créditos de cómputo. Sin créditos no se aceptan correos ni archivos nuevos."
+  es-419: "Desde el {date} se incluyen {size} de almacenamiento. Si hay más guardado, el resto se paga con créditos de cómputo. Sin créditos no se aceptan correos ni archivos nuevos."
+  es-MX: "Desde el {date} se incluyen {size} de almacenamiento. Si hay más guardado, el resto se paga con créditos de cómputo. Sin créditos no se aceptan correos ni archivos nuevos."
+  fa: "از {date}، {size} فضای ذخیره‌سازی شامل طرح است. اگر بیشتر ذخیره شده باشد، هزینهٔ بقیه از اعتبار پردازش پرداخت می‌شود. بدون اعتبار، ایمیل و فایل جدید پذیرفته نمی‌شود."
+  fr: "À partir du {date}, {size} de stockage sont inclus. Si vous stockez davantage, le reste est payé avec les crédits de calcul. Sans crédits, les nouveaux e-mails et fichiers ne sont pas acceptés."
+  he: "החל מ־{date} כלולים {size} של אחסון. אם שמור יותר מזה, השאר משולם מנקודות המחשוב. בלי נקודות, דואר וקבצים חדשים לא מתקבלים."
+  hi: "{date} से {size} स्टोरेज शामिल है। इससे ज़्यादा सहेजा हो, तो बाकी का भुगतान कंप्यूट क्रेडिट से होता है। क्रेडिट न होने पर नई मेल और फ़ाइलें स्वीकार नहीं होतीं।"
+  id: "Mulai {date}, penyimpanan yang disertakan adalah {size}. Jika yang tersimpan lebih banyak, sisanya dibayar dari kredit komputasi. Tanpa kredit, email dan file baru tidak diterima."
+  it: "Dal {date} sono inclusi {size} di spazio di archiviazione. Se c’è di più, il resto si paga con i crediti di calcolo. Senza crediti, nuovi messaggi e file non vengono accettati."
+  ja: "{date} から、含まれるストレージは {size} になります。それより多く保存している場合、超えた分はコンピューティングクレジットから支払われます。クレジットがないと、新しいメールとファイルは受け付けられません。"
+  ko: "{date}부터 저장 공간 {size}가 포함됩니다. 더 많이 저장되어 있으면 나머지는 컴퓨팅 크레딧으로 결제됩니다. 크레딧이 없으면 새 메일과 파일을 받지 않습니다."
+  nl: "Vanaf {date} is {size} opslag inbegrepen. Is er meer opgeslagen, dan wordt de rest betaald met rekencredits. Zonder credits worden nieuwe mail en bestanden niet aangenomen."
+  pl: "Od {date} plan obejmuje {size} miejsca na dane. Jeśli zapisano więcej, reszta jest opłacana z kredytów obliczeniowych. Bez kredytów nowa poczta i pliki nie są przyjmowane."
+  pt: "A partir de {date}, estão incluídos {size} de armazenamento. Se houver mais guardado, o resto é pago com créditos de computação. Sem créditos, não são aceites novos e-mails nem ficheiros."
+  pt-BR: "A partir de {date}, estão incluídos {size} de armazenamento. Se houver mais guardado, o resto é pago com créditos de computação. Sem créditos, novos e-mails e arquivos não são aceitos."
+  pt-PT: "A partir de {date}, estão incluídos {size} de armazenamento. Se houver mais guardado, o resto é pago com créditos de computação. Sem créditos, não são aceites novos e-mails nem ficheiros."
+  ru: "С {date} в план входит {size} хранилища. Если сохранено больше, остальное оплачивается вычислительными кредитами. Без кредитов новая почта и файлы не принимаются."
+  sv: "Från {date} ingår {size} lagring. Om mer är sparat betalas resten med beräkningskrediter. Utan krediter tas ny e-post och nya filer inte emot."
+  sw: "Kuanzia {date}, hifadhi ya {size} imejumuishwa. Ikiwa kilichohifadhiwa ni zaidi, kinachobaki hulipwa kwa vitengo vya ukokotoaji. Bila vitengo, barua pepe na faili mpya hazipokelewi."
+  th: "ตั้งแต่ {date} แพ็กเกจรวมพื้นที่เก็บข้อมูล {size} หากเก็บไว้มากกว่านั้น ส่วนที่เหลือจ่ายจากเครดิตประมวลผล หากไม่มีเครดิต จะไม่รับอีเมลและไฟล์ใหม่"
+  tr: "{date} tarihinden itibaren {size} depolama dahildir. Daha fazlası saklanıyorsa gerisi işlem kredilerinden ödenir. Kredi yoksa yeni posta ve dosyalar kabul edilmez."
+  uk: "З {date} до плану входить {size} сховища. Якщо збережено більше, решта оплачується обчислювальними кредитами. Без кредитів нова пошта й файли не приймаються."
+  vi: "Từ {date}, gói bao gồm {size} lưu trữ. Nếu đang lưu nhiều hơn, phần còn lại được trả bằng tín dụng điện toán. Khi không có tín dụng, thư và tệp mới sẽ không được nhận."
+  zh: "自 {date} 起，包含 {size} 存储空间。如果存储的内容更多，其余部分从计算点数中支付。没有点数时，不再接收新的邮件和文件。"
+  zh-HK: "由 {date} 起，包含 {size} 儲存空間。如果儲存的內容更多，其餘部分從運算點數中支付。沒有點數時，不再接收新的郵件和檔案。"

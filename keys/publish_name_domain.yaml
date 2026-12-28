@@ -1,0 +1,40 @@
+description: "Public names in Bridge (BR6 in DESIGN-UI.md). A person gives a program on a port of their own computer a public web address, here one on a domain of their own, such as www.example.com. In the form: the field that chooses which domain the address is on. Its choices are the network’s name at URnetwork and the person’s own domains."
+source: "Domain"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "النطاق"
+  cs: "Doména"
+  de: "Domain"
+  el: "Τομέας"
+  en: "Domain"
+  es: "Dominio"
+  es-419: "Dominio"
+  es-MX: "Dominio"
+  fa: "دامنه"
+  fr: "Domaine"
+  he: "דומיין"
+  hi: "डोमेन"
+  id: "Domain"
+  it: "Dominio"
+  ja: "ドメイン"
+  ko: "도메인"
+  nl: "Domein"
+  pl: "Domena"
+  pt: "Domínio"
+  pt-BR: "Domínio"
+  pt-PT: "Domínio"
+  ru: "Домен"
+  sv: "Domän"
+  sw: "Kikoa"
+  th: "โดเมน"
+  tr: "Alan adı"
+  uk: "Домен"
+  vi: "Tên miền"
+  zh: "域名"
+  zh-HK: "網域"

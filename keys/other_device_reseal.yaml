@@ -1,7 +1,12 @@
 description: "Android Settings L18 other-device revocation review. May hold a readable backup. Review this device too."
 source: "May hold a readable backup. Review this device too."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "قد يحتوي على نسخة احتياطية قابلة للقراءة. راجع هذا الجهاز أيضًا."
   cs: "Může obsahovat čitelnou zálohu. Zkontrolujte také toto zařízení."
@@ -21,7 +26,7 @@ localizations:
   ko: "읽을 수 있는 백업이 남아 있을 수 있습니다. 이 기기도 검토하세요."
   nl: "Bevat mogelijk een leesbare back-up. Controleer ook dit apparaat."
   pl: "Może zawierać kopię zapasową, którą można odczytać. Sprawdź także to urządzenie."
-  pt: "Pode conter uma cópia de segurança legível. Verifique este dispositivo também."
+  pt: "Pode conter uma cópia de segurança legível. Verifique também este dispositivo."
   pt-BR: "Pode conter uma cópia de segurança legível. Verifique este dispositivo também."
   pt-PT: "Pode conter uma cópia de segurança legível. Verifique também este dispositivo."
   ru: "Может содержать доступную для чтения резервную копию. Проверьте и это устройство."

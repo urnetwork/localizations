@@ -1,0 +1,40 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name, the first of a push that takes commits away on the git host (a forced push)."
+source: "This push replaces commits that the git host has now."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يستبدل هذا الدفع إيداعات موجودة الآن على خادم Git."
+  cs: "Tento push nahrazuje commity, které server Git teď má."
+  de: "Dieser Push ersetzt Commits, die der Git-Server jetzt hat."
+  el: "Αυτό το push αντικαθιστά commits που έχει τώρα ο διακομιστής Git."
+  en: "This push replaces commits that the git host has now."
+  es: "Este push reemplaza commits que el servidor de Git tiene ahora."
+  es-419: "Este push reemplaza commits que el servidor de Git tiene ahora."
+  es-MX: "Este push reemplaza commits que el servidor de Git tiene ahora."
+  fa: "این push کامیت‌هایی را که اکنون روی سرور Git هستند جایگزین می‌کند."
+  fr: "Ce push remplace des commits que le serveur Git a actuellement."
+  he: "הדחיפה הזאת מחליפה קומיטים שנמצאים עכשיו בשרת ה-Git."
+  hi: "यह push उन कमिट को बदल देता है जो अभी Git सर्वर पर हैं।"
+  id: "Push ini mengganti commit yang sekarang ada di server Git."
+  it: "Questo push sostituisce commit che il server Git ha adesso."
+  ja: "このプッシュは、Gitサーバーに今あるコミットを置き換えます。"
+  ko: "이 푸시는 Git 서버에 지금 있는 커밋을 대체합니다."
+  nl: "Deze push vervangt commits die de Git-server nu heeft."
+  pl: "Ten push zastępuje commity, które serwer Git ma teraz."
+  pt: "Este push substitui commits que o servidor Git tem agora."
+  pt-BR: "Este push substitui commits que o servidor Git tem agora."
+  pt-PT: "Este push substitui commits que o servidor Git tem agora."
+  ru: "Этот push заменяет коммиты, которые сейчас есть на сервере Git."
+  sv: "Den här pushen ersätter commits som Git-servern har nu."
+  sw: "Push hii inabadilisha commit ambazo seva ya Git inazo sasa."
+  th: "การพุชนี้แทนที่คอมมิตที่เซิร์ฟเวอร์ Git มีอยู่ตอนนี้"
+  tr: "Bu push, Git sunucusunda şu anda bulunan commit’leri değiştirir."
+  uk: "Цей push замінює коміти, які сервер Git має зараз."
+  vi: "Lần push này thay thế các commit mà máy chủ Git đang có."
+  zh: "此推送会替换 Git 服务器上现有的提交。"
+  zh-HK: "此推送會取代 Git 伺服器上現有的提交。"

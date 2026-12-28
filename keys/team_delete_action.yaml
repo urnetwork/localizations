@@ -2,6 +2,11 @@ description: "Android Account and Team deletion, A3. Delete Team"
 source: "Delete Team"
 platforms:
   - android
+  - site
+  - apple
+  - windows
+  - linux
+table: Sidecar
 localizations:
   ar: "حذف الفريق"
   cs: "Smazat tým"
@@ -21,7 +26,7 @@ localizations:
   ko: "팀 삭제"
   nl: "Team verwijderen"
   pl: "Usuń zespół"
-  pt: "Excluir equipe"
+  pt: "Apagar equipa"
   pt-BR: "Excluir equipe"
   pt-PT: "Apagar equipa"
   ru: "Удалить команду"

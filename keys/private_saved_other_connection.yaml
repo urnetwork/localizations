@@ -1,0 +1,16 @@
+description: "As private_saved_elsewhere, where the address is the same one but the way to it is another (another protocol or port). {name} is the value's name, {address} the address."
+source: "Your saved {name} is for another connection to {address} and isn’t used here."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: address
+    type: string
+localizations:
+  en: "Your saved {name} is for another connection to {address} and isn’t used here."

@@ -1,13 +1,18 @@
 description: "Bot thread review (T35 through T37). Runs reporting this problem · {count}. Number of distinct runs reporting this one problem."
 source: "Runs reporting this problem · {count}"
+deprecated:
+  - windows
 platforms:
   - android
   - linux
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: count
     type: int
 localizations:
-  ar: "عمليات التشغيل التي أبلغت عن هذه المشكلة · {count}"
+  ar: "عمليات التشغيل التي أبلغت عن هذه المشكلة: {count}"
   cs: "Počet běhů hlásících tento problém · {count}"
   de: "Läufe mit diesem Problem · {count}"
   el: "Εκτελέσεις που ανέφεραν το πρόβλημα · {count}"
@@ -15,7 +20,7 @@ localizations:
   es: "Ejecuciones que avisaron del problema · {count}"
   es-419: "Ejecuciones que avisaron del problema · {count}"
   es-MX: "Ejecuciones que avisaron del problema · {count}"
-  fa: "اجراهای گزارش‌دهندهٔ این مشکل · {count}"
+  fa: "اجراهای گزارش‌دهندهٔ این مشکل: {count}"
   fr: "Exécutions ayant signalé ce problème · {count}"
   he: "הרצות שדיווחו על הבעיה · {count}"
   hi: "इस समस्या की रिपोर्ट करने वाले रन · {count}"
@@ -25,7 +30,7 @@ localizations:
   ko: "이 문제를 보고한 실행 횟수 · {count}"
   nl: "Uitvoeringen die dit probleem meldden · {count}"
   pl: "Uruchomienia zgłaszające ten problem · {count}"
-  pt: "Execuções que informaram o problema · {count}"
+  pt: "Execuções que comunicaram o problema · {count}"
   pt-BR: "Execuções que informaram o problema · {count}"
   pt-PT: "Execuções que comunicaram o problema · {count}"
   ru: "Запуски, сообщившие об этой проблеме · {count}"

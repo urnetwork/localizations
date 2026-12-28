@@ -3,6 +3,10 @@ source: "Next run {time}"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: time
     type: string

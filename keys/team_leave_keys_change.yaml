@@ -1,0 +1,40 @@
+description: "Team, the sheet that opens from the row 'Leave the Team' (DESIGN-UI.md, TM1): a person ends their own membership of a Team. The Team's encryption keys are not changed yet when the person has left: an admin's device does that later."
+source: "The Team’s keys change once an admin confirms that you left."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "تتغيّر مفاتيح الفريق بعد أن يؤكد مشرف مغادرتك."
+  cs: "Klíče týmu se změní, jakmile správce potvrdí, že jste odešli."
+  de: "Die Schlüssel des Teams ändern sich, sobald ein Admin bestätigt, dass du das Team verlassen hast."
+  el: "Τα κλειδιά της ομάδας αλλάζουν μόλις ένας διαχειριστής επιβεβαιώσει ότι αποχωρήσατε."
+  en: "The Team’s keys change once an admin confirms that you left."
+  es: "Las claves del equipo cambian cuando un administrador confirma que te has ido."
+  es-419: "Las claves del equipo cambian cuando un administrador confirma que te fuiste."
+  es-MX: "Las claves del equipo cambian cuando un administrador confirma que te fuiste."
+  fa: "وقتی مدیری تأیید کند که تیم را ترک کرده‌اید، کلیدهای تیم تغییر می‌کنند."
+  fr: "Les clés de l’équipe changent dès qu’un administrateur confirme votre départ."
+  he: "מפתחות הצוות משתנים אחרי שמנהל מאשר שעזבתם."
+  hi: "जब कोई व्यवस्थापक पुष्टि करेगा कि आप चले गए हैं, तब टीम की कुंजियाँ बदलेंगी।"
+  id: "Kunci tim berubah setelah admin mengonfirmasi bahwa Anda keluar."
+  it: "Le chiavi del team cambiano quando un amministratore conferma che sei uscito."
+  ja: "あなたが離れたことを管理者が確認すると、チームの鍵が変わります。"
+  ko: "내가 나간 것을 관리자가 확인하면 팀의 키가 변경됩니다."
+  nl: "De sleutels van het team veranderen zodra een beheerder bevestigt dat je bent vertrokken."
+  pl: "Klucze zespołu zmienią się, gdy administrator potwierdzi Twoje odejście."
+  pt: "As chaves da equipa mudam assim que um administrador confirmar que saiu."
+  pt-BR: "As chaves da equipe mudam assim que um administrador confirmar que você saiu."
+  pt-PT: "As chaves da equipa mudam assim que um administrador confirmar que saiu."
+  ru: "Ключи команды сменятся, когда администратор подтвердит ваш уход."
+  sv: "Teamets nycklar ändras när en administratör har bekräftat att du har lämnat."
+  sw: "Funguo za timu hubadilika msimamizi akishathibitisha kwamba uliondoka."
+  th: "คีย์ของทีมจะเปลี่ยนเมื่อผู้ดูแลระบบยืนยันว่าคุณออกแล้ว"
+  tr: "Bir yönetici ayrıldığınızı onayladığında ekibin anahtarları değişir."
+  uk: "Ключі команди зміняться, коли адміністратор підтвердить, що ви пішли."
+  vi: "Khóa của nhóm sẽ thay đổi khi một quản trị viên xác nhận rằng bạn đã rời đi."
+  zh: "管理员确认你已离开后，团队的密钥就会更换。"
+  zh-HK: "管理員確認你已離開後，團隊的金鑰便會更換。"

@@ -1,0 +1,14 @@
+description: "Account > Plans (A6 and T61 in DESIGN-UI.md), where a person connects the AI subscriptions they already have with other companies, such as ChatGPT and Grok: after Disconnect, when the login was removed from this device and the company could not be reached or refused to end it, so that it still has the login on record. The account's settings are the ones at that company. {company} is the company's name, such as OpenAI."
+source: "The login is gone from this device, but {company} couldn’t be told. Also remove URnetwork in that account’s settings."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: company
+    type: string
+localizations:
+  en: "The login is gone from this device, but {company} couldn’t be told. Also remove URnetwork in that account’s settings."

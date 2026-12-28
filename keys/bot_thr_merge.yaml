@@ -3,6 +3,10 @@ source: "Merge and push"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "دمج ودفع"
   cs: "Sloučit a odeslat"
@@ -22,7 +26,7 @@ localizations:
   ko: "병합하고 푸시"
   nl: "Samenvoegen en pushen"
   pl: "Scal i wyślij"
-  pt: "Mesclar e enviar"
+  pt: "Intercalar e enviar"
   pt-BR: "Mesclar e enviar"
   pt-PT: "Intercalar e enviar"
   ru: "Объединить и отправить"

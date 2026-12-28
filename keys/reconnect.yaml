@@ -1,8 +1,11 @@
 description: "Call to action"
 source: "Reconnect"
 platforms:
+  - linux
   - android
   - apple
+  - windows
+  - site
 localizations:
   ar: "إعادة الاتصال"
   cs: "Znovu připojit"

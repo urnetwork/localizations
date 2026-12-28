@@ -3,6 +3,10 @@ source: "{count} changes waiting for {holder}"
 platforms:
   - android
   - linux
+  - site
+  - windows
+  - apple
+table: Sidecar
 placeholders:
   - name: count
     type: int

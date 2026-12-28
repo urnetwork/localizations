@@ -1,0 +1,40 @@
+description: "Burner's settings (B21 in DESIGN-UI.md). Under the question 'Turn off mail for the whole network?', after what it does to the addresses: messages that somebody wrote and that no computer has sent yet. 'Outbox' is the page that lists them, and 'take them back' means that they are not sent. It promises nothing of when they go."
+source: "Messages that haven’t gone out yet stay in each person’s Outbox, where they can take them back."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+localizations:
+  ar: "الرسائل التي لم تُرسل بعد تبقى في صندوق الصادر لدى كل شخص، ويمكنه استرجاعها من هناك."
+  cs: "Zprávy, které ještě neodešly, zůstanou každému v části K odeslání, odkud si je může vzít zpět."
+  de: "Nachrichten, die noch nicht verschickt sind, bleiben im Postausgang der jeweiligen Person. Dort kann sie sie zurückholen."
+  el: "Τα μηνύματα που δεν έχουν φύγει ακόμη μένουν στα Εξερχόμενα κάθε ατόμου, που μπορεί να τα πάρει πίσω από εκεί."
+  en: "Messages that haven’t gone out yet stay in each person’s Outbox, where they can take them back."
+  es: "Los mensajes que aún no han salido se quedan en la Bandeja de salida de cada persona, que puede retirarlos allí."
+  es-419: "Los mensajes que aún no salieron se quedan en la Bandeja de salida de cada persona, que puede retirarlos allí."
+  es-MX: "Los mensajes que aún no salieron se quedan en la Bandeja de salida de cada persona, que puede retirarlos allí."
+  fa: "پیام‌هایی که هنوز بیرون نرفته‌اند در صندوق خروجی هر شخص می‌مانند و او می‌تواند آن‌ها را از آنجا پس بگیرد."
+  fr: "Les messages qui ne sont pas encore partis restent dans la Boîte d’envoi de chaque personne, qui peut les reprendre."
+  he: "הודעות שעדיין לא יצאו נשארות בדואר היוצא של כל אחד, ומשם אפשר להחזיר אותן."
+  hi: "जो संदेश अभी तक नहीं गए हैं, वे हर व्यक्ति के आउटबॉक्स में रहते हैं, जहाँ से वे उन्हें वापस ले सकते हैं।"
+  id: "Pesan yang belum terkirim tetap di Kotak keluar masing-masing orang, dan mereka dapat menariknya kembali di sana."
+  it: "I messaggi non ancora partiti restano nella Posta in uscita di ciascuna persona, che può riprenderseli."
+  ja: "まだ送信されていないメッセージは各メンバーの「送信トレイ」に残り、そこで取り戻せます。"
+  ko: "아직 나가지 않은 메시지는 각자의 보낼편지함에 남아 있으며, 그곳에서 회수할 수 있습니다."
+  nl: "Berichten die nog niet zijn verzonden, blijven in ieders Postvak UIT staan. Daar kan iedereen ze terughalen."
+  pl: "Wiadomości, które jeszcze nie wyszły, pozostają w skrzynce nadawczej każdej osoby. Tam można je wycofać."
+  pt: "As mensagens que ainda não saíram ficam na Caixa de saída de cada pessoa, onde as pode recuperar."
+  pt-BR: "As mensagens que ainda não saíram ficam na Caixa de saída de cada pessoa, onde ela pode recuperá-las."
+  pt-PT: "As mensagens que ainda não saíram ficam na Caixa de saída de cada pessoa, onde as pode recuperar."
+  ru: "Сообщения, которые ещё не ушли, остаются у каждого в папке «Исходящие». Там их можно отозвать."
+  sv: "Meddelanden som inte har gått ut än ligger kvar i varje persons Utkorg, där de kan tas tillbaka."
+  sw: "Ujumbe ambao bado haujatoka unabaki kwenye Kikasha toezi cha kila mtu, ambako anaweza kuurudisha."
+  th: "ข้อความที่ยังไม่ได้ส่งออกจะอยู่ในกล่องขาออกของแต่ละคน ซึ่งเจ้าของเรียกคืนได้จากที่นั่น"
+  tr: "Henüz çıkmamış mesajlar herkesin kendi Giden kutusunda kalır. Oradan geri alınabilirler."
+  uk: "Повідомлення, які ще не вийшли, лишаються в кожного в папці «Вихідні». Там їх можна відкликати."
+  vi: "Những thư chưa gửi đi vẫn nằm trong Hộp thư đi của từng người, nơi họ có thể rút lại."
+  zh: "尚未发出的邮件会留在每个人各自的发件箱中，他们可以在那里撤回。"
+  zh-HK: "尚未寄出的郵件會留在每個人各自的寄件匣，他們可以在那裏收回。"

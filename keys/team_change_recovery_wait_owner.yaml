@@ -1,0 +1,40 @@
+description: "A change that waits in a team (TM7): an Owner’s recovery, which lets one new device of that same person in. In place of the note that an admin can stop it: here only an Owner or another device of that person can. this person = the Owner whose recovery code it is."
+source: "It was signed with an Owner’s recovery code, so it takes effect three days later without another signature. Only an Owner or another device of this person can stop it until then."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  ar: "تم توقيعه برمز استرداد أحد المالكين، لذا يسري بعد ثلاثة أيام من دون توقيع آخر. وحتى ذلك الحين لا يمكن إيقافه إلا من أحد المالكين أو من جهاز آخر لهذا الشخص."
+  cs: "Podepsáno kódem pro obnovu vlastníka, proto začne platit za tři dny bez dalšího podpisu. Do té doby to může zastavit jen vlastník nebo jiné zařízení této osoby."
+  de: "Die Änderung wurde mit dem Wiederherstellungscode eines Inhabers signiert und gilt daher drei Tage danach ohne weitere Signatur. Bis dahin kann nur ein Inhaber oder ein anderes Gerät dieser Person sie stoppen."
+  el: "Υπογράφηκε με τον κωδικό ανάκτησης ενός ιδιοκτήτη, οπότε ισχύει τρεις ημέρες μετά χωρίς άλλη υπογραφή. Ως τότε μπορεί να το σταματήσει μόνο ένας ιδιοκτήτης ή άλλη συσκευή αυτού του ατόμου."
+  en: "It was signed with an Owner’s recovery code, so it takes effect three days later without another signature. Only an Owner or another device of this person can stop it until then."
+  es: "Se firmó con el código de recuperación de un propietario, así que se aplica tres días después sin otra firma. Hasta entonces, solo puede detenerlo un propietario u otro dispositivo de esta persona."
+  es-419: "Se firmó con el código de recuperación de un propietario, así que se aplica tres días después sin otra firma. Hasta entonces, solo puede detenerlo un propietario u otro dispositivo de esta persona."
+  es-MX: "Se firmó con el código de recuperación de un propietario, así que se aplica tres días después sin otra firma. Hasta entonces, solo puede detenerlo un propietario u otro dispositivo de esta persona."
+  fa: "با کد بازیابی یک مالک امضا شده است، پس سه روز بعد بدون امضای دیگری اجرا می‌شود. تا آن زمان فقط یک مالک یا دستگاه دیگری از همین شخص می‌تواند جلوی آن را بگیرد."
+  fr: "Le changement a été signé avec le code de récupération d’un propriétaire : il prend donc effet trois jours après, sans autre signature. D’ici là, seul un propriétaire ou un autre appareil de cette personne peut l’arrêter."
+  he: "זה נחתם בקוד השחזור של בעלים, ולכן ייכנס לתוקף אחרי שלושה ימים בלי חתימה נוספת. עד אז רק בעלים או מכשיר אחר של אותו אדם יכול לעצור זאת."
+  hi: "इस पर किसी मालिक के रिकवरी कोड से हस्ताक्षर हुए हैं, इसलिए यह तीन दिन बाद बिना किसी और हस्ताक्षर के लागू हो जाता है। तब तक केवल कोई मालिक या इसी व्यक्ति का कोई दूसरा डिवाइस इसे रोक सकता है।"
+  id: "Ini ditandatangani dengan kode pemulihan seorang Pemilik, jadi berlaku tiga hari kemudian tanpa tanda tangan lain. Hingga saat itu, hanya Pemilik atau perangkat lain milik orang ini yang dapat menghentikannya."
+  it: "È stato firmato con il codice di recupero di un proprietario, quindi ha effetto dopo tre giorni senza altre firme. Fino ad allora può fermarlo solo un proprietario o un altro dispositivo di questa persona."
+  ja: "オーナーの復元コードで署名されているため、ほかの署名がなくても3日後に有効になります。それまでは、オーナーまたはこの人の別のデバイスだけが止められます。"
+  ko: "소유자의 복구 코드로 서명되었으므로 다른 서명 없이 3일 후에 적용됩니다. 그때까지는 소유자나 이 사람의 다른 기기만 중지할 수 있습니다."
+  nl: "Dit is ondertekend met de herstelcode van een eigenaar en gaat daarom drie dagen later in, zonder andere handtekening. Tot die tijd kan alleen een eigenaar of een ander apparaat van deze persoon het stoppen."
+  pl: "Podpisano kodem odzyskiwania właściciela, więc zmiana zacznie obowiązywać po trzech dniach bez kolejnego podpisu. Do tego czasu może ją zatrzymać tylko właściciel lub inne urządzenie tej osoby."
+  pt: "Foi assinado com o código de recuperação de um proprietário, por isso entra em vigor três dias depois, sem outra assinatura. Até lá, só um proprietário ou outro dispositivo desta pessoa pode impedi-lo."
+  pt-BR: "Foi assinado com o código de recuperação de um proprietário, por isso entra em vigor três dias depois, sem outra assinatura. Até lá, só um proprietário ou outro dispositivo desta pessoa pode impedir isso."
+  pt-PT: "Foi assinado com o código de recuperação de um proprietário, por isso entra em vigor três dias depois, sem outra assinatura. Até lá, só um proprietário ou outro dispositivo desta pessoa pode impedi-lo."
+  ru: "Изменение подписано кодом восстановления владельца, поэтому оно вступит в силу через три дня без других подписей. До этого остановить его может только владелец или другое устройство этого человека."
+  sv: "Ändringen signerades med en ägares återställningskod och börjar därför gälla tre dagar senare utan fler signaturer. Till dess kan bara en ägare eller en annan av personens enheter stoppa den."
+  sw: "Ilitiwa saini kwa msimbo wa urejeshaji wa mmiliki, kwa hiyo inaanza kutumika siku tatu baadaye bila saini nyingine. Hadi wakati huo, ni mmiliki au kifaa kingine cha mtu huyu pekee kinachoweza kuisimamisha."
+  th: "ลงนามด้วยรหัสกู้คืนของเจ้าของ จึงมีผลในอีกสามวันโดยไม่ต้องมีลายเซ็นอื่น ก่อนถึงเวลานั้น มีเพียงเจ้าของหรืออุปกรณ์อื่นของบุคคลนี้ที่หยุดได้"
+  tr: "Bir sahibin kurtarma koduyla imzalandı, bu yüzden başka imza olmadan üç gün sonra geçerli olur. O zamana kadar yalnızca bir sahip veya bu kişinin başka bir cihazı durdurabilir."
+  uk: "Зміну підписано кодом відновлення власника, тому вона набуде чинності через три дні без інших підписів. До того зупинити її може лише власник або інший пристрій цієї людини."
+  vi: "Thay đổi này được ký bằng mã khôi phục của một Chủ sở hữu nên có hiệu lực sau ba ngày mà không cần chữ ký khác. Cho đến lúc đó, chỉ một Chủ sở hữu hoặc thiết bị khác của người này mới có thể dừng."
+  zh: "此更改由所有者的恢复码签名，因此三天后无需其他签名即可生效。在此之前，只有所有者或此人的另一台设备可以将其停止。"
+  zh-HK: "此變更以擁有人的復原碼簽署，因此三天後無需其他簽署即會生效。在此之前，只有擁有人或此人的另一部裝置可將其停止。"

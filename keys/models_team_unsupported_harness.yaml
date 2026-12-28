@@ -1,7 +1,12 @@
 description: "The Team has excluded this harness provider. {name} is the name of a supported product such as Codex."
-source: "Your team doesn't allow {name}"
+source: "Your team doesn’t allow {name}"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 placeholders:
   - name: name
     type: string
@@ -10,7 +15,7 @@ localizations:
   cs: "Váš tým nepovoluje {name}"
   de: "Dein Team erlaubt {name} nicht"
   el: "Η ομάδα σας δεν επιτρέπει το {name}"
-  en: "Your team doesn't allow {name}"
+  en: "Your team doesn’t allow {name}"
   es: "Tu equipo no permite {name}"
   es-419: "Tu equipo no permite {name}"
   es-MX: "Tu equipo no permite {name}"
@@ -24,7 +29,7 @@ localizations:
   ko: "팀에서 {name} 사용을 허용하지 않습니다"
   nl: "Je team staat {name} niet toe"
   pl: "Twój zespół nie zezwala na korzystanie z {name}"
-  pt: "Sua equipe não permite {name}"
+  pt: "A sua equipa não permite {name}"
   pt-BR: "Sua equipe não permite {name}"
   pt-PT: "A sua equipa não permite {name}"
   ru: "Ваша команда не разрешает использовать {name}"

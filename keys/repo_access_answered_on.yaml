@@ -1,0 +1,43 @@
+description: "Account > Team > Repositories, where a member of a team finds the git repositories that teammates show and asks for access to one. Also in the sheet to ask and on a repository's page. Only that one device can approve a request. {device} is a device's name."
+source: "Requests for this repository are answered on {device}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "يُجاب عن طلبات هذا المستودع على {device}."
+  cs: "Žádosti o tento repozitář se vyřizují na zařízení {device}."
+  de: "Anfragen für dieses Repository werden auf {device} beantwortet."
+  el: "Τα αιτήματα για αυτό το αποθετήριο απαντώνται στη συσκευή {device}."
+  en: "Requests for this repository are answered on {device}."
+  es: "Las solicitudes para este repositorio se responden en {device}."
+  es-419: "Las solicitudes para este repositorio se responden en {device}."
+  es-MX: "Las solicitudes para este repositorio se responden en {device}."
+  fa: "به درخواست‌های این مخزن روی {device} پاسخ داده می‌شود."
+  fr: "Les demandes pour ce dépôt reçoivent une réponse sur {device}."
+  he: "על בקשות למאגר הזה עונים ב־{device}."
+  hi: "इस रिपॉज़िटरी के अनुरोधों का जवाब {device} पर दिया जाता है।"
+  id: "Permintaan untuk repositori ini dijawab di {device}."
+  it: "Alle richieste per questo repository si risponde su {device}."
+  ja: "このリポジトリへのリクエストには {device} で回答します。"
+  ko: "이 저장소에 대한 요청은 {device}에서 답변합니다."
+  nl: "Verzoeken voor deze repository worden beantwoord op {device}."
+  pl: "Na prośby dotyczące tego repozytorium odpowiada się na urządzeniu {device}."
+  pt: "Os pedidos para este repositório são respondidos em {device}."
+  pt-BR: "Os pedidos para este repositório são respondidos em {device}."
+  pt-PT: "Os pedidos para este repositório são respondidos em {device}."
+  ru: "На запросы к этому репозиторию отвечают на устройстве {device}."
+  sv: "Begäranden för det här kodförrådet besvaras på {device}."
+  sw: "Maombi ya hazina hii hujibiwa kwenye {device}."
+  th: "คำขอสำหรับที่เก็บนี้จะได้รับคำตอบบน {device}"
+  tr: "Bu depoya ait istekler {device} cihazında yanıtlanır."
+  uk: "На запити до цього репозиторію відповідають на пристрої {device}."
+  vi: "Yêu cầu cho kho này được trả lời trên {device}."
+  zh: "对此仓库的请求在 {device} 上答复。"
+  zh-HK: "對此儲存庫的要求在 {device} 上回覆。"

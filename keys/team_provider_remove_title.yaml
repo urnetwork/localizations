@@ -1,0 +1,43 @@
+description: "Team, identity provider (TM8). The question. {provider} is the provider’s address."
+source: "Remove {provider}?"
+platforms:
+  - linux
+  - android
+  - site
+  - windows
+  - apple
+table: Sidecar
+placeholders:
+  - name: provider
+    type: string
+localizations:
+  ar: "هل تريد إزالة {provider}؟"
+  cs: "Odebrat {provider}?"
+  de: "{provider} entfernen?"
+  el: "Να αφαιρεθεί: {provider};"
+  en: "Remove {provider}?"
+  es: "¿Quitar {provider}?"
+  es-419: "¿Quitar {provider}?"
+  es-MX: "¿Quitar {provider}?"
+  fa: "{provider} حذف شود؟"
+  fr: "Supprimer {provider} ?"
+  he: "להסיר את {provider}?"
+  hi: "{provider} को हटाएँ?"
+  id: "Hapus {provider}?"
+  it: "Rimuovere {provider}?"
+  ja: "{provider} を削除しますか?"
+  ko: "{provider}을(를) 삭제할까요?"
+  nl: "{provider} verwijderen?"
+  pl: "Usunąć {provider}?"
+  pt: "Remover {provider}?"
+  pt-BR: "Remover {provider}?"
+  pt-PT: "Remover {provider}?"
+  ru: "Удалить {provider}?"
+  sv: "Ta bort {provider}?"
+  sw: "Ungependa kuondoa {provider}?"
+  th: "นำ {provider} ออกหรือไม่"
+  tr: "{provider} kaldırılsın mı?"
+  uk: "Вилучити {provider}?"
+  vi: "Xóa {provider}?"
+  zh: "移除 {provider}？"
+  zh-HK: "移除 {provider}？"

@@ -1,7 +1,12 @@
 description: "Android Programs private checks and evaluation report. Pass rate."
 source: "Pass rate"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "نسبة النجاح"
   cs: "Úspěšnost"

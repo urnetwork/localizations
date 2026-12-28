@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Fully encrypted' card's text."
+description: "ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Fully encrypted' card's text."
 source: "Every message is sealed on your device before it's stored, and it stays sealed wherever it's kept. Our servers never hold a key that opens it."
 platforms:
   - site
 localizations:
+  ar: "تُختم كل رسالة على جهازك قبل تخزينها، وتبقى مختومة أينما حُفظت. لا تحمل خوادمنا أبدًا مفتاحًا يفتحها."
+  de: "Jede Nachricht wird auf deinem Gerät versiegelt, bevor sie gespeichert wird, und sie bleibt versiegelt, wo immer sie liegt. Unsere Server besitzen nie einen Schlüssel, der sie öffnet."
   en: "Every message is sealed on your device before it's stored, and it stays sealed wherever it's kept. Our servers never hold a key that opens it."
+  es: "Cada mensaje se sella en tu dispositivo antes de almacenarse, y sigue sellado dondequiera que se guarde. Nuestros servidores nunca tienen una clave que lo abra."
+  ru: "Каждое письмо запечатывается на вашем устройстве до сохранения и остаётся запечатанным, где бы оно ни хранилось. На наших серверах никогда не бывает ключа, который его открывает."
+  zh: "每封邮件在存储之前都会先在你的设备上密封，无论保存在哪里都保持密封。我们的服务器从不持有能打开它的密钥。"

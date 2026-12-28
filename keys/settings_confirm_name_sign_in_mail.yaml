@@ -1,0 +1,40 @@
+description: "A removed device's settings (PORTING-LOST-DEVICE.md, part A): the name of the setting for mail with sign-in codes and links: withheld from agents, or allowed (models.sign_in_mail)."
+source: "Sign-in mail for agents"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  ar: "بريد تسجيل الدخول للوكلاء"
+  cs: "Přihlašovací pošta pro agenty"
+  de: "Anmelde-E-Mails für Agenten"
+  el: "Μηνύματα σύνδεσης για πράκτορες"
+  en: "Sign-in mail for agents"
+  es: "Correo de inicio de sesión para agentes"
+  es-419: "Correo de inicio de sesión para agentes"
+  es-MX: "Correo de inicio de sesión para agentes"
+  fa: "ایمیل‌های ورود برای عامل‌ها"
+  fr: "E-mails de connexion pour les agents"
+  he: "הודעות כניסה לסוכנים"
+  hi: "एजेंटों के लिए साइन-इन मेल"
+  id: "Email masuk untuk agen"
+  it: "Posta di accesso per gli agenti"
+  ja: "エージェント向けのサインインメール"
+  ko: "에이전트용 로그인 메일"
+  nl: "Inlogmail voor agents"
+  pl: "Poczta logowania dla agentów"
+  pt: "Correio de início de sessão para agentes"
+  pt-BR: "E-mail de login para agentes"
+  pt-PT: "Correio de início de sessão para agentes"
+  ru: "Письма для входа агентов"
+  sv: "Inloggningsmejl för agenter"
+  sw: "Barua pepe za kuingia za mawakala"
+  th: "อีเมลลงชื่อเข้าใช้สำหรับเอเจนต์"
+  tr: "Ajanlar için giriş e-postaları"
+  uk: "Листи для входу агентів"
+  vi: "Thư đăng nhập cho tác nhân"
+  zh: "供智能体使用的登录邮件"
+  zh-HK: "供智能體使用的登入郵件"

@@ -3,6 +3,10 @@ source: "Open a pull request"
 platforms:
   - android
   - linux
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "فتح طلب سحب"
   cs: "Otevřít pull request"
@@ -22,7 +26,7 @@ localizations:
   ko: "풀 리퀘스트 열기"
   nl: "Pull request openen"
   pl: "Otwórz pull request"
-  pt: "Abrir um pull request"
+  pt: "Abrir um pedido de integração"
   pt-BR: "Abrir um pull request"
   pt-PT: "Abrir um pedido de integração"
   ru: "Открыть запрос на слияние"

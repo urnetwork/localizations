@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Every agent in view' card's text."
+description: "ur.io/bot, the Bot page (Bot: a private bot that remembers, on local models or models on a provider's TEE hardware, with every agent's work in view), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-bot. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The 'Every agent in view' card's text."
 source: "One feed shows each agent's status, summaries, approvals and messages to other agents. Mention one with @, or message them all."
 platforms:
   - site
 localizations:
+  ar: "تعرض خلاصة واحدة حالة كل وكيل وملخصاته وموافقاته ورسائله إلى الوكلاء الآخرين. اذكر واحدًا باستخدام @، أو راسلهم جميعًا."
+  de: "Ein Feed zeigt Status, Zusammenfassungen, Genehmigungen und Nachrichten an andere Agenten für jeden Agenten. Erwähne einen mit @ oder schreib allen."
   en: "One feed shows each agent's status, summaries, approvals and messages to other agents. Mention one with @, or message them all."
+  es: "Un único hilo muestra el estado, los resúmenes, las aprobaciones y los mensajes a otros agentes de cada agente. Menciona a uno con @ o escribe a todos."
+  ru: "В одной ленте — статус каждого агента, сводки, одобрения и сообщения другим агентам. Упомяните одного через @ или напишите всем."
+  zh: "一个信息流显示每个智能体的状态、摘要、批准，以及发给其他智能体的消息。用 @ 提及其中一个，或给全部发消息。"

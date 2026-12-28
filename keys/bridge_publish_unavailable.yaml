@@ -3,6 +3,10 @@ source: "Publishing consent could not be verified"
 platforms:
   - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تعذر التحقق من الموافقة على النشر"
   cs: "Souhlas se zveřejněním se nepodařilo ověřit"

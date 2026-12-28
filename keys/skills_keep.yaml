@@ -1,7 +1,12 @@
 description: "Android personal skill review, keep."
 source: "Keep"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "احتفاظ"
   cs: "Ponechat"

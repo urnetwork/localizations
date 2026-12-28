@@ -2,6 +2,12 @@ description: "Burner categories (B6 in DESIGN-UI.md). The label or status reads 
 source: "Passkey"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+  - web
+table: Sidecar
 localizations:
   ar: "مفتاح مرور"
   cs: "Přístupový klíč"

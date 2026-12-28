@@ -1,0 +1,14 @@
+description: "The move page, at the end, for another device."
+source: "Your storage is on {device} now."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Your storage is on {device} now."

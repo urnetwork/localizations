@@ -1,0 +1,43 @@
+description: "The compute balance page (T7 in DESIGN-UI.md), on its page \"Credits\", which lists by day what was added to a network's prepaid balance in US dollars for AI models, enclaves and web search. Under one line: what was left of that credit on the day it expired. {amount} is a dollar amount such as \"$5.00\"."
+source: "{amount} expired"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: amount
+    type: string
+localizations:
+  ar: "انتهت صلاحية {amount}"
+  cs: "Propadlo {amount}"
+  de: "{amount} verfallen"
+  el: "Έληξαν {amount}"
+  en: "{amount} expired"
+  es: "{amount} caducados"
+  es-419: "{amount} vencidos"
+  es-MX: "{amount} vencidos"
+  fa: "{amount} منقضی شد"
+  fr: "{amount} expirés"
+  he: "{amount} פגו"
+  hi: "{amount} की अवधि खत्म"
+  id: "{amount} kedaluwarsa"
+  it: "{amount} scaduti"
+  ja: "{amount} が期限切れ"
+  ko: "{amount} 만료됨"
+  nl: "{amount} verlopen"
+  pl: "Wygasło {amount}"
+  pt: "{amount} expirados"
+  pt-BR: "{amount} expirados"
+  pt-PT: "{amount} expirados"
+  ru: "Истекло: {amount}"
+  sv: "{amount} har gått ut"
+  sw: "{amount} imeisha muda"
+  th: "{amount} หมดอายุแล้ว"
+  tr: "{amount} süresi doldu"
+  uk: "Минув термін: {amount}"
+  vi: "{amount} đã hết hạn"
+  zh: "{amount} 已过期"
+  zh-HK: "{amount} 已過期"

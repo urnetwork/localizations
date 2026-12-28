@@ -2,6 +2,11 @@ description: "Bot file editor (T43–T46). Changed while you edited"
 source: "Changed while you edited"
 platforms:
   - android
+  - windows
+  - linux
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تغيّر الملف أثناء التعديل"
   cs: "Soubor se během úprav změnil"
@@ -21,7 +26,7 @@ localizations:
   ko: "편집 중 파일이 변경됨"
   nl: "Bestand gewijzigd tijdens het bewerken"
   pl: "Plik zmienił się podczas edycji"
-  pt: "O arquivo mudou durante a edição"
+  pt: "O ficheiro mudou durante a edição"
   pt-BR: "O arquivo mudou durante a edição"
   pt-PT: "O ficheiro mudou durante a edição"
   ru: "Во время редактирования файл изменился"

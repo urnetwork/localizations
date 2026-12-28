@@ -1,7 +1,12 @@
 description: "A task sent from Bot to an attached session on a device. Turn."
 source: "Goes in after this turn"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "يُرسل بعد هذا الدور"
   cs: "Odešle se po tomto tahu"

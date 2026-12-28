@@ -1,7 +1,12 @@
 description: "Android Programs gallery and install review. New file."
 source: "New file"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "ملف جديد"
   cs: "Nový soubor"
@@ -21,7 +26,7 @@ localizations:
   ko: "새 파일"
   nl: "Nieuw bestand"
   pl: "Nowy plik"
-  pt: "Novo arquivo"
+  pt: "Novo ficheiro"
   pt-BR: "Novo arquivo"
   pt-PT: "Novo ficheiro"
   ru: "Новый файл"

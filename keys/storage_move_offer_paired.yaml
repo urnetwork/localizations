@@ -1,0 +1,43 @@
+description: "Small line under storage_move_offer_let_in. {when} is a date."
+source: "Paired on {when}"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  ar: "اقترن في {when}"
+  cs: "Spárováno {when}"
+  de: "Gekoppelt am {when}"
+  el: "Σύζευξη στις {when}"
+  en: "Paired on {when}"
+  es: "Vinculado el {when}"
+  es-419: "Vinculado el {when}"
+  es-MX: "Vinculado el {when}"
+  fa: "جفت‌شده در {when}"
+  fr: "Associé le {when}"
+  he: "הותאם ב־{when}"
+  hi: "{when} को जोड़ा गया"
+  id: "Dipasangkan pada {when}"
+  it: "Associato il {when}"
+  ja: "ペアリング日: {when}"
+  ko: "{when}에 페어링됨"
+  nl: "Gekoppeld op {when}"
+  pl: "Sparowano {when}"
+  pt: "Emparelhado em {when}"
+  pt-BR: "Pareado em {when}"
+  pt-PT: "Emparelhado em {when}"
+  ru: "Сопряжено {when}"
+  sv: "Parkopplad {when}"
+  sw: "Kiliunganishwa {when}"
+  th: "จับคู่เมื่อ {when}"
+  tr: "Eşlendi: {when}"
+  uk: "З’єднано {when}"
+  vi: "Đã ghép nối vào {when}"
+  zh: "配对于 {when}"
+  zh-HK: "配對於 {when}"

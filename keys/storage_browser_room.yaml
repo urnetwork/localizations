@@ -1,0 +1,16 @@
+description: "ur.io only, Account > Storage, where the browser itself holds the network's storage: the most that the browser lets this site keep, and what is left of it. Both are sizes, as 10 GB"
+source: "Your browser lets this site keep up to {size}, and {free} of that is free."
+platforms:
+  - site
+placeholders:
+  - name: size
+    type: string
+  - name: free
+    type: string
+localizations:
+  ar: "يسمح متصفحك لهذا الموقع بحفظ ما يصل إلى {size}، منها {free} متاحة."
+  de: "Dein Browser lässt diese Website bis zu {size} speichern, davon sind {free} frei."
+  en: "Your browser lets this site keep up to {size}, and {free} of that is free."
+  es: "Tu navegador permite que este sitio guarde hasta {size}, y {free} están libres."
+  ru: "Браузер разрешает этому сайту хранить до {size}, из них свободно {free}."
+  zh: "你的浏览器允许此网站最多保存 {size}，其中 {free} 可用。"

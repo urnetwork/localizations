@@ -1,7 +1,12 @@
 description: "Account Settings, native calendar write approval card. All day"
 source: "All day"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "طوال اليوم"
   cs: "Celý den"

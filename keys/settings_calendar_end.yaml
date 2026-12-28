@@ -1,7 +1,12 @@
 description: "Account Settings, native calendar write approval card. End"
 source: "End"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "النهاية"
   cs: "Konec"

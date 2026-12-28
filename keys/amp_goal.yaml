@@ -1,12 +1,17 @@
 description: "The Bot shows how these amplifiers affect a run. Goal."
 source: "Says what it understood before it starts, asks only when a choice is yours, and checks the result against your goal."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "يوضح ما فهمه أولًا ويسألك فقط عن خياراتك ويفحص النتيجة وفق هدفك."
   cs: "Nejdřív shrne zadání, ptá se jen na vaše rozhodnutí a výsledek porovná s cílem."
   de: "Fasst zuerst die Aufgabe zusammen, fragt nur bei deinen Entscheidungen und prüft das Ergebnis anhand deines Ziels."
-  el: "Εξηγεί πρώτα τι κατάλαβε, ρωτά μόνο για δικές σου επιλογές και ελέγχει το αποτέλεσμα με βάση τον στόχο."
+  el: "Εξηγεί πρώτα τι κατάλαβε, ρωτά μόνο για δικές σας επιλογές και ελέγχει το αποτέλεσμα με βάση τον στόχο."
   en: "Says what it understood before it starts, asks only when a choice is yours, and checks the result against your goal."
   es: "Primero explica lo que entendió, pregunta solo por tus decisiones y compara el resultado con tu objetivo."
   es-419: "Primero explica lo que entendió, pregunta solo por tus decisiones y compara el resultado con tu objetivo."

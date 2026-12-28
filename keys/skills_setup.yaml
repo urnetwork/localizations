@@ -1,7 +1,12 @@
 description: "Android personal skill review, setup."
 source: "Setup download sites"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "مواقع تنزيل الإعداد"
   cs: "Weby ke stažení při instalaci"

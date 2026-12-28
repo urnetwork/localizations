@@ -1,0 +1,45 @@
+description: "The first of two sentences a person reads where a limit of their network refuses something: which limit, and how much of it is used. The second is a limit_help_ text."
+source: "Emails sent today: {used} of {limit}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: used
+    type: string
+  - name: limit
+    type: string
+localizations:
+  ar: "الرسائل المرسَلة اليوم: {used} من {limit}."
+  cs: "E-maily odeslané dnes: {used} z {limit}."
+  de: "Heute gesendete E-Mails: {used} von {limit}."
+  el: "Email που στάλθηκαν σήμερα: {used} από {limit}."
+  en: "Emails sent today: {used} of {limit}."
+  es: "Correos enviados hoy: {used} de {limit}."
+  es-419: "Correos enviados hoy: {used} de {limit}."
+  es-MX: "Correos enviados hoy: {used} de {limit}."
+  fa: "ایمیل‌های ارسال‌شدهٔ امروز: {used} از {limit}."
+  fr: "E-mails envoyés aujourd’hui : {used} sur {limit}."
+  he: "הודעות דוא״ל שנשלחו היום: {used} מתוך {limit}."
+  hi: "आज भेजे गए ईमेल: {limit} में से {used}।"
+  id: "Email terkirim hari ini: {used} dari {limit}."
+  it: "E-mail inviate oggi: {used} di {limit}."
+  ja: "今日送信したメール：{limit}通中{used}通。"
+  ko: "오늘 보낸 이메일: {limit}통 중 {used}통."
+  nl: "Vandaag verzonden e-mails: {used} van {limit}."
+  pl: "E-maile wysłane dzisiaj: {used} z {limit}."
+  pt: "E-mails enviados hoje: {used} de {limit}."
+  pt-BR: "E-mails enviados hoje: {used} de {limit}."
+  pt-PT: "E-mails enviados hoje: {used} de {limit}."
+  ru: "Писем отправлено сегодня: {used} из {limit}."
+  sv: "Skickade mejl i dag: {used} av {limit}."
+  sw: "Barua pepe zilizotumwa leo: {used} kati ya {limit}."
+  th: "อีเมลที่ส่งวันนี้: {used} จาก {limit}"
+  tr: "Bugün gönderilen e-postalar: {used} / {limit}."
+  uk: "Листів надіслано сьогодні: {used} з {limit}."
+  vi: "Email đã gửi hôm nay: {used} trên {limit}."
+  zh: "今日已发送邮件：{used}/{limit}。"
+  zh-HK: "今日已傳送電郵：{used}/{limit}。"

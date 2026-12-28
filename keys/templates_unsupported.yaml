@@ -1,7 +1,12 @@
 description: "Android Programs gallery and install review. Unsupported."
 source: "Unsupported"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "غير مدعوم"
   cs: "Nepodporováno"
@@ -21,7 +26,7 @@ localizations:
   ko: "지원되지 않음"
   nl: "Niet ondersteund"
   pl: "Nieobsługiwane"
-  pt: "Sem suporte"
+  pt: "Não suportado"
   pt-BR: "Sem suporte"
   pt-PT: "Não suportado"
   ru: "Не поддерживается"

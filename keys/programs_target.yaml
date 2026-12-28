@@ -1,7 +1,12 @@
 description: "Android Programs T18, standing thread approval. Target branch"
 source: "Target branch"
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "الفرع الهدف"
   cs: "Cílová větev"

@@ -1,0 +1,16 @@
+description: "Account, Profile, Name (DESIGN-UI.md, N1 to N4; DESIGN-NAMES.md). A network's name is what others see and can change; the address below it never does. After signing in at X: what a claim would do. Nothing is claimed yet."
+source: "Another network has {name}. We tell it today. The name is yours on {date} unless it objects."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "Another network has {name}. We tell it today. The name is yours on {date} unless it objects."

@@ -2,6 +2,11 @@ description: "Draft Android Burner cleanup text for email owners. Preserve all p
 source: "Block sender"
 platforms:
   - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
 localizations:
   ar: "حظر المرسل"
   cs: "Blokovat odesílatele"

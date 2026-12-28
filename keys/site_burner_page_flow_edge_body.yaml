@@ -1,6 +1,11 @@
-description: "DRAFT (G13, owner approval pending). ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The second step's text."
-source: "Sees which host the mail is for and sealed bytes. Holds no key and keeps no message."
+description: "ur.io/burner, the Burner page (Burner: fully encrypted email whose mail server runs on the person's own device, with full search and a built-in password manager), drawn from the site mockup sidecar/design/mocks/ui-site.html #w-burner. Burner, Bot, URnetwork, TEE, Parallel and Vercel are names, never translated; email addresses, agent names, commands, paths and model names in the page's illustrations stay as they are. The second step's text."
+source: "Passes sealed bytes on. Sees the sending server, your network's name, the time and the size. Holds no key and keeps no message."
 platforms:
   - site
 localizations:
-  en: "Sees which host the mail is for and sealed bytes. Holds no key and keeps no message."
+  ar: "يمرّر بايتات مختومة. يرى الخادم المرسِل واسم شبكتك والوقت والحجم. لا يحمل أي مفتاح ولا يحتفظ بأي رسالة."
+  de: "Reicht versiegelte Bytes weiter. Sieht den sendenden Server, den Namen deines Netzwerks, die Uhrzeit und die Größe. Besitzt keinen Schlüssel und behält keine Nachricht."
+  en: "Passes sealed bytes on. Sees the sending server, your network's name, the time and the size. Holds no key and keeps no message."
+  es: "Pasa bytes sellados. Ve el servidor que envía, el nombre de tu red, la hora y el tamaño. No tiene ninguna clave ni guarda ningún mensaje."
+  ru: "Передаёт дальше запечатанные байты. Видит сервер отправителя, имя вашей сети, время и размер. Не имеет ключа и не хранит писем."
+  zh: "转发密封的字节。能看到发送服务器、你的网络名称、时间和大小。不持有密钥，也不保留邮件。"

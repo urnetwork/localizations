@@ -1,0 +1,43 @@
+description: "A page of the person’s calendars that their AI agents may use (calendar_links_title). Once a calendar was removed. {name} is the person’s name for it."
+source: "{name} was removed."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "أُزيل {name}."
+  cs: "Odebráno: {name}."
+  de: "{name} wurde entfernt."
+  el: "Αφαιρέθηκε: {name}."
+  en: "{name} was removed."
+  es: "Se ha quitado {name}."
+  es-419: "Se quitó {name}."
+  es-MX: "Se quitó {name}."
+  fa: "{name} حذف شد."
+  fr: "{name} a été supprimé."
+  he: "{name} הוסר."
+  hi: "{name} हटाया गया।"
+  id: "{name} telah dihapus."
+  it: "{name} è stato rimosso."
+  ja: "{name} を削除しました。"
+  ko: "{name}이(가) 삭제되었습니다."
+  nl: "{name} is verwijderd."
+  pl: "Usunięto {name}."
+  pt: "{name} foi removido."
+  pt-BR: "{name} foi removido."
+  pt-PT: "{name} foi removido."
+  ru: "Удалено: {name}."
+  sv: "{name} togs bort."
+  sw: "{name} imeondolewa."
+  th: "นำ {name} ออกแล้ว"
+  tr: "{name} kaldırıldı."
+  uk: "Вилучено: {name}."
+  vi: "Đã xóa {name}."
+  zh: "已移除 {name}。"
+  zh-HK: "已移除 {name}。"

@@ -1,0 +1,12 @@
+description: "The desktop apps (Windows, Linux, Mac), Burner. The page of one saved passkey."
+source: "Open {site} and start signing in. When the page asks for a passkey, choose the one from Burner and unlock this computer."
+platforms:
+  - windows
+  - linux
+  - apple
+table: Sidecar
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Open {site} and start signing in. When the page asks for a passkey, choose the one from Burner and unlock this computer."

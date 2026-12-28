@@ -1,11 +1,39 @@
-description: "ur.io payment screens (the Pro upgrade sheet, onboarding, the offer, the free trial, data packs, Buy data, the gift card start): a keyed checkout, order or invoice start ended without an answer (the sdk's outcome_unknown or in_progress). The session or order it may have opened was never shown, so nobody can pay it: nothing was charged, and a new attempt is safe."
+description: "The apps' and ur.io's payment screens (the Pro upgrade sheet, onboarding, the offer, the free trial, data packs, Buy data, the gift card start): a keyed checkout, order or invoice start ended without an answer (the sdk's outcome_unknown or in_progress). The session or order it may have opened was never shown, so nobody can pay it: nothing was charged, and a new attempt is safe."
 source: "We couldn't confirm checkout started. Nothing was charged, so you can try again."
 platforms:
+  - android
+  - apple
+  - windows
+  - linux
   - site
 localizations:
   ar: "تعذّر علينا التأكد من بدء الدفع. لم يُخصم أي مبلغ، لذا يمكنك المحاولة مرة أخرى."
+  cs: "Nepodařilo se nám ověřit, zda platba začala. Nic vám nebylo účtováno, takže to můžete zkusit znovu."
   de: "Wir konnten nicht bestätigen, dass der Bezahlvorgang gestartet wurde. Es wurde nichts berechnet, du kannst es also erneut versuchen."
+  el: "Δεν μπορέσαμε να επιβεβαιώσουμε ότι ξεκίνησε η πληρωμή. Δεν χρεωθήκατε τίποτα, οπότε μπορείτε να δοκιμάσετε ξανά."
   en: "We couldn't confirm checkout started. Nothing was charged, so you can try again."
   es: "No pudimos confirmar que se inició el pago. No se cobró nada, así que puedes intentarlo de nuevo."
+  es-419: "No pudimos confirmar que se inició el pago. No se te cobró nada, así que puedes intentarlo de nuevo."
+  es-MX: "No pudimos confirmar que se inició el pago. No se te cobró nada, así que puedes intentarlo de nuevo."
+  fa: "نتوانستیم تأیید کنیم که پرداخت شروع شده است. هیچ مبلغی دریافت نشد، پس می‌توانید دوباره تلاش کنید."
+  fr: "Nous n’avons pas pu confirmer que le paiement a commencé. Rien n’a été débité, vous pouvez donc réessayer."
+  he: "לא הצלחנו לוודא שהתשלום התחיל. לא חויבתם בדבר, ולכן אפשר לנסות שוב."
+  hi: "हम पुष्टि नहीं कर सके कि भुगतान शुरू हुआ। कोई शुल्क नहीं लिया गया, इसलिए आप फिर से कोशिश कर सकते हैं।"
+  id: "Kami tidak dapat memastikan bahwa pembayaran sudah dimulai. Anda tidak ditagih apa pun, jadi Anda dapat mencoba lagi."
+  it: "Non siamo riusciti a confermare che il pagamento sia iniziato. Non ti è stato addebitato nulla, quindi puoi riprovare."
+  ja: "お支払い手続きが開始されたことを確認できませんでした。料金は請求されていないため、もう一度お試しいただけます。"
+  ko: "결제가 시작되었는지 확인할 수 없습니다. 청구된 금액이 없으므로 다시 시도할 수 있습니다."
+  nl: "We konden niet bevestigen dat het afrekenen is gestart. Er is niets in rekening gebracht, dus je kunt het opnieuw proberen."
+  pl: "Nie udało się potwierdzić, że płatność się rozpoczęła. Nic nie zostało pobrane, więc możesz spróbować ponownie."
+  pt: "Não conseguimos confirmar que o pagamento foi iniciado. Nada foi cobrado, por isso pode tentar novamente."
+  pt-BR: "Não conseguimos confirmar que o pagamento foi iniciado. Nada foi cobrado, então você pode tentar de novo."
+  pt-PT: "Não conseguimos confirmar que o pagamento foi iniciado. Nada foi cobrado, por isso pode tentar novamente."
   ru: "Не удалось подтвердить, что оформление оплаты началось. Ничего не списано, поэтому можно попробовать снова."
+  sv: "Vi kunde inte bekräfta att betalningen påbörjades. Inget har debiterats, så du kan försöka igen."
+  sw: "Hatukuweza kuthibitisha kuwa malipo yalianza. Hujatozwa chochote, kwa hivyo unaweza kujaribu tena."
+  th: "เราไม่สามารถยืนยันได้ว่าการชำระเงินเริ่มขึ้นแล้ว ไม่มีการเรียกเก็บเงิน คุณจึงลองอีกครั้งได้"
+  tr: "Ödemenin başladığını doğrulayamadık. Sizden ücret alınmadı, bu yüzden tekrar deneyebilirsiniz."
+  uk: "Не вдалося підтвердити, що оплата розпочалася. Нічого не списано, тож можна спробувати знову."
+  vi: "Chúng tôi không thể xác nhận rằng quá trình thanh toán đã bắt đầu. Bạn chưa bị tính phí, nên bạn có thể thử lại."
   zh: "无法确认结账是否已开始。未产生任何扣款，您可以重试。"
+  zh-HK: "無法確認結帳是否已開始。沒有扣款，因此你可以再試一次。"

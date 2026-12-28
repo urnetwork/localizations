@@ -1,0 +1,33 @@
+description: "Unsaved work in the Bot tab of ur.io/app (DESIGN-UI.md, T85): files and commits that an agent made in this browser and that stand nowhere else. Under a session's list of files, which shows the first 200."
+source: "{count} more files aren’t in this list."
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "كل الملفات في هذه القائمة."
+    one: "ملف واحد آخر ليس في هذه القائمة."
+    two: "ملفان آخران ليسا في هذه القائمة."
+    few: "{count} ملفات أخرى ليست في هذه القائمة."
+    many: "{count} ملفًا آخر ليس في هذه القائمة."
+    other: "{count} ملف آخر ليس في هذه القائمة."
+  de:
+    one: "{count} weitere Datei ist nicht in dieser Liste."
+    other: "{count} weitere Dateien sind nicht in dieser Liste."
+  en:
+    one: "{count} more file isn’t in this list."
+    other: "{count} more files aren’t in this list."
+  es:
+    one: "{count} archivo más no está en esta lista."
+    other: "{count} archivos más no están en esta lista."
+  ru:
+    one: "Ещё {count} файла нет в этом списке."
+    few: "Ещё {count} файлов нет в этом списке."
+    many: "Ещё {count} файлов нет в этом списке."
+    other: "Ещё {count} файла нет в этом списке."
+  zh:
+    other: "还有 {count} 个文件不在此列表中。"

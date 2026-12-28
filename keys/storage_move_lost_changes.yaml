@@ -1,0 +1,43 @@
+description: "In that question."
+source: "Changes made after {when} could be missing too: people or devices you added or removed, and settings. Your other devices bring back what they have seen, so keep them on until this is done. Afterwards, check your list of devices and people."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: when
+    type: string
+localizations:
+  ar: "قد تُفقد أيضًا التغييرات التي أُجريت بعد {when}: الأشخاص أو الأجهزة التي أضفتها أو أزلتها، والإعدادات. تعيد أجهزتك الأخرى ما رأته، لذا أبقها قيد التشغيل حتى ينتهي ذلك. ثم راجع قائمة أجهزتك والأشخاص."
+  cs: "Mohou chybět i změny provedené po {when}: lidé nebo zařízení, které jste přidali nebo odebrali, a nastavení. Vaše ostatní zařízení vrátí to, co viděla, proto je nechte zapnutá, dokud to nebude hotové. Potom zkontrolujte svůj seznam zařízení a lidí."
+  de: "Auch Änderungen nach {when} können fehlen: Personen oder Geräte, die du hinzugefügt oder entfernt hast, und Einstellungen. Deine anderen Geräte bringen zurück, was sie gesehen haben, also lass sie eingeschaltet, bis das fertig ist. Prüfe danach deine Liste der Geräte und Personen."
+  el: "Μπορεί να λείπουν και αλλαγές που έγιναν μετά τις {when}: άτομα ή συσκευές που προσθέσατε ή καταργήσατε, και ρυθμίσεις. Οι άλλες συσκευές σας επαναφέρουν ό,τι έχουν δει, γι’ αυτό κρατήστε τις αναμμένες μέχρι να ολοκληρωθεί. Μετά ελέγξτε τη λίστα των συσκευών και των ατόμων σας."
+  en: "Changes made after {when} could be missing too: people or devices you added or removed, and settings. Your other devices bring back what they have seen, so keep them on until this is done. Afterwards, check your list of devices and people."
+  es: "También pueden faltar los cambios hechos después de {when}: personas o dispositivos que añadiste o quitaste, y ajustes. Tus otros dispositivos recuperan lo que hayan visto, así que déjalos encendidos hasta que termine. Después, revisa tu lista de dispositivos y personas."
+  es-419: "También pueden faltar los cambios hechos después de {when}: personas o dispositivos que añadiste o quitaste, y ajustes. Tus otros dispositivos recuperan lo que hayan visto, así que déjalos encendidos hasta que termine. Después, revisa tu lista de dispositivos y personas."
+  es-MX: "También pueden faltar los cambios hechos después de {when}: personas o dispositivos que añadiste o quitaste, y ajustes. Tus otros dispositivos recuperan lo que hayan visto, así que déjalos encendidos hasta que termine. Después, revisa tu lista de dispositivos y personas."
+  fa: "تغییرات پس از {when} هم ممکن است از دست رفته باشند: افراد یا دستگاه‌هایی که افزوده یا حذف کرده‌اید، و تنظیمات. دستگاه‌های دیگر شما آنچه را دیده‌اند برمی‌گردانند، پس تا پایان کار آن‌ها را روشن نگه دارید. سپس فهرست دستگاه‌ها و افراد خود را بررسی کنید."
+  fr: "Les modifications faites après {when} peuvent aussi manquer : personnes ou appareils ajoutés ou retirés, et paramètres. Vos autres appareils rapportent ce qu’ils ont vu, alors laissez-les allumés jusqu’à la fin. Vérifiez ensuite la liste de vos appareils et des personnes."
+  he: "גם שינויים שנעשו אחרי {when} עלולים להיות חסרים: אנשים או מכשירים שהוספתם או הסרתם, והגדרות. המכשירים האחרים שלכם יחזירו את מה שראו, ולכן השאירו אותם דלוקים עד לסיום. לאחר מכן בדקו את רשימת המכשירים והאנשים שלכם."
+  hi: "{when} के बाद किए गए बदलाव भी छूट सकते हैं: जो लोग या डिवाइस आपने जोड़े या हटाए, और सेटिंग। आपके बाकी डिवाइस वह वापस लाते हैं जो उन्होंने देखा है, इसलिए पूरा होने तक उन्हें चालू रखें। इसके बाद डिवाइस और लोगों की अपनी सूची जाँचें।"
+  id: "Perubahan yang dibuat setelah {when} juga bisa hilang: orang atau perangkat yang Anda tambahkan atau hapus, dan pengaturan. Perangkat Anda yang lain mengembalikan yang pernah mereka lihat, jadi biarkan menyala sampai ini selesai. Setelah itu, periksa daftar perangkat dan orang Anda."
+  it: "Potrebbero mancare anche le modifiche fatte dopo {when}: persone o dispositivi che hai aggiunto o rimosso, e impostazioni. Gli altri tuoi dispositivi riportano ciò che hanno visto, quindi tienili accesi finché non è finito. Poi controlla l’elenco dei dispositivi e delle persone."
+  ja: "{when} より後の変更も失われる可能性があります。追加または削除した人やデバイス、設定などです。ほかのデバイスは自分が見たものを戻すので、完了するまで電源を入れたままにしてください。その後、デバイスと人の一覧を確認してください。"
+  ko: "{when} 이후의 변경 사항도 빠질 수 있습니다. 추가하거나 제거한 사람 또는 기기, 설정이 해당됩니다. 다른 기기가 본 내용을 되돌려 주므로 끝날 때까지 켜 두세요. 그런 다음 기기와 사람 목록을 확인하세요."
+  nl: "Ook wijzigingen van na {when} kunnen ontbreken: mensen of apparaten die je hebt toegevoegd of verwijderd, en instellingen. Je andere apparaten brengen terug wat ze hebben gezien, dus houd ze aan tot dit klaar is. Controleer daarna je lijst met apparaten en mensen."
+  pl: "Może też brakować zmian wprowadzonych po {when}: dodanych lub usuniętych osób i urządzeń oraz ustawień. Twoje inne urządzenia przywrócą to, co widziały, więc nie wyłączaj ich, dopóki to się nie skończy. Potem sprawdź listę urządzeń i osób."
+  pt: "As alterações feitas depois de {when} também podem faltar: pessoas ou dispositivos que adicionou ou removeu, e definições. Os seus outros dispositivos trazem de volta o que viram, por isso mantenha-os ligados até isto terminar. Depois, verifique a sua lista de dispositivos e pessoas."
+  pt-BR: "Alterações feitas depois de {when} também podem faltar: pessoas ou dispositivos que você adicionou ou removeu, e configurações. Seus outros dispositivos trazem de volta o que viram, então deixe-os ligados até isto terminar. Depois, confira sua lista de dispositivos e pessoas."
+  pt-PT: "As alterações feitas depois de {when} também podem faltar: pessoas ou dispositivos que adicionou ou removeu, e definições. Os seus outros dispositivos trazem de volta o que viram, por isso mantenha-os ligados até isto terminar. Depois, verifique a sua lista de dispositivos e pessoas."
+  ru: "Могут пропасть и изменения, сделанные после {when}: добавленные или удалённые люди и устройства, а также настройки. Другие ваши устройства вернут то, что они видели, поэтому не выключайте их, пока всё не закончится. Потом проверьте список устройств и людей."
+  sv: "Ändringar efter {when} kan också saknas: personer eller enheter som du lagt till eller tagit bort, och inställningar. Dina andra enheter för tillbaka det de har sett, så ha dem på tills det här är klart. Kontrollera sedan din lista över enheter och personer."
+  sw: "Mabadiliko yaliyofanywa baada ya {when} yanaweza kukosekana pia: watu au vifaa ulivyoongeza au kuondoa, na mipangilio. Vifaa vyako vingine hurudisha vilichoona, kwa hivyo viweke vikiwa vimewashwa hadi hili limalizike. Baadaye, kagua orodha ya vifaa na watu wako."
+  th: "การเปลี่ยนแปลงหลัง {when} อาจหายไปด้วย: คนหรืออุปกรณ์ที่คุณเพิ่มหรือนำออก และการตั้งค่า อุปกรณ์อื่นของคุณจะนำสิ่งที่เคยเห็นกลับมา ดังนั้นเปิดอุปกรณ์เหล่านั้นไว้จนกว่าจะเสร็จ จากนั้นตรวจสอบรายการอุปกรณ์และคนของคุณ"
+  tr: "Şu zamandan sonra yapılan değişiklikler de eksik olabilir: {when}. Eklediğiniz veya kaldırdığınız kişiler ya da cihazlar ve ayarlar bunlara dahildir. Diğer cihazlarınız gördüklerini geri getirir, bu yüzden bitene kadar onları açık tutun. Sonra cihaz ve kişi listenizi kontrol edin."
+  uk: "Можуть зникнути й зміни, зроблені після {when}: додані або видалені люди й пристрої, а також налаштування. Інші ваші пристрої повернуть те, що вони бачили, тож не вимикайте їх, доки все не завершиться. Потім перевірте список пристроїв і людей."
+  vi: "Các thay đổi sau {when} cũng có thể bị thiếu: người hoặc thiết bị bạn đã thêm hay gỡ, và các cài đặt. Các thiết bị khác của bạn mang trở lại những gì chúng đã thấy, nên hãy để chúng bật cho đến khi xong. Sau đó hãy kiểm tra danh sách thiết bị và người của bạn."
+  zh: "{when} 之后的更改也可能缺失：你添加或移除的人员或设备，以及设置。你的其他设备会带回它们见过的内容，所以在完成之前请让它们保持开机。之后请检查你的设备和人员列表。"
+  zh-HK: "{when} 之後的更改也可能缺失：你加入或移除的人員或裝置，以及設定。你的其他裝置會帶回它們見過的內容，所以在完成之前請讓它們保持開機。之後請檢查你的裝置和人員清單。"

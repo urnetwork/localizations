@@ -1,0 +1,43 @@
+description: "A page of the person’s calendars that their AI agents may use (calendar_links_title). After adding, changing or removing a calendar, where it isn’t known whether that was done. {name} is the person’s name for it."
+source: "No answer came for {name}. The list shows whether it was changed."
+platforms:
+  - android
+  - linux
+  - windows
+  - site
+  - apple
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "لم يصل رد بشأن {name}. تعرض القائمة ما إذا كان قد تغيّر."
+  cs: "Pro {name} nepřišla žádná odpověď. Seznam ukazuje, zda se něco změnilo."
+  de: "Für {name} kam keine Antwort. Die Liste zeigt, ob sich etwas geändert hat."
+  el: "Δεν ήρθε απάντηση για: {name}. Η λίστα δείχνει αν άλλαξε κάτι."
+  en: "No answer came for {name}. The list shows whether it was changed."
+  es: "No ha llegado respuesta sobre {name}. La lista muestra si se ha cambiado."
+  es-419: "No llegó respuesta sobre {name}. La lista muestra si cambió."
+  es-MX: "No llegó respuesta sobre {name}. La lista muestra si cambió."
+  fa: "برای {name} پاسخی نرسید. فهرست نشان می‌دهد که تغییر کرده است یا نه."
+  fr: "Aucune réponse pour {name}. La liste indique si une modification a eu lieu."
+  he: "לא התקבלה תשובה לגבי {name}. הרשימה מראה אם משהו השתנה."
+  hi: "{name} के लिए कोई जवाब नहीं आया। सूची में दिखेगा कि बदलाव हुआ या नहीं।"
+  id: "Tidak ada jawaban untuk {name}. Daftar menunjukkan apakah ada yang berubah."
+  it: "Nessuna risposta per {name}. L’elenco mostra se è stato modificato."
+  ja: "{name} について応答がありませんでした。変更されたかどうかはリストで確認できます。"
+  ko: "{name}에 대한 응답이 없습니다. 변경되었는지는 목록에서 확인할 수 있습니다."
+  nl: "Er kwam geen antwoord voor {name}. In de lijst zie je of er iets is gewijzigd."
+  pl: "Nie nadeszła odpowiedź dotycząca {name}. Lista pokazuje, czy coś się zmieniło."
+  pt: "Não chegou nenhuma resposta sobre {name}. A lista mostra se houve alteração."
+  pt-BR: "Nenhuma resposta chegou sobre {name}. A lista mostra se houve alteração."
+  pt-PT: "Não chegou nenhuma resposta sobre {name}. A lista mostra se houve alteração."
+  ru: "По календарю {name} ответа не пришло. В списке видно, изменилось ли что-то."
+  sv: "Inget svar kom för {name}. Listan visar om något har ändrats."
+  sw: "Hakuna jibu lililokuja kuhusu {name}. Orodha inaonyesha kama kuna mabadiliko."
+  th: "ไม่มีคำตอบสำหรับ {name} ดูในรายการว่ามีการเปลี่ยนแปลงหรือไม่"
+  tr: "{name} için yanıt gelmedi. Bir şeyin değişip değişmediğini listede görebilirsiniz."
+  uk: "Щодо календаря {name} відповіді не надійшло. У списку видно, чи щось змінилося."
+  vi: "Không có câu trả lời cho {name}. Danh sách cho biết có thay đổi hay không."
+  zh: "没有收到有关 {name} 的回应。列表会显示它是否已更改。"
+  zh-HK: "沒有收到有關 {name} 的回應。清單會顯示它是否已變更。"

@@ -1,7 +1,12 @@
 description: "Explains why models have different amounts of structure in the Bot run and model picker."
 source: "More structure for smaller models, less for strong ones."
 platforms:
+  - linux
   - android
+  - windows
+  - apple
+  - site
+table: Sidecar
 localizations:
   ar: "تنظيم أكثر للنماذج الصغيرة وأقل للنماذج القوية."
   cs: "Více struktury pro menší modely, méně pro ty silné."
@@ -21,7 +26,7 @@ localizations:
   ko: "작은 모델에는 더 많은 구조를, 강력한 모델에는 더 적은 구조를 적용합니다."
   nl: "Meer structuur voor kleinere modellen, minder voor sterke."
   pl: "Więcej struktury dla mniejszych modeli, mniej dla silnych."
-  pt: "Mais estrutura para modelos menores, menos para os mais potentes."
+  pt: "Mais estrutura para modelos mais pequenos, menos para os mais potentes."
   pt-BR: "Mais estrutura para modelos menores, menos para os mais potentes."
   pt-PT: "Mais estrutura para modelos mais pequenos, menos para os mais potentes."
   ru: "Больше структуры для небольших моделей, меньше для мощных."

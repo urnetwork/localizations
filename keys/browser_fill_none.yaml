@@ -1,0 +1,9 @@
+description: "URnetwork's browser extension, in its popup or in a small panel beside a field of a web page. The list beside a field is empty."
+source: "Burner has no login for {site}."
+platforms:
+  - web
+placeholders:
+  - name: site
+    type: string
+localizations:
+  en: "Burner has no login for {site}."

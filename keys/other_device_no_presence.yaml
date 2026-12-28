@@ -1,7 +1,8 @@
 description: "Android Settings L18 other-device revocation review. No presence check. Registered keys stay in place."
 source: "No presence check. Registered keys stay in place."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لا يلزم إثبات الحضور. تبقى المفاتيح المسجلة سارية."
   cs: "Přítomnost se neověřuje. Registrované klíče zůstanou platné."
@@ -21,7 +22,7 @@ localizations:
   ko: "사용자 확인이 없습니다. 등록된 키는 유지됩니다."
   nl: "Geen aanwezigheidscontrole. Geregistreerde sleutels blijven geldig."
   pl: "Obecność nie jest sprawdzana. Zarejestrowane klucze pozostają ważne."
-  pt: "Sem verificação de presença. As chaves registradas continuarão válidas."
+  pt: "Sem verificação de presença. As chaves registadas continuarão válidas."
   pt-BR: "Sem verificação de presença. As chaves registradas continuarão válidas."
   pt-PT: "Sem verificação de presença. As chaves registadas continuarão válidas."
   ru: "Проверка присутствия не выполняется. Зарегистрированные ключи останутся действительными."
@@ -32,4 +33,4 @@ localizations:
   uk: "Присутність не перевіряється. Зареєстровані ключі залишаться чинними."
   vi: "Không kiểm tra sự hiện diện. Các khóa đã đăng ký vẫn có hiệu lực."
   zh: "不验证本人在场。已注册的密钥仍然有效。"
-  zh-HK: "不會驗證本人在場。已登記的密鑰仍然有效。"
+  zh-HK: "不會驗證本人在場。已登記的金鑰仍然有效。"

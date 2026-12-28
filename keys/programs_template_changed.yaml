@@ -1,7 +1,8 @@
 description: "Android T14 template provenance. {template} is the original template name and version."
 source: "Changed from {template}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: template
     type: string
