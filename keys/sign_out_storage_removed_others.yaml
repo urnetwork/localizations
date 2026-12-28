@@ -1,0 +1,14 @@
+description: "A paragraph of its own under sign_out_storage_removed, sign_out_storage_removed_servers and their two for a browser, where the storage's records name others who used it. {others} is a list: device names, then \"1 more device\" or \"1 more person\""
+source: "Others used this storage too: {others}. What they saved only here is deleted with it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: others
+    type: string
+localizations:
+  en: "Others used this storage too: {others}. What they saved only here is deleted with it."
