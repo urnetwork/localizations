@@ -1,0 +1,16 @@
+description: "The question about a device that URnetwork's servers have as the one with the network's storage, and that this device never heard of. It comes after the person's yes to a full copy that takes a lost device's place, at the end of a restore from an export, and after Unlock for a cloud computer that keeps the storage. Its first paragraph. {name} is that device's name, or storage_other_holder_unnamed. {date} is the day it joined"
+source: "URnetwork’s servers know another device as the one with your network’s storage: {name}, in your network since {date}. This device hasn’t heard of it yet, so your storage probably moved there later."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "URnetwork’s servers know another device as the one with your network’s storage: {name}, in your network since {date}. This device hasn’t heard of it yet, so your storage probably moved there later."

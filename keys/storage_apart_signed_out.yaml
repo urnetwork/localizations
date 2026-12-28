@@ -1,0 +1,11 @@
+description: "Account > Storage, under where the network’s data lives: this device keeps the network’s storage and was removed from the network, perhaps so that a full copy on another device takes its place. Export is on the same page and works"
+source: "This device was signed out of your network. If another device went on with your storage, it doesn’t have what was saved only here. That is still on this device, and you can export it."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "This device was signed out of your network. If another device went on with your storage, it doesn’t have what was saved only here. That is still on this device, and you can export it."
