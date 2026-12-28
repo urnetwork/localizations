@@ -1,0 +1,11 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence under the request’s name: what approving does. The device and the port are on lines of their own. policy = the rules about which devices may reach what."
+source: "Devices that your network’s policy allows can reach the port named here through this device after this."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Devices that your network’s policy allows can reach the port named here through this device after this."
