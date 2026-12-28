@@ -1,0 +1,14 @@
+description: "The question about a device that URnetwork's servers have as the one with the network's storage, and that this device never heard of. It comes after the person's yes to a full copy that takes a lost device's place, at the end of a restore from an export, and after Unlock for a cloud computer that keeps the storage. Its title. {name} is that device's name, or storage_other_holder_unnamed"
+source: "Do you still have {name}?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  en: "Do you still have {name}?"
