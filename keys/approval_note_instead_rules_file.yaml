@@ -1,0 +1,11 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence in place of Approve, on a computer where nobody can say yes to an agent’s request to change or delete the file that tells agents what to do (AGENTS.md). The person can edit the file themselves."
+source: "Another device can approve this, or change the file yourself."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Another device can approve this, or change the file yourself."
