@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا توجد موافقات في انتظارك ({count})"
+    one: "موافقة واحدة في انتظارك ({count})"
+    two: "موافقتان في انتظارك ({count})"
+    few: "{count} موافقات في انتظارك"
+    many: "{count} موافقة في انتظارك"
+    other: "{count} موافقة في انتظارك"
+  cs:
+    one: "Čeká na vás {count} schválení"
+    few: "Čekají na vás {count} schválení"
+    many: "Čeká na vás {count} schválení"
+    other: "Čeká na vás {count} schválení"
+  de:
+    one: "{count} Genehmigung wartet auf dich"
+    other: "{count} Genehmigungen warten auf dich"
+  el:
+    one: "{count} έγκριση σας περιμένει"
+    other: "{count} εγκρίσεις σας περιμένουν"
   en:
     one: "{count} approval waits for you"
     other: "{count} approvals wait for you"
+  es:
+    one: "{count} aprobación te espera"
+    other: "{count} aprobaciones te esperan"
+  es-419:
+    one: "{count} aprobación te espera"
+    other: "{count} aprobaciones te esperan"
+  es-MX:
+    one: "{count} aprobación te espera"
+    other: "{count} aprobaciones te esperan"
+  fa:
+    one: "{count} تأیید منتظر شماست"
+    other: "{count} تأیید منتظر شماست"
+  fr:
+    one: "{count} approbation vous attend"
+    other: "{count} approbations vous attendent"
+  he:
+    one: "אישור {count} ממתין לך"
+    two: "{count} אישורים ממתינים לך"
+    many: "{count} אישורים ממתינים לך"
+    other: "{count} אישורים ממתינים לך"
+  hi:
+    one: "{count} स्वीकृति आपका इंतज़ार कर रही है"
+    other: "{count} स्वीकृतियाँ आपका इंतज़ार कर रही हैं"
+  id:
+    other: "{count} persetujuan menunggu Anda"
+  it:
+    one: "{count} approvazione ti attende"
+    other: "{count} approvazioni ti attendono"
+  ja:
+    other: "{count} 件の承認が待っています"
+  ko:
+    other: "승인 {count}건이 기다리고 있습니다"
+  nl:
+    one: "{count} goedkeuring wacht op je"
+    other: "{count} goedkeuringen wachten op je"
+  pl:
+    one: "{count} zatwierdzenie czeka na Ciebie"
+    few: "{count} zatwierdzenia czekają na Ciebie"
+    many: "{count} zatwierdzeń czeka na Ciebie"
+    other: "{count} zatwierdzenia czeka na Ciebie"
+  pt:
+    one: "{count} aprovação aguarda por si"
+    other: "{count} aprovações aguardam por si"
+  pt-BR:
+    one: "{count} aprovação espera por você"
+    other: "{count} aprovações esperam por você"
+  pt-PT:
+    one: "{count} aprovação aguarda por si"
+    other: "{count} aprovações aguardam por si"
+  ru:
+    one: "{count} одобрение ждёт вас"
+    few: "{count} одобрения ждут вас"
+    many: "{count} одобрений ждут вас"
+    other: "{count} одобрения ждут вас"
+  sv:
+    one: "{count} godkännande väntar på dig"
+    other: "{count} godkännanden väntar på dig"
+  sw:
+    one: "Idhini {count} inakusubiri"
+    other: "Idhini {count} zinakusubiri"
+  th:
+    other: "มี {count} การอนุมัติรอคุณอยู่"
+  tr:
+    one: "{count} onay sizi bekliyor"
+    other: "{count} onay sizi bekliyor"
+  uk:
+    one: "{count} схвалення чекає на вас"
+    few: "{count} схвалення чекають на вас"
+    many: "{count} схвалень чекають на вас"
+    other: "{count} схвалення чекають на вас"
+  vi:
+    other: "{count} phê duyệt đang chờ bạn"
+  zh:
+    other: "有 {count} 个审批在等你处理"
+  zh-HK:
+    other: "有 {count} 個審批在等你處理"

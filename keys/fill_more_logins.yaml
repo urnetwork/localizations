@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا تُملأ أي بيانات تسجيل دخول ({count}). كلها في Burner."
+    one: "تُملأ فقط بيانات تسجيل الدخول التي تغيّرت مؤخرًا. البقية في Burner."
+    two: "تُملأ فقط آخر عمليتي تسجيل دخول تغيّرتا ({count}). البقية في Burner."
+    few: "تُملأ فقط آخر {count} عمليات تسجيل دخول تغيّرت. البقية في Burner."
+    many: "تُملأ فقط آخر {count} عملية تسجيل دخول تغيّرت. البقية في Burner."
+    other: "تُملأ فقط آخر {count} عملية تسجيل دخول تغيّرت. البقية في Burner."
+  cs:
+    one: "Vyplňuje se jen naposledy změněné přihlášení. Ostatní jsou v Burner."
+    few: "Vyplňují se jen {count} naposledy změněná přihlášení. Ostatní jsou v Burner."
+    many: "Vyplňuje se jen {count} naposledy změněného přihlášení. Ostatní jsou v Burner."
+    other: "Vyplňuje se jen {count} naposledy změněných přihlášení. Ostatní jsou v Burner."
+  de:
+    one: "Nur die zuletzt geänderte Anmeldung wird ausgefüllt. Die anderen sind in Burner."
+    other: "Nur die {count} zuletzt geänderten Anmeldungen werden ausgefüllt. Die anderen sind in Burner."
+  el:
+    one: "Συμπληρώνεται μόνο η σύνδεση που άλλαξε τελευταία. Οι υπόλοιπες είναι στο Burner."
+    other: "Συμπληρώνονται μόνο οι {count} συνδέσεις που άλλαξαν τελευταίες. Οι υπόλοιπες είναι στο Burner."
   en:
     one: "Only the login that changed last fills. The others are in Burner."
     other: "Only the {count} logins that changed last fill. The others are in Burner."
+  es:
+    one: "Solo se rellena el inicio de sesión que cambió por última vez. Los demás están en Burner."
+    other: "Solo se rellenan los {count} inicios de sesión que cambiaron por última vez. Los demás están en Burner."
+  es-419:
+    one: "Solo se rellena el inicio de sesión que cambió por última vez. Los demás están en Burner."
+    other: "Solo se rellenan los {count} inicios de sesión que cambiaron por última vez. Los demás están en Burner."
+  es-MX:
+    one: "Solo se rellena el inicio de sesión que cambió por última vez. Los demás están en Burner."
+    other: "Solo se rellenan los {count} inicios de sesión que cambiaron por última vez. Los demás están en Burner."
+  fa:
+    one: "فقط {count} مورد اطلاعات ورودی که آخر از همه تغییر کرده است پر می‌شود. بقیه در Burner هستند."
+    other: "فقط {count} مورد اطلاعات ورودی که آخر از همه تغییر کرده‌اند پر می‌شوند. بقیه در Burner هستند."
+  fr:
+    one: "Seul le dernier identifiant modifié est rempli. Les autres sont dans Burner."
+    other: "Seuls les {count} derniers identifiants modifiés sont remplis. Les autres sont dans Burner."
+  he:
+    one: "רק פרט הכניסה שהשתנה אחרון ממולא. השאר נמצאים ב-Burner."
+    two: "רק שני פרטי הכניסה ({count}) שהשתנו אחרונים ממולאים. השאר נמצאים ב-Burner."
+    many: "רק {count} פרטי הכניסה שהשתנו אחרונים ממולאים. השאר נמצאים ב-Burner."
+    other: "רק {count} פרטי הכניסה שהשתנו אחרונים ממולאים. השאר נמצאים ב-Burner."
+  hi:
+    one: "सिर्फ़ सबसे हाल में बदला लॉगिन भरा जाता है। बाकी Burner में हैं।"
+    other: "सिर्फ़ सबसे हाल में बदले {count} लॉगिन भरे जाते हैं। बाकी Burner में हैं।"
+  id:
+    other: "Hanya {count} info masuk yang terakhir berubah yang diisi. Lainnya ada di Burner."
+  it:
+    one: "Viene compilato solo l’accesso modificato per ultimo. Gli altri sono in Burner."
+    other: "Vengono compilati solo i {count} accessi modificati per ultimi. Gli altri sono in Burner."
+  ja:
+    other: "入力できるのは、最近変更された {count} 件のログイン情報だけです。ほかは Burner にあります。"
+  ko:
+    other: "최근에 변경된 로그인 정보 {count}개만 입력됩니다. 나머지는 Burner에 있습니다."
+  nl:
+    one: "Alleen de laatst gewijzigde login wordt ingevuld. De andere staan in Burner."
+    other: "Alleen de {count} laatst gewijzigde logins worden ingevuld. De andere staan in Burner."
+  pl:
+    one: "Wypełnia się tylko ostatnio zmieniony login. Pozostałe są w Burner."
+    few: "Wypełniają się tylko {count} ostatnio zmienione loginy. Pozostałe są w Burner."
+    many: "Wypełnia się tylko {count} ostatnio zmienionych loginów. Pozostałe są w Burner."
+    other: "Wypełnia się tylko {count} ostatnio zmienionego loginu. Pozostałe są w Burner."
+  pt:
+    one: "Só o início de sessão alterado mais recentemente é preenchido. Os outros estão no Burner."
+    other: "Só os {count} inícios de sessão alterados mais recentemente são preenchidos. Os outros estão no Burner."
+  pt-BR:
+    one: "Só o login alterado por último é preenchido. Os outros estão no Burner."
+    other: "Só os {count} logins alterados por último são preenchidos. Os outros estão no Burner."
+  pt-PT:
+    one: "Só o início de sessão alterado mais recentemente é preenchido. Os outros estão no Burner."
+    other: "Só os {count} inícios de sessão alterados mais recentemente são preenchidos. Os outros estão no Burner."
+  ru:
+    one: "Заполняется только последний изменённый логин. Остальные в Burner."
+    few: "Заполняются только {count} последних изменённых логина. Остальные в Burner."
+    many: "Заполняются только {count} последних изменённых логинов. Остальные в Burner."
+    other: "Заполняется только {count} последнего изменённого логина. Остальные в Burner."
+  sv:
+    one: "Bara den senast ändrade inloggningen fylls i. De andra finns i Burner."
+    other: "Bara de {count} senast ändrade inloggningarna fylls i. De andra finns i Burner."
+  sw:
+    one: "Taarifa ya kuingia iliyobadilika mwisho pekee ndiyo hujazwa. Nyingine ziko katika Burner."
+    other: "Taarifa {count} za kuingia zilizobadilika mwisho pekee ndizo hujazwa. Nyingine ziko katika Burner."
+  th:
+    other: "กรอกได้เฉพาะข้อมูลเข้าสู่ระบบ {count} รายการที่เปลี่ยนล่าสุด รายการอื่นอยู่ใน Burner"
+  tr:
+    one: "Yalnızca en son değişen giriş bilgisi doldurulur. Diğerleri Burner’da."
+    other: "Yalnızca en son değişen {count} giriş bilgisi doldurulur. Diğerleri Burner’da."
+  uk:
+    one: "Заповнюється лише останній змінений логін. Решта в Burner."
+    few: "Заповнюються лише {count} останні змінені логіни. Решта в Burner."
+    many: "Заповнюються лише {count} останніх змінених логінів. Решта в Burner."
+    other: "Заповнюється лише {count} останнього зміненого логіна. Решта в Burner."
+  vi:
+    other: "Chỉ {count} thông tin đăng nhập thay đổi gần đây nhất được điền. Các thông tin khác ở trong Burner."
+  zh:
+    other: "仅填写最近更改的 {count} 条登录信息。其余的在 Burner 中。"
+  zh-HK:
+    other: "僅填寫最近更改的 {count} 條登入資料。其餘的在 Burner 中。"

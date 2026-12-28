@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا إدخال قيد المحو."
+    one: "إدخال واحد قيد المحو. يستمر ذلك تلقائيًا."
+    two: "إدخالان قيد المحو. يستمر ذلك تلقائيًا."
+    few: "{count} إدخالات قيد المحو. يستمر ذلك تلقائيًا."
+    many: "{count} إدخالًا قيد المحو. يستمر ذلك تلقائيًا."
+    other: "{count} إدخال قيد المحو. يستمر ذلك تلقائيًا."
+  cs:
+    one: "Maže se {count} záznam. Pokračuje to samo."
+    few: "Mažou se {count} záznamy. Pokračuje to samo."
+    many: "Maže se {count} záznamu. Pokračuje to samo."
+    other: "Maže se {count} záznamů. Pokračuje to samo."
+  de:
+    one: "{count} Eintrag wird gelöscht. Das läuft von selbst weiter."
+    other: "{count} Einträge werden gelöscht. Das läuft von selbst weiter."
+  el:
+    one: "Διαγράφεται {count} καταχώριση. Αυτό συνεχίζεται μόνο του."
+    other: "Διαγράφονται {count} καταχωρίσεις. Αυτό συνεχίζεται μόνο του."
   en:
     one: "{count} entry is being erased. That goes on by itself."
     other: "{count} entries are being erased. That goes on by itself."
+  es:
+    one: "Se está borrando {count} entrada. Eso sigue solo."
+    other: "Se están borrando {count} entradas. Eso sigue solo."
+  es-419:
+    one: "Se está borrando {count} entrada. Eso sigue solo."
+    other: "Se están borrando {count} entradas. Eso sigue solo."
+  es-MX:
+    one: "Se está borrando {count} entrada. Eso sigue solo."
+    other: "Se están borrando {count} entradas. Eso sigue solo."
+  fa:
+    one: "{count} مدخل در حال پاک شدن است. این کار خودش ادامه می‌یابد."
+    other: "{count} مدخل در حال پاک شدن هستند. این کار خودش ادامه می‌یابد."
+  fr:
+    one: "{count} entrée est en cours d’effacement. Cela se poursuit tout seul."
+    other: "{count} entrées sont en cours d’effacement. Cela se poursuit tout seul."
+  he:
+    one: "רישום אחד נמחק כעת. זה ממשיך מעצמו."
+    two: "שני רישומים נמחקים כעת. זה ממשיך מעצמו."
+    many: "{count} רישומים נמחקים כעת. זה ממשיך מעצמו."
+    other: "{count} רישומים נמחקים כעת. זה ממשיך מעצמו."
+  hi:
+    one: "{count} एंट्री मिटाई जा रही है। यह अपने आप चलता रहेगा।"
+    other: "{count} एंट्री मिटाई जा रही हैं। यह अपने आप चलता रहेगा।"
+  id:
+    other: "{count} entri sedang dihapus. Ini berlanjut sendiri."
+  it:
+    one: "{count} voce è in fase di cancellazione. Prosegue da sola."
+    other: "{count} voci sono in fase di cancellazione. Prosegue da sola."
+  ja:
+    other: "{count} 件の項目を消去しています。自動で続きます。"
+  ko:
+    other: "항목 {count}개를 지우는 중입니다. 저절로 계속됩니다."
+  nl:
+    one: "{count} vermelding wordt gewist. Dat gaat vanzelf verder."
+    other: "{count} vermeldingen worden gewist. Dat gaat vanzelf verder."
+  pl:
+    one: "Trwa wymazywanie {count} wpisu. Dzieje się to samo."
+    few: "Trwa wymazywanie {count} wpisów. Dzieje się to samo."
+    many: "Trwa wymazywanie {count} wpisów. Dzieje się to samo."
+    other: "Trwa wymazywanie {count} wpisu. Dzieje się to samo."
+  pt:
+    one: "{count} entrada está a ser apagada. Isso continua sozinho."
+    other: "{count} entradas estão a ser apagadas. Isso continua sozinho."
+  pt-BR:
+    one: "{count} entrada está sendo apagada. Isso continua sozinho."
+    other: "{count} entradas estão sendo apagadas. Isso continua sozinho."
+  pt-PT:
+    one: "{count} entrada está a ser apagada. Isso continua sozinho."
+    other: "{count} entradas estão a ser apagadas. Isso continua sozinho."
+  ru:
+    one: "Стирается {count} запись. Это продолжится само."
+    few: "Стираются {count} записи. Это продолжится само."
+    many: "Стираются {count} записей. Это продолжится само."
+    other: "Стирается {count} записи. Это продолжится само."
+  sv:
+    one: "{count} post håller på att raderas. Det fortsätter av sig självt."
+    other: "{count} poster håller på att raderas. Det fortsätter av sig självt."
+  sw:
+    one: "Ingizo {count} linafutwa. Hilo linaendelea lenyewe."
+    other: "Maingizo {count} yanafutwa. Hilo linaendelea lenyewe."
+  th:
+    other: "กำลังลบ {count} รายการ การลบจะดำเนินต่อเอง"
+  tr:
+    one: "{count} girdi siliniyor. Bu kendiliğinden sürer."
+    other: "{count} girdi siliniyor. Bu kendiliğinden sürer."
+  uk:
+    one: "Стирається {count} запис. Це триватиме саме."
+    few: "Стираються {count} записи. Це триватиме саме."
+    many: "Стирається {count} записів. Це триватиме саме."
+    other: "Стирається {count} запису. Це триватиме саме."
+  vi:
+    other: "Đang xóa {count} mục. Việc này tự tiếp tục."
+  zh:
+    other: "正在清除 {count} 个条目。此过程会自动继续。"
+  zh-HK:
+    other: "正在清除 {count} 個項目。此過程會自動繼續。"

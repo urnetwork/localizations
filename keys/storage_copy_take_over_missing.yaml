@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا مستودعات ناقصة من هذه النسخة ({count})."
+    one: "مستودع واحد ليس في هذه النسخة ({count}). إذا استخدمت النسخة فسيضيع."
+    two: "مستودعان ليسا في هذه النسخة ({count}). إذا استخدمت النسخة فسيضيعان."
+    few: "{count} مستودعات ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
+    many: "{count} مستودعًا ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
+    other: "{count} مستودع ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
+  cs:
+    one: "{count} repozitář v této kopii není. Pokud kopii použijete, bude ztracen."
+    few: "{count} repozitáře v této kopii nejsou. Pokud kopii použijete, budou ztraceny."
+    many: "{count} repozitáře v této kopii není. Pokud kopii použijete, budou ztraceny."
+    other: "{count} repozitářů v této kopii není. Pokud kopii použijete, budou ztraceny."
+  de:
+    one: "{count} Repository fehlt in dieser Kopie. Wenn du die Kopie verwendest, ist es verloren."
+    other: "{count} Repositorys fehlen in dieser Kopie. Wenn du die Kopie verwendest, sind sie verloren."
+  el:
+    one: "{count} αποθετήριο δεν υπάρχει σε αυτό το αντίγραφο. Αν χρησιμοποιήσετε το αντίγραφο, θα χαθεί."
+    other: "{count} αποθετήρια δεν υπάρχουν σε αυτό το αντίγραφο. Αν χρησιμοποιήσετε το αντίγραφο, θα χαθούν."
   en:
     one: "{count} repository isn’t in this copy. If you use the copy, it’s gone."
     other: "{count} repositories aren’t in this copy. If you use the copy, they’re gone."
+  es:
+    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
+    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+  es-419:
+    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
+    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+  es-MX:
+    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
+    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+  fa:
+    one: "{count} مخزن در این نسخه نیست. اگر از این نسخه استفاده کنید، از دست می‌رود."
+    other: "{count} مخزن در این نسخه نیستند. اگر از این نسخه استفاده کنید، از دست می‌روند."
+  fr:
+    one: "{count} dépôt n’est pas dans cette copie. Si vous utilisez la copie, il est perdu."
+    other: "{count} dépôts ne sont pas dans cette copie. Si vous utilisez la copie, ils sont perdus."
+  he:
+    one: "מאגר {count} אינו בעותק הזה. אם ייעשה שימוש בעותק, הוא יאבד."
+    two: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
+    many: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
+    other: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
+  hi:
+    one: "{count} रिपॉज़िटरी इस कॉपी में नहीं है। अगर आप यह कॉपी इस्तेमाल करते हैं, तो वह चली जाएगी।"
+    other: "{count} रिपॉज़िटरी इस कॉपी में नहीं हैं। अगर आप यह कॉपी इस्तेमाल करते हैं, तो वे चली जाएँगी।"
+  id:
+    other: "{count} repositori tidak ada di salinan ini. Jika Anda menggunakan salinan ini, repositori itu hilang."
+  it:
+    one: "{count} repository non è in questa copia. Se usi la copia, va perso."
+    other: "{count} repository non sono in questa copia. Se usi la copia, vanno persi."
+  ja:
+    other: "{count} 件のリポジトリがこのコピーにありません。このコピーを使うと失われます。"
+  ko:
+    other: "저장소 {count}개가 이 사본에 없습니다. 이 사본을 사용하면 사라집니다."
+  nl:
+    one: "{count} repository zit niet in deze kopie. Als je de kopie gebruikt, is die weg."
+    other: "{count} repository’s zitten niet in deze kopie. Als je de kopie gebruikt, zijn ze weg."
+  pl:
+    one: "{count} repozytorium nie ma w tej kopii. Jeśli użyjesz kopii, przepadnie."
+    few: "{count} repozytoriów nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
+    many: "{count} repozytoriów nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
+    other: "{count} repozytorium nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
+  pt:
+    one: "{count} repositório não está nesta cópia. Se usar a cópia, perde-se."
+    other: "{count} repositórios não estão nesta cópia. Se usar a cópia, perdem-se."
+  pt-BR:
+    one: "{count} repositório não está nesta cópia. Se você usar a cópia, ele se perde."
+    other: "{count} repositórios não estão nesta cópia. Se você usar a cópia, eles se perdem."
+  pt-PT:
+    one: "{count} repositório não está nesta cópia. Se usar a cópia, perde-se."
+    other: "{count} repositórios não estão nesta cópia. Se usar a cópia, perdem-se."
+  ru:
+    one: "{count} репозитория нет в этой копии. Если вы используете копию, он пропадёт."
+    few: "{count} репозиториев нет в этой копии. Если вы используете копию, они пропадут."
+    many: "{count} репозиториев нет в этой копии. Если вы используете копию, они пропадут."
+    other: "{count} репозитория нет в этой копии. Если вы используете копию, они пропадут."
+  sv:
+    one: "{count} kodförråd finns inte i den här kopian. Om du använder kopian är det borta."
+    other: "{count} kodförråd finns inte i den här kopian. Om du använder kopian är de borta."
+  sw:
+    one: "Hazina {count} haimo katika nakala hii. Ukitumia nakala, itapotea."
+    other: "Hazina {count} hazimo katika nakala hii. Ukitumia nakala, zitapotea."
+  th:
+    other: "{count} ที่เก็บไม่อยู่ในสำเนานี้ หากคุณใช้สำเนานี้ ที่เก็บจะหายไป"
+  tr:
+    one: "{count} depo bu kopyada yok. Kopyayı kullanırsanız kaybolur."
+    other: "{count} depo bu kopyada yok. Kopyayı kullanırsanız kaybolurlar."
+  uk:
+    one: "{count} репозиторію немає в цій копії. Якщо ви використаєте копію, він зникне."
+    few: "{count} репозиторіїв немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
+    many: "{count} репозиторіїв немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
+    other: "{count} репозиторію немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
+  vi:
+    other: "{count} kho không có trong bản sao này. Nếu bạn dùng bản sao, chúng sẽ mất."
+  zh:
+    other: "有 {count} 个仓库不在此副本中。如果使用此副本，这些仓库将会丢失。"
+  zh-HK:
+    other: "有 {count} 個儲存庫不在此副本中。如果使用此副本，這些儲存庫將會遺失。"

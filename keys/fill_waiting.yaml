@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا بيانات دخول محفوظة في تطبيق آخر في طريقها إلى Burner."
+    one: "بيانات دخول واحدة حفظتها في تطبيق آخر في طريقها إلى Burner. وهي تُعبَّأ بالفعل."
+    two: "بيانات دخول لحسابين حفظتها في تطبيق آخر في طريقها إلى Burner. وهي تُعبَّأ بالفعل."
+    few: "{count} بيانات دخول حفظتها في تطبيق آخر في طريقها إلى Burner. وهي تُعبَّأ بالفعل."
+    many: "{count} بيانات دخول حفظتها في تطبيق آخر في طريقها إلى Burner. وهي تُعبَّأ بالفعل."
+    other: "{count} بيانات دخول حفظتها في تطبيق آخر في طريقها إلى Burner. وهي تُعبَّأ بالفعل."
+  cs:
+    one: "{count} přihlášení, které jste uložili v jiné aplikaci, je na cestě do Burner. Už se vyplňuje."
+    few: "{count} přihlášení, která jste uložili v jiné aplikaci, jsou na cestě do Burner. Už se vyplňují."
+    many: "{count} přihlášení, která jste uložili v jiné aplikaci, je na cestě do Burner. Už se vyplňují."
+    other: "{count} přihlášení, která jste uložili v jiné aplikaci, je na cestě do Burner. Už se vyplňují."
+  de:
+    one: "{count} Anmeldung, die du in einer anderen App gespeichert hast, ist auf dem Weg zu Burner. Sie wird schon ausgefüllt."
+    other: "{count} Anmeldungen, die du in einer anderen App gespeichert hast, sind auf dem Weg zu Burner. Sie werden schon ausgefüllt."
+  el:
+    one: "{count} σύνδεση που αποθηκεύσατε σε άλλη εφαρμογή είναι καθ’ οδόν προς το Burner. Συμπληρώνεται ήδη."
+    other: "{count} συνδέσεις που αποθηκεύσατε σε άλλη εφαρμογή είναι καθ’ οδόν προς το Burner. Συμπληρώνονται ήδη."
   en:
     one: "{count} login that you saved in another app is on its way to Burner. It fills already."
     other: "{count} logins that you saved in another app are on their way to Burner. They fill already."
+  es:
+    one: "{count} inicio de sesión que guardaste en otra app está de camino a Burner. Ya se rellena."
+    other: "{count} inicios de sesión que guardaste en otra app están de camino a Burner. Ya se rellenan."
+  es-419:
+    one: "{count} inicio de sesión que guardaste en otra app está de camino a Burner. Ya se rellena."
+    other: "{count} inicios de sesión que guardaste en otra app están de camino a Burner. Ya se rellenan."
+  es-MX:
+    one: "{count} inicio de sesión que guardaste en otra app está de camino a Burner. Ya se rellena."
+    other: "{count} inicios de sesión que guardaste en otra app están de camino a Burner. Ya se rellenan."
+  fa:
+    one: "{count} اطلاعات ورودی که در برنامهٔ دیگری ذخیره کردید در راه Burner است. همین حالا هم پر می‌شود."
+    other: "{count} اطلاعات ورودی که در برنامهٔ دیگری ذخیره کردید در راه Burner هستند. همین حالا هم پر می‌شوند."
+  fr:
+    one: "{count} identifiant que vous avez enregistré dans une autre appli est en route vers Burner. Il est déjà rempli."
+    other: "{count} identifiants que vous avez enregistrés dans une autre appli sont en route vers Burner. Ils sont déjà remplis."
+  he:
+    one: "פרטי כניסה לחשבון אחד ששמרת באפליקציה אחרת בדרך ל-Burner. הם כבר ממולאים."
+    two: "פרטי כניסה לשני חשבונות ששמרת באפליקציה אחרת בדרך ל-Burner. הם כבר ממולאים."
+    many: "{count} פרטי כניסה ששמרת באפליקציה אחרת בדרך ל-Burner. הם כבר ממולאים."
+    other: "{count} פרטי כניסה ששמרת באפליקציה אחרת בדרך ל-Burner. הם כבר ממולאים."
+  hi:
+    one: "दूसरे ऐप में सेव किया गया {count} लॉगिन Burner में पहुँच रहा है। वह अभी से भर जाता है।"
+    other: "दूसरे ऐप में सेव किए गए {count} लॉगिन Burner में पहुँच रहे हैं। वे अभी से भर जाते हैं।"
+  id:
+    other: "{count} info masuk yang Anda simpan di aplikasi lain sedang menuju Burner. Semuanya sudah dapat diisi."
+  it:
+    one: "{count} accesso che hai salvato in un’altra app sta arrivando a Burner. Viene già inserito."
+    other: "{count} accessi che hai salvato in un’altra app stanno arrivando a Burner. Vengono già inseriti."
+  ja:
+    other: "ほかのアプリで保存した {count} 件のログイン情報を Burner に送っています。すでに入力に使えます。"
+  ko:
+    other: "다른 앱에서 저장한 로그인 정보 {count}개가 Burner로 전송되고 있습니다. 이미 입력에 사용됩니다."
+  nl:
+    one: "{count} login die je in een andere app hebt opgeslagen, is onderweg naar Burner. Hij wordt al ingevuld."
+    other: "{count} logins die je in een andere app hebt opgeslagen, zijn onderweg naar Burner. Ze worden al ingevuld."
+  pl:
+    one: "{count} login zapisany w innej aplikacji jest w drodze do Burner. Już jest wypełniany."
+    few: "{count} loginy zapisane w innej aplikacji są w drodze do Burner. Już są wypełniane."
+    many: "{count} loginów zapisanych w innej aplikacji jest w drodze do Burner. Już są wypełniane."
+    other: "{count} loginu zapisanego w innej aplikacji jest w drodze do Burner. Już są wypełniane."
+  pt:
+    one: "{count} início de sessão que guardou noutra app está a caminho do Burner. Já é preenchido."
+    other: "{count} inícios de sessão que guardou noutra app estão a caminho do Burner. Já são preenchidos."
+  pt-BR:
+    one: "{count} login que você salvou em outro app está a caminho do Burner. Ele já é preenchido."
+    other: "{count} logins que você salvou em outro app estão a caminho do Burner. Eles já são preenchidos."
+  pt-PT:
+    one: "{count} início de sessão que guardou noutra app está a caminho do Burner. Já é preenchido."
+    other: "{count} inícios de sessão que guardou noutra app estão a caminho do Burner. Já são preenchidos."
+  ru:
+    one: "{count} логин, сохранённый в другом приложении, передаётся в Burner. Он уже подставляется."
+    few: "{count} логина, сохранённые в другом приложении, передаются в Burner. Они уже подставляются."
+    many: "{count} логинов, сохранённых в другом приложении, передаются в Burner. Они уже подставляются."
+    other: "{count} логина, сохранённого в другом приложении, передаются в Burner. Они уже подставляются."
+  sv:
+    one: "{count} inloggning som du sparade i en annan app är på väg till Burner. Den fylls redan i."
+    other: "{count} inloggningar som du sparade i en annan app är på väg till Burner. De fylls redan i."
+  sw:
+    one: "Taarifa {count} ya kuingia uliyohifadhi katika programu nyingine iko njiani kwenda Burner. Tayari inajazwa."
+    other: "Taarifa {count} za kuingia ulizohifadhi katika programu nyingine ziko njiani kwenda Burner. Tayari zinajazwa."
+  th:
+    other: "ข้อมูลเข้าสู่ระบบ {count} รายการที่คุณบันทึกในแอปอื่นกำลังส่งไปยัง Burner และกรอกได้แล้ว"
+  tr:
+    one: "Başka bir uygulamada kaydettiğiniz {count} giriş bilgisi Burner’a gidiyor. Şimdiden dolduruluyor."
+    other: "Başka bir uygulamada kaydettiğiniz {count} giriş bilgisi Burner’a gidiyor. Şimdiden dolduruluyor."
+  uk:
+    one: "{count} логін, збережений в іншому застосунку, прямує до Burner. Він уже заповнюється."
+    few: "{count} логіни, збережені в іншому застосунку, прямують до Burner. Вони вже заповнюються."
+    many: "{count} логінів, збережених в іншому застосунку, прямують до Burner. Вони вже заповнюються."
+    other: "{count} логіна, збереженого в іншому застосунку, прямують до Burner. Вони вже заповнюються."
+  vi:
+    other: "{count} thông tin đăng nhập bạn đã lưu trong ứng dụng khác đang được chuyển đến Burner. Chúng đã điền được."
+  zh:
+    other: "你在其他应用中保存的 {count} 条登录信息正在传送到 Burner。它们已可填写。"
+  zh-HK:
+    other: "你在其他應用程式中儲存的 {count} 條登入資料正在傳送到 Burner。它們已可填寫。"

@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لم يُعَد أي ملف ({count})"
+    one: "أُعيد ملف واحد ({count})"
+    two: "أُعيد ملفان ({count})"
+    few: "أُعيدت {count} ملفات"
+    many: "أُعيد {count} ملفًا"
+    other: "أُعيد {count} ملف"
+  cs:
+    one: "{count} soubor vrácen zpět"
+    few: "{count} soubory vráceny zpět"
+    many: "{count} souboru vráceno zpět"
+    other: "{count} souborů vráceno zpět"
+  de:
+    one: "{count} Datei zurückgesetzt"
+    other: "{count} Dateien zurückgesetzt"
+  el:
+    one: "Επαναφέρθηκε {count} αρχείο"
+    other: "Επαναφέρθηκαν {count} αρχεία"
   en:
     one: "{count} file put back"
     other: "{count} files put back"
+  es:
+    one: "{count} archivo devuelto a su estado"
+    other: "{count} archivos devueltos a su estado"
+  es-419:
+    one: "{count} archivo devuelto a su estado"
+    other: "{count} archivos devueltos a su estado"
+  es-MX:
+    one: "{count} archivo devuelto a su estado"
+    other: "{count} archivos devueltos a su estado"
+  fa:
+    one: "{count} فایل به عقب برگردانده شد"
+    other: "{count} فایل به عقب برگردانده شد"
+  fr:
+    one: "{count} fichier rétabli"
+    other: "{count} fichiers rétablis"
+  he:
+    one: "קובץ {count} הוחזר אחורה"
+    two: "{count} קבצים הוחזרו אחורה"
+    many: "{count} קבצים הוחזרו אחורה"
+    other: "{count} קבצים הוחזרו אחורה"
+  hi:
+    one: "{count} फ़ाइल वापस ले जाई गई"
+    other: "{count} फ़ाइलें वापस ले जाई गईं"
+  id:
+    other: "{count} file dikembalikan"
+  it:
+    one: "{count} file ripristinato"
+    other: "{count} file ripristinati"
+  ja:
+    other: "{count} 件のファイルを元に戻しました"
+  ko:
+    other: "파일 {count}개를 되돌렸습니다"
+  nl:
+    one: "{count} bestand teruggezet"
+    other: "{count} bestanden teruggezet"
+  pl:
+    one: "Cofnięto {count} plik"
+    few: "Cofnięto {count} pliki"
+    many: "Cofnięto {count} plików"
+    other: "Cofnięto {count} pliku"
+  pt:
+    one: "{count} ficheiro reposto"
+    other: "{count} ficheiros repostos"
+  pt-BR:
+    one: "{count} arquivo restaurado"
+    other: "{count} arquivos restaurados"
+  pt-PT:
+    one: "{count} ficheiro reposto"
+    other: "{count} ficheiros repostos"
+  ru:
+    one: "Возвращён {count} файл"
+    few: "Возвращено {count} файла"
+    many: "Возвращено {count} файлов"
+    other: "Возвращено {count} файла"
+  sv:
+    one: "{count} fil återställd"
+    other: "{count} filer återställda"
+  sw:
+    one: "Faili {count} imerudishwa"
+    other: "Faili {count} zimerudishwa"
+  th:
+    other: "ย้อนกลับ {count} ไฟล์แล้ว"
+  tr:
+    one: "{count} dosya geri alındı"
+    other: "{count} dosya geri alındı"
+  uk:
+    one: "Повернуто {count} файл"
+    few: "Повернуто {count} файли"
+    many: "Повернуто {count} файлів"
+    other: "Повернуто {count} файлу"
+  vi:
+    other: "Đã đưa {count} tệp trở lại"
+  zh:
+    other: "已恢复 {count} 个文件"
+  zh-HK:
+    other: "已還原 {count} 個檔案"

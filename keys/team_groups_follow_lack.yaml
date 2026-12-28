@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا أحد في المجموعة بلا الدور ({count})."
+    one: "شخص واحد في المجموعة ({count}) ليس لديه الدور."
+    two: "شخصان في المجموعة ({count}) ليس لديهما الدور."
+    few: "{count} أشخاص في المجموعة ليس لديهم الدور."
+    many: "{count} شخصًا في المجموعة ليس لديهم الدور."
+    other: "{count} شخص في المجموعة ليس لديهم الدور."
+  cs:
+    one: "{count} člověk ve skupině roli nemá."
+    few: "{count} lidé ve skupině roli nemají."
+    many: "{count} člověka ve skupině roli nemá."
+    other: "{count} lidí ve skupině roli nemá."
+  de:
+    one: "{count} Person in der Gruppe hat die Rolle nicht."
+    other: "{count} Personen in der Gruppe haben die Rolle nicht."
+  el:
+    one: "{count} άτομο της ομάδας δεν έχει τον ρόλο."
+    other: "{count} άτομα της ομάδας δεν έχουν τον ρόλο."
   en:
     one: "{count} person in the group doesn’t have the role."
     other: "{count} people in the group don’t have the role."
+  es:
+    one: "{count} persona del grupo no tiene el rol."
+    other: "{count} personas del grupo no tienen el rol."
+  es-419:
+    one: "{count} persona del grupo no tiene el rol."
+    other: "{count} personas del grupo no tienen el rol."
+  es-MX:
+    one: "{count} persona del grupo no tiene el rol."
+    other: "{count} personas del grupo no tienen el rol."
+  fa:
+    one: "{count} نفر در گروه این نقش را ندارد."
+    other: "{count} نفر در گروه این نقش را ندارند."
+  fr:
+    one: "{count} personne du groupe n’a pas le rôle."
+    other: "{count} personnes du groupe n’ont pas le rôle."
+  he:
+    one: "לאדם {count} בקבוצה אין את התפקיד."
+    two: "ל-{count} אנשים בקבוצה אין את התפקיד."
+    many: "ל-{count} אנשים בקבוצה אין את התפקיד."
+    other: "ל-{count} אנשים בקבוצה אין את התפקיד."
+  hi:
+    one: "समूह में {count} व्यक्ति के पास भूमिका नहीं है।"
+    other: "समूह में {count} लोगों के पास भूमिका नहीं है।"
+  id:
+    other: "{count} orang di grup tidak memiliki peran ini."
+  it:
+    one: "{count} persona nel gruppo non ha il ruolo."
+    other: "{count} persone nel gruppo non hanno il ruolo."
+  ja:
+    other: "グループの {count} 人がこのロールを持っていません。"
+  ko:
+    other: "그룹의 {count}명에게 이 역할이 없습니다."
+  nl:
+    one: "{count} persoon in de groep heeft de rol niet."
+    other: "{count} mensen in de groep hebben de rol niet."
+  pl:
+    one: "{count} osoba w grupie nie ma tej roli."
+    few: "{count} osoby w grupie nie mają tej roli."
+    many: "{count} osób w grupie nie ma tej roli."
+    other: "{count} osoby w grupie nie ma tej roli."
+  pt:
+    one: "{count} pessoa do grupo não tem a função."
+    other: "{count} pessoas do grupo não têm a função."
+  pt-BR:
+    one: "{count} pessoa do grupo não tem a função."
+    other: "{count} pessoas do grupo não têm a função."
+  pt-PT:
+    one: "{count} pessoa do grupo não tem a função."
+    other: "{count} pessoas do grupo não têm a função."
+  ru:
+    one: "У {count} человека в группе нет этой роли."
+    few: "У {count} человек в группе нет этой роли."
+    many: "У {count} человек в группе нет этой роли."
+    other: "У {count} человека в группе нет этой роли."
+  sv:
+    one: "{count} person i gruppen har inte rollen."
+    other: "{count} personer i gruppen har inte rollen."
+  sw:
+    one: "Mtu {count} katika kikundi hana jukumu."
+    other: "Watu {count} katika kikundi hawana jukumu."
+  th:
+    other: "{count} คนในกลุ่มไม่มีบทบาทนี้"
+  tr:
+    one: "Gruptaki {count} kişi role sahip değil."
+    other: "Gruptaki {count} kişi role sahip değil."
+  uk:
+    one: "{count} людина в групі не має цієї ролі."
+    few: "{count} людини в групі не мають цієї ролі."
+    many: "{count} людей у групі не мають цієї ролі."
+    other: "{count} людини в групі не мають цієї ролі."
+  vi:
+    other: "{count} người trong nhóm không có vai trò này."
+  zh:
+    other: "群组中有 {count} 人没有此角色。"
+  zh-HK:
+    other: "群組中有 {count} 人沒有此角色。"

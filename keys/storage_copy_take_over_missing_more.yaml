@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا مستودعات أخرى ({count})"
+    one: "مستودع آخر ({count})"
+    two: "مستودعان آخران ({count})"
+    few: "{count} مستودعات أخرى"
+    many: "{count} مستودعًا آخر"
+    other: "{count} مستودع آخر"
+  cs:
+    one: "{count} další repozitář"
+    few: "{count} další repozitáře"
+    many: "{count} dalšího repozitáře"
+    other: "{count} dalších repozitářů"
+  de:
+    one: "{count} weiteres Repository"
+    other: "{count} weitere Repositorys"
+  el:
+    one: "{count} ακόμη αποθετήριο"
+    other: "{count} ακόμη αποθετήρια"
   en:
     one: "{count} more repository"
     other: "{count} more repositories"
+  es:
+    one: "{count} repositorio más"
+    other: "{count} repositorios más"
+  es-419:
+    one: "{count} repositorio más"
+    other: "{count} repositorios más"
+  es-MX:
+    one: "{count} repositorio más"
+    other: "{count} repositorios más"
+  fa:
+    one: "{count} مخزن دیگر"
+    other: "{count} مخزن دیگر"
+  fr:
+    one: "{count} autre dépôt"
+    other: "{count} autres dépôts"
+  he:
+    one: "עוד מאגר {count}"
+    two: "עוד {count} מאגרים"
+    many: "עוד {count} מאגרים"
+    other: "עוד {count} מאגרים"
+  hi:
+    one: "{count} और रिपॉज़िटरी"
+    other: "{count} और रिपॉज़िटरी"
+  id:
+    other: "{count} repositori lagi"
+  it:
+    one: "{count} altro repository"
+    other: "{count} altri repository"
+  ja:
+    other: "ほか {count} 件のリポジトリ"
+  ko:
+    other: "저장소 {count}개 더"
+  nl:
+    one: "Nog {count} repository"
+    other: "Nog {count} repository’s"
+  pl:
+    one: "Jeszcze {count} repozytorium"
+    few: "Jeszcze {count} repozytoria"
+    many: "Jeszcze {count} repozytoriów"
+    other: "Jeszcze {count} repozytorium"
+  pt:
+    one: "Mais {count} repositório"
+    other: "Mais {count} repositórios"
+  pt-BR:
+    one: "Mais {count} repositório"
+    other: "Mais {count} repositórios"
+  pt-PT:
+    one: "Mais {count} repositório"
+    other: "Mais {count} repositórios"
+  ru:
+    one: "Ещё {count} репозиторий"
+    few: "Ещё {count} репозитория"
+    many: "Ещё {count} репозиториев"
+    other: "Ещё {count} репозитория"
+  sv:
+    one: "{count} kodförråd till"
+    other: "{count} kodförråd till"
+  sw:
+    one: "Hazina nyingine {count}"
+    other: "Hazina nyingine {count}"
+  th:
+    other: "อีก {count} ที่เก็บ"
+  tr:
+    one: "{count} depo daha"
+    other: "{count} depo daha"
+  uk:
+    one: "Ще {count} репозиторій"
+    few: "Ще {count} репозиторії"
+    many: "Ще {count} репозиторіїв"
+    other: "Ще {count} репозиторію"
+  vi:
+    other: "{count} kho nữa"
+  zh:
+    other: "另有 {count} 个仓库"
+  zh-HK:
+    other: "另有 {count} 個儲存庫"

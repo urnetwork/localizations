@@ -15,6 +15,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا أجهزة أخرى ({count}) حتى {time}"
+    one: "جهاز آخر ({count}) حتى {time}"
+    two: "جهازان آخران ({count}) حتى {time}"
+    few: "{count} أجهزة أخرى حتى {time}"
+    many: "{count} جهازًا آخر حتى {time}"
+    other: "{count} جهاز آخر حتى {time}"
+  cs:
+    one: "Ještě {count} zařízení do {time}"
+    few: "Ještě {count} zařízení do {time}"
+    many: "Ještě {count} zařízení do {time}"
+    other: "Ještě {count} zařízení do {time}"
+  de:
+    one: "{count} weiteres Gerät bis {time}"
+    other: "{count} weitere Geräte bis {time}"
+  el:
+    one: "{count} ακόμη συσκευή έως {time}"
+    other: "{count} ακόμη συσκευές έως {time}"
   en:
     one: "{count} more device until {time}"
     other: "{count} more devices until {time}"
+  es:
+    one: "{count} dispositivo más hasta {time}"
+    other: "{count} dispositivos más hasta {time}"
+  es-419:
+    one: "{count} dispositivo más hasta {time}"
+    other: "{count} dispositivos más hasta {time}"
+  es-MX:
+    one: "{count} dispositivo más hasta {time}"
+    other: "{count} dispositivos más hasta {time}"
+  fa:
+    one: "{count} دستگاه دیگر تا {time}"
+    other: "{count} دستگاه دیگر تا {time}"
+  fr:
+    one: "{count} autre appareil jusqu’à {time}"
+    other: "{count} autres appareils jusqu’à {time}"
+  he:
+    one: "עוד מכשיר {count} עד {time}"
+    two: "עוד {count} מכשירים עד {time}"
+    many: "עוד {count} מכשירים עד {time}"
+    other: "עוד {count} מכשירים עד {time}"
+  hi:
+    one: "{time} तक {count} और डिवाइस"
+    other: "{time} तक {count} और डिवाइस"
+  id:
+    other: "{count} perangkat lagi sampai {time}"
+  it:
+    one: "Ancora {count} dispositivo fino a {time}"
+    other: "Ancora {count} dispositivi fino a {time}"
+  ja:
+    other: "{time} まであと {count} 台"
+  ko:
+    other: "{time}까지 기기 {count}대 더"
+  nl:
+    one: "Nog {count} apparaat tot {time}"
+    other: "Nog {count} apparaten tot {time}"
+  pl:
+    one: "Jeszcze {count} urządzenie do {time}"
+    few: "Jeszcze {count} urządzenia do {time}"
+    many: "Jeszcze {count} urządzeń do {time}"
+    other: "Jeszcze {count} urządzenia do {time}"
+  pt:
+    one: "Mais {count} dispositivo até {time}"
+    other: "Mais {count} dispositivos até {time}"
+  pt-BR:
+    one: "Mais {count} dispositivo até {time}"
+    other: "Mais {count} dispositivos até {time}"
+  pt-PT:
+    one: "Mais {count} dispositivo até {time}"
+    other: "Mais {count} dispositivos até {time}"
+  ru:
+    one: "Ещё {count} устройство до {time}"
+    few: "Ещё {count} устройства до {time}"
+    many: "Ещё {count} устройств до {time}"
+    other: "Ещё {count} устройства до {time}"
+  sv:
+    one: "Ytterligare {count} enhet till och med {time}"
+    other: "Ytterligare {count} enheter till och med {time}"
+  sw:
+    one: "Kifaa {count} zaidi hadi {time}"
+    other: "Vifaa {count} zaidi hadi {time}"
+  th:
+    other: "อีก {count} เครื่องจนถึง {time}"
+  tr:
+    one: "{time} tarihine kadar {count} cihaz daha"
+    other: "{time} tarihine kadar {count} cihaz daha"
+  uk:
+    one: "Ще {count} пристрій до {time}"
+    few: "Ще {count} пристрої до {time}"
+    many: "Ще {count} пристроїв до {time}"
+    other: "Ще {count} пристрою до {time}"
+  vi:
+    other: "{count} thiết bị nữa đến {time}"
+  zh:
+    other: "在 {time} 之前还可加入 {count} 台设备"
+  zh-HK:
+    other: "在 {time} 之前還可加入 {count} 部裝置"

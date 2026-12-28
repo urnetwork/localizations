@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: days
 localizations:
+  ar:
+    zero: "تم التمديد {days} يوم أثناء عدم توفر الحوسبة"
+    one: "تم التمديد يومًا واحدًا ({days}) أثناء عدم توفر الحوسبة"
+    two: "تم التمديد يومين ({days}) أثناء عدم توفر الحوسبة"
+    few: "تم التمديد {days} أيام أثناء عدم توفر الحوسبة"
+    many: "تم التمديد {days} يومًا أثناء عدم توفر الحوسبة"
+    other: "تم التمديد {days} يوم أثناء عدم توفر الحوسبة"
+  cs:
+    one: "Prodlouženo o {days} den, kdy výpočty nebyly dostupné"
+    few: "Prodlouženo o {days} dny, kdy výpočty nebyly dostupné"
+    many: "Prodlouženo o {days} dne, kdy výpočty nebyly dostupné"
+    other: "Prodlouženo o {days} dní, kdy výpočty nebyly dostupné"
+  de:
+    one: "Um {days} Tag verlängert, während Rechenleistung nicht verfügbar war"
+    other: "Um {days} Tage verlängert, während Rechenleistung nicht verfügbar war"
+  el:
+    one: "Παρατάθηκε κατά {days} ημέρα όσο ο υπολογισμός δεν ήταν διαθέσιμος"
+    other: "Παρατάθηκε κατά {days} ημέρες όσο ο υπολογισμός δεν ήταν διαθέσιμος"
   en:
     one: "Extended by {days} day while compute was unavailable"
     other: "Extended by {days} days while compute was unavailable"
+  es:
+    one: "Ampliado {days} día mientras el cómputo no estaba disponible"
+    other: "Ampliado {days} días mientras el cómputo no estaba disponible"
+  es-419:
+    one: "Ampliado {days} día mientras el cómputo no estaba disponible"
+    other: "Ampliado {days} días mientras el cómputo no estaba disponible"
+  es-MX:
+    one: "Ampliado {days} día mientras el cómputo no estaba disponible"
+    other: "Ampliado {days} días mientras el cómputo no estaba disponible"
+  fa:
+    one: "{days} روز تمدید شد، چون پردازش در دسترس نبود"
+    other: "{days} روز تمدید شد، چون پردازش در دسترس نبود"
+  fr:
+    one: "Prolongé de {days} jour pendant que le calcul était indisponible"
+    other: "Prolongé de {days} jours pendant que le calcul était indisponible"
+  he:
+    one: "הוארך ביום אחד ({days}) בזמן שהמחשוב לא היה זמין"
+    two: "הוארך ביומיים ({days}) בזמן שהמחשוב לא היה זמין"
+    many: "הוארך ב-{days} ימים בזמן שהמחשוב לא היה זמין"
+    other: "הוארך ב-{days} ימים בזמן שהמחשוב לא היה זמין"
+  hi:
+    one: "कंप्यूट उपलब्ध न होने के दौरान {days} दिन बढ़ाया गया"
+    other: "कंप्यूट उपलब्ध न होने के दौरान {days} दिन बढ़ाया गया"
+  id:
+    other: "Diperpanjang {days} hari selama komputasi tidak tersedia"
+  it:
+    one: "Prolungato di {days} giorno mentre il calcolo non era disponibile"
+    other: "Prolungato di {days} giorni mentre il calcolo non era disponibile"
+  ja:
+    other: "コンピューティングを利用できなかったため {days} 日延長"
+  ko:
+    other: "컴퓨팅을 사용할 수 없던 동안 {days}일 연장됨"
+  nl:
+    one: "Verlengd met {days} dag terwijl rekenkracht niet beschikbaar was"
+    other: "Verlengd met {days} dagen terwijl rekenkracht niet beschikbaar was"
+  pl:
+    one: "Przedłużono o {days} dzień, gdy obliczenia były niedostępne"
+    few: "Przedłużono o {days} dni, gdy obliczenia były niedostępne"
+    many: "Przedłużono o {days} dni, gdy obliczenia były niedostępne"
+    other: "Przedłużono o {days} dnia, gdy obliczenia były niedostępne"
+  pt:
+    one: "Prolongado {days} dia enquanto a computação esteve indisponível"
+    other: "Prolongado {days} dias enquanto a computação esteve indisponível"
+  pt-BR:
+    one: "Estendido por {days} dia enquanto a computação esteve indisponível"
+    other: "Estendido por {days} dias enquanto a computação esteve indisponível"
+  pt-PT:
+    one: "Prolongado {days} dia enquanto a computação esteve indisponível"
+    other: "Prolongado {days} dias enquanto a computação esteve indisponível"
+  ru:
+    one: "Продлён на {days} день, пока вычисления были недоступны"
+    few: "Продлён на {days} дня, пока вычисления были недоступны"
+    many: "Продлён на {days} дней, пока вычисления были недоступны"
+    other: "Продлён на {days} дня, пока вычисления были недоступны"
+  sv:
+    one: "Förlängd med {days} dag medan beräkning inte var tillgänglig"
+    other: "Förlängd med {days} dagar medan beräkning inte var tillgänglig"
+  sw:
+    one: "Imeongezwa siku {days} wakati ukokotoaji haukupatikana"
+    other: "Imeongezwa siku {days} wakati ukokotoaji haukupatikana"
+  th:
+    other: "ขยายเวลา {days} วันในช่วงที่ใช้การประมวลผลไม่ได้"
+  tr:
+    one: "İşlem kullanılamadığı için {days} gün uzatıldı"
+    other: "İşlem kullanılamadığı için {days} gün uzatıldı"
+  uk:
+    one: "Продовжено на {days} день, поки обчислення були недоступні"
+    few: "Продовжено на {days} дні, поки обчислення були недоступні"
+    many: "Продовжено на {days} днів, поки обчислення були недоступні"
+    other: "Продовжено на {days} дня, поки обчислення були недоступні"
+  vi:
+    other: "Đã gia hạn thêm {days} ngày trong khi điện toán không khả dụng"
+  zh:
+    other: "因计算服务不可用而延长 {days} 天"
+  zh-HK:
+    other: "因計算服務不可用而延長 {days} 天"

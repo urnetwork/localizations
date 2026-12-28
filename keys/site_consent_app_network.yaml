@@ -6,4 +6,9 @@ placeholders:
   - name: network
     type: string
 localizations:
+  ar: "بشبكتك {network}"
+  de: "mit deinem Netzwerk {network}"
   en: "to your network {network}"
+  es: "a tu red {network}"
+  ru: "к вашей сети {network}"
+  zh: "到你的网络 {network}"

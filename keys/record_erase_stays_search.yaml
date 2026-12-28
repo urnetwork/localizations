@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "اسم الجلسة في فهرس البحث"
+    one: "اسم الجلسة بجانب إدخال واحد آخر في فهرس البحث"
+    two: "اسم الجلسة بجانب إدخالين آخرين في فهرس البحث"
+    few: "اسم الجلسة بجانب {count} إدخالات أخرى في فهرس البحث"
+    many: "اسم الجلسة بجانب {count} إدخالًا آخر في فهرس البحث"
+    other: "اسم الجلسة بجانب {count} إدخال آخر في فهرس البحث"
+  cs:
+    one: "Název relace u {count} dalšího záznamu ve vyhledávacím indexu"
+    few: "Název relace u {count} dalších záznamů ve vyhledávacím indexu"
+    many: "Název relace u {count} dalšího záznamu ve vyhledávacím indexu"
+    other: "Název relace u {count} dalších záznamů ve vyhledávacím indexu"
+  de:
+    one: "Der Name der Sitzung bei {count} anderen Eintrag im Suchindex"
+    other: "Der Name der Sitzung bei {count} anderen Einträgen im Suchindex"
+  el:
+    one: "Το όνομα της συνεδρίας δίπλα σε {count} άλλη καταχώριση στο ευρετήριο αναζήτησης"
+    other: "Το όνομα της συνεδρίας δίπλα σε {count} άλλες καταχωρίσεις στο ευρετήριο αναζήτησης"
   en:
     one: "The session’s name beside {count} other entry in the search index"
     other: "The session’s name beside {count} other entries in the search index"
+  es:
+    one: "El nombre de la sesión junto a {count} entrada más del índice de búsqueda"
+    other: "El nombre de la sesión junto a {count} entradas más del índice de búsqueda"
+  es-419:
+    one: "El nombre de la sesión junto a {count} entrada más del índice de búsqueda"
+    other: "El nombre de la sesión junto a {count} entradas más del índice de búsqueda"
+  es-MX:
+    one: "El nombre de la sesión junto a {count} entrada más del índice de búsqueda"
+    other: "El nombre de la sesión junto a {count} entradas más del índice de búsqueda"
+  fa:
+    one: "نام نشست در کنار {count} مدخل دیگر در نمایهٔ جستجو"
+    other: "نام نشست در کنار {count} مدخل دیگر در نمایهٔ جستجو"
+  fr:
+    one: "Le nom de la session à côté de {count} autre entrée dans l’index de recherche"
+    other: "Le nom de la session à côté de {count} autres entrées dans l’index de recherche"
+  he:
+    one: "שם הסשן ליד רישום אחד אחר באינדקס החיפוש"
+    two: "שם הסשן ליד שני רישומים אחרים באינדקס החיפוש"
+    many: "שם הסשן ליד {count} רישומים אחרים באינדקס החיפוש"
+    other: "שם הסשן ליד {count} רישומים אחרים באינדקס החיפוש"
+  hi:
+    one: "खोज इंडेक्स में {count} अन्य एंट्री के साथ सत्र का नाम"
+    other: "खोज इंडेक्स में {count} अन्य एंट्री के साथ सत्र का नाम"
+  id:
+    other: "Nama sesi di samping {count} entri lain dalam indeks pencarian"
+  it:
+    one: "Il nome della sessione accanto a {count} altra voce nell’indice di ricerca"
+    other: "Il nome della sessione accanto ad altre {count} voci nell’indice di ricerca"
+  ja:
+    other: "検索インデックスのほかの項目 {count} 件に付いたセッションの名前"
+  ko:
+    other: "검색 색인의 다른 항목 {count}개 옆에 있는 세션 이름"
+  nl:
+    one: "De naam van de sessie bij {count} andere vermelding in de zoekindex"
+    other: "De naam van de sessie bij {count} andere vermeldingen in de zoekindex"
+  pl:
+    one: "Nazwa sesji przy {count} innym wpisie w indeksie wyszukiwania"
+    few: "Nazwa sesji przy {count} innych wpisach w indeksie wyszukiwania"
+    many: "Nazwa sesji przy {count} innych wpisach w indeksie wyszukiwania"
+    other: "Nazwa sesji przy {count} innego wpisu w indeksie wyszukiwania"
+  pt:
+    one: "O nome da sessão junto de {count} outra entrada no índice de pesquisa"
+    other: "O nome da sessão junto de {count} outras entradas no índice de pesquisa"
+  pt-BR:
+    one: "O nome da sessão ao lado de {count} outra entrada no índice de busca"
+    other: "O nome da sessão ao lado de {count} outras entradas no índice de busca"
+  pt-PT:
+    one: "O nome da sessão junto de {count} outra entrada no índice de pesquisa"
+    other: "O nome da sessão junto de {count} outras entradas no índice de pesquisa"
+  ru:
+    one: "Имя сеанса рядом с {count} другой записью в поисковом индексе"
+    few: "Имя сеанса рядом с {count} другими записями в поисковом индексе"
+    many: "Имя сеанса рядом с {count} другими записями в поисковом индексе"
+    other: "Имя сеанса рядом с {count} другой записи в поисковом индексе"
+  sv:
+    one: "Sessionens namn bredvid {count} annan post i sökindexet"
+    other: "Sessionens namn bredvid {count} andra poster i sökindexet"
+  sw:
+    one: "Jina la kipindi kando ya ingizo lingine {count} katika faharasa ya utafutaji"
+    other: "Jina la kipindi kando ya maingizo mengine {count} katika faharasa ya utafutaji"
+  th:
+    other: "ชื่อเซสชันที่อยู่ข้างรายการอื่น {count} รายการในดัชนีการค้นหา"
+  tr:
+    one: "Arama dizinindeki {count} başka girdinin yanında oturumun adı"
+    other: "Arama dizinindeki {count} başka girdinin yanında oturumun adı"
+  uk:
+    one: "Назва сеансу поруч із {count} іншим записом у пошуковому індексі"
+    few: "Назва сеансу поруч із {count} іншими записами в пошуковому індексі"
+    many: "Назва сеансу поруч із {count} іншими записами в пошуковому індексі"
+    other: "Назва сеансу поруч із {count} іншого запису в пошуковому індексі"
+  vi:
+    other: "Tên của phiên bên cạnh {count} mục khác trong chỉ mục tìm kiếm"
+  zh:
+    other: "搜索索引中 {count} 个其他条目旁的会话名称"
+  zh-HK:
+    other: "搜尋索引中 {count} 個其他項目旁的工作階段名稱"

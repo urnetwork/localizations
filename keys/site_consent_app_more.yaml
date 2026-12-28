@@ -6,4 +6,9 @@ placeholders:
   - name: address
     type: string
 localizations:
+  ar: "اعرف المزيد على {address}"
+  de: "Mehr dazu auf {address}"
   en: "Learn more at {address}"
+  es: "Más información en {address}"
+  ru: "Подробнее на {address}"
+  zh: "前往 {address} 了解更多"

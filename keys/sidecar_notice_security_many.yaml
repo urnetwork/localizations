@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا إشعارات أمان تحتاج إليك ({count})"
+    one: "إشعار أمان واحد يحتاج إليك ({count})"
+    two: "إشعارا أمان يحتاجان إليك ({count})"
+    few: "{count} إشعارات أمان تحتاج إليك"
+    many: "{count} إشعار أمان يحتاج إليك"
+    other: "{count} إشعار أمان يحتاج إليك"
+  cs:
+    one: "{count} bezpečnostní oznámení vyžaduje vaši pozornost"
+    few: "{count} bezpečnostní oznámení vyžadují vaši pozornost"
+    many: "{count} bezpečnostního oznámení vyžaduje vaši pozornost"
+    other: "{count} bezpečnostních oznámení vyžaduje vaši pozornost"
+  de:
+    one: "{count} Sicherheitshinweis braucht dich"
+    other: "{count} Sicherheitshinweise brauchen dich"
+  el:
+    one: "{count} ειδοποίηση ασφαλείας χρειάζεται την προσοχή σας"
+    other: "{count} ειδοποιήσεις ασφαλείας χρειάζονται την προσοχή σας"
   en:
     one: "{count} security notice needs you"
     other: "{count} security notices need you"
+  es:
+    one: "{count} aviso de seguridad te necesita"
+    other: "{count} avisos de seguridad te necesitan"
+  es-419:
+    one: "{count} aviso de seguridad te necesita"
+    other: "{count} avisos de seguridad te necesitan"
+  es-MX:
+    one: "{count} aviso de seguridad te necesita"
+    other: "{count} avisos de seguridad te necesitan"
+  fa:
+    one: "{count} اعلان امنیتی به شما نیاز دارد"
+    other: "{count} اعلان امنیتی به شما نیاز دارند"
+  fr:
+    one: "{count} avis de sécurité requiert votre attention"
+    other: "{count} avis de sécurité requièrent votre attention"
+  he:
+    one: "התראת אבטחה {count} דורשת את תשומת ליבך"
+    two: "{count} התראות אבטחה דורשות את תשומת ליבך"
+    many: "{count} התראות אבטחה דורשות את תשומת ליבך"
+    other: "{count} התראות אבטחה דורשות את תשומת ליבך"
+  hi:
+    one: "{count} सुरक्षा सूचना पर आपका ध्यान चाहिए"
+    other: "{count} सुरक्षा सूचनाओं पर आपका ध्यान चाहिए"
+  id:
+    other: "{count} pemberitahuan keamanan memerlukan Anda"
+  it:
+    one: "{count} avviso di sicurezza richiede la tua attenzione"
+    other: "{count} avvisi di sicurezza richiedono la tua attenzione"
+  ja:
+    other: "{count} 件のセキュリティ通知について確認が必要です"
+  ko:
+    other: "보안 알림 {count}건을 확인해야 합니다"
+  nl:
+    one: "{count} beveiligingsmelding heeft je nodig"
+    other: "{count} beveiligingsmeldingen hebben je nodig"
+  pl:
+    one: "{count} powiadomienie o bezpieczeństwie wymaga Twojej uwagi"
+    few: "{count} powiadomienia o bezpieczeństwie wymagają Twojej uwagi"
+    many: "{count} powiadomień o bezpieczeństwie wymaga Twojej uwagi"
+    other: "{count} powiadomienia o bezpieczeństwie wymaga Twojej uwagi"
+  pt:
+    one: "{count} aviso de segurança precisa de si"
+    other: "{count} avisos de segurança precisam de si"
+  pt-BR:
+    one: "{count} aviso de segurança precisa de você"
+    other: "{count} avisos de segurança precisam de você"
+  pt-PT:
+    one: "{count} aviso de segurança precisa de si"
+    other: "{count} avisos de segurança precisam de si"
+  ru:
+    one: "{count} уведомление о безопасности требует вашего внимания"
+    few: "{count} уведомления о безопасности требуют вашего внимания"
+    many: "{count} уведомлений о безопасности требуют вашего внимания"
+    other: "{count} уведомления о безопасности требуют вашего внимания"
+  sv:
+    one: "{count} säkerhetsmeddelande behöver dig"
+    other: "{count} säkerhetsmeddelanden behöver dig"
+  sw:
+    one: "Arifa {count} ya usalama inakuhitaji"
+    other: "Arifa {count} za usalama zinakuhitaji"
+  th:
+    other: "มีการแจ้งเตือนความปลอดภัย {count} รายการที่ต้องให้คุณดู"
+  tr:
+    one: "{count} güvenlik bildirimi ilginizi bekliyor"
+    other: "{count} güvenlik bildirimi ilginizi bekliyor"
+  uk:
+    one: "{count} сповіщення про безпеку потребує вашої уваги"
+    few: "{count} сповіщення про безпеку потребують вашої уваги"
+    many: "{count} сповіщень про безпеку потребують вашої уваги"
+    other: "{count} сповіщення про безпеку потребують вашої уваги"
+  vi:
+    other: "{count} thông báo bảo mật cần bạn xem"
+  zh:
+    other: "有 {count} 条安全通知需要你处理"
+  zh-HK:
+    other: "有 {count} 條安全通知需要你處理"

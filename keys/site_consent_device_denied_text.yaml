@@ -3,4 +3,9 @@ source: "The command was not run, and the terminal that asked stops waiting. You
 platforms:
   - site
 localizations:
+  ar: "لم يُشغَّل الأمر، وتتوقف الطرفية التي طلبته عن الانتظار. يمكنك إغلاق هذه النافذة."
+  de: "Der Befehl wurde nicht ausgeführt, und das Terminal, das gefragt hat, wartet nicht länger. Du kannst dieses Fenster schließen."
   en: "The command was not run, and the terminal that asked stops waiting. You can close this window."
+  es: "El comando no se ejecutó y la terminal que lo pidió deja de esperar. Puedes cerrar esta ventana."
+  ru: "Команда не выполнена, и терминал, который её запросил, больше не ждёт. Это окно можно закрыть."
+  zh: "该命令未运行，发出请求的终端会停止等待。你可以关闭此窗口。"

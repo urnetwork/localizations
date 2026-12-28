@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا تصدير سابق يحتوي عليها."
+    one: "ما زال تصدير سابق واحد يحتوي عليها."
+    two: "ما زال تصديران سابقان يحتويان عليها."
+    few: "ما زالت {count} تصديرات سابقة تحتوي عليها."
+    many: "ما زال {count} تصديرًا سابقًا يحتوي عليها."
+    other: "ما زال {count} تصدير سابق يحتوي عليها."
+  cs:
+    one: "Stále ji obsahuje {count} dřívější export."
+    few: "Stále ji obsahují {count} dřívější exporty."
+    many: "Stále ji obsahuje {count} dřívějšího exportu."
+    other: "Stále ji obsahuje {count} dřívějších exportů."
+  de:
+    one: "{count} früherer Export enthält ihn noch."
+    other: "{count} frühere Exporte enthalten ihn noch."
+  el:
+    one: "Εξακολουθεί να την περιέχει {count} παλαιότερη εξαγωγή."
+    other: "Εξακολουθούν να την περιέχουν {count} παλαιότερες εξαγωγές."
   en:
     one: "{count} earlier export still contains it."
     other: "{count} earlier exports still contain it."
+  es:
+    one: "{count} exportación anterior aún lo contiene."
+    other: "{count} exportaciones anteriores aún lo contienen."
+  es-419:
+    one: "{count} exportación anterior aún lo contiene."
+    other: "{count} exportaciones anteriores aún lo contienen."
+  es-MX:
+    one: "{count} exportación anterior aún lo contiene."
+    other: "{count} exportaciones anteriores aún lo contienen."
+  fa:
+    one: "{count} خروجی پیشین هنوز آن را دارد."
+    other: "{count} خروجی پیشین هنوز آن را دارند."
+  fr:
+    one: "{count} exportation antérieure la contient encore."
+    other: "{count} exportations antérieures la contiennent encore."
+  he:
+    one: "ייצוא קודם אחד עדיין מכיל אותו."
+    two: "שני ייצואים קודמים עדיין מכילים אותו."
+    many: "{count} ייצואים קודמים עדיין מכילים אותו."
+    other: "{count} ייצואים קודמים עדיין מכילים אותו."
+  hi:
+    one: "{count} पुराने एक्सपोर्ट में यह अब भी है।"
+    other: "{count} पुराने एक्सपोर्ट में यह अब भी है।"
+  id:
+    other: "{count} ekspor sebelumnya masih memuatnya."
+  it:
+    one: "{count} esportazione precedente lo contiene ancora."
+    other: "{count} esportazioni precedenti lo contengono ancora."
+  ja:
+    other: "以前の書き出し {count} 件に、まだ含まれています。"
+  ko:
+    other: "이전 내보내기 {count}개에 아직 들어 있습니다."
+  nl:
+    one: "{count} eerdere export bevat deze nog."
+    other: "{count} eerdere exports bevatten deze nog."
+  pl:
+    one: "Nadal zawiera ją {count} wcześniejszy eksport."
+    few: "Nadal zawierają ją {count} wcześniejsze eksporty."
+    many: "Nadal zawiera ją {count} wcześniejszych eksportów."
+    other: "Nadal zawiera ją {count} wcześniejszego eksportu."
+  pt:
+    one: "{count} exportação anterior ainda o contém."
+    other: "{count} exportações anteriores ainda o contêm."
+  pt-BR:
+    one: "{count} exportação anterior ainda o contém."
+    other: "{count} exportações anteriores ainda o contêm."
+  pt-PT:
+    one: "{count} exportação anterior ainda o contém."
+    other: "{count} exportações anteriores ainda o contêm."
+  ru:
+    one: "Его всё ещё содержит {count} прежний экспорт."
+    few: "Его всё ещё содержат {count} прежних экспорта."
+    many: "Его всё ещё содержат {count} прежних экспортов."
+    other: "Его всё ещё содержат {count} прежнего экспорта."
+  sv:
+    one: "{count} tidigare export innehåller det fortfarande."
+    other: "{count} tidigare exporter innehåller det fortfarande."
+  sw:
+    one: "Usafirishaji {count} wa awali bado unaiweka."
+    other: "Usafirishaji {count} wa awali bado unaiweka."
+  th:
+    other: "การส่งออกก่อนหน้า {count} รายการยังมีข้อมูลนี้อยู่"
+  tr:
+    one: "{count} eski dışa aktarma bunu hâlâ içeriyor."
+    other: "{count} eski dışa aktarma bunu hâlâ içeriyor."
+  uk:
+    one: "Його досі містить {count} попередній експорт."
+    few: "Його досі містять {count} попередні експорти."
+    many: "Його досі містять {count} попередніх експортів."
+    other: "Його досі містять {count} попереднього експорту."
+  vi:
+    other: "{count} bản xuất trước đó vẫn chứa nó."
+  zh:
+    other: "{count} 个先前的导出仍包含它。"
+  zh-HK:
+    other: "{count} 個先前的匯出仍包含它。"
