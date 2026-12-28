@@ -1,0 +1,11 @@
+description: "Team, the audit log. What an event was, as the title of its row: an Owner or Admin stopped a device or a person from connecting for now, by a signed change."
+source: "Device or person suspended"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Device or person suspended"
