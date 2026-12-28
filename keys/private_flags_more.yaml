@@ -12,6 +12,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا شيء يتبعها بعد محو بعضها."
+    one: "يتبعها إدخال واحد آخر بعد محو بعضها."
+    two: "يتبعها إدخالان آخران بعد محو بعضها."
+    few: "يتبعها {count} إدخالات أخرى بعد محو بعضها."
+    many: "يتبعها {count} إدخالًا آخر بعد محو بعضها."
+    other: "يتبعها {count} إدخال آخر بعد محو بعضها."
+  cs:
+    one: "Až budou některé z těchto vymazány, následuje ještě {count}."
+    few: "Až budou některé z těchto vymazány, následují ještě {count}."
+    many: "Až budou některé z těchto vymazány, následuje ještě {count}."
+    other: "Až budou některé z těchto vymazány, následuje ještě {count}."
+  de:
+    one: "{count} weiterer folgt, sobald einige davon gelöscht sind."
+    other: "{count} weitere folgen, sobald einige davon gelöscht sind."
+  el:
+    one: "Ακολουθεί ακόμη {count} όταν διαγραφούν ορισμένες από αυτές."
+    other: "Ακολουθούν ακόμη {count} όταν διαγραφούν ορισμένες από αυτές."
   en:
     one: "{count} more follows once some of these are erased."
     other: "{count} more follow once some of these are erased."
+  es:
+    one: "Sigue {count} más cuando se borren algunas de estas."
+    other: "Siguen {count} más cuando se borren algunas de estas."
+  es-419:
+    one: "Sigue {count} más cuando se borren algunas de estas."
+    other: "Siguen {count} más cuando se borren algunas de estas."
+  es-MX:
+    one: "Sigue {count} más cuando se borren algunas de estas."
+    other: "Siguen {count} más cuando se borren algunas de estas."
+  fa:
+    one: "پس از پاک شدن بعضی از اینها، {count} مورد دیگر می‌آید."
+    other: "پس از پاک شدن بعضی از اینها، {count} مورد دیگر می‌آید."
+  fr:
+    one: "{count} autre suivra une fois que certaines de celles-ci seront effacées."
+    other: "{count} autres suivront une fois que certaines de celles-ci seront effacées."
+  he:
+    one: "עוד אחד יופיע אחרי שחלק מאלה יימחקו."
+    two: "עוד שניים יופיעו אחרי שחלק מאלה יימחקו."
+    many: "עוד {count} יופיעו אחרי שחלק מאלה יימחקו."
+    other: "עוד {count} יופיעו אחרי שחלק מאלה יימחקו."
+  hi:
+    one: "इनमें से कुछ मिटाए जाने पर {count} और आएगी।"
+    other: "इनमें से कुछ मिटाए जाने पर {count} और आएँगी।"
+  id:
+    other: "{count} lagi menyusul setelah beberapa di antaranya dihapus."
+  it:
+    one: "Ne segue {count} altra quando alcune di queste saranno cancellate."
+    other: "Ne seguono altre {count} quando alcune di queste saranno cancellate."
+  ja:
+    other: "これらの一部を消去すると、さらに {count} 件が表示されます。"
+  ko:
+    other: "이 중 일부를 지우면 {count}개가 더 나옵니다."
+  nl:
+    one: "Er volgt er nog {count} zodra enkele hiervan zijn gewist."
+    other: "Er volgen er nog {count} zodra enkele hiervan zijn gewist."
+  pl:
+    one: "Gdy niektóre z nich zostaną wymazane, pojawi się jeszcze {count}."
+    few: "Gdy niektóre z nich zostaną wymazane, pojawią się jeszcze {count}."
+    many: "Gdy niektóre z nich zostaną wymazane, pojawi się jeszcze {count}."
+    other: "Gdy niektóre z nich zostaną wymazane, pojawi się jeszcze {count}."
+  pt:
+    one: "Segue-se mais {count} quando algumas destas forem apagadas."
+    other: "Seguem-se mais {count} quando algumas destas forem apagadas."
+  pt-BR:
+    one: "Mais {count} aparece quando algumas destas forem apagadas."
+    other: "Mais {count} aparecem quando algumas destas forem apagadas."
+  pt-PT:
+    one: "Segue-se mais {count} quando algumas destas forem apagadas."
+    other: "Seguem-se mais {count} quando algumas destas forem apagadas."
+  ru:
+    one: "Когда часть из них будет стёрта, появится ещё {count}."
+    few: "Когда часть из них будет стёрта, появятся ещё {count}."
+    many: "Когда часть из них будет стёрта, появятся ещё {count}."
+    other: "Когда часть из них будет стёрта, появятся ещё {count}."
+  sv:
+    one: "{count} till följer när några av de här har raderats."
+    other: "{count} till följer när några av de här har raderats."
+  sw:
+    one: "{count} zaidi linafuata baadhi ya haya yakishafutwa."
+    other: "{count} zaidi yanafuata baadhi ya haya yakishafutwa."
+  th:
+    other: "เมื่อลบบางรายการเหล่านี้แล้วจะมีอีก {count} รายการตามมา"
+  tr:
+    one: "Bunlardan bazıları silinince {count} tane daha gelir."
+    other: "Bunlardan bazıları silinince {count} tane daha gelir."
+  uk:
+    one: "Коли частину з них буде стерто, з’явиться ще {count}."
+    few: "Коли частину з них буде стерто, з’являться ще {count}."
+    many: "Коли частину з них буде стерто, з’явиться ще {count}."
+    other: "Коли частину з них буде стерто, з’явиться ще {count}."
+  vi:
+    other: "Còn {count} mục nữa sẽ hiện ra khi một số mục ở đây được xóa."
+  zh:
+    other: "清除其中一些后，还会出现 {count} 个。"
+  zh-HK:
+    other: "清除其中一些後，還會出現 {count} 個。"

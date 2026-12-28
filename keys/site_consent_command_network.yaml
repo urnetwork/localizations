@@ -6,4 +6,9 @@ placeholders:
   - name: network
     type: string
 localizations:
+  ar: "في شبكتك {network}"
+  de: "in deinem Netzwerk {network}"
   en: "in your network {network}"
+  es: "en tu red {network}"
+  ru: "в вашей сети {network}"
+  zh: "在你的网络 {network} 中"

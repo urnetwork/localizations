@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا جلسات لمساعدين فرعيين"
+    one: "جلسة واحدة لمساعد فرعي"
+    two: "جلستان لمساعدين فرعيين"
+    few: "{count} جلسات لمساعدين فرعيين"
+    many: "{count} جلسة لمساعدين فرعيين"
+    other: "{count} جلسة لمساعدين فرعيين"
+  cs:
+    one: "{count} relace pomocníka"
+    few: "{count} relace pomocníků"
+    many: "{count} relace pomocníků"
+    other: "{count} relací pomocníků"
+  de:
+    one: "{count} Sitzung eines Helfers"
+    other: "{count} Sitzungen von Helfern"
+  el:
+    one: "{count} συνεδρία ενός βοηθού"
+    other: "{count} συνεδρίες βοηθών"
   en:
     one: "{count} session of a helper"
     other: "{count} sessions of helpers"
+  es:
+    one: "{count} sesión de un ayudante"
+    other: "{count} sesiones de ayudantes"
+  es-419:
+    one: "{count} sesión de un ayudante"
+    other: "{count} sesiones de ayudantes"
+  es-MX:
+    one: "{count} sesión de un ayudante"
+    other: "{count} sesiones de ayudantes"
+  fa:
+    one: "{count} نشست یک دستیار فرعی"
+    other: "{count} نشست دستیارهای فرعی"
+  fr:
+    one: "{count} session d’un auxiliaire"
+    other: "{count} sessions d’auxiliaires"
+  he:
+    one: "סשן אחד של עוזר"
+    two: "שני סשנים של עוזרים"
+    many: "{count} סשנים של עוזרים"
+    other: "{count} סשנים של עוזרים"
+  hi:
+    one: "सहायक का {count} सत्र"
+    other: "सहायकों के {count} सत्र"
+  id:
+    other: "{count} sesi pembantu"
+  it:
+    one: "{count} sessione di un aiutante"
+    other: "{count} sessioni di aiutanti"
+  ja:
+    other: "ヘルパーのセッション {count} 件"
+  ko:
+    other: "도우미의 세션 {count}개"
+  nl:
+    one: "{count} sessie van een helper"
+    other: "{count} sessies van helpers"
+  pl:
+    one: "{count} sesja pomocnika"
+    few: "{count} sesje pomocników"
+    many: "{count} sesji pomocników"
+    other: "{count} sesji pomocnika"
+  pt:
+    one: "{count} sessão de um ajudante"
+    other: "{count} sessões de ajudantes"
+  pt-BR:
+    one: "{count} sessão de um ajudante"
+    other: "{count} sessões de ajudantes"
+  pt-PT:
+    one: "{count} sessão de um ajudante"
+    other: "{count} sessões de ajudantes"
+  ru:
+    one: "{count} сеанс помощника"
+    few: "{count} сеанса помощников"
+    many: "{count} сеансов помощников"
+    other: "{count} сеанса помощника"
+  sv:
+    one: "{count} session med en hjälpare"
+    other: "{count} sessioner med hjälpare"
+  sw:
+    one: "Kipindi {count} cha msaidizi"
+    other: "Vipindi {count} vya wasaidizi"
+  th:
+    other: "เซสชันของผู้ช่วยย่อย {count} เซสชัน"
+  tr:
+    one: "Bir yardımcının {count} oturumu"
+    other: "Yardımcıların {count} oturumu"
+  uk:
+    one: "{count} сеанс помічника"
+    few: "{count} сеанси помічників"
+    many: "{count} сеансів помічників"
+    other: "{count} сеансу помічника"
+  vi:
+    other: "{count} phiên của trợ lý phụ"
+  zh:
+    other: "{count} 个助手会话"
+  zh-HK:
+    other: "{count} 個助理工作階段"

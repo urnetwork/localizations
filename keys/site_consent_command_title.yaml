@@ -6,4 +6,9 @@ placeholders:
   - name: app
     type: string
 localizations:
+  ar: "يريد {app} تشغيل أمر واحد"
+  de: "{app} möchte einen Befehl ausführen"
   en: "{app} wants to run one command"
+  es: "{app} quiere ejecutar un comando"
+  ru: "{app} хочет выполнить одну команду"
+  zh: "{app} 想要运行一条命令"

@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا رسائل في مكان آخر"
+    one: "رسالة واحدة في مكان آخر، دون جزء تشترك فيه مع هذه"
+    two: "رسالتان في مكان آخر، دون جزء تشتركان فيه مع هذه"
+    few: "{count} رسائل في مكان آخر، دون جزء تشترك فيه مع هذه"
+    many: "{count} رسالة في مكان آخر، دون جزء تشترك فيه مع هذه"
+    other: "{count} رسالة في مكان آخر، دون جزء تشترك فيه مع هذه"
+  cs:
+    one: "{count} zpráva jinde, bez části, kterou má s touto společnou"
+    few: "{count} zprávy jinde, bez části, kterou mají s touto společnou"
+    many: "{count} zprávy jinde, bez části, kterou mají s touto společnou"
+    other: "{count} zpráv jinde, bez části, kterou mají s touto společnou"
+  de:
+    one: "{count} Nachricht an anderer Stelle, ohne einen Teil, den sie mit dieser gemeinsam hat"
+    other: "{count} Nachrichten an anderer Stelle, ohne einen Teil, den sie mit dieser gemeinsam haben"
+  el:
+    one: "{count} μήνυμα αλλού, χωρίς ένα μέρος που έχει κοινό με αυτό"
+    other: "{count} μηνύματα αλλού, χωρίς ένα μέρος που έχουν κοινό με αυτό"
   en:
     one: "{count} message elsewhere, without a part that it shares with this"
     other: "{count} messages elsewhere, without a part that they share with this"
+  es:
+    one: "{count} mensaje en otro lugar, sin una parte que comparte con este"
+    other: "{count} mensajes en otro lugar, sin una parte que comparten con este"
+  es-419:
+    one: "{count} mensaje en otro lugar, sin una parte que comparte con este"
+    other: "{count} mensajes en otro lugar, sin una parte que comparten con este"
+  es-MX:
+    one: "{count} mensaje en otro lugar, sin una parte que comparte con este"
+    other: "{count} mensajes en otro lugar, sin una parte que comparten con este"
+  fa:
+    one: "{count} پیام در جای دیگر، بدون بخشی که با این مشترک دارد"
+    other: "{count} پیام در جای دیگر، بدون بخشی که با این مشترک دارند"
+  fr:
+    one: "{count} message ailleurs, sans une partie qu’il partage avec celui-ci"
+    other: "{count} messages ailleurs, sans une partie qu’ils partagent avec celui-ci"
+  he:
+    one: "הודעה אחת במקום אחר, בלי חלק שמשותף לה ולזאת"
+    two: "שתי הודעות במקום אחר, בלי חלק שמשותף להן ולזאת"
+    many: "{count} הודעות במקום אחר, בלי חלק שמשותף להן ולזאת"
+    other: "{count} הודעות במקום אחר, בלי חלק שמשותף להן ולזאת"
+  hi:
+    one: "कहीं और {count} संदेश, उस हिस्से के बिना जो इसमें भी है"
+    other: "कहीं और {count} संदेश, उस हिस्से के बिना जो इसमें भी है"
+  id:
+    other: "{count} pesan di tempat lain, tanpa bagian yang sama dengan pesan ini"
+  it:
+    one: "{count} messaggio altrove, senza una parte che condivide con questo"
+    other: "{count} messaggi altrove, senza una parte che condividono con questo"
+  ja:
+    other: "ほかの場所にあるメッセージ {count} 件（これと共通する部分を除く）"
+  ko:
+    other: "다른 곳의 메시지 {count}개(이 메시지와 공유하는 부분 제외)"
+  nl:
+    one: "{count} bericht elders, zonder een deel dat het met dit bericht gemeen heeft"
+    other: "{count} berichten elders, zonder een deel dat ze met dit bericht gemeen hebben"
+  pl:
+    one: "{count} wiadomość gdzie indziej, bez części, którą ma z tą wspólną"
+    few: "{count} wiadomości gdzie indziej, bez części, którą mają z tą wspólną"
+    many: "{count} wiadomości gdzie indziej, bez części, którą mają z tą wspólną"
+    other: "{count} wiadomości gdzie indziej, bez części, którą mają z tą wspólną"
+  pt:
+    one: "{count} mensagem noutro lugar, sem uma parte que partilha com esta"
+    other: "{count} mensagens noutro lugar, sem uma parte que partilham com esta"
+  pt-BR:
+    one: "{count} mensagem em outro lugar, sem uma parte que ela tem em comum com esta"
+    other: "{count} mensagens em outro lugar, sem uma parte que elas têm em comum com esta"
+  pt-PT:
+    one: "{count} mensagem noutro lugar, sem uma parte que partilha com esta"
+    other: "{count} mensagens noutro lugar, sem uma parte que partilham com esta"
+  ru:
+    one: "{count} сообщение в другом месте, без общей с этим части"
+    few: "{count} сообщения в другом месте, без общей с этим части"
+    many: "{count} сообщений в другом месте, без общей с этим части"
+    other: "{count} сообщения в другом месте, без общей с этим части"
+  sv:
+    one: "{count} meddelande på annat håll, utan en del som det har gemensamt med det här"
+    other: "{count} meddelanden på annat håll, utan en del som de har gemensamt med det här"
+  sw:
+    one: "Ujumbe {count} mahali pengine, bila sehemu unayoshiriki na huu"
+    other: "Ujumbe {count} mahali pengine, bila sehemu unayoshiriki na huu"
+  th:
+    other: "ข้อความ {count} รายการในที่อื่น โดยไม่มีส่วนที่ใช้ร่วมกับข้อความนี้"
+  tr:
+    one: "Başka yerde {count} ileti, bununla ortak olan bir bölümü olmadan"
+    other: "Başka yerde {count} ileti, bununla ortak olan bir bölümleri olmadan"
+  uk:
+    one: "{count} повідомлення в іншому місці, без спільної з цим частини"
+    few: "{count} повідомлення в іншому місці, без спільної з цим частини"
+    many: "{count} повідомлень в іншому місці, без спільної з цим частини"
+    other: "{count} повідомлення в іншому місці, без спільної з цим частини"
+  vi:
+    other: "{count} tin nhắn ở nơi khác, không kèm phần dùng chung với tin nhắn này"
+  zh:
+    other: "其他位置的 {count} 条消息，不含与此消息共有的部分"
+  zh-HK:
+    other: "其他位置的 {count} 條訊息，不含與此訊息共有的部分"

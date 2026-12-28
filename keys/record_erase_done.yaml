@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لم يُمحَ أي إدخال."
+    one: "مُحي إدخال واحد."
+    two: "مُحي إدخالان."
+    few: "مُحيت {count} إدخالات."
+    many: "مُحي {count} إدخالًا."
+    other: "مُحي {count} إدخال."
+  cs:
+    one: "Vymazán {count} záznam."
+    few: "Vymazány {count} záznamy."
+    many: "Vymazáno {count} záznamu."
+    other: "Vymazáno {count} záznamů."
+  de:
+    one: "{count} Eintrag wurde gelöscht."
+    other: "{count} Einträge wurden gelöscht."
+  el:
+    one: "Διαγράφηκε {count} καταχώριση."
+    other: "Διαγράφηκαν {count} καταχωρίσεις."
   en:
     one: "{count} entry was erased."
     other: "{count} entries were erased."
+  es:
+    one: "Se borró {count} entrada."
+    other: "Se borraron {count} entradas."
+  es-419:
+    one: "Se borró {count} entrada."
+    other: "Se borraron {count} entradas."
+  es-MX:
+    one: "Se borró {count} entrada."
+    other: "Se borraron {count} entradas."
+  fa:
+    one: "{count} مدخل پاک شد."
+    other: "{count} مدخل پاک شدند."
+  fr:
+    one: "{count} entrée a été effacée."
+    other: "{count} entrées ont été effacées."
+  he:
+    one: "רישום אחד נמחק."
+    two: "שני רישומים נמחקו."
+    many: "{count} רישומים נמחקו."
+    other: "{count} רישומים נמחקו."
+  hi:
+    one: "{count} एंट्री मिटाई गई।"
+    other: "{count} एंट्री मिटाई गईं।"
+  id:
+    other: "{count} entri dihapus."
+  it:
+    one: "{count} voce è stata cancellata."
+    other: "{count} voci sono state cancellate."
+  ja:
+    other: "{count} 件の項目を消去しました。"
+  ko:
+    other: "항목 {count}개를 지웠습니다."
+  nl:
+    one: "{count} vermelding is gewist."
+    other: "{count} vermeldingen zijn gewist."
+  pl:
+    one: "Wymazano {count} wpis."
+    few: "Wymazano {count} wpisy."
+    many: "Wymazano {count} wpisów."
+    other: "Wymazano {count} wpisu."
+  pt:
+    one: "{count} entrada foi apagada."
+    other: "{count} entradas foram apagadas."
+  pt-BR:
+    one: "{count} entrada foi apagada."
+    other: "{count} entradas foram apagadas."
+  pt-PT:
+    one: "{count} entrada foi apagada."
+    other: "{count} entradas foram apagadas."
+  ru:
+    one: "Стёрта {count} запись."
+    few: "Стёрты {count} записи."
+    many: "Стёрто {count} записей."
+    other: "Стёрто {count} записи."
+  sv:
+    one: "{count} post raderades."
+    other: "{count} poster raderades."
+  sw:
+    one: "Ingizo {count} limefutwa."
+    other: "Maingizo {count} yamefutwa."
+  th:
+    other: "ลบแล้ว {count} รายการ"
+  tr:
+    one: "{count} girdi silindi."
+    other: "{count} girdi silindi."
+  uk:
+    one: "Стерто {count} запис."
+    few: "Стерто {count} записи."
+    many: "Стерто {count} записів."
+    other: "Стерто {count} запису."
+  vi:
+    other: "Đã xóa {count} mục."
+  zh:
+    other: "已清除 {count} 个条目。"
+  zh-HK:
+    other: "已清除 {count} 個項目。"

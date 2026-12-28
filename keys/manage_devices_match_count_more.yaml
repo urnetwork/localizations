@@ -12,6 +12,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا جهاز مطابق"
+    one: "أكثر من جهاز واحد مطابق"
+    two: "أكثر من جهازين مطابقين"
+    few: "أكثر من {count} أجهزة مطابقة"
+    many: "أكثر من {count} جهازًا مطابقًا"
+    other: "أكثر من {count} جهاز مطابق"
+  cs:
+    one: "Odpovídá přes {count} zařízení"
+    few: "Odpovídají přes {count} zařízení"
+    many: "Odpovídá přes {count} zařízení"
+    other: "Odpovídá přes {count} zařízení"
+  de:
+    one: "Über {count} Gerät passt"
+    other: "Über {count} Geräte passen"
+  el:
+    one: "Ταιριάζει πάνω από {count} συσκευή"
+    other: "Ταιριάζουν πάνω από {count} συσκευές"
   en:
     one: "Over {count} device matches"
     other: "Over {count} devices match"
+  es:
+    one: "Más de {count} dispositivo coincide"
+    other: "Más de {count} dispositivos coinciden"
+  es-419:
+    one: "Más de {count} dispositivo coincide"
+    other: "Más de {count} dispositivos coinciden"
+  es-MX:
+    one: "Más de {count} dispositivo coincide"
+    other: "Más de {count} dispositivos coinciden"
+  fa:
+    one: "بیش از {count} دستگاه مطابقت دارد"
+    other: "بیش از {count} دستگاه مطابقت دارند"
+  fr:
+    one: "Plus de {count} appareil correspond"
+    other: "Plus de {count} appareils correspondent"
+  he:
+    one: "יותר ממכשיר אחד מתאים"
+    two: "יותר משני מכשירים מתאימים"
+    many: "יותר מ-{count} מכשירים מתאימים"
+    other: "יותר מ-{count} מכשירים מתאימים"
+  hi:
+    one: "{count} से ज़्यादा डिवाइस मेल खाता है"
+    other: "{count} से ज़्यादा डिवाइस मेल खाते हैं"
+  id:
+    other: "Lebih dari {count} perangkat cocok"
+  it:
+    one: "Oltre {count} dispositivo corrisponde"
+    other: "Oltre {count} dispositivi corrispondono"
+  ja:
+    other: "{count} 台を超えるデバイスが一致"
+  ko:
+    other: "{count}대가 넘는 기기 일치"
+  nl:
+    one: "Meer dan {count} apparaat komt overeen"
+    other: "Meer dan {count} apparaten komen overeen"
+  pl:
+    one: "Pasuje ponad {count} urządzenie"
+    few: "Pasują ponad {count} urządzenia"
+    many: "Pasuje ponad {count} urządzeń"
+    other: "Pasuje ponad {count} urządzenia"
+  pt:
+    one: "Mais de {count} dispositivo corresponde"
+    other: "Mais de {count} dispositivos correspondem"
+  pt-BR:
+    one: "Mais de {count} dispositivo corresponde"
+    other: "Mais de {count} dispositivos correspondem"
+  pt-PT:
+    one: "Mais de {count} dispositivo corresponde"
+    other: "Mais de {count} dispositivos correspondem"
+  ru:
+    one: "Подходит более {count} устройства"
+    few: "Подходят более {count} устройств"
+    many: "Подходят более {count} устройств"
+    other: "Подходят более {count} устройства"
+  sv:
+    one: "Över {count} enhet matchar"
+    other: "Över {count} enheter matchar"
+  sw:
+    one: "Zaidi ya kifaa {count} kinalingana"
+    other: "Zaidi ya vifaa {count} vinalingana"
+  th:
+    other: "ตรงกันมากกว่า {count} อุปกรณ์"
+  tr:
+    one: "{count} üzeri cihaz eşleşiyor"
+    other: "{count} üzeri cihaz eşleşiyor"
+  uk:
+    one: "Підходить понад {count} пристрій"
+    few: "Підходять понад {count} пристрої"
+    many: "Підходять понад {count} пристроїв"
+    other: "Підходять понад {count} пристрою"
+  vi:
+    other: "Hơn {count} thiết bị khớp"
+  zh:
+    other: "超过 {count} 台设备匹配"
+  zh-HK:
+    other: "超過 {count} 部裝置匹配"

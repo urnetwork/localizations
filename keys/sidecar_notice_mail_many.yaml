@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا رسائل بريد جديدة ({count})"
+    one: "رسالة بريد جديدة واحدة ({count})"
+    two: "رسالتا بريد جديدتان ({count})"
+    few: "{count} رسائل بريد جديدة"
+    many: "{count} رسالة بريد جديدة"
+    other: "{count} رسالة بريد جديدة"
+  cs:
+    one: "{count} nová zpráva"
+    few: "{count} nové zprávy"
+    many: "{count} nové zprávy"
+    other: "{count} nových zpráv"
+  de:
+    one: "{count} neue E-Mail"
+    other: "{count} neue E-Mails"
+  el:
+    one: "{count} νέο email"
+    other: "{count} νέα email"
   en:
     one: "{count} new mail"
     other: "{count} new mails"
+  es:
+    one: "{count} correo nuevo"
+    other: "{count} correos nuevos"
+  es-419:
+    one: "{count} correo nuevo"
+    other: "{count} correos nuevos"
+  es-MX:
+    one: "{count} correo nuevo"
+    other: "{count} correos nuevos"
+  fa:
+    one: "{count} ایمیل جدید"
+    other: "{count} ایمیل جدید"
+  fr:
+    one: "{count} nouvel e-mail"
+    other: "{count} nouveaux e-mails"
+  he:
+    one: "הודעת דואר חדשה {count}"
+    two: "{count} הודעות דואר חדשות"
+    many: "{count} הודעות דואר חדשות"
+    other: "{count} הודעות דואר חדשות"
+  hi:
+    one: "{count} नया मेल"
+    other: "{count} नए मेल"
+  id:
+    other: "{count} email baru"
+  it:
+    one: "{count} nuova e-mail"
+    other: "{count} nuove e-mail"
+  ja:
+    other: "新着メール {count} 件"
+  ko:
+    other: "새 메일 {count}개"
+  nl:
+    one: "{count} nieuwe mail"
+    other: "{count} nieuwe mails"
+  pl:
+    one: "{count} nowa wiadomość"
+    few: "{count} nowe wiadomości"
+    many: "{count} nowych wiadomości"
+    other: "{count} nowej wiadomości"
+  pt:
+    one: "{count} e-mail novo"
+    other: "{count} e-mails novos"
+  pt-BR:
+    one: "{count} e-mail novo"
+    other: "{count} e-mails novos"
+  pt-PT:
+    one: "{count} e-mail novo"
+    other: "{count} e-mails novos"
+  ru:
+    one: "{count} новое письмо"
+    few: "{count} новых письма"
+    many: "{count} новых писем"
+    other: "{count} нового письма"
+  sv:
+    one: "{count} nytt mejl"
+    other: "{count} nya mejl"
+  sw:
+    one: "Barua pepe mpya {count}"
+    other: "Barua pepe mpya {count}"
+  th:
+    other: "อีเมลใหม่ {count} ฉบับ"
+  tr:
+    one: "{count} yeni ileti"
+    other: "{count} yeni ileti"
+  uk:
+    one: "{count} новий лист"
+    few: "{count} нові листи"
+    many: "{count} нових листів"
+    other: "{count} нового листа"
+  vi:
+    other: "{count} thư mới"
+  zh:
+    other: "{count} 封新邮件"
+  zh-HK:
+    other: "{count} 封新郵件"

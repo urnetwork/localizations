@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا نسخ كاملة ({count})"
+    one: "نسخة كاملة واحدة ({count})"
+    two: "نسختان كاملتان ({count})"
+    few: "{count} نسخ كاملة"
+    many: "{count} نسخة كاملة"
+    other: "{count} نسخة كاملة"
+  cs:
+    one: "{count} úplná kopie"
+    few: "{count} úplné kopie"
+    many: "{count} úplné kopie"
+    other: "{count} úplných kopií"
+  de:
+    one: "{count} vollständige Kopie"
+    other: "{count} vollständige Kopien"
+  el:
+    one: "{count} πλήρες αντίγραφο"
+    other: "{count} πλήρη αντίγραφα"
   en:
     one: "{count} full copy"
     other: "{count} full copies"
+  es:
+    one: "{count} copia completa"
+    other: "{count} copias completas"
+  es-419:
+    one: "{count} copia completa"
+    other: "{count} copias completas"
+  es-MX:
+    one: "{count} copia completa"
+    other: "{count} copias completas"
+  fa:
+    one: "{count} نسخهٔ کامل"
+    other: "{count} نسخهٔ کامل"
+  fr:
+    one: "{count} copie complète"
+    other: "{count} copies complètes"
+  he:
+    one: "עותק מלא {count}"
+    two: "{count} עותקים מלאים"
+    many: "{count} עותקים מלאים"
+    other: "{count} עותקים מלאים"
+  hi:
+    one: "{count} पूरी कॉपी"
+    other: "{count} पूरी कॉपी"
+  id:
+    other: "{count} salinan lengkap"
+  it:
+    one: "{count} copia completa"
+    other: "{count} copie complete"
+  ja:
+    other: "完全なコピー {count} 件"
+  ko:
+    other: "전체 사본 {count}개"
+  nl:
+    one: "{count} volledige kopie"
+    other: "{count} volledige kopieën"
+  pl:
+    one: "{count} pełna kopia"
+    few: "{count} pełne kopie"
+    many: "{count} pełnych kopii"
+    other: "{count} pełnej kopii"
+  pt:
+    one: "{count} cópia completa"
+    other: "{count} cópias completas"
+  pt-BR:
+    one: "{count} cópia completa"
+    other: "{count} cópias completas"
+  pt-PT:
+    one: "{count} cópia completa"
+    other: "{count} cópias completas"
+  ru:
+    one: "{count} полная копия"
+    few: "{count} полные копии"
+    many: "{count} полных копий"
+    other: "{count} полной копии"
+  sv:
+    one: "{count} fullständig kopia"
+    other: "{count} fullständiga kopior"
+  sw:
+    one: "Nakala kamili {count}"
+    other: "Nakala kamili {count}"
+  th:
+    other: "สำเนาฉบับเต็ม {count} ชุด"
+  tr:
+    one: "{count} tam kopya"
+    other: "{count} tam kopya"
+  uk:
+    one: "{count} повна копія"
+    few: "{count} повні копії"
+    many: "{count} повних копій"
+    other: "{count} повної копії"
+  vi:
+    other: "{count} bản sao đầy đủ"
+  zh:
+    other: "{count} 份完整副本"
+  zh-HK:
+    other: "{count} 份完整副本"

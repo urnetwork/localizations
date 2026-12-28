@@ -17,6 +17,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "كان بإمكان {people} قراءة {name} في مساحة تخزين شبكتك ({count} غيرهم). ولم يعد ذلك ممكنًا الآن."
+    one: "كان بإمكان {people} وشخص آخر ({count}) قراءة {name} في مساحة تخزين شبكتك. ولم يعد ذلك ممكنًا الآن."
+    two: "كان بإمكان {people} وشخصين آخرين ({count}) قراءة {name} في مساحة تخزين شبكتك. ولم يعد ذلك ممكنًا الآن."
+    few: "كان بإمكان {people} و{count} أشخاص آخرين قراءة {name} في مساحة تخزين شبكتك. ولم يعد ذلك ممكنًا الآن."
+    many: "كان بإمكان {people} و{count} شخصًا آخر قراءة {name} في مساحة تخزين شبكتك. ولم يعد ذلك ممكنًا الآن."
+    other: "كان بإمكان {people} و{count} شخص آخر قراءة {name} في مساحة تخزين شبكتك. ولم يعد ذلك ممكنًا الآن."
+  cs:
+    one: "{people} a {count} další osoba mohli v úložišti vaší sítě číst {name}. Teď nemohou."
+    few: "{people} a {count} další lidé mohli v úložišti vaší sítě číst {name}. Teď nemohou."
+    many: "{people} a {count} dalšího člověka mohli v úložišti vaší sítě číst {name}. Teď nemohou."
+    other: "{people} a {count} dalších lidí mohli v úložišti vaší sítě číst {name}. Teď nemohou."
+  de:
+    one: "{people} und {count} weitere Person konnten {name} im Speicher deines Netzwerks lesen. Jetzt können sie es nicht."
+    other: "{people} und {count} weitere Personen konnten {name} im Speicher deines Netzwerks lesen. Jetzt können sie es nicht."
+  el:
+    one: "{people} και {count} ακόμη άτομο μπορούσαν να διαβάζουν {name} στον χώρο αποθήκευσης του δικτύου σας. Τώρα δεν μπορούν."
+    other: "{people} και {count} ακόμη άτομα μπορούσαν να διαβάζουν {name} στον χώρο αποθήκευσης του δικτύου σας. Τώρα δεν μπορούν."
   en:
     one: "{people} and {count} more person could read {name} in your network’s storage. They can’t now."
     other: "{people} and {count} more people could read {name} in your network’s storage. They can’t now."
+  es:
+    one: "{people} y {count} persona más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+    other: "{people} y {count} personas más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+  es-419:
+    one: "{people} y {count} persona más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+    other: "{people} y {count} personas más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+  es-MX:
+    one: "{people} y {count} persona más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+    other: "{people} y {count} personas más podían leer {name} en el almacenamiento de tu red. Ahora no pueden."
+  fa:
+    one: "{people} و {count} نفر دیگر می‌توانستند {name} را در فضای ذخیره‌سازی شبکهٔ شما بخوانند. اکنون نمی‌توانند."
+    other: "{people} و {count} نفر دیگر می‌توانستند {name} را در فضای ذخیره‌سازی شبکهٔ شما بخوانند. اکنون نمی‌توانند."
+  fr:
+    one: "{people} et {count} autre personne pouvaient lire {name} dans le stockage de votre réseau. Ce n’est plus le cas."
+    other: "{people} et {count} autres personnes pouvaient lire {name} dans le stockage de votre réseau. Ce n’est plus le cas."
+  he:
+    one: "{people} ועוד אדם {count} יכלו לקרוא את {name} באחסון של הרשת שלך. עכשיו הם לא יכולים."
+    two: "{people} ועוד {count} אנשים יכלו לקרוא את {name} באחסון של הרשת שלך. עכשיו הם לא יכולים."
+    many: "{people} ועוד {count} אנשים יכלו לקרוא את {name} באחסון של הרשת שלך. עכשיו הם לא יכולים."
+    other: "{people} ועוד {count} אנשים יכלו לקרוא את {name} באחסון של הרשת שלך. עכשיו הם לא יכולים."
+  hi:
+    one: "{people} और {count} और व्यक्ति आपके नेटवर्क के स्टोरेज में {name} पढ़ सकते थे। अब नहीं पढ़ सकते।"
+    other: "{people} और {count} और लोग आपके नेटवर्क के स्टोरेज में {name} पढ़ सकते थे। अब नहीं पढ़ सकते।"
+  id:
+    other: "{people} dan {count} orang lagi dulu dapat membaca {name} di penyimpanan jaringan Anda. Sekarang tidak bisa."
+  it:
+    one: "{people} e {count} altra persona potevano leggere {name} nello spazio di archiviazione della tua rete. Ora non possono."
+    other: "{people} e altre {count} persone potevano leggere {name} nello spazio di archiviazione della tua rete. Ora non possono."
+  ja:
+    other: "{people} とほか {count} 人は、ネットワークのストレージにある {name} を読めましたが、今は読めません。"
+  ko:
+    other: "{people} 님 외 {count}명은 네트워크 저장 공간에서 {name} 항목을 읽을 수 있었습니다. 지금은 읽을 수 없습니다."
+  nl:
+    one: "{people} en nog {count} persoon konden {name} lezen in de opslag van je netwerk. Nu kan dat niet."
+    other: "{people} en nog {count} personen konden {name} lezen in de opslag van je netwerk. Nu kan dat niet."
+  pl:
+    one: "{people} i jeszcze {count} osoba mogli czytać {name} w pamięci Twojej sieci. Teraz nie mogą."
+    few: "{people} i jeszcze {count} osoby mogli czytać {name} w pamięci Twojej sieci. Teraz nie mogą."
+    many: "{people} i jeszcze {count} osób mogło czytać {name} w pamięci Twojej sieci. Teraz nie mogą."
+    other: "{people} i jeszcze {count} osoby mogło czytać {name} w pamięci Twojej sieci. Teraz nie mogą."
+  pt:
+    one: "{people} e mais {count} pessoa podiam ler {name} no armazenamento da sua rede. Agora não podem."
+    other: "{people} e mais {count} pessoas podiam ler {name} no armazenamento da sua rede. Agora não podem."
+  pt-BR:
+    one: "{people} e mais {count} pessoa podiam ler {name} no armazenamento da sua rede. Agora não podem."
+    other: "{people} e mais {count} pessoas podiam ler {name} no armazenamento da sua rede. Agora não podem."
+  pt-PT:
+    one: "{people} e mais {count} pessoa podiam ler {name} no armazenamento da sua rede. Agora não podem."
+    other: "{people} e mais {count} pessoas podiam ler {name} no armazenamento da sua rede. Agora não podem."
+  ru:
+    one: "{people} и ещё {count} человек могли читать {name} в хранилище вашей сети. Сейчас не могут."
+    few: "{people} и ещё {count} человека могли читать {name} в хранилище вашей сети. Сейчас не могут."
+    many: "{people} и ещё {count} человек могли читать {name} в хранилище вашей сети. Сейчас не могут."
+    other: "{people} и ещё {count} человека могли читать {name} в хранилище вашей сети. Сейчас не могут."
+  sv:
+    one: "{people} och {count} person till kunde läsa {name} i nätverkets lagring. Det kan de inte nu."
+    other: "{people} och {count} personer till kunde läsa {name} i nätverkets lagring. Det kan de inte nu."
+  sw:
+    one: "{people} na mtu {count} zaidi waliweza kusoma {name} katika hifadhi ya mtandao wako. Sasa hawawezi."
+    other: "{people} na watu {count} zaidi waliweza kusoma {name} katika hifadhi ya mtandao wako. Sasa hawawezi."
+  th:
+    other: "{people} และอีก {count} คนเคยอ่าน {name} ในพื้นที่จัดเก็บของเครือข่ายคุณได้ แต่ตอนนี้อ่านไม่ได้"
+  tr:
+    one: "{people} ve {count} kişi daha ağınızın depolamasındaki {name} öğesini okuyabiliyordu. Şimdi okuyamıyorlar."
+    other: "{people} ve {count} kişi daha ağınızın depolamasındaki {name} öğesini okuyabiliyordu. Şimdi okuyamıyorlar."
+  uk:
+    one: "{people} і ще {count} людина могли читати {name} у сховищі вашої мережі. Зараз не можуть."
+    few: "{people} і ще {count} людини могли читати {name} у сховищі вашої мережі. Зараз не можуть."
+    many: "{people} і ще {count} людей могли читати {name} у сховищі вашої мережі. Зараз не можуть."
+    other: "{people} і ще {count} людини могли читати {name} у сховищі вашої мережі. Зараз не можуть."
+  vi:
+    other: "{people} và {count} người khác từng đọc được {name} trong bộ nhớ của mạng bạn. Hiện họ không đọc được."
+  zh:
+    other: "{people} 和另外 {count} 人之前可以读取你网络存储空间中的 {name}，现在不能了。"
+  zh-HK:
+    other: "{people} 和另外 {count} 人之前可以讀取你網絡儲存空間中的 {name}，現在不能了。"

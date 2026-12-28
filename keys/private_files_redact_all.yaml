@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "الحجب في الملفات"
+    one: "الحجب في ملف واحد"
+    two: "الحجب في الملفين"
+    few: "الحجب في جميع الملفات وعددها {count}"
+    many: "الحجب في جميع الملفات وعددها {count}"
+    other: "الحجب في جميع الملفات وعددها {count}"
+  cs:
+    one: "Skrýt v {count} souboru"
+    few: "Skrýt ve všech {count} souborech"
+    many: "Skrýt ve všech {count} souboru"
+    other: "Skrýt ve všech {count} souborech"
+  de:
+    one: "In {count} Datei schwärzen"
+    other: "In allen {count} Dateien schwärzen"
+  el:
+    one: "Απόκρυψη σε {count} αρχείο"
+    other: "Απόκρυψη και στα {count} αρχεία"
   en:
     one: "Redact in {count} file"
     other: "Redact in all {count} files"
+  es:
+    one: "Ocultar en {count} archivo"
+    other: "Ocultar en los {count} archivos"
+  es-419:
+    one: "Ocultar en {count} archivo"
+    other: "Ocultar en los {count} archivos"
+  es-MX:
+    one: "Ocultar en {count} archivo"
+    other: "Ocultar en los {count} archivos"
+  fa:
+    one: "پنهان کردن در {count} فایل"
+    other: "پنهان کردن در همهٔ {count} فایل"
+  fr:
+    one: "Masquer dans {count} fichier"
+    other: "Masquer dans les {count} fichiers"
+  he:
+    one: "הסתרה בקובץ אחד"
+    two: "הסתרה בשני הקבצים"
+    many: "הסתרה בכל {count} הקבצים"
+    other: "הסתרה בכל {count} הקבצים"
+  hi:
+    one: "{count} फ़ाइल में छिपाएँ"
+    other: "सभी {count} फ़ाइलों में छिपाएँ"
+  id:
+    other: "Samarkan dalam {count} file"
+  it:
+    one: "Oscura in {count} file"
+    other: "Oscura in tutti i {count} file"
+  ja:
+    other: "{count} 件のファイルすべてでマスク"
+  ko:
+    other: "파일 {count}개 모두에서 가리기"
+  nl:
+    one: "Afschermen in {count} bestand"
+    other: "Afschermen in alle {count} bestanden"
+  pl:
+    one: "Ukryj w {count} pliku"
+    few: "Ukryj we wszystkich {count} plikach"
+    many: "Ukryj we wszystkich {count} plikach"
+    other: "Ukryj we wszystkich {count} pliku"
+  pt:
+    one: "Ocultar em {count} ficheiro"
+    other: "Ocultar em todos os {count} ficheiros"
+  pt-BR:
+    one: "Ocultar em {count} arquivo"
+    other: "Ocultar em todos os {count} arquivos"
+  pt-PT:
+    one: "Ocultar em {count} ficheiro"
+    other: "Ocultar em todos os {count} ficheiros"
+  ru:
+    one: "Скрыть в {count} файле"
+    few: "Скрыть во всех {count} файлах"
+    many: "Скрыть во всех {count} файлах"
+    other: "Скрыть во всех {count} файла"
+  sv:
+    one: "Maskera i {count} fil"
+    other: "Maskera i alla {count} filer"
+  sw:
+    one: "Ficha katika faili {count}"
+    other: "Ficha katika faili zote {count}"
+  th:
+    other: "ปิดบังในไฟล์ทั้ง {count} ไฟล์"
+  tr:
+    one: "{count} dosyada gizle"
+    other: "{count} dosyanın tümünde gizle"
+  uk:
+    one: "Приховати в {count} файлі"
+    few: "Приховати в усіх {count} файлах"
+    many: "Приховати в усіх {count} файлах"
+    other: "Приховати в усіх {count} файлу"
+  vi:
+    other: "Che trong tất cả {count} tệp"
+  zh:
+    other: "在全部 {count} 个文件中遮盖"
+  zh-HK:
+    other: "在全部 {count} 個檔案中遮蓋"

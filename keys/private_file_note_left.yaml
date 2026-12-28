@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لا موضع يحتفظ بالقيمة."
+    one: "موضع واحد يحتفظ بالقيمة: تقرؤه أداة التشغيل بنفسها، كمعرّف أو مسار أو رقم."
+    two: "موضعان يحتفظان بالقيمة: تقرؤهما أداة التشغيل بنفسها، كمعرّفين أو مسارين أو رقمين."
+    few: "{count} مواضع تحتفظ بالقيمة: تقرؤها أداة التشغيل بنفسها، كمعرّفات أو مسارات أو أرقام."
+    many: "{count} موضعًا يحتفظ بالقيمة: تقرؤها أداة التشغيل بنفسها، كمعرّفات أو مسارات أو أرقام."
+    other: "{count} موضع يحتفظ بالقيمة: تقرؤها أداة التشغيل بنفسها، كمعرّفات أو مسارات أو أرقام."
+  cs:
+    one: "{count} místo si hodnotu ponechává: harness ji čte sám, jako ID, cestu nebo číslo."
+    few: "{count} místa si hodnotu ponechávají: harness je čte sám, jako ID, cesty nebo čísla."
+    many: "{count} místa si hodnotu ponechává: harness je čte sám, jako ID, cesty nebo čísla."
+    other: "{count} míst si hodnotu ponechává: harness je čte sám, jako ID, cesty nebo čísla."
+  de:
+    one: "{count} Stelle behält den Wert: Der Harness liest ihn selbst, als ID, Pfad oder Zahl."
+    other: "{count} Stellen behalten den Wert: Der Harness liest sie selbst, als IDs, Pfade oder Zahlen."
+  el:
+    one: "{count} σημείο διατηρεί την τιμή: το harness τη διαβάζει μόνο του, ως αναγνωριστικό, διαδρομή ή αριθμό."
+    other: "{count} σημεία διατηρούν την τιμή: το harness τα διαβάζει μόνο του, ως αναγνωριστικά, διαδρομές ή αριθμούς."
   en:
     one: "{count} place keeps the value: the harness reads it itself, as an id, a path or a number."
     other: "{count} places keep the value: the harness reads them itself, as ids, paths or numbers."
+  es:
+    one: "{count} lugar conserva el valor: el harness lo lee por sí mismo, como un ID, una ruta o un número."
+    other: "{count} lugares conservan el valor: el harness los lee por sí mismo, como ID, rutas o números."
+  es-419:
+    one: "{count} lugar conserva el valor: el harness lo lee por sí mismo, como un ID, una ruta o un número."
+    other: "{count} lugares conservan el valor: el harness los lee por sí mismo, como ID, rutas o números."
+  es-MX:
+    one: "{count} lugar conserva el valor: el harness lo lee por sí mismo, como un ID, una ruta o un número."
+    other: "{count} lugares conservan el valor: el harness los lee por sí mismo, como ID, rutas o números."
+  fa:
+    one: "{count} جا مقدار را نگه می‌دارد: هارنس خودش آن را به‌عنوان شناسه، مسیر یا عدد می‌خواند."
+    other: "{count} جا مقدار را نگه می‌دارند: هارنس خودش آنها را به‌عنوان شناسه، مسیر یا عدد می‌خواند."
+  fr:
+    one: "{count} endroit conserve la valeur : le harness la lit lui-même, comme identifiant, chemin ou nombre."
+    other: "{count} endroits conservent la valeur : le harness les lit lui-même, comme identifiants, chemins ou nombres."
+  he:
+    one: "מקום אחד שומר את הערך: ה-harness קורא אותו בעצמו, כמזהה, נתיב או מספר."
+    two: "שני מקומות שומרים את הערך: ה-harness קורא אותם בעצמו, כמזהים, נתיבים או מספרים."
+    many: "{count} מקומות שומרים את הערך: ה-harness קורא אותם בעצמו, כמזהים, נתיבים או מספרים."
+    other: "{count} מקומות שומרים את הערך: ה-harness קורא אותם בעצמו, כמזהים, נתיבים או מספרים."
+  hi:
+    one: "{count} जगह वैल्यू रखती है: हार्नेस उसे खुद ID, पाथ या संख्या के रूप में पढ़ता है।"
+    other: "{count} जगहें वैल्यू रखती हैं: हार्नेस उन्हें खुद ID, पाथ या संख्या के रूप में पढ़ता है।"
+  id:
+    other: "{count} tempat mempertahankan nilai itu: harness membacanya sendiri, sebagai ID, path, atau angka."
+  it:
+    one: "{count} punto conserva il valore: l’harness lo legge da sé, come ID, percorso o numero."
+    other: "{count} punti conservano il valore: l’harness li legge da sé, come ID, percorsi o numeri."
+  ja:
+    other: "{count} か所で値が残ります。ハーネスが ID、パス、または数値として自ら読み取るためです。"
+  ko:
+    other: "{count}곳에는 값이 그대로 남습니다. 하네스가 ID, 경로 또는 숫자로 직접 읽기 때문입니다."
+  nl:
+    one: "{count} plaats houdt de waarde: de harness leest die zelf, als id, pad of getal."
+    other: "{count} plaatsen houden de waarde: de harness leest ze zelf, als id’s, paden of getallen."
+  pl:
+    one: "{count} miejsce zachowuje wartość: harness sam ją odczytuje jako identyfikator, ścieżkę lub liczbę."
+    few: "{count} miejsca zachowują wartość: harness sam je odczytuje jako identyfikatory, ścieżki lub liczby."
+    many: "{count} miejsc zachowuje wartość: harness sam je odczytuje jako identyfikatory, ścieżki lub liczby."
+    other: "{count} miejsca zachowuje wartość: harness sam je odczytuje jako identyfikatory, ścieżki lub liczby."
+  pt:
+    one: "{count} local mantém o valor: o harness lê-o ele próprio, como ID, caminho ou número."
+    other: "{count} locais mantêm o valor: o harness lê-os ele próprio, como IDs, caminhos ou números."
+  pt-BR:
+    one: "{count} lugar mantém o valor: o próprio harness o lê, como um ID, caminho ou número."
+    other: "{count} lugares mantêm o valor: o próprio harness os lê, como IDs, caminhos ou números."
+  pt-PT:
+    one: "{count} local mantém o valor: o harness lê-o ele próprio, como ID, caminho ou número."
+    other: "{count} locais mantêm o valor: o harness lê-os ele próprio, como IDs, caminhos ou números."
+  ru:
+    one: "{count} место сохраняет значение: оболочка сама читает его как ID, путь или число."
+    few: "{count} места сохраняют значение: оболочка сама читает их как ID, пути или числа."
+    many: "{count} мест сохраняют значение: оболочка сама читает их как ID, пути или числа."
+    other: "{count} места сохраняют значение: оболочка сама читает их как ID, пути или числа."
+  sv:
+    one: "{count} ställe behåller värdet: harnessen läser det själv, som ett id, en sökväg eller ett tal."
+    other: "{count} ställen behåller värdet: harnessen läser dem själv, som id:n, sökvägar eller tal."
+  sw:
+    one: "Mahali {count} panabaki na thamani: harness huisoma yenyewe, kama kitambulisho, njia au nambari."
+    other: "Mahali {count} panabaki na thamani: harness huisoma yenyewe, kama vitambulisho, njia au nambari."
+  th:
+    other: "มี {count} แห่งที่คงค่านี้ไว้ เพราะฮาร์เนสอ่านเองเป็น ID เส้นทาง หรือตัวเลข"
+  tr:
+    one: "{count} yer değeri koruyor: harness bunu kimlik, yol veya sayı olarak kendisi okur."
+    other: "{count} yer değeri koruyor: harness bunları kimlik, yol veya sayı olarak kendisi okur."
+  uk:
+    one: "{count} місце зберігає значення: оболонка сама читає його як ID, шлях або число."
+    few: "{count} місця зберігають значення: оболонка сама читає їх як ID, шляхи або числа."
+    many: "{count} місць зберігають значення: оболонка сама читає їх як ID, шляхи або числа."
+    other: "{count} місця зберігають значення: оболонка сама читає їх як ID, шляхи або числа."
+  vi:
+    other: "{count} chỗ vẫn giữ giá trị: harness tự đọc chúng dưới dạng ID, đường dẫn hoặc số."
+  zh:
+    other: "{count} 处保留该值：harness 自己会将其读取为 ID、路径或数字。"
+  zh-HK:
+    other: "{count} 處保留該值：harness 自己會將其讀取為 ID、路徑或數字。"
