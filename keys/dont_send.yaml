@@ -2,6 +2,9 @@ description: "Button of the crash report dialog (crash_report_prompt), beside Se
 source: "Don't send"
 platforms:
   - apple
+  - android
+  - windows
+  - linux
 localizations:
   ar: "عدم الإرسال"
   cs: "Neodesílat"

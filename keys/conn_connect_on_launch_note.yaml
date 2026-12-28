@@ -2,6 +2,7 @@ description: "Settings: explanation under the connect-on-launch switch."
 source: "Off by default. When on, URnetwork connects to your selected provider as soon as you open the app. This changes the next launch - it does not connect now."
 platforms:
   - linux
+  - windows
 localizations:
   ar: "متوقف افتراضيًا. عند التفعيل، يتصل URnetwork بالمزوّد الذي اخترته بمجرد فتح التطبيق. هذا يغيّر التشغيل التالي - ولا يتصل الآن."
   cs: "Ve výchozím nastavení vypnuto. Když je zapnuto, URnetwork se připojí k vybranému poskytovateli hned po otevření aplikace. Změna platí pro příští spuštění - teď se nepřipojí."
