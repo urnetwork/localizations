@@ -1,0 +1,40 @@
+description: "Pending approvals, and the card of a request in a run: what approving does, a sentence under the request’s name. The values stand on lines of their own. A warning beside the sentence before it: an older computer asked and didn’t say on which machine the port is, which can be itself or any other it can connect to."
+source: "The request doesn’t say which machine this port is on. It can be any machine that the device named here reaches."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "لا يذكر الطلب على أي جهاز يوجد هذا المنفذ. قد يكون أي جهاز يصل إليه الجهاز المذكور هنا."
+  cs: "Žádost neuvádí, na kterém počítači tento port je. Může to být kterýkoli, ke kterému se zařízení uvedené zde dostane."
+  de: "Die Anfrage nennt nicht, auf welchem Rechner dieser Port ist. Es kann jeder sein, den das hier genannte Gerät erreicht."
+  el: "Το αίτημα δεν λέει σε ποιο μηχάνημα είναι αυτή η θύρα. Μπορεί να είναι οποιοδήποτε στο οποίο φτάνει η συσκευή που αναφέρεται εδώ."
+  en: "The request doesn’t say which machine this port is on. It can be any machine that the device named here reaches."
+  es: "La solicitud no dice en qué equipo está este puerto. Puede ser cualquiera al que llegue el dispositivo que se indica aquí."
+  es-419: "La solicitud no dice en qué equipo está este puerto. Puede ser cualquiera al que llegue el dispositivo que se indica aquí."
+  es-MX: "La solicitud no dice en qué equipo está este puerto. Puede ser cualquiera al que llegue el dispositivo que se indica aquí."
+  fa: "درخواست نمی‌گوید این درگاه روی کدام رایانه است. می‌تواند هر رایانه‌ای باشد که دستگاه نام‌برده در اینجا به آن دسترسی دارد."
+  fr: "La demande ne dit pas sur quelle machine se trouve ce port. Ce peut être n’importe quelle machine que l’appareil indiqué ici peut joindre."
+  he: "הבקשה לא אומרת באיזה מחשב הפורט הזה נמצא. זה יכול להיות כל מחשב שהמכשיר שרשום כאן מגיע אליו."
+  hi: "अनुरोध नहीं बताता कि यह पोर्ट किस मशीन पर है। यह ऐसी कोई भी मशीन हो सकती है जिस तक यहाँ बताया गया डिवाइस पहुँचता है।"
+  id: "Permintaan ini tidak menyebutkan di mesin mana port ini berada. Bisa mesin mana pun yang dijangkau perangkat yang disebutkan di sini."
+  it: "La richiesta non dice su quale macchina si trova questa porta. Può essere qualsiasi macchina che il dispositivo indicato qui raggiunge."
+  ja: "このリクエストには、このポートがどのマシンにあるかが示されていません。ここに示すデバイスが接続できるすべてのマシンが該当し得ます。"
+  ko: "요청에 이 포트가 어느 컴퓨터에 있는지 나와 있지 않습니다. 여기에 적힌 기기가 연결할 수 있는 어떤 컴퓨터든 될 수 있습니다."
+  nl: "Het verzoek zegt niet op welke machine deze poort is. Het kan elke machine zijn die het apparaat dat hier staat bereikt."
+  pl: "Prośba nie mówi, na którym komputerze jest ten port. Może to być dowolny komputer, z którym łączy się wymienione tu urządzenie."
+  pt: "O pedido não diz em que máquina está esta porta. Pode ser qualquer máquina a que o dispositivo indicado aqui chegue."
+  pt-BR: "A solicitação não diz em qual máquina está esta porta. Pode ser qualquer máquina que o dispositivo indicado aqui acesse."
+  pt-PT: "O pedido não diz em que máquina está esta porta. Pode ser qualquer máquina a que o dispositivo indicado aqui chegue."
+  ru: "В запросе не сказано, на каком компьютере этот порт. Это может быть любой компьютер, к которому подключается указанное здесь устройство."
+  sv: "Begäran säger inte på vilken dator den här porten finns. Det kan vara vilken dator som helst som enheten som anges här når."
+  sw: "Ombi halisemi mlango huu uko kwenye mashine gani. Inaweza kuwa mashine yoyote ambayo kifaa kilichotajwa hapa kinaifikia."
+  th: "คำขอไม่ได้บอกว่าพอร์ตนี้อยู่บนเครื่องใด อาจเป็นเครื่องใดก็ได้ที่อุปกรณ์ที่ระบุไว้ที่นี่เข้าถึงได้"
+  tr: "İstek, bu bağlantı noktasının hangi makinede olduğunu söylemiyor. Burada adı geçen cihazın eriştiği herhangi bir makine olabilir."
+  uk: "У запиті не сказано, на якому комп’ютері цей порт. Це може бути будь-який комп’ютер, до якого підключається вказаний тут пристрій."
+  vi: "Yêu cầu không cho biết cổng này nằm trên máy nào. Đó có thể là bất kỳ máy nào mà thiết bị nêu ở đây truy cập được."
+  zh: "此请求没有说明此端口在哪台计算机上。它可能是此处所列设备能够访问的任何一台计算机。"
+  zh-HK: "此請求沒有說明此連接埠在哪部電腦上。它可能是此處所列裝置能夠存取的任何一部電腦。"
