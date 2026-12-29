@@ -3,6 +3,8 @@ source: "If you pay now, %@ is charged today, then every year."
 platforms:
   - android
   - apple
+  - windows
+  - linux
   - site
 placeholders:
   - name: price

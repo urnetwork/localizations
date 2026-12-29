@@ -3,6 +3,8 @@ source: "You can start the free trial again after %@."
 platforms:
   - android
   - apple
+  - windows
+  - linux
   - site
 placeholders:
   - name: time

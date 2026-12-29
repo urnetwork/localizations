@@ -43,12 +43,10 @@ test("every language names the price and the time", () => {
 	}
 });
 
-// The Windows and Linux builds refuse a key tagged for them that they don't look up, so
-// these get their tag with the app version that shows the question.
-test("the site and the phone apps have the sentences, and Swift finds them", () => {
+test("every app and the site have the sentences, and Swift finds them", () => {
 	for (const id of ids) {
 		const key = byId.get(id);
-		assert.deepEqual([...key.platforms].sort(), ["android", "apple", "site"], id);
+		assert.deepEqual([...key.platforms].sort(), ["android", "apple", "linux", "site", "windows"], id);
 		assert.deepEqual(appleConversions(key), (key.placeholders ?? []).map(() => "@"), `${id}: ${key.source}`);
 	}
 });

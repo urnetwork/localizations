@@ -3,6 +3,8 @@ source: "Pay %@ today, without the free trial?"
 platforms:
   - android
   - apple
+  - windows
+  - linux
   - site
 placeholders:
   - name: price

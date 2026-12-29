@@ -3,6 +3,8 @@ source: "The free trial was started too many times in the last 24 hours. You can
 platforms:
   - android
   - apple
+  - windows
+  - linux
   - site
 placeholders:
   - name: time
