@@ -6,4 +6,9 @@ placeholders:
   - name: links
     type: string
 localizations:
+  ar: "السماح يفتح التطبيق الخاص بروابط {links}."
+  de: "Mit dem Erlauben öffnet sich die App für {links}-Links."
   en: "Allowing opens the app for {links} links."
+  es: "Al permitirlo se abre la app para los enlaces {links}."
+  ru: "После разрешения приложение откроется для ссылок {links}."
+  zh: "允许后将打开处理 {links} 链接的应用。"

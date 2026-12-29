@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "أجزاء مخفية من {count} محادثة"
+    one: "أجزاء مخفية من محادثة واحدة"
+    two: "أجزاء مخفية من محادثتين"
+    few: "أجزاء مخفية من {count} محادثات"
+    many: "أجزاء مخفية من {count} محادثة"
+    other: "أجزاء مخفية من {count} محادثة"
+  cs:
+    one: "Skryté části {count} konverzace"
+    few: "Skryté části {count} konverzací"
+    many: "Skryté části {count} konverzace"
+    other: "Skryté části {count} konverzací"
+  de:
+    one: "Ausgeblendete Teile von {count} Unterhaltung"
+    other: "Ausgeblendete Teile von {count} Unterhaltungen"
+  el:
+    one: "Κρυμμένα μέρη {count} συνομιλίας"
+    other: "Κρυμμένα μέρη {count} συνομιλιών"
   en:
     one: "Hidden parts of {count} conversation"
     other: "Hidden parts of {count} conversations"
+  es:
+    one: "Partes ocultas de {count} conversación"
+    other: "Partes ocultas de {count} conversaciones"
+  es-419:
+    one: "Partes ocultas de {count} conversación"
+    other: "Partes ocultas de {count} conversaciones"
+  es-MX:
+    one: "Partes ocultas de {count} conversación"
+    other: "Partes ocultas de {count} conversaciones"
+  fa:
+    one: "بخش‌های پنهان {count} گفتگو"
+    other: "بخش‌های پنهان {count} گفتگو"
+  fr:
+    one: "Parties masquées de {count} conversation"
+    other: "Parties masquées de {count} conversations"
+  he:
+    one: "חלקים מוסתרים משיחה אחת"
+    two: "חלקים מוסתרים מ-{count} שיחות"
+    many: "חלקים מוסתרים מ-{count} שיחות"
+    other: "חלקים מוסתרים מ-{count} שיחות"
+  hi:
+    one: "{count} बातचीत के छिपे हिस्से"
+    other: "{count} बातचीतों के छिपे हिस्से"
+  id:
+    other: "Bagian tersembunyi dari {count} percakapan"
+  it:
+    one: "Parti nascoste di {count} conversazione"
+    other: "Parti nascoste di {count} conversazioni"
+  ja:
+    other: "{count} 件の会話の非表示部分"
+  ko:
+    other: "대화 {count}개의 숨겨진 부분"
+  nl:
+    one: "Verborgen delen van {count} gesprek"
+    other: "Verborgen delen van {count} gesprekken"
+  pl:
+    one: "Ukryte części {count} rozmowy"
+    few: "Ukryte części {count} rozmów"
+    many: "Ukryte części {count} rozmów"
+    other: "Ukryte części {count} rozmowy"
+  pt:
+    one: "Partes ocultas de {count} conversa"
+    other: "Partes ocultas de {count} conversas"
+  pt-BR:
+    one: "Partes ocultas de {count} conversa"
+    other: "Partes ocultas de {count} conversas"
+  pt-PT:
+    one: "Partes ocultas de {count} conversa"
+    other: "Partes ocultas de {count} conversas"
+  ru:
+    one: "Скрытые части {count} разговора"
+    few: "Скрытые части {count} разговоров"
+    many: "Скрытые части {count} разговоров"
+    other: "Скрытые части {count} разговоров"
+  sv:
+    one: "Dolda delar av {count} konversation"
+    other: "Dolda delar av {count} konversationer"
+  sw:
+    one: "Sehemu zilizofichwa za mazungumzo {count}"
+    other: "Sehemu zilizofichwa za mazungumzo {count}"
+  th:
+    other: "ส่วนที่ซ่อนอยู่ของบทสนทนา {count} รายการ"
+  tr:
+    one: "{count} konuşmanın gizlenen bölümleri"
+    other: "{count} konuşmanın gizlenen bölümleri"
+  uk:
+    one: "Приховані частини {count} розмови"
+    few: "Приховані частини {count} розмов"
+    many: "Приховані частини {count} розмов"
+    other: "Приховані частини {count} розмов"
+  vi:
+    other: "Các phần bị ẩn của {count} cuộc trò chuyện"
+  zh:
+    other: "{count} 个对话中的隐藏部分"
+  zh-HK:
+    other: "{count} 個對話的隱藏部分"

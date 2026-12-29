@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "غادر {count} شخص المجموعة سابقًا. يفقدون الدور:"
+    one: "غادر شخص واحد المجموعة سابقًا. يفقد الدور:"
+    two: "غادر شخصان المجموعة سابقًا. يفقدان الدور:"
+    few: "غادر {count} أشخاص المجموعة سابقًا. يفقدون الدور:"
+    many: "غادر {count} شخصًا المجموعة سابقًا. يفقدون الدور:"
+    other: "غادر {count} شخص المجموعة سابقًا. يفقدون الدور:"
+  cs:
+    one: "{count} osoba opustila skupinu dříve. O roli přijde:"
+    few: "{count} osoby opustily skupinu dříve. O roli přijdou:"
+    many: "{count} osoby opustilo skupinu dříve. O roli přijdou:"
+    other: "{count} osob opustilo skupinu dříve. O roli přijdou:"
+  de:
+    one: "{count} Person hat die Gruppe früher verlassen. Sie verliert die Rolle:"
+    other: "{count} Personen haben die Gruppe früher verlassen. Sie verlieren die Rolle:"
+  el:
+    one: "{count} άτομο έφυγε νωρίτερα από την ομάδα. Χάνει τον ρόλο:"
+    other: "{count} άτομα έφυγαν νωρίτερα από την ομάδα. Χάνουν τον ρόλο:"
   en:
     one: "{count} person left the group earlier. They lose the role:"
     other: "{count} people left the group earlier. They lose the role:"
+  es:
+    one: "{count} persona salió antes del grupo. Pierde el rol:"
+    other: "{count} personas salieron antes del grupo. Pierden el rol:"
+  es-419:
+    one: "{count} persona salió antes del grupo. Pierde el rol:"
+    other: "{count} personas salieron antes del grupo. Pierden el rol:"
+  es-MX:
+    one: "{count} persona salió antes del grupo. Pierde el rol:"
+    other: "{count} personas salieron antes del grupo. Pierden el rol:"
+  fa:
+    one: "{count} نفر پیش‌تر گروه را ترک کرد. نقش را از دست می‌دهد:"
+    other: "{count} نفر پیش‌تر گروه را ترک کردند. نقش را از دست می‌دهند:"
+  fr:
+    one: "{count} personne a quitté le groupe auparavant. Elle perd le rôle :"
+    other: "{count} personnes ont quitté le groupe auparavant. Elles perdent le rôle :"
+  he:
+    one: "אדם אחד עזב את הקבוצה קודם. הוא מאבד את התפקיד:"
+    two: "{count} אנשים עזבו את הקבוצה קודם. הם מאבדים את התפקיד:"
+    many: "{count} אנשים עזבו את הקבוצה קודם. הם מאבדים את התפקיד:"
+    other: "{count} אנשים עזבו את הקבוצה קודם. הם מאבדים את התפקיד:"
+  hi:
+    one: "{count} व्यक्ति पहले समूह छोड़ चुका है। वह भूमिका खो देता है:"
+    other: "{count} लोग पहले समूह छोड़ चुके हैं। वे भूमिका खो देते हैं:"
+  id:
+    other: "{count} orang sudah keluar dari grup sebelumnya. Mereka kehilangan peran:"
+  it:
+    one: "{count} persona ha lasciato il gruppo in precedenza. Perde il ruolo:"
+    other: "{count} persone hanno lasciato il gruppo in precedenza. Perdono il ruolo:"
+  ja:
+    other: "{count} 人が以前にグループを抜けました。その人たちはロールを失います:"
+  ko:
+    other: "{count}명이 이전에 그룹을 나갔습니다. 이들은 역할을 잃습니다:"
+  nl:
+    one: "{count} persoon heeft de groep eerder verlaten. Die verliest de rol:"
+    other: "{count} personen hebben de groep eerder verlaten. Ze verliezen de rol:"
+  pl:
+    one: "{count} osoba opuściła grupę wcześniej. Traci rolę:"
+    few: "{count} osoby opuściły grupę wcześniej. Tracą rolę:"
+    many: "{count} osób opuściło grupę wcześniej. Tracą rolę:"
+    other: "{count} osoby opuściło grupę wcześniej. Tracą rolę:"
+  pt:
+    one: "{count} pessoa saiu antes do grupo. Perde a função:"
+    other: "{count} pessoas saíram antes do grupo. Perdem a função:"
+  pt-BR:
+    one: "{count} pessoa saiu do grupo antes. Ela perde a função:"
+    other: "{count} pessoas saíram do grupo antes. Elas perdem a função:"
+  pt-PT:
+    one: "{count} pessoa saiu antes do grupo. Perde a função:"
+    other: "{count} pessoas saíram antes do grupo. Perdem a função:"
+  ru:
+    one: "{count} человек раньше вышел из группы. Он теряет роль:"
+    few: "{count} человека раньше вышли из группы. Они теряют роль:"
+    many: "{count} человек раньше вышли из группы. Они теряют роль:"
+    other: "{count} человека раньше вышли из группы. Они теряют роль:"
+  sv:
+    one: "{count} person lämnade gruppen tidigare. Den förlorar rollen:"
+    other: "{count} personer lämnade gruppen tidigare. De förlorar rollen:"
+  sw:
+    one: "Mtu {count} alitoka katika kikundi awali. Anapoteza jukumu:"
+    other: "Watu {count} walitoka katika kikundi awali. Wanapoteza jukumu:"
+  th:
+    other: "{count} คนออกจากกลุ่มก่อนหน้านี้ พวกเขาจะเสียบทบาท:"
+  tr:
+    one: "{count} kişi gruptan daha önce ayrıldı. Rolü kaybeder:"
+    other: "{count} kişi gruptan daha önce ayrıldı. Rolü kaybederler:"
+  uk:
+    one: "{count} людина раніше вийшла з групи. Вона втрачає роль:"
+    few: "{count} людини раніше вийшли з групи. Вони втрачають роль:"
+    many: "{count} людей раніше вийшли з групи. Вони втрачають роль:"
+    other: "{count} людини раніше вийшли з групи. Вони втрачають роль:"
+  vi:
+    other: "{count} người đã rời nhóm trước đó. Họ mất vai trò:"
+  zh:
+    other: "{count} 人此前已离开群组。他们会失去该角色："
+  zh-HK:
+    other: "{count} 人早前已離開群組。他們會失去該角色："

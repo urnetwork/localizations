@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "لدى {count} شخص الدور ولم يكونوا قط في المجموعة. يحتفظون به."
+    one: "لدى شخص واحد الدور ولم يكن قط في المجموعة. يحتفظ به."
+    two: "لدى شخصين الدور ولم يكونا قط في المجموعة. يحتفظان به."
+    few: "لدى {count} أشخاص الدور ولم يكونوا قط في المجموعة. يحتفظون به."
+    many: "لدى {count} شخصًا الدور ولم يكونوا قط في المجموعة. يحتفظون به."
+    other: "لدى {count} شخص الدور ولم يكونوا قط في المجموعة. يحتفظون به."
+  cs:
+    one: "{count} osoba má tuto roli a ve skupině nikdy nebyla. Ponechá si ji."
+    few: "{count} osoby mají tuto roli a ve skupině nikdy nebyly. Ponechají si ji."
+    many: "{count} osoby má tuto roli a ve skupině nikdy nebylo. Ponechají si ji."
+    other: "{count} osob má tuto roli a ve skupině nikdy nebylo. Ponechají si ji."
+  de:
+    one: "{count} Person hat die Rolle und war nie in der Gruppe. Sie behält sie."
+    other: "{count} Personen haben die Rolle und waren nie in der Gruppe. Sie behalten sie."
+  el:
+    one: "{count} άτομο έχει τον ρόλο και δεν ήταν ποτέ στην ομάδα. Τον κρατά."
+    other: "{count} άτομα έχουν τον ρόλο και δεν ήταν ποτέ στην ομάδα. Τον κρατούν."
   en:
     one: "{count} person has the role and was never in the group. They keep it."
     other: "{count} people have the role and were never in the group. They keep it."
+  es:
+    one: "{count} persona tiene el rol y nunca estuvo en el grupo. Lo conserva."
+    other: "{count} personas tienen el rol y nunca estuvieron en el grupo. Lo conservan."
+  es-419:
+    one: "{count} persona tiene el rol y nunca estuvo en el grupo. Lo conserva."
+    other: "{count} personas tienen el rol y nunca estuvieron en el grupo. Lo conservan."
+  es-MX:
+    one: "{count} persona tiene el rol y nunca estuvo en el grupo. Lo conserva."
+    other: "{count} personas tienen el rol y nunca estuvieron en el grupo. Lo conservan."
+  fa:
+    one: "{count} نفر نقش را دارد و هرگز در گروه نبوده است. آن را نگه می‌دارد."
+    other: "{count} نفر نقش را دارند و هرگز در گروه نبوده‌اند. آن را نگه می‌دارند."
+  fr:
+    one: "{count} personne a le rôle et n’a jamais été dans le groupe. Elle le garde."
+    other: "{count} personnes ont le rôle et n’ont jamais été dans le groupe. Elles le gardent."
+  he:
+    one: "לאדם אחד יש את התפקיד והוא מעולם לא היה בקבוצה. הוא שומר אותו."
+    two: "ל-{count} אנשים יש את התפקיד והם מעולם לא היו בקבוצה. הם שומרים אותו."
+    many: "ל-{count} אנשים יש את התפקיד והם מעולם לא היו בקבוצה. הם שומרים אותו."
+    other: "ל-{count} אנשים יש את התפקיד והם מעולם לא היו בקבוצה. הם שומרים אותו."
+  hi:
+    one: "{count} व्यक्ति के पास भूमिका है और वह कभी समूह में नहीं था। वह इसे रखता है।"
+    other: "{count} लोगों के पास भूमिका है और वे कभी समूह में नहीं थे। वे इसे रखते हैं।"
+  id:
+    other: "{count} orang memiliki peran itu dan tidak pernah ada di grup. Mereka tetap memilikinya."
+  it:
+    one: "{count} persona ha il ruolo e non è mai stata nel gruppo. Lo mantiene."
+    other: "{count} persone hanno il ruolo e non sono mai state nel gruppo. Lo mantengono."
+  ja:
+    other: "{count} 人はロールを持っていますが、グループに入ったことがありません。ロールはそのままです。"
+  ko:
+    other: "{count}명은 역할을 가지고 있지만 그룹에 속한 적이 없습니다. 역할은 유지됩니다."
+  nl:
+    one: "{count} persoon heeft de rol en heeft nooit in de groep gezeten. Die houdt de rol."
+    other: "{count} personen hebben de rol en hebben nooit in de groep gezeten. Ze houden de rol."
+  pl:
+    one: "{count} osoba ma tę rolę i nigdy nie należała do grupy. Zachowuje ją."
+    few: "{count} osoby mają tę rolę i nigdy nie należały do grupy. Zachowują ją."
+    many: "{count} osób ma tę rolę i nigdy nie należało do grupy. Zachowują ją."
+    other: "{count} osoby ma tę rolę i nigdy nie należało do grupy. Zachowują ją."
+  pt:
+    one: "{count} pessoa tem a função e nunca esteve no grupo. Mantém-na."
+    other: "{count} pessoas têm a função e nunca estiveram no grupo. Mantêm-na."
+  pt-BR:
+    one: "{count} pessoa tem a função e nunca esteve no grupo. Ela continua com a função."
+    other: "{count} pessoas têm a função e nunca estiveram no grupo. Elas continuam com a função."
+  pt-PT:
+    one: "{count} pessoa tem a função e nunca esteve no grupo. Mantém-na."
+    other: "{count} pessoas têm a função e nunca estiveram no grupo. Mantêm-na."
+  ru:
+    one: "{count} человек имеет эту роль и никогда не был в группе. Он сохраняет её."
+    few: "{count} человека имеют эту роль и никогда не были в группе. Они сохраняют её."
+    many: "{count} человек имеют эту роль и никогда не были в группе. Они сохраняют её."
+    other: "{count} человека имеют эту роль и никогда не были в группе. Они сохраняют её."
+  sv:
+    one: "{count} person har rollen och har aldrig varit i gruppen. Den behåller den."
+    other: "{count} personer har rollen och har aldrig varit i gruppen. De behåller den."
+  sw:
+    one: "Mtu {count} ana jukumu hilo na hakuwahi kuwa katika kikundi. Anabaki nalo."
+    other: "Watu {count} wana jukumu hilo na hawakuwahi kuwa katika kikundi. Wanabaki nalo."
+  th:
+    other: "{count} คนมีบทบาทนี้และไม่เคยอยู่ในกลุ่ม พวกเขายังมีบทบาทต่อไป"
+  tr:
+    one: "{count} kişi role sahip ve gruba hiç girmedi. Rolü korur."
+    other: "{count} kişi role sahip ve gruba hiç girmedi. Rolü korurlar."
+  uk:
+    one: "{count} людина має цю роль і ніколи не була в групі. Вона зберігає її."
+    few: "{count} людини мають цю роль і ніколи не були в групі. Вони зберігають її."
+    many: "{count} людей мають цю роль і ніколи не були в групі. Вони зберігають її."
+    other: "{count} людини мають цю роль і ніколи не були в групі. Вони зберігають її."
+  vi:
+    other: "{count} người có vai trò và chưa bao giờ ở trong nhóm. Họ vẫn giữ."
+  zh:
+    other: "{count} 人拥有该角色但从未在该群组中。他们保留该角色。"
+  zh-HK:
+    other: "{count} 人擁有該角色但從未在該群組中。他們保留該角色。"

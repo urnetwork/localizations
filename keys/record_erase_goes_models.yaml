@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} استدعاء للنموذج"
+    one: "استدعاء واحد للنموذج"
+    two: "استدعاءان للنموذج"
+    few: "{count} استدعاءات للنموذج"
+    many: "{count} استدعاءً للنموذج"
+    other: "{count} استدعاء للنموذج"
+  cs:
+    one: "{count} volání modelu"
+    few: "{count} volání modelu"
+    many: "{count} volání modelu"
+    other: "{count} volání modelu"
+  de:
+    one: "{count} Modellaufruf"
+    other: "{count} Modellaufrufe"
+  el:
+    one: "{count} κλήση μοντέλου"
+    other: "{count} κλήσεις μοντέλου"
   en:
     one: "{count} model call"
     other: "{count} model calls"
+  es:
+    one: "{count} llamada a un modelo"
+    other: "{count} llamadas a modelos"
+  es-419:
+    one: "{count} llamada a un modelo"
+    other: "{count} llamadas a modelos"
+  es-MX:
+    one: "{count} llamada a un modelo"
+    other: "{count} llamadas a modelos"
+  fa:
+    one: "{count} فراخوانی مدل"
+    other: "{count} فراخوانی مدل"
+  fr:
+    one: "{count} appel au modèle"
+    other: "{count} appels au modèle"
+  he:
+    one: "קריאה אחת למודל"
+    two: "{count} קריאות למודל"
+    many: "{count} קריאות למודל"
+    other: "{count} קריאות למודל"
+  hi:
+    one: "{count} मॉडल कॉल"
+    other: "{count} मॉडल कॉल"
+  id:
+    other: "{count} panggilan model"
+  it:
+    one: "{count} chiamata a un modello"
+    other: "{count} chiamate a modelli"
+  ja:
+    other: "{count} 件のモデル呼び出し"
+  ko:
+    other: "모델 호출 {count}회"
+  nl:
+    one: "{count} modelaanroep"
+    other: "{count} modelaanroepen"
+  pl:
+    one: "{count} wywołanie modelu"
+    few: "{count} wywołania modelu"
+    many: "{count} wywołań modelu"
+    other: "{count} wywołania modelu"
+  pt:
+    one: "{count} chamada ao modelo"
+    other: "{count} chamadas ao modelo"
+  pt-BR:
+    one: "{count} chamada ao modelo"
+    other: "{count} chamadas ao modelo"
+  pt-PT:
+    one: "{count} chamada ao modelo"
+    other: "{count} chamadas ao modelo"
+  ru:
+    one: "{count} вызов модели"
+    few: "{count} вызова модели"
+    many: "{count} вызовов модели"
+    other: "{count} вызова модели"
+  sv:
+    one: "{count} modellanrop"
+    other: "{count} modellanrop"
+  sw:
+    one: "Ombi {count} la modeli"
+    other: "Maombi {count} ya modeli"
+  th:
+    other: "การเรียกโมเดล {count} ครั้ง"
+  tr:
+    one: "{count} model çağrısı"
+    other: "{count} model çağrısı"
+  uk:
+    one: "{count} виклик моделі"
+    few: "{count} виклики моделі"
+    many: "{count} викликів моделі"
+    other: "{count} виклику моделі"
+  vi:
+    other: "{count} lượt gọi mô hình"
+  zh:
+    other: "{count} 次模型调用"
+  zh-HK:
+    other: "{count} 次模型呼叫"

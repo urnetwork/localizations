@@ -6,4 +6,9 @@ placeholders:
   - name: owner
     type: string
 localizations:
+  ar: "يدفع {owner} مقابل حركة بياناتك."
+  de: "{owner} zahlt für deinen Datenverkehr."
   en: "{owner} pays for your traffic."
+  es: "{owner} paga tu tráfico."
+  ru: "За ваш трафик платит {owner}."
+  zh: "{owner} 为你的流量付费。"

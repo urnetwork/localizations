@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} جلسة تتابع من هذه، دون بدايتها"
+    one: "جلسة واحدة تتابع من هذه، دون بدايتها"
+    two: "جلستان تتابعان من هذه، دون بدايتهما"
+    few: "{count} جلسات تتابع من هذه، دون بدايتها"
+    many: "{count} جلسة تتابع من هذه، دون بدايتها"
+    other: "{count} جلسة تتابع من هذه، دون بدايتها"
+  cs:
+    one: "{count} relace, která na tuto navazuje, bez svého začátku"
+    few: "{count} relace, které na tuto navazují, bez svého začátku"
+    many: "{count} relace, která na tuto navazuje, bez svého začátku"
+    other: "{count} relací, které na tuto navazují, bez svého začátku"
+  de:
+    one: "{count} Sitzung, die von dieser aus weitergeht, ohne ihren Anfang"
+    other: "{count} Sitzungen, die von dieser aus weitergehen, ohne ihren Anfang"
+  el:
+    one: "{count} συνεδρία που συνεχίζει από αυτήν, χωρίς την αρχή της"
+    other: "{count} συνεδρίες που συνεχίζουν από αυτήν, χωρίς την αρχή τους"
   en:
     one: "{count} session that goes on from this one, without its beginning"
     other: "{count} sessions that go on from this one, without their beginning"
+  es:
+    one: "{count} sesión que continúa desde esta, sin su principio"
+    other: "{count} sesiones que continúan desde esta, sin su principio"
+  es-419:
+    one: "{count} sesión que continúa desde esta, sin su principio"
+    other: "{count} sesiones que continúan desde esta, sin su principio"
+  es-MX:
+    one: "{count} sesión que continúa desde esta, sin su principio"
+    other: "{count} sesiones que continúan desde esta, sin su principio"
+  fa:
+    one: "{count} نشست که از این یکی ادامه می‌یابد، بدون آغاز آن"
+    other: "{count} نشست که از این یکی ادامه می‌یابند، بدون آغاز آن"
+  fr:
+    one: "{count} session qui continue celle-ci, sans son début"
+    other: "{count} sessions qui continuent celle-ci, sans leur début"
+  he:
+    one: "סשן אחד שממשיך מהסשן הזה, בלי ההתחלה שלו"
+    two: "{count} סשנים שממשיכים מהסשן הזה, בלי ההתחלה שלהם"
+    many: "{count} סשנים שממשיכים מהסשן הזה, בלי ההתחלה שלהם"
+    other: "{count} סשנים שממשיכים מהסשן הזה, בלי ההתחלה שלהם"
+  hi:
+    one: "इससे आगे चलने वाला {count} सत्र, अपनी शुरुआत के बिना"
+    other: "इससे आगे चलने वाले {count} सत्र, अपनी शुरुआत के बिना"
+  id:
+    other: "{count} sesi yang berlanjut dari sesi ini, tanpa awalnya"
+  it:
+    one: "{count} sessione che prosegue da questa, senza il suo inizio"
+    other: "{count} sessioni che proseguono da questa, senza il loro inizio"
+  ja:
+    other: "このセッションから続く {count} 件のセッション（冒頭部分を除く）"
+  ko:
+    other: "이 세션에서 이어지는 세션 {count}개(앞부분 제외)"
+  nl:
+    one: "{count} sessie die van deze verdergaat, zonder haar begin"
+    other: "{count} sessies die van deze verdergaan, zonder hun begin"
+  pl:
+    one: "{count} sesja będąca dalszym ciągiem tej, bez jej początku"
+    few: "{count} sesje będące dalszym ciągiem tej, bez ich początku"
+    many: "{count} sesji będących dalszym ciągiem tej, bez ich początku"
+    other: "{count} sesji będącej dalszym ciągiem tej, bez ich początku"
+  pt:
+    one: "{count} sessão que continua a partir desta, sem o início"
+    other: "{count} sessões que continuam a partir desta, sem o início"
+  pt-BR:
+    one: "{count} sessão que continua a partir desta, sem o começo"
+    other: "{count} sessões que continuam a partir desta, sem o começo"
+  pt-PT:
+    one: "{count} sessão que continua a partir desta, sem o início"
+    other: "{count} sessões que continuam a partir desta, sem o início"
+  ru:
+    one: "{count} сеанс, который продолжается из этого, без своего начала"
+    few: "{count} сеанса, которые продолжаются из этого, без своего начала"
+    many: "{count} сеансов, которые продолжаются из этого, без своего начала"
+    other: "{count} сеанса, которые продолжаются из этого, без своего начала"
+  sv:
+    one: "{count} session som fortsätter från den här, utan sin början"
+    other: "{count} sessioner som fortsätter från den här, utan sin början"
+  sw:
+    one: "Kipindi {count} kinachoendelea kutoka kwa hiki, bila mwanzo wake"
+    other: "Vipindi {count} vinavyoendelea kutoka kwa hiki, bila mwanzo wake"
+  th:
+    other: "เซสชัน {count} รายการที่ต่อจากเซสชันนี้ โดยไม่มีส่วนต้น"
+  tr:
+    one: "Bu oturumdan devam eden {count} oturum, başlangıcı olmadan"
+    other: "Bu oturumdan devam eden {count} oturum, başlangıçları olmadan"
+  uk:
+    one: "{count} сеанс, який продовжується з цього, без свого початку"
+    few: "{count} сеанси, які продовжуються з цього, без свого початку"
+    many: "{count} сеансів, які продовжуються з цього, без свого початку"
+    other: "{count} сеансу, які продовжуються з цього, без свого початку"
+  vi:
+    other: "{count} phiên tiếp nối từ phiên này, không còn phần đầu"
+  zh:
+    other: "{count} 个从此会话继续的会话，不含其开头部分"
+  zh-HK:
+    other: "{count} 個由此接續的工作階段，不包括其開頭部分"

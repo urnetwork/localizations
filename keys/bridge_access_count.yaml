@@ -12,6 +12,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يجب أن يوافق {count} منهم"
+    one: "يجب أن يوافق واحد منهم"
+    two: "يجب أن يوافق اثنان منهم"
+    few: "يجب أن يوافق {count} منهم"
+    many: "يجب أن يوافق {count} منهم"
+    other: "يجب أن يوافق {count} منهم"
+  cs:
+    one: "{count} z nich musí schválit"
+    few: "{count} z nich musí schválit"
+    many: "{count} z nich musí schválit"
+    other: "{count} z nich musí schválit"
+  de:
+    one: "{count} von ihnen muss genehmigen"
+    other: "{count} von ihnen müssen genehmigen"
+  el:
+    one: "{count} από αυτούς πρέπει να εγκρίνει"
+    other: "{count} από αυτούς πρέπει να εγκρίνουν"
   en:
     one: "{count} of them has to approve"
     other: "{count} of them have to approve"
+  es:
+    one: "{count} de ellos tiene que aprobarlo"
+    other: "{count} de ellos tienen que aprobarlo"
+  es-419:
+    one: "{count} de ellos tiene que aprobarlo"
+    other: "{count} de ellos tienen que aprobarlo"
+  es-MX:
+    one: "{count} de ellos tiene que aprobarlo"
+    other: "{count} de ellos tienen que aprobarlo"
+  fa:
+    one: "{count} نفر از آن‌ها باید تأیید کند"
+    other: "{count} نفر از آن‌ها باید تأیید کنند"
+  fr:
+    one: "{count} d’entre eux doit approuver"
+    other: "{count} d’entre eux doivent approuver"
+  he:
+    one: "אחד מהם צריך לאשר"
+    two: "{count} מהם צריכים לאשר"
+    many: "{count} מהם צריכים לאשר"
+    other: "{count} מהם צריכים לאשר"
+  hi:
+    one: "उनमें से {count} को मंज़ूरी देनी होगी"
+    other: "उनमें से {count} को मंज़ूरी देनी होगी"
+  id:
+    other: "{count} dari mereka harus menyetujui"
+  it:
+    one: "{count} di loro deve approvare"
+    other: "{count} di loro devono approvare"
+  ja:
+    other: "そのうち {count} 人の承認が必要です"
+  ko:
+    other: "그중 {count}명이 승인해야 합니다"
+  nl:
+    one: "{count} van hen moet goedkeuren"
+    other: "{count} van hen moeten goedkeuren"
+  pl:
+    one: "{count} z nich musi zatwierdzić"
+    few: "{count} z nich muszą zatwierdzić"
+    many: "{count} z nich musi zatwierdzić"
+    other: "{count} z nich musi zatwierdzić"
+  pt:
+    one: "{count} delas tem de aprovar"
+    other: "{count} delas têm de aprovar"
+  pt-BR:
+    one: "{count} delas precisa aprovar"
+    other: "{count} delas precisam aprovar"
+  pt-PT:
+    one: "{count} delas tem de aprovar"
+    other: "{count} delas têm de aprovar"
+  ru:
+    one: "Одобрить должен {count} из них"
+    few: "Одобрить должны {count} из них"
+    many: "Одобрить должны {count} из них"
+    other: "Одобрить должны {count} из них"
+  sv:
+    one: "{count} av dem måste godkänna"
+    other: "{count} av dem måste godkänna"
+  sw:
+    one: "{count} kati yao anahitaji kuidhinisha"
+    other: "{count} kati yao wanahitaji kuidhinisha"
+  th:
+    other: "ต้องมี {count} คนในนั้นอนุมัติ"
+  tr:
+    one: "Onlardan {count} kişinin onaylaması gerekiyor"
+    other: "Onlardan {count} kişinin onaylaması gerekiyor"
+  uk:
+    one: "Схвалити має {count} з них"
+    few: "Схвалити мають {count} з них"
+    many: "Схвалити мають {count} з них"
+    other: "Схвалити мають {count} з них"
+  vi:
+    other: "{count} người trong số họ phải phê duyệt"
+  zh:
+    other: "其中 {count} 人须批准"
+  zh-HK:
+    other: "其中 {count} 人須批准"

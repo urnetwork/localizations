@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يختلف {count} ملف"
+    one: "يختلف ملف واحد"
+    two: "يختلف ملفان"
+    few: "تختلف {count} ملفات"
+    many: "يختلف {count} ملفًا"
+    other: "يختلف {count} ملف"
+  cs:
+    one: "{count} soubor se liší"
+    few: "{count} soubory se liší"
+    many: "{count} souboru se liší"
+    other: "{count} souborů se liší"
+  de:
+    one: "{count} Datei unterscheidet sich"
+    other: "{count} Dateien unterscheiden sich"
+  el:
+    one: "{count} αρχείο διαφέρει"
+    other: "{count} αρχεία διαφέρουν"
   en:
     one: "{count} file differs"
     other: "{count} files differ"
+  es:
+    one: "{count} archivo es distinto"
+    other: "{count} archivos son distintos"
+  es-419:
+    one: "{count} archivo es distinto"
+    other: "{count} archivos son distintos"
+  es-MX:
+    one: "{count} archivo es distinto"
+    other: "{count} archivos son distintos"
+  fa:
+    one: "{count} فایل متفاوت است"
+    other: "{count} فایل متفاوت‌اند"
+  fr:
+    one: "{count} fichier diffère"
+    other: "{count} fichiers diffèrent"
+  he:
+    one: "קובץ אחד שונה"
+    two: "{count} קבצים שונים"
+    many: "{count} קבצים שונים"
+    other: "{count} קבצים שונים"
+  hi:
+    one: "{count} फ़ाइल अलग है"
+    other: "{count} फ़ाइलें अलग हैं"
+  id:
+    other: "{count} file berbeda"
+  it:
+    one: "{count} file è diverso"
+    other: "{count} file sono diversi"
+  ja:
+    other: "{count} 件のファイルが異なります"
+  ko:
+    other: "파일 {count}개가 다릅니다"
+  nl:
+    one: "{count} bestand verschilt"
+    other: "{count} bestanden verschillen"
+  pl:
+    one: "{count} plik się różni"
+    few: "{count} pliki się różnią"
+    many: "{count} plików się różni"
+    other: "{count} pliku się różni"
+  pt:
+    one: "{count} ficheiro difere"
+    other: "{count} ficheiros diferem"
+  pt-BR:
+    one: "{count} arquivo é diferente"
+    other: "{count} arquivos são diferentes"
+  pt-PT:
+    one: "{count} ficheiro difere"
+    other: "{count} ficheiros diferem"
+  ru:
+    one: "{count} файл отличается"
+    few: "{count} файла отличаются"
+    many: "{count} файлов отличаются"
+    other: "{count} файла отличаются"
+  sv:
+    one: "{count} fil skiljer sig"
+    other: "{count} filer skiljer sig"
+  sw:
+    one: "Faili {count} inatofautiana"
+    other: "Faili {count} zinatofautiana"
+  th:
+    other: "ไฟล์ต่างกัน {count} ไฟล์"
+  tr:
+    one: "{count} dosya farklı"
+    other: "{count} dosya farklı"
+  uk:
+    one: "{count} файл відрізняється"
+    few: "{count} файли відрізняються"
+    many: "{count} файлів відрізняються"
+    other: "{count} файлу відрізняються"
+  vi:
+    other: "{count} tệp khác nhau"
+  zh:
+    other: "{count} 个文件不同"
+  zh-HK:
+    other: "{count} 個檔案不同"

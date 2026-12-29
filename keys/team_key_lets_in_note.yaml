@@ -15,6 +15,100 @@ placeholders:
 plurals:
   select: uses
 localizations:
+  ar:
+    zero: "يمكن لمن لديه هذا المفتاح إضافة {uses} جهاز حتى {end}، ولا يُسأل أحد. تحصل على الدور الذي اخترته."
+    one: "يمكن لمن لديه هذا المفتاح إضافة جهاز واحد حتى {end}، ولا يُسأل أحد. يحصل على الدور الذي اخترته."
+    two: "يمكن لمن لديه هذا المفتاح إضافة ما يصل إلى جهازين حتى {end}، ولا يُسأل أحد. يحصلان على الدور الذي اخترته."
+    few: "يمكن لمن لديه هذا المفتاح إضافة ما يصل إلى {uses} أجهزة حتى {end}، ولا يُسأل أحد. تحصل على الدور الذي اخترته."
+    many: "يمكن لمن لديه هذا المفتاح إضافة ما يصل إلى {uses} جهازًا حتى {end}، ولا يُسأل أحد. تحصل على الدور الذي اخترته."
+    other: "يمكن لمن لديه هذا المفتاح إضافة ما يصل إلى {uses} جهاز حتى {end}، ولا يُسأل أحد. تحصل على الدور الذي اخترته."
+  cs:
+    one: "Kdo má tento klíč, může do {end} přidat {uses} zařízení a nikoho se to neptá. Dostane roli, kterou jste zvolili."
+    few: "Kdo má tento klíč, může do {end} přidat až {uses} zařízení a nikoho se to neptá. Dostanou roli, kterou jste zvolili."
+    many: "Kdo má tento klíč, může do {end} přidat až {uses} zařízení a nikoho se to neptá. Dostanou roli, kterou jste zvolili."
+    other: "Kdo má tento klíč, může do {end} přidat až {uses} zařízení a nikoho se to neptá. Dostanou roli, kterou jste zvolili."
+  de:
+    one: "Wer diesen Schlüssel hat, kann bis {end} {uses} Gerät hinzufügen, und niemand wird gefragt. Es bekommt die Rolle, die du gewählt hast."
+    other: "Wer diesen Schlüssel hat, kann bis {end} bis zu {uses} Geräte hinzufügen, und niemand wird gefragt. Sie bekommen die Rolle, die du gewählt hast."
+  el:
+    one: "Όποιος έχει αυτό το κλειδί μπορεί να προσθέσει {uses} συσκευή έως {end}, χωρίς να ερωτηθεί κανείς. Παίρνει τον ρόλο που επιλέξατε."
+    other: "Όποιος έχει αυτό το κλειδί μπορεί να προσθέσει έως {uses} συσκευές έως {end}, χωρίς να ερωτηθεί κανείς. Παίρνουν τον ρόλο που επιλέξατε."
   en:
     one: "Whoever has this key can add {uses} device until {end}, and nobody is asked. It gets the role you chose."
     other: "Whoever has this key can add up to {uses} devices until {end}, and nobody is asked. They get the role you chose."
+  es:
+    one: "Quien tenga esta clave puede añadir {uses} dispositivo hasta {end}, y no se pregunta a nadie. Recibe el rol que elegiste."
+    other: "Quien tenga esta clave puede añadir hasta {uses} dispositivos hasta {end}, y no se pregunta a nadie. Reciben el rol que elegiste."
+  es-419:
+    one: "Quien tenga esta clave puede agregar {uses} dispositivo hasta {end}, y no se pregunta a nadie. Recibe el rol que elegiste."
+    other: "Quien tenga esta clave puede agregar hasta {uses} dispositivos hasta {end}, y no se pregunta a nadie. Reciben el rol que elegiste."
+  es-MX:
+    one: "Quien tenga esta clave puede agregar {uses} dispositivo hasta {end}, y no se pregunta a nadie. Recibe el rol que elegiste."
+    other: "Quien tenga esta clave puede agregar hasta {uses} dispositivos hasta {end}, y no se pregunta a nadie. Reciben el rol que elegiste."
+  fa:
+    one: "هرکس این کلید را دارد می‌تواند تا {end}، {uses} دستگاه اضافه کند و از کسی پرسیده نمی‌شود. نقشی که انتخاب کرده‌اید را می‌گیرد."
+    other: "هرکس این کلید را دارد می‌تواند تا {end}، حداکثر {uses} دستگاه اضافه کند و از کسی پرسیده نمی‌شود. نقشی که انتخاب کرده‌اید را می‌گیرند."
+  fr:
+    one: "Quiconque a cette clé peut ajouter {uses} appareil jusqu’au {end}, et personne n’est consulté. Il reçoit le rôle que vous avez choisi."
+    other: "Quiconque a cette clé peut ajouter jusqu’à {uses} appareils jusqu’au {end}, et personne n’est consulté. Ils reçoivent le rôle que vous avez choisi."
+  he:
+    one: "מי שיש לו את המפתח הזה יכול להוסיף מכשיר אחד עד {end}, ואף אחד לא נשאל. הוא מקבל את התפקיד שבחרתם."
+    two: "מי שיש לו את המפתח הזה יכול להוסיף עד {uses} מכשירים עד {end}, ואף אחד לא נשאל. הם מקבלים את התפקיד שבחרתם."
+    many: "מי שיש לו את המפתח הזה יכול להוסיף עד {uses} מכשירים עד {end}, ואף אחד לא נשאל. הם מקבלים את התפקיד שבחרתם."
+    other: "מי שיש לו את המפתח הזה יכול להוסיף עד {uses} מכשירים עד {end}, ואף אחד לא נשאל. הם מקבלים את התפקיד שבחרתם."
+  hi:
+    one: "जिसके पास यह कुंजी है वह {end} तक {uses} डिवाइस जोड़ सकता है, और किसी से पूछा नहीं जाता। उसे आपकी चुनी भूमिका मिलती है।"
+    other: "जिसके पास यह कुंजी है वह {end} तक ज़्यादा से ज़्यादा {uses} डिवाइस जोड़ सकता है, और किसी से पूछा नहीं जाता। उन्हें आपकी चुनी भूमिका मिलती है।"
+  id:
+    other: "Siapa pun yang memiliki kunci ini dapat menambahkan hingga {uses} perangkat sampai {end}, dan tidak ada yang ditanyai. Perangkat itu mendapat peran yang Anda pilih."
+  it:
+    one: "Chi ha questa chiave può aggiungere {uses} dispositivo fino a {end}, e non viene chiesto a nessuno. Riceve il ruolo che hai scelto."
+    other: "Chi ha questa chiave può aggiungere fino a {uses} dispositivi fino a {end}, e non viene chiesto a nessuno. Ricevono il ruolo che hai scelto."
+  ja:
+    other: "このキーを持つ人は誰でも、{end} まで最大 {uses} 台のデバイスを追加でき、誰にも確認されません。追加されたデバイスには、選んだロールが付きます。"
+  ko:
+    other: "이 키를 가진 사람은 누구나 {end}까지 기기를 최대 {uses}대 추가할 수 있으며 아무에게도 묻지 않습니다. 추가된 기기는 선택한 역할을 받습니다."
+  nl:
+    one: "Wie deze sleutel heeft, kan tot {end} {uses} apparaat toevoegen, en niemand wordt iets gevraagd. Het krijgt de rol die je hebt gekozen."
+    other: "Wie deze sleutel heeft, kan tot {end} tot {uses} apparaten toevoegen, en niemand wordt iets gevraagd. Ze krijgen de rol die je hebt gekozen."
+  pl:
+    one: "Każdy, kto ma ten klucz, może dodać {uses} urządzenie do {end} i nikt nie jest o to pytany. Dostaje ono wybraną przez Ciebie rolę."
+    few: "Każdy, kto ma ten klucz, może dodać do {uses} urządzeń do {end} i nikt nie jest o to pytany. Dostają one wybraną przez Ciebie rolę."
+    many: "Każdy, kto ma ten klucz, może dodać do {uses} urządzeń do {end} i nikt nie jest o to pytany. Dostają one wybraną przez Ciebie rolę."
+    other: "Każdy, kto ma ten klucz, może dodać do {uses} urządzenia do {end} i nikt nie jest o to pytany. Dostają one wybraną przez Ciebie rolę."
+  pt:
+    one: "Quem tiver esta chave pode adicionar {uses} dispositivo até {end}, e ninguém é consultado. Recebe a função que escolheu."
+    other: "Quem tiver esta chave pode adicionar até {uses} dispositivos até {end}, e ninguém é consultado. Recebem a função que escolheu."
+  pt-BR:
+    one: "Quem tiver esta chave pode adicionar {uses} dispositivo até {end}, e ninguém é consultado. Ele recebe a função que você escolheu."
+    other: "Quem tiver esta chave pode adicionar até {uses} dispositivos até {end}, e ninguém é consultado. Eles recebem a função que você escolheu."
+  pt-PT:
+    one: "Quem tiver esta chave pode adicionar {uses} dispositivo até {end}, e ninguém é consultado. Recebe a função que escolheu."
+    other: "Quem tiver esta chave pode adicionar até {uses} dispositivos até {end}, e ninguém é consultado. Recebem a função que escolheu."
+  ru:
+    one: "Тот, у кого есть этот ключ, может добавить {uses} устройство до {end}, и никого не спросят. Оно получает выбранную вами роль."
+    few: "Тот, у кого есть этот ключ, может добавить до {uses} устройств до {end}, и никого не спросят. Они получают выбранную вами роль."
+    many: "Тот, у кого есть этот ключ, может добавить до {uses} устройств до {end}, и никого не спросят. Они получают выбранную вами роль."
+    other: "Тот, у кого есть этот ключ, может добавить до {uses} устройств до {end}, и никого не спросят. Они получают выбранную вами роль."
+  sv:
+    one: "Den som har den här nyckeln kan lägga till {uses} enhet fram till {end}, och ingen tillfrågas. Den får rollen du valde."
+    other: "Den som har den här nyckeln kan lägga till upp till {uses} enheter fram till {end}, och ingen tillfrågas. De får rollen du valde."
+  sw:
+    one: "Yeyote aliye na ufunguo huu anaweza kuongeza kifaa {uses} hadi {end}, na hakuna anayeulizwa. Kinapata jukumu ulilochagua."
+    other: "Yeyote aliye na ufunguo huu anaweza kuongeza hadi vifaa {uses} hadi {end}, na hakuna anayeulizwa. Vinapata jukumu ulilochagua."
+  th:
+    other: "ใครก็ตามที่มีคีย์นี้เพิ่มอุปกรณ์ได้ไม่เกิน {uses} เครื่องจนถึง {end} และไม่มีการถามใคร อุปกรณ์จะได้บทบาทที่คุณเลือก"
+  tr:
+    one: "Bu anahtara sahip olan, {end} zamanına kadar {uses} cihaz ekleyebilir ve kimseye sorulmaz. Seçtiğiniz rolü alır."
+    other: "Bu anahtara sahip olan, {end} zamanına kadar en fazla {uses} cihaz ekleyebilir ve kimseye sorulmaz. Seçtiğiniz rolü alırlar."
+  uk:
+    one: "Той, хто має цей ключ, може додати {uses} пристрій до {end}, і нікого не запитають. Він отримує вибрану вами роль."
+    few: "Той, хто має цей ключ, може додати до {uses} пристроїв до {end}, і нікого не запитають. Вони отримують вибрану вами роль."
+    many: "Той, хто має цей ключ, може додати до {uses} пристроїв до {end}, і нікого не запитають. Вони отримують вибрану вами роль."
+    other: "Той, хто має цей ключ, може додати до {uses} пристроїв до {end}, і нікого не запитають. Вони отримують вибрану вами роль."
+  vi:
+    other: "Ai có khóa này cũng thêm được tối đa {uses} thiết bị đến {end}, và không ai được hỏi. Chúng nhận vai trò bạn đã chọn."
+  zh:
+    other: "在 {end} 之前，任何持有此密钥的人都可以添加最多 {uses} 台设备，且不会询问任何人。它们获得你选择的角色。"
+  zh-HK:
+    other: "直至 {end}，任何持有此金鑰的人都可添加最多 {uses} 部裝置，而不會詢問任何人。它們取得你選擇的角色。"

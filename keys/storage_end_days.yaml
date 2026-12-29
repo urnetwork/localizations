@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "بقي {count} يوم"
+    one: "بقي يوم واحد"
+    two: "بقي يومان"
+    few: "بقيت {count} أيام"
+    many: "بقي {count} يومًا"
+    other: "بقي {count} يوم"
+  cs:
+    one: "Zbývá {count} den"
+    few: "Zbývají {count} dny"
+    many: "Zbývá {count} dne"
+    other: "Zbývá {count} dní"
+  de:
+    one: "Noch {count} Tag"
+    other: "Noch {count} Tage"
+  el:
+    one: "Απομένει {count} ημέρα"
+    other: "Απομένουν {count} ημέρες"
   en:
     one: "{count} day left"
     other: "{count} days left"
+  es:
+    one: "Queda {count} día"
+    other: "Quedan {count} días"
+  es-419:
+    one: "Queda {count} día"
+    other: "Quedan {count} días"
+  es-MX:
+    one: "Queda {count} día"
+    other: "Quedan {count} días"
+  fa:
+    one: "{count} روز مانده"
+    other: "{count} روز مانده"
+  fr:
+    one: "{count} jour restant"
+    other: "{count} jours restants"
+  he:
+    one: "נשאר יום אחד"
+    two: "נשארו {count} ימים"
+    many: "נשארו {count} ימים"
+    other: "נשארו {count} ימים"
+  hi:
+    one: "{count} दिन बचा"
+    other: "{count} दिन बचे"
+  id:
+    other: "Sisa {count} hari"
+  it:
+    one: "Manca {count} giorno"
+    other: "Mancano {count} giorni"
+  ja:
+    other: "残り {count} 日"
+  ko:
+    other: "{count}일 남음"
+  nl:
+    one: "Nog {count} dag"
+    other: "Nog {count} dagen"
+  pl:
+    one: "Został {count} dzień"
+    few: "Zostały {count} dni"
+    many: "Zostało {count} dni"
+    other: "Zostało {count} dnia"
+  pt:
+    one: "Falta {count} dia"
+    other: "Faltam {count} dias"
+  pt-BR:
+    one: "Falta {count} dia"
+    other: "Faltam {count} dias"
+  pt-PT:
+    one: "Falta {count} dia"
+    other: "Faltam {count} dias"
+  ru:
+    one: "Остался {count} день"
+    few: "Осталось {count} дня"
+    many: "Осталось {count} дней"
+    other: "Осталось {count} дня"
+  sv:
+    one: "{count} dag kvar"
+    other: "{count} dagar kvar"
+  sw:
+    one: "Imebaki siku {count}"
+    other: "Zimebaki siku {count}"
+  th:
+    other: "เหลือ {count} วัน"
+  tr:
+    one: "{count} gün kaldı"
+    other: "{count} gün kaldı"
+  uk:
+    one: "Залишився {count} день"
+    few: "Залишилося {count} дні"
+    many: "Залишилося {count} днів"
+    other: "Залишилося {count} дня"
+  vi:
+    other: "Còn {count} ngày"
+  zh:
+    other: "还剩 {count} 天"
+  zh-HK:
+    other: "尚餘 {count} 天"

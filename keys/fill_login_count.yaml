@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "تُملأ {count} بيانات دخول في التطبيقات الأخرى."
+    one: "تُملأ بيانات دخول واحدة في التطبيقات الأخرى."
+    two: "يُملأ سجلّا دخول في التطبيقات الأخرى."
+    few: "تُملأ {count} سجلات دخول في التطبيقات الأخرى."
+    many: "يُملأ {count} سجل دخول في التطبيقات الأخرى."
+    other: "يُملأ {count} سجل دخول في التطبيقات الأخرى."
+  cs:
+    one: "{count} přihlášení se vyplňuje v jiných aplikacích."
+    few: "{count} přihlášení se vyplňují v jiných aplikacích."
+    many: "{count} přihlášení se vyplňuje v jiných aplikacích."
+    other: "{count} přihlášení se vyplňuje v jiných aplikacích."
+  de:
+    one: "{count} Anmeldung wird in anderen Apps ausgefüllt."
+    other: "{count} Anmeldungen werden in anderen Apps ausgefüllt."
+  el:
+    one: "{count} στοιχείο σύνδεσης συμπληρώνεται σε άλλες εφαρμογές."
+    other: "{count} στοιχεία σύνδεσης συμπληρώνονται σε άλλες εφαρμογές."
   en:
     one: "{count} login fills in other apps."
     other: "{count} logins fill in other apps."
+  es:
+    one: "{count} inicio de sesión se rellena en otras apps."
+    other: "{count} inicios de sesión se rellenan en otras apps."
+  es-419:
+    one: "{count} inicio de sesión se rellena en otras apps."
+    other: "{count} inicios de sesión se rellenan en otras apps."
+  es-MX:
+    one: "{count} inicio de sesión se rellena en otras apps."
+    other: "{count} inicios de sesión se rellenan en otras apps."
+  fa:
+    one: "{count} ورود در برنامه‌های دیگر پر می‌شود."
+    other: "{count} ورود در برنامه‌های دیگر پر می‌شوند."
+  fr:
+    one: "{count} identifiant se remplit dans d’autres applications."
+    other: "{count} identifiants se remplissent dans d’autres applications."
+  he:
+    one: "פרט התחברות אחד ממולא באפליקציות אחרות."
+    two: "{count} פרטי התחברות ממולאים באפליקציות אחרות."
+    many: "{count} פרטי התחברות ממולאים באפליקציות אחרות."
+    other: "{count} פרטי התחברות ממולאים באפליקציות אחרות."
+  hi:
+    one: "{count} लॉगिन अन्य ऐप्स में भरता है।"
+    other: "{count} लॉगिन अन्य ऐप्स में भरते हैं।"
+  id:
+    other: "{count} login mengisi di aplikasi lain."
+  it:
+    one: "{count} accesso si compila in altre app."
+    other: "{count} accessi si compilano in altre app."
+  ja:
+    other: "{count} 件のログイン情報が他のアプリで入力されます。"
+  ko:
+    other: "로그인 정보 {count}개가 다른 앱에서 입력됩니다."
+  nl:
+    one: "{count} login wordt ingevuld in andere apps."
+    other: "{count} logins worden ingevuld in andere apps."
+  pl:
+    one: "{count} dane logowania wypełniają się w innych aplikacjach."
+    few: "{count} dane logowania wypełniają się w innych aplikacjach."
+    many: "{count} danych logowania wypełnia się w innych aplikacjach."
+    other: "{count} danych logowania wypełnia się w innych aplikacjach."
+  pt:
+    one: "{count} acesso é preenchido noutras apps."
+    other: "{count} acessos são preenchidos noutras apps."
+  pt-BR:
+    one: "{count} login é preenchido em outros apps."
+    other: "{count} logins são preenchidos em outros apps."
+  pt-PT:
+    one: "{count} acesso é preenchido noutras apps."
+    other: "{count} acessos são preenchidos noutras apps."
+  ru:
+    one: "{count} запись для входа заполняется в других приложениях."
+    few: "{count} записи для входа заполняются в других приложениях."
+    many: "{count} записей для входа заполняются в других приложениях."
+    other: "{count} записи для входа заполняются в других приложениях."
+  sv:
+    one: "{count} inloggning fylls i i andra appar."
+    other: "{count} inloggningar fylls i i andra appar."
+  sw:
+    one: "Maelezo {count} ya kuingia hujazwa katika programu nyingine."
+    other: "Maelezo {count} ya kuingia hujazwa katika programu nyingine."
+  th:
+    other: "ข้อมูลเข้าสู่ระบบ {count} รายการกรอกในแอปอื่นได้"
+  tr:
+    one: "{count} giriş bilgisi diğer uygulamalarda doldurulur."
+    other: "{count} giriş bilgisi diğer uygulamalarda doldurulur."
+  uk:
+    one: "{count} запис для входу заповнюється в інших застосунках."
+    few: "{count} записи для входу заповнюються в інших застосунках."
+    many: "{count} записів для входу заповнюються в інших застосунках."
+    other: "{count} запису для входу заповнюються в інших застосунках."
+  vi:
+    other: "{count} thông tin đăng nhập điền được trong ứng dụng khác."
+  zh:
+    other: "{count} 条登录信息可在其他应用中填充。"
+  zh-HK:
+    other: "{count} 項登入資料可在其他應用程式中填入。"

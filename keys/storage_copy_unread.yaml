@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} مستودع لم يُنسخ لأن هذا الجهاز لا يستطيع قراءته"
+    one: "مستودع واحد لم يُنسخ لأن هذا الجهاز لا يستطيع قراءته"
+    two: "مستودعان لم يُنسخا لأن هذا الجهاز لا يستطيع قراءتهما"
+    few: "{count} مستودعات لم تُنسخ لأن هذا الجهاز لا يستطيع قراءتها"
+    many: "{count} مستودعًا لم تُنسخ لأن هذا الجهاز لا يستطيع قراءتها"
+    other: "{count} مستودع لم تُنسخ لأن هذا الجهاز لا يستطيع قراءتها"
+  cs:
+    one: "{count} repozitář se nekopíruje, protože ho toto zařízení neumí přečíst"
+    few: "{count} repozitáře se nekopírují, protože je toto zařízení neumí přečíst"
+    many: "{count} repozitáře se nekopíruje, protože je toto zařízení neumí přečíst"
+    other: "{count} repozitářů se nekopíruje, protože je toto zařízení neumí přečíst"
+  de:
+    one: "{count} Repository wird nicht kopiert, da dieses Gerät es nicht lesen kann"
+    other: "{count} Repositorys werden nicht kopiert, da dieses Gerät sie nicht lesen kann"
+  el:
+    one: "{count} αποθετήριο δεν αντιγράφηκε, επειδή αυτή η συσκευή δεν μπορεί να το διαβάσει"
+    other: "{count} αποθετήρια δεν αντιγράφηκαν, επειδή αυτή η συσκευή δεν μπορεί να τα διαβάσει"
   en:
     one: "{count} repository isn’t copied, since this device can’t read it"
     other: "{count} repositories aren’t copied, since this device can’t read them"
+  es:
+    one: "{count} repositorio no se copia, porque este dispositivo no puede leerlo"
+    other: "{count} repositorios no se copian, porque este dispositivo no puede leerlos"
+  es-419:
+    one: "{count} repositorio no se copia, porque este dispositivo no puede leerlo"
+    other: "{count} repositorios no se copian, porque este dispositivo no puede leerlos"
+  es-MX:
+    one: "{count} repositorio no se copia, porque este dispositivo no puede leerlo"
+    other: "{count} repositorios no se copian, porque este dispositivo no puede leerlos"
+  fa:
+    one: "{count} مخزن کپی نشده، چون این دستگاه نمی‌تواند آن را بخواند"
+    other: "{count} مخزن کپی نشده‌اند، چون این دستگاه نمی‌تواند آن‌ها را بخواند"
+  fr:
+    one: "{count} dépôt n’est pas copié, car cet appareil ne peut pas le lire"
+    other: "{count} dépôts ne sont pas copiés, car cet appareil ne peut pas les lire"
+  he:
+    one: "מאגר אחד לא מועתק, כי המכשיר הזה לא יכול לקרוא אותו"
+    two: "{count} מאגרים לא מועתקים, כי המכשיר הזה לא יכול לקרוא אותם"
+    many: "{count} מאגרים לא מועתקים, כי המכשיר הזה לא יכול לקרוא אותם"
+    other: "{count} מאגרים לא מועתקים, כי המכשיר הזה לא יכול לקרוא אותם"
+  hi:
+    one: "{count} रिपॉज़िटरी कॉपी नहीं हुई, क्योंकि यह डिवाइस उसे पढ़ नहीं सकता"
+    other: "{count} रिपॉज़िटरी कॉपी नहीं हुईं, क्योंकि यह डिवाइस उन्हें पढ़ नहीं सकता"
+  id:
+    other: "{count} repositori tidak disalin, karena perangkat ini tidak dapat membacanya"
+  it:
+    one: "{count} repository non viene copiato, perché questo dispositivo non può leggerlo"
+    other: "{count} repository non vengono copiati, perché questo dispositivo non può leggerli"
+  ja:
+    other: "このデバイスが読み取れないため、{count} 件のリポジトリはコピーされていません"
+  ko:
+    other: "이 기기가 읽을 수 없어 저장소 {count}개는 복사되지 않습니다"
+  nl:
+    one: "{count} repository is niet gekopieerd, omdat dit apparaat die niet kan lezen"
+    other: "{count} repository’s zijn niet gekopieerd, omdat dit apparaat die niet kan lezen"
+  pl:
+    one: "{count} repozytorium nie jest kopiowane, bo to urządzenie nie może go odczytać"
+    few: "{count} repozytoria nie są kopiowane, bo to urządzenie nie może ich odczytać"
+    many: "{count} repozytoriów nie jest kopiowanych, bo to urządzenie nie może ich odczytać"
+    other: "{count} repozytorium nie jest kopiowane, bo to urządzenie nie może ich odczytać"
+  pt:
+    one: "{count} repositório não é copiado, porque este dispositivo não o consegue ler"
+    other: "{count} repositórios não são copiados, porque este dispositivo não os consegue ler"
+  pt-BR:
+    one: "{count} repositório não é copiado, porque este dispositivo não consegue lê-lo"
+    other: "{count} repositórios não são copiados, porque este dispositivo não consegue lê-los"
+  pt-PT:
+    one: "{count} repositório não é copiado, porque este dispositivo não o consegue ler"
+    other: "{count} repositórios não são copiados, porque este dispositivo não os consegue ler"
+  ru:
+    one: "{count} репозиторий не копируется, потому что это устройство не может его прочитать"
+    few: "{count} репозитория не копируются, потому что это устройство не может их прочитать"
+    many: "{count} репозиториев не копируются, потому что это устройство не может их прочитать"
+    other: "{count} репозитория не копируются, потому что это устройство не может их прочитать"
+  sv:
+    one: "{count} kodförråd kopieras inte, eftersom den här enheten inte kan läsa det"
+    other: "{count} kodförråd kopieras inte, eftersom den här enheten inte kan läsa dem"
+  sw:
+    one: "Hazina {count} haijanakiliwa, kwa kuwa kifaa hiki hakiwezi kuisoma"
+    other: "Hazina {count} hazijanakiliwa, kwa kuwa kifaa hiki hakiwezi kuzisoma"
+  th:
+    other: "มีที่เก็บ {count} รายการไม่ได้คัดลอก เพราะอุปกรณ์นี้อ่านไม่ได้"
+  tr:
+    one: "{count} depo kopyalanmadı, çünkü bu cihaz onu okuyamıyor"
+    other: "{count} depo kopyalanmadı, çünkü bu cihaz onları okuyamıyor"
+  uk:
+    one: "{count} репозиторій не копіюється, тому що цей пристрій не може його прочитати"
+    few: "{count} репозиторії не копіюються, тому що цей пристрій не може їх прочитати"
+    many: "{count} репозиторіїв не копіюються, тому що цей пристрій не може їх прочитати"
+    other: "{count} репозиторію не копіюються, тому що цей пристрій не може їх прочитати"
+  vi:
+    other: "{count} kho không được sao chép vì thiết bị này không đọc được"
+  zh:
+    other: "{count} 个仓库未复制，因为此设备无法读取它们"
+  zh-HK:
+    other: "{count} 個儲存庫沒有複製，因為此裝置無法讀取"

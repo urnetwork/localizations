@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} إدخال آخر"
+    one: "إدخال واحد آخر"
+    two: "إدخالان آخران"
+    few: "{count} إدخالات أخرى"
+    many: "{count} إدخالًا آخر"
+    other: "{count} إدخال آخر"
+  cs:
+    one: "{count} další položka"
+    few: "{count} další položky"
+    many: "{count} další položky"
+    other: "{count} dalších položek"
+  de:
+    one: "{count} anderer Eintrag"
+    other: "{count} andere Einträge"
+  el:
+    one: "{count} άλλη καταχώριση"
+    other: "{count} άλλες καταχωρίσεις"
   en:
     one: "{count} other entry"
     other: "{count} other entries"
+  es:
+    one: "{count} entrada más"
+    other: "{count} entradas más"
+  es-419:
+    one: "{count} entrada más"
+    other: "{count} entradas más"
+  es-MX:
+    one: "{count} entrada más"
+    other: "{count} entradas más"
+  fa:
+    one: "{count} مورد دیگر"
+    other: "{count} مورد دیگر"
+  fr:
+    one: "{count} autre entrée"
+    other: "{count} autres entrées"
+  he:
+    one: "רשומה אחת נוספת"
+    two: "{count} רשומות נוספות"
+    many: "{count} רשומות נוספות"
+    other: "{count} רשומות נוספות"
+  hi:
+    one: "{count} अन्य प्रविष्टि"
+    other: "{count} अन्य प्रविष्टियाँ"
+  id:
+    other: "{count} entri lain"
+  it:
+    one: "{count} altra voce"
+    other: "{count} altre voci"
+  ja:
+    other: "ほかの項目 {count} 件"
+  ko:
+    other: "다른 항목 {count}개"
+  nl:
+    one: "{count} andere vermelding"
+    other: "{count} andere vermeldingen"
+  pl:
+    one: "{count} inny wpis"
+    few: "{count} inne wpisy"
+    many: "{count} innych wpisów"
+    other: "{count} innego wpisu"
+  pt:
+    one: "{count} outra entrada"
+    other: "{count} outras entradas"
+  pt-BR:
+    one: "{count} outra entrada"
+    other: "{count} outras entradas"
+  pt-PT:
+    one: "{count} outra entrada"
+    other: "{count} outras entradas"
+  ru:
+    one: "{count} другая запись"
+    few: "{count} другие записи"
+    many: "{count} других записей"
+    other: "{count} другой записи"
+  sv:
+    one: "{count} annan post"
+    other: "{count} andra poster"
+  sw:
+    one: "Ingizo jingine {count}"
+    other: "Maingizo mengine {count}"
+  th:
+    other: "รายการอื่น {count} รายการ"
+  tr:
+    one: "{count} başka girdi"
+    other: "{count} başka girdi"
+  uk:
+    one: "{count} інший запис"
+    few: "{count} інші записи"
+    many: "{count} інших записів"
+    other: "{count} іншого запису"
+  vi:
+    other: "{count} mục khác"
+  zh:
+    other: "另外 {count} 个条目"
+  zh-HK:
+    other: "另外 {count} 個項目"

@@ -6,4 +6,9 @@ placeholders:
   - name: host
     type: string
 localizations:
+  ar: "السماح يرسلك إلى {host}."
+  de: "Mit dem Erlauben wirst du zu {host} geschickt."
   en: "Allowing sends you to {host}."
+  es: "Al permitirlo irás a {host}."
+  ru: "После разрешения вы перейдёте на {host}."
+  zh: "允许后将跳转到 {host}。"

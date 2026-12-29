@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} رسالة تنتظر موافقتك"
+    one: "رسالة واحدة تنتظر موافقتك"
+    two: "رسالتان تنتظران موافقتك"
+    few: "{count} رسائل تنتظر موافقتك"
+    many: "{count} رسالة تنتظر موافقتك"
+    other: "{count} رسالة تنتظر موافقتك"
+  cs:
+    one: "{count} e-mail čeká na vaše schválení"
+    few: "{count} e-maily čekají na vaše schválení"
+    many: "{count} e-mailu čeká na vaše schválení"
+    other: "{count} e-mailů čeká na vaše schválení"
+  de:
+    one: "{count} E-Mail wartet auf deine Genehmigung"
+    other: "{count} E-Mails warten auf deine Genehmigung"
+  el:
+    one: "{count} email περιμένει την έγκρισή σας"
+    other: "{count} email περιμένουν την έγκρισή σας"
   en:
     one: "{count} mail waits for your approval"
     other: "{count} mails wait for your approval"
+  es:
+    one: "{count} correo espera tu aprobación"
+    other: "{count} correos esperan tu aprobación"
+  es-419:
+    one: "{count} correo espera tu aprobación"
+    other: "{count} correos esperan tu aprobación"
+  es-MX:
+    one: "{count} correo espera tu aprobación"
+    other: "{count} correos esperan tu aprobación"
+  fa:
+    one: "{count} ایمیل منتظر تأیید شماست"
+    other: "{count} ایمیل منتظر تأیید شماست"
+  fr:
+    one: "{count} e-mail attend votre approbation"
+    other: "{count} e-mails attendent votre approbation"
+  he:
+    one: "הודעת דואר אחת מחכה לאישור שלכם"
+    two: "{count} הודעות דואר מחכות לאישור שלכם"
+    many: "{count} הודעות דואר מחכות לאישור שלכם"
+    other: "{count} הודעות דואר מחכות לאישור שלכם"
+  hi:
+    one: "{count} मेल आपकी मंज़ूरी का इंतज़ार कर रहा है"
+    other: "{count} मेल आपकी मंज़ूरी का इंतज़ार कर रहे हैं"
+  id:
+    other: "{count} email menunggu persetujuan Anda"
+  it:
+    one: "{count} email aspetta la tua approvazione"
+    other: "{count} email aspettano la tua approvazione"
+  ja:
+    other: "{count} 通のメールがあなたの承認を待っています"
+  ko:
+    other: "메일 {count}통이 내 승인을 기다립니다"
+  nl:
+    one: "{count} mail wacht op je goedkeuring"
+    other: "{count} mails wachten op je goedkeuring"
+  pl:
+    one: "{count} wiadomość czeka na Twoje zatwierdzenie"
+    few: "{count} wiadomości czekają na Twoje zatwierdzenie"
+    many: "{count} wiadomości czeka na Twoje zatwierdzenie"
+    other: "{count} wiadomości czeka na Twoje zatwierdzenie"
+  pt:
+    one: "{count} e-mail aguarda a sua aprovação"
+    other: "{count} e-mails aguardam a sua aprovação"
+  pt-BR:
+    one: "{count} e-mail aguarda sua aprovação"
+    other: "{count} e-mails aguardam sua aprovação"
+  pt-PT:
+    one: "{count} e-mail aguarda a sua aprovação"
+    other: "{count} e-mails aguardam a sua aprovação"
+  ru:
+    one: "{count} письмо ждёт вашего одобрения"
+    few: "{count} письма ждут вашего одобрения"
+    many: "{count} писем ждут вашего одобрения"
+    other: "{count} письма ждут вашего одобрения"
+  sv:
+    one: "{count} e-postmeddelande väntar på ditt godkännande"
+    other: "{count} e-postmeddelanden väntar på ditt godkännande"
+  sw:
+    one: "Barua pepe {count} inasubiri idhini yako"
+    other: "Barua pepe {count} zinasubiri idhini yako"
+  th:
+    other: "อีเมล {count} ฉบับรอการอนุมัติของคุณ"
+  tr:
+    one: "{count} e-posta onayınızı bekliyor"
+    other: "{count} e-posta onayınızı bekliyor"
+  uk:
+    one: "{count} лист чекає на ваше схвалення"
+    few: "{count} листи чекають на ваше схвалення"
+    many: "{count} листів чекають на ваше схвалення"
+    other: "{count} листа чекають на ваше схвалення"
+  vi:
+    other: "{count} thư đang chờ bạn phê duyệt"
+  zh:
+    other: "{count} 封邮件等待你批准"
+  zh-HK:
+    other: "{count} 封郵件等待你批准"

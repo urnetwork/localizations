@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} أيضًا. ابحث للعثور عليها."
+    one: "واحد آخر. ابحث للعثور عليه."
+    two: "اثنان آخران. ابحث للعثور عليهما."
+    few: "{count} أخرى. ابحث للعثور عليها."
+    many: "{count} أيضًا. ابحث للعثور عليها."
+    other: "{count} أيضًا. ابحث للعثور عليها."
+  cs:
+    one: "Ještě {count}. Najdete ji hledáním."
+    few: "Ještě {count}. Najdete je hledáním."
+    many: "Ještě {count}. Najdete je hledáním."
+    other: "Ještě {count}. Najdete je hledáním."
+  de:
+    one: "{count} weiteres. Suche, um es zu finden."
+    other: "{count} weitere. Suche, um sie zu finden."
+  el:
+    one: "{count} ακόμη. Αναζητήστε για να το βρείτε."
+    other: "{count} ακόμη. Αναζητήστε για να τα βρείτε."
   en:
     one: "{count} more. Search to find it."
     other: "{count} more. Search to find them."
+  es:
+    one: "{count} más. Busca para encontrarlo."
+    other: "{count} más. Busca para encontrarlos."
+  es-419:
+    one: "{count} más. Busca para encontrarlo."
+    other: "{count} más. Busca para encontrarlos."
+  es-MX:
+    one: "{count} más. Busca para encontrarlo."
+    other: "{count} más. Busca para encontrarlos."
+  fa:
+    one: "{count} مورد دیگر. برای یافتنش جستجو کنید."
+    other: "{count} مورد دیگر. برای یافتن آن‌ها جستجو کنید."
+  fr:
+    one: "{count} de plus. Faites une recherche pour le trouver."
+    other: "{count} de plus. Faites une recherche pour les trouver."
+  he:
+    one: "עוד אחד. חפשו כדי למצוא אותו."
+    two: "עוד {count}. חפשו כדי למצוא אותם."
+    many: "עוד {count}. חפשו כדי למצוא אותם."
+    other: "עוד {count}. חפשו כדי למצוא אותם."
+  hi:
+    one: "{count} और। उसे पाने के लिए खोजें।"
+    other: "{count} और। उन्हें पाने के लिए खोजें।"
+  id:
+    other: "{count} lagi. Cari untuk menemukannya."
+  it:
+    one: "Ancora {count}. Cerca per trovarlo."
+    other: "Altri {count}. Cerca per trovarli."
+  ja:
+    other: "ほか {count} 件。検索して見つけてください。"
+  ko:
+    other: "{count}개 더 있습니다. 검색해서 찾으세요."
+  nl:
+    one: "Nog {count}. Zoek om het te vinden."
+    other: "Nog {count}. Zoek om ze te vinden."
+  pl:
+    one: "Jeszcze {count}. Wyszukaj, aby to znaleźć."
+    few: "Jeszcze {count}. Wyszukaj, aby je znaleźć."
+    many: "Jeszcze {count}. Wyszukaj, aby je znaleźć."
+    other: "Jeszcze {count}. Wyszukaj, aby je znaleźć."
+  pt:
+    one: "Mais {count}. Pesquise para o encontrar."
+    other: "Mais {count}. Pesquise para os encontrar."
+  pt-BR:
+    one: "Mais {count}. Pesquise para encontrá-lo."
+    other: "Mais {count}. Pesquise para encontrá-los."
+  pt-PT:
+    one: "Mais {count}. Pesquise para o encontrar."
+    other: "Mais {count}. Pesquise para os encontrar."
+  ru:
+    one: "Ещё {count}. Воспользуйтесь поиском, чтобы найти."
+    few: "Ещё {count}. Воспользуйтесь поиском, чтобы найти."
+    many: "Ещё {count}. Воспользуйтесь поиском, чтобы найти."
+    other: "Ещё {count}. Воспользуйтесь поиском, чтобы найти."
+  sv:
+    one: "{count} till. Sök för att hitta den."
+    other: "{count} till. Sök för att hitta dem."
+  sw:
+    one: "{count} zaidi. Tafuta ili ukipate."
+    other: "{count} zaidi. Tafuta ili uvipate."
+  th:
+    other: "อีก {count} รายการ ค้นหาเพื่อหา"
+  tr:
+    one: "{count} tane daha. Bulmak için arayın."
+    other: "{count} tane daha. Bulmak için arayın."
+  uk:
+    one: "Ще {count}. Скористайтеся пошуком, щоб знайти."
+    few: "Ще {count}. Скористайтеся пошуком, щоб знайти."
+    many: "Ще {count}. Скористайтеся пошуком, щоб знайти."
+    other: "Ще {count}. Скористайтеся пошуком, щоб знайти."
+  vi:
+    other: "Còn {count} mục nữa. Tìm kiếm để thấy."
+  zh:
+    other: "还有 {count} 个。请搜索查找。"
+  zh-HK:
+    other: "還有 {count} 個。請搜尋查找。"

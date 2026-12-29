@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يُزال {count} مساعد لهذا الكمبيوتر فورًا. لاستخدامهم مجددًا، اربطهم من جديد."
+    one: "يُزال مساعد واحد لهذا الكمبيوتر فورًا. لاستخدامه مجددًا، اربطه من جديد."
+    two: "يُزال مساعدان لهذا الكمبيوتر فورًا. لاستخدامهما مجددًا، اربطهما من جديد."
+    few: "يُزال {count} مساعدين لهذا الكمبيوتر فورًا. لاستخدامهم مجددًا، اربطهم من جديد."
+    many: "يُزال {count} مساعدًا لهذا الكمبيوتر فورًا. لاستخدامهم مجددًا، اربطهم من جديد."
+    other: "يُزال {count} مساعد لهذا الكمبيوتر فورًا. لاستخدامهم مجددًا، اربطهم من جديد."
+  cs:
+    one: "{count} asistent tohoto počítače se ihned odebere. Chcete-li ho znovu používat, připojte ho znovu."
+    few: "{count} asistenti tohoto počítače se ihned odeberou. Chcete-li je znovu používat, připojte je znovu."
+    many: "{count} asistenta tohoto počítače se ihned odebere. Chcete-li je znovu používat, připojte je znovu."
+    other: "{count} asistentů tohoto počítače se ihned odebere. Chcete-li je znovu používat, připojte je znovu."
+  de:
+    one: "{count} Assistent dieses Computers wird sofort entfernt. Um ihn wieder zu nutzen, verbinde ihn erneut."
+    other: "{count} Assistenten dieses Computers werden sofort entfernt. Um sie wieder zu nutzen, verbinde sie erneut."
+  el:
+    one: "{count} βοηθός αυτού του υπολογιστή αφαιρείται αμέσως. Για να τον χρησιμοποιήσετε ξανά, συνδέστε τον ξανά."
+    other: "{count} βοηθοί αυτού του υπολογιστή αφαιρούνται αμέσως. Για να τους χρησιμοποιήσετε ξανά, συνδέστε τους ξανά."
   en:
     one: "{count} assistant of this computer is removed at once. To use it again, connect it again."
     other: "{count} assistants of this computer are removed at once. To use them again, connect them again."
+  es:
+    one: "{count} asistente de este ordenador se quita al instante. Para volver a usarlo, conéctalo de nuevo."
+    other: "{count} asistentes de este ordenador se quitan al instante. Para volver a usarlos, conéctalos de nuevo."
+  es-419:
+    one: "{count} asistente de esta computadora se quita al instante. Para volver a usarlo, conéctalo de nuevo."
+    other: "{count} asistentes de esta computadora se quitan al instante. Para volver a usarlos, conéctalos de nuevo."
+  es-MX:
+    one: "{count} asistente de esta computadora se quita al instante. Para volver a usarlo, conéctalo de nuevo."
+    other: "{count} asistentes de esta computadora se quitan al instante. Para volver a usarlos, conéctalos de nuevo."
+  fa:
+    one: "{count} دستیار این رایانه بلافاصله حذف می‌شود. برای استفادهٔ دوباره، آن را دوباره متصل کنید."
+    other: "{count} دستیار این رایانه بلافاصله حذف می‌شوند. برای استفادهٔ دوباره، آن‌ها را دوباره متصل کنید."
+  fr:
+    one: "{count} assistant de cet ordinateur est supprimé immédiatement. Pour l’utiliser à nouveau, reconnectez-le."
+    other: "{count} assistants de cet ordinateur sont supprimés immédiatement. Pour les utiliser à nouveau, reconnectez-les."
+  he:
+    one: "עוזר אחד של המחשב הזה יוסר מיד. כדי להשתמש בו שוב, חברו אותו מחדש."
+    two: "{count} עוזרים של המחשב הזה יוסרו מיד. כדי להשתמש בהם שוב, חברו אותם מחדש."
+    many: "{count} עוזרים של המחשב הזה יוסרו מיד. כדי להשתמש בהם שוב, חברו אותם מחדש."
+    other: "{count} עוזרים של המחשב הזה יוסרו מיד. כדי להשתמש בהם שוב, חברו אותם מחדש."
+  hi:
+    one: "इस कंप्यूटर का {count} सहायक तुरंत हटा दिया जाता है। उसे फिर इस्तेमाल करने के लिए, उसे फिर कनेक्ट करें।"
+    other: "इस कंप्यूटर के {count} सहायक तुरंत हटा दिए जाते हैं। उन्हें फिर इस्तेमाल करने के लिए, उन्हें फिर कनेक्ट करें।"
+  id:
+    other: "{count} asisten komputer ini langsung dihapus. Untuk memakainya lagi, hubungkan lagi."
+  it:
+    one: "{count} assistente di questo computer viene rimosso subito. Per usarlo di nuovo, connettilo di nuovo."
+    other: "{count} assistenti di questo computer vengono rimossi subito. Per usarli di nuovo, connettili di nuovo."
+  ja:
+    other: "このコンピューターのアシスタント {count} 件がすぐに削除されます。再び使用するには、もう一度接続してください。"
+  ko:
+    other: "이 컴퓨터의 어시스턴트 {count}개가 즉시 삭제됩니다. 다시 사용하려면 다시 연결하세요."
+  nl:
+    one: "{count} assistent van deze computer wordt meteen verwijderd. Verbind hem opnieuw om hem weer te gebruiken."
+    other: "{count} assistenten van deze computer worden meteen verwijderd. Verbind ze opnieuw om ze weer te gebruiken."
+  pl:
+    one: "{count} asystent tego komputera zostanie od razu usunięty. Aby znów z niego korzystać, połącz go ponownie."
+    few: "{count} asystentów tego komputera zostanie od razu usuniętych. Aby znów z nich korzystać, połącz ich ponownie."
+    many: "{count} asystentów tego komputera zostanie od razu usuniętych. Aby znów z nich korzystać, połącz ich ponownie."
+    other: "{count} asystenta tego komputera zostanie od razu usunięte. Aby znów z nich korzystać, połącz ich ponownie."
+  pt:
+    one: "{count} assistente deste computador é removido de imediato. Para o voltar a usar, ligue-o novamente."
+    other: "{count} assistentes deste computador são removidos de imediato. Para os voltar a usar, ligue-os novamente."
+  pt-BR:
+    one: "{count} assistente deste computador é removido na hora. Para usá-lo de novo, conecte-o novamente."
+    other: "{count} assistentes deste computador são removidos na hora. Para usá-los de novo, conecte-os novamente."
+  pt-PT:
+    one: "{count} assistente deste computador é removido de imediato. Para o voltar a usar, ligue-o novamente."
+    other: "{count} assistentes deste computador são removidos de imediato. Para os voltar a usar, ligue-os novamente."
+  ru:
+    one: "{count} ассистент этого компьютера будет сразу удалён. Чтобы снова пользоваться им, подключите его заново."
+    few: "{count} ассистента этого компьютера будут сразу удалены. Чтобы снова пользоваться ими, подключите их заново."
+    many: "{count} ассистентов этого компьютера будут сразу удалены. Чтобы снова пользоваться ими, подключите их заново."
+    other: "{count} ассистента этого компьютера будут сразу удалены. Чтобы снова пользоваться ими, подключите их заново."
+  sv:
+    one: "{count} assistent för den här datorn tas bort direkt. Anslut den igen för att använda den igen."
+    other: "{count} assistenter för den här datorn tas bort direkt. Anslut dem igen för att använda dem igen."
+  sw:
+    one: "Msaidizi {count} wa kompyuta hii anaondolewa mara moja. Ili kumtumia tena, muunganishe tena."
+    other: "Wasaidizi {count} wa kompyuta hii wanaondolewa mara moja. Ili kuwatumia tena, waunganishe tena."
+  th:
+    other: "ผู้ช่วย {count} รายของคอมพิวเตอร์นี้จะถูกนำออกทันที หากต้องการใช้อีก ให้เชื่อมต่ออีกครั้ง"
+  tr:
+    one: "Bu bilgisayarın {count} asistanı hemen kaldırılır. Tekrar kullanmak için yeniden bağlayın."
+    other: "Bu bilgisayarın {count} asistanı hemen kaldırılır. Tekrar kullanmak için onları yeniden bağlayın."
+  uk:
+    one: "{count} асистента цього комп’ютера буде одразу видалено. Щоб користуватися ним знову, підключіть його заново."
+    few: "{count} асистентів цього комп’ютера буде одразу видалено. Щоб користуватися ними знову, підключіть їх заново."
+    many: "{count} асистентів цього комп’ютера буде одразу видалено. Щоб користуватися ними знову, підключіть їх заново."
+    other: "{count} асистента цього комп’ютера буде одразу видалено. Щоб користуватися ними знову, підключіть їх заново."
+  vi:
+    other: "{count} trợ lý của máy tính này bị xóa ngay. Để dùng lại, hãy kết nối lại."
+  zh:
+    other: "这台电脑的 {count} 个助手将立即被移除。若要再次使用，请重新连接。"
+  zh-HK:
+    other: "這部電腦的 {count} 個助理會即時移除。如要再次使用，請重新連接。"

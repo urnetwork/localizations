@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} أيضًا ليسوا في هذا الفريق"
+    one: "شخص آخر ليس في هذا الفريق"
+    two: "شخصان آخران ليسا في هذا الفريق"
+    few: "{count} آخرون ليسوا في هذا الفريق"
+    many: "{count} آخرون ليسوا في هذا الفريق"
+    other: "{count} آخرون ليسوا في هذا الفريق"
+  cs:
+    one: "{count} další v tomto týmu není"
+    few: "{count} další v tomto týmu nejsou"
+    many: "{count} dalšího v tomto týmu není"
+    other: "{count} dalších v tomto týmu není"
+  de:
+    one: "{count} weitere ist nicht in diesem Team"
+    other: "{count} weitere sind nicht in diesem Team"
+  el:
+    one: "{count} ακόμη δεν είναι σε αυτή την ομάδα"
+    other: "{count} ακόμη δεν είναι σε αυτή την ομάδα"
   en:
     one: "{count} more isn’t in this team"
     other: "{count} more aren’t in this team"
+  es:
+    one: "{count} más no está en este equipo"
+    other: "{count} más no están en este equipo"
+  es-419:
+    one: "{count} más no está en este equipo"
+    other: "{count} más no están en este equipo"
+  es-MX:
+    one: "{count} más no está en este equipo"
+    other: "{count} más no están en este equipo"
+  fa:
+    one: "{count} نفر دیگر در این تیم نیست"
+    other: "{count} نفر دیگر در این تیم نیستند"
+  fr:
+    one: "{count} autre n’est pas dans cette équipe"
+    other: "{count} autres ne sont pas dans cette équipe"
+  he:
+    one: "עוד אחד לא נמצא בצוות הזה"
+    two: "עוד {count} לא נמצאים בצוות הזה"
+    many: "עוד {count} לא נמצאים בצוות הזה"
+    other: "עוד {count} לא נמצאים בצוות הזה"
+  hi:
+    one: "{count} और इस टीम में नहीं है"
+    other: "{count} और इस टीम में नहीं हैं"
+  id:
+    other: "{count} lagi tidak ada di tim ini"
+  it:
+    one: "Ancora {count} non è in questo team"
+    other: "Altri {count} non sono in questo team"
+  ja:
+    other: "ほか {count} 人はこのチームにいません"
+  ko:
+    other: "{count}명 더 이 팀에 없습니다"
+  nl:
+    one: "Nog {count} zit niet in dit team"
+    other: "Nog {count} zitten niet in dit team"
+  pl:
+    one: "{count} kolejna osoba nie należy do tego zespołu"
+    few: "{count} kolejne osoby nie należą do tego zespołu"
+    many: "{count} kolejnych osób nie należy do tego zespołu"
+    other: "{count} kolejnej osoby nie należy do tego zespołu"
+  pt:
+    one: "Mais {count} não está nesta equipa"
+    other: "Mais {count} não estão nesta equipa"
+  pt-BR:
+    one: "Mais {count} não está nesta equipe"
+    other: "Mais {count} não estão nesta equipe"
+  pt-PT:
+    one: "Mais {count} não está nesta equipa"
+    other: "Mais {count} não estão nesta equipa"
+  ru:
+    one: "Ещё {count} не состоит в этой команде"
+    few: "Ещё {count} не состоят в этой команде"
+    many: "Ещё {count} не состоят в этой команде"
+    other: "Ещё {count} не состоят в этой команде"
+  sv:
+    one: "{count} till är inte i det här teamet"
+    other: "{count} till är inte i det här teamet"
+  sw:
+    one: "{count} zaidi hayumo katika timu hii"
+    other: "{count} zaidi hawamo katika timu hii"
+  th:
+    other: "อีก {count} คนไม่ได้อยู่ในทีมนี้"
+  tr:
+    one: "{count} kişi daha bu ekipte değil"
+    other: "{count} kişi daha bu ekipte değil"
+  uk:
+    one: "Ще {count} не є в цій команді"
+    few: "Ще {count} не є в цій команді"
+    many: "Ще {count} не є в цій команді"
+    other: "Ще {count} не є в цій команді"
+  vi:
+    other: "{count} người nữa không ở trong Team này"
+  zh:
+    other: "另有 {count} 人不在此团队中"
+  zh-HK:
+    other: "另有 {count} 人不在此團隊"

@@ -12,6 +12,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يطابق {count} جهاز"
+    one: "يطابق جهاز واحد"
+    two: "يطابق جهازان"
+    few: "تطابق {count} أجهزة"
+    many: "يطابق {count} جهازًا"
+    other: "يطابق {count} جهاز"
+  cs:
+    one: "Odpovídá {count} zařízení"
+    few: "Odpovídají {count} zařízení"
+    many: "Odpovídá {count} zařízení"
+    other: "Odpovídá {count} zařízení"
+  de:
+    one: "{count} Gerät passt"
+    other: "{count} Geräte passen"
+  el:
+    one: "{count} συσκευή ταιριάζει"
+    other: "{count} συσκευές ταιριάζουν"
   en:
     one: "{count} device matches"
     other: "{count} devices match"
+  es:
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
+  es-419:
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
+  es-MX:
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
+  fa:
+    one: "{count} دستگاه مطابقت دارد"
+    other: "{count} دستگاه مطابقت دارند"
+  fr:
+    one: "{count} appareil correspond"
+    other: "{count} appareils correspondent"
+  he:
+    one: "מכשיר אחד מתאים"
+    two: "{count} מכשירים מתאימים"
+    many: "{count} מכשירים מתאימים"
+    other: "{count} מכשירים מתאימים"
+  hi:
+    one: "{count} डिवाइस मिलता है"
+    other: "{count} डिवाइस मिलते हैं"
+  id:
+    other: "{count} perangkat cocok"
+  it:
+    one: "{count} dispositivo corrisponde"
+    other: "{count} dispositivi corrispondono"
+  ja:
+    other: "{count} 台のデバイスが一致"
+  ko:
+    other: "일치하는 기기 {count}대"
+  nl:
+    one: "{count} apparaat komt overeen"
+    other: "{count} apparaten komen overeen"
+  pl:
+    one: "{count} urządzenie pasuje"
+    few: "{count} urządzenia pasują"
+    many: "{count} urządzeń pasuje"
+    other: "{count} urządzenia pasuje"
+  pt:
+    one: "{count} dispositivo corresponde"
+    other: "{count} dispositivos correspondem"
+  pt-BR:
+    one: "{count} dispositivo corresponde"
+    other: "{count} dispositivos correspondem"
+  pt-PT:
+    one: "{count} dispositivo corresponde"
+    other: "{count} dispositivos correspondem"
+  ru:
+    one: "{count} устройство подходит"
+    few: "{count} устройства подходят"
+    many: "{count} устройств подходят"
+    other: "{count} устройства подходят"
+  sv:
+    one: "{count} enhet matchar"
+    other: "{count} enheter matchar"
+  sw:
+    one: "Kifaa {count} kinalingana"
+    other: "Vifaa {count} vinalingana"
+  th:
+    other: "ตรงกัน {count} อุปกรณ์"
+  tr:
+    one: "{count} cihaz eşleşiyor"
+    other: "{count} cihaz eşleşiyor"
+  uk:
+    one: "{count} пристрій відповідає"
+    few: "{count} пристрої відповідають"
+    many: "{count} пристроїв відповідають"
+    other: "{count} пристрою відповідають"
+  vi:
+    other: "{count} thiết bị khớp"
+  zh:
+    other: "{count} 台设备匹配"
+  zh-HK:
+    other: "{count} 部裝置相符"

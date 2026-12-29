@@ -11,6 +11,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "حجب في {count} ملف من ملفات {harness}؟"
+    one: "حجب في ملف واحد من ملفات {harness}؟"
+    two: "حجب في ملفي {harness} كليهما؟"
+    few: "حجب في كل ملفات {harness} الـ{count}؟"
+    many: "حجب في كل ملفات {harness} الـ{count}؟"
+    other: "حجب في كل ملفات {harness} الـ{count}؟"
+  cs:
+    one: "Skrýt v {count} souboru {harness}?"
+    few: "Skrýt ve všech {count} souborech {harness}?"
+    many: "Skrýt ve všech {count} souboru {harness}?"
+    other: "Skrýt ve všech {count} souborech {harness}?"
+  de:
+    one: "In {count} Datei von {harness} schwärzen?"
+    other: "In allen {count} Dateien von {harness} schwärzen?"
+  el:
+    one: "Να γίνει απόκρυψη σε {count} αρχείο του {harness};"
+    other: "Να γίνει απόκρυψη και στα {count} αρχεία του {harness};"
   en:
     one: "Redact in {count} file of {harness}?"
     other: "Redact in all {count} files of {harness}?"
+  es:
+    one: "¿Ocultar en {count} archivo de {harness}?"
+    other: "¿Ocultar en los {count} archivos de {harness}?"
+  es-419:
+    one: "¿Ocultar en {count} archivo de {harness}?"
+    other: "¿Ocultar en los {count} archivos de {harness}?"
+  es-MX:
+    one: "¿Ocultar en {count} archivo de {harness}?"
+    other: "¿Ocultar en los {count} archivos de {harness}?"
+  fa:
+    one: "در {count} فایل {harness} پنهان‌سازی شود؟"
+    other: "در هر {count} فایل {harness} پنهان‌سازی شود؟"
+  fr:
+    one: "Masquer dans {count} fichier de {harness} ?"
+    other: "Masquer dans les {count} fichiers de {harness} ?"
+  he:
+    one: "להסתיר בקובץ אחד של {harness}?"
+    two: "להסתיר בכל {count} הקבצים של {harness}?"
+    many: "להסתיר בכל {count} הקבצים של {harness}?"
+    other: "להסתיר בכל {count} הקבצים של {harness}?"
+  hi:
+    one: "{harness} की {count} फ़ाइल में छिपाएँ?"
+    other: "{harness} की सभी {count} फ़ाइलों में छिपाएँ?"
+  id:
+    other: "Samarkan di semua {count} file {harness}?"
+  it:
+    one: "Oscurare in {count} file di {harness}?"
+    other: "Oscurare in tutti i {count} file di {harness}?"
+  ja:
+    other: "{harness} の {count} 件のファイルすべてをマスクしますか？"
+  ko:
+    other: "{harness}의 파일 {count}개 모두에서 가릴까요?"
+  nl:
+    one: "In {count} bestand van {harness} afschermen?"
+    other: "In alle {count} bestanden van {harness} afschermen?"
+  pl:
+    one: "Ukryć w {count} pliku {harness}?"
+    few: "Ukryć we wszystkich {count} plikach {harness}?"
+    many: "Ukryć we wszystkich {count} plikach {harness}?"
+    other: "Ukryć we wszystkich {count} pliku {harness}?"
+  pt:
+    one: "Ocultar em {count} ficheiro do {harness}?"
+    other: "Ocultar em todos os {count} ficheiros do {harness}?"
+  pt-BR:
+    one: "Ocultar em {count} arquivo do {harness}?"
+    other: "Ocultar em todos os {count} arquivos do {harness}?"
+  pt-PT:
+    one: "Ocultar em {count} ficheiro do {harness}?"
+    other: "Ocultar em todos os {count} ficheiros do {harness}?"
+  ru:
+    one: "Скрыть в {count} файле {harness}?"
+    few: "Скрыть во всех {count} файлах {harness}?"
+    many: "Скрыть во всех {count} файлах {harness}?"
+    other: "Скрыть во всех {count} файлах {harness}?"
+  sv:
+    one: "Maskera i {count} fil för {harness}?"
+    other: "Maskera i alla {count} filer för {harness}?"
+  sw:
+    one: "Ufiche katika faili {count} ya {harness}?"
+    other: "Ufiche katika faili zote {count} za {harness}?"
+  th:
+    other: "ปิดบังในไฟล์ทั้งหมด {count} ไฟล์ของ {harness} ไหม"
+  tr:
+    one: "{harness} programının {count} dosyasında gizlensin mi?"
+    other: "{harness} programının {count} dosyasının tümünde gizlensin mi?"
+  uk:
+    one: "Приховати в {count} файлі {harness}?"
+    few: "Приховати в усіх {count} файлах {harness}?"
+    many: "Приховати в усіх {count} файлах {harness}?"
+    other: "Приховати в усіх {count} файлах {harness}?"
+  vi:
+    other: "Che trong cả {count} tệp của {harness}?"
+  zh:
+    other: "在 {harness} 的全部 {count} 个文件中遮盖？"
+  zh-HK:
+    other: "在 {harness} 全部 {count} 個檔案中遮蓋？"

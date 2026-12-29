@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "تعذّرت إعادة {count} ملف من هذا الجهاز."
+    one: "تعذّرت إعادة ملف واحد من هذا الجهاز."
+    two: "تعذّرت إعادة ملفين من هذا الجهاز."
+    few: "تعذّرت إعادة {count} ملفات من هذا الجهاز."
+    many: "تعذّرت إعادة {count} ملفًا من هذا الجهاز."
+    other: "تعذّرت إعادة {count} ملف من هذا الجهاز."
+  cs:
+    one: "{count} soubor se z tohoto zařízení nepodařilo vrátit."
+    few: "{count} soubory se z tohoto zařízení nepodařilo vrátit."
+    many: "{count} souboru se z tohoto zařízení nepodařilo vrátit."
+    other: "{count} souborů se z tohoto zařízení nepodařilo vrátit."
+  de:
+    one: "{count} Datei konnte von diesem Gerät aus nicht zurückgestellt werden."
+    other: "{count} Dateien konnten von diesem Gerät aus nicht zurückgestellt werden."
+  el:
+    one: "{count} αρχείο δεν μπόρεσε να επαναφερθεί από αυτή τη συσκευή."
+    other: "{count} αρχεία δεν μπόρεσαν να επαναφερθούν από αυτή τη συσκευή."
   en:
     one: "{count} file couldn’t be put back from this device."
     other: "{count} files couldn’t be put back from this device."
+  es:
+    one: "No se ha podido restaurar {count} archivo desde este dispositivo."
+    other: "No se han podido restaurar {count} archivos desde este dispositivo."
+  es-419:
+    one: "No se ha podido restaurar {count} archivo desde este dispositivo."
+    other: "No se han podido restaurar {count} archivos desde este dispositivo."
+  es-MX:
+    one: "No se ha podido restaurar {count} archivo desde este dispositivo."
+    other: "No se han podido restaurar {count} archivos desde este dispositivo."
+  fa:
+    one: "{count} فایل از این دستگاه برگردانده نشد."
+    other: "{count} فایل از این دستگاه برگردانده نشدند."
+  fr:
+    one: "{count} fichier n’a pas pu être remis en place depuis cet appareil."
+    other: "{count} fichiers n’ont pas pu être remis en place depuis cet appareil."
+  he:
+    one: "לא ניתן היה להחזיר קובץ אחד מהמכשיר הזה."
+    two: "לא ניתן היה להחזיר {count} קבצים מהמכשיר הזה."
+    many: "לא ניתן היה להחזיר {count} קבצים מהמכשיר הזה."
+    other: "לא ניתן היה להחזיר {count} קבצים מהמכשיר הזה."
+  hi:
+    one: "इस डिवाइस से {count} फ़ाइल वापस नहीं रखी जा सकी।"
+    other: "इस डिवाइस से {count} फ़ाइलें वापस नहीं रखी जा सकीं।"
+  id:
+    other: "{count} file tidak dapat dikembalikan dari perangkat ini."
+  it:
+    one: "Impossibile ripristinare {count} file da questo dispositivo."
+    other: "Impossibile ripristinare {count} file da questo dispositivo."
+  ja:
+    other: "このデバイスから {count} 件のファイルを元に戻せませんでした。"
+  ko:
+    other: "이 기기에서 파일 {count}개를 되돌려 놓을 수 없었습니다."
+  nl:
+    one: "{count} bestand kon niet vanaf dit apparaat worden teruggezet."
+    other: "{count} bestanden konden niet vanaf dit apparaat worden teruggezet."
+  pl:
+    one: "Nie udało się przywrócić {count} pliku z tego urządzenia."
+    few: "Nie udało się przywrócić {count} plików z tego urządzenia."
+    many: "Nie udało się przywrócić {count} plików z tego urządzenia."
+    other: "Nie udało się przywrócić {count} pliku z tego urządzenia."
+  pt:
+    one: "{count} ficheiro não pôde ser reposto a partir deste dispositivo."
+    other: "{count} ficheiros não puderam ser repostos a partir deste dispositivo."
+  pt-BR:
+    one: "{count} arquivo não pôde ser restaurado neste dispositivo."
+    other: "{count} arquivos não puderam ser restaurados neste dispositivo."
+  pt-PT:
+    one: "{count} ficheiro não pôde ser reposto a partir deste dispositivo."
+    other: "{count} ficheiros não puderam ser repostos a partir deste dispositivo."
+  ru:
+    one: "{count} файл не удалось вернуть с этого устройства."
+    few: "{count} файла не удалось вернуть с этого устройства."
+    many: "{count} файлов не удалось вернуть с этого устройства."
+    other: "{count} файла не удалось вернуть с этого устройства."
+  sv:
+    one: "{count} fil kunde inte läggas tillbaka från den här enheten."
+    other: "{count} filer kunde inte läggas tillbaka från den här enheten."
+  sw:
+    one: "Faili {count} haikuweza kurudishwa kutoka kifaa hiki."
+    other: "Faili {count} hazikuweza kurudishwa kutoka kifaa hiki."
+  th:
+    other: "{count} ไฟล์นำกลับคืนจากอุปกรณ์นี้ไม่ได้"
+  tr:
+    one: "{count} dosya bu cihazdan geri konulamadı."
+    other: "{count} dosya bu cihazdan geri konulamadı."
+  uk:
+    one: "{count} файл не вдалося повернути з цього пристрою."
+    few: "{count} файли не вдалося повернути з цього пристрою."
+    many: "{count} файлів не вдалося повернути з цього пристрою."
+    other: "{count} файлу не вдалося повернути з цього пристрою."
+  vi:
+    other: "{count} tệp không khôi phục được từ thiết bị này."
+  zh:
+    other: "无法从此设备放回 {count} 个文件。"
+  zh-HK:
+    other: "{count} 個檔案無法由此裝置放回。"
