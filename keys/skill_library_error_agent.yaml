@@ -1,0 +1,10 @@
+description: "Settings > Skills (T87 in DESIGN-UI.md): SkillHub's library on this device. SkillHub is a public collection of skills, written guides that teach an AI agent how to do a kind of work; keep its name. Why a change wasn't made: an AI agent started this app, and only a person may change this."
+source: "An agent started this app, so it can’t change this. Close the app and open it yourself, then try again."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+table: Sidecar
+localizations:
+  en: "An agent started this app, so it can’t change this. Close the app and open it yourself, then try again."

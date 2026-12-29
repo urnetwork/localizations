@@ -1,0 +1,14 @@
+description: "Settings > Skills (T87 in DESIGN-UI.md): the report of missing commands. Scripts of the person's AI agents run in URnetwork's own shell, which has many commands built in, such as grep, and not all. Over the names of the commands, each with how often it was missing, that a report said. {date} is a day, such as Dec 22, 2026."
+source: "Sent {date}"
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Sent {date}"

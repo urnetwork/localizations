@@ -1,0 +1,11 @@
+description: "Settings > Skills (T87 in DESIGN-UI.md): the report of missing commands. Scripts of the person's AI agents run in URnetwork's own shell, which has many commands built in, such as grep, and not all. The line of the switch missing_commands."
+source: "When a script asks for a command we don’t have, tell URnetwork its name and how often. Never the script."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+localizations:
+  en: "When a script asks for a command we don’t have, tell URnetwork its name and how often. Never the script."
