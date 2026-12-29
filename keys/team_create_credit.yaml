@@ -1,7 +1,8 @@
 description: "Account Team (A4): credit for the unused Pro subscription time when upgrading a personal network."
 source: "Unused days on Pro are credited when a personal network upgrades."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تُحتسب قيمة الأيام غير المستخدمة في Pro كرصيد عند ترقية شبكة شخصية."
   cs: "Při upgradu osobní sítě se nevyužité dny tarifu Pro započtou jako kredit."

@@ -1,5 +1,7 @@
 description: "The name of the notification channel for sessions that go on with the screen off, in Android's own settings."
 source: "Sessions at work"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

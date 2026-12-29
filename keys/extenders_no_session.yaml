@@ -1,7 +1,9 @@
 description: "Shown in the account Extenders section when there is no signed-in device to manage extenders with."
 source: "Sign in and connect to manage extenders."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - linux
   - windows

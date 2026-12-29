@@ -1,7 +1,8 @@
 description: "The Bot tab's Models screen (T4 in DESIGN-UI.md): the AI models the network's agents may use. Local models run on this phone and cost nothing; TEE models run on a provider's hardware inside a trusted execution environment; direct models run at a provider without one. An Owner or an Admin picks which models are allowed. Under the harnesses row with nothing to press yet."
 source: "The models your harnesses use show here once this app can list them."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تظهر هنا النماذج التي تستخدمها أدوات التشغيل لديك عندما يتمكن هذا التطبيق من عرضها."
   cs: "Modely, které používají vaše harnessy, se tu zobrazí, až je tato aplikace bude umět vypsat."

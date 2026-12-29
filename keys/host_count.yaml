@@ -1,8 +1,10 @@
 description: "A label that shows the number of hosts for a split rule. The argument is the number of hosts."
 description_auto: true
 source: "%lld hosts"
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - linux
   - windows

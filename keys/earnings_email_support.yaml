@@ -1,14 +1,13 @@
 description: "Line about past payouts."
 source: "Questions about earlier payouts? Email support@ur.io."
-platforms:
-  - android
-  - apple
-  - windows
 deprecated:
   - android
   - apple
   - windows
   - linux
   - site
+platforms:
+  - apple
+  - windows
 localizations:
   en: "Questions about earlier payouts? Email support@ur.io."

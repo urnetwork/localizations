@@ -1,7 +1,8 @@
 description: "Desktop: shown while the browser is open on the wallet page. The argument is the wallet product name (Talisman)."
 source: "Continue in your browser and approve the request in the %@ extension."
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - windows
   - linux

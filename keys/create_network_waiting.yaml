@@ -1,5 +1,7 @@
 description: "Sign-up with email or phone, android, apple and ur.io, as the screen opens again: the sdk reports this address's sign-up still waiting to resume (pendingSignUp). The app does not keep the password, so the person enters the same one again; the other fields are held to the waiting sign-up."
 source: "Your account may already be created. To finish, enter the same password and continue."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

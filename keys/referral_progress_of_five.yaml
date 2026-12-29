@@ -1,6 +1,8 @@
 description: "A label displaying the number of referrals a user has made. The argument is the number of referrals."
 description_auto: true
 source: "%lld/5"
+deprecated:
+  - apple
 platforms:
   - apple
 placeholders:

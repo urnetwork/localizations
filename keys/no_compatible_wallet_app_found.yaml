@@ -1,7 +1,8 @@
 description: "Add sign-in method sheet (android): no installed wallet app can sign the challenge."
 source: "No compatible wallet app found on this device."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "لم يتم العثور على تطبيق محفظة متوافق على هذا الجهاز."
   cs: "Na tomto zařízení nebyla nalezena žádná kompatibilní aplikace peněženky."

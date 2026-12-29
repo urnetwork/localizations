@@ -1,7 +1,9 @@
 description: "Refer overlay"
 source: "Share your code. Friends enter it when they sign up."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - linux
 localizations:

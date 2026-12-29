@@ -1,7 +1,8 @@
 description: "Android Bot Programs (T13 in DESIGN-UI.md), opened from the programs pill of the Bot's run screen; coming until the app can list programs. A program is a set of agents with a goal and a schedule; keep it as in bot_agent_program. One line under Coming soon on what the screen will show."
 source: "Every program your agents run, with where it came from, its schedule, its progress and its spend."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "كل برنامج يشغّله وكلاؤك، مع مصدره وجدوله وتقدّمه وإنفاقه."
   cs: "Každý program, který vaši agenti spouštějí, s jeho původem, plánem, postupem a útratou."

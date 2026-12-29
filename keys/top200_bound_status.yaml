@@ -2,8 +2,9 @@ description: "Status row once bound."
 source: "UID %lld · rank #%lld"
 deprecated:
   - windows
-platforms:
   - android
+  - apple
+platforms:
   - apple
   - linux
   - site

@@ -1,6 +1,8 @@
 description: "A message displayed when the dns settings are unavailable."
 description_auto: true
 source: "DNS settings unavailable"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

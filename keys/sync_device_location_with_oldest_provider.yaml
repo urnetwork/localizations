@@ -1,7 +1,8 @@
 description: "Toggle that makes the device report the location of the longest-connected provider (Android mock location) instead of the real location."
 source: "Sync device location with oldest provider"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "مزامنة موقع الجهاز مع أقدم مزود خدمة متصل"
   cs: "Synchronizovat polohu zařízení s nejdéle připojeným poskytovatelem"

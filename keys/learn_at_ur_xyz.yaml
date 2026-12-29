@@ -1,13 +1,12 @@
 description: "Link text under the protocol note."
 source: "Learn how it works at ur.xyz"
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - linux
   - site
-deprecated:
-  - android
+platforms:
   - apple
   - windows
   - linux

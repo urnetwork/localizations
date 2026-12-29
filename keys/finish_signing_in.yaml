@@ -1,5 +1,7 @@
 description: "Button: repeats only the client step (registering this device) for an account whose token is saved but has no device client, after a failed client step or after a restart (owner decision 10). It never creates the account again."
 source: "Finish signing in"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

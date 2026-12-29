@@ -1,5 +1,7 @@
 description: "The confirmation before Show recovery phrase runs Regenerate (owner decision 10): the first phrase is not kept, so a new one is made and shown once, and any phrase saved before stops working."
 source: "Your recovery phrase can't be shown again, so a new one will be made and shown once. Any recovery phrase you saved before will stop working."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

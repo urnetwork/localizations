@@ -1,5 +1,7 @@
 description: "Snackbar shown after copying the bonus referral code. Used in Shared/Views/Introduction/ParticipateReferView.swift, Main/Account/Settings/SettingsForm-iOS.swift and Main/Account/Settings/SettingsForm-macOS.swift."
 source: "Bonus referral code copied to clipboard"
+deprecated:
+  - apple
 platforms:
   - apple
   - windows

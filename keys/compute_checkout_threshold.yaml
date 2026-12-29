@@ -1,7 +1,8 @@
 description: "The Bot tab's compute balance screen (T7 in DESIGN-UI.md), also opened from Account: the network's prepaid balance in US dollars that pays for AI models run by providers, enclaves (private servers the network runs) and web search; how it is topped up; and where it was spent. A switch on the Add credit sheet: the purchase also turns on auto-renew."
 source: "Turn on auto-renew with this purchase"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "تشغيل التجديد التلقائي مع هذا الشراء"
   cs: "Zapnout s tímto nákupem automatické dobíjení"

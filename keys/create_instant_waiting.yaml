@@ -1,5 +1,7 @@
 description: "Instant (recovery phrase) sign-up, as the screen opens: the sdk reports a sign-up still waiting to resume (pendingSignUp; on the web, the pending record shared by tabs). The form is locked to the waiting sign-up's terms, product-updates switch and referral code, and trying again finishes it and shows its phrase."
 source: "Your account may already be created. To finish, try again without changing anything: its recovery phrase will be shown."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

@@ -2,8 +2,9 @@ description: "Bootstrap DNS-over-HTTPS servers: note after saving where the VPN 
 source: "The VPN uses the new bootstrap servers the next time it connects."
 deprecated:
   - linux
-platforms:
   - android
+  - apple
+platforms:
   - apple
   - windows
 localizations:

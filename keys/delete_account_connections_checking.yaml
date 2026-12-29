@@ -1,5 +1,7 @@
 description: "The delete-account dialog: shown while the dialog reads the person's sign-ins at other companies. The delete button waits."
 source: "Checking your connected services…"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

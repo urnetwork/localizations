@@ -1,7 +1,8 @@
 description: "Toast on the plan picker when the solana: payment link has no wallet app to open it."
 source: "No wallet app found to handle the Solana payment."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   en: "No wallet app found to handle the Solana payment."
   ar: "لم يتم العثور على تطبيق محفظة لمعالجة الدفع عبر Solana."
