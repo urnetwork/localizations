@@ -1,0 +1,42 @@
+description: "On a plan screen, in place of the usual error line: the server refused to start a card payment because too many were started, with a free trial or without one, and nothing else happened. {time} is a date and time in the reader's own time zone, for example Dec 30, 2026, 8:11 AM; from then on a payment can be started."
+source: "Too many attempts. You can try again after %@. Nothing was charged."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "محاولات كثيرة جدًا. يمكنك المحاولة مرة أخرى بعد {time}. لم يُخصم أي مبلغ."
+  cs: "Příliš mnoho pokusů. Znovu to můžete zkusit po {time}. Nic vám nebylo účtováno."
+  de: "Zu viele Versuche. Du kannst es ab {time} wieder versuchen. Es wurde nichts berechnet."
+  el: "Πάρα πολλές προσπάθειες. Μπορείτε να προσπαθήσετε ξανά μετά τις {time}. Δεν χρεωθήκατε τίποτα."
+  en: "Too many attempts. You can try again after {time}. Nothing was charged."
+  es: "Demasiados intentos. Puedes volver a intentarlo después del {time}. No se te ha cobrado nada."
+  es-419: "Demasiados intentos. Puedes volver a intentarlo después del {time}. No se te cobró nada."
+  es-MX: "Demasiados intentos. Puedes volver a intentarlo después del {time}. No se te cobró nada."
+  fa: "تعداد تلاش‌ها بیش از حد است. پس از {time} می‌توانید دوباره امتحان کنید. هیچ مبلغی از شما دریافت نشد."
+  fr: "Trop de tentatives. Vous pourrez réessayer après le {time}. Rien n’a été débité."
+  he: "יותר מדי ניסיונות. אפשר לנסות שוב אחרי {time}. לא חויבתם בדבר."
+  hi: "बहुत ज़्यादा कोशिशें हुईं। आप {time} के बाद फिर से कोशिश कर सकते हैं। कोई शुल्क नहीं लिया गया।"
+  id: "Terlalu banyak percobaan. Anda dapat mencoba lagi setelah {time}. Anda tidak ditagih apa pun."
+  it: "Troppi tentativi. Puoi riprovare dopo il {time}. Non ti è stato addebitato nulla."
+  ja: "試行回数が多すぎます。{time}以降にもう一度お試しいただけます。料金は請求されていません。"
+  ko: "시도 횟수가 너무 많습니다. {time} 이후에 다시 시도할 수 있습니다. 청구된 금액은 없습니다."
+  nl: "Te veel pogingen. Je kunt het na {time} opnieuw proberen. Er is niets in rekening gebracht."
+  pl: "Zbyt wiele prób. Możesz spróbować ponownie po {time}. Nic nie zostało pobrane."
+  pt: "Demasiadas tentativas. Pode tentar novamente depois de {time}. Nada foi cobrado."
+  pt-BR: "Tentativas demais. Você pode tentar de novo depois de {time}. Nada foi cobrado."
+  pt-PT: "Demasiadas tentativas. Pode tentar novamente depois de {time}. Nada foi cobrado."
+  ru: "Слишком много попыток. Попробовать снова можно будет после {time}. Ничего не списано."
+  sv: "För många försök. Du kan försöka igen efter {time}. Inget har debiterats."
+  sw: "Majaribio ni mengi mno. Unaweza kujaribu tena baada ya {time}. Hujatozwa chochote."
+  th: "พยายามหลายครั้งเกินไป คุณลองใหม่ได้อีกครั้งหลัง {time} ไม่มีการเรียกเก็บเงิน"
+  tr: "Çok fazla deneme yapıldı. {time} tarihinden sonra yeniden deneyebilirsiniz. Sizden ücret alınmadı."
+  uk: "Забагато спроб. Спробувати знову можна буде після {time}. Нічого не списано."
+  vi: "Quá nhiều lần thử. Bạn có thể thử lại sau {time}. Bạn chưa bị tính phí."
+  zh: "尝试次数过多。{time} 之后可以再试。未产生任何扣款。"
+  zh-HK: "嘗試次數過多。{time} 之後可以再試。沒有扣款。"
