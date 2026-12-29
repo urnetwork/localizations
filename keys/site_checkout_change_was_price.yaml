@@ -1,0 +1,14 @@
+description: "Under the title: the lower price that the page showed. {price} is formatted, for example $4."
+source: "This page showed {price} before. Nothing has been charged."
+platforms:
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "كانت هذه الصفحة تعرض {price} من قبل. لم يُخصم أي مبلغ."
+  de: "Diese Seite hat vorher {price} angezeigt. Es wurde nichts berechnet."
+  en: "This page showed {price} before. Nothing has been charged."
+  es: "Esta página mostraba antes {price}. No se te ha cobrado nada."
+  ru: "Раньше на этой странице было указано {price}. Ничего не списано."
+  zh: "此页面之前显示的是 {price}。未产生任何扣款。"

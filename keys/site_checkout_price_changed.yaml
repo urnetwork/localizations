@@ -1,0 +1,14 @@
+description: "ur.io, after a card checkout whose free trial did not start: the card or its billing address belongs to a country with the standard price, which is higher than the price the buyer confirmed. Try again opens a new checkout at that price. {price} is the standard yearly price, for example $40."
+source: "Your card or billing address is in a country with the standard price, {price} a year. The free trial didn't start and nothing was charged. Try again to continue at {price} a year."
+platforms:
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "بطاقتك أو عنوان الفوترة الخاص بك في بلد يسري فيه السعر القياسي، وهو {price} سنويًا. لم تبدأ التجربة المجانية ولم يُخصم أي مبلغ. حاول مرة أخرى للمتابعة بسعر {price} سنويًا."
+  de: "Deine Karte oder Rechnungsadresse gehört zu einem Land mit dem Standardpreis von {price} pro Jahr. Die kostenlose Testphase hat nicht begonnen, und es wurde nichts berechnet. Versuche es erneut, um für {price} pro Jahr fortzufahren."
+  en: "Your card or billing address is in a country with the standard price, {price} a year. The free trial didn't start and nothing was charged. Try again to continue at {price} a year."
+  es: "Tu tarjeta o tu dirección de facturación es de un país con el precio estándar, {price} al año. La prueba gratuita no ha empezado y no se te ha cobrado nada. Inténtalo de nuevo para continuar por {price} al año."
+  ru: "Ваша карта или платёжный адрес относится к стране со стандартной ценой: {price} в год. Бесплатный пробный период не начался, и ничего не списано. Попробуйте ещё раз, чтобы продолжить за {price} в год."
+  zh: "您的银行卡或账单地址所在的国家或地区适用标准价格，每年 {price}。免费试用未开始，也未产生任何扣款。请重试，以每年 {price} 的价格继续。"
