@@ -13,7 +13,7 @@ placeholders:
   - name: amount
     type: string
 localizations:
-  ar: "آخر ثلاثين يومًا، التجاوزات {count}، إجمالي التجاوز {amount}"
+  ar: "آخر 30 يومًا، التجاوزات {count}، إجمالي التجاوز {amount}"
   cs: "Posledních 30 dní · překročení {count} · celkem navíc {amount}"
   de: "Letzte 30 Tage · {count} Überschreitungen · insgesamt {amount} zu viel"
   el: "Τελευταίες 30 ημέρες · {count} υπερβάσεις · συνολική υπέρβαση {amount}"
@@ -21,7 +21,7 @@ localizations:
   es: "Últimos 30 días · {count} excesos · {amount} de exceso total"
   es-419: "Últimos 30 días · {count} excesos · {amount} de exceso total"
   es-MX: "Últimos 30 días · {count} excesos · {amount} de exceso total"
-  fa: "سی روز گذشته، {count} بار عبور از بودجه، جمع مبلغ اضافه {amount}"
+  fa: "30 روز گذشته، {count} بار عبور از بودجه، جمع مبلغ اضافه {amount}"
   fr: "30 derniers jours · {count} dépassements · {amount} de dépassement total"
   he: "30 הימים האחרונים · {count} חריגות · סך החריגה {amount}"
   hi: "पिछले 30 दिन · बजट {count} बार पार हुआ · बजट से कुल {amount} ज़्यादा"
