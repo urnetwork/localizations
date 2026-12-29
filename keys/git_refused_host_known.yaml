@@ -1,0 +1,40 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): why nothing was saved for a git host whose key the app knows from the start, so that the person can neither confirm nor remove it."
+source: "This host’s key comes with URnetwork, so there is nothing to confirm or remove."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يأتي مفتاح هذا الخادم مع URnetwork، فلا شيء يحتاج إلى تأكيد أو إزالة."
+  cs: "Klíč tohoto serveru je součástí URnetwork, takže není co potvrzovat ani odebírat."
+  de: "Der Schlüssel dieses Servers kommt mit URnetwork. Es gibt nichts zu bestätigen oder zu entfernen."
+  el: "Το κλειδί αυτού του διακομιστή περιλαμβάνεται στο URnetwork, οπότε δεν χρειάζεται επιβεβαίωση ούτε κατάργηση."
+  en: "This host’s key comes with URnetwork, so there is nothing to confirm or remove."
+  es: "La clave de este servidor viene con URnetwork, así que no hay nada que confirmar ni quitar."
+  es-419: "La clave de este servidor viene con URnetwork, así que no hay nada que confirmar ni quitar."
+  es-MX: "La clave de este servidor viene con URnetwork, así que no hay nada que confirmar ni quitar."
+  fa: "کلید این میزبان همراه URnetwork است، پس چیزی برای تأیید یا حذف نیست."
+  fr: "La clé de ce serveur est fournie avec URnetwork : il n’y a rien à confirmer ni à supprimer."
+  he: "המפתח של השרת הזה מגיע עם URnetwork, ולכן אין מה לאשר או להסיר."
+  hi: "इस होस्ट की कुंजी URnetwork के साथ आती है, इसलिए पुष्टि करने या हटाने के लिए कुछ नहीं है।"
+  id: "Kunci host ini sudah disertakan dalam URnetwork, jadi tidak ada yang perlu dikonfirmasi atau dihapus."
+  it: "La chiave di questo server è inclusa in URnetwork, quindi non c’è nulla da confermare o rimuovere."
+  ja: "このホストの鍵は URnetwork に付属しているため、確認も削除も必要ありません。"
+  ko: "이 호스트의 키는 URnetwork에 포함되어 있어 확인하거나 삭제할 것이 없습니다."
+  nl: "De sleutel van deze server zit al in URnetwork, dus er valt niets te bevestigen of te verwijderen."
+  pl: "Klucz tego serwera jest częścią URnetwork, więc nie ma czego potwierdzać ani usuwać."
+  pt: "A chave deste servidor vem com o URnetwork, por isso não há nada a confirmar nem a remover."
+  pt-BR: "A chave deste servidor vem com o URnetwork, então não há nada para confirmar nem remover."
+  pt-PT: "A chave deste servidor vem com o URnetwork, por isso não há nada a confirmar nem a remover."
+  ru: "Ключ этого сервера входит в URnetwork, поэтому подтверждать или удалять нечего."
+  sv: "Den här serverns nyckel följer med URnetwork, så det finns inget att bekräfta eller ta bort."
+  sw: "Ufunguo wa seva hii huja pamoja na URnetwork, kwa hiyo hakuna cha kuthibitisha wala kuondoa."
+  th: "คีย์ของโฮสต์นี้มาพร้อมกับ URnetwork จึงไม่มีอะไรต้องยืนยันหรือลบ"
+  tr: "Bu sunucunun anahtarı URnetwork ile gelir, bu yüzden onaylanacak veya kaldırılacak bir şey yok."
+  uk: "Ключ цього сервера входить до URnetwork, тож підтверджувати чи вилучати нічого."
+  vi: "Khóa của máy chủ này có sẵn trong URnetwork, nên không có gì cần xác nhận hay xóa."
+  zh: "此主机的密钥随 URnetwork 提供，因此无需确认或移除。"
+  zh-HK: "此主機的金鑰隨 URnetwork 提供，因此無需確認或移除。"

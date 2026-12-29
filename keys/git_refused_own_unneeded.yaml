@@ -1,0 +1,40 @@
+description: "Settings > Agents > Git and sign-ins (T78 to T84 in DESIGN-UI.md): why the person can't let git use this device's own connection for a host. URnetwork reaches the host already, so that isn't needed."
+source: "URnetwork reaches this host without this device’s own connection."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "يصل URnetwork إلى هذا الخادم من دون اتصال هذا الجهاز نفسه."
+  cs: "URnetwork se k tomuto serveru dostane i bez vlastního připojení tohoto zařízení."
+  de: "URnetwork erreicht diesen Server auch ohne die eigene Verbindung dieses Geräts."
+  el: "Το URnetwork φτάνει σε αυτόν τον διακομιστή χωρίς τη σύνδεση αυτής της ίδιας της συσκευής."
+  en: "URnetwork reaches this host without this device’s own connection."
+  es: "URnetwork llega a este servidor sin la conexión propia de este dispositivo."
+  es-419: "URnetwork llega a este servidor sin la conexión propia de este dispositivo."
+  es-MX: "URnetwork llega a este servidor sin la conexión propia de este dispositivo."
+  fa: "URnetwork بدون اتصال خود این دستگاه هم به این میزبان می‌رسد."
+  fr: "URnetwork atteint ce serveur sans la propre connexion de cet appareil."
+  he: "URnetwork מגיע לשרת הזה גם בלי החיבור של המכשיר הזה עצמו."
+  hi: "URnetwork इस डिवाइस के अपने कनेक्शन के बिना भी इस होस्ट तक पहुँचता है।"
+  id: "URnetwork dapat mencapai host ini tanpa koneksi perangkat ini sendiri."
+  it: "URnetwork raggiunge questo server senza la connessione propria di questo dispositivo."
+  ja: "URnetwork は、このデバイス自体の接続を使わなくてもこのホストに到達できます。"
+  ko: "URnetwork은 이 기기의 자체 연결 없이도 이 호스트에 연결할 수 있습니다."
+  nl: "URnetwork bereikt deze server zonder de eigen verbinding van dit apparaat."
+  pl: "URnetwork dociera do tego serwera bez własnego połączenia tego urządzenia."
+  pt: "O URnetwork chega a este servidor sem a ligação própria deste dispositivo."
+  pt-BR: "O URnetwork chega a este servidor sem a conexão própria deste dispositivo."
+  pt-PT: "O URnetwork chega a este servidor sem a ligação própria deste dispositivo."
+  ru: "URnetwork связывается с этим сервером и без собственного подключения этого устройства."
+  sv: "URnetwork når den här servern utan den här enhetens egen anslutning."
+  sw: "URnetwork hufikia seva hii bila muunganisho wa kifaa hiki chenyewe."
+  th: "URnetwork เข้าถึงโฮสต์นี้ได้โดยไม่ต้องใช้การเชื่อมต่อของอุปกรณ์นี้เอง"
+  tr: "URnetwork bu sunucuya bu cihazın kendi bağlantısı olmadan da ulaşıyor."
+  uk: "URnetwork зв’язується з цим сервером і без власного підключення цього пристрою."
+  vi: "URnetwork đến được máy chủ này mà không cần kết nối của chính thiết bị này."
+  zh: "URnetwork 无需此设备自己的连接即可访问此主机。"
+  zh-HK: "URnetwork 無需此裝置自己的連線即可連到此主機。"
