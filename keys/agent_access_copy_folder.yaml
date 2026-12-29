@@ -1,7 +1,8 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. Which files the team's copy of the session gets, directly after agent_access_copy_yours, always visible, also before the person shows the session. {folder} is the whole path of a folder on this device; don't change or shorten it. Git is the program that keeps versions of files; it tracks the files that were added to it."
 source: "The files that git tracks in {folder} are copied too."
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - linux
   - windows

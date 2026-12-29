@@ -1,7 +1,8 @@
 description: "The answer of the page \"Go back to the old device\" to a wrong passphrase, on a computer."
 source: "That isn’t the passphrase the old device had."
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - windows
   - linux

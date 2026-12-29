@@ -1,9 +1,9 @@
 description: "Android Settings L18 other-device revocation review. Someone may have used it"
 source: "Someone may have used it"
-platforms:
+deprecated:
   - android
   - apple
-table: Sidecar
+platforms: []
 localizations:
   ar: "ربما استخدمه شخص ما"
   cs: "Možná ho někdo použil"

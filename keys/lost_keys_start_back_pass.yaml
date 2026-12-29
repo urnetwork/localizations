@@ -1,7 +1,8 @@
 description: "The same as lost_keys_start_back, on a computer where the person had set a passphrase for the keys. The old passphrase is the one that opened the old device's keys."
 source: "You can go back to the old device with your old passphrase until another device lets this one in. After that, what it kept here is gone. The old device stays in your list until you revoke it."
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - windows
   - linux
