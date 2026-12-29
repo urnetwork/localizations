@@ -1,0 +1,40 @@
+description: "On a plan screen, in place of the usual error line: the server refused to start the free trial because it was started too often, and nothing else happened. {time} is a date and time in the reader's own time zone, for example Dec 30, 2026, 8:11 AM; from then on it can be started."
+source: "The free trial was started too many times in the last 24 hours. You can start it again after %@. Nothing was charged, and you still have your free trial."
+platforms:
+  - android
+  - apple
+  - site
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "بدأت التجربة المجانية مرات كثيرة جدًا خلال آخر 24 ساعة. يمكنك بدؤها مرة أخرى بعد {time}. لم يُخصم أي مبلغ، وما زالت تجربتك المجانية متاحة لك."
+  cs: "Zkušební období zdarma bylo za posledních 24 hodin zahájeno příliš mnohokrát. Znovu ho můžete zahájit po {time}. Nic vám nebylo účtováno a zkušební období zdarma vám zůstává."
+  de: "Die kostenlose Testphase wurde in den letzten 24 Stunden zu oft gestartet. Du kannst sie ab {time} wieder starten. Es wurde nichts berechnet, und du hast deine kostenlose Testphase noch."
+  el: "Η δωρεάν δοκιμή ξεκίνησε πάρα πολλές φορές τις τελευταίες 24 ώρες. Μπορείτε να την ξεκινήσετε ξανά μετά τις {time}. Δεν χρεωθήκατε τίποτα και έχετε ακόμη τη δωρεάν δοκιμή σας."
+  en: "The free trial was started too many times in the last 24 hours. You can start it again after {time}. Nothing was charged, and you still have your free trial."
+  es: "La prueba gratuita se ha iniciado demasiadas veces en las últimas 24 horas. Puedes volver a iniciarla después del {time}. No se te ha cobrado nada y sigues teniendo tu prueba gratuita."
+  es-419: "La prueba gratuita se inició demasiadas veces en las últimas 24 horas. Puedes volver a iniciarla después del {time}. No se te cobró nada y todavía tienes tu prueba gratuita."
+  es-MX: "La prueba gratuita se inició demasiadas veces en las últimas 24 horas. Puedes volver a iniciarla después del {time}. No se te cobró nada y todavía tienes tu prueba gratuita."
+  fa: "دورهٔ آزمایشی رایگان در 24 ساعت گذشته بیش از حد شروع شده است. پس از {time} می‌توانید دوباره آن را شروع کنید. هیچ مبلغی از شما دریافت نشد و دورهٔ آزمایشی رایگان شما همچنان باقی است."
+  fr: "L’essai gratuit a été lancé trop de fois au cours des dernières 24 heures. Vous pourrez le relancer après le {time}. Rien n’a été débité et vous avez toujours votre essai gratuit."
+  he: "תקופת הניסיון בחינם הופעלה יותר מדי פעמים ב-24 השעות האחרונות. אפשר להתחיל אותה שוב אחרי {time}. לא חויבתם בדבר, ותקופת הניסיון בחינם עדיין שמורה לכם."
+  hi: "पिछले 24 घंटों में मुफ़्त ट्रायल बहुत ज़्यादा बार शुरू किया गया। आप इसे {time} के बाद फिर से शुरू कर सकते हैं। कोई शुल्क नहीं लिया गया, और आपका मुफ़्त ट्रायल अब भी बाकी है।"
+  id: "Uji coba gratis terlalu sering dimulai dalam 24 jam terakhir. Anda dapat memulainya lagi setelah {time}. Anda tidak ditagih apa pun, dan uji coba gratis Anda masih tersedia."
+  it: "La prova gratuita è stata avviata troppe volte nelle ultime 24 ore. Puoi avviarla di nuovo dopo il {time}. Non ti è stato addebitato nulla e hai ancora la tua prova gratuita."
+  ja: "過去24時間に無料トライアルを開始した回数が多すぎます。{time}以降にもう一度開始できます。料金は請求されておらず、無料トライアルは引き続きご利用いただけます。"
+  ko: "지난 24시간 동안 무료 체험을 너무 여러 번 시작했습니다. {time} 이후에 다시 시작할 수 있습니다. 청구된 금액은 없으며, 무료 체험은 그대로 남아 있습니다."
+  nl: "De gratis proefperiode is in de afgelopen 24 uur te vaak gestart. Je kunt hem na {time} opnieuw starten. Er is niets in rekening gebracht en je hebt je gratis proefperiode nog."
+  pl: "Bezpłatny okres próbny rozpoczęto zbyt wiele razy w ciągu ostatnich 24 godzin. Możesz go rozpocząć ponownie po {time}. Nic nie zostało pobrane, a bezpłatny okres próbny nadal na Ciebie czeka."
+  pt: "O teste grátis foi iniciado demasiadas vezes nas últimas 24 horas. Pode iniciá-lo novamente depois de {time}. Nada foi cobrado e continua a ter o seu teste grátis."
+  pt-BR: "O teste grátis foi iniciado vezes demais nas últimas 24 horas. Você pode iniciá-lo de novo depois de {time}. Nada foi cobrado, e você ainda tem seu teste grátis."
+  pt-PT: "O teste grátis foi iniciado demasiadas vezes nas últimas 24 horas. Pode iniciá-lo novamente depois de {time}. Nada foi cobrado e continua a ter o seu teste grátis."
+  ru: "Бесплатный пробный период запускали слишком много раз за последние 24 часа. Его можно будет начать снова после {time}. Ничего не списано, и бесплатный пробный период остаётся за вами."
+  sv: "Den gratis provperioden har startats för många gånger de senaste 24 timmarna. Du kan starta den igen efter {time}. Inget har debiterats och du har kvar din gratis provperiod."
+  sw: "Jaribio la bila malipo limeanzishwa mara nyingi mno katika saa 24 zilizopita. Unaweza kulianzisha tena baada ya {time}. Hujatozwa chochote, na bado una jaribio lako la bila malipo."
+  th: "มีการเริ่มทดลองใช้ฟรีหลายครั้งเกินไปในช่วง 24 ชั่วโมงที่ผ่านมา คุณเริ่มใหม่ได้อีกครั้งหลัง {time} ไม่มีการเรียกเก็บเงิน และคุณยังมีสิทธิ์ทดลองใช้ฟรีอยู่"
+  tr: "Ücretsiz deneme son 24 saat içinde çok fazla kez başlatıldı. {time} tarihinden sonra yeniden başlatabilirsiniz. Sizden ücret alınmadı ve ücretsiz deneme hakkınız duruyor."
+  uk: "Безкоштовний пробний період запускали забагато разів за останні 24 години. Почати його знову можна буде після {time}. Нічого не списано, і безкоштовний пробний період залишається за вами."
+  vi: "Bản dùng thử miễn phí đã được bắt đầu quá nhiều lần trong 24 giờ qua. Bạn có thể bắt đầu lại sau {time}. Bạn chưa bị tính phí và vẫn còn lượt dùng thử miễn phí."
+  zh: "过去 24 小时内启动免费试用的次数过多。{time} 之后可以再次启动。未产生任何扣款，您的免费试用仍然保留。"
+  zh-HK: "過去 24 小時內啟動免費試用的次數過多。{time} 之後可以再次啟動。沒有扣款，你的免費試用仍然保留。"

@@ -1,0 +1,40 @@
+description: "First line under trial_refused_pay_title. {time} is a date and time in the reader's own time zone, for example Dec 30, 2026, 8:11 AM; from then on the free trial can be started."
+source: "You can start the free trial again after %@."
+platforms:
+  - android
+  - apple
+  - site
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "يمكنك بدء التجربة المجانية مرة أخرى بعد {time}."
+  cs: "Zkušební období zdarma můžete znovu zahájit po {time}."
+  de: "Du kannst die kostenlose Testphase ab {time} wieder starten."
+  el: "Μπορείτε να ξεκινήσετε ξανά τη δωρεάν δοκιμή μετά τις {time}."
+  en: "You can start the free trial again after {time}."
+  es: "Puedes volver a iniciar la prueba gratuita después del {time}."
+  es-419: "Puedes volver a iniciar la prueba gratuita después del {time}."
+  es-MX: "Puedes volver a iniciar la prueba gratuita después del {time}."
+  fa: "پس از {time} می‌توانید دوباره دورهٔ آزمایشی رایگان را شروع کنید."
+  fr: "Vous pourrez relancer l’essai gratuit après le {time}."
+  he: "אפשר להתחיל שוב את תקופת הניסיון בחינם אחרי {time}."
+  hi: "आप {time} के बाद मुफ़्त ट्रायल फिर से शुरू कर सकते हैं।"
+  id: "Anda dapat memulai uji coba gratis lagi setelah {time}."
+  it: "Puoi avviare di nuovo la prova gratuita dopo il {time}."
+  ja: "無料トライアルは{time}以降にもう一度開始できます。"
+  ko: "{time} 이후에 무료 체험을 다시 시작할 수 있습니다."
+  nl: "Je kunt de gratis proefperiode na {time} opnieuw starten."
+  pl: "Bezpłatny okres próbny możesz rozpocząć ponownie po {time}."
+  pt: "Pode iniciar novamente o teste grátis depois de {time}."
+  pt-BR: "Você pode iniciar o teste grátis de novo depois de {time}."
+  pt-PT: "Pode iniciar novamente o teste grátis depois de {time}."
+  ru: "Бесплатный пробный период можно будет начать снова после {time}."
+  sv: "Du kan starta den gratis provperioden igen efter {time}."
+  sw: "Unaweza kuanzisha tena jaribio la bila malipo baada ya {time}."
+  th: "คุณเริ่มทดลองใช้ฟรีได้อีกครั้งหลัง {time}"
+  tr: "Ücretsiz denemeyi {time} tarihinden sonra yeniden başlatabilirsiniz."
+  uk: "Почати безкоштовний пробний період знову можна буде після {time}."
+  vi: "Bạn có thể bắt đầu lại bản dùng thử miễn phí sau {time}."
+  zh: "{time} 之后可以再次启动免费试用。"
+  zh-HK: "{time} 之後可以再次啟動免費試用。"
