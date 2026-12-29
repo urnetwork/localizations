@@ -2,7 +2,6 @@ description: "The page \"Which file?\" of the Bot tab (T46 in DESIGN-UI.md), whi
 source: "{count} repos not searched in this browser"
 platforms:
   - site
-table: Sidecar
 placeholders:
   - name: count
     type: int
