@@ -4,8 +4,9 @@ platforms:
   - android
   - apple
   - windows
-  - linux
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   en: "Choose"

@@ -4,8 +4,9 @@ platforms:
   - android
   - apple
   - windows
-  - linux
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "يحتفظ هذا الجهاز بتخزينه الخاص. لا يمكنه الانضمام إلى تخزين شبكتك بعد، لذا لا تعرض أجهزتك الأخرى ما تحفظه هنا."

@@ -3,9 +3,10 @@ source: "This isn’t available yet."
 platforms:
   - android
   - site
-  - linux
   - apple
   - windows
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "هذا غير متاح بعد."

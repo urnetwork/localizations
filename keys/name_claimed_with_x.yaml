@@ -3,9 +3,10 @@ source: "Claimed with X"
 platforms:
   - android
   - apple
-  - linux
   - windows
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   en: "Claimed with X"

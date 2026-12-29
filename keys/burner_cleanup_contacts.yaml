@@ -3,8 +3,9 @@ source: "Leave out people in my contacts"
 platforms:
   - android
   - apple
-  - linux
   - windows
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "تجاهل الأشخاص في جهات اتصالي"
