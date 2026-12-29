@@ -1,0 +1,111 @@
+description: "Connect screen: the same line for a few seconds after a run that removed providers: the slow ones, and those that did not answer the speed test or do not support it. The argument is how many it removed. Keep it short: the line has room for about 35 characters."
+source: "Removed %lld slow providers"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "تمت إزالة {count} من المزودين البطيئين"
+    one: "تمت إزالة مزود بطيء واحد"
+    two: "تمت إزالة مزودَين بطيئين"
+    few: "تمت إزالة {count} من المزودين البطيئين"
+    many: "تمت إزالة {count} من المزودين البطيئين"
+    other: "تمت إزالة {count} من المزودين البطيئين"
+  cs:
+    one: "Odebrán {count} pomalý poskytovatel"
+    few: "Odebráni {count} pomalí poskytovatelé"
+    many: "Odebráno {count} pomalých poskytovatelů"
+    other: "Odebráno {count} pomalých poskytovatelů"
+  de:
+    one: "{count} langsamer Anbieter entfernt"
+    other: "{count} langsame Anbieter entfernt"
+  el:
+    one: "Αφαιρέθηκε {count} αργός πάροχος"
+    other: "Αφαιρέθηκαν {count} αργοί πάροχοι"
+  en:
+    one: "Removed {count} slow provider"
+    other: "Removed {count} slow providers"
+  es:
+    one: "Se quitó {count} proveedor lento"
+    other: "Se quitaron {count} proveedores lentos"
+  es-419:
+    one: "Se quitó {count} proveedor lento"
+    other: "Se quitaron {count} proveedores lentos"
+  es-MX:
+    one: "Se quitó {count} proveedor lento"
+    other: "Se quitaron {count} proveedores lentos"
+  fa:
+    one: "{count} ارائه‌دهندهٔ کند حذف شد"
+    other: "{count} ارائه‌دهندهٔ کند حذف شد"
+  fr:
+    one: "{count} fournisseur lent retiré"
+    other: "{count} fournisseurs lents retirés"
+  he:
+    one: "ספק איטי אחד הוסר"
+    two: "{count} ספקים איטיים הוסרו"
+    many: "{count} ספקים איטיים הוסרו"
+    other: "{count} ספקים איטיים הוסרו"
+  hi:
+    one: "{count} धीमा प्रदाता हटाया गया"
+    other: "{count} धीमे प्रदाता हटाए गए"
+  id:
+    other: "{count} penyedia lambat dihapus"
+  it:
+    one: "Rimosso {count} provider lento"
+    other: "Rimossi {count} provider lenti"
+  ja:
+    other: "遅いプロバイダーを {count} 件外しました"
+  ko:
+    other: "느린 제공업체 {count}개 제거됨"
+  nl:
+    one: "{count} trage provider verwijderd"
+    other: "{count} trage providers verwijderd"
+  pl:
+    one: "Usunięto {count} wolnego dostawcę"
+    few: "Usunięto {count} wolnych dostawców"
+    many: "Usunięto {count} wolnych dostawców"
+    other: "Usunięto {count} wolnych dostawców"
+  pt:
+    one: "{count} fornecedor lento removido"
+    other: "{count} fornecedores lentos removidos"
+  pt-BR:
+    one: "{count} provedor lento removido"
+    other: "{count} provedores lentos removidos"
+  pt-PT:
+    one: "{count} fornecedor lento removido"
+    other: "{count} fornecedores lentos removidos"
+  ru:
+    one: "Убран {count} медленный провайдер"
+    few: "Убрано {count} медленных провайдера"
+    many: "Убрано {count} медленных провайдеров"
+    other: "Убрано {count} медленных провайдеров"
+  sv:
+    one: "Tog bort {count} långsam leverantör"
+    other: "Tog bort {count} långsamma leverantörer"
+  sw:
+    one: "Imeondoa mtoa huduma {count} wa polepole"
+    other: "Imeondoa watoa huduma {count} wa polepole"
+  th:
+    other: "นำผู้ให้บริการที่ช้าออกแล้ว {count} ราย"
+  tr:
+    one: "{count} yavaş sağlayıcı kaldırıldı"
+    other: "{count} yavaş sağlayıcı kaldırıldı"
+  uk:
+    one: "Прибрано {count} повільного провайдера"
+    few: "Прибрано {count} повільних провайдерів"
+    many: "Прибрано {count} повільних провайдерів"
+    other: "Прибрано {count} повільних провайдерів"
+  vi:
+    other: "Đã xóa {count} nhà cung cấp chậm"
+  zh:
+    other: "已移除 {count} 个较慢的提供商"
+  zh-HK:
+    other: "已移除 {count} 個較慢的供應商"

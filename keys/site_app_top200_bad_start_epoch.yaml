@@ -1,0 +1,14 @@
+description: "App top200: the first epoch typed isn't one a binding can start with. {epochs} is one epoch number, or a few joined with or"
+source: "The first epoch has to be {epochs}."
+platforms:
+  - site
+placeholders:
+  - name: epochs
+    type: string
+localizations:
+  ar: "يجب أن تكون الحقبة الأولى {epochs}."
+  de: "Die erste Epoche muss {epochs} sein."
+  en: "The first epoch has to be {epochs}."
+  es: "La primera época tiene que ser {epochs}."
+  ru: "Первой должна быть эпоха {epochs}."
+  zh: "起始纪元必须为 {epochs}。"

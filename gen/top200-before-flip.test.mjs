@@ -33,8 +33,6 @@ test("every locale of the customer limits carries their numbers", () => {
 		site_app_top200_limit_timing: [/\b3\b/, /\b7\b/],
 		site_app_top200_limit_republish: [/\b14\b/],
 		site_app_top200_limit_commitment_age: [/\b14\b/],
-		// the head channel: 3% before epoch 8, 5% from it (sn CAPTURETHEFLAG.md §2.1)
-		site_app_top200_limit_pay: [/\b3\s?%/, /\b5\s?%/, /\b8\b/],
 	};
 	for (const [id, patterns] of Object.entries(limits)) {
 		assert.ok(all[id], `${id} is in the store`);
@@ -45,10 +43,29 @@ test("every locale of the customer limits carries their numbers", () => {
 	}
 });
 
-test("no locale of the pay limit names an α amount, which goes stale", () => {
+// ur.io doesn't say what miners get: no share of emission, no rate, no amount.
+// ur.xyz does, and the page links the word ur.xyz to it.
+test("no locale of the pay limit gives a share or an amount, and every one names ur.xyz", () => {
 	const key = all.site_app_top200_limit_pay;
-	for (const locale of SITE_LOCALES) assert.doesNotMatch(key.localizations[locale], /α/, locale);
-	assert.doesNotMatch(key.source, /α/);
+	for (const text of [key.source, ...SITE_LOCALES.map((locale) => key.localizations[locale])]) {
+		assert.deepEqual(text.match(/\d+/g), ["25"], text); // SN25 and no other number
+		assert.doesNotMatch(text, /[%٪α]/, text);
+		assert.equal(text.split("ur.xyz").length, 2, text);
+	}
+});
+
+const EMISSION = /emission|emisi[oó]n|эмисси|释放量|排放|إصدار/i;
+const SHARE = /\d\s?[%٪]|[%٪]\s?\d|\d\s?\/\s?\d/;
+
+test("no text ur.io shows gives a share of the miners' emission", () => {
+	const wrong = [];
+	for (const [id, key] of Object.entries(all)) {
+		if (!key.platforms?.includes("site")) continue;
+		for (const text of [key.source, ...Object.values(key.localizations ?? {})]) {
+			if (typeof text === "string" && EMISSION.test(text) && SHARE.test(text)) wrong.push(`${id}: ${text}`);
+		}
+	}
+	assert.deepEqual(wrong, []);
 });
 
 test("every locale of the authority line names both flags verbatim", () => {

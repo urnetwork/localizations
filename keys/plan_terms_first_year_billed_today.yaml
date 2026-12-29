@@ -1,0 +1,43 @@
+description: "Price line of the yearly plan without a free trial, with the welcome offer on the first year. {first_year_price} is paid today and {yearly_price} is what each later year costs; both are formatted prices, for example $30 and $40."
+source: "%@ billed today for your first year, then %@/year. Cancel anytime."
+platforms:
+  - android
+  - apple
+  - site
+  - web
+placeholders:
+  - name: first_year_price
+    type: string
+  - name: yearly_price
+    type: string
+localizations:
+  ar: "{first_year_price} يُحصَّل اليوم للسنة الأولى، ثم {yearly_price}/سنة. ألغِ في أي وقت."
+  cs: "{first_year_price} účtováno dnes za první rok, potom {yearly_price}/rok. Zrušit můžete kdykoli."
+  de: "{first_year_price} werden heute für dein erstes Jahr abgerechnet, danach {yearly_price}/Jahr. Jederzeit kündbar."
+  el: "{first_year_price} χρεώνονται σήμερα για τον πρώτο χρόνο, μετά {yearly_price}/έτος. Ακύρωση οποιαδήποτε στιγμή."
+  en: "{first_year_price} billed today for your first year, then {yearly_price}/year. Cancel anytime."
+  es: "{first_year_price} cobrados hoy por el primer año y después {yearly_price}/año. Cancela cuando quieras."
+  es-419: "{first_year_price} cobrados hoy por el primer año y después {yearly_price}/año. Cancela cuando quieras."
+  es-MX: "{first_year_price} cobrados hoy por el primer año y después {yearly_price}/año. Cancela cuando quieras."
+  fa: "{first_year_price} امروز برای سال اول پرداخت می‌شود، سپس {yearly_price} در سال. هر زمان که بخواهید لغو کنید."
+  fr: "{first_year_price} facturés aujourd’hui pour la première année, puis {yearly_price}/an. Annulable à tout moment."
+  he: "{first_year_price} מחויב היום על השנה הראשונה, ואחר כך {yearly_price} לשנה. אפשר לבטל בכל עת."
+  hi: "पहले साल के लिए आज {first_year_price} का बिल, फिर {yearly_price}/साल। कभी भी रद्द करें।"
+  id: "{first_year_price} ditagih hari ini untuk tahun pertama Anda, lalu {yearly_price}/tahun. Batalkan kapan saja."
+  it: "{first_year_price} addebitati oggi per il primo anno, poi {yearly_price}/anno. Annulla quando vuoi."
+  ja: "最初の 1 年分として本日 {first_year_price} を請求し、その後は {yearly_price}/年。いつでもキャンセルできます。"
+  ko: "첫해 요금 {first_year_price} 오늘 청구, 이후 {yearly_price}/년. 언제든지 취소할 수 있습니다."
+  nl: "{first_year_price} wordt vandaag in rekening gebracht voor je eerste jaar, daarna {yearly_price}/jaar. Altijd opzegbaar."
+  pl: "{first_year_price} płatne dziś za pierwszy rok, potem {yearly_price}/rok. Anuluj w dowolnym momencie."
+  pt: "{first_year_price} cobrados hoje pelo primeiro ano, depois {yearly_price}/ano. Cancele quando quiser."
+  pt-BR: "{first_year_price} cobrados hoje pelo primeiro ano, depois {yearly_price}/ano. Cancele quando quiser."
+  pt-PT: "{first_year_price} cobrados hoje pelo primeiro ano, depois {yearly_price}/ano. Cancele quando quiser."
+  ru: "{first_year_price} списывается сегодня за первый год, затем {yearly_price}/год. Отменить можно в любой момент."
+  sv: "{first_year_price} debiteras i dag för ditt första år, sedan {yearly_price}/år. Avsluta när som helst."
+  sw: "{first_year_price} inatozwa leo kwa mwaka wako wa kwanza, kisha {yearly_price}/mwaka. Ghairi wakati wowote."
+  th: "เรียกเก็บ {first_year_price} วันนี้สำหรับปีแรก จากนั้น {yearly_price}/ปี ยกเลิกได้ทุกเมื่อ"
+  tr: "İlk yılınız için bugün {first_year_price} faturalandırılır, ardından {yearly_price}/yıl. İstediğiniz zaman iptal edin."
+  uk: "{first_year_price} списується сьогодні за перший рік, потім {yearly_price}/рік. Скасувати можна будь-коли."
+  vi: "{first_year_price} được tính phí hôm nay cho năm đầu tiên, sau đó {yearly_price}/năm. Hủy bất cứ lúc nào."
+  zh: "今天收取首年费用 {first_year_price}，之后 {yearly_price}/年。可随时取消。"
+  zh-HK: "今天收取首年費用 {first_year_price}，之後 {yearly_price}/年。可隨時取消。"
