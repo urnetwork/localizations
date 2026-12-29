@@ -1,0 +1,16 @@
+description: "Under the title: the lower price and the free trial that the page showed. {price} is formatted, for example $4; {days} is the trial's length, 14."
+source: "This page showed {price} and {days} days free before. Nothing has been charged."
+platforms:
+  - site
+placeholders:
+  - name: price
+    type: string
+  - name: days
+    type: int
+localizations:
+  ar: "كانت هذه الصفحة تعرض {price} و{days} يومًا مجانًا من قبل. لم يُخصم أي مبلغ."
+  de: "Diese Seite hat vorher {price} und {days} Tage gratis angezeigt. Es wurde nichts berechnet."
+  en: "This page showed {price} and {days} days free before. Nothing has been charged."
+  es: "Esta página mostraba antes {price} y {days} días gratis. No se te ha cobrado nada."
+  ru: "Раньше на этой странице было указано {price} и {days} дней бесплатно. Ничего не списано."
+  zh: "此页面之前显示的是 {price} 和免费 {days} 天。未产生任何扣款。"
