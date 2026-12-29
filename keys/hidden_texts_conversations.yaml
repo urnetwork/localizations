@@ -1,0 +1,18 @@
+description: "What a removed device erased of the person’s conversations with their AI agents (DESIGN-UI.md D-UI-102): a page like \"Deletions to check\", and a sheet over one message. No device can tell whether the person erased it or whoever had the device, so it is hidden and not deleted, and the person answers. Under the name of a removed device: in how many conversations it hides something."
+source: "Hidden parts of {count} conversations"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  en:
+    one: "Hidden parts of {count} conversation"
+    other: "Hidden parts of {count} conversations"

@@ -1,5 +1,5 @@
-description: "The thread of a session with an AI agent (T1 in DESIGN-UI.md). In place of a message’s text. {device}, a device that was removed since, erased it, and nobody can check that erasure. Beside it stands the thread’s own Erase."
-source: "Erased by {device}, not checked. The text is kept until you erase it for good."
+description: "The thread of a session with an AI agent (T1 in DESIGN-UI.md). In place of a message’s text. {device}, a device that was removed since, erased it, and nobody can check that erasure. Beside it stands thread_gone_hidden_review."
+source: "Erased by {device}, not checked. The text is hidden, not deleted."
 platforms:
   - android
   - apple
@@ -11,4 +11,4 @@ placeholders:
   - name: device
     type: string
 localizations:
-  en: "Erased by {device}, not checked. The text is kept until you erase it for good."
+  en: "Erased by {device}, not checked. The text is hidden, not deleted."
