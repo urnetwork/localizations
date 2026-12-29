@@ -1,12 +1,12 @@
 description: "Compute plans, balance and storage (T7 and T63–T68). Raise your cap on the web"
 source: "Raise your cap on the web"
-platforms:
+deprecated:
   - android
-  - site
   - windows
   - linux
   - apple
-table: Sidecar
+platforms:
+  - site
 localizations:
   ar: "ارفع الحد على الويب"
   cs: "Zvýšit limit na webu"

@@ -1,7 +1,8 @@
 description: "Android Account, Team, a team’s own roles (TM5, TM6): an SSH rule whose check this release cannot make."
 source: "The SSH rule to {target} lets nobody into an enclave yet."
-platforms:
+deprecated:
   - linux
+platforms: []
 placeholders:
   - name: target
     type: string

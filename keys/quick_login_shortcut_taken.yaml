@@ -1,8 +1,9 @@
 description: "The desktop apps (Windows, Linux, Mac), Burner. Burner settings, under the shortcut of Find a login."
 source: "Another program uses {shortcut}. Choose other keys."
+deprecated:
+  - linux
 platforms:
   - windows
-  - linux
   - apple
 table: Sidecar
 placeholders:

@@ -1,10 +1,10 @@
 description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a login: the other program doesn't take what is typed for it."
 source: "URnetwork can’t type into that window. Copy it instead."
-platforms:
-  - windows
+deprecated:
   - linux
   - apple
-table: Sidecar
+platforms:
+  - windows
 localizations:
   ar: "لا يستطيع URnetwork الكتابة في تلك النافذة. انسخه بدلًا من ذلك."
   cs: "URnetwork do toho okna nemůže psát. Místo toho to zkopírujte."

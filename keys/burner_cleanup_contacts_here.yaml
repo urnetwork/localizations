@@ -1,10 +1,11 @@
 description: "Mail tools, under the row burner_cleanup_contacts, which leaves the people in the person's contacts out of the Block wizard's cards: what the app reads. The same as Android's burner_cleanup_contacts_line, for a tablet and a computer too"
 source: "Your contacts’ email addresses are read on this device and never leave it."
-platforms:
+deprecated:
   - android
-  - apple
   - linux
   - windows
+platforms:
+  - apple
 table: Sidecar
 localizations:
   ar: "تُقرأ عناوين البريد الإلكتروني لجهات اتصالك على هذا الجهاز ولا تغادره أبدًا."

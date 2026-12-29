@@ -1,10 +1,10 @@
 description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a login, an action on a login: types the one-time code into the window that was in front."
 source: "Type code"
-platforms:
-  - windows
+deprecated:
   - linux
   - apple
-table: Sidecar
+platforms:
+  - windows
 localizations:
   ar: "كتابة الرمز"
   cs: "Napsat kód"

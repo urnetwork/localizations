@@ -1,12 +1,12 @@
 description: "Account > Storage, under where the network’s data lives: the network’s storage is on another device, which this one can’t join yet. Nothing is lost, and there is nothing to press."
 source: "This device keeps its own storage. It can’t join your network’s storage yet, so your other devices don’t show what you save here."
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - linux
   - site
-table: Sidecar
+platforms: []
 localizations:
   ar: "يحتفظ هذا الجهاز بتخزينه الخاص. لا يمكنه الانضمام إلى تخزين شبكتك بعد، لذا لا تعرض أجهزتك الأخرى ما تحفظه هنا."
   cs: "Toto zařízení má vlastní úložiště. K úložišti vaší sítě se zatím nemůže připojit, takže ostatní zařízení neukazují, co tu uložíte."

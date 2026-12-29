@@ -1,12 +1,12 @@
 description: "Account > Storage, under where the network’s data lives: this device had a storage of its own before its network had one, and nothing is lost. There is nothing to press."
 source: "This device keeps its own storage. Its files can’t move to your network’s storage yet, so your other devices don’t show them."
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - linux
   - site
-table: Sidecar
+platforms: []
 localizations:
   ar: "يحتفظ هذا الجهاز بتخزينه الخاص. لا يمكن نقل ملفاته إلى تخزين شبكتك بعد، لذا لا تعرضها أجهزتك الأخرى."
   cs: "Toto zařízení má vlastní úložiště. Jeho soubory se zatím nedají přesunout do úložiště vaší sítě, takže je ostatní zařízení neukazují."
