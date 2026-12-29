@@ -1,0 +1,14 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. A row: what was signed, a person’s own word that a new device is theirs. {device} is its name."
+source: "Confirm {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Confirm {device}"

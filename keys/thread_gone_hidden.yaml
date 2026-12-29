@@ -1,0 +1,14 @@
+description: "The thread of a session with an AI agent (T1 in DESIGN-UI.md). In place of a message’s text. {device}, a device that was removed since, erased it, and nobody can check that erasure. Beside it stands the thread’s own Erase."
+source: "Erased by {device}, not checked. The text is kept until you erase it for good."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Erased by {device}, not checked. The text is kept until you erase it for good."

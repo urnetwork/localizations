@@ -1,0 +1,10 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). The person chose calendar_add_over_device, and the server is one of the network’s own devices."
+source: "This server is in your own network, and is reached there."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "This server is in your own network, and is reached there."

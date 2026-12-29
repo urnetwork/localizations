@@ -1,7 +1,12 @@
-description: "The Tuning page under Settings > Models on ur.io/app (DESIGN-COMPUTE.md, 55.17): a tuning can’t be finished, or waits after an update. A button under this line sends what it measured to URnetwork support."
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.17): a tuning can’t be finished, or waits after an update. A button under this line sends what it measured to URnetwork support."
 source: "What it measured until then is kept, and you can send it."
 platforms:
   - site
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "ما قيس حتى ذلك الحين محفوظ، ويمكنك إرساله."
   de: "Was bis dahin gemessen wurde, bleibt erhalten, und du kannst es senden."

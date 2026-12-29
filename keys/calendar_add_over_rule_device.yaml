@@ -1,0 +1,10 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). The same as calendar_add_over_is_device, where the network’s rules and not the person chose it. It: the calendar’s traffic."
+source: "Your network’s rules send it over this device’s own connection. The calendar’s server sees its IP address."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "Your network’s rules send it over this device’s own connection. The calendar’s server sees its IP address."

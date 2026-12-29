@@ -1,0 +1,14 @@
+description: "A program is a written task that the person’s AI agents run again and again (T13, T14 in DESIGN-UI.md). A device that was removed since wrote its newest text, so the program is off until the person chooses a text. Under that title. {device} is the removed device’s name, or programs_removed_device."
+source: "{device} wrote its newest text and was removed since. Choose the text it goes on with."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} wrote its newest text and was removed since. Choose the text it goes on with."

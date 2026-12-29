@@ -1,0 +1,14 @@
+description: "A Team’s access rules (TM7 in DESIGN-UI.md): which roles reach which devices and ports. A card above the rules, on a device that was offline so long that it started again from a saved state. It: this device. {date} is the last day up to which it had checked every change."
+source: "It was offline for long, so it couldn’t check every change since {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "It was offline for long, so it couldn’t check every change since {date}."

@@ -1,0 +1,11 @@
+description: "Templates of programs, the plan of a new skill (T51 in DESIGN-UI.md). The person’s own task files teach it. Under those names. YAML is a file format; task and check are what such a file must have."
+source: "A task is a YAML file with a task and a check."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "A task is a YAML file with a task and a check."

@@ -1,0 +1,16 @@
+description: "A program is a written task that the person’s AI agents run again and again (T13, T14 in DESIGN-UI.md). A device that was removed since wrote its newest text, so the program is off until the person chooses a text. A row for each text it can go on with. {time} is a date and time, {device} the device that saved it."
+source: "Saved {time} on {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+  - name: device
+    type: string
+localizations:
+  en: "Saved {time} on {device}"

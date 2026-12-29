@@ -1,0 +1,14 @@
+description: "A warning line above every page of the desktop app. The same as readable_sign_in_extension, with the first {version} of the extension that keeps no sign-in."
+source: "The URnetwork extension in {browser} keeps your account’s sign-in where other programs can read it. Update it to version {version} or later and restart the browser, or remove it."
+platforms:
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: browser
+    type: string
+  - name: version
+    type: string
+localizations:
+  en: "The URnetwork extension in {browser} keeps your account’s sign-in where other programs can read it. Update it to version {version} or later and restart the browser, or remove it."

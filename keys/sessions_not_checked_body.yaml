@@ -1,0 +1,14 @@
+description: "The person’s sessions with their AI agents (T9, T10 in DESIGN-UI.md). Why a session can’t be continued. {device} is a device’s name, or programs_removed_device."
+source: "{device} wrote its last part and was removed before any of your devices had checked it. You can read and copy it."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "{device} wrote its last part and was removed before any of your devices had checked it. You can read and copy it."

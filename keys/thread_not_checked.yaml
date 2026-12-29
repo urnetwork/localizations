@@ -1,0 +1,14 @@
+description: "The thread of a session with an AI agent (T1 in DESIGN-UI.md). One line above the thread for each removed device that wrote a part of it that nobody had checked. {device} is its name."
+source: "Not checked: {device} was removed before any of your devices had read this. You can read and copy it, and it can’t go on from here."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Not checked: {device} was removed before any of your devices had read this. You can read and copy it, and it can’t go on from here."

@@ -1,0 +1,14 @@
+description: "A program’s page, in its list of the links it is shared at (T14 in DESIGN-UI.md), in place of programs_share_closed. {device} is a device’s name, or programs_removed_device."
+source: "Closed to everyone since {device} changed it, which was removed. Share the program again for a new link."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Closed to everyone since {device} changed it, which was removed. Share the program again for a new link."

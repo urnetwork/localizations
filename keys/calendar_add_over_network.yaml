@@ -1,0 +1,10 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). The first choice, chosen ahead: the calendar’s server is reached through URnetwork."
+source: "Through URnetwork"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "Through URnetwork"

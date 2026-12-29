@@ -1,0 +1,12 @@
+description: "A warning line above every page of the desktop app. The browser extension kept the sign-in and can’t erase it while it is turned off. {browser} is a browser’s name, or readable_sign_in_browser."
+source: "The URnetwork extension in {browser} is turned off, so it hasn’t erased your account’s sign-in, which other programs can read. Turn it on, or remove it."
+platforms:
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: browser
+    type: string
+localizations:
+  en: "The URnetwork extension in {browser} is turned off, so it hasn’t erased your account’s sign-in, which other programs can read. Turn it on, or remove it."

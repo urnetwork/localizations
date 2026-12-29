@@ -1,0 +1,16 @@
+description: "A program is a written task that the person’s AI agents run again and again (T13, T14 in DESIGN-UI.md). A device that was removed since wrote its newest text, so the program is off until the person chooses a text. Under the question, a line for each of the program’s agents whose model is paid by the person’s own plan at a provider. {agent} is the agent’s name in the program, {model} a model’s name."
+source: "{agent} uses {model}, on your own plan"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: agent
+    type: string
+  - name: model
+    type: string
+localizations:
+  en: "{agent} uses {model}, on your own plan"

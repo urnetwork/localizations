@@ -1,0 +1,16 @@
+description: "A Team’s access rules (TM7 in DESIGN-UI.md): which roles reach which devices and ports. A card above the rules, on a device that was offline so long that it started again from a saved state. Who signed the rules that it took. {name} is a person or a device, {date} a day."
+source: "Signed by {name}, {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  en: "Signed by {name}, {date}"

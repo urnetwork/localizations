@@ -1,0 +1,14 @@
+description: "The schedule of a program, a written task that AI agents run again and again (T18 in DESIGN-UI.md), in place of its next run. {device} is a device’s name, or programs_removed_device."
+source: "Off. {device} set it up and was removed since. Approve the schedule again to turn it on."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  en: "Off. {device} set it up and was removed since. Approve the schedule again to turn it on."

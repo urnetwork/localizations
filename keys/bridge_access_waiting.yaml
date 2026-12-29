@@ -1,0 +1,13 @@
+description: "Bridge, the page of one port of another device that the access rules keep this device from (BR4 in DESIGN-UI.md). The person can’t change the rules and asks for access instead. After it was sent. {time} is a time or a date. Their: of the people who decide."
+source: "Asked {time}. It waits for their answer."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Asked {time}. It waits for their answer."

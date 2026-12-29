@@ -1,0 +1,14 @@
+description: "The person’s sessions with their AI agents (T9, T10 in DESIGN-UI.md). The button under sessions_not_checked_last. {time} is the same date and time."
+source: "Continue from {time}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "Continue from {time}"

@@ -1,0 +1,14 @@
+description: "The person’s sessions with their AI agents (T9, T10 in DESIGN-UI.md). Under sessions_not_checked_body: where a new session can start instead. {time} is a date and time."
+source: "The last part that was checked is from {time}. A new session can start there. What came after it stays here to read."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  en: "The last part that was checked is from {time}. A new session can start there. What came after it stays here to read."

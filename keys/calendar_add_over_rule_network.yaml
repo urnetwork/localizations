@@ -1,0 +1,10 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). The person chose calendar_add_over_device, and the network’s rules don’t allow that. It: the calendar’s traffic."
+source: "Your network’s rules send it through URnetwork, so this device’s own connection isn’t used."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "Your network’s rules send it through URnetwork, so this device’s own connection isn’t used."

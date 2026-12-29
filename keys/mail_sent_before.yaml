@@ -1,0 +1,14 @@
+description: "Writing a mail. Send was pressed, and the same message went out before. {date} is a date and time."
+source: "Not sent now. This same message was sent on {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  en: "Not sent now. This same message was sent on {date}."

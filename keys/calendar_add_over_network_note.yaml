@@ -1,0 +1,10 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). Under calendar_add_over_network. An exit: a device in URnetwork through which traffic leaves."
+source: "The calendar’s server sees an exit’s IP address, not yours."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  en: "The calendar’s server sees an exit’s IP address, not yours."

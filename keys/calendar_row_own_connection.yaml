@@ -1,0 +1,11 @@
+description: "The person’s calendars that their AI agents may use (calendar_links_title). In a calendar’s row: it was added with calendar_add_over_device, which holds for each of the person’s devices."
+source: "Over each device’s own connection"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "Over each device’s own connection"

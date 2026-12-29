@@ -1,0 +1,11 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. Under the title."
+source: "This device joined a log that had been shortened. For these signed changes it can’t check whether they took effect, so the log’s own list decides. None of them gives anybody a role."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+localizations:
+  en: "This device joined a log that had been shortened. For these signed changes it can’t check whether they took effect, so the log’s own list decides. None of them gives anybody a role."
