@@ -3,6 +3,7 @@ source: "Use up to {count} letters, digits, spaces, dots, hyphens and underscore
 platforms:
   - windows
   - linux
+  - site
 placeholders:
   - name: count
     type: int
