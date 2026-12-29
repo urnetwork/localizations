@@ -2,8 +2,9 @@ description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a 
 source: "URnetwork can’t type into that window. Copy it instead."
 platforms:
   - windows
-  - linux
   - apple
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   en: "URnetwork can’t type into that window. Copy it instead."

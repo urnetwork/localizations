@@ -1,11 +1,12 @@
 description: "Settings > Automatic approvals: the check approved nothing yet"
 source: "Nothing was approved automatically."
 platforms:
-  - linux
   - android
   - windows
   - apple
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "لم يُوافق على أي شيء تلقائيًا."

@@ -2,8 +2,9 @@ description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a 
 source: "Type user name"
 platforms:
   - windows
-  - linux
   - apple
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   en: "Type user name"

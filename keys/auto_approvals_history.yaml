@@ -1,11 +1,12 @@
 description: "Settings > Automatic approvals: the title over what the check approved"
 source: "Approved automatically"
 platforms:
-  - linux
   - android
   - windows
   - apple
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "تمت الموافقة تلقائيًا"

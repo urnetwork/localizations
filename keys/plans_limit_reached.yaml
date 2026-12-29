@@ -3,9 +3,10 @@ source: "Limit reached"
 platforms:
   - android
   - windows
-  - linux
   - apple
   - site
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "تم بلوغ الحد"

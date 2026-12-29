@@ -1,11 +1,12 @@
 description: "Settings > Automatic approvals: how many the check approved today. {count} is the number"
 source: "Today: {count}"
 platforms:
-  - linux
   - android
   - windows
   - apple
   - site
+deprecated:
+  - linux
 table: Sidecar
 placeholders:
   - name: count

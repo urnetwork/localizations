@@ -2,8 +2,9 @@ description: "The desktop apps (Windows, Linux, Mac), Burner. Burner settings, u
 source: "Another program uses {shortcut}. Choose other keys."
 platforms:
   - windows
-  - linux
   - apple
+deprecated:
+  - linux
 table: Sidecar
 placeholders:
   - name: shortcut

@@ -3,8 +3,9 @@ source: "Connect Burner"
 platforms:
   - web
   - windows
-  - linux
   - apple
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   en: "Connect Burner"

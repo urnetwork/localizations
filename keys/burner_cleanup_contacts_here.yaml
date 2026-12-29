@@ -2,8 +2,10 @@ description: "Mail tools, under the row burner_cleanup_contacts, which leaves th
 source: "Your contacts’ email addresses are read on this device and never leave it."
 platforms:
   - apple
-  - linux
   - windows
+deprecated:
+  - android
+  - linux
 table: Sidecar
 localizations:
   en: "Your contacts’ email addresses are read on this device and never leave it."
