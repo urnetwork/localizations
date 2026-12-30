@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} إشعار أمان يحتاج إليك"
+    one: "إشعار أمان واحد يحتاج إليك"
+    two: "إشعارا أمان يحتاجان إليك"
+    few: "{count} إشعارات أمان تحتاج إليك"
+    many: "{count} إشعار أمان يحتاج إليك"
+    other: "{count} إشعار أمان يحتاج إليك"
+  cs:
+    one: "{count} bezpečnostní upozornění vyžaduje vaši pozornost"
+    few: "{count} bezpečnostní upozornění vyžadují vaši pozornost"
+    many: "{count} bezpečnostního upozornění vyžaduje vaši pozornost"
+    other: "{count} bezpečnostních upozornění vyžaduje vaši pozornost"
+  de:
+    one: "{count} Sicherheitshinweis braucht dich"
+    other: "{count} Sicherheitshinweise brauchen dich"
+  el:
+    one: "{count} ειδοποίηση ασφαλείας σας χρειάζεται"
+    other: "{count} ειδοποιήσεις ασφαλείας σας χρειάζονται"
   en:
     one: "{count} security notice needs you"
     other: "{count} security notices need you"
+  es:
+    one: "{count} aviso de seguridad necesita tu atención"
+    other: "{count} avisos de seguridad necesitan tu atención"
+  es-419:
+    one: "{count} aviso de seguridad necesita tu atención"
+    other: "{count} avisos de seguridad necesitan tu atención"
+  es-MX:
+    one: "{count} aviso de seguridad necesita tu atención"
+    other: "{count} avisos de seguridad necesitan tu atención"
+  fa:
+    one: "{count} اعلان امنیتی به شما نیاز دارد"
+    other: "{count} اعلان امنیتی به شما نیاز دارند"
+  fr:
+    one: "{count} avis de sécurité a besoin de vous"
+    other: "{count} avis de sécurité ont besoin de vous"
+  he:
+    one: "התראת אבטחה אחת זקוקה לכם"
+    two: "{count} התראות אבטחה זקוקות לכם"
+    many: "{count} התראות אבטחה זקוקות לכם"
+    other: "{count} התראות אבטחה זקוקות לכם"
+  hi:
+    one: "{count} सुरक्षा सूचना को आपकी ज़रूरत है"
+    other: "{count} सुरक्षा सूचनाओं को आपकी ज़रूरत है"
+  id:
+    other: "{count} pemberitahuan keamanan memerlukan Anda"
+  it:
+    one: "{count} avviso di sicurezza richiede la tua attenzione"
+    other: "{count} avvisi di sicurezza richiedono la tua attenzione"
+  ja:
+    other: "{count} 件のセキュリティ通知に対応が必要です"
+  ko:
+    other: "보안 알림 {count}건을 확인해야 합니다"
+  nl:
+    one: "{count} beveiligingsmelding heeft je nodig"
+    other: "{count} beveiligingsmeldingen hebben je nodig"
+  pl:
+    one: "{count} powiadomienie o bezpieczeństwie wymaga Twojej uwagi"
+    few: "{count} powiadomienia o bezpieczeństwie wymagają Twojej uwagi"
+    many: "{count} powiadomień o bezpieczeństwie wymaga Twojej uwagi"
+    other: "{count} powiadomienia o bezpieczeństwie wymaga Twojej uwagi"
+  pt:
+    one: "{count} aviso de segurança precisa de si"
+    other: "{count} avisos de segurança precisam de si"
+  pt-BR:
+    one: "{count} aviso de segurança precisa de você"
+    other: "{count} avisos de segurança precisam de você"
+  pt-PT:
+    one: "{count} aviso de segurança precisa de si"
+    other: "{count} avisos de segurança precisam de si"
+  ru:
+    one: "{count} уведомление о безопасности требует вашего внимания"
+    few: "{count} уведомления о безопасности требуют вашего внимания"
+    many: "{count} уведомлений о безопасности требуют вашего внимания"
+    other: "{count} уведомления о безопасности требуют вашего внимания"
+  sv:
+    one: "{count} säkerhetsmeddelande behöver dig"
+    other: "{count} säkerhetsmeddelanden behöver dig"
+  sw:
+    one: "Arifa {count} ya usalama inakuhitaji"
+    other: "Arifa {count} za usalama zinakuhitaji"
+  th:
+    other: "ประกาศความปลอดภัย {count} รายการต้องให้คุณจัดการ"
+  tr:
+    one: "{count} güvenlik bildirimi sizi bekliyor"
+    other: "{count} güvenlik bildirimi sizi bekliyor"
+  uk:
+    one: "{count} сповіщення про безпеку потребує вашої уваги"
+    few: "{count} сповіщення про безпеку потребують вашої уваги"
+    many: "{count} сповіщень про безпеку потребують вашої уваги"
+    other: "{count} сповіщення про безпеку потребують вашої уваги"
+  vi:
+    other: "{count} thông báo bảo mật cần bạn xử lý"
+  zh:
+    other: "{count} 条安全通知需要你处理"
+  zh-HK:
+    other: "{count} 項安全通知需要你處理"

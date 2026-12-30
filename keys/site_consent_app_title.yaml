@@ -6,4 +6,9 @@ placeholders:
   - name: app
     type: string
 localizations:
+  ar: "يريد {app} الاتصال"
+  de: "{app} möchte sich verbinden"
   en: "{app} wants to connect"
+  es: "{app} quiere conectarse"
+  ru: "{app} хочет подключиться"
+  zh: "{app} 想要连接"

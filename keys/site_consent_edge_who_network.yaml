@@ -6,4 +6,9 @@ placeholders:
   - name: network
     type: string
 localizations:
+  ar: "شبكتك {network}، من رصيد بياناتها."
+  de: "Dein Netzwerk {network}, aus seinem Datenguthaben."
   en: "Your network {network}, from its data balance."
+  es: "Tu red {network}, con su saldo de datos."
+  ru: "Ваша сеть {network}, из своего баланса данных."
+  zh: "你的网络 {network}，从其流量余额支付。"

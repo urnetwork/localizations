@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يمكن حجب {count} ملف"
+    one: "يمكن حجب ملف واحد"
+    two: "يمكن حجب ملفين"
+    few: "يمكن حجب {count} ملفات"
+    many: "يمكن حجب {count} ملفًا"
+    other: "يمكن حجب {count} ملف"
+  cs:
+    one: "{count} soubor lze skrýt"
+    few: "{count} soubory lze skrýt"
+    many: "{count} souboru lze skrýt"
+    other: "{count} souborů lze skrýt"
+  de:
+    one: "{count} Datei kann geschwärzt werden"
+    other: "{count} Dateien können geschwärzt werden"
+  el:
+    one: "Σε {count} αρχείο μπορεί να γίνει απόκρυψη"
+    other: "Σε {count} αρχεία μπορεί να γίνει απόκρυψη"
   en:
     one: "{count} file can be redacted"
     other: "{count} files can be redacted"
+  es:
+    one: "Se puede ocultar en {count} archivo"
+    other: "Se puede ocultar en {count} archivos"
+  es-419:
+    one: "Se puede ocultar en {count} archivo"
+    other: "Se puede ocultar en {count} archivos"
+  es-MX:
+    one: "Se puede ocultar en {count} archivo"
+    other: "Se puede ocultar en {count} archivos"
+  fa:
+    one: "{count} فایل قابل پنهان‌سازی است"
+    other: "{count} فایل قابل پنهان‌سازی است"
+  fr:
+    one: "{count} fichier peut être masqué"
+    other: "{count} fichiers peuvent être masqués"
+  he:
+    one: "אפשר להסתיר בקובץ אחד"
+    two: "אפשר להסתיר ב-{count} קבצים"
+    many: "אפשר להסתיר ב-{count} קבצים"
+    other: "אפשר להסתיר ב-{count} קבצים"
+  hi:
+    one: "{count} फ़ाइल में छिपाया जा सकता है"
+    other: "{count} फ़ाइलों में छिपाया जा सकता है"
+  id:
+    other: "{count} file dapat disamarkan"
+  it:
+    one: "Si può oscurare {count} file"
+    other: "Si possono oscurare {count} file"
+  ja:
+    other: "{count} 件のファイルをマスクできます"
+  ko:
+    other: "파일 {count}개를 가릴 수 있습니다"
+  nl:
+    one: "{count} bestand kan worden afgeschermd"
+    other: "{count} bestanden kunnen worden afgeschermd"
+  pl:
+    one: "W {count} pliku można ukryć wartość"
+    few: "W {count} plikach można ukryć wartość"
+    many: "W {count} plikach można ukryć wartość"
+    other: "W {count} pliku można ukryć wartość"
+  pt:
+    one: "{count} ficheiro pode ser ocultado"
+    other: "{count} ficheiros podem ser ocultados"
+  pt-BR:
+    one: "{count} arquivo pode ser ocultado"
+    other: "{count} arquivos podem ser ocultados"
+  pt-PT:
+    one: "{count} ficheiro pode ser ocultado"
+    other: "{count} ficheiros podem ser ocultados"
+  ru:
+    one: "Можно скрыть в {count} файле"
+    few: "Можно скрыть в {count} файлах"
+    many: "Можно скрыть в {count} файлах"
+    other: "Можно скрыть в {count} файлах"
+  sv:
+    one: "{count} fil kan maskeras"
+    other: "{count} filer kan maskeras"
+  sw:
+    one: "Faili {count} inaweza kufichwa"
+    other: "Faili {count} zinaweza kufichwa"
+  th:
+    other: "ปิดบังได้ {count} ไฟล์"
+  tr:
+    one: "{count} dosyada gizleme yapılabilir"
+    other: "{count} dosyada gizleme yapılabilir"
+  uk:
+    one: "Можна приховати в {count} файлі"
+    few: "Можна приховати в {count} файлах"
+    many: "Можна приховати в {count} файлах"
+    other: "Можна приховати в {count} файлах"
+  vi:
+    other: "{count} tệp che được"
+  zh:
+    other: "可遮盖 {count} 个文件"
+  zh-HK:
+    other: "{count} 個檔案可遮蓋"

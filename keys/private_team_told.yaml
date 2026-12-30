@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} إدخال في سجل الفريق يحتفظ بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوه، وكاتبه."
+    one: "إدخال واحد في سجل الفريق يحتفظ بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوه، وكاتبه."
+    two: "إدخالان في سجل الفريق يحتفظان بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوهما، وكاتباهما."
+    few: "{count} إدخالات في سجل الفريق تحتفظ بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوها، وكتّابها."
+    many: "{count} إدخالًا في سجل الفريق تحتفظ بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوها، وكتّابها."
+    other: "{count} إدخال في سجل الفريق تحتفظ بقيمة حجبتها. أُبلغ مالكوه ومشرفوه، الذين يمكنهم محوها، وكتّابها."
+  cs:
+    one: "{count} položka v záznamu týmu obsahuje hodnotu, kterou jste skryli. Vlastníci a správci, kteří ji mohou vymazat, i její autor o tom dostali zprávu."
+    few: "{count} položky v záznamu týmu obsahují hodnotu, kterou jste skryli. Vlastníci a správci, kteří je mohou vymazat, i jejich autoři o tom dostali zprávu."
+    many: "{count} položky v záznamu týmu obsahuje hodnotu, kterou jste skryli. Vlastníci a správci, kteří je mohou vymazat, i jejich autoři o tom dostali zprávu."
+    other: "{count} položek v záznamu týmu obsahuje hodnotu, kterou jste skryli. Vlastníci a správci, kteří je mohou vymazat, i jejich autoři o tom dostali zprávu."
+  de:
+    one: "{count} Eintrag im Verzeichnis des Teams enthält einen Wert, den du geschwärzt hast. Die Inhaber und Admins, die ihn löschen können, und sein Verfasser wurden informiert."
+    other: "{count} Einträge im Verzeichnis des Teams enthalten einen Wert, den du geschwärzt hast. Die Inhaber und Admins, die sie löschen können, und ihre Verfasser wurden informiert."
+  el:
+    one: "{count} καταχώριση του αρχείου της ομάδας περιέχει τιμή που αποκρύψατε. Ενημερώθηκαν οι Ιδιοκτήτες και οι Διαχειριστές, που μπορούν να τη διαγράψουν, και ο συντάκτης της."
+    other: "{count} καταχωρίσεις του αρχείου της ομάδας περιέχουν τιμή που αποκρύψατε. Ενημερώθηκαν οι Ιδιοκτήτες και οι Διαχειριστές, που μπορούν να τις διαγράψουν, και οι συντάκτες τους."
   en:
     one: "{count} entry of the Team’s record holds a value you redacted. Its Owners and Admins, who can erase it, and its author were told."
     other: "{count} entries of the Team’s record hold a value you redacted. Its Owners and Admins, who can erase them, and their authors were told."
+  es:
+    one: "{count} entrada del registro del equipo contiene un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarla, y a su autor."
+    other: "{count} entradas del registro del equipo contienen un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarlas, y a sus autores."
+  es-419:
+    one: "{count} entrada del registro del equipo contiene un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarla, y a su autor."
+    other: "{count} entradas del registro del equipo contienen un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarlas, y a sus autores."
+  es-MX:
+    one: "{count} entrada del registro del equipo contiene un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarla, y a su autor."
+    other: "{count} entradas del registro del equipo contienen un valor que ocultaste. Se ha avisado a sus propietarios y administradores, que pueden borrarlas, y a sus autores."
+  fa:
+    one: "{count} مورد از سابقهٔ تیم مقداری دارد که پنهان کرده‌اید. به مالکان و مدیران آن، که می‌توانند پاکش کنند، و نویسنده‌اش خبر داده شد."
+    other: "{count} مورد از سابقهٔ تیم مقداری دارند که پنهان کرده‌اید. به مالکان و مدیران آن، که می‌توانند پاکشان کنند، و نویسندگانشان خبر داده شد."
+  fr:
+    one: "{count} entrée du registre de l’équipe contient une valeur que vous avez masquée. Ses propriétaires et administrateurs, qui peuvent l’effacer, et son auteur ont été informés."
+    other: "{count} entrées du registre de l’équipe contiennent une valeur que vous avez masquée. Ses propriétaires et administrateurs, qui peuvent les effacer, et leurs auteurs ont été informés."
+  he:
+    one: "רשומה אחת ברישום של הצוות מכילה ערך שהסתרתם. הבעלים והמנהלים שלו, שיכולים למחוק אותה, והכותב שלה קיבלו הודעה."
+    two: "{count} רשומות ברישום של הצוות מכילות ערך שהסתרתם. הבעלים והמנהלים שלו, שיכולים למחוק אותן, והכותבים שלהן קיבלו הודעה."
+    many: "{count} רשומות ברישום של הצוות מכילות ערך שהסתרתם. הבעלים והמנהלים שלו, שיכולים למחוק אותן, והכותבים שלהן קיבלו הודעה."
+    other: "{count} רשומות ברישום של הצוות מכילות ערך שהסתרתם. הבעלים והמנהלים שלו, שיכולים למחוק אותן, והכותבים שלהן קיבלו הודעה."
+  hi:
+    one: "टीम के रिकॉर्ड की {count} प्रविष्टि में आपका छिपाया हुआ मान है। उसके मालिकों और व्यवस्थापकों को, जो इसे मिटा सकते हैं, और उसके लेखक को बताया गया।"
+    other: "टीम के रिकॉर्ड की {count} प्रविष्टियों में आपका छिपाया हुआ मान है। उसके मालिकों और व्यवस्थापकों को, जो उन्हें मिटा सकते हैं, और उनके लेखकों को बताया गया।"
+  id:
+    other: "{count} entri catatan tim menyimpan nilai yang Anda samarkan. Pemilik dan Adminnya, yang dapat menghapusnya, dan penulisnya sudah diberi tahu."
+  it:
+    one: "{count} voce del registro del team contiene un valore che hai oscurato. I suoi proprietari e amministratori, che possono cancellarla, e il suo autore sono stati avvisati."
+    other: "{count} voci del registro del team contengono un valore che hai oscurato. I suoi proprietari e amministratori, che possono cancellarle, e i loro autori sono stati avvisati."
+  ja:
+    other: "チームの記録の {count} 件の項目に、あなたがマスクした値が含まれています。消去できるオーナーと管理者、および作成者に通知しました。"
+  ko:
+    other: "팀 기록 항목 {count}개에 내가 가린 값이 들어 있습니다. 지울 수 있는 소유자와 관리자, 그리고 작성자에게 알렸습니다."
+  nl:
+    one: "{count} vermelding in het register van het team bevat een waarde die je hebt afgeschermd. De eigenaren en beheerders, die haar kunnen wissen, en de auteur ervan zijn ingelicht."
+    other: "{count} vermeldingen in het register van het team bevatten een waarde die je hebt afgeschermd. De eigenaren en beheerders, die ze kunnen wissen, en de auteurs ervan zijn ingelicht."
+  pl:
+    one: "{count} wpis w rejestrze zespołu zawiera ukrytą przez Ciebie wartość. Powiadomiono właścicieli i administratorów, którzy mogą go wymazać, oraz jego autora."
+    few: "{count} wpisy w rejestrze zespołu zawierają ukrytą przez Ciebie wartość. Powiadomiono właścicieli i administratorów, którzy mogą je wymazać, oraz ich autorów."
+    many: "{count} wpisów w rejestrze zespołu zawiera ukrytą przez Ciebie wartość. Powiadomiono właścicieli i administratorów, którzy mogą je wymazać, oraz ich autorów."
+    other: "{count} wpisu w rejestrze zespołu zawiera ukrytą przez Ciebie wartość. Powiadomiono właścicieli i administratorów, którzy mogą je wymazać, oraz ich autorów."
+  pt:
+    one: "{count} entrada do registo do Team contém um valor que ocultou. Os Proprietários e Administradores, que a podem apagar, e o autor foram avisados."
+    other: "{count} entradas do registo do Team contêm um valor que ocultou. Os Proprietários e Administradores, que as podem apagar, e os autores foram avisados."
+  pt-BR:
+    one: "{count} entrada do registro do Team contém um valor que você ocultou. Os Proprietários e Administradores, que podem apagá-la, e o autor foram avisados."
+    other: "{count} entradas do registro do Team contêm um valor que você ocultou. Os Proprietários e Administradores, que podem apagá-las, e os autores foram avisados."
+  pt-PT:
+    one: "{count} entrada do registo do Team contém um valor que ocultou. Os Proprietários e Administradores, que a podem apagar, e o autor foram avisados."
+    other: "{count} entradas do registo do Team contêm um valor que ocultou. Os Proprietários e Administradores, que as podem apagar, e os autores foram avisados."
+  ru:
+    one: "{count} запись команды содержит скрытое вами значение. Об этом сообщено Владельцам и Администраторам, которые могут её стереть, и её автору."
+    few: "{count} записи команды содержат скрытое вами значение. Об этом сообщено Владельцам и Администраторам, которые могут их стереть, и их авторам."
+    many: "{count} записей команды содержат скрытое вами значение. Об этом сообщено Владельцам и Администраторам, которые могут их стереть, и их авторам."
+    other: "{count} записи команды содержат скрытое вами значение. Об этом сообщено Владельцам и Администраторам, которые могут их стереть, и их авторам."
+  sv:
+    one: "{count} post i teamets logg innehåller ett värde som du har maskerat. Teamets ägare och administratörer, som kan radera den, och dess författare har meddelats."
+    other: "{count} poster i teamets logg innehåller ett värde som du har maskerat. Teamets ägare och administratörer, som kan radera dem, och deras författare har meddelats."
+  sw:
+    one: "Ingizo {count} la rekodi ya Timu lina thamani uliyoificha. Wamiliki na Wasimamizi wake, wanaoweza kulifuta, na mwandishi wake waliarifiwa."
+    other: "Maingizo {count} ya rekodi ya Timu yana thamani uliyoificha. Wamiliki na Wasimamizi wake, wanaoweza kuyafuta, na waandishi wake waliarifiwa."
+  th:
+    other: "ประวัติบันทึกของทีม {count} รายการมีค่าที่คุณปิดบังไว้ เจ้าของและผู้ดูแลระบบของทีมซึ่งลบได้ และผู้เขียน ได้รับแจ้งแล้ว"
+  tr:
+    one: "Ekip kaydındaki {count} girdi gizlediğiniz bir değeri tutuyor. Onu silebilen Sahipler ve Yöneticiler ile yazarı bilgilendirildi."
+    other: "Ekip kaydındaki {count} girdi gizlediğiniz bir değeri tutuyor. Onları silebilen Sahipler ve Yöneticiler ile yazarları bilgilendirildi."
+  uk:
+    one: "{count} запис команди містить приховане вами значення. Про це повідомлено Власників та Адміністраторів, які можуть його стерти, і його автора."
+    few: "{count} записи команди містять приховане вами значення. Про це повідомлено Власників та Адміністраторів, які можуть їх стерти, і їхніх авторів."
+    many: "{count} записів команди містять приховане вами значення. Про це повідомлено Власників та Адміністраторів, які можуть їх стерти, і їхніх авторів."
+    other: "{count} запису команди містять приховане вами значення. Про це повідомлено Власників та Адміністраторів, які можуть їх стерти, і їхніх авторів."
+  vi:
+    other: "{count} mục trong hồ sơ của Team chứa giá trị bạn đã che. Chủ sở hữu và Quản trị viên, người xóa được chúng, và tác giả của chúng đã được báo."
+  zh:
+    other: "团队记录中有 {count} 条条目含有你已遮盖的值。可以清除它们的所有者和管理员以及其作者已获告知。"
+  zh-HK:
+    other: "團隊記錄中有 {count} 項含有你已遮蓋的值。可清除它們的擁有人和管理員以及其作者已獲告知。"

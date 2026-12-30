@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} إدخال منه محي بالفعل."
+    one: "إدخال واحد منه محي بالفعل."
+    two: "إدخالان منه محيا بالفعل."
+    few: "{count} إدخالات منه محيت بالفعل."
+    many: "{count} إدخالًا منه محي بالفعل."
+    other: "{count} إدخال منه محي بالفعل."
+  cs:
+    one: "{count} jeho položka už je vymazaná."
+    few: "{count} jeho položky už jsou vymazané."
+    many: "{count} jeho položky už je vymazáno."
+    other: "{count} jeho položek už je vymazáno."
+  de:
+    one: "{count} Eintrag davon ist schon gelöscht."
+    other: "{count} Einträge davon sind schon gelöscht."
+  el:
+    one: "{count} καταχώρισή του έχει ήδη διαγραφεί."
+    other: "{count} καταχωρίσεις του έχουν ήδη διαγραφεί."
   en:
     one: "{count} entry of it is erased already."
     other: "{count} entries of it are erased already."
+  es:
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
+  es-419:
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
+  es-MX:
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
+  fa:
+    one: "{count} مورد از آن از پیش پاک شده است."
+    other: "{count} مورد از آن از پیش پاک شده‌اند."
+  fr:
+    one: "{count} entrée en est déjà effacée."
+    other: "{count} entrées en sont déjà effacées."
+  he:
+    one: "רשומה אחת ממנו כבר נמחקה."
+    two: "{count} רשומות ממנו כבר נמחקו."
+    many: "{count} רשומות ממנו כבר נמחקו."
+    other: "{count} רשומות ממנו כבר נמחקו."
+  hi:
+    one: "इसकी {count} प्रविष्टि पहले ही मिटाई जा चुकी है।"
+    other: "इसकी {count} प्रविष्टियाँ पहले ही मिटाई जा चुकी हैं।"
+  id:
+    other: "{count} entri darinya sudah dihapus."
+  it:
+    one: "{count} sua voce è già cancellata."
+    other: "{count} sue voci sono già cancellate."
+  ja:
+    other: "そのうち {count} 件はすでに消去されています。"
+  ko:
+    other: "그중 {count}개는 이미 지워졌습니다."
+  nl:
+    one: "{count} vermelding ervan is al gewist."
+    other: "{count} vermeldingen ervan zijn al gewist."
+  pl:
+    one: "{count} jego wpis jest już wymazany."
+    few: "{count} jego wpisy są już wymazane."
+    many: "{count} jego wpisów jest już wymazanych."
+    other: "{count} jego wpisu jest już wymazane."
+  pt:
+    one: "{count} entrada já está apagada."
+    other: "{count} entradas já estão apagadas."
+  pt-BR:
+    one: "{count} entrada dele já está apagada."
+    other: "{count} entradas dele já estão apagadas."
+  pt-PT:
+    one: "{count} entrada já está apagada."
+    other: "{count} entradas já estão apagadas."
+  ru:
+    one: "{count} запись из этого уже стёрта."
+    few: "{count} записи из этого уже стёрты."
+    many: "{count} записей из этого уже стёрты."
+    other: "{count} записи из этого уже стёрты."
+  sv:
+    one: "{count} post i den är redan raderad."
+    other: "{count} poster i den är redan raderade."
+  sw:
+    one: "Ingizo {count} lake tayari limefutwa."
+    other: "Maingizo {count} yake tayari yamefutwa."
+  th:
+    other: "รายการของสิ่งนี้ {count} รายการถูกลบไปแล้ว"
+  tr:
+    one: "Bunun {count} girdisi zaten silindi."
+    other: "Bunun {count} girdisi zaten silindi."
+  uk:
+    one: "{count} запис із цього вже стерто."
+    few: "{count} записи з цього вже стерто."
+    many: "{count} записів із цього вже стерто."
+    other: "{count} запису з цього вже стерто."
+  vi:
+    other: "{count} mục của nó đã bị xóa từ trước."
+  zh:
+    other: "其中 {count} 个条目已经清除。"
+  zh-HK:
+    other: "其中 {count} 個項目已經清除。"

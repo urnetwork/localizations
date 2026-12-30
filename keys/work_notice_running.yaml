@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} جلسة مستمرة"
+    one: "جلسة واحدة مستمرة"
+    two: "جلستان مستمرتان"
+    few: "{count} جلسات مستمرة"
+    many: "{count} جلسة مستمرة"
+    other: "{count} جلسة مستمرة"
+  cs:
+    one: "{count} relace pokračuje"
+    few: "{count} relace pokračují"
+    many: "{count} relace pokračuje"
+    other: "{count} relací pokračuje"
+  de:
+    one: "{count} Sitzung läuft weiter"
+    other: "{count} Sitzungen laufen weiter"
+  el:
+    one: "{count} συνεδρία συνεχίζεται"
+    other: "{count} συνεδρίες συνεχίζονται"
   en:
     one: "{count} session goes on"
     other: "{count} sessions go on"
+  es:
+    one: "{count} sesión continúa"
+    other: "{count} sesiones continúan"
+  es-419:
+    one: "{count} sesión continúa"
+    other: "{count} sesiones continúan"
+  es-MX:
+    one: "{count} sesión continúa"
+    other: "{count} sesiones continúan"
+  fa:
+    one: "{count} نشست ادامه دارد"
+    other: "{count} نشست ادامه دارند"
+  fr:
+    one: "{count} session continue"
+    other: "{count} sessions continuent"
+  he:
+    one: "סשן אחד נמשך"
+    two: "{count} סשנים נמשכים"
+    many: "{count} סשנים נמשכים"
+    other: "{count} סשנים נמשכים"
+  hi:
+    one: "{count} सत्र जारी है"
+    other: "{count} सत्र जारी हैं"
+  id:
+    other: "{count} sesi berlanjut"
+  it:
+    one: "{count} sessione prosegue"
+    other: "{count} sessioni proseguono"
+  ja:
+    other: "{count} 件のセッションが進行中"
+  ko:
+    other: "세션 {count}개가 계속 진행 중"
+  nl:
+    one: "{count} sessie gaat door"
+    other: "{count} sessies gaan door"
+  pl:
+    one: "{count} sesja trwa dalej"
+    few: "{count} sesje trwają dalej"
+    many: "{count} sesji trwa dalej"
+    other: "{count} sesji trwa dalej"
+  pt:
+    one: "{count} sessão continua"
+    other: "{count} sessões continuam"
+  pt-BR:
+    one: "{count} sessão continua"
+    other: "{count} sessões continuam"
+  pt-PT:
+    one: "{count} sessão continua"
+    other: "{count} sessões continuam"
+  ru:
+    one: "Продолжается {count} сеанс"
+    few: "Продолжаются {count} сеанса"
+    many: "Продолжаются {count} сеансов"
+    other: "Продолжаются {count} сеанса"
+  sv:
+    one: "{count} session fortsätter"
+    other: "{count} sessioner fortsätter"
+  sw:
+    one: "Kipindi {count} kinaendelea"
+    other: "Vipindi {count} vinaendelea"
+  th:
+    other: "{count} เซสชันกำลังทำต่อ"
+  tr:
+    one: "{count} oturum devam ediyor"
+    other: "{count} oturum devam ediyor"
+  uk:
+    one: "Триває {count} сеанс"
+    few: "Тривають {count} сеанси"
+    many: "Тривають {count} сеансів"
+    other: "Тривають {count} сеансу"
+  vi:
+    other: "{count} phiên đang tiếp tục"
+  zh:
+    other: "{count} 个会话继续进行"
+  zh-HK:
+    other: "{count} 個工作階段繼續進行"

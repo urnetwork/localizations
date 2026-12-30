@@ -8,4 +8,9 @@ placeholders:
   - name: count
     type: int
 localizations:
+  ar: "الصفحة {number} من {count}"
+  de: "Seite {number} von {count}"
   en: "Page {number} of {count}"
+  es: "Página {number} de {count}"
+  ru: "Страница {number} из {count}"
+  zh: "第 {number} 页，共 {count} 页"

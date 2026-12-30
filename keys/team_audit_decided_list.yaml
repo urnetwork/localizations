@@ -1,0 +1,45 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. In a row: whose signed list decides, and when it was signed. {name} is a person or a device, {date} a day."
+source: "The list: {name}, {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "القائمة: {name}، {date}"
+  cs: "Seznam: {name}, {date}"
+  de: "Die Liste: {name}, {date}"
+  el: "Η λίστα: {name}, {date}"
+  en: "The list: {name}, {date}"
+  es: "La lista: {name}, {date}"
+  es-419: "La lista: {name}, {date}"
+  es-MX: "La lista: {name}, {date}"
+  fa: "فهرست: {name}، {date}"
+  fr: "La liste : {name}, {date}"
+  he: "הרשימה: {name}, {date}"
+  hi: "सूची: {name}, {date}"
+  id: "Daftarnya: {name}, {date}"
+  it: "L’elenco: {name}, {date}"
+  ja: "一覧: {name}、{date}"
+  ko: "목록: {name}, {date}"
+  nl: "De lijst: {name}, {date}"
+  pl: "Lista: {name}, {date}"
+  pt: "A lista: {name}, {date}"
+  pt-BR: "A lista: {name}, {date}"
+  pt-PT: "A lista: {name}, {date}"
+  ru: "Список: {name}, {date}"
+  sv: "Listan: {name}, {date}"
+  sw: "Orodha: {name}, {date}"
+  th: "รายการ: {name}, {date}"
+  tr: "Liste: {name}, {date}"
+  uk: "Список: {name}, {date}"
+  vi: "Danh sách: {name}, {date}"
+  zh: "列表：{name}，{date}"
+  zh-HK: "清單：{name}，{date}"

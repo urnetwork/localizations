@@ -1,0 +1,43 @@
+description: "The person’s sessions with their AI agents (T9, T10 in DESIGN-UI.md). Under sessions_not_checked_body: where a new session can start instead. {time} is a date and time."
+source: "The last part that was checked is from {time}. A new session can start there. What came after it stays here to read."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "آخر جزء جرى التحقق منه من {time}. يمكن أن تبدأ جلسة جديدة هناك. أما ما جاء بعده فيبقى هنا للقراءة."
+  cs: "Poslední zkontrolovaná část je z {time}. Odtud může začít nová relace. To, co přišlo potom, tu zůstává ke čtení."
+  de: "Der letzte geprüfte Teil stammt von {time}. Dort kann eine neue Sitzung beginnen. Was danach kam, bleibt hier zum Lesen."
+  el: "Το τελευταίο μέρος που ελέγχθηκε είναι από {time}. Μια νέα συνεδρία μπορεί να ξεκινήσει από εκεί. Ό,τι ήρθε μετά μένει εδώ για ανάγνωση."
+  en: "The last part that was checked is from {time}. A new session can start there. What came after it stays here to read."
+  es: "La última parte comprobada es de {time}. Una sesión nueva puede empezar ahí. Lo que vino después se queda aquí para leerlo."
+  es-419: "La última parte comprobada es de {time}. Una sesión nueva puede empezar ahí. Lo que vino después se queda aquí para leerlo."
+  es-MX: "La última parte comprobada es de {time}. Una sesión nueva puede empezar ahí. Lo que vino después se queda aquí para leerlo."
+  fa: "آخرین بخش بررسی‌شده مربوط به {time} است. نشست تازه‌ای می‌تواند از آنجا شروع شود. آنچه پس از آن آمده برای خواندن اینجا می‌ماند."
+  fr: "La dernière partie contrôlée date de {time}. Une nouvelle session peut commencer là. Ce qui est venu après reste lisible ici."
+  he: "החלק האחרון שנבדק הוא מ-{time}. סשן חדש יכול להתחיל משם. מה שבא אחריו נשאר כאן לקריאה."
+  hi: "जाँचा गया आखिरी हिस्सा {time} का है। नया सत्र वहाँ से शुरू हो सकता है। उसके बाद जो आया, वह पढ़ने के लिए यहीं रहता है।"
+  id: "Bagian terakhir yang diperiksa berasal dari {time}. Sesi baru dapat dimulai dari sana. Yang datang sesudahnya tetap di sini untuk dibaca."
+  it: "L’ultima parte controllata è delle {time}. Una nuova sessione può iniziare da lì. Ciò che è venuto dopo resta qui da leggere."
+  ja: "最後に確認された部分は {time} のものです。そこから新しいセッションを開始できます。それより後の内容はここに残り、読めます。"
+  ko: "마지막으로 확인된 부분은 {time}의 것입니다. 거기에서 새 세션을 시작할 수 있습니다. 그 이후의 내용은 여기에 남아 읽을 수 있습니다."
+  nl: "Het laatste gecontroleerde deel is van {time}. Daar kan een nieuwe sessie beginnen. Wat erna kwam, blijft hier te lezen."
+  pl: "Ostatnia sprawdzona część pochodzi z {time}. Od tego miejsca może zacząć się nowa sesja. To, co było później, zostaje tutaj do czytania."
+  pt: "A última parte verificada é das {time}. Uma nova sessão pode começar aí. O que veio depois fica aqui para ler."
+  pt-BR: "A última parte verificada é de {time}. Uma nova sessão pode começar ali. O que veio depois fica aqui para leitura."
+  pt-PT: "A última parte verificada é das {time}. Uma nova sessão pode começar aí. O que veio depois fica aqui para ler."
+  ru: "Последняя проверенная часть относится к {time}. С этого места можно начать новый сеанс. То, что было после, остаётся здесь для чтения."
+  sv: "Den senaste kontrollerade delen är från {time}. En ny session kan börja där. Det som kom efter finns kvar här att läsa."
+  sw: "Sehemu ya mwisho iliyokaguliwa ni ya {time}. Kipindi kipya kinaweza kuanzia hapo. Kilichokuja baada yake kinabaki hapa kusomwa."
+  th: "ส่วนล่าสุดที่ตรวจแล้วมาจาก {time} เซสชันใหม่เริ่มจากตรงนั้นได้ สิ่งที่มาหลังจากนั้นยังอยู่ที่นี่ให้อ่าน"
+  tr: "Denetlenen son bölüm {time} zamanından. Yeni bir oturum oradan başlayabilir. Ondan sonra gelenler okunmak üzere burada kalır."
+  uk: "Остання перевірена частина стосується {time}. З цього місця можна почати новий сеанс. Те, що було після, залишається тут для читання."
+  vi: "Phần cuối đã được kiểm tra là từ {time}. Phiên mới có thể bắt đầu từ đó. Những gì sau đó vẫn ở đây để đọc."
+  zh: "最后一个已检查部分的时间是 {time}。可以从那里开始新会话。其后的内容保留在此供阅读。"
+  zh-HK: "最後一個已檢查部分的時間是 {time}。可由該處開始新的工作階段。其後的內容保留在這裡供閱讀。"

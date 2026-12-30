@@ -9,6 +9,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "حُجبت في {count} موضع"
+    one: "حُجبت في موضع واحد"
+    two: "حُجبت في موضعين"
+    few: "حُجبت في {count} مواضع"
+    many: "حُجبت في {count} موضعًا"
+    other: "حُجبت في {count} موضع"
+  cs:
+    one: "Skryto na {count} místě"
+    few: "Skryto na {count} místech"
+    many: "Skryto na {count} místa"
+    other: "Skryto na {count} místech"
+  de:
+    one: "An {count} Stelle geschwärzt"
+    other: "An {count} Stellen geschwärzt"
+  el:
+    one: "Έγινε απόκρυψη σε {count} σημείο"
+    other: "Έγινε απόκρυψη σε {count} σημεία"
   en:
     one: "Redacted in {count} place"
     other: "Redacted in {count} places"
+  es:
+    one: "Oculto en {count} sitio"
+    other: "Oculto en {count} sitios"
+  es-419:
+    one: "Oculto en {count} sitio"
+    other: "Oculto en {count} sitios"
+  es-MX:
+    one: "Oculto en {count} sitio"
+    other: "Oculto en {count} sitios"
+  fa:
+    one: "در {count} جا پنهان شد"
+    other: "در {count} جا پنهان شد"
+  fr:
+    one: "Masqué à {count} endroit"
+    other: "Masqué à {count} endroits"
+  he:
+    one: "הוסתר במקום אחד"
+    two: "הוסתר ב-{count} מקומות"
+    many: "הוסתר ב-{count} מקומות"
+    other: "הוסתר ב-{count} מקומות"
+  hi:
+    one: "{count} जगह पर छिपाया गया"
+    other: "{count} जगहों पर छिपाया गया"
+  id:
+    other: "Disamarkan di {count} tempat"
+  it:
+    one: "Oscurato in {count} punto"
+    other: "Oscurato in {count} punti"
+  ja:
+    other: "{count} か所をマスクしました"
+  ko:
+    other: "{count}곳을 가렸습니다"
+  nl:
+    one: "Op {count} plaats afgeschermd"
+    other: "Op {count} plaatsen afgeschermd"
+  pl:
+    one: "Ukryto w {count} miejscu"
+    few: "Ukryto w {count} miejscach"
+    many: "Ukryto w {count} miejscach"
+    other: "Ukryto w {count} miejsca"
+  pt:
+    one: "Ocultado em {count} sítio"
+    other: "Ocultado em {count} sítios"
+  pt-BR:
+    one: "Ocultado em {count} lugar"
+    other: "Ocultado em {count} lugares"
+  pt-PT:
+    one: "Ocultado em {count} sítio"
+    other: "Ocultado em {count} sítios"
+  ru:
+    one: "Скрыто в {count} месте"
+    few: "Скрыто в {count} местах"
+    many: "Скрыто в {count} местах"
+    other: "Скрыто в {count} местах"
+  sv:
+    one: "Maskerat på {count} ställe"
+    other: "Maskerat på {count} ställen"
+  sw:
+    one: "Imefichwa mahali {count}"
+    other: "Imefichwa mahali {count}"
+  th:
+    other: "ปิดบังแล้ว {count} ตำแหน่ง"
+  tr:
+    one: "{count} yerde gizlendi"
+    other: "{count} yerde gizlendi"
+  uk:
+    one: "Приховано в {count} місці"
+    few: "Приховано в {count} місцях"
+    many: "Приховано в {count} місцях"
+    other: "Приховано в {count} місцях"
+  vi:
+    other: "Đã che ở {count} chỗ"
+  zh:
+    other: "已在 {count} 处遮盖"
+  zh-HK:
+    other: "已在 {count} 處遮蓋"

@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} ملف أو مخرَج طويل"
+    one: "ملف أو مخرَج طويل واحد"
+    two: "ملفان أو مخرَجان طويلان"
+    few: "{count} ملفات ومخرجات طويلة"
+    many: "{count} ملفًا ومخرَجًا طويلًا"
+    other: "{count} ملف ومخرَج طويل"
+  cs:
+    one: "{count} soubor nebo dlouhý výstup"
+    few: "{count} soubory a dlouhé výstupy"
+    many: "{count} souboru a dlouhého výstupu"
+    other: "{count} souborů a dlouhých výstupů"
+  de:
+    one: "{count} Datei oder lange Ausgabe"
+    other: "{count} Dateien und lange Ausgaben"
+  el:
+    one: "{count} αρχείο ή μεγάλη έξοδος"
+    other: "{count} αρχεία και μεγάλες έξοδοι"
   en:
     one: "{count} file or long output"
     other: "{count} files and long outputs"
+  es:
+    one: "{count} archivo o salida larga"
+    other: "{count} archivos y salidas largas"
+  es-419:
+    one: "{count} archivo o salida larga"
+    other: "{count} archivos y salidas largas"
+  es-MX:
+    one: "{count} archivo o salida larga"
+    other: "{count} archivos y salidas largas"
+  fa:
+    one: "{count} فایل یا خروجی بلند"
+    other: "{count} فایل و خروجی بلند"
+  fr:
+    one: "{count} fichier ou longue sortie"
+    other: "{count} fichiers et longues sorties"
+  he:
+    one: "קובץ או פלט ארוך אחד"
+    two: "{count} קבצים ופלטים ארוכים"
+    many: "{count} קבצים ופלטים ארוכים"
+    other: "{count} קבצים ופלטים ארוכים"
+  hi:
+    one: "{count} फ़ाइल या लंबा आउटपुट"
+    other: "{count} फ़ाइलें और लंबे आउटपुट"
+  id:
+    other: "{count} file dan keluaran panjang"
+  it:
+    one: "{count} file o output lungo"
+    other: "{count} file e output lunghi"
+  ja:
+    other: "{count} 件のファイルと長い出力"
+  ko:
+    other: "파일 및 긴 출력 {count}개"
+  nl:
+    one: "{count} bestand of lange uitvoer"
+    other: "{count} bestanden en lange uitvoer"
+  pl:
+    one: "{count} plik lub długi wynik"
+    few: "{count} pliki i długie wyniki"
+    many: "{count} plików i długich wyników"
+    other: "{count} pliku i długiego wyniku"
+  pt:
+    one: "{count} ficheiro ou saída longa"
+    other: "{count} ficheiros e saídas longas"
+  pt-BR:
+    one: "{count} arquivo ou saída longa"
+    other: "{count} arquivos e saídas longas"
+  pt-PT:
+    one: "{count} ficheiro ou saída longa"
+    other: "{count} ficheiros e saídas longas"
+  ru:
+    one: "{count} файл или длинный вывод"
+    few: "{count} файла и длинных вывода"
+    many: "{count} файлов и длинных выводов"
+    other: "{count} файла и длинных вывода"
+  sv:
+    one: "{count} fil eller lång utdata"
+    other: "{count} filer och långa utdata"
+  sw:
+    one: "Faili au matokeo marefu {count}"
+    other: "Faili na matokeo marefu {count}"
+  th:
+    other: "ไฟล์และผลลัพธ์ยาว {count} รายการ"
+  tr:
+    one: "{count} dosya veya uzun çıktı"
+    other: "{count} dosya ve uzun çıktı"
+  uk:
+    one: "{count} файл або довгий вивід"
+    few: "{count} файли та довгі виводи"
+    many: "{count} файлів та довгих виводів"
+    other: "{count} файлу та довгих виводів"
+  vi:
+    other: "{count} tệp và đầu ra dài"
+  zh:
+    other: "{count} 个文件和长输出"
+  zh-HK:
+    other: "{count} 個檔案和長輸出"

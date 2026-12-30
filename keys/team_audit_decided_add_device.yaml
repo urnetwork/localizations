@@ -1,0 +1,43 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. A row: what was signed. {device} is a device’s name."
+source: "Add {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "إضافة {device}"
+  cs: "Přidat {device}"
+  de: "{device} hinzufügen"
+  el: "Προσθήκη {device}"
+  en: "Add {device}"
+  es: "Añadir {device}"
+  es-419: "Agregar {device}"
+  es-MX: "Agregar {device}"
+  fa: "افزودن {device}"
+  fr: "Ajouter {device}"
+  he: "הוספת {device}"
+  hi: "{device} जोड़ें"
+  id: "Tambahkan {device}"
+  it: "Aggiungi {device}"
+  ja: "{device} を追加"
+  ko: "{device} 추가"
+  nl: "{device} toevoegen"
+  pl: "Dodaj {device}"
+  pt: "Adicionar {device}"
+  pt-BR: "Adicionar {device}"
+  pt-PT: "Adicionar {device}"
+  ru: "Добавить {device}"
+  sv: "Lägg till {device}"
+  sw: "Ongeza {device}"
+  th: "เพิ่ม {device}"
+  tr: "{device} ekle"
+  uk: "Додати {device}"
+  vi: "Thêm {device}"
+  zh: "添加 {device}"
+  zh-HK: "添加 {device}"

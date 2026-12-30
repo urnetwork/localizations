@@ -1,0 +1,43 @@
+description: "The thread of a session with an AI agent (T1 in DESIGN-UI.md). In place of a message’s text. {device}, a device that was removed since, erased it, and nobody can check that erasure. Beside it stands thread_gone_hidden_review."
+source: "Erased by {device}, not checked. The text is hidden, not deleted."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "محاه {device}، لم يُتحقق منه. النص مخفي، لا محذوف."
+  cs: "Vymazáno zařízením {device}, nezkontrolováno. Text je skrytý, ne smazaný."
+  de: "Von {device} gelöscht, nicht geprüft. Der Text ist ausgeblendet, nicht gelöscht."
+  el: "Διαγράφηκε από τη συσκευή {device}, χωρίς έλεγχο. Το κείμενο είναι κρυμμένο, όχι διαγραμμένο."
+  en: "Erased by {device}, not checked. The text is hidden, not deleted."
+  es: "Borrado por {device}, sin comprobar. El texto está oculto, no eliminado."
+  es-419: "Borrado por {device}, sin comprobar. El texto está oculto, no eliminado."
+  es-MX: "Borrado por {device}, sin comprobar. El texto está oculto, no eliminado."
+  fa: "{device} آن را پاک کرده، بررسی نشده. متن پنهان است، حذف نشده."
+  fr: "Effacé par {device}, non vérifié. Le texte est masqué, pas supprimé."
+  he: "נמחק על ידי {device}, לא נבדק. הטקסט מוסתר, לא מחוק."
+  hi: "{device} ने मिटाया, जाँचा नहीं गया। टेक्स्ट छिपाया गया है, डिलीट नहीं।"
+  id: "Dihapus oleh {device}, belum diperiksa. Teksnya disembunyikan, bukan dihapus."
+  it: "Cancellato da {device}, non controllato. Il testo è nascosto, non eliminato."
+  ja: "{device} が消去、未チェック。テキストは非表示で、削除されていません。"
+  ko: "{device}에서 지움, 검사 안 함. 텍스트는 숨겨졌으며 삭제되지 않았습니다."
+  nl: "Gewist door {device}, niet gecontroleerd. De tekst is verborgen, niet verwijderd."
+  pl: "Wymazane przez {device}, niesprawdzone. Tekst jest ukryty, nie usunięty."
+  pt: "Apagado por {device}, sem verificação. O texto está oculto, não eliminado."
+  pt-BR: "Apagado por {device}, sem verificação. O texto está oculto, não excluído."
+  pt-PT: "Apagado por {device}, sem verificação. O texto está oculto, não eliminado."
+  ru: "Стёрто на {device}, не проверено. Текст скрыт, а не удалён."
+  sv: "Raderat av {device}, inte kontrollerat. Texten är dold, inte raderad."
+  sw: "Imefutwa na {device}, haijakaguliwa. Maandishi yamefichwa, hayajafutwa."
+  th: "ลบโดย {device} ยังไม่ได้ตรวจสอบ ข้อความถูกซ่อน ไม่ได้ถูกลบ"
+  tr: "{device} tarafından silindi, denetlenmedi. Metin silinmedi, gizlendi."
+  uk: "Стерто на {device}, не перевірено. Текст приховано, а не видалено."
+  vi: "Do {device} xóa, chưa kiểm tra. Văn bản bị ẩn, chưa bị xóa."
+  zh: "由 {device} 清除，未经检查。文本被隐藏，而未删除。"
+  zh-HK: "由 {device} 清除，未經檢查。文字只是隱藏，並未刪除。"

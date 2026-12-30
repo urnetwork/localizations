@@ -10,6 +10,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "انتهت {count} جلسة أو برنامج"
+    one: "انتهت جلسة واحدة أو برنامج"
+    two: "انتهت جلستان أو برنامجان"
+    few: "انتهت {count} جلسات وبرامج"
+    many: "انتهت {count} جلسة وبرنامجًا"
+    other: "انتهت {count} جلسة وبرنامج"
+  cs:
+    one: "Skončila {count} relace nebo program"
+    few: "Skončily {count} relace nebo programy"
+    many: "Skončilo {count} relace nebo programu"
+    other: "Skončilo {count} relací nebo programů"
+  de:
+    one: "{count} Sitzung oder Programm ist beendet"
+    other: "{count} Sitzungen und Programme sind beendet"
+  el:
+    one: "{count} συνεδρία ή πρόγραμμα τελείωσε"
+    other: "{count} συνεδρίες και προγράμματα τελείωσαν"
   en:
     one: "{count} session or program has ended"
     other: "{count} sessions and programs have ended"
+  es:
+    one: "{count} sesión o programa ha finalizado"
+    other: "{count} sesiones y programas han finalizado"
+  es-419:
+    one: "{count} sesión o programa ha finalizado"
+    other: "{count} sesiones y programas han finalizado"
+  es-MX:
+    one: "{count} sesión o programa ha finalizado"
+    other: "{count} sesiones y programas han finalizado"
+  fa:
+    one: "{count} نشست یا برنامه پایان یافت"
+    other: "{count} نشست و برنامه پایان یافتند"
+  fr:
+    one: "{count} session ou programme s’est terminé"
+    other: "{count} sessions et programmes se sont terminés"
+  he:
+    one: "סשן או תוכנית אחת הסתיימו"
+    two: "{count} סשנים ותוכניות הסתיימו"
+    many: "{count} סשנים ותוכניות הסתיימו"
+    other: "{count} סשנים ותוכניות הסתיימו"
+  hi:
+    one: "{count} सत्र या प्रोग्राम खत्म हुआ है"
+    other: "{count} सत्र और प्रोग्राम खत्म हुए हैं"
+  id:
+    other: "{count} sesi dan program sudah berakhir"
+  it:
+    one: "{count} sessione o programma è terminato"
+    other: "{count} sessioni e programmi sono terminati"
+  ja:
+    other: "{count} 件のセッションまたはプログラムが終了しました"
+  ko:
+    other: "세션 또는 프로그램 {count}개가 종료되었습니다"
+  nl:
+    one: "{count} sessie of programma is beëindigd"
+    other: "{count} sessies en programma’s zijn beëindigd"
+  pl:
+    one: "Zakończono {count} sesję lub program"
+    few: "Zakończono {count} sesje lub programy"
+    many: "Zakończono {count} sesji lub programów"
+    other: "Zakończono {count} sesji lub programu"
+  pt:
+    one: "{count} sessão ou programa terminou"
+    other: "{count} sessões e programas terminaram"
+  pt-BR:
+    one: "{count} sessão ou programa terminou"
+    other: "{count} sessões e programas terminaram"
+  pt-PT:
+    one: "{count} sessão ou programa terminou"
+    other: "{count} sessões e programas terminaram"
+  ru:
+    one: "Завершён {count} сеанс или программа"
+    few: "Завершено {count} сеанса и программы"
+    many: "Завершено {count} сеансов и программ"
+    other: "Завершено {count} сеанса и программы"
+  sv:
+    one: "{count} session eller program har avslutats"
+    other: "{count} sessioner och program har avslutats"
+  sw:
+    one: "Kipindi au programu {count} imeisha"
+    other: "Vipindi na programu {count} zimeisha"
+  th:
+    other: "เซสชันและโปรแกรม {count} รายการสิ้นสุดแล้ว"
+  tr:
+    one: "{count} oturum veya program sona erdi"
+    other: "{count} oturum ve program sona erdi"
+  uk:
+    one: "Завершився {count} сеанс або програма"
+    few: "Завершилися {count} сеанси та програми"
+    many: "Завершилося {count} сеансів і програм"
+    other: "Завершилося {count} сеансу та програми"
+  vi:
+    other: "{count} phiên và chương trình đã kết thúc"
+  zh:
+    other: "{count} 个会话和程序已结束"
+  zh-HK:
+    other: "{count} 個工作階段和程式已結束"

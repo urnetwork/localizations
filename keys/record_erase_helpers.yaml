@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "وأيضًا جلسات مساعديه الـ{count}"
+    one: "وأيضًا جلسة مساعده"
+    two: "وأيضًا جلستا مساعديه"
+    few: "وأيضًا جلسات مساعديه الـ{count}"
+    many: "وأيضًا جلسات مساعديه الـ{count}"
+    other: "وأيضًا جلسات مساعديه الـ{count}"
+  cs:
+    one: "Také relace jejího pomocníka"
+    few: "Také relace jejích {count} pomocníků"
+    many: "Také relace jejích {count} pomocníka"
+    other: "Také relace jejích {count} pomocníků"
+  de:
+    one: "Auch die Sitzung seines Helfers"
+    other: "Auch die Sitzungen seiner {count} Helfer"
+  el:
+    one: "Και η συνεδρία του βοηθού εργασίας του"
+    other: "Και οι συνεδρίες των {count} βοηθών εργασίας του"
   en:
     one: "Also its helper’s session"
     other: "Also the sessions of its {count} helpers"
+  es:
+    one: "También la sesión de su ayudante"
+    other: "También las sesiones de sus {count} ayudantes"
+  es-419:
+    one: "También la sesión de su ayudante"
+    other: "También las sesiones de sus {count} ayudantes"
+  es-MX:
+    one: "También la sesión de su ayudante"
+    other: "También las sesiones de sus {count} ayudantes"
+  fa:
+    one: "همچنین نشست {count} دستیار فرعی آن"
+    other: "همچنین نشست‌های {count} دستیار فرعی آن"
+  fr:
+    one: "Aussi la session de son auxiliaire"
+    other: "Aussi les sessions de ses {count} auxiliaires"
+  he:
+    one: "גם הסשן של עוזר המשנה שלו"
+    two: "גם הסשנים של {count} עוזרי המשנה שלו"
+    many: "גם הסשנים של {count} עוזרי המשנה שלו"
+    other: "גם הסשנים של {count} עוזרי המשנה שלו"
+  hi:
+    one: "इसके सहायक का सत्र भी"
+    other: "इसके {count} सहायकों के सत्र भी"
+  id:
+    other: "Juga sesi dari {count} pembantunya"
+  it:
+    one: "Anche la sessione del suo aiutante"
+    other: "Anche le sessioni dei suoi {count} aiutanti"
+  ja:
+    other: "{count} 件のヘルパーのセッションも"
+  ko:
+    other: "도우미 {count}개의 세션도 함께"
+  nl:
+    one: "Ook de sessie van zijn helper"
+    other: "Ook de sessies van zijn {count} helpers"
+  pl:
+    one: "Także sesja jej pomocnika"
+    few: "Także sesje jej {count} pomocników"
+    many: "Także sesje jej {count} pomocników"
+    other: "Także sesje jej {count} pomocnika"
+  pt:
+    one: "Também a sessão do seu ajudante"
+    other: "Também as sessões dos seus {count} ajudantes"
+  pt-BR:
+    one: "Também a sessão do ajudante dela"
+    other: "Também as sessões dos {count} ajudantes dela"
+  pt-PT:
+    one: "Também a sessão do seu ajudante"
+    other: "Também as sessões dos seus {count} ajudantes"
+  ru:
+    one: "Также сеанс его помощника"
+    few: "Также сеансы {count} его помощников"
+    many: "Также сеансы {count} его помощников"
+    other: "Также сеансы {count} его помощников"
+  sv:
+    one: "Även dess hjälpares session"
+    other: "Även sessionerna för dess {count} hjälpare"
+  sw:
+    one: "Pia kipindi cha msaidizi wake mdogo"
+    other: "Pia vipindi vya wasaidizi wake wadogo {count}"
+  th:
+    other: "รวมถึงเซสชันของผู้ช่วยงาน {count} ตัวของเซสชันนี้"
+  tr:
+    one: "Yardımcısının oturumu da"
+    other: "{count} yardımcısının oturumları da"
+  uk:
+    one: "Також сеанс його помічника"
+    few: "Також сеанси {count} його помічників"
+    many: "Також сеанси {count} його помічників"
+    other: "Також сеанси {count} його помічників"
+  vi:
+    other: "Cả các phiên của {count} trợ thủ của nó"
+  zh:
+    other: "还有其 {count} 个辅助智能体的会话"
+  zh-HK:
+    other: "亦包括其 {count} 個輔助智能體的工作階段"

@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "أُنشئ {count} شيء بتطبيق أحدث ويبقى خارجًا. حدّث هذا التطبيق لاسترجاعه."
+    one: "أُنشئ شيء واحد بتطبيق أحدث ويبقى خارجًا. حدّث هذا التطبيق لاسترجاعه."
+    two: "أُنشئ شيئان بتطبيق أحدث ويبقيان خارجًا. حدّث هذا التطبيق لاسترجاعهما."
+    few: "أُنشئت {count} أشياء بتطبيق أحدث وتبقى خارجًا. حدّث هذا التطبيق لاسترجاعها."
+    many: "أُنشئ {count} شيئًا بتطبيق أحدث وتبقى خارجًا. حدّث هذا التطبيق لاسترجاعها."
+    other: "أُنشئ {count} شيء بتطبيق أحدث وتبقى خارجًا. حدّث هذا التطبيق لاسترجاعها."
+  cs:
+    one: "{count} věc vytvořila novější aplikace a zůstává venku. Aktualizujte tuto aplikaci, abyste ji vrátili."
+    few: "{count} věci vytvořila novější aplikace a zůstávají venku. Aktualizujte tuto aplikaci, abyste je vrátili."
+    many: "{count} věci vytvořila novější aplikace a zůstávají venku. Aktualizujte tuto aplikaci, abyste je vrátili."
+    other: "{count} věcí vytvořila novější aplikace a zůstávají venku. Aktualizujte tuto aplikaci, abyste je vrátili."
+  de:
+    one: "{count} Element wurde von einer neueren App erstellt und bleibt draußen. Aktualisiere diese App, um es zurückzuholen."
+    other: "{count} Elemente wurden von einer neueren App erstellt und bleiben draußen. Aktualisiere diese App, um sie zurückzuholen."
+  el:
+    one: "{count} στοιχείο δημιουργήθηκε από νεότερη εφαρμογή και μένει εκτός. Ενημερώστε αυτή την εφαρμογή για να το επαναφέρετε."
+    other: "{count} στοιχεία δημιουργήθηκαν από νεότερη εφαρμογή και μένουν εκτός. Ενημερώστε αυτή την εφαρμογή για να τα επαναφέρετε."
   en:
     one: "{count} thing was made by a newer app and stays out. Update this app to bring it back."
     other: "{count} things were made by a newer app and stay out. Update this app to bring them back."
+  es:
+    one: "{count} cosa se hizo con una app más reciente y se queda fuera. Actualiza esta app para recuperarla."
+    other: "{count} cosas se hicieron con una app más reciente y se quedan fuera. Actualiza esta app para recuperarlas."
+  es-419:
+    one: "{count} cosa se hizo con una app más reciente y se queda fuera. Actualiza esta app para recuperarla."
+    other: "{count} cosas se hicieron con una app más reciente y se quedan fuera. Actualiza esta app para recuperarlas."
+  es-MX:
+    one: "{count} cosa se hizo con una app más reciente y se queda fuera. Actualiza esta app para recuperarla."
+    other: "{count} cosas se hicieron con una app más reciente y se quedan fuera. Actualiza esta app para recuperarlas."
+  fa:
+    one: "{count} مورد با برنامهٔ جدیدتری ساخته شده و بیرون می‌ماند. برای برگرداندنش این برنامه را به‌روز کنید."
+    other: "{count} مورد با برنامهٔ جدیدتری ساخته شده‌اند و بیرون می‌مانند. برای برگرداندنشان این برنامه را به‌روز کنید."
+  fr:
+    one: "{count} élément a été créé par une application plus récente et reste dehors. Mettez cette application à jour pour le récupérer."
+    other: "{count} éléments ont été créés par une application plus récente et restent dehors. Mettez cette application à jour pour les récupérer."
+  he:
+    one: "פריט אחד נוצר באפליקציה חדשה יותר ונשאר בחוץ. עדכנו את האפליקציה הזו כדי להחזיר אותו."
+    two: "{count} פריטים נוצרו באפליקציה חדשה יותר ונשארים בחוץ. עדכנו את האפליקציה הזו כדי להחזיר אותם."
+    many: "{count} פריטים נוצרו באפליקציה חדשה יותר ונשארים בחוץ. עדכנו את האפליקציה הזו כדי להחזיר אותם."
+    other: "{count} פריטים נוצרו באפליקציה חדשה יותר ונשארים בחוץ. עדכנו את האפליקציה הזו כדי להחזיר אותם."
+  hi:
+    one: "{count} चीज़ किसी नए ऐप से बनी थी और बाहर रहती है। उसे वापस लाने के लिए यह ऐप अपडेट करें।"
+    other: "{count} चीज़ें किसी नए ऐप से बनी थीं और बाहर रहती हैं। उन्हें वापस लाने के लिए यह ऐप अपडेट करें।"
+  id:
+    other: "{count} hal dibuat oleh aplikasi yang lebih baru dan tidak ikut. Perbarui aplikasi ini untuk mengembalikannya."
+  it:
+    one: "{count} elemento è stato creato da un’app più recente e resta fuori. Aggiorna questa app per riportarlo."
+    other: "{count} elementi sono stati creati da un’app più recente e restano fuori. Aggiorna questa app per riportarli."
+  ja:
+    other: "{count} 件は新しいアプリで作成されたため取り込まれません。戻すにはこのアプリを更新してください。"
+  ko:
+    other: "{count}개는 더 새로운 앱에서 만든 것이라 제외됩니다. 가져오려면 이 앱을 업데이트하세요."
+  nl:
+    one: "{count} ding is door een nieuwere app gemaakt en blijft buiten. Werk deze app bij om het terug te halen."
+    other: "{count} dingen zijn door een nieuwere app gemaakt en blijven buiten. Werk deze app bij om ze terug te halen."
+  pl:
+    one: "{count} rzecz utworzyła nowsza aplikacja i zostaje ona pominięta. Zaktualizuj tę aplikację, aby ją przywrócić."
+    few: "{count} rzeczy utworzyła nowsza aplikacja i zostają one pominięte. Zaktualizuj tę aplikację, aby je przywrócić."
+    many: "{count} rzeczy utworzyła nowsza aplikacja i zostają one pominięte. Zaktualizuj tę aplikację, aby je przywrócić."
+    other: "{count} rzeczy utworzyła nowsza aplikacja i zostają one pominięte. Zaktualizuj tę aplikację, aby je przywrócić."
+  pt:
+    one: "{count} elemento foi criado por uma app mais recente e fica de fora. Atualize esta app para o trazer de volta."
+    other: "{count} elementos foram criados por uma app mais recente e ficam de fora. Atualize esta app para os trazer de volta."
+  pt-BR:
+    one: "{count} item foi criado por um app mais novo e fica de fora. Atualize este app para trazê-lo de volta."
+    other: "{count} itens foram criados por um app mais novo e ficam de fora. Atualize este app para trazê-los de volta."
+  pt-PT:
+    one: "{count} elemento foi criado por uma app mais recente e fica de fora. Atualize esta app para o trazer de volta."
+    other: "{count} elementos foram criados por uma app mais recente e ficam de fora. Atualize esta app para os trazer de volta."
+  ru:
+    one: "{count} объект создан более новым приложением и остаётся вне хранилища. Обновите это приложение, чтобы вернуть его."
+    few: "{count} объекта созданы более новым приложением и остаются вне хранилища. Обновите это приложение, чтобы вернуть их."
+    many: "{count} объектов созданы более новым приложением и остаются вне хранилища. Обновите это приложение, чтобы вернуть их."
+    other: "{count} объекта созданы более новым приложением и остаются вне хранилища. Обновите это приложение, чтобы вернуть их."
+  sv:
+    one: "{count} sak skapades av en nyare app och lämnas utanför. Uppdatera den här appen för att ta tillbaka den."
+    other: "{count} saker skapades av en nyare app och lämnas utanför. Uppdatera den här appen för att ta tillbaka dem."
+  sw:
+    one: "Kitu {count} kilitengenezwa na programu mpya zaidi na kinabaki nje. Sasisha programu hii ili ukirudishe."
+    other: "Vitu {count} vilitengenezwa na programu mpya zaidi na vinabaki nje. Sasisha programu hii ili uvirudishe."
+  th:
+    other: "{count} รายการสร้างด้วยแอปที่ใหม่กว่าจึงไม่ได้นำเข้ามา อัพเดตแอปนี้เพื่อนำกลับมา"
+  tr:
+    one: "{count} öğe daha yeni bir uygulamayla oluşturulmuş ve dışarıda kalıyor. Geri getirmek için bu uygulamayı güncelleyin."
+    other: "{count} öğe daha yeni bir uygulamayla oluşturulmuş ve dışarıda kalıyor. Geri getirmek için bu uygulamayı güncelleyin."
+  uk:
+    one: "{count} об’єкт створено новішим застосунком, і він залишається поза сховищем. Оновіть цей застосунок, щоб повернути його."
+    few: "{count} об’єкти створено новішим застосунком, і вони залишаються поза сховищем. Оновіть цей застосунок, щоб повернути їх."
+    many: "{count} об’єктів створено новішим застосунком, і вони залишаються поза сховищем. Оновіть цей застосунок, щоб повернути їх."
+    other: "{count} об’єкта створено новішим застосунком, і вони залишаються поза сховищем. Оновіть цей застосунок, щоб повернути їх."
+  vi:
+    other: "{count} mục được tạo bằng ứng dụng mới hơn nên bị để ngoài. Cập nhật ứng dụng này để đưa trở lại."
+  zh:
+    other: "{count} 项内容由更新版本的应用创建，未导入。请更新此应用以找回它们。"
+  zh-HK:
+    other: "{count} 項內容以較新版本的應用程式建立，沒有匯入。請更新此應用程式以取回。"

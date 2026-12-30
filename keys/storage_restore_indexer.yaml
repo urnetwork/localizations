@@ -3,4 +3,9 @@ source: "This export is of storage on an enclave. It can’t be restored into a 
 platforms:
   - site
 localizations:
+  ar: "هذا التصدير لمساحة تخزين على بيئة معزولة. لا يمكن استعادته في متصفح."
+  de: "Das ist ein Export von Speicher in einer Enklave. Er kann nicht in einem Browser wiederhergestellt werden."
   en: "This export is of storage on an enclave. It can’t be restored into a browser."
+  es: "Esta exportación es de un almacenamiento en un enclave. No se puede restaurar en un navegador."
+  ru: "Это экспорт хранилища в анклаве. Его нельзя восстановить в браузер."
+  zh: "这是飞地上存储的导出副本。它无法恢复到浏览器中。"

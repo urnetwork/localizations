@@ -1,11 +1,12 @@
 description: "Burner, a product name, is the app's private email and password manager. A category is one email address with the logins of the sites that use it. In place of the reply form for a message that arrived at a category's address: the app cannot send from there yet, and an answer from another address would give that address to the sender."
 source: "You can’t reply from a category’s address yet. A reply from another address would show it to the sender."
 platforms:
-  - android
-  - linux
   - windows
   - site
   - apple
+deprecated:
+  - android
+  - linux
 table: Sidecar
 localizations:
   ar: "لا يمكنك الرد من عنوان فئة بعد. الرد من عنوان آخر سيكشفه للمرسل."

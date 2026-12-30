@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} مستودع ليس كاملًا في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+    one: "مستودع واحد ليس كاملًا في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+    two: "مستودعان ليسا كاملين في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+    few: "{count} مستودعات ليست كاملة في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+    many: "{count} مستودعًا ليس كاملًا في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+    other: "{count} مستودع ليس كاملًا في هذه النسخة. ما ينقص يبقى على الجهاز المفقود."
+  cs:
+    one: "{count} repozitář v této kopii není celý. Co chybí, zůstává na ztraceném zařízení."
+    few: "{count} repozitáře v této kopii nejsou celé. Co chybí, zůstává na ztraceném zařízení."
+    many: "{count} repozitáře v této kopii není celého. Co chybí, zůstává na ztraceném zařízení."
+    other: "{count} repozitářů v této kopii není celých. Co chybí, zůstává na ztraceném zařízení."
+  de:
+    one: "{count} Repository ist in dieser Kopie nicht vollständig. Was fehlt, bleibt auf dem verlorenen Gerät."
+    other: "{count} Repositorys sind in dieser Kopie nicht vollständig. Was fehlt, bleibt auf dem verlorenen Gerät."
+  el:
+    one: "{count} αποθετήριο δεν είναι ολόκληρο σε αυτό το αντίγραφο. Ό,τι λείπει μένει στη χαμένη συσκευή."
+    other: "{count} αποθετήρια δεν είναι ολόκληρα σε αυτό το αντίγραφο. Ό,τι λείπει μένει στη χαμένη συσκευή."
   en:
     one: "{count} repository isn’t whole in this copy. What’s missing stays on the lost device."
     other: "{count} repositories aren’t whole in this copy. What’s missing stays on the lost device."
+  es:
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
+  es-419:
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
+  es-MX:
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
+  fa:
+    one: "{count} مخزن در این نسخه کامل نیست. آنچه کم است روی دستگاه گم‌شده می‌ماند."
+    other: "{count} مخزن در این نسخه کامل نیستند. آنچه کم است روی دستگاه گم‌شده می‌ماند."
+  fr:
+    one: "{count} dépôt n’est pas entier dans cette copie. Ce qui manque reste sur l’appareil perdu."
+    other: "{count} dépôts ne sont pas entiers dans cette copie. Ce qui manque reste sur l’appareil perdu."
+  he:
+    one: "מאגר אחד לא שלם בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    two: "{count} מאגרים לא שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    many: "{count} מאגרים לא שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    other: "{count} מאגרים לא שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+  hi:
+    one: "इस कॉपी में {count} रिपॉज़िटरी पूरी नहीं है। जो गायब है वह खोए हुए डिवाइस पर रहता है।"
+    other: "इस कॉपी में {count} रिपॉज़िटरी पूरी नहीं हैं। जो गायब है वह खोए हुए डिवाइस पर रहता है।"
+  id:
+    other: "{count} repositori tidak utuh di salinan ini. Yang hilang tetap di perangkat yang hilang."
+  it:
+    one: "{count} repository non è intero in questa copia. Ciò che manca resta sul dispositivo perso."
+    other: "{count} repository non sono interi in questa copia. Ciò che manca resta sul dispositivo perso."
+  ja:
+    other: "このコピーでは {count} 件のリポジトリが完全ではありません。足りない分は失われたデバイスに残ります。"
+  ko:
+    other: "저장소 {count}개가 이 사본에 온전히 있지 않습니다. 빠진 부분은 잃어버린 기기에 남습니다."
+  nl:
+    one: "{count} repository is niet heel in deze kopie. Wat ontbreekt, blijft op het verloren apparaat."
+    other: "{count} repository’s zijn niet heel in deze kopie. Wat ontbreekt, blijft op het verloren apparaat."
+  pl:
+    one: "{count} repozytorium nie jest całe w tej kopii. To, czego brakuje, zostaje na utraconym urządzeniu."
+    few: "{count} repozytoria nie są całe w tej kopii. To, czego brakuje, zostaje na utraconym urządzeniu."
+    many: "{count} repozytoriów nie jest całych w tej kopii. To, czego brakuje, zostaje na utraconym urządzeniu."
+    other: "{count} repozytorium nie jest całe w tej kopii. To, czego brakuje, zostaje na utraconym urządzeniu."
+  pt:
+    one: "{count} repositório não está completo nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão completos nesta cópia. O que falta fica no dispositivo perdido."
+  pt-BR:
+    one: "{count} repositório não está inteiro nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão inteiros nesta cópia. O que falta fica no dispositivo perdido."
+  pt-PT:
+    one: "{count} repositório não está completo nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão completos nesta cópia. O que falta fica no dispositivo perdido."
+  ru:
+    one: "{count} репозиторий в этой копии неполный. Недостающее остаётся на потерянном устройстве."
+    few: "{count} репозитория в этой копии неполные. Недостающее остаётся на потерянном устройстве."
+    many: "{count} репозиториев в этой копии неполные. Недостающее остаётся на потерянном устройстве."
+    other: "{count} репозитория в этой копии неполные. Недостающее остаётся на потерянном устройстве."
+  sv:
+    one: "{count} kodförråd är inte helt i den här kopian. Det som saknas finns kvar på den förlorade enheten."
+    other: "{count} kodförråd är inte hela i den här kopian. Det som saknas finns kvar på den förlorade enheten."
+  sw:
+    one: "Hazina {count} si kamili katika nakala hii. Kinachokosekana kinabaki kwenye kifaa kilichopotea."
+    other: "Hazina {count} si kamili katika nakala hii. Kinachokosekana kinabaki kwenye kifaa kilichopotea."
+  th:
+    other: "มีที่เก็บ {count} รายการไม่ครบในสำเนานี้ ส่วนที่ขาดยังอยู่บนอุปกรณ์ที่หาย"
+  tr:
+    one: "{count} depo bu kopyada tam değil. Eksik olan kayıp cihazda kalır."
+    other: "{count} depo bu kopyada tam değil. Eksik olanlar kayıp cihazda kalır."
+  uk:
+    one: "{count} репозиторій у цій копії неповний. Те, чого бракує, залишається на втраченому пристрої."
+    few: "{count} репозиторії в цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
+    many: "{count} репозиторіїв у цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
+    other: "{count} репозиторію в цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
+  vi:
+    other: "{count} kho không đầy đủ trong bản sao này. Phần thiếu vẫn ở trên thiết bị bị mất."
+  zh:
+    other: "{count} 个仓库在此副本中不完整。缺失的部分仍在丢失的设备上。"
+  zh-HK:
+    other: "{count} 個儲存庫在此副本中不完整。欠缺的部分仍在遺失的裝置上。"

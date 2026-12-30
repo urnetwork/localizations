@@ -13,6 +13,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "{count} مستودع"
+    one: "مستودع واحد"
+    two: "مستودعان"
+    few: "{count} مستودعات"
+    many: "{count} مستودعًا"
+    other: "{count} مستودع"
+  cs:
+    one: "{count} repozitář"
+    few: "{count} repozitáře"
+    many: "{count} repozitáře"
+    other: "{count} repozitářů"
+  de:
+    one: "{count} Repository"
+    other: "{count} Repositorys"
+  el:
+    one: "{count} αποθετήριο"
+    other: "{count} αποθετήρια"
   en:
     one: "{count} repository"
     other: "{count} repositories"
+  es:
+    one: "{count} repositorio"
+    other: "{count} repositorios"
+  es-419:
+    one: "{count} repositorio"
+    other: "{count} repositorios"
+  es-MX:
+    one: "{count} repositorio"
+    other: "{count} repositorios"
+  fa:
+    one: "{count} مخزن"
+    other: "{count} مخزن"
+  fr:
+    one: "{count} dépôt"
+    other: "{count} dépôts"
+  he:
+    one: "מאגר אחד"
+    two: "{count} מאגרים"
+    many: "{count} מאגרים"
+    other: "{count} מאגרים"
+  hi:
+    one: "{count} रिपॉज़िटरी"
+    other: "{count} रिपॉज़िटरी"
+  id:
+    other: "{count} repositori"
+  it:
+    one: "{count} repository"
+    other: "{count} repository"
+  ja:
+    other: "{count} 件のリポジトリ"
+  ko:
+    other: "저장소 {count}개"
+  nl:
+    one: "{count} repository"
+    other: "{count} repository’s"
+  pl:
+    one: "{count} repozytorium"
+    few: "{count} repozytoria"
+    many: "{count} repozytoriów"
+    other: "{count} repozytorium"
+  pt:
+    one: "{count} repositório"
+    other: "{count} repositórios"
+  pt-BR:
+    one: "{count} repositório"
+    other: "{count} repositórios"
+  pt-PT:
+    one: "{count} repositório"
+    other: "{count} repositórios"
+  ru:
+    one: "{count} репозиторий"
+    few: "{count} репозитория"
+    many: "{count} репозиториев"
+    other: "{count} репозитория"
+  sv:
+    one: "{count} kodförråd"
+    other: "{count} kodförråd"
+  sw:
+    one: "Hazina {count}"
+    other: "Hazina {count}"
+  th:
+    other: "ที่เก็บ {count} รายการ"
+  tr:
+    one: "{count} depo"
+    other: "{count} depo"
+  uk:
+    one: "{count} репозиторій"
+    few: "{count} репозиторії"
+    many: "{count} репозиторіїв"
+    other: "{count} репозиторію"
+  vi:
+    other: "{count} kho"
+  zh:
+    other: "{count} 个仓库"
+  zh-HK:
+    other: "{count} 個儲存庫"

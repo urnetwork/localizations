@@ -1,0 +1,42 @@
+description: "Bridge, the page of one port of another device that the access rules keep this device from (BR4 in DESIGN-UI.md). The person can’t change the rules and asks for access instead. In the list of who decides: anybody with this role in the Team, such as Admin. {role} is the role’s name."
+source: "Any {role}"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: role
+    type: string
+localizations:
+  ar: "أي {role}"
+  cs: "Kterýkoli {role}"
+  de: "Beliebige Rolle: {role}"
+  el: "Οποιοσδήποτε {role}"
+  en: "Any {role}"
+  es: "Cualquier {role}"
+  es-419: "Cualquier {role}"
+  es-MX: "Cualquier {role}"
+  fa: "هر {role}"
+  fr: "Tout {role}"
+  he: "כל {role}"
+  hi: "कोई भी {role}"
+  id: "{role} mana saja"
+  it: "Qualsiasi {role}"
+  ja: "いずれかの{role}"
+  ko: "아무 {role}"
+  nl: "Elke {role}"
+  pl: "Dowolny {role}"
+  pt: "Qualquer {role}"
+  pt-BR: "Qualquer {role}"
+  pt-PT: "Qualquer {role}"
+  ru: "Любой {role}"
+  sv: "Valfri {role}"
+  sw: "{role} yeyote"
+  th: "{role} คนใดก็ได้"
+  tr: "Herhangi bir {role}"
+  uk: "Будь-який {role}"
+  vi: "Bất kỳ {role}"
+  zh: "任意{role}"
+  zh-HK: "任何{role}"

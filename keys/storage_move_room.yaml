@@ -1,10 +1,11 @@
 description: "Moving storage: the label before how much room the destination has"
 source: "Room there"
 platforms:
-  - linux
   - android
   - windows
   - apple
+deprecated:
+  - linux
 table: Sidecar
 localizations:
   ar: "المكان المتاح هناك"
