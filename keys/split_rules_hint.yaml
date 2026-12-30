@@ -3,8 +3,9 @@ description_auto: true
 source: "Tap traffic below to route it locally, bypassing the tunnel."
 deprecated:
   - linux
-platforms:
   - android
+  - apple
+platforms:
   - apple
   - windows
 localizations:

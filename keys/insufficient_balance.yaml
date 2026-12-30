@@ -1,13 +1,14 @@
 description: "Shown on the Connect screen when the account's data balance has run out: a balance of data, not of money."
 source: "Insufficient balance"
-platforms:
-  - android
-  - apple
-  - site
-  - web
 deprecated:
   - linux
   - windows
+  - android
+  - apple
+platforms:
+  - apple
+  - site
+  - web
 localizations:
   ar: "رصيد غير كافٍ"
   cs: "Nedostatečný zůstatek"

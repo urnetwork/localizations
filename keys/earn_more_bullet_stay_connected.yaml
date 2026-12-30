@@ -1,7 +1,8 @@
 description: "Call to action"
 source: "Stay connected daily = Earn up to %s GiB/Day"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: amount
     type: string

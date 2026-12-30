@@ -1,11 +1,11 @@
 description: "Account > Storage > Bring files back: an export or a takeout comes back into the storage in use, whole or in parts. The button that opens the system's picker"
 source: "Choose"
 platforms:
-  - android
   - apple
+deprecated:
+  - android
   - windows
   - site
-deprecated:
   - linux
 table: Sidecar
 localizations:

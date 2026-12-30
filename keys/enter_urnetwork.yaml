@@ -1,9 +1,10 @@
 description: "Used in Authenticate/LoginInitial/GuestModeSheet.swift."
 source: "Enter URnetwork"
+deprecated:
+  - windows
+  - apple
 platforms:
   - apple
-  - windows
-deprecated:
   - windows
 localizations:
   ar: "أدخل URnetwork"

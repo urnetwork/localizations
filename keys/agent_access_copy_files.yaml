@@ -1,11 +1,12 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files were copied for the team, also 0 or 1."
 source: "Copied files: {count}"
 platforms:
-  - android
   - apple
   - linux
   - windows
   - site
+deprecated:
+  - android
 table: Sidecar
 placeholders:
   - name: count

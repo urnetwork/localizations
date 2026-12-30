@@ -1,8 +1,10 @@
 description: "A description of the action to change the user's network name."
 description_auto: true
 source: "Tap the edit icon to change your network name"
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
 localizations:
   ar: "انقر على أيقونة التعديل لتغيير اسم الشبكة"

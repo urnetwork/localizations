@@ -1,9 +1,10 @@
 description: "Used in Authenticate/LoginInitial/GuestModeSheet.swift."
 source: "Try guest mode"
+deprecated:
+  - windows
+  - apple
 platforms:
   - apple
-  - windows
-deprecated:
   - windows
 localizations:
   ar: "جرب وضع الضيف"

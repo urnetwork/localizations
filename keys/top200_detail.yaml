@@ -3,8 +3,9 @@ source: "Your network's routable IP breadth ranks about #%lld of %lld head spots
 deprecated:
   - linux
   - windows
-platforms:
   - android
+  - apple
+platforms:
   - apple
   - site
 placeholders:

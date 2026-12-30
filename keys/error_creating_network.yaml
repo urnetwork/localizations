@@ -1,5 +1,7 @@
 description: "Snackbar shown when creating the user's network fails. Used in ContentView.swift, Main/Account/AccountRootView.swift and Main/Connect/ConnectView-iOS.swift."
 source: "There was an error creating your network. Please try again later."
+deprecated:
+  - apple
 platforms:
   - apple
   - windows

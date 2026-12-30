@@ -1,5 +1,7 @@
 description: "Instant (recovery phrase) sign-up, android and apple: the account was created, but the app's sign-in changed while the call ran (another sign-in started), so this device is not signed in to it. The phrase is still shown: it is the only way into the created account."
 source: "Sign-in changed. Keep this recovery phrase to access the created account."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

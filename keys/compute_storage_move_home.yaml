@@ -1,10 +1,9 @@
 description: "Compute balance, the warning over the balance once a plan with storage has ended, after the day on which the files are deleted. The files are kept on URnetwork's servers and can still be read, but nothing new is saved there. Under it stands the button storage_move_title, which opens the page that moves them. A device: a computer or phone of the person's own."
 source: "These files are read-only. To keep them, move them to one of your own devices."
-platforms:
-  - apple
 deprecated:
+  - apple
   - linux
-table: Sidecar
+platforms: []
 localizations:
   ar: "هذه الملفات للقراءة فقط. للاحتفاظ بها، انقلها إلى أحد أجهزتك."
   cs: "Tyto soubory jsou jen pro čtení. Chcete-li si je nechat, přesuňte je na některé ze svých zařízení."

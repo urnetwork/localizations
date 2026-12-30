@@ -1,15 +1,14 @@
 description: "Replaces \"Slow internet\" in the connect-screen pill when URnetwork itself is the reason traffic is slower: it switched to a slower fallback (backup) connection because its usual connection is blocked or unavailable on this network. Keep it short: it sits in a small pill beside an icon."
 source: "Fallback connection"
+deprecated:
+  - android
+  - windows
 platforms:
   - apple
-  - android
   - windows
   - linux
 # the pill reads "Fallback" now (slow_internet_fallback_short); the Mac menu
 # bar row and linux still use this
-deprecated:
-  - android
-  - windows
 localizations:
   ar: "اتصال احتياطي"
   cs: "Záložní připojení"

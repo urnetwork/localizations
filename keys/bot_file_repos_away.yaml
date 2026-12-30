@@ -1,0 +1,33 @@
+description: "The page \"Which file?\" of the Bot tab (T46 in DESIGN-UI.md), which finds the person's files by their names. A browser keeps the names of only some of the person's repositories, 32 MiB of them. A line above the files found: {count} is how many repositories were not searched for that reason. Beside it stands the button Search more (bot_file_search_more)."
+source: "{count} repos not searched in this browser"
+platforms:
+  - site
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} مستودعات لم يُبحث فيها في هذا المتصفح"
+    one: "مستودع واحد لم يُبحث فيه في هذا المتصفح"
+    two: "مستودعان لم يُبحث فيهما في هذا المتصفح"
+    few: "{count} مستودعات لم يُبحث فيها في هذا المتصفح"
+    many: "{count} مستودعًا لم يُبحث فيها في هذا المتصفح"
+    other: "{count} مستودع لم يُبحث فيها في هذا المتصفح"
+  de:
+    one: "{count} Repo wurde in diesem Browser nicht durchsucht"
+    other: "{count} Repos wurden in diesem Browser nicht durchsucht"
+  en:
+    one: "{count} repo not searched in this browser"
+    other: "{count} repos not searched in this browser"
+  es:
+    one: "No se buscó en {count} repositorio en este navegador"
+    other: "No se buscó en {count} repositorios en este navegador"
+  ru:
+    one: "В этом браузере не выполнялся поиск в {count} репозитории"
+    few: "В этом браузере не выполнялся поиск в {count} репозиториях"
+    many: "В этом браузере не выполнялся поиск в {count} репозиториях"
+    other: "В этом браузере не выполнялся поиск в {count} репозитория"
+  zh:
+    other: "此浏览器中有 {count} 个仓库未搜索"

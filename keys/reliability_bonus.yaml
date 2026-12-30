@@ -1,7 +1,8 @@
 description: "Call to action"
 source: "+%1$.3f GiB/Day"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: value
     type: float

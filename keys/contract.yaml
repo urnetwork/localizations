@@ -1,8 +1,10 @@
 description: "A label displayed in the center of a contract circle."
 description_auto: true
 source: "Contract"
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - linux
   - windows

@@ -1,7 +1,9 @@
 description: "Referral sheet: the line under the heading that says what a referral gives. 3 GiB is the extra free data each side gets every day (pro.yml referral.bonus_per_referral and referred_bonus); it starts once the invited friend has used the app on 2 different days (the referral claim rule). Keep GiB as it is. Never mention earning or money."
 source: "Invite a friend: you each get 3 GiB more a day once they've used the app on 2 days."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - linux
 localizations:

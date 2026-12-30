@@ -1,7 +1,8 @@
 description: "Call to action"
 source: "Reliability: %1$.3f"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: value
     type: float

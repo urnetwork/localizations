@@ -1,6 +1,8 @@
 description: "A label for a text field where a user can enter a custom network name."
 description_auto: true
 source: "Enter network name"
+deprecated:
+  - apple
 platforms:
   - apple
 localizations:

@@ -1,5 +1,7 @@
 description: "Shows the connect URL currently in use. The argument is the URL."
 source: "Current connect: {url}"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

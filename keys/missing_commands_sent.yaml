@@ -1,0 +1,43 @@
+description: "Settings > Skills (T87 in DESIGN-UI.md): the report of missing commands. Scripts of the person's AI agents run in URnetwork's own shell, which has many commands built in, such as grep, and not all. Over the names of the commands, each with how often it was missing, that a report said. {date} is a day, such as Dec 22, 2026."
+source: "Sent {date}"
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+  - site
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "أُرسل في {date}"
+  cs: "Odesláno {date}"
+  de: "Gesendet am {date}"
+  el: "Στάλθηκε {date}"
+  en: "Sent {date}"
+  es: "Enviado el {date}"
+  es-419: "Enviado el {date}"
+  es-MX: "Enviado el {date}"
+  fa: "ارسال‌شده در {date}"
+  fr: "Envoyé le {date}"
+  he: "נשלח ב־{date}"
+  hi: "{date} को भेजा गया"
+  id: "Terkirim {date}"
+  it: "Inviato il {date}"
+  ja: "{date} に送信"
+  ko: "{date}에 보냄"
+  nl: "Verstuurd op {date}"
+  pl: "Wysłano {date}"
+  pt: "Enviado a {date}"
+  pt-BR: "Enviado em {date}"
+  pt-PT: "Enviado a {date}"
+  ru: "Отправлено {date}"
+  sv: "Skickat {date}"
+  sw: "Ilitumwa {date}"
+  th: "ส่งแล้วเมื่อ {date}"
+  tr: "Gönderildi: {date}"
+  uk: "Надіслано {date}"
+  vi: "Đã gửi {date}"
+  zh: "已于 {date} 发送"
+  zh-HK: "已於 {date} 傳送"

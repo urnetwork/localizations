@@ -1,7 +1,8 @@
 description: "Windows update banner when the installer could not be started: the user runs it by hand. Explorer is the Windows file manager."
 source: "The installer didn't start (it needs administrator approval). The verified download was shown in Explorer — quit the app and run it."
-platforms:
+deprecated:
   - windows
+platforms: []
 localizations:
   ar: "لم يبدأ المثبّت (يحتاج إلى موافقة المسؤول). عُرض الملف الذي تم التحقق منه في مستكشف الملفات — أغلق التطبيق وشغّله."
   cs: "Instalační program se nespustil (vyžaduje schválení správcem). Ověřený soubor se zobrazil v Průzkumníku souborů – ukončete aplikaci a spusťte ho."

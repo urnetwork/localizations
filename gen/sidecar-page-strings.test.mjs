@@ -3,8 +3,9 @@
 // ui-site.html #w-burner and #w-bot) for the pages that come with the release
 // (Q16, 2026-12-16). Every public string is approved
 // in English before anyone translates it (G13 in mmm/GROWTH-GUARDRAILS.md). The
-// owner approved these as written on 2026-12-26, so each carries the site's
-// languages. One written later is a draft until it is approved.
+// owner approved these as written on 2026-12-26, and the words of the new pages
+// on 2026-12-29, so each carries the site's languages. One written later is a
+// draft until it is approved.
 // The line on what is audited is a key of its own (burner_bot_audit_line),
 // never repeated here.
 import assert from "node:assert/strict";
@@ -19,8 +20,8 @@ const pages = keys.filter((k) => /^site_(burner|bot)_page_/.test(k.id));
 test("both pages have their copy in the store", () => {
 	assert.ok(pages.some((k) => k.id === "site_burner_page_title"));
 	assert.ok(pages.some((k) => k.id === "site_bot_page_title"));
-	assert.equal(byId.get("site_burner_page_title").localizations.en, "Email only you can read");
-	assert.equal(byId.get("site_bot_page_title").localizations.en, "A private bot that remembers");
+	assert.equal(byId.get("site_burner_page_title").localizations.en, "Email you own");
+	assert.equal(byId.get("site_bot_page_title").localizations.en, "AI that finishes the job");
 });
 
 test("every page key is the site's, in each of the site's languages once it is approved", () => {

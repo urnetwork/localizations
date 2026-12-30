@@ -1,5 +1,7 @@
 description: "Button, with seedphrase_unconfirmed: gives the account a recovery phrase to save through the Regenerate flow, since the first one was never confirmed and is not kept (owner decision 10). Its confirmation is seedphrase_show_warning."
 source: "Show recovery phrase"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

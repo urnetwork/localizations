@@ -1,7 +1,9 @@
 description: "Fine print under the buy button when a coin pays for a data pack: a one-time payment, and the data it adds expires a year after purchase."
 source: "A one-time payment. The data stays valid for a year."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
   - site
 localizations:

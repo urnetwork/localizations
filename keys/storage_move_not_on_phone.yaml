@@ -1,9 +1,9 @@
 description: "Moving storage (ST7) on a phone, whose storage can’t be moved yet by it or by another device. The second sentence is about that storage."
 source: "This phone can’t move its storage yet. It stays on this phone."
-platforms:
+deprecated:
   - android
   - apple
-table: Sidecar
+platforms: []
 localizations:
   ar: "لا يمكن لهذا الهاتف نقل تخزينه بعد. سيبقى على هذا الهاتف."
   cs: "Tento telefon zatím nemůže své úložiště přesunout. Zůstává v tomto telefonu."

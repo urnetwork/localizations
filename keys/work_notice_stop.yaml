@@ -1,5 +1,7 @@
 description: "A phone's notification about sessions that go on after the person left the app. It shows on a locked phone too. The button that pauses them until the app is open again."
 source: "Pause"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

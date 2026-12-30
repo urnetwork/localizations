@@ -1,0 +1,38 @@
+description: "The page \"Which file?\" of the Bot tab (T46 in DESIGN-UI.md), which finds the person's files by their names. The button on the line that says how many of the person's repositories were not searched on this device (bot_file_repos_away_device on a phone, bot_file_repos_away in a browser), since it keeps the names of only some of them: fetches the names of the rest and searches again."
+source: "Search more"
+platforms:
+  - android
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "البحث في المزيد"
+  cs: "Hledat ve zbytku"
+  de: "Mehr durchsuchen"
+  el: "Αναζήτηση σε περισσότερα"
+  en: "Search more"
+  es: "Buscar en más"
+  es-419: "Buscar en más"
+  es-MX: "Buscar en más"
+  fa: "جستجوی بیشتر"
+  fr: "Chercher ailleurs aussi"
+  he: "חיפוש במקומות נוספים"
+  hi: "और जगह खोजें"
+  id: "Cari di yang lain"
+  it: "Cerca in altri"
+  ja: "残りも検索"
+  ko: "더 검색"
+  nl: "Meer doorzoeken"
+  pl: "Szukaj w pozostałych"
+  pt: "Pesquisar em mais"
+  pt-BR: "Pesquisar em mais"
+  pt-PT: "Pesquisar em mais"
+  ru: "Искать дальше"
+  sv: "Sök i fler"
+  sw: "Tafuta zaidi"
+  th: "ค้นหาเพิ่มเติม"
+  tr: "Daha fazlasında ara"
+  uk: "Шукати далі"
+  vi: "Tìm thêm"
+  zh: "搜索更多"
+  zh-HK: "搜尋更多"

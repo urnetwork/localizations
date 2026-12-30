@@ -1,7 +1,8 @@
 description: "Description under the add-tile settings row."
 source: "Connect and disconnect from the Quick Settings panel and the lock screen."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "اتصل واقطع الاتصال من لوحة الإعدادات السريعة وشاشة القفل."
   cs: "Připojujte se a odpojujte z panelu Rychlého nastavení a ze zamykací obrazovky."

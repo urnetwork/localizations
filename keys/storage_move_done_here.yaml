@@ -2,10 +2,9 @@ description: "Moving storage, done: {size} is how much moved to the device the a
 source: "Moved {size} to this device"
 platforms:
   - android
-  - windows
   - apple
-deprecated:
   - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: size

@@ -1,7 +1,8 @@
 description: "VLESS settings: note after saving where the VPN service runs separately from the app (the iOS tunnel extension, the desktop service). It reads the settings at its next start."
 source: "The VPN uses the new VLESS settings the next time it connects."
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - windows
   - linux

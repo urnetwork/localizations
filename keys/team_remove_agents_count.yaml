@@ -1,7 +1,8 @@
 description: "Android, the dialog that removes a person from the team: how many agents the person set up for the team go on working without them. %1$s is a number."
 source: "Agents of theirs that stay: %1$s"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "وكلاؤه الذين يبقون: %1$s"
   cs: "Agenti této osoby, kteří zůstávají: %1$s"

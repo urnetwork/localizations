@@ -2,11 +2,10 @@ description: "The compute balance shows billing contacts how many days remain be
 source: "Hosted files will be deleted in {count} days."
 platforms:
   - android
-  - windows
-  - site
   - apple
-deprecated:
   - linux
+  - site
+  - windows
 table: Sidecar
 placeholders:
   - name: count

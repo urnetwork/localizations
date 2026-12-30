@@ -1,5 +1,7 @@
 description: "Snackbar shown when the wallet's public key could not be parsed. Used in Main/Account/Settings/SettingsView.swift."
 source: "Couldn't parse public key, please try again later."
+deprecated:
+  - apple
 platforms:
   - apple
 localizations:

@@ -1,5 +1,7 @@
 description: "Shown with Finish signing in: the app holds a saved account token, but this device's client step never finished (owner decision 10)."
 source: "This device hasn't finished signing in to your account."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

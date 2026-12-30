@@ -1,7 +1,8 @@
 description: "Android, the dialog that removes a person from the team: how many devices of the person stop working in the network. %1$s is a number."
 source: "Devices that lose access: %1$s"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "الأجهزة التي تفقد الوصول: %1$s"
   cs: "Zařízení, která ztratí přístup: %1$s"

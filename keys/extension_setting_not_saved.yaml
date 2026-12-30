@@ -1,5 +1,7 @@
 description: "Browser extension popup, under the Kill switch or the location sync toggle when saving a change failed: the toggle went back to its previous state."
 source: "The setting couldn't be saved, so it didn't change. Try again."
+deprecated:
+  - apple
 platforms:
   - web
   - apple

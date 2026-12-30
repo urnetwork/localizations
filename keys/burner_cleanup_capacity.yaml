@@ -11,7 +11,7 @@ placeholders:
   - name: count
     type: string
 localizations:
-  ar: "تم حظر {count} من خمسة آلاف"
+  ar: "تم حظر {count} من 5,000"
   cs: "Blokováno {count} z 5 000"
   de: "{count} von 5.000 blockiert"
   el: "{count} αποκλεισμένοι από 5.000"
@@ -19,7 +19,7 @@ localizations:
   es: "{count} de 5000 bloqueados"
   es-419: "{count} de 5000 bloqueados"
   es-MX: "{count} de 5000 bloqueados"
-  fa: "{count} از پنج هزار مسدود شده‌اند"
+  fa: "{count} از 5,000 مسدود شده‌اند"
   fr: "{count} bloqués sur 5 000"
   he: "נחסמו {count} מתוך 5,000"
   hi: "5,000 में से {count} ब्लॉक हैं"

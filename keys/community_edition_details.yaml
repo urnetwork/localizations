@@ -1,7 +1,9 @@
 description: "Call to action"
 source: "Get free access to the community edition."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
 localizations:
   ar: "شارك في الشبكة واحصل على وصول مجاني إلى إصدار المجتمع."

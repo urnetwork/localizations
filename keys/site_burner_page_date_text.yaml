@@ -1,0 +1,16 @@
+description: "ur.io/burner, the Burner page: email that comes straight to the person's own phone or computer, an address of its own for each shop that they can switch off, a password manager, spam sorted on the device, dates put in the calendar, and mail taken in at night (words approved by the owner, 2026-12-29). Burner, Bot and URnetwork are names, never translated; addresses, codes, shop, device and model names stay as they are. The place on the page: date text."
+source: "Join us {date} in the {place} to sort donations. Snacks on us."
+platforms:
+  - site
+placeholders:
+  - name: date
+    type: string
+  - name: place
+    type: string
+localizations:
+  ar: "انضم إلينا {date} في {place} لفرز التبرعات. المأكولات الخفيفة علينا."
+  de: "Komm am {date} in den {place} und sortiere mit uns Spenden. Snacks gehen auf uns."
+  en: "Join us {date} in the {place} to sort donations. Snacks on us."
+  es: "Ven el {date} al {place} a clasificar donaciones. Invitamos a algo de picar."
+  ru: "{date} приходите в {place} разбирать пожертвования. Угощение за нами."
+  zh: "{date}，请到{place}一起整理捐赠物品。我们提供点心。"

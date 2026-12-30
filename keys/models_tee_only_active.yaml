@@ -3,11 +3,10 @@ source: "TEE only is on"
 deprecated:
   - linux
   - windows
-platforms:
   - android
   - apple
   - site
-table: Sidecar
+platforms: []
 localizations:
   ar: "وضع TEE فقط مفعّل"
   cs: "Je zapnutý režim Pouze TEE"

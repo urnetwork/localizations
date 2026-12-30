@@ -1,0 +1,40 @@
+description: "Team, the audit log. What an event was, as the title of its row: a person had to sign in through the identity provider before a deadline to keep their access. The deadline is gone, so it ends their access no more."
+source: "Person’s sign-in deadline removed"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "أُلغي موعد تسجيل الدخول المحدد لشخص"
+  cs: "Termín pro přihlášení člověka zrušen"
+  de: "Anmeldefrist einer Person aufgehoben"
+  el: "Καταργήθηκε η προθεσμία σύνδεσης ενός ατόμου"
+  en: "Person’s sign-in deadline removed"
+  es: "Plazo de inicio de sesión de una persona eliminado"
+  es-419: "Plazo de inicio de sesión de una persona eliminado"
+  es-MX: "Plazo de inicio de sesión de una persona eliminado"
+  fa: "مهلت ورود یک شخص برداشته شد"
+  fr: "Échéance de connexion d’une personne supprimée"
+  he: "המועד האחרון לכניסה של אדם הוסר"
+  hi: "व्यक्ति के साइन-इन की समय सीमा हटाई गई"
+  id: "Tenggat masuk seseorang dihapus"
+  it: "Scadenza per l’accesso di una persona rimossa"
+  ja: "メンバーのサインイン期限を解除"
+  ko: "구성원의 로그인 기한 해제됨"
+  nl: "Deadline voor aanmelding van persoon verwijderd"
+  pl: "Usunięto termin logowania osoby"
+  pt: "Prazo de início de sessão da pessoa removido"
+  pt-BR: "Prazo de login da pessoa removido"
+  pt-PT: "Prazo de início de sessão da pessoa removido"
+  ru: "Срок входа для участника снят"
+  sv: "Personens tidsgräns för inloggning borttagen"
+  sw: "Muda wa mwisho wa mtu kuingia umeondolewa"
+  th: "ยกเลิกกำหนดลงชื่อเข้าใช้ของบุคคลแล้ว"
+  tr: "Kişinin oturum açma son tarihi kaldırıldı"
+  uk: "Термін входу для учасника скасовано"
+  vi: "Đã bỏ thời hạn đăng nhập của một người"
+  zh: "已取消成员的登录期限"
+  zh-HK: "已取消成員的登入期限"

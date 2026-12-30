@@ -1,0 +1,109 @@
+description: "The page \"Which file?\" of the Bot tab (T46 in DESIGN-UI.md), which finds the person's files by their names. A phone or tablet keeps the names of only some of the person's repositories, 32 MiB of them. A line above the files found: {count} is how many repositories were not searched for that reason. Beside it stands the button Search more (bot_file_search_more)."
+source: "{count} repos not searched on this device"
+platforms:
+  - android
+  - apple
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} مستودعات لم يُبحث فيها على هذا الجهاز"
+    one: "مستودع واحد لم يُبحث فيه على هذا الجهاز"
+    two: "مستودعان لم يُبحث فيهما على هذا الجهاز"
+    few: "{count} مستودعات لم يُبحث فيها على هذا الجهاز"
+    many: "{count} مستودعًا لم يُبحث فيها على هذا الجهاز"
+    other: "{count} مستودع لم يُبحث فيها على هذا الجهاز"
+  cs:
+    one: "{count} repozitář na tomto zařízení neprohledán"
+    few: "{count} repozitáře na tomto zařízení neprohledány"
+    many: "{count} repozitáře na tomto zařízení neprohledáno"
+    other: "{count} repozitářů na tomto zařízení neprohledáno"
+  de:
+    one: "{count} Repo wurde auf diesem Gerät nicht durchsucht"
+    other: "{count} Repos wurden auf diesem Gerät nicht durchsucht"
+  el:
+    one: "Δεν έγινε αναζήτηση σε {count} αποθετήριο σε αυτήν τη συσκευή"
+    other: "Δεν έγινε αναζήτηση σε {count} αποθετήρια σε αυτήν τη συσκευή"
+  en:
+    one: "{count} repo not searched on this device"
+    other: "{count} repos not searched on this device"
+  es:
+    one: "No se buscó en {count} repositorio en este dispositivo"
+    other: "No se buscó en {count} repositorios en este dispositivo"
+  es-419:
+    one: "No se buscó en {count} repositorio en este dispositivo"
+    other: "No se buscó en {count} repositorios en este dispositivo"
+  es-MX:
+    one: "No se buscó en {count} repositorio en este dispositivo"
+    other: "No se buscó en {count} repositorios en este dispositivo"
+  fa:
+    one: "{count} مخزن در این دستگاه جستجو نشد"
+    other: "{count} مخزن در این دستگاه جستجو نشد"
+  fr:
+    one: "{count} dépôt non exploré sur cet appareil"
+    other: "{count} dépôts non explorés sur cet appareil"
+  he:
+    one: "מאגר אחד לא נבדק בחיפוש במכשיר הזה"
+    two: "שני מאגרים לא נבדקו בחיפוש במכשיר הזה"
+    many: "{count} מאגרים לא נבדקו בחיפוש במכשיר הזה"
+    other: "{count} מאגרים לא נבדקו בחיפוש במכשיר הזה"
+  hi:
+    one: "इस डिवाइस पर {count} रिपो में खोज नहीं हुई"
+    other: "इस डिवाइस पर {count} रिपो में खोज नहीं हुई"
+  id:
+    other: "{count} repo tidak dicari di perangkat ini"
+  it:
+    one: "{count} repository non cercato su questo dispositivo"
+    other: "{count} repository non cercati su questo dispositivo"
+  ja:
+    other: "このデバイスでは {count} 個のリポジトリが検索されていません"
+  ko:
+    other: "이 기기에서 리포지토리 {count}개를 검색하지 않았습니다"
+  nl:
+    one: "{count} repo niet doorzocht op dit apparaat"
+    other: "{count} repo’s niet doorzocht op dit apparaat"
+  pl:
+    one: "Na tym urządzeniu nie przeszukano {count} repozytorium"
+    few: "Na tym urządzeniu nie przeszukano {count} repozytoriów"
+    many: "Na tym urządzeniu nie przeszukano {count} repozytoriów"
+    other: "Na tym urządzeniu nie przeszukano {count} repozytorium"
+  pt:
+    one: "{count} repositório não pesquisado neste dispositivo"
+    other: "{count} repositórios não pesquisados neste dispositivo"
+  pt-BR:
+    one: "{count} repositório não pesquisado neste dispositivo"
+    other: "{count} repositórios não pesquisados neste dispositivo"
+  pt-PT:
+    one: "{count} repositório não pesquisado neste dispositivo"
+    other: "{count} repositórios não pesquisados neste dispositivo"
+  ru:
+    one: "На этом устройстве не выполнялся поиск в {count} репозитории"
+    few: "На этом устройстве не выполнялся поиск в {count} репозиториях"
+    many: "На этом устройстве не выполнялся поиск в {count} репозиториях"
+    other: "На этом устройстве не выполнялся поиск в {count} репозитория"
+  sv:
+    one: "{count} repo har inte genomsökts på den här enheten"
+    other: "{count} repon har inte genomsökts på den här enheten"
+  sw:
+    one: "Hifadhi {count} haikutafutwa kwenye kifaa hiki"
+    other: "Hifadhi {count} hazikutafutwa kwenye kifaa hiki"
+  th:
+    other: "ยังไม่ได้ค้นหา {count} รีโพบนอุปกรณ์นี้"
+  tr:
+    one: "Bu cihazda {count} depoda arama yapılmadı"
+    other: "Bu cihazda {count} depoda arama yapılmadı"
+  uk:
+    one: "На цьому пристрої не виконувався пошук у {count} репозиторії"
+    few: "На цьому пристрої не виконувався пошук у {count} репозиторіях"
+    many: "На цьому пристрої не виконувався пошук у {count} репозиторіях"
+    other: "На цьому пристрої не виконувався пошук у {count} репозиторія"
+  vi:
+    other: "{count} kho chưa được tìm trên thiết bị này"
+  zh:
+    other: "此设备上有 {count} 个仓库未搜索"
+  zh-HK:
+    other: "此裝置上有 {count} 個儲存庫未搜尋"

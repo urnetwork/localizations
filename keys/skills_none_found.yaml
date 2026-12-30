@@ -1,0 +1,42 @@
+description: "The Bot tab's Featured skills (T54 in DESIGN-UI.md): a search also finds skills in SkillHub's library on this device. SkillHub is a public collection of skills, written guides that teach an AI agent how to do a kind of work; keep its name. Over what is found there: none of the skills that URnetwork chose for this release matches. {query} is what was searched for."
+source: "No featured skill matches “{query}”."
+platforms:
+  - linux
+  - android
+  - apple
+  - windows
+table: Sidecar
+placeholders:
+  - name: query
+    type: string
+localizations:
+  ar: "لا توجد مهارة مميزة تطابق «{query}»."
+  cs: "Výrazu „{query}“ neodpovídá žádná vybraná dovednost."
+  de: "Keine ausgewählte Fähigkeit passt zu „{query}“."
+  el: "Καμία επιλεγμένη δεξιότητα δεν ταιριάζει με «{query}»."
+  en: "No featured skill matches “{query}”."
+  es: "Ninguna habilidad destacada coincide con «{query}»."
+  es-419: "Ninguna habilidad destacada coincide con «{query}»."
+  es-MX: "Ninguna habilidad destacada coincide con «{query}»."
+  fa: "هیچ مهارت منتخبی با «{query}» مطابقت ندارد."
+  fr: "Aucune compétence à la une ne correspond à « {query} »."
+  he: "אין מיומנות נבחרת שתואמת ל־״{query}״."
+  hi: "“{query}” से मेल खाता कोई चुनिंदा कौशल नहीं मिला।"
+  id: "Tidak ada keahlian pilihan yang cocok dengan “{query}”."
+  it: "Nessuna competenza in evidenza corrisponde a «{query}»."
+  ja: "「{query}」に一致するおすすめのスキルはありません。"
+  ko: "‘{query}’에 해당하는 추천 스킬이 없습니다."
+  nl: "Geen uitgelichte vaardigheid komt overeen met “{query}”."
+  pl: "Żadna polecana umiejętność nie pasuje do „{query}”."
+  pt: "Nenhuma competência em destaque corresponde a «{query}»."
+  pt-BR: "Nenhuma competência em destaque corresponde a “{query}”."
+  pt-PT: "Nenhuma competência em destaque corresponde a «{query}»."
+  ru: "Среди рекомендуемых навыков по запросу «{query}» ничего не найдено."
+  sv: "Ingen utvald färdighet matchar ”{query}”."
+  sw: "Hakuna ujuzi ulioangaziwa unaolingana na “{query}”."
+  th: "ไม่มีทักษะแนะนำที่ตรงกับ “{query}”"
+  tr: "“{query}” ile eşleşen öne çıkan beceri yok."
+  uk: "Серед рекомендованих навичок за запитом «{query}» нічого не знайдено."
+  vi: "Không có kỹ năng nổi bật nào khớp với “{query}”."
+  zh: "没有与“{query}”匹配的精选技能。"
+  zh-HK: "沒有符合「{query}」的精選技能。"

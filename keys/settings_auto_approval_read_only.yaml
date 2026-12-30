@@ -1,7 +1,8 @@
 description: "Explains that the Android preference is currently read-only."
 source: "This preference is read-only."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "هذا التفضيل للقراءة فقط."
   cs: "Tato předvolba je jen pro čtení."

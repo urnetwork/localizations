@@ -2,8 +2,9 @@ description: "Standalone Seeker verification action (points multiplier only)."
 source: "Verify Seeker"
 deprecated:
   - linux
-platforms:
   - android
+  - apple
+platforms:
   - apple
   - site
 localizations:

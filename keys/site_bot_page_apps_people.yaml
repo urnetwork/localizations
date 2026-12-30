@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: apps people."
+source: "Give it an address like {address}, for your network, people you invite, or everyone."
+platforms:
+  - site
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "امنحها عنوانًا مثل {address}، لشبكتك أو لمن تدعوهم أو للجميع."
+  de: "Gib ihm eine Adresse wie {address}, für dein Netzwerk, für Eingeladene oder für alle."
+  en: "Give it an address like {address}, for your network, people you invite, or everyone."
+  es: "Dale una dirección como {address}, para tu red, para quienes invites o para todos."
+  ru: "Дайте ему адрес вроде {address}: для вашей сети, для приглашённых или для всех."
+  zh: "给它一个类似 {address} 的地址，供您的网络、您邀请的人或所有人使用。"

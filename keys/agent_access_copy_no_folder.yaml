@@ -1,11 +1,12 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. Takes the place of agent_access_copy_folder where this device doesn't know in which folder the session works."
 source: "No files are copied: this device knows no folder of the session."
 platforms:
-  - android
   - apple
   - linux
   - windows
   - site
+deprecated:
+  - android
 table: Sidecar
 localizations:
   ar: "لا تُنسخ أي ملفات: لا يعرف هذا الجهاز أي مجلد للجلسة."

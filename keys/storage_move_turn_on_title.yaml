@@ -1,5 +1,7 @@
 description: "DESIGN-UI.md ST7 to ST16, moving storage to our servers. After “Continue without it” (storage_move_lost_go_on), which did nothing yet: the title over a list of the person’s other devices, computers and phones, that have to be on first."
 source: "Turn these on first"
+deprecated:
+  - apple
 platforms:
   - apple
   - site

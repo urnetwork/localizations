@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: sessions others."
+source: "{agents}: send an open session a task from your phone, and get the result there."
+platforms:
+  - site
+placeholders:
+  - name: agents
+    type: string
+localizations:
+  ar: "{agents}: أرسل مهمة من هاتفك إلى جلسة مفتوحة، واستلم النتيجة هناك."
+  de: "{agents}: Schick einer offenen Sitzung vom Telefon aus eine Aufgabe und erhalte das Ergebnis dort."
+  en: "{agents}: send an open session a task from your phone, and get the result there."
+  es: "{agents}: envía una tarea a una sesión abierta desde tu teléfono y recibe allí el resultado."
+  ru: "{agents}: отправьте открытому сеансу задачу с телефона и получите результат там же."
+  zh: "{agents}：用手机给打开的会话发一项任务，并在手机上收到结果。"
