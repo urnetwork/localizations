@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many things the agent wants to do wait for the person's approval now."
+source: "{count} approvals waiting"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} موافقة معلقة"
+    one: "موافقة واحدة معلقة"
+    two: "موافقتان معلقتان"
+    few: "{count} موافقات معلقة"
+    many: "{count} موافقة معلقة"
+    other: "{count} موافقة معلقة"
+  cs:
+    one: "{count} čekající schválení"
+    few: "{count} čekající schválení"
+    many: "{count} čekajícího schválení"
+    other: "{count} čekajících schválení"
+  de:
+    one: "{count} Genehmigung ausstehend"
+    other: "{count} Genehmigungen ausstehend"
+  el:
+    one: "{count} έγκριση σε αναμονή"
+    other: "{count} εγκρίσεις σε αναμονή"
+  en:
+    one: "{count} approval waiting"
+    other: "{count} approvals waiting"
+  es:
+    one: "{count} aprobación pendiente"
+    other: "{count} aprobaciones pendientes"
+  es-419:
+    one: "{count} aprobación pendiente"
+    other: "{count} aprobaciones pendientes"
+  es-MX:
+    one: "{count} aprobación pendiente"
+    other: "{count} aprobaciones pendientes"
+  fa:
+    one: "{count} تأیید در انتظار"
+    other: "{count} تأیید در انتظار"
+  fr:
+    one: "{count} approbation en attente"
+    other: "{count} approbations en attente"
+  he:
+    one: "אישור אחד ממתין"
+    two: "{count} אישורים ממתינים"
+    many: "{count} אישורים ממתינים"
+    other: "{count} אישורים ממתינים"
+  hi:
+    one: "{count} मंज़ूरी लंबित"
+    other: "{count} मंज़ूरियाँ लंबित"
+  id:
+    other: "{count} persetujuan tertunda"
+  it:
+    one: "{count} approvazione in sospeso"
+    other: "{count} approvazioni in sospeso"
+  ja:
+    other: "{count} 件の承認待ち"
+  ko:
+    other: "승인 대기 {count}건"
+  nl:
+    one: "{count} openstaande goedkeuring"
+    other: "{count} openstaande goedkeuringen"
+  pl:
+    one: "{count} oczekujące zatwierdzenie"
+    few: "{count} oczekujące zatwierdzenia"
+    many: "{count} oczekujących zatwierdzeń"
+    other: "{count} oczekującego zatwierdzenia"
+  pt:
+    one: "{count} aprovação pendente"
+    other: "{count} aprovações pendentes"
+  pt-BR:
+    one: "{count} aprovação pendente"
+    other: "{count} aprovações pendentes"
+  pt-PT:
+    one: "{count} aprovação pendente"
+    other: "{count} aprovações pendentes"
+  ru:
+    one: "{count} запрос ждёт одобрения"
+    few: "{count} запроса ждут одобрения"
+    many: "{count} запросов ждут одобрения"
+    other: "{count} запроса ждут одобрения"
+  sv:
+    one: "{count} väntande godkännande"
+    other: "{count} väntande godkännanden"
+  sw:
+    one: "idhini {count} inasubiri"
+    other: "idhini {count} zinasubiri"
+  th:
+    other: "รอการอนุมัติ {count} รายการ"
+  tr:
+    one: "{count} onay bekliyor"
+    other: "{count} onay bekliyor"
+  uk:
+    one: "{count} запит чекає на схвалення"
+    few: "{count} запити чекають на схвалення"
+    many: "{count} запитів чекають на схвалення"
+    other: "{count} запиту чекає на схвалення"
+  vi:
+    other: "{count} yêu cầu chờ phê duyệt"
+  zh:
+    other: "{count} 项待批准"
+  zh-HK:
+    other: "{count} 項待批准"

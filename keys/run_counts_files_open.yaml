@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many files a command of the agent has open at this moment. Shown where no other count of files stands before it on the line; after one the shorter run_counts_open stands in its place."
+source: "{count} files open now"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} ملف مفتوح الآن"
+    one: "ملف واحد مفتوح الآن"
+    two: "ملفان مفتوحان الآن"
+    few: "{count} ملفات مفتوحة الآن"
+    many: "{count} ملفًا مفتوحًا الآن"
+    other: "{count} ملف مفتوح الآن"
+  cs:
+    one: "{count} právě otevřený soubor"
+    few: "{count} právě otevřené soubory"
+    many: "{count} právě otevřeného souboru"
+    other: "{count} právě otevřených souborů"
+  de:
+    one: "{count} Datei gerade offen"
+    other: "{count} Dateien gerade offen"
+  el:
+    one: "{count} αρχείο ανοιχτό τώρα"
+    other: "{count} αρχεία ανοιχτά τώρα"
+  en:
+    one: "{count} file open now"
+    other: "{count} files open now"
+  es:
+    one: "{count} archivo abierto ahora"
+    other: "{count} archivos abiertos ahora"
+  es-419:
+    one: "{count} archivo abierto ahora"
+    other: "{count} archivos abiertos ahora"
+  es-MX:
+    one: "{count} archivo abierto ahora"
+    other: "{count} archivos abiertos ahora"
+  fa:
+    one: "{count} فایل اکنون باز است"
+    other: "{count} فایل اکنون باز است"
+  fr:
+    one: "{count} fichier ouvert en ce moment"
+    other: "{count} fichiers ouverts en ce moment"
+  he:
+    one: "קובץ אחד פתוח כעת"
+    two: "{count} קבצים פתוחים כעת"
+    many: "{count} קבצים פתוחים כעת"
+    other: "{count} קבצים פתוחים כעת"
+  hi:
+    one: "{count} फ़ाइल अभी खुली है"
+    other: "{count} फ़ाइलें अभी खुली हैं"
+  id:
+    other: "{count} file terbuka sekarang"
+  it:
+    one: "{count} file aperto ora"
+    other: "{count} file aperti ora"
+  ja:
+    other: "{count} 件のファイルを開いています"
+  ko:
+    other: "파일 {count}개 열려 있음"
+  nl:
+    one: "{count} bestand nu open"
+    other: "{count} bestanden nu open"
+  pl:
+    one: "{count} plik otwarty teraz"
+    few: "{count} pliki otwarte teraz"
+    many: "{count} plików otwartych teraz"
+    other: "{count} pliku otwartego teraz"
+  pt:
+    one: "{count} ficheiro aberto agora"
+    other: "{count} ficheiros abertos agora"
+  pt-BR:
+    one: "{count} arquivo aberto agora"
+    other: "{count} arquivos abertos agora"
+  pt-PT:
+    one: "{count} ficheiro aberto agora"
+    other: "{count} ficheiros abertos agora"
+  ru:
+    one: "{count} файл сейчас открыт"
+    few: "{count} файла сейчас открыто"
+    many: "{count} файлов сейчас открыто"
+    other: "{count} файла сейчас открыто"
+  sv:
+    one: "{count} fil öppen nu"
+    other: "{count} filer öppna nu"
+  sw:
+    one: "faili {count} iko wazi sasa"
+    other: "faili {count} ziko wazi sasa"
+  th:
+    other: "เปิดไฟล์อยู่ {count} ไฟล์"
+  tr:
+    one: "{count} dosya şu an açık"
+    other: "{count} dosya şu an açık"
+  uk:
+    one: "{count} файл зараз відкрито"
+    few: "{count} файли зараз відкрито"
+    many: "{count} файлів зараз відкрито"
+    other: "{count} файлу зараз відкрито"
+  vi:
+    other: "{count} tệp đang mở"
+  zh:
+    other: "当前打开 {count} 个文件"
+  zh-HK:
+    other: "目前開啟 {count} 個檔案"

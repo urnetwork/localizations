@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many things the agent wanted to do the person approved. Shown only on the run's own page."
+source: "{count} approvals given"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} موافقة ممنوحة"
+    one: "موافقة واحدة ممنوحة"
+    two: "موافقتان ممنوحتان"
+    few: "{count} موافقات ممنوحة"
+    many: "{count} موافقة ممنوحة"
+    other: "{count} موافقة ممنوحة"
+  cs:
+    one: "{count} udělené schválení"
+    few: "{count} udělená schválení"
+    many: "{count} uděleného schválení"
+    other: "{count} udělených schválení"
+  de:
+    one: "{count} Genehmigung erteilt"
+    other: "{count} Genehmigungen erteilt"
+  el:
+    one: "{count} έγκριση δόθηκε"
+    other: "{count} εγκρίσεις δόθηκαν"
+  en:
+    one: "{count} approval given"
+    other: "{count} approvals given"
+  es:
+    one: "{count} aprobación concedida"
+    other: "{count} aprobaciones concedidas"
+  es-419:
+    one: "{count} aprobación concedida"
+    other: "{count} aprobaciones concedidas"
+  es-MX:
+    one: "{count} aprobación concedida"
+    other: "{count} aprobaciones concedidas"
+  fa:
+    one: "{count} تأیید داده شد"
+    other: "{count} تأیید داده شد"
+  fr:
+    one: "{count} approbation accordée"
+    other: "{count} approbations accordées"
+  he:
+    one: "אישור אחד ניתן"
+    two: "{count} אישורים ניתנו"
+    many: "{count} אישורים ניתנו"
+    other: "{count} אישורים ניתנו"
+  hi:
+    one: "{count} मंज़ूरी दी गई"
+    other: "{count} मंज़ूरियाँ दी गईं"
+  id:
+    other: "{count} persetujuan diberikan"
+  it:
+    one: "{count} approvazione concessa"
+    other: "{count} approvazioni concesse"
+  ja:
+    other: "{count} 件を承認"
+  ko:
+    other: "승인됨 {count}건"
+  nl:
+    one: "{count} goedkeuring gegeven"
+    other: "{count} goedkeuringen gegeven"
+  pl:
+    one: "{count} udzielone zatwierdzenie"
+    few: "{count} udzielone zatwierdzenia"
+    many: "{count} udzielonych zatwierdzeń"
+    other: "{count} udzielonego zatwierdzenia"
+  pt:
+    one: "{count} aprovação concedida"
+    other: "{count} aprovações concedidas"
+  pt-BR:
+    one: "{count} aprovação concedida"
+    other: "{count} aprovações concedidas"
+  pt-PT:
+    one: "{count} aprovação concedida"
+    other: "{count} aprovações concedidas"
+  ru:
+    one: "{count} запрос одобрен"
+    few: "{count} запроса одобрено"
+    many: "{count} запросов одобрено"
+    other: "{count} запроса одобрено"
+  sv:
+    one: "{count} godkännande givet"
+    other: "{count} godkännanden givna"
+  sw:
+    one: "idhini {count} imetolewa"
+    other: "idhini {count} zimetolewa"
+  th:
+    other: "อนุมัติแล้ว {count} รายการ"
+  tr:
+    one: "{count} onay verildi"
+    other: "{count} onay verildi"
+  uk:
+    one: "{count} запит схвалено"
+    few: "{count} запити схвалено"
+    many: "{count} запитів схвалено"
+    other: "{count} запиту схвалено"
+  vi:
+    other: "{count} yêu cầu đã phê duyệt"
+  zh:
+    other: "已批准 {count} 项"
+  zh-HK:
+    other: "已批准 {count} 項"

@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many different files the agent wrote. It means files, and takes their gender and number: the count of files read always stands right before it, as in \"12 files read · 3 written\". Where none does, run_counts_files_written is shown."
+source: "{count} written"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "مكتوبة: {count}"
+    one: "مكتوبة: {count}"
+    two: "مكتوبة: {count}"
+    few: "مكتوبة: {count}"
+    many: "مكتوبة: {count}"
+    other: "مكتوبة: {count}"
+  cs:
+    one: "{count} zapsaný"
+    few: "{count} zapsané"
+    many: "{count} zapsaného"
+    other: "{count} zapsaných"
+  de:
+    one: "{count} geschrieben"
+    other: "{count} geschrieben"
+  el:
+    one: "{count} γράφτηκε"
+    other: "{count} γράφτηκαν"
+  en:
+    one: "{count} written"
+    other: "{count} written"
+  es:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  es-419:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  es-MX:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  fa:
+    one: "{count} نوشته شد"
+    other: "{count} نوشته شد"
+  fr:
+    one: "{count} écrit"
+    other: "{count} écrits"
+  he:
+    one: "{count} נכתב"
+    two: "{count} נכתבו"
+    many: "{count} נכתבו"
+    other: "{count} נכתבו"
+  hi:
+    one: "{count} लिखी गई"
+    other: "{count} लिखी गईं"
+  id:
+    other: "{count} ditulis"
+  it:
+    one: "{count} scritto"
+    other: "{count} scritti"
+  ja:
+    other: "{count} 件を書き込み"
+  ko:
+    other: "{count}개 씀"
+  nl:
+    one: "{count} geschreven"
+    other: "{count} geschreven"
+  pl:
+    one: "{count} zapisany"
+    few: "{count} zapisane"
+    many: "{count} zapisanych"
+    other: "{count} zapisanego"
+  pt:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  pt-BR:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  pt-PT:
+    one: "{count} escrito"
+    other: "{count} escritos"
+  ru:
+    one: "записано: {count}"
+    few: "записано: {count}"
+    many: "записано: {count}"
+    other: "записано: {count}"
+  sv:
+    one: "{count} skriven"
+    other: "{count} skrivna"
+  sw:
+    one: "{count} imeandikwa"
+    other: "{count} zimeandikwa"
+  th:
+    other: "เขียนแล้ว {count} ไฟล์"
+  tr:
+    one: "{count} yazıldı"
+    other: "{count} yazıldı"
+  uk:
+    one: "записано: {count}"
+    few: "записано: {count}"
+    many: "записано: {count}"
+    other: "записано: {count}"
+  vi:
+    other: "{count} đã ghi"
+  zh:
+    other: "已写入 {count} 个"
+  zh-HK:
+    other: "已寫入 {count} 個"

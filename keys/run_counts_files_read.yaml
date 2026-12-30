@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many different files the agent read, each counted once."
+source: "{count} files read"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} ملف مقروء"
+    one: "ملف واحد مقروء"
+    two: "ملفان مقروءان"
+    few: "{count} ملفات مقروءة"
+    many: "{count} ملفًا مقروءًا"
+    other: "{count} ملف مقروء"
+  cs:
+    one: "{count} přečtený soubor"
+    few: "{count} přečtené soubory"
+    many: "{count} přečteného souboru"
+    other: "{count} přečtených souborů"
+  de:
+    one: "{count} Datei gelesen"
+    other: "{count} Dateien gelesen"
+  el:
+    one: "{count} αρχείο διαβάστηκε"
+    other: "{count} αρχεία διαβάστηκαν"
+  en:
+    one: "{count} file read"
+    other: "{count} files read"
+  es:
+    one: "{count} archivo leído"
+    other: "{count} archivos leídos"
+  es-419:
+    one: "{count} archivo leído"
+    other: "{count} archivos leídos"
+  es-MX:
+    one: "{count} archivo leído"
+    other: "{count} archivos leídos"
+  fa:
+    one: "{count} فایل خوانده شد"
+    other: "{count} فایل خوانده شد"
+  fr:
+    one: "{count} fichier lu"
+    other: "{count} fichiers lus"
+  he:
+    one: "קובץ אחד נקרא"
+    two: "{count} קבצים נקראו"
+    many: "{count} קבצים נקראו"
+    other: "{count} קבצים נקראו"
+  hi:
+    one: "{count} फ़ाइल पढ़ी गई"
+    other: "{count} फ़ाइलें पढ़ी गईं"
+  id:
+    other: "{count} file dibaca"
+  it:
+    one: "{count} file letto"
+    other: "{count} file letti"
+  ja:
+    other: "{count} 件のファイルを読み取り"
+  ko:
+    other: "파일 {count}개 읽음"
+  nl:
+    one: "{count} bestand gelezen"
+    other: "{count} bestanden gelezen"
+  pl:
+    one: "{count} odczytany plik"
+    few: "{count} odczytane pliki"
+    many: "{count} odczytanych plików"
+    other: "{count} odczytanego pliku"
+  pt:
+    one: "{count} ficheiro lido"
+    other: "{count} ficheiros lidos"
+  pt-BR:
+    one: "{count} arquivo lido"
+    other: "{count} arquivos lidos"
+  pt-PT:
+    one: "{count} ficheiro lido"
+    other: "{count} ficheiros lidos"
+  ru:
+    one: "{count} файл прочитан"
+    few: "{count} файла прочитано"
+    many: "{count} файлов прочитано"
+    other: "{count} файла прочитано"
+  sv:
+    one: "{count} fil läst"
+    other: "{count} filer lästa"
+  sw:
+    one: "faili {count} imesomwa"
+    other: "faili {count} zimesomwa"
+  th:
+    other: "อ่านไฟล์แล้ว {count} ไฟล์"
+  tr:
+    one: "{count} dosya okundu"
+    other: "{count} dosya okundu"
+  uk:
+    one: "{count} файл прочитано"
+    few: "{count} файли прочитано"
+    many: "{count} файлів прочитано"
+    other: "{count} файлу прочитано"
+  vi:
+    other: "{count} tệp đã đọc"
+  zh:
+    other: "已读取 {count} 个文件"
+  zh-HK:
+    other: "已讀取 {count} 個檔案"

@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many things the agent wanted to do the person refused. Shown only on the run's own page."
+source: "{count} approvals refused"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "{count} موافقة مرفوضة"
+    one: "موافقة واحدة مرفوضة"
+    two: "موافقتان مرفوضتان"
+    few: "{count} موافقات مرفوضة"
+    many: "{count} موافقة مرفوضة"
+    other: "{count} موافقة مرفوضة"
+  cs:
+    one: "{count} zamítnuté schválení"
+    few: "{count} zamítnutá schválení"
+    many: "{count} zamítnutého schválení"
+    other: "{count} zamítnutých schválení"
+  de:
+    one: "{count} Genehmigung abgelehnt"
+    other: "{count} Genehmigungen abgelehnt"
+  el:
+    one: "{count} έγκριση απορρίφθηκε"
+    other: "{count} εγκρίσεις απορρίφθηκαν"
+  en:
+    one: "{count} approval refused"
+    other: "{count} approvals refused"
+  es:
+    one: "{count} aprobación denegada"
+    other: "{count} aprobaciones denegadas"
+  es-419:
+    one: "{count} aprobación denegada"
+    other: "{count} aprobaciones denegadas"
+  es-MX:
+    one: "{count} aprobación denegada"
+    other: "{count} aprobaciones denegadas"
+  fa:
+    one: "{count} تأیید رد شد"
+    other: "{count} تأیید رد شد"
+  fr:
+    one: "{count} approbation refusée"
+    other: "{count} approbations refusées"
+  he:
+    one: "אישור אחד נדחה"
+    two: "{count} אישורים נדחו"
+    many: "{count} אישורים נדחו"
+    other: "{count} אישורים נדחו"
+  hi:
+    one: "{count} मंज़ूरी अस्वीकार की गई"
+    other: "{count} मंज़ूरियाँ अस्वीकार की गईं"
+  id:
+    other: "{count} persetujuan ditolak"
+  it:
+    one: "{count} approvazione rifiutata"
+    other: "{count} approvazioni rifiutate"
+  ja:
+    other: "{count} 件を拒否"
+  ko:
+    other: "거부됨 {count}건"
+  nl:
+    one: "{count} goedkeuring geweigerd"
+    other: "{count} goedkeuringen geweigerd"
+  pl:
+    one: "{count} odrzucone zatwierdzenie"
+    few: "{count} odrzucone zatwierdzenia"
+    many: "{count} odrzuconych zatwierdzeń"
+    other: "{count} odrzuconego zatwierdzenia"
+  pt:
+    one: "{count} aprovação recusada"
+    other: "{count} aprovações recusadas"
+  pt-BR:
+    one: "{count} aprovação negada"
+    other: "{count} aprovações negadas"
+  pt-PT:
+    one: "{count} aprovação recusada"
+    other: "{count} aprovações recusadas"
+  ru:
+    one: "{count} запрос отклонён"
+    few: "{count} запроса отклонено"
+    many: "{count} запросов отклонено"
+    other: "{count} запроса отклонено"
+  sv:
+    one: "{count} godkännande nekat"
+    other: "{count} godkännanden nekade"
+  sw:
+    one: "idhini {count} imekataliwa"
+    other: "idhini {count} zimekataliwa"
+  th:
+    other: "ปฏิเสธแล้ว {count} รายการ"
+  tr:
+    one: "{count} onay reddedildi"
+    other: "{count} onay reddedildi"
+  uk:
+    one: "{count} запит відхилено"
+    few: "{count} запити відхилено"
+    many: "{count} запитів відхилено"
+    other: "{count} запиту відхилено"
+  vi:
+    other: "{count} yêu cầu đã từ chối"
+  zh:
+    other: "已拒绝 {count} 项"
+  zh-HK:
+    other: "已拒絕 {count} 項"

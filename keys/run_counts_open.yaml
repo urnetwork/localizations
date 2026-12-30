@@ -1,0 +1,112 @@
+description: "What an AI agent's run did so far, in plain numbers, shown on one line where the run reported no plan (\"What a run did\" in DESIGN-UI.md): on the Bot tab above the run (T1), on an agent's card (T8), in the list of programs (T13), on a program's page (T14) and in the desktop menu (D4). The parts of the line are joined by a dot, as in \"Working · 12 files read · 3 written · 1 open now · 41 tool calls · 1 approval waiting\", and a count of zero is left out. How many files a command of the agent has open at this moment. It means files, and takes their gender and number: another count of files always stands right before it, as in \"12 files read · 1 open now\". Where none does, run_counts_files_open is shown."
+source: "{count} open now"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+plurals:
+  select: count
+localizations:
+  ar:
+    zero: "مفتوحة الآن: {count}"
+    one: "مفتوحة الآن: {count}"
+    two: "مفتوحة الآن: {count}"
+    few: "مفتوحة الآن: {count}"
+    many: "مفتوحة الآن: {count}"
+    other: "مفتوحة الآن: {count}"
+  cs:
+    one: "{count} právě otevřený"
+    few: "{count} právě otevřené"
+    many: "{count} právě otevřeného"
+    other: "{count} právě otevřených"
+  de:
+    one: "{count} gerade offen"
+    other: "{count} gerade offen"
+  el:
+    one: "{count} ανοιχτό τώρα"
+    other: "{count} ανοιχτά τώρα"
+  en:
+    one: "{count} open now"
+    other: "{count} open now"
+  es:
+    one: "{count} abierto ahora"
+    other: "{count} abiertos ahora"
+  es-419:
+    one: "{count} abierto ahora"
+    other: "{count} abiertos ahora"
+  es-MX:
+    one: "{count} abierto ahora"
+    other: "{count} abiertos ahora"
+  fa:
+    one: "{count} اکنون باز است"
+    other: "{count} اکنون باز است"
+  fr:
+    one: "{count} ouvert en ce moment"
+    other: "{count} ouverts en ce moment"
+  he:
+    one: "{count} פתוח כעת"
+    two: "{count} פתוחים כעת"
+    many: "{count} פתוחים כעת"
+    other: "{count} פתוחים כעת"
+  hi:
+    one: "{count} अभी खुली है"
+    other: "{count} अभी खुली हैं"
+  id:
+    other: "{count} terbuka sekarang"
+  it:
+    one: "{count} aperto ora"
+    other: "{count} aperti ora"
+  ja:
+    other: "{count} 件を開いています"
+  ko:
+    other: "{count}개 열려 있음"
+  nl:
+    one: "{count} nu open"
+    other: "{count} nu open"
+  pl:
+    one: "{count} otwarty teraz"
+    few: "{count} otwarte teraz"
+    many: "{count} otwartych teraz"
+    other: "{count} otwartego teraz"
+  pt:
+    one: "{count} aberto agora"
+    other: "{count} abertos agora"
+  pt-BR:
+    one: "{count} aberto agora"
+    other: "{count} abertos agora"
+  pt-PT:
+    one: "{count} aberto agora"
+    other: "{count} abertos agora"
+  ru:
+    one: "сейчас открыто: {count}"
+    few: "сейчас открыто: {count}"
+    many: "сейчас открыто: {count}"
+    other: "сейчас открыто: {count}"
+  sv:
+    one: "{count} öppen nu"
+    other: "{count} öppna nu"
+  sw:
+    one: "{count} iko wazi sasa"
+    other: "{count} ziko wazi sasa"
+  th:
+    other: "เปิดอยู่ {count} ไฟล์"
+  tr:
+    one: "{count} şu an açık"
+    other: "{count} şu an açık"
+  uk:
+    one: "зараз відкрито: {count}"
+    few: "зараз відкрито: {count}"
+    many: "зараз відкрито: {count}"
+    other: "зараз відкрито: {count}"
+  vi:
+    other: "{count} đang mở"
+  zh:
+    other: "当前打开 {count} 个"
+  zh-HK:
+    other: "目前開啟 {count} 個"
