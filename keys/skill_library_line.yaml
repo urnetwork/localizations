@@ -12,6 +12,100 @@ placeholders:
 plurals:
   select: count
 localizations:
+  ar:
+    zero: "يمكن للجلسات الجديدة استخدام {count} دليل من SkillHub، يفتحها الوكلاء عندما يحتاج عملهم إلى أحدها. يجري البحث فيها على هذا الجهاز، ولم يقرأها أحد في URnetwork."
+    one: "يمكن للجلسات الجديدة استخدام دليل واحد من SkillHub، يفتحه الوكلاء عندما يحتاج عملهم إليه. يجري البحث فيه على هذا الجهاز، ولم يقرأه أحد في URnetwork."
+    two: "يمكن للجلسات الجديدة استخدام دليلين من SkillHub، يفتحهما الوكلاء عندما يحتاج عملهم إلى أحدهما. يجري البحث فيهما على هذا الجهاز، ولم يقرأهما أحد في URnetwork."
+    few: "يمكن للجلسات الجديدة استخدام {count} أدلة من SkillHub، يفتحها الوكلاء عندما يحتاج عملهم إلى أحدها. يجري البحث فيها على هذا الجهاز، ولم يقرأها أحد في URnetwork."
+    many: "يمكن للجلسات الجديدة استخدام {count} دليلًا من SkillHub، يفتحها الوكلاء عندما يحتاج عملهم إلى أحدها. يجري البحث فيها على هذا الجهاز، ولم يقرأها أحد في URnetwork."
+    other: "يمكن للجلسات الجديدة استخدام {count} دليل من SkillHub، يفتحها الوكلاء عندما يحتاج عملهم إلى أحدها. يجري البحث فيها على هذا الجهاز، ولم يقرأها أحد في URnetwork."
+  cs:
+    one: "Nové relace mohou používat {count} návod ze SkillHubu, který agenti otevřou, když ho při práci potřebují. Prohledává ho toto zařízení a nikdo z URnetwork ho nečetl."
+    few: "Nové relace mohou používat {count} návody ze SkillHubu, které agenti otevřou, když některý při práci potřebují. Prohledává je toto zařízení a nikdo z URnetwork je nečetl."
+    many: "Nové relace mohou používat {count} návodu ze SkillHubu, které agenti otevřou, když některý při práci potřebují. Prohledává je toto zařízení a nikdo z URnetwork je nečetl."
+    other: "Nové relace mohou používat {count} návodů ze SkillHubu, které agenti otevřou, když některý při práci potřebují. Prohledává je toto zařízení a nikdo z URnetwork je nečetl."
+  de:
+    one: "Neue Sitzungen können {count} Anleitung von SkillHub verwenden. Agenten öffnen sie, wenn ihre Arbeit sie braucht. Dieses Gerät durchsucht sie, und niemand bei URnetwork hat sie gelesen."
+    other: "Neue Sitzungen können {count} Anleitungen von SkillHub verwenden. Agenten öffnen sie, wenn ihre Arbeit eine braucht. Dieses Gerät durchsucht sie, und niemand bei URnetwork hat sie gelesen."
+  el:
+    one: "Οι νέες συνεδρίες μπορούν να χρησιμοποιούν {count} οδηγό από το SkillHub, που οι πράκτορες ανοίγουν όταν τον χρειάζεται η δουλειά τους. Η αναζήτηση γίνεται σε αυτή τη συσκευή και κανείς στο URnetwork δεν τον έχει διαβάσει."
+    other: "Οι νέες συνεδρίες μπορούν να χρησιμοποιούν {count} οδηγούς από το SkillHub, που οι πράκτορες ανοίγουν όταν η δουλειά τους χρειάζεται κάποιον. Η αναζήτηση γίνεται σε αυτή τη συσκευή και κανείς στο URnetwork δεν τους έχει διαβάσει."
   en:
     one: "New sessions can use {count} guide from SkillHub, which agents open when their work needs it. This device searches it, and nobody at URnetwork read it."
     other: "New sessions can use {count} guides from SkillHub, which agents open when their work needs one. This device searches them, and nobody at URnetwork read them."
+  es:
+    one: "Las sesiones nuevas pueden usar {count} guía de SkillHub, que los agentes abren cuando su trabajo la necesita. La búsqueda se hace en este dispositivo y nadie en URnetwork la ha leído."
+    other: "Las sesiones nuevas pueden usar {count} guías de SkillHub, que los agentes abren cuando su trabajo necesita una. La búsqueda se hace en este dispositivo y nadie en URnetwork las ha leído."
+  es-419:
+    one: "Las sesiones nuevas pueden usar {count} guía de SkillHub, que los agentes abren cuando su trabajo la necesita. La búsqueda se hace en este dispositivo y nadie en URnetwork la leyó."
+    other: "Las sesiones nuevas pueden usar {count} guías de SkillHub, que los agentes abren cuando su trabajo necesita una. La búsqueda se hace en este dispositivo y nadie en URnetwork las leyó."
+  es-MX:
+    one: "Las sesiones nuevas pueden usar {count} guía de SkillHub, que los agentes abren cuando su trabajo la necesita. La búsqueda se hace en este dispositivo y nadie en URnetwork la leyó."
+    other: "Las sesiones nuevas pueden usar {count} guías de SkillHub, que los agentes abren cuando su trabajo necesita una. La búsqueda se hace en este dispositivo y nadie en URnetwork las leyó."
+  fa:
+    one: "نشست‌های جدید می‌توانند از {count} راهنمای SkillHub استفاده کنند که عامل‌ها هر وقت کارشان به آن نیاز داشته باشد باز می‌کنند. جستجو در آن روی همین دستگاه انجام می‌شود و هیچ‌کس در URnetwork آن را نخوانده است."
+    other: "نشست‌های جدید می‌توانند از {count} راهنمای SkillHub استفاده کنند که عامل‌ها هر وقت کارشان به یکی نیاز داشته باشد باز می‌کنند. جستجو در آن‌ها روی همین دستگاه انجام می‌شود و هیچ‌کس در URnetwork آن‌ها را نخوانده است."
+  fr:
+    one: "Les nouvelles sessions peuvent utiliser {count} guide de SkillHub, que les agents ouvrent quand leur travail le demande. La recherche se fait sur cet appareil, et personne chez URnetwork ne l’a lu."
+    other: "Les nouvelles sessions peuvent utiliser {count} guides de SkillHub, que les agents ouvrent quand leur travail en demande un. La recherche se fait sur cet appareil, et personne chez URnetwork ne les a lus."
+  he:
+    one: "סשנים חדשים יכולים להשתמש במדריך אחד מ־SkillHub, שהסוכנים פותחים כשהעבודה שלהם צריכה אותו. החיפוש בו נעשה במכשיר הזה, ואף אחד ב־URnetwork לא קרא אותו."
+    two: "סשנים חדשים יכולים להשתמש ב־{count} מדריכים מ־SkillHub, שהסוכנים פותחים כשהעבודה שלהם צריכה אחד מהם. החיפוש בהם נעשה במכשיר הזה, ואף אחד ב־URnetwork לא קרא אותם."
+    many: "סשנים חדשים יכולים להשתמש ב־{count} מדריכים מ־SkillHub, שהסוכנים פותחים כשהעבודה שלהם צריכה אחד מהם. החיפוש בהם נעשה במכשיר הזה, ואף אחד ב־URnetwork לא קרא אותם."
+    other: "סשנים חדשים יכולים להשתמש ב־{count} מדריכים מ־SkillHub, שהסוכנים פותחים כשהעבודה שלהם צריכה אחד מהם. החיפוש בהם נעשה במכשיר הזה, ואף אחד ב־URnetwork לא קרא אותם."
+  hi:
+    one: "नए सत्र SkillHub की {count} गाइड इस्तेमाल कर सकते हैं, जिसे एजेंट तब खोलते हैं जब उनके काम को उसकी ज़रूरत हो। इसमें खोज इसी डिवाइस पर होती है और URnetwork में किसी ने इसे नहीं पढ़ा।"
+    other: "नए सत्र SkillHub की {count} गाइड इस्तेमाल कर सकते हैं, जिन्हें एजेंट तब खोलते हैं जब उनके काम को किसी एक की ज़रूरत हो। इनमें खोज इसी डिवाइस पर होती है और URnetwork में किसी ने इन्हें नहीं पढ़ा।"
+  id:
+    other: "Sesi baru dapat memakai {count} panduan dari SkillHub, yang dibuka agen saat pekerjaannya memerlukan salah satunya. Pencariannya dilakukan di perangkat ini, dan tidak ada orang di URnetwork yang membacanya."
+  it:
+    one: "Le nuove sessioni possono usare {count} guida di SkillHub, che gli agenti aprono quando il loro lavoro la richiede. La ricerca avviene su questo dispositivo e nessuno in URnetwork l’ha letta."
+    other: "Le nuove sessioni possono usare {count} guide di SkillHub, che gli agenti aprono quando il loro lavoro ne richiede una. La ricerca avviene su questo dispositivo e nessuno in URnetwork le ha lette."
+  ja:
+    other: "新しいセッションで SkillHub の {count} 件のガイドを使えます。エージェントは作業に必要なときにガイドを開きます。検索はこのデバイスで行われ、URnetwork では誰も内容を読んでいません。"
+  ko:
+    other: "새 세션에서 SkillHub의 가이드 {count}개를 사용할 수 있으며, 에이전트는 작업에 필요할 때 가이드를 엽니다. 검색은 이 기기에서 이루어지고, URnetwork에서는 아무도 가이드를 읽지 않았습니다."
+  nl:
+    one: "Nieuwe sessies kunnen {count} handleiding van SkillHub gebruiken, die agents openen als hun werk die nodig heeft. Dit apparaat doorzoekt haar en niemand bij URnetwork heeft haar gelezen."
+    other: "Nieuwe sessies kunnen {count} handleidingen van SkillHub gebruiken, die agents openen als hun werk er een nodig heeft. Dit apparaat doorzoekt ze en niemand bij URnetwork heeft ze gelezen."
+  pl:
+    one: "Nowe sesje mogą korzystać z {count} poradnika ze SkillHub, który agenci otwierają, gdy wymaga go ich praca. Przeszukuje go to urządzenie, a nikt w URnetwork go nie czytał."
+    few: "Nowe sesje mogą korzystać z {count} poradników ze SkillHub, które agenci otwierają, gdy któregoś wymaga ich praca. Przeszukuje je to urządzenie, a nikt w URnetwork ich nie czytał."
+    many: "Nowe sesje mogą korzystać z {count} poradników ze SkillHub, które agenci otwierają, gdy któregoś wymaga ich praca. Przeszukuje je to urządzenie, a nikt w URnetwork ich nie czytał."
+    other: "Nowe sesje mogą korzystać z {count} poradnika ze SkillHub, które agenci otwierają, gdy któregoś wymaga ich praca. Przeszukuje je to urządzenie, a nikt w URnetwork ich nie czytał."
+  pt:
+    one: "As novas sessões podem usar {count} guia do SkillHub, que os agentes abrem quando o trabalho deles precisa dele. A pesquisa é feita neste dispositivo e ninguém na URnetwork o leu."
+    other: "As novas sessões podem usar {count} guias do SkillHub, que os agentes abrem quando o trabalho deles precisa de um. A pesquisa é feita neste dispositivo e ninguém na URnetwork os leu."
+  pt-BR:
+    one: "As novas sessões podem usar {count} guia do SkillHub, que os agentes abrem quando o trabalho deles precisa dele. A busca é feita neste dispositivo, e ninguém na URnetwork o leu."
+    other: "As novas sessões podem usar {count} guias do SkillHub, que os agentes abrem quando o trabalho deles precisa de um. A busca é feita neste dispositivo, e ninguém na URnetwork os leu."
+  pt-PT:
+    one: "As novas sessões podem usar {count} guia do SkillHub, que os agentes abrem quando o trabalho deles precisa dele. A pesquisa é feita neste dispositivo e ninguém na URnetwork o leu."
+    other: "As novas sessões podem usar {count} guias do SkillHub, que os agentes abrem quando o trabalho deles precisa de um. A pesquisa é feita neste dispositivo e ninguém na URnetwork os leu."
+  ru:
+    one: "Новые сеансы могут использовать {count} руководство из SkillHub: агенты открывают его, когда оно нужно для работы. Поиск идёт на этом устройстве, и никто в URnetwork его не читал."
+    few: "Новые сеансы могут использовать {count} руководства из SkillHub: агенты открывают их, когда они нужны для работы. Поиск по ним идёт на этом устройстве, и никто в URnetwork их не читал."
+    many: "Новые сеансы могут использовать {count} руководств из SkillHub: агенты открывают их, когда они нужны для работы. Поиск по ним идёт на этом устройстве, и никто в URnetwork их не читал."
+    other: "Новые сеансы могут использовать {count} руководства из SkillHub: агенты открывают их, когда они нужны для работы. Поиск по ним идёт на этом устройстве, и никто в URnetwork их не читал."
+  sv:
+    one: "Nya sessioner kan använda {count} guide från SkillHub, som agenter öppnar när deras arbete behöver den. Sökningen görs på den här enheten, och ingen på URnetwork har läst den."
+    other: "Nya sessioner kan använda {count} guider från SkillHub, som agenter öppnar när deras arbete behöver en. Sökningen görs på den här enheten, och ingen på URnetwork har läst dem."
+  sw:
+    one: "Vipindi vipya vinaweza kutumia mwongozo {count} kutoka SkillHub, ambao mawakala huufungua kazi yao inapouhitaji. Utafutaji hufanyika kwenye kifaa hiki, na hakuna mtu wa URnetwork aliyeusoma."
+    other: "Vipindi vipya vinaweza kutumia miongozo {count} kutoka SkillHub, ambayo mawakala huifungua kazi yao inapohitaji mmoja. Utafutaji hufanyika kwenye kifaa hiki, na hakuna mtu wa URnetwork aliyeisoma."
+  th:
+    other: "เซสชันใหม่ใช้คู่มือ {count} รายการจาก SkillHub ได้ โดยเอเจนต์จะเปิดเมื่องานต้องใช้ การค้นหาทำบนอุปกรณ์นี้ และไม่มีใครที่ URnetwork ได้อ่านคู่มือเหล่านี้"
+  tr:
+    one: "Yeni oturumlar SkillHub’daki {count} kılavuzu kullanabilir; ajanlar onu işleri gerektirdiğinde açar. Arama bu cihazda yapılır ve URnetwork’te kimse onu okumadı."
+    other: "Yeni oturumlar SkillHub’daki {count} kılavuzu kullanabilir; ajanlar bunları işleri gerektirdiğinde açar. Arama bu cihazda yapılır ve URnetwork’te kimse bunları okumadı."
+  uk:
+    one: "Нові сеанси можуть використовувати {count} посібник зі SkillHub: агенти відкривають його, коли він потрібен для роботи. Пошук відбувається на цьому пристрої, і ніхто в URnetwork його не читав."
+    few: "Нові сеанси можуть використовувати {count} посібники зі SkillHub: агенти відкривають їх, коли вони потрібні для роботи. Пошук у них відбувається на цьому пристрої, і ніхто в URnetwork їх не читав."
+    many: "Нові сеанси можуть використовувати {count} посібників зі SkillHub: агенти відкривають їх, коли вони потрібні для роботи. Пошук у них відбувається на цьому пристрої, і ніхто в URnetwork їх не читав."
+    other: "Нові сеанси можуть використовувати {count} посібника зі SkillHub: агенти відкривають їх, коли вони потрібні для роботи. Пошук у них відбувається на цьому пристрої, і ніхто в URnetwork їх не читав."
+  vi:
+    other: "Các phiên mới có thể dùng {count} hướng dẫn từ SkillHub, được tác nhân mở khi công việc cần đến. Việc tìm kiếm diễn ra trên thiết bị này và không ai ở URnetwork đã đọc chúng."
+  zh:
+    other: "新会话可以使用 SkillHub 的 {count} 份指南，智能体会在工作需要时打开。搜索在此设备上进行，URnetwork 没有任何人阅读过这些指南。"
+  zh-HK:
+    other: "新的工作階段可以使用 SkillHub 的 {count} 份指南，智能體會在工作需要時開啟。搜尋在此裝置上進行，URnetwork 沒有任何人閱讀過這些指南。"
