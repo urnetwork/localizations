@@ -14,12 +14,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا ملفات ولا نواتج طويلة"
-    one: "ملف أو ناتج طويل واحد"
-    two: "ملفان أو ناتجان طويلان"
-    few: "{count} ملفات ونواتج طويلة"
-    many: "{count} ملفًا وناتجًا طويلًا"
-    other: "{count} ملف وناتج طويل"
+    zero: "{count} ملف أو مخرَج طويل"
+    one: "ملف أو مخرَج طويل واحد"
+    two: "ملفان أو مخرَجان طويلان"
+    few: "{count} ملفات ومخرجات طويلة"
+    many: "{count} ملفًا ومخرَجًا طويلًا"
+    other: "{count} ملف ومخرَج طويل"
   cs:
     one: "{count} soubor nebo dlouhý výstup"
     few: "{count} soubory a dlouhé výstupy"
@@ -50,8 +50,8 @@ localizations:
     one: "{count} fichier ou longue sortie"
     other: "{count} fichiers et longues sorties"
   he:
-    one: "קובץ אחד או פלט ארוך אחד"
-    two: "שני קבצים או פלטים ארוכים"
+    one: "קובץ או פלט ארוך אחד"
+    two: "{count} קבצים ופלטים ארוכים"
     many: "{count} קבצים ופלטים ארוכים"
     other: "{count} קבצים ופלטים ארוכים"
   hi:
@@ -63,7 +63,7 @@ localizations:
     one: "{count} file o output lungo"
     other: "{count} file e output lunghi"
   ja:
-    other: "ファイルと長い出力 {count} 件"
+    other: "{count} 件のファイルと長い出力"
   ko:
     other: "파일 및 긴 출력 {count}개"
   nl:
@@ -75,35 +75,35 @@ localizations:
     many: "{count} plików i długich wyników"
     other: "{count} pliku i długiego wyniku"
   pt:
-    one: "{count} ficheiro ou resultado longo"
-    other: "{count} ficheiros e resultados longos"
+    one: "{count} ficheiro ou saída longa"
+    other: "{count} ficheiros e saídas longas"
   pt-BR:
     one: "{count} arquivo ou saída longa"
     other: "{count} arquivos e saídas longas"
   pt-PT:
-    one: "{count} ficheiro ou resultado longo"
-    other: "{count} ficheiros e resultados longos"
+    one: "{count} ficheiro ou saída longa"
+    other: "{count} ficheiros e saídas longas"
   ru:
     one: "{count} файл или длинный вывод"
     few: "{count} файла и длинных вывода"
     many: "{count} файлов и длинных выводов"
-    other: "{count} файла и длинного вывода"
+    other: "{count} файла и длинных вывода"
   sv:
     one: "{count} fil eller lång utdata"
     other: "{count} filer och långa utdata"
   sw:
-    one: "Faili {count} au tokeo refu"
+    one: "Faili au matokeo marefu {count}"
     other: "Faili na matokeo marefu {count}"
   th:
-    other: "ไฟล์และเอาต์พุตยาว {count} รายการ"
+    other: "ไฟล์และผลลัพธ์ยาว {count} รายการ"
   tr:
     one: "{count} dosya veya uzun çıktı"
     other: "{count} dosya ve uzun çıktı"
   uk:
     one: "{count} файл або довгий вивід"
-    few: "{count} файли й довгі виводи"
-    many: "{count} файлів і довгих виводів"
-    other: "{count} файлу й довгого виводу"
+    few: "{count} файли та довгі виводи"
+    many: "{count} файлів та довгих виводів"
+    other: "{count} файлу та довгих виводів"
   vi:
     other: "{count} tệp và đầu ra dài"
   zh:

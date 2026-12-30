@@ -10,12 +10,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "الحجب في الملفات"
+    zero: "الحجب في {count} ملف"
     one: "الحجب في ملف واحد"
-    two: "الحجب في الملفين"
-    few: "الحجب في جميع الملفات وعددها {count}"
-    many: "الحجب في جميع الملفات وعددها {count}"
-    other: "الحجب في جميع الملفات وعددها {count}"
+    two: "الحجب في الملفين كليهما"
+    few: "الحجب في كل الملفات الـ{count}"
+    many: "الحجب في كل الملفات الـ{count}"
+    other: "الحجب في كل الملفات الـ{count}"
   cs:
     one: "Skrýt v {count} souboru"
     few: "Skrýt ve všech {count} souborech"
@@ -40,31 +40,31 @@ localizations:
     one: "Ocultar en {count} archivo"
     other: "Ocultar en los {count} archivos"
   fa:
-    one: "پنهان کردن در {count} فایل"
-    other: "پنهان کردن در همهٔ {count} فایل"
+    one: "پنهان‌سازی در {count} فایل"
+    other: "پنهان‌سازی در هر {count} فایل"
   fr:
     one: "Masquer dans {count} fichier"
     other: "Masquer dans les {count} fichiers"
   he:
-    one: "הסתרה בקובץ אחד"
-    two: "הסתרה בשני הקבצים"
-    many: "הסתרה בכל {count} הקבצים"
-    other: "הסתרה בכל {count} הקבצים"
+    one: "להסתיר בקובץ אחד"
+    two: "להסתיר בכל {count} הקבצים"
+    many: "להסתיר בכל {count} הקבצים"
+    other: "להסתיר בכל {count} הקבצים"
   hi:
     one: "{count} फ़ाइल में छिपाएँ"
     other: "सभी {count} फ़ाइलों में छिपाएँ"
   id:
-    other: "Samarkan dalam {count} file"
+    other: "Samarkan di semua {count} file"
   it:
     one: "Oscura in {count} file"
     other: "Oscura in tutti i {count} file"
   ja:
-    other: "{count} 件のファイルすべてでマスク"
+    other: "{count} 件のファイルすべてをマスク"
   ko:
     other: "파일 {count}개 모두에서 가리기"
   nl:
-    one: "Afschermen in {count} bestand"
-    other: "Afschermen in alle {count} bestanden"
+    one: "In {count} bestand afschermen"
+    other: "In alle {count} bestanden afschermen"
   pl:
     one: "Ukryj w {count} pliku"
     few: "Ukryj we wszystkich {count} plikach"
@@ -83,7 +83,7 @@ localizations:
     one: "Скрыть в {count} файле"
     few: "Скрыть во всех {count} файлах"
     many: "Скрыть во всех {count} файлах"
-    other: "Скрыть во всех {count} файла"
+    other: "Скрыть во всех {count} файлах"
   sv:
     one: "Maskera i {count} fil"
     other: "Maskera i alla {count} filer"
@@ -91,7 +91,7 @@ localizations:
     one: "Ficha katika faili {count}"
     other: "Ficha katika faili zote {count}"
   th:
-    other: "ปิดบังในไฟล์ทั้ง {count} ไฟล์"
+    other: "ปิดบังในไฟล์ทั้งหมด {count} ไฟล์"
   tr:
     one: "{count} dosyada gizle"
     other: "{count} dosyanın tümünde gizle"
@@ -99,9 +99,9 @@ localizations:
     one: "Приховати в {count} файлі"
     few: "Приховати в усіх {count} файлах"
     many: "Приховати в усіх {count} файлах"
-    other: "Приховати в усіх {count} файлу"
+    other: "Приховати в усіх {count} файлах"
   vi:
-    other: "Che trong tất cả {count} tệp"
+    other: "Che trong cả {count} tệp"
   zh:
     other: "在全部 {count} 个文件中遮盖"
   zh-HK:

@@ -1,17 +1,17 @@
 description: "URnetwork's browser extension, in its popup or in a small panel beside a field of a web page. The button that connects the browser to Burner on this computer. Keep the name Burner. The apps name this button in browsers_none."
 source: "Connect Burner"
-deprecated:
-  - windows
-  - linux
 platforms:
   - web
   - apple
+deprecated:
+  - windows
+  - linux
 table: Sidecar
 localizations:
   ar: "ربط Burner"
   cs: "Připojit Burner"
   de: "Burner verbinden"
-  el: "Σύνδεση Burner"
+  el: "Σύνδεση του Burner"
   en: "Connect Burner"
   es: "Conectar Burner"
   es-419: "Conectar Burner"
@@ -21,10 +21,10 @@ localizations:
   he: "חיבור Burner"
   hi: "Burner कनेक्ट करें"
   id: "Hubungkan Burner"
-  it: "Collega Burner"
+  it: "Connetti Burner"
   ja: "Burner を接続"
   ko: "Burner 연결"
-  nl: "Burner koppelen"
+  nl: "Burner verbinden"
   pl: "Połącz Burner"
   pt: "Ligar o Burner"
   pt-BR: "Conectar o Burner"
@@ -33,7 +33,7 @@ localizations:
   sv: "Anslut Burner"
   sw: "Unganisha Burner"
   th: "เชื่อมต่อ Burner"
-  tr: "Burner’ı bağla"
+  tr: "Burner'ı bağla"
   uk: "Підключити Burner"
   vi: "Kết nối Burner"
   zh: "连接 Burner"

@@ -14,17 +14,17 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا مستودعات أخرى ({count})"
-    one: "مستودع آخر ({count})"
-    two: "مستودعان آخران ({count})"
+    zero: "{count} مستودع آخر"
+    one: "مستودع آخر"
+    two: "مستودعان آخران"
     few: "{count} مستودعات أخرى"
     many: "{count} مستودعًا آخر"
     other: "{count} مستودع آخر"
   cs:
-    one: "{count} další repozitář"
-    few: "{count} další repozitáře"
-    many: "{count} dalšího repozitáře"
-    other: "{count} dalších repozitářů"
+    one: "Ještě {count} repozitář"
+    few: "Ještě {count} repozitáře"
+    many: "Ještě {count} repozitáře"
+    other: "Ještě {count} repozitářů"
   de:
     one: "{count} weiteres Repository"
     other: "{count} weitere Repositorys"
@@ -50,7 +50,7 @@ localizations:
     one: "{count} autre dépôt"
     other: "{count} autres dépôts"
   he:
-    one: "עוד מאגר {count}"
+    one: "מאגר נוסף אחד"
     two: "עוד {count} מאגרים"
     many: "עוד {count} מאגרים"
     other: "עוד {count} מאגרים"
@@ -61,7 +61,7 @@ localizations:
     other: "{count} repositori lagi"
   it:
     one: "{count} altro repository"
-    other: "{count} altri repository"
+    other: "Altri {count} repository"
   ja:
     other: "ほか {count} 件のリポジトリ"
   ko:
@@ -95,7 +95,7 @@ localizations:
     one: "Hazina nyingine {count}"
     other: "Hazina nyingine {count}"
   th:
-    other: "อีก {count} ที่เก็บ"
+    other: "ที่เก็บอีก {count} รายการ"
   tr:
     one: "{count} depo daha"
     other: "{count} depo daha"
@@ -105,7 +105,7 @@ localizations:
     many: "Ще {count} репозиторіїв"
     other: "Ще {count} репозиторію"
   vi:
-    other: "{count} kho nữa"
+    other: "Thêm {count} kho nữa"
   zh:
     other: "另有 {count} 个仓库"
   zh-HK:

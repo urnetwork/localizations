@@ -1,0 +1,43 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. A row: what was signed. {person} is a person’s name."
+source: "Remove {person}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: person
+    type: string
+localizations:
+  ar: "إزالة {person}"
+  cs: "Odebrat: {person}"
+  de: "{person} entfernen"
+  el: "Αφαίρεση {person}"
+  en: "Remove {person}"
+  es: "Quitar {person}"
+  es-419: "Quitar {person}"
+  es-MX: "Quitar {person}"
+  fa: "حذف {person}"
+  fr: "Supprimer {person}"
+  he: "הסרת {person}"
+  hi: "{person} हटाएँ"
+  id: "Hapus {person}"
+  it: "Rimuovi {person}"
+  ja: "{person} を削除"
+  ko: "{person} 삭제"
+  nl: "{person} verwijderen"
+  pl: "Usuń: {person}"
+  pt: "Remover {person}"
+  pt-BR: "Remover {person}"
+  pt-PT: "Remover {person}"
+  ru: "Удалить {person}"
+  sv: "Ta bort {person}"
+  sw: "Ondoa {person}"
+  th: "นำ {person} ออก"
+  tr: "{person} kişisini kaldır"
+  uk: "Вилучити {person}"
+  vi: "Xóa {person}"
+  zh: "移除 {person}"
+  zh-HK: "移除 {person}"

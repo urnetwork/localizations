@@ -14,49 +14,49 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم يُمحَ أي إدخال."
+    zero: "مُحي {count} إدخال."
     one: "مُحي إدخال واحد."
     two: "مُحي إدخالان."
     few: "مُحيت {count} إدخالات."
     many: "مُحي {count} إدخالًا."
     other: "مُحي {count} إدخال."
   cs:
-    one: "Vymazán {count} záznam."
-    few: "Vymazány {count} záznamy."
-    many: "Vymazáno {count} záznamu."
-    other: "Vymazáno {count} záznamů."
+    one: "Byla vymazána {count} položka."
+    few: "Byly vymazány {count} položky."
+    many: "Bylo vymazáno {count} položky."
+    other: "Bylo vymazáno {count} položek."
   de:
     one: "{count} Eintrag wurde gelöscht."
     other: "{count} Einträge wurden gelöscht."
   el:
-    one: "Διαγράφηκε {count} καταχώριση."
-    other: "Διαγράφηκαν {count} καταχωρίσεις."
+    one: "{count} καταχώριση διαγράφηκε."
+    other: "{count} καταχωρίσεις διαγράφηκαν."
   en:
     one: "{count} entry was erased."
     other: "{count} entries were erased."
   es:
-    one: "Se borró {count} entrada."
-    other: "Se borraron {count} entradas."
+    one: "Se ha borrado {count} entrada."
+    other: "Se han borrado {count} entradas."
   es-419:
-    one: "Se borró {count} entrada."
-    other: "Se borraron {count} entradas."
+    one: "Se ha borrado {count} entrada."
+    other: "Se han borrado {count} entradas."
   es-MX:
-    one: "Se borró {count} entrada."
-    other: "Se borraron {count} entradas."
+    one: "Se ha borrado {count} entrada."
+    other: "Se han borrado {count} entradas."
   fa:
-    one: "{count} مدخل پاک شد."
-    other: "{count} مدخل پاک شدند."
+    one: "{count} مورد پاک شد."
+    other: "{count} مورد پاک شدند."
   fr:
     one: "{count} entrée a été effacée."
     other: "{count} entrées ont été effacées."
   he:
-    one: "רישום אחד נמחק."
-    two: "שני רישומים נמחקו."
-    many: "{count} רישומים נמחקו."
-    other: "{count} רישומים נמחקו."
+    one: "רשומה אחת נמחקה."
+    two: "{count} רשומות נמחקו."
+    many: "{count} רשומות נמחקו."
+    other: "{count} רשומות נמחקו."
   hi:
-    one: "{count} एंट्री मिटाई गई।"
-    other: "{count} एंट्री मिटाई गईं।"
+    one: "{count} प्रविष्टि मिटाई गई।"
+    other: "{count} प्रविष्टियाँ मिटाई गईं।"
   id:
     other: "{count} entri dihapus."
   it:
@@ -84,10 +84,10 @@ localizations:
     one: "{count} entrada foi apagada."
     other: "{count} entradas foram apagadas."
   ru:
-    one: "Стёрта {count} запись."
-    few: "Стёрты {count} записи."
-    many: "Стёрто {count} записей."
-    other: "Стёрто {count} записи."
+    one: "{count} запись стёрта."
+    few: "{count} записи стёрты."
+    many: "{count} записей стёрто."
+    other: "{count} записи стёрты."
   sv:
     one: "{count} post raderades."
     other: "{count} poster raderades."
@@ -100,10 +100,10 @@ localizations:
     one: "{count} girdi silindi."
     other: "{count} girdi silindi."
   uk:
-    one: "Стерто {count} запис."
-    few: "Стерто {count} записи."
-    many: "Стерто {count} записів."
-    other: "Стерто {count} запису."
+    one: "{count} запис стерто."
+    few: "{count} записи стерто."
+    many: "{count} записів стерто."
+    other: "{count} запису стерто."
   vi:
     other: "Đã xóa {count} mục."
   zh:

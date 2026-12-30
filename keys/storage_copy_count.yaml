@@ -14,9 +14,9 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا نسخ كاملة ({count})"
-    one: "نسخة كاملة واحدة ({count})"
-    two: "نسختان كاملتان ({count})"
+    zero: "{count} نسخة كاملة"
+    one: "نسخة كاملة واحدة"
+    two: "نسختان كاملتان"
     few: "{count} نسخ كاملة"
     many: "{count} نسخة كاملة"
     other: "{count} نسخة كاملة"
@@ -50,20 +50,20 @@ localizations:
     one: "{count} copie complète"
     other: "{count} copies complètes"
   he:
-    one: "עותק מלא {count}"
+    one: "עותק מלא אחד"
     two: "{count} עותקים מלאים"
     many: "{count} עותקים מלאים"
     other: "{count} עותקים מלאים"
   hi:
     one: "{count} पूरी कॉपी"
-    other: "{count} पूरी कॉपी"
+    other: "{count} पूरी कॉपियाँ"
   id:
-    other: "{count} salinan lengkap"
+    other: "{count} salinan penuh"
   it:
     one: "{count} copia completa"
     other: "{count} copie complete"
   ja:
-    other: "完全なコピー {count} 件"
+    other: "フルコピー {count} 件"
   ko:
     other: "전체 사본 {count}개"
   nl:
@@ -107,6 +107,6 @@ localizations:
   vi:
     other: "{count} bản sao đầy đủ"
   zh:
-    other: "{count} 份完整副本"
+    other: "{count} 个完整副本"
   zh-HK:
-    other: "{count} 份完整副本"
+    other: "{count} 個完整副本"

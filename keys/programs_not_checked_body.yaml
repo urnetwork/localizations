@@ -1,0 +1,43 @@
+description: "A program is a written task that the person’s AI agents run again and again (T13, T14 in DESIGN-UI.md). A device that was removed since wrote its newest text, so the program is off until the person chooses a text. Under that title. {device} is the removed device’s name, or programs_removed_device."
+source: "{device} wrote its newest text and was removed since. Choose the text it goes on with."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "كتب {device} أحدث نص له ثم أُزيل منذ ذلك الحين. اختر النص الذي يتابع به."
+  cs: "Nejnovější text napsalo zařízení {device}, které bylo potom odebráno. Vyberte text, se kterým má pokračovat."
+  de: "{device} hat den neuesten Text geschrieben und wurde seitdem entfernt. Wähle den Text, mit dem es weitermacht."
+  el: "Το νεότερο κείμενό του το έγραψε η συσκευή {device}, που έχει αφαιρεθεί από τότε. Επιλέξτε το κείμενο με το οποίο θα συνεχίσει."
+  en: "{device} wrote its newest text and was removed since. Choose the text it goes on with."
+  es: "{device} escribió su texto más reciente y después se quitó. Elige el texto con el que continúa."
+  es-419: "{device} escribió su texto más reciente y después se quitó. Elige el texto con el que continúa."
+  es-MX: "{device} escribió su texto más reciente y después se quitó. Elige el texto con el que continúa."
+  fa: "{device} تازه‌ترین متنش را نوشت و از آن پس حذف شد. متنی را که با آن ادامه می‌دهد انتخاب کنید."
+  fr: "{device} a écrit son texte le plus récent et a été supprimé depuis. Choisissez le texte avec lequel il continue."
+  he: "{device} כתב את הטקסט החדש ביותר שלו והוסר מאז. בחרו את הטקסט שאיתו הוא ממשיך."
+  hi: "{device} ने इसका सबसे नया टेक्स्ट लिखा था और उसके बाद हटा दिया गया। वह टेक्स्ट चुनें जिसके साथ यह आगे चले।"
+  id: "{device} menulis teks terbarunya dan sejak itu dihapus. Pilih teks yang dipakai selanjutnya."
+  it: "{device} ha scritto il testo più recente e poi è stato rimosso. Scegli il testo con cui continuare."
+  ja: "{device} が最新のテキストを書いた後、削除されました。続けて使うテキストを選んでください。"
+  ko: "{device}이(가) 가장 최신 텍스트를 작성한 후 삭제되었습니다. 계속 사용할 텍스트를 선택하세요."
+  nl: "{device} heeft de nieuwste tekst geschreven en is sindsdien verwijderd. Kies de tekst waarmee het verdergaat."
+  pl: "Najnowszy tekst napisano na urządzeniu {device}, które potem usunięto. Wybierz tekst, z którym ma działać dalej."
+  pt: "{device} escreveu o texto mais recente e foi removido depois. Escolha o texto com que continua."
+  pt-BR: "{device} escreveu o texto mais recente e foi removido depois. Escolha o texto com que ele continua."
+  pt-PT: "{device} escreveu o texto mais recente e foi removido depois. Escolha o texto com que continua."
+  ru: "{device} записал самый новый её текст и с тех пор был удалён. Выберите текст, с которым она продолжит."
+  sv: "{device} skrev den nyaste texten och har sedan tagits bort. Välj texten det ska fortsätta med."
+  sw: "{device} kiliandika maandishi yake mapya zaidi na kimeondolewa tangu hapo. Chagua maandishi ambayo itaendelea nayo."
+  th: "{device} เขียนข้อความใหม่ล่าสุดของโปรแกรมและถูกนำออกหลังจากนั้น เลือกข้อความที่โปรแกรมจะใช้ต่อ"
+  tr: "En yeni metnini {device} yazdı ve o zamandan sonra kaldırıldı. Devam edeceği metni seçin."
+  uk: "{device} записав найновіший її текст і відтоді був вилучений. Виберіть текст, з яким вона продовжить."
+  vi: "{device} đã viết văn bản mới nhất của chương trình và sau đó bị gỡ. Hãy chọn văn bản để nó tiếp tục."
+  zh: "{device} 写了它的最新文本，之后已被移除。请选择它继续使用的文本。"
+  zh-HK: "{device} 撰寫了它的最新文字，其後已被移除。請選擇它繼續使用的文字。"

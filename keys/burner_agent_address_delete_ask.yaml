@@ -11,10 +11,10 @@ placeholders:
   - name: address
     type: string
 localizations:
-  ar: "هل تريد حذف {address}؟"
+  ar: "حذف {address}؟"
   cs: "Smazat {address}?"
   de: "{address} löschen?"
-  el: "Διαγραφή {address};"
+  el: "Να διαγραφεί η {address};"
   en: "Delete {address}?"
   es: "¿Eliminar {address}?"
   es-419: "¿Eliminar {address}?"
@@ -22,7 +22,7 @@ localizations:
   fa: "{address} حذف شود؟"
   fr: "Supprimer {address} ?"
   he: "למחוק את {address}?"
-  hi: "क्या {address} हटाएँ?"
+  hi: "{address} डिलीट करें?"
   id: "Hapus {address}?"
   it: "Eliminare {address}?"
   ja: "{address} を削除しますか？"
@@ -34,8 +34,8 @@ localizations:
   pt-PT: "Eliminar {address}?"
   ru: "Удалить {address}?"
   sv: "Radera {address}?"
-  sw: "Ungependa kufuta {address}?"
-  th: "ลบ {address} หรือไม่"
+  sw: "Ufute {address}?"
+  th: "ลบ {address} ไหม"
   tr: "{address} silinsin mi?"
   uk: "Видалити {address}?"
   vi: "Xóa {address}?"

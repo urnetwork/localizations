@@ -1,0 +1,42 @@
+description: "Bridge, the page of one port of another device that the access rules keep this device from (BR4 in DESIGN-UI.md). The person can’t change the rules and asks for access instead. The port is open. {time} is a time or a date."
+source: "You have access until {time}."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: time
+    type: string
+localizations:
+  ar: "لديك وصول حتى {time}."
+  cs: "Přístup máte do {time}."
+  de: "Du hast Zugriff bis {time}."
+  el: "Έχετε πρόσβαση έως {time}."
+  en: "You have access until {time}."
+  es: "Tienes acceso hasta las {time}."
+  es-419: "Tienes acceso hasta las {time}."
+  es-MX: "Tienes acceso hasta las {time}."
+  fa: "تا {time} دسترسی دارید."
+  fr: "Vous avez accès jusqu’à {time}."
+  he: "יש לך גישה עד {time}."
+  hi: "आपके पास {time} तक पहुँच है।"
+  id: "Anda memiliki akses hingga {time}."
+  it: "Hai accesso fino alle {time}."
+  ja: "{time} までアクセスできます。"
+  ko: "{time}까지 접근할 수 있습니다."
+  nl: "Je hebt toegang tot {time}."
+  pl: "Masz dostęp do {time}."
+  pt: "Tem acesso até {time}."
+  pt-BR: "Você tem acesso até {time}."
+  pt-PT: "Tem acesso até {time}."
+  ru: "У вас есть доступ до {time}."
+  sv: "Du har åtkomst till {time}."
+  sw: "Una ufikiaji hadi {time}."
+  th: "คุณมีสิทธิ์เข้าถึงจนถึง {time}"
+  tr: "{time} zamanına kadar erişiminiz var."
+  uk: "Ви маєте доступ до {time}."
+  vi: "Bạn có quyền truy cập cho đến {time}."
+  zh: "你的访问权限有效期至 {time}。"
+  zh-HK: "你的存取權限有效至 {time}。"

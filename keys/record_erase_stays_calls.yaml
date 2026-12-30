@@ -14,56 +14,56 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا استدعاءات للنماذج"
-    one: "استدعاء نموذج واحد، دون ما أُعطي للنموذج"
-    two: "استدعاءان للنماذج، دون ما أُعطي للنموذج"
-    few: "{count} استدعاءات للنماذج، دون ما أُعطي للنموذج"
-    many: "{count} استدعاءً للنماذج، دون ما أُعطي للنموذج"
-    other: "{count} استدعاء للنماذج، دون ما أُعطي للنموذج"
+    zero: "{count} استدعاء للنموذج، دون ما أُعطي للنموذج"
+    one: "استدعاء واحد للنموذج، دون ما أُعطي للنموذج"
+    two: "استدعاءان للنموذج، دون ما أُعطي للنموذج"
+    few: "{count} استدعاءات للنموذج، دون ما أُعطي للنموذج"
+    many: "{count} استدعاءً للنموذج، دون ما أُعطي للنموذج"
+    other: "{count} استدعاء للنموذج، دون ما أُعطي للنموذج"
   cs:
     one: "{count} volání modelu, bez toho, co model dostal"
-    few: "{count} volání modelů, bez toho, co model dostal"
+    few: "{count} volání modelu, bez toho, co model dostal"
     many: "{count} volání modelu, bez toho, co model dostal"
-    other: "{count} volání modelů, bez toho, co model dostal"
+    other: "{count} volání modelu, bez toho, co model dostal"
   de:
-    one: "{count} Modellaufruf, ohne das, was das Modell erhalten hat"
-    other: "{count} Modellaufrufe, ohne das, was das Modell erhalten hat"
+    one: "{count} Modellaufruf, ohne das, was dem Modell gegeben wurde"
+    other: "{count} Modellaufrufe, ohne das, was dem Modell gegeben wurde"
   el:
-    one: "{count} κλήση μοντέλου, χωρίς ό,τι δόθηκε στο μοντέλο"
-    other: "{count} κλήσεις μοντέλων, χωρίς ό,τι δόθηκε στο μοντέλο"
+    one: "{count} κλήση μοντέλου, χωρίς όσα δόθηκαν στο μοντέλο"
+    other: "{count} κλήσεις μοντέλου, χωρίς όσα δόθηκαν στο μοντέλο"
   en:
     one: "{count} model call, without what the model was given"
     other: "{count} model calls, without what the model was given"
   es:
     one: "{count} llamada a un modelo, sin lo que se le dio al modelo"
-    other: "{count} llamadas a modelos, sin lo que se le dio al modelo"
+    other: "{count} llamadas a modelos, sin lo que se les dio a los modelos"
   es-419:
     one: "{count} llamada a un modelo, sin lo que se le dio al modelo"
-    other: "{count} llamadas a modelos, sin lo que se le dio al modelo"
+    other: "{count} llamadas a modelos, sin lo que se les dio a los modelos"
   es-MX:
     one: "{count} llamada a un modelo, sin lo que se le dio al modelo"
-    other: "{count} llamadas a modelos, sin lo que se le dio al modelo"
+    other: "{count} llamadas a modelos, sin lo que se les dio a los modelos"
   fa:
-    one: "{count} فراخوانی مدل، بدون آنچه به مدل داده شد"
-    other: "{count} فراخوانی مدل، بدون آنچه به مدل داده شد"
+    one: "{count} فراخوانی مدل، بدون آنچه به مدل داده شده"
+    other: "{count} فراخوانی مدل، بدون آنچه به مدل داده شده"
   fr:
-    one: "{count} appel de modèle, sans ce que le modèle a reçu"
-    other: "{count} appels de modèle, sans ce que le modèle a reçu"
+    one: "{count} appel au modèle, sans ce qui a été donné au modèle"
+    other: "{count} appels au modèle, sans ce qui a été donné au modèle"
   he:
-    one: "קריאה אחת למודל, בלי מה שהמודל קיבל"
-    two: "שתי קריאות למודלים, בלי מה שהמודל קיבל"
-    many: "{count} קריאות למודלים, בלי מה שהמודל קיבל"
-    other: "{count} קריאות למודלים, בלי מה שהמודל קיבל"
+    one: "קריאה אחת למודל, בלי מה שניתן למודל"
+    two: "{count} קריאות למודל, בלי מה שניתן למודל"
+    many: "{count} קריאות למודל, בלי מה שניתן למודל"
+    other: "{count} קריאות למודל, בלי מה שניתן למודל"
   hi:
-    one: "{count} मॉडल कॉल, मॉडल को जो दिया गया उसके बिना"
-    other: "{count} मॉडल कॉल, मॉडल को जो दिया गया उसके बिना"
+    one: "{count} मॉडल कॉल, इसके बिना कि मॉडल को क्या दिया गया था"
+    other: "{count} मॉडल कॉल, इसके बिना कि मॉडल को क्या दिया गया था"
   id:
     other: "{count} panggilan model, tanpa apa yang diberikan kepada model"
   it:
     one: "{count} chiamata a un modello, senza ciò che il modello ha ricevuto"
-    other: "{count} chiamate a modelli, senza ciò che il modello ha ricevuto"
+    other: "{count} chiamate a modelli, senza ciò che i modelli hanno ricevuto"
   ja:
-    other: "モデル呼び出し {count} 件（モデルに渡した内容を除く）"
+    other: "{count} 件のモデル呼び出し（モデルに渡した内容を除く）"
   ko:
     other: "모델 호출 {count}회(모델에 전달된 내용 제외)"
   nl:
@@ -71,42 +71,42 @@ localizations:
     other: "{count} modelaanroepen, zonder wat het model kreeg"
   pl:
     one: "{count} wywołanie modelu, bez tego, co model otrzymał"
-    few: "{count} wywołania modeli, bez tego, co model otrzymał"
-    many: "{count} wywołań modeli, bez tego, co model otrzymał"
+    few: "{count} wywołania modelu, bez tego, co model otrzymał"
+    many: "{count} wywołań modelu, bez tego, co model otrzymał"
     other: "{count} wywołania modelu, bez tego, co model otrzymał"
   pt:
-    one: "{count} chamada a um modelo, sem o que foi dado ao modelo"
-    other: "{count} chamadas a modelos, sem o que foi dado ao modelo"
+    one: "{count} chamada ao modelo, sem o que foi dado ao modelo"
+    other: "{count} chamadas ao modelo, sem o que foi dado ao modelo"
   pt-BR:
-    one: "{count} chamada a um modelo, sem o que foi dado ao modelo"
-    other: "{count} chamadas a modelos, sem o que foi dado ao modelo"
+    one: "{count} chamada ao modelo, sem o que foi dado ao modelo"
+    other: "{count} chamadas ao modelo, sem o que foi dado ao modelo"
   pt-PT:
-    one: "{count} chamada a um modelo, sem o que foi dado ao modelo"
-    other: "{count} chamadas a modelos, sem o que foi dado ao modelo"
+    one: "{count} chamada ao modelo, sem o que foi dado ao modelo"
+    other: "{count} chamadas ao modelo, sem o que foi dado ao modelo"
   ru:
-    one: "{count} вызов модели, без того, что получила модель"
-    few: "{count} вызова моделей, без того, что получила модель"
-    many: "{count} вызовов моделей, без того, что получила модель"
-    other: "{count} вызова модели, без того, что получила модель"
+    one: "{count} вызов модели, без того, что было передано модели"
+    few: "{count} вызова модели, без того, что было передано модели"
+    many: "{count} вызовов модели, без того, что было передано модели"
+    other: "{count} вызова модели, без того, что было передано модели"
   sv:
-    one: "{count} modellanrop, utan det som modellen fick"
-    other: "{count} modellanrop, utan det som modellen fick"
+    one: "{count} modellanrop, utan det modellen fick"
+    other: "{count} modellanrop, utan det modellen fick"
   sw:
-    one: "Mwito {count} wa modeli, bila kile modeli ilichopewa"
-    other: "Miito {count} ya modeli, bila kile modeli ilichopewa"
+    one: "Ombi {count} la modeli, bila kile modeli ilipewa"
+    other: "Maombi {count} ya modeli, bila kile modeli ilipewa"
   th:
-    other: "การเรียกโมเดล {count} ครั้ง โดยไม่มีสิ่งที่ส่งให้โมเดล"
+    other: "การเรียกโมเดล {count} ครั้ง โดยไม่รวมสิ่งที่ส่งให้โมเดล"
   tr:
     one: "{count} model çağrısı, modele verilenler olmadan"
     other: "{count} model çağrısı, modele verilenler olmadan"
   uk:
-    one: "{count} виклик моделі, без того, що отримала модель"
-    few: "{count} виклики моделей, без того, що отримала модель"
-    many: "{count} викликів моделей, без того, що отримала модель"
-    other: "{count} виклику моделі, без того, що отримала модель"
+    one: "{count} виклик моделі, без того, що було передано моделі"
+    few: "{count} виклики моделі, без того, що було передано моделі"
+    many: "{count} викликів моделі, без того, що було передано моделі"
+    other: "{count} виклику моделі, без того, що було передано моделі"
   vi:
-    other: "{count} lệnh gọi mô hình, không kèm những gì đã đưa cho mô hình"
+    other: "{count} lượt gọi mô hình, không gồm những gì mô hình được cung cấp"
   zh:
     other: "{count} 次模型调用，不含提供给模型的内容"
   zh-HK:
-    other: "{count} 次模型呼叫，不含提供給模型的內容"
+    other: "{count} 次模型呼叫，不包括提供給模型的內容"

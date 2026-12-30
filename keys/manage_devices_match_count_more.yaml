@@ -13,12 +13,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا جهاز مطابق"
-    one: "أكثر من جهاز واحد مطابق"
-    two: "أكثر من جهازين مطابقين"
-    few: "أكثر من {count} أجهزة مطابقة"
-    many: "أكثر من {count} جهازًا مطابقًا"
-    other: "أكثر من {count} جهاز مطابق"
+    zero: "يطابق أكثر من {count} جهاز"
+    one: "يطابق أكثر من جهاز واحد"
+    two: "يطابق أكثر من جهازين"
+    few: "يطابق أكثر من {count} أجهزة"
+    many: "يطابق أكثر من {count} جهازًا"
+    other: "يطابق أكثر من {count} جهاز"
   cs:
     one: "Odpovídá přes {count} zařízení"
     few: "Odpovídají přes {count} zařízení"
@@ -28,20 +28,20 @@ localizations:
     one: "Über {count} Gerät passt"
     other: "Über {count} Geräte passen"
   el:
-    one: "Ταιριάζει πάνω από {count} συσκευή"
-    other: "Ταιριάζουν πάνω από {count} συσκευές"
+    one: "Πάνω από {count} συσκευή ταιριάζει"
+    other: "Πάνω από {count} συσκευές ταιριάζουν"
   en:
     one: "Over {count} device matches"
     other: "Over {count} devices match"
   es:
-    one: "Más de {count} dispositivo coincide"
-    other: "Más de {count} dispositivos coinciden"
+    one: "Coincide más de {count} dispositivo"
+    other: "Coinciden más de {count} dispositivos"
   es-419:
-    one: "Más de {count} dispositivo coincide"
-    other: "Más de {count} dispositivos coinciden"
+    one: "Coincide más de {count} dispositivo"
+    other: "Coinciden más de {count} dispositivos"
   es-MX:
-    one: "Más de {count} dispositivo coincide"
-    other: "Más de {count} dispositivos coinciden"
+    one: "Coincide más de {count} dispositivo"
+    other: "Coinciden más de {count} dispositivos"
   fa:
     one: "بیش از {count} دستگاه مطابقت دارد"
     other: "بیش از {count} دستگاه مطابقت دارند"
@@ -50,29 +50,29 @@ localizations:
     other: "Plus de {count} appareils correspondent"
   he:
     one: "יותר ממכשיר אחד מתאים"
-    two: "יותר משני מכשירים מתאימים"
+    two: "יותר מ-{count} מכשירים מתאימים"
     many: "יותר מ-{count} מכשירים מתאימים"
     other: "יותר מ-{count} מכשירים מתאימים"
   hi:
-    one: "{count} से ज़्यादा डिवाइस मेल खाता है"
-    other: "{count} से ज़्यादा डिवाइस मेल खाते हैं"
+    one: "{count} से ज़्यादा डिवाइस मिलता है"
+    other: "{count} से ज़्यादा डिवाइस मिलते हैं"
   id:
     other: "Lebih dari {count} perangkat cocok"
   it:
-    one: "Oltre {count} dispositivo corrisponde"
-    other: "Oltre {count} dispositivi corrispondono"
+    one: "Più di {count} dispositivo corrisponde"
+    other: "Più di {count} dispositivi corrispondono"
   ja:
     other: "{count} 台を超えるデバイスが一致"
   ko:
-    other: "{count}대가 넘는 기기 일치"
+    other: "일치하는 기기 {count}대 초과"
   nl:
     one: "Meer dan {count} apparaat komt overeen"
     other: "Meer dan {count} apparaten komen overeen"
   pl:
-    one: "Pasuje ponad {count} urządzenie"
-    few: "Pasują ponad {count} urządzenia"
-    many: "Pasuje ponad {count} urządzeń"
-    other: "Pasuje ponad {count} urządzenia"
+    one: "Ponad {count} urządzenie pasuje"
+    few: "Ponad {count} urządzenia pasują"
+    many: "Ponad {count} urządzeń pasuje"
+    other: "Ponad {count} urządzenia pasuje"
   pt:
     one: "Mais de {count} dispositivo corresponde"
     other: "Mais de {count} dispositivos correspondem"
@@ -83,10 +83,10 @@ localizations:
     one: "Mais de {count} dispositivo corresponde"
     other: "Mais de {count} dispositivos correspondem"
   ru:
-    one: "Подходит более {count} устройства"
-    few: "Подходят более {count} устройств"
-    many: "Подходят более {count} устройств"
-    other: "Подходят более {count} устройства"
+    one: "Подходит больше {count} устройства"
+    few: "Подходит больше {count} устройств"
+    many: "Подходит больше {count} устройств"
+    other: "Подходит больше {count} устройства"
   sv:
     one: "Över {count} enhet matchar"
     other: "Över {count} enheter matchar"
@@ -99,13 +99,13 @@ localizations:
     one: "{count} üzeri cihaz eşleşiyor"
     other: "{count} üzeri cihaz eşleşiyor"
   uk:
-    one: "Підходить понад {count} пристрій"
-    few: "Підходять понад {count} пристрої"
-    many: "Підходять понад {count} пристроїв"
-    other: "Підходять понад {count} пристрою"
+    one: "Відповідає понад {count} пристрій"
+    few: "Відповідає понад {count} пристрої"
+    many: "Відповідає понад {count} пристроїв"
+    other: "Відповідає понад {count} пристрою"
   vi:
     other: "Hơn {count} thiết bị khớp"
   zh:
     other: "超过 {count} 台设备匹配"
   zh-HK:
-    other: "超過 {count} 部裝置匹配"
+    other: "超過 {count} 部裝置相符"

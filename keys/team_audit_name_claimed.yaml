@@ -1,11 +1,11 @@
 description: "Team, the audit log. What an event was, as the title of its row: a member claimed a name for the network. A claim is a wish for a name that may be somebody else’s: whether the network gets it shows later."
 source: "Network name claimed"
 platforms:
-  - linux
   - android
-  - windows
   - apple
+  - linux
   - site
+  - windows
 table: Sidecar
 localizations:
   ar: "قُدّمت مطالبة باسم شبكة"

@@ -1,0 +1,42 @@
+description: "Bridge, the page of one port of another device that the access rules keep this device from (BR4 in DESIGN-UI.md). The person can’t change the rules and asks for access instead. Under the list of who decides, which shows the first of them only."
+source: "{count} more"
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+placeholders:
+  - name: count
+    type: int
+localizations:
+  ar: "{count} أيضًا"
+  cs: "Ještě {count}"
+  de: "{count} weitere"
+  el: "{count} ακόμη"
+  en: "{count} more"
+  es: "{count} más"
+  es-419: "{count} más"
+  es-MX: "{count} más"
+  fa: "{count} مورد دیگر"
+  fr: "{count} de plus"
+  he: "עוד {count}"
+  hi: "{count} और"
+  id: "{count} lagi"
+  it: "Altri {count}"
+  ja: "ほか {count} 件"
+  ko: "{count}개 더"
+  nl: "Nog {count}"
+  pl: "Jeszcze {count}"
+  pt: "Mais {count}"
+  pt-BR: "Mais {count}"
+  pt-PT: "Mais {count}"
+  ru: "Ещё {count}"
+  sv: "{count} till"
+  sw: "{count} zaidi"
+  th: "อีก {count}"
+  tr: "{count} tane daha"
+  uk: "Ще {count}"
+  vi: "Thêm {count}"
+  zh: "另有 {count} 个"
+  zh-HK: "另有 {count} 個"

@@ -1,0 +1,45 @@
+description: "A Team’s access rules (TM7 in DESIGN-UI.md): which roles reach which devices and ports. A card above the rules, on a device that was offline so long that it started again from a saved state. Who signed the rules that it took. {name} is a person or a device, {date} a day."
+source: "Signed by {name}, {date}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+  - name: date
+    type: string
+localizations:
+  ar: "وقّعه {name}، {date}"
+  cs: "Podepsal uživatel {name}, {date}"
+  de: "Signiert von {name}, {date}"
+  el: "Υπογράφηκε από {name}, {date}"
+  en: "Signed by {name}, {date}"
+  es: "Firmado por {name}, {date}"
+  es-419: "Firmado por {name}, {date}"
+  es-MX: "Firmado por {name}, {date}"
+  fa: "امضاشده توسط {name}، {date}"
+  fr: "Signé par {name}, {date}"
+  he: "נחתם על ידי {name}, {date}"
+  hi: "{name} के हस्ताक्षर, {date}"
+  id: "Ditandatangani oleh {name}, {date}"
+  it: "Firmata da {name}, {date}"
+  ja: "{name} が署名、{date}"
+  ko: "{name} 서명, {date}"
+  nl: "Ondertekend door {name}, {date}"
+  pl: "Podpisano przez {name}, {date}"
+  pt: "Assinado por {name}, {date}"
+  pt-BR: "Assinado por {name}, {date}"
+  pt-PT: "Assinado por {name}, {date}"
+  ru: "Подписано: {name}, {date}"
+  sv: "Signerad av {name}, {date}"
+  sw: "Imetiwa saini na {name}, {date}"
+  th: "ลงนามโดย {name}, {date}"
+  tr: "İmzalayan: {name}, {date}"
+  uk: "Підписано: {name}, {date}"
+  vi: "Do {name} ký, {date}"
+  zh: "由 {name} 签名，{date}"
+  zh-HK: "由 {name} 簽署，{date}"

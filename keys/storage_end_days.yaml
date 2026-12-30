@@ -14,9 +14,9 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم تبقَ أي أيام ({count})"
-    one: "بقي يوم واحد ({count})"
-    two: "بقي يومان ({count})"
+    zero: "بقي {count} يوم"
+    one: "بقي يوم واحد"
+    two: "بقي يومان"
     few: "بقيت {count} أيام"
     many: "بقي {count} يومًا"
     other: "بقي {count} يوم"
@@ -50,18 +50,18 @@ localizations:
     one: "{count} jour restant"
     other: "{count} jours restants"
   he:
-    one: "נותר יום {count}"
-    two: "נותרו {count} ימים"
-    many: "נותרו {count} ימים"
-    other: "נותרו {count} ימים"
+    one: "נשאר יום אחד"
+    two: "נשארו {count} ימים"
+    many: "נשארו {count} ימים"
+    other: "נשארו {count} ימים"
   hi:
-    one: "{count} दिन बाकी"
-    other: "{count} दिन बाकी"
+    one: "{count} दिन बचा"
+    other: "{count} दिन बचे"
   id:
-    other: "Tersisa {count} hari"
+    other: "Sisa {count} hari"
   it:
-    one: "{count} giorno rimasto"
-    other: "{count} giorni rimasti"
+    one: "Manca {count} giorno"
+    other: "Mancano {count} giorni"
   ja:
     other: "残り {count} 日"
   ko:
@@ -95,7 +95,7 @@ localizations:
     one: "Imebaki siku {count}"
     other: "Zimebaki siku {count}"
   th:
-    other: "เหลืออีก {count} วัน"
+    other: "เหลือ {count} วัน"
   tr:
     one: "{count} gün kaldı"
     other: "{count} gün kaldı"
@@ -109,4 +109,4 @@ localizations:
   zh:
     other: "还剩 {count} 天"
   zh-HK:
-    other: "還剩 {count} 天"
+    other: "尚餘 {count} 天"

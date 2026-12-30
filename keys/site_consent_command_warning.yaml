@@ -3,9 +3,9 @@ source: "Allow only if you ran this yourself and the code above matches the one 
 platforms:
   - site
 localizations:
-  ar: "اسمح فقط إذا شغّلت هذا بنفسك وكان الرمز أعلاه مطابقًا تمامًا للرمز الظاهر في الطرفية لديك. إذا لم يكن مطابقًا، أو لم تشغّل ur للتو، فألغِ: شخص آخر هو من يطلب."
-  de: "Erlaube es nur, wenn du das selbst ausgeführt hast und der Code oben genau mit dem in deinem Terminal übereinstimmt. Wenn nicht oder wenn du ur nicht gerade ausgeführt hast, brich ab: Dann fragt jemand anderes."
+  ar: "اسمح فقط إذا كنت قد شغّلت هذا بنفسك وكان الرمز أعلاه يطابق تمامًا الرمز في طرفيتك. إذا لم يكن كذلك، أو لم تشغّل ur للتو، فألغِ: شخص آخر هو من يطلب."
+  de: "Erlaube es nur, wenn du das selbst ausgeführt hast und der Code oben genau mit dem in deinem Terminal übereinstimmt. Wenn nicht, oder wenn du ur nicht gerade ausgeführt hast, brich ab: Jemand anderes fragt an."
   en: "Allow only if you ran this yourself and the code above matches the one in your terminal exactly. If it does not, or you did not just run ur, cancel: someone else is asking."
-  es: "Permítelo solo si lo ejecutaste tú y el código de arriba coincide exactamente con el de tu terminal. Si no coincide, o no acabas de ejecutar ur, cancela: lo está pidiendo otra persona."
-  ru: "Разрешайте, только если вы запустили это сами и код выше точно совпадает с кодом в вашем терминале. Если не совпадает или вы только что не запускали ur, отмените: запрашивает кто-то другой."
-  zh: "仅当这是你自己运行的，并且上方代码与你终端中的代码完全一致时才允许。如果不一致，或者你刚才没有运行 ur，请取消：是别人在请求。"
+  es: "Permítelo solo si lo has ejecutado tú y el código de arriba coincide exactamente con el de tu terminal. Si no coincide, o si no acabas de ejecutar ur, cancela: lo está pidiendo otra persona."
+  ru: "Разрешайте, только если вы сами это запустили и код выше в точности совпадает с кодом в вашем терминале. Если нет или вы только что не запускали ur, отмените: спрашивает кто-то другой."
+  zh: "仅当这是你本人运行的，且上面的验证码与你终端中的验证码完全一致时才允许。如果不一致，或你刚才并未运行 ur，请取消：是别人在请求。"

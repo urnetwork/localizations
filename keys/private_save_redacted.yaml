@@ -3,5 +3,38 @@ source: "This device redacts the secret in your history from now on, also after 
 platforms:
   - windows
   - linux
+  - site
+  - android
+  - apple
+table: Sidecar
 localizations:
+  ar: "يحجب هذا الجهاز السر في سجلك من الآن فصاعدًا، حتى بعد أن تمحوه هنا."
+  cs: "Toto zařízení od teď skrývá tento tajný klíč ve vaší historii, i poté, co ho tady vymažete."
+  de: "Dieses Gerät schwärzt das Geheimnis ab jetzt in deinem Verlauf, auch nachdem du es hier gelöscht hast."
+  el: "Αυτή η συσκευή αποκρύπτει το μυστικό στο ιστορικό σας από εδώ και πέρα, ακόμη και αφού το διαγράψετε εδώ."
   en: "This device redacts the secret in your history from now on, also after you erase it here."
+  es: "A partir de ahora este dispositivo oculta el secreto en tu historial, también después de que lo borres aquí."
+  es-419: "A partir de ahora este dispositivo oculta el secreto en tu historial, también después de que lo borres aquí."
+  es-MX: "A partir de ahora este dispositivo oculta el secreto en tu historial, también después de que lo borres aquí."
+  fa: "این دستگاه از این پس کلید مخفی را در تاریخچهٔ شما پنهان می‌کند، حتی پس از پاک کردنش از اینجا."
+  fr: "Cet appareil masque désormais le secret dans votre historique, même après que vous l’aurez effacé ici."
+  he: "מעכשיו המכשיר הזה מסתיר את הסוד בהיסטוריה שלכם, גם אחרי שתמחקו אותו כאן."
+  hi: "यह डिवाइस अब से आपके इतिहास में सीक्रेट को छिपाता है, यहाँ से मिटाने के बाद भी।"
+  id: "Mulai sekarang perangkat ini menyamarkan rahasia itu di riwayat Anda, juga setelah Anda menghapusnya di sini."
+  it: "D’ora in poi questo dispositivo oscura il segreto nella tua cronologia, anche dopo che lo cancelli qui."
+  ja: "このデバイスは今後、ここで消去した後も、履歴内のこのシークレットをマスクします。"
+  ko: "이 기기는 이제부터 내 기록에서 이 비밀 키를 가리며, 여기에서 지운 후에도 가립니다."
+  nl: "Dit apparaat schermt het geheim vanaf nu in je geschiedenis af, ook nadat je het hier wist."
+  pl: "To urządzenie od teraz ukrywa sekret w Twojej historii, także po wymazaniu go tutaj."
+  pt: "Este dispositivo oculta o segredo no seu histórico a partir de agora, mesmo depois de o apagar aqui."
+  pt-BR: "Este dispositivo oculta o segredo no seu histórico de agora em diante, mesmo depois que você o apagar aqui."
+  pt-PT: "Este dispositivo oculta o segredo no seu histórico a partir de agora, mesmo depois de o apagar aqui."
+  ru: "С этого момента это устройство скрывает секрет в вашей истории, даже после того как вы сотрёте его здесь."
+  sv: "Den här enheten maskerar hemligheten i din historik från och med nu, även efter att du raderat den här."
+  sw: "Kifaa hiki kinaficha siri hii katika historia yako kuanzia sasa, hata baada ya kuifuta hapa."
+  th: "นับจากนี้อุปกรณ์นี้จะปิดบังรหัสลับในประวัติของคุณ แม้หลังจากคุณลบที่นี่แล้ว"
+  tr: "Bu cihaz, burada sildikten sonra da, bundan böyle gizli anahtarı geçmişinizde gizler."
+  uk: "Відтепер цей пристрій приховує секрет у вашій історії, навіть після того як ви зітрете його тут."
+  vi: "Từ nay thiết bị này che khóa bí mật trong lịch sử của bạn, kể cả sau khi bạn xóa nó ở đây."
+  zh: "从现在起，此设备会在你的历史记录中遮盖该密钥，即使你在这里清除它之后也是如此。"
+  zh-HK: "由現在起，此裝置會在你的歷史紀錄中遮蓋該金鑰，即使你在此清除後亦然。"

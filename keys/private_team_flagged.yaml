@@ -14,23 +14,23 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا إدخال في سجل الفريق كتبته أو يمكنك محوه يحتوي على قيمة حجبها شخص."
-    one: "إدخال واحد في سجل الفريق كتبته أو يمكنك محوه يحتوي على قيمة حجبها شخص."
-    two: "إدخالان في سجل الفريق كتبتهما أو يمكنك محوهما يحتويان على قيمة حجبها شخص."
-    few: "{count} إدخالات في سجل الفريق كتبتها أو يمكنك محوها تحتوي على قيمة حجبها شخص."
-    many: "{count} إدخالًا في سجل الفريق كتبته أو يمكنك محوه يحتوي على قيمة حجبها شخص."
-    other: "{count} إدخال في سجل الفريق كتبته أو يمكنك محوه يحتوي على قيمة حجبها شخص."
+    zero: "{count} إدخال في سجل الفريق كتبته أو يمكنك محوه يحتفظ بقيمة حجبها شخص ما."
+    one: "إدخال واحد في سجل الفريق كتبته أو يمكنك محوه يحتفظ بقيمة حجبها شخص ما."
+    two: "إدخالان في سجل الفريق كتبتهما أو يمكنك محوهما يحتفظان بقيمة حجبها شخص ما."
+    few: "{count} إدخالات في سجل الفريق كتبتها أو يمكنك محوها تحتفظ بقيمة حجبها شخص ما."
+    many: "{count} إدخالًا في سجل الفريق كتبتها أو يمكنك محوها تحتفظ بقيمة حجبها شخص ما."
+    other: "{count} إدخال في سجل الفريق كتبتها أو يمكنك محوها تحتفظ بقيمة حجبها شخص ما."
   cs:
-    one: "{count} záznam v protokolu týmu, který jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
-    few: "{count} záznamy v protokolu týmu, které jste napsali nebo můžete vymazat, obsahují hodnotu, kterou někdo skryl."
-    many: "{count} záznamu v protokolu týmu, které jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
-    other: "{count} záznamů v protokolu týmu, které jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
+    one: "{count} položka v záznamu týmu, kterou jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
+    few: "{count} položky v záznamu týmu, které jste napsali nebo můžete vymazat, obsahují hodnotu, kterou někdo skryl."
+    many: "{count} položky v záznamu týmu, které jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
+    other: "{count} položek v záznamu týmu, které jste napsali nebo můžete vymazat, obsahuje hodnotu, kterou někdo skryl."
   de:
-    one: "{count} Eintrag im Protokoll des Teams, den du geschrieben hast oder löschen kannst, enthält einen Wert, den jemand geschwärzt hat."
-    other: "{count} Einträge im Protokoll des Teams, die du geschrieben hast oder löschen kannst, enthalten einen Wert, den jemand geschwärzt hat."
+    one: "{count} Eintrag im Verzeichnis des Teams, den du geschrieben hast oder löschen kannst, enthält einen Wert, den jemand geschwärzt hat."
+    other: "{count} Einträge im Verzeichnis des Teams, die du geschrieben hast oder löschen kannst, enthalten einen Wert, den jemand geschwärzt hat."
   el:
-    one: "{count} καταχώριση του αρχείου της ομάδας που γράψατε ή μπορείτε να διαγράψετε περιέχει μια τιμή που απέκρυψε κάποιος."
-    other: "{count} καταχωρίσεις του αρχείου της ομάδας που γράψατε ή μπορείτε να διαγράψετε περιέχουν μια τιμή που απέκρυψε κάποιος."
+    one: "{count} καταχώριση του αρχείου της ομάδας που γράψατε ή μπορείτε να διαγράψετε περιέχει τιμή που κάποιος απέκρυψε."
+    other: "{count} καταχωρίσεις του αρχείου της ομάδας που γράψατε ή μπορείτε να διαγράψετε περιέχουν τιμή που κάποιος απέκρυψε."
   en:
     one: "{count} entry of the Team’s record that you wrote or can erase holds a value that somebody redacted."
     other: "{count} entries of the Team’s record that you wrote or can erase hold a value that somebody redacted."
@@ -44,69 +44,69 @@ localizations:
     one: "{count} entrada del registro del equipo que escribiste o puedes borrar contiene un valor que alguien ocultó."
     other: "{count} entradas del registro del equipo que escribiste o puedes borrar contienen un valor que alguien ocultó."
   fa:
-    one: "{count} مدخل از سوابق تیم که شما نوشته‌اید یا می‌توانید پاک کنید، مقداری دارد که کسی آن را پنهان کرده است."
-    other: "{count} مدخل از سوابق تیم که شما نوشته‌اید یا می‌توانید پاک کنید، مقداری دارند که کسی آن را پنهان کرده است."
+    one: "{count} مورد از سابقهٔ تیم که نوشته‌اید یا می‌توانید پاک کنید مقداری دارد که کسی پنهانش کرده است."
+    other: "{count} مورد از سابقهٔ تیم که نوشته‌اید یا می‌توانید پاک کنید مقداری دارند که کسی پنهانش کرده است."
   fr:
-    one: "{count} entrée du journal de l’équipe que vous avez écrite ou pouvez effacer contient une valeur que quelqu’un a masquée."
-    other: "{count} entrées du journal de l’équipe que vous avez écrites ou pouvez effacer contiennent une valeur que quelqu’un a masquée."
+    one: "{count} entrée du registre de l’équipe que vous avez écrite ou que vous pouvez effacer contient une valeur que quelqu’un a masquée."
+    other: "{count} entrées du registre de l’équipe que vous avez écrites ou que vous pouvez effacer contiennent une valeur que quelqu’un a masquée."
   he:
-    one: "רישום אחד ברשומת הצוות שכתבת או שאפשר לך למחוק מכיל ערך שמישהו הסתיר."
-    two: "שני רישומים ברשומת הצוות שכתבת או שאפשר לך למחוק מכילים ערך שמישהו הסתיר."
-    many: "{count} רישומים ברשומת הצוות שכתבת או שאפשר לך למחוק מכילים ערך שמישהו הסתיר."
-    other: "{count} רישומים ברשומת הצוות שכתבת או שאפשר לך למחוק מכילים ערך שמישהו הסתיר."
+    one: "רשומה אחת ברישום של הצוות שכתבתם או שאתם יכולים למחוק מכילה ערך שמישהו הסתיר."
+    two: "{count} רשומות ברישום של הצוות שכתבתם או שאתם יכולים למחוק מכילות ערך שמישהו הסתיר."
+    many: "{count} רשומות ברישום של הצוות שכתבתם או שאתם יכולים למחוק מכילות ערך שמישהו הסתיר."
+    other: "{count} רשומות ברישום של הצוות שכתבתם או שאתם יכולים למחוק מכילות ערך שמישהו הסתיר."
   hi:
-    one: "टीम के रिकॉर्ड की {count} एंट्री, जिसे आपने लिखा या मिटा सकते हैं, में किसी की छिपाई हुई वैल्यू है।"
-    other: "टीम के रिकॉर्ड की {count} एंट्री, जिन्हें आपने लिखा या मिटा सकते हैं, में किसी की छिपाई हुई वैल्यू है।"
+    one: "टीम के रिकॉर्ड की {count} प्रविष्टि में, जिसे आपने लिखा या आप मिटा सकते हैं, ऐसा मान है जिसे किसी ने छिपाया है।"
+    other: "टीम के रिकॉर्ड की {count} प्रविष्टियों में, जिन्हें आपने लिखा या आप मिटा सकते हैं, ऐसा मान है जिसे किसी ने छिपाया है।"
   id:
-    other: "{count} entri catatan tim yang Anda tulis atau dapat Anda hapus memuat nilai yang disamarkan seseorang."
+    other: "{count} entri catatan tim yang Anda tulis atau dapat Anda hapus menyimpan nilai yang disamarkan seseorang."
   it:
     one: "{count} voce del registro del team che hai scritto o puoi cancellare contiene un valore che qualcuno ha oscurato."
     other: "{count} voci del registro del team che hai scritto o puoi cancellare contengono un valore che qualcuno ha oscurato."
   ja:
-    other: "チームの記録のうち、あなたが書いた、または消去できる {count} 件の項目に、誰かがマスクした値が含まれています。"
+    other: "あなたが書いたか消去できるチームの記録の {count} 件の項目に、誰かがマスクした値が含まれています。"
   ko:
-    other: "팀 기록에서 내가 작성했거나 지울 수 있는 항목 {count}개에 누군가 가린 값이 들어 있습니다."
+    other: "내가 작성했거나 지울 수 있는 팀 기록 항목 {count}개에 누군가 가린 값이 들어 있습니다."
   nl:
-    one: "{count} vermelding in het logboek van het team die je hebt geschreven of kunt wissen, bevat een waarde die iemand heeft afgeschermd."
-    other: "{count} vermeldingen in het logboek van het team die je hebt geschreven of kunt wissen, bevatten een waarde die iemand heeft afgeschermd."
+    one: "{count} vermelding in het register van het team die je hebt geschreven of kunt wissen, bevat een waarde die iemand heeft afgeschermd."
+    other: "{count} vermeldingen in het register van het team die je hebt geschreven of kunt wissen, bevatten een waarde die iemand heeft afgeschermd."
   pl:
-    one: "{count} wpis w dzienniku zespołu, napisany przez Ciebie lub możliwy do wymazania przez Ciebie, zawiera wartość, którą ktoś ukrył."
-    few: "{count} wpisy w dzienniku zespołu, napisane przez Ciebie lub możliwe do wymazania przez Ciebie, zawierają wartość, którą ktoś ukrył."
-    many: "{count} wpisów w dzienniku zespołu, napisanych przez Ciebie lub możliwych do wymazania przez Ciebie, zawiera wartość, którą ktoś ukrył."
-    other: "{count} wpisu w dzienniku zespołu, napisanego przez Ciebie lub możliwego do wymazania przez Ciebie, zawiera wartość, którą ktoś ukrył."
+    one: "{count} wpis w rejestrze zespołu z Twojego autorstwa lub możliwy do wymazania przez Ciebie zawiera wartość, którą ktoś ukrył."
+    few: "{count} wpisy w rejestrze zespołu z Twojego autorstwa lub możliwe do wymazania przez Ciebie zawierają wartość, którą ktoś ukrył."
+    many: "{count} wpisów w rejestrze zespołu z Twojego autorstwa lub możliwych do wymazania przez Ciebie zawiera wartość, którą ktoś ukrył."
+    other: "{count} wpisu w rejestrze zespołu z Twojego autorstwa lub możliwego do wymazania przez Ciebie zawiera wartość, którą ktoś ukrył."
   pt:
-    one: "{count} entrada do registo da equipa que escreveu ou pode apagar contém um valor que alguém ocultou."
-    other: "{count} entradas do registo da equipa que escreveu ou pode apagar contêm um valor que alguém ocultou."
+    one: "{count} entrada do registo do Team que escreveu ou pode apagar contém um valor que alguém ocultou."
+    other: "{count} entradas do registo do Team que escreveu ou pode apagar contêm um valor que alguém ocultou."
   pt-BR:
-    one: "{count} entrada do registro da equipe que você escreveu ou pode apagar contém um valor que alguém ocultou."
-    other: "{count} entradas do registro da equipe que você escreveu ou pode apagar contêm um valor que alguém ocultou."
+    one: "{count} entrada do registro do Team que você escreveu ou pode apagar contém um valor que alguém ocultou."
+    other: "{count} entradas do registro do Team que você escreveu ou pode apagar contêm um valor que alguém ocultou."
   pt-PT:
-    one: "{count} entrada do registo da equipa que escreveu ou pode apagar contém um valor que alguém ocultou."
-    other: "{count} entradas do registo da equipa que escreveu ou pode apagar contêm um valor que alguém ocultou."
+    one: "{count} entrada do registo do Team que escreveu ou pode apagar contém um valor que alguém ocultou."
+    other: "{count} entradas do registo do Team que escreveu ou pode apagar contêm um valor que alguém ocultou."
   ru:
-    one: "{count} запись в журнале команды, которую вы сделали или можете стереть, содержит значение, скрытое кем-то."
-    few: "{count} записи в журнале команды, которые вы сделали или можете стереть, содержат значение, скрытое кем-то."
-    many: "{count} записей в журнале команды, которые вы сделали или можете стереть, содержат значение, скрытое кем-то."
-    other: "{count} записи в журнале команды, которые вы сделали или можете стереть, содержат значение, скрытое кем-то."
+    one: "{count} запись команды, которую вы написали или можете стереть, содержит значение, которое кто-то скрыл."
+    few: "{count} записи команды, которые вы написали или можете стереть, содержат значение, которое кто-то скрыл."
+    many: "{count} записей команды, которые вы написали или можете стереть, содержат значение, которое кто-то скрыл."
+    other: "{count} записи команды, которые вы написали или можете стереть, содержат значение, которое кто-то скрыл."
   sv:
     one: "{count} post i teamets logg som du har skrivit eller kan radera innehåller ett värde som någon har maskerat."
     other: "{count} poster i teamets logg som du har skrivit eller kan radera innehåller ett värde som någon har maskerat."
   sw:
-    one: "Ingizo {count} la kumbukumbu ya timu uliloandika au unaloweza kufuta lina thamani ambayo mtu ameificha."
-    other: "Maingizo {count} ya kumbukumbu ya timu uliyoandika au unayoweza kufuta yana thamani ambayo mtu ameificha."
+    one: "Ingizo {count} la rekodi ya Timu uliloandika au unaloweza kufuta lina thamani ambayo mtu aliificha."
+    other: "Maingizo {count} ya rekodi ya Timu uliyoandika au unayoweza kufuta yana thamani ambayo mtu aliificha."
   th:
-    other: "{count} รายการในบันทึกของทีมที่คุณเขียนหรือลบได้มีค่าที่มีคนปิดบังไว้"
+    other: "ประวัติบันทึกของทีม {count} รายการที่คุณเขียนหรือลบได้ มีค่าที่มีคนปิดบังไว้"
   tr:
-    one: "Ekibin kaydında yazdığınız veya silebileceğiniz {count} girdi, birinin gizlediği bir değer içeriyor."
-    other: "Ekibin kaydında yazdığınız veya silebileceğiniz {count} girdi, birinin gizlediği bir değer içeriyor."
+    one: "Ekip kaydında yazdığınız veya silebileceğiniz {count} girdi, birinin gizlediği bir değeri tutuyor."
+    other: "Ekip kaydında yazdığınız veya silebileceğiniz {count} girdi, birinin gizlediği bir değeri tutuyor."
   uk:
-    one: "{count} запис у журналі команди, який ви зробили або можете стерти, містить значення, яке хтось приховав."
-    few: "{count} записи в журналі команди, які ви зробили або можете стерти, містять значення, яке хтось приховав."
-    many: "{count} записів у журналі команди, які ви зробили або можете стерти, містять значення, яке хтось приховав."
-    other: "{count} запису в журналі команди, які ви зробили або можете стерти, містять значення, яке хтось приховав."
+    one: "{count} запис команди, який ви написали або можете стерти, містить значення, яке хтось приховав."
+    few: "{count} записи команди, які ви написали або можете стерти, містять значення, яке хтось приховав."
+    many: "{count} записів команди, які ви написали або можете стерти, містять значення, яке хтось приховав."
+    other: "{count} запису команди, які ви написали або можете стерти, містять значення, яке хтось приховав."
   vi:
-    other: "{count} mục trong bản ghi của nhóm mà bạn đã viết hoặc có thể xóa chứa một giá trị do ai đó che."
+    other: "{count} mục trong hồ sơ của Team mà bạn viết hoặc xóa được có chứa giá trị đã bị ai đó che."
   zh:
-    other: "团队记录中有 {count} 个由你编写或你可以清除的条目包含他人遮盖的值。"
+    other: "团队记录中有 {count} 条你撰写或可以清除的条目含有某人已遮盖的值。"
   zh-HK:
-    other: "團隊記錄中有 {count} 個由你編寫或你可以清除的項目包含他人遮蓋的值。"
+    other: "團隊記錄中有 {count} 項你撰寫或可清除的項目含有某人已遮蓋的值。"

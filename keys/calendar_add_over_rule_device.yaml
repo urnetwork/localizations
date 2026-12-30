@@ -1,0 +1,39 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). The same as calendar_add_over_is_device, where the network’s rules and not the person chose it. It: the calendar’s traffic."
+source: "Your network’s rules send it over this device’s own connection. The calendar’s server sees its IP address."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "ترسله قواعد شبكتك عبر اتصال هذا الجهاز. يرى خادم التقويم عنوان IP الخاص به."
+  cs: "Pravidla vaší sítě to posílají přes vlastní připojení tohoto zařízení. Server kalendáře vidí jeho IP adresu."
+  de: "Die Regeln deines Netzwerks senden es über die eigene Verbindung dieses Geräts. Der Server des Kalenders sieht dessen IP-Adresse."
+  el: "Οι κανόνες του δικτύου σας το στέλνουν μέσω της σύνδεσης αυτής της συσκευής. Ο διακομιστής του ημερολογίου βλέπει τη διεύθυνση IP της."
+  en: "Your network’s rules send it over this device’s own connection. The calendar’s server sees its IP address."
+  es: "Las reglas de tu red lo envían por la conexión propia de este dispositivo. El servidor del calendario ve su dirección IP."
+  es-419: "Las reglas de tu red lo envían por la conexión propia de este dispositivo. El servidor del calendario ve su dirección IP."
+  es-MX: "Las reglas de tu red lo envían por la conexión propia de este dispositivo. El servidor del calendario ve su dirección IP."
+  fa: "قوانین شبکهٔ شما آن را از راه اتصال خود این دستگاه می‌فرستد. سرور تقویم نشانی IP آن را می‌بیند."
+  fr: "Les règles de votre réseau l’envoient par la connexion de cet appareil. Le serveur du calendrier voit son adresse IP."
+  he: "כללי הרשת שלכם שולחים אותו דרך החיבור של המכשיר הזה. השרת של היומן רואה את כתובת ה-IP שלו."
+  hi: "आपके नेटवर्क के नियम इसे इस डिवाइस के अपने कनेक्शन से भेजते हैं। कैलेंडर का सर्वर इसका IP पता देखता है।"
+  id: "Aturan jaringan Anda mengirimnya lewat koneksi perangkat ini sendiri. Server kalender melihat alamat IP-nya."
+  it: "Le regole della tua rete lo fanno passare dalla connessione di questo dispositivo. Il server del calendario vede il suo indirizzo IP."
+  ja: "ネットワークのルールにより、このデバイス自体の接続で送られます。カレンダーのサーバーにはこのデバイスの IP アドレスが見えます。"
+  ko: "네트워크 규칙에 따라 이 기기 자체의 연결로 보냅니다. 캘린더 서버에 이 기기의 IP 주소가 보입니다."
+  nl: "Volgens de regels van je netwerk gaat dit via de eigen verbinding van dit apparaat. De server van de agenda ziet het IP-adres ervan."
+  pl: "Zasady Twojej sieci kierują ruch przez własne połączenie tego urządzenia. Serwer kalendarza widzi jego adres IP."
+  pt: "As regras da sua rede enviam-no através da ligação deste dispositivo. O servidor do calendário vê o endereço IP dele."
+  pt-BR: "As regras da sua rede o enviam pela conexão deste dispositivo. O servidor do calendário vê o endereço IP dele."
+  pt-PT: "As regras da sua rede enviam-no através da ligação deste dispositivo. O servidor do calendário vê o endereço IP dele."
+  ru: "Правила вашей сети направляют это через собственное подключение этого устройства. Сервер календаря видит его IP-адрес."
+  sv: "Ditt nätverks regler skickar det via den här enhetens egen anslutning. Kalenderns server ser dess IP-adress."
+  sw: "Sheria za mtandao wako huituma kupitia muunganisho wa kifaa hiki chenyewe. Seva ya kalenda inaona anwani yake ya IP."
+  th: "กฎของเครือข่ายคุณส่งผ่านการเชื่อมต่อของอุปกรณ์นี้เอง เซิร์ฟเวอร์ของปฏิทินเห็นที่อยู่ IP ของอุปกรณ์"
+  tr: "Ağınızın kuralları onu bu cihazın kendi bağlantısı üzerinden gönderiyor. Takvimin sunucusu IP adresini görür."
+  uk: "Правила вашої мережі спрямовують це через власне підключення цього пристрою. Сервер календаря бачить його IP-адресу."
+  vi: "Quy tắc của mạng bạn gửi qua kết nối của chính thiết bị này. Máy chủ của lịch thấy địa chỉ IP của thiết bị."
+  zh: "你网络的规则让它通过此设备自己的连接发送。日历的服务器会看到其 IP 地址。"
+  zh-HK: "你網絡的規則讓它經此裝置本身的連線傳送。日曆的伺服器會看到它的 IP 地址。"

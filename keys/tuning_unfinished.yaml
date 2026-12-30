@@ -1,11 +1,40 @@
-description: "The Tuning page under Settings > Models on ur.io/app (DESIGN-COMPUTE.md, 55.17): a tuning can’t be finished, or waits after an update. A button under this line sends what it measured to URnetwork support."
+description: "The Tuning page under Settings > Models (DESIGN-COMPUTE.md, 55.17): a tuning can’t be finished, or waits after an update. A button under this line sends what it measured to URnetwork support."
 source: "What it measured until then is kept, and you can send it."
 platforms:
   - site
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
 localizations:
   ar: "ما قيس حتى ذلك الحين محفوظ، ويمكنك إرساله."
+  cs: "To, co se do té doby naměřilo, zůstává a můžete to odeslat."
   de: "Was bis dahin gemessen wurde, bleibt erhalten, und du kannst es senden."
+  el: "Ό,τι μέτρησε ως τότε διατηρείται και μπορείτε να το στείλετε."
   en: "What it measured until then is kept, and you can send it."
   es: "Lo medido hasta entonces se conserva y puedes enviarlo."
+  es-419: "Lo que se midió hasta entonces se conserva, y puedes enviarlo."
+  es-MX: "Lo que se midió hasta entonces se conserva, y puedes enviarlo."
+  fa: "آنچه تا آن زمان اندازه گرفته نگه داشته شده و می‌توانید بفرستیدش."
+  fr: "Ce qu’il a mesuré jusque-là est conservé, et vous pouvez l’envoyer."
+  he: "מה שנמדד עד אז נשמר, ואפשר לשלוח אותו."
+  hi: "तब तक जो मापा गया वह रखा जाता है, और आप उसे भेज सकते हैं।"
+  id: "Apa yang diukur sampai saat itu disimpan, dan Anda dapat mengirimnya."
+  it: "Ciò che è stato misurato fino ad allora è conservato, e puoi inviarlo."
+  ja: "それまでの測定結果は保持され、送信できます。"
+  ko: "그때까지 측정한 내용은 보관되며 보낼 수 있습니다."
+  nl: "Wat het tot dan heeft gemeten, blijft bewaard, en je kunt het verzenden."
+  pl: "To, co zmierzono do tego czasu, zostaje zachowane i możesz to wysłać."
+  pt: "O que mediu até então é mantido e pode enviá-lo."
+  pt-BR: "O que ele mediu até então é mantido, e você pode enviar."
+  pt-PT: "O que mediu até então é mantido e pode enviá-lo."
   ru: "Всё, что измерено до этого, сохранено, и вы можете это отправить."
+  sv: "Det den mätte fram till dess sparas, och du kan skicka det."
+  sw: "Ilichopima hadi wakati huo kinahifadhiwa, na unaweza kukituma."
+  th: "สิ่งที่วัดได้จนถึงตอนนั้นยังเก็บไว้ และคุณส่งได้"
+  tr: "O ana kadar ölçtükleri saklanır ve gönderebilirsiniz."
+  uk: "Те, що виміряно до цього моменту, збережено, і ви можете це надіслати."
+  vi: "Những gì đã đo đến lúc đó được giữ lại, và bạn gửi được."
   zh: "到那时为止的测量结果会保留，你可以将其发送。"
+  zh-HK: "此前量度到的內容會保留，你可以傳送。"

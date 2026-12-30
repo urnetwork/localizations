@@ -14,83 +14,83 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "عدم إعطاء أحد دوره ({count})"
-    one: "إعطاء شخص واحد ({count}) دوره"
-    two: "إعطاء شخصين ({count}) دورهما"
-    few: "إعطاء {count} أشخاص دورهم"
-    many: "إعطاء {count} شخصًا دورهم"
-    other: "إعطاء {count} شخص دورهم"
+    zero: "منح {count} شخص دورهم"
+    one: "منح شخص واحد دوره"
+    two: "منح شخصين دورهما"
+    few: "منح {count} أشخاص دورهم"
+    many: "منح {count} شخصًا دورهم"
+    other: "منح {count} شخص دورهم"
   cs:
-    one: "Dát roli {count} člověku"
-    few: "Dát roli {count} lidem"
-    many: "Dát roli {count} člověka"
-    other: "Dát roli {count} lidem"
+    one: "Dát {count} osobě její roli"
+    few: "Dát {count} osobám jejich roli"
+    many: "Dát {count} osoby jejich roli"
+    other: "Dát {count} osobám jejich roli"
   de:
-    one: "{count} Person die Rolle geben"
-    other: "{count} Personen die Rolle geben"
+    one: "{count} Person ihre Rolle geben"
+    other: "{count} Personen ihre Rolle geben"
   el:
-    one: "Δώστε τον ρόλο σε {count} άτομο"
-    other: "Δώστε τον ρόλο σε {count} άτομα"
+    one: "Δώστε σε {count} άτομο τον ρόλο του"
+    other: "Δώστε σε {count} άτομα τον ρόλο τους"
   en:
     one: "Give {count} person their role"
     other: "Give {count} people their role"
   es:
-    one: "Dar su rol a {count} persona"
-    other: "Dar su rol a {count} personas"
+    one: "Dar a {count} persona su rol"
+    other: "Dar a {count} personas su rol"
   es-419:
-    one: "Dar su rol a {count} persona"
-    other: "Dar su rol a {count} personas"
+    one: "Dar a {count} persona su rol"
+    other: "Dar a {count} personas su rol"
   es-MX:
-    one: "Dar su rol a {count} persona"
-    other: "Dar su rol a {count} personas"
+    one: "Dar a {count} persona su rol"
+    other: "Dar a {count} personas su rol"
   fa:
-    one: "دادن نقش به {count} نفر"
-    other: "دادن نقش به {count} نفر"
+    one: "دادن نقش {count} نفر"
+    other: "دادن نقش {count} نفر"
   fr:
     one: "Donner son rôle à {count} personne"
     other: "Donner leur rôle à {count} personnes"
   he:
-    one: "לתת לאדם {count} את התפקיד"
-    two: "לתת ל-{count} אנשים את התפקיד"
-    many: "לתת ל-{count} אנשים את התפקיד"
-    other: "לתת ל-{count} אנשים את התפקיד"
+    one: "לתת לאדם אחד את התפקיד שלו"
+    two: "לתת ל-{count} אנשים את התפקיד שלהם"
+    many: "לתת ל-{count} אנשים את התפקיד שלהם"
+    other: "לתת ל-{count} אנשים את התפקיד שלהם"
   hi:
     one: "{count} व्यक्ति को उसकी भूमिका दें"
     other: "{count} लोगों को उनकी भूमिका दें"
   id:
     other: "Beri {count} orang peran mereka"
   it:
-    one: "Dai il ruolo a {count} persona"
-    other: "Dai il ruolo a {count} persone"
+    one: "Dai a {count} persona il suo ruolo"
+    other: "Dai a {count} persone il loro ruolo"
   ja:
     other: "{count} 人にロールを付与"
   ko:
     other: "{count}명에게 역할 부여"
   nl:
-    one: "{count} persoon de rol geven"
-    other: "{count} mensen hun rol geven"
+    one: "{count} persoon zijn rol geven"
+    other: "{count} personen hun rol geven"
   pl:
-    one: "Nadaj rolę {count} osobie"
-    few: "Nadaj rolę {count} osobom"
-    many: "Nadaj rolę {count} osobom"
-    other: "Nadaj rolę {count} osoby"
+    one: "Daj {count} osobie jej rolę"
+    few: "Daj {count} osobom ich rolę"
+    many: "Daj {count} osobom ich rolę"
+    other: "Daj {count} osoby ich rolę"
   pt:
-    one: "Dar a função a {count} pessoa"
-    other: "Dar a função a {count} pessoas"
+    one: "Dar a {count} pessoa a sua função"
+    other: "Dar a {count} pessoas a sua função"
   pt-BR:
-    one: "Dar a função a {count} pessoa"
-    other: "Dar a função a {count} pessoas"
+    one: "Dar a {count} pessoa a função dela"
+    other: "Dar a {count} pessoas a função delas"
   pt-PT:
-    one: "Dar a função a {count} pessoa"
-    other: "Dar a função a {count} pessoas"
+    one: "Dar a {count} pessoa a sua função"
+    other: "Dar a {count} pessoas a sua função"
   ru:
-    one: "Дать роль {count} человеку"
-    few: "Дать роль {count} людям"
-    many: "Дать роль {count} людям"
-    other: "Дать роль {count} человека"
+    one: "Дать {count} человеку его роль"
+    few: "Дать {count} людям их роль"
+    many: "Дать {count} людям их роль"
+    other: "Дать {count} человека их роль"
   sv:
-    one: "Ge {count} person rollen"
-    other: "Ge {count} personer deras roll"
+    one: "Ge {count} person sin roll"
+    other: "Ge {count} personer sin roll"
   sw:
     one: "Mpe mtu {count} jukumu lake"
     other: "Wape watu {count} jukumu lao"
@@ -98,15 +98,15 @@ localizations:
     other: "ให้บทบาทแก่ {count} คน"
   tr:
     one: "{count} kişiye rolünü ver"
-    other: "{count} kişiye rolünü ver"
+    other: "{count} kişiye rollerini ver"
   uk:
-    one: "Дати роль {count} людині"
-    few: "Дати роль {count} людям"
-    many: "Дати роль {count} людям"
-    other: "Дати роль {count} людини"
+    one: "Дати {count} людині її роль"
+    few: "Дати {count} людям їхню роль"
+    many: "Дати {count} людям їхню роль"
+    other: "Дати {count} людини їхню роль"
   vi:
     other: "Trao vai trò cho {count} người"
   zh:
-    other: "为 {count} 人授予角色"
+    other: "授予 {count} 人其角色"
   zh-HK:
-    other: "為 {count} 人授予角色"
+    other: "給 {count} 人他們的角色"

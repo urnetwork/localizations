@@ -14,49 +14,49 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم يُعَد أي ملف ({count})"
-    one: "أُعيد ملف واحد ({count})"
-    two: "أُعيد ملفان ({count})"
+    zero: "أُعيد {count} ملف"
+    one: "أُعيد ملف واحد"
+    two: "أُعيد ملفان"
     few: "أُعيدت {count} ملفات"
     many: "أُعيد {count} ملفًا"
     other: "أُعيد {count} ملف"
   cs:
-    one: "{count} soubor vrácen zpět"
-    few: "{count} soubory vráceny zpět"
-    many: "{count} souboru vráceno zpět"
-    other: "{count} souborů vráceno zpět"
+    one: "Vrácen {count} soubor"
+    few: "Vráceny {count} soubory"
+    many: "Vráceno {count} souboru"
+    other: "Vráceno {count} souborů"
   de:
-    one: "{count} Datei zurückgesetzt"
-    other: "{count} Dateien zurückgesetzt"
+    one: "{count} Datei zurückgestellt"
+    other: "{count} Dateien zurückgestellt"
   el:
-    one: "Επαναφέρθηκε {count} αρχείο"
-    other: "Επαναφέρθηκαν {count} αρχεία"
+    one: "{count} αρχείο επαναφέρθηκε"
+    other: "{count} αρχεία επαναφέρθηκαν"
   en:
     one: "{count} file put back"
     other: "{count} files put back"
   es:
-    one: "{count} archivo devuelto a su estado"
-    other: "{count} archivos devueltos a su estado"
+    one: "{count} archivo restaurado"
+    other: "{count} archivos restaurados"
   es-419:
-    one: "{count} archivo devuelto a su estado"
-    other: "{count} archivos devueltos a su estado"
+    one: "{count} archivo restaurado"
+    other: "{count} archivos restaurados"
   es-MX:
-    one: "{count} archivo devuelto a su estado"
-    other: "{count} archivos devueltos a su estado"
+    one: "{count} archivo restaurado"
+    other: "{count} archivos restaurados"
   fa:
-    one: "{count} فایل به عقب برگردانده شد"
-    other: "{count} فایل به عقب برگردانده شد"
+    one: "{count} فایل برگردانده شد"
+    other: "{count} فایل برگردانده شدند"
   fr:
-    one: "{count} fichier rétabli"
-    other: "{count} fichiers rétablis"
+    one: "{count} fichier remis en place"
+    other: "{count} fichiers remis en place"
   he:
-    one: "קובץ {count} הוחזר אחורה"
-    two: "{count} קבצים הוחזרו אחורה"
-    many: "{count} קבצים הוחזרו אחורה"
-    other: "{count} קבצים הוחזרו אחורה"
+    one: "קובץ אחד הוחזר"
+    two: "{count} קבצים הוחזרו"
+    many: "{count} קבצים הוחזרו"
+    other: "{count} קבצים הוחזרו"
   hi:
-    one: "{count} फ़ाइल वापस ले जाई गई"
-    other: "{count} फ़ाइलें वापस ले जाई गईं"
+    one: "{count} फ़ाइल वापस रखी गई"
+    other: "{count} फ़ाइलें वापस रखी गईं"
   id:
     other: "{count} file dikembalikan"
   it:
@@ -65,15 +65,15 @@ localizations:
   ja:
     other: "{count} 件のファイルを元に戻しました"
   ko:
-    other: "파일 {count}개를 되돌렸습니다"
+    other: "파일 {count}개를 되돌려 놓았습니다"
   nl:
     one: "{count} bestand teruggezet"
     other: "{count} bestanden teruggezet"
   pl:
-    one: "Cofnięto {count} plik"
-    few: "Cofnięto {count} pliki"
-    many: "Cofnięto {count} plików"
-    other: "Cofnięto {count} pliku"
+    one: "Przywrócono {count} plik"
+    few: "Przywrócono {count} pliki"
+    many: "Przywrócono {count} plików"
+    other: "Przywrócono {count} pliku"
   pt:
     one: "{count} ficheiro reposto"
     other: "{count} ficheiros repostos"
@@ -84,29 +84,29 @@ localizations:
     one: "{count} ficheiro reposto"
     other: "{count} ficheiros repostos"
   ru:
-    one: "Возвращён {count} файл"
-    few: "Возвращено {count} файла"
-    many: "Возвращено {count} файлов"
-    other: "Возвращено {count} файла"
+    one: "{count} файл возвращён"
+    few: "{count} файла возвращено"
+    many: "{count} файлов возвращено"
+    other: "{count} файла возвращено"
   sv:
-    one: "{count} fil återställd"
-    other: "{count} filer återställda"
+    one: "{count} fil tillbakalagd"
+    other: "{count} filer tillbakalagda"
   sw:
     one: "Faili {count} imerudishwa"
     other: "Faili {count} zimerudishwa"
   th:
-    other: "ย้อนกลับ {count} ไฟล์แล้ว"
+    other: "นำกลับคืนแล้ว {count} ไฟล์"
   tr:
-    one: "{count} dosya geri alındı"
-    other: "{count} dosya geri alındı"
+    one: "{count} dosya geri konuldu"
+    other: "{count} dosya geri konuldu"
   uk:
-    one: "Повернуто {count} файл"
-    few: "Повернуто {count} файли"
-    many: "Повернуто {count} файлів"
-    other: "Повернуто {count} файлу"
+    one: "{count} файл повернуто"
+    few: "{count} файли повернуто"
+    many: "{count} файлів повернуто"
+    other: "{count} файлу повернуто"
   vi:
-    other: "Đã đưa {count} tệp trở lại"
+    other: "Đã khôi phục {count} tệp"
   zh:
-    other: "已恢复 {count} 个文件"
+    other: "已放回 {count} 个文件"
   zh-HK:
-    other: "已還原 {count} 個檔案"
+    other: "已放回 {count} 個檔案"

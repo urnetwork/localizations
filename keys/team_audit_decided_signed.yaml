@@ -1,0 +1,43 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. In a row. {name} is a person or a device."
+source: "Signed by {name}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "وقّعه {name}"
+  cs: "Podepsal uživatel {name}"
+  de: "Signiert von {name}"
+  el: "Υπογράφηκε από {name}"
+  en: "Signed by {name}"
+  es: "Firmado por {name}"
+  es-419: "Firmado por {name}"
+  es-MX: "Firmado por {name}"
+  fa: "امضاشده توسط {name}"
+  fr: "Signé par {name}"
+  he: "נחתם על ידי {name}"
+  hi: "{name} के हस्ताक्षर"
+  id: "Ditandatangani oleh {name}"
+  it: "Firmata da {name}"
+  ja: "{name} が署名"
+  ko: "{name} 서명"
+  nl: "Ondertekend door {name}"
+  pl: "Podpisano przez {name}"
+  pt: "Assinado por {name}"
+  pt-BR: "Assinado por {name}"
+  pt-PT: "Assinado por {name}"
+  ru: "Подписано: {name}"
+  sv: "Signerad av {name}"
+  sw: "Imetiwa saini na {name}"
+  th: "ลงนามโดย {name}"
+  tr: "İmzalayan: {name}"
+  uk: "Підписано: {name}"
+  vi: "Do {name} ký"
+  zh: "由 {name} 签名"
+  zh-HK: "由 {name} 簽署"

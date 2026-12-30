@@ -1,11 +1,11 @@
 description: "Android Block Wizard, a button: asks for the phone's permission to read contacts, so that no sender among them is ever offered for blocking."
 source: "Leave out people in my contacts"
-deprecated:
-  - linux
-  - windows
 platforms:
   - android
   - apple
+deprecated:
+  - windows
+  - linux
 table: Sidecar
 localizations:
   ar: "تجاهل الأشخاص في جهات اتصالي"

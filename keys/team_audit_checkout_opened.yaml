@@ -1,28 +1,28 @@
 description: "Team, the audit log. What an event was, as the title of its row: somebody opened the page where the team’s plan is paid. Whether they paid is not said."
 source: "Payment page for the plan opened"
 platforms:
-  - linux
   - android
-  - windows
   - apple
+  - linux
   - site
+  - windows
 table: Sidecar
 localizations:
-  ar: "فُتحت صفحة الدفع للخطة"
-  cs: "Platební stránka tarifu otevřena"
+  ar: "فُتحت صفحة دفع الخطة"
+  cs: "Otevřena platební stránka tarifu"
   de: "Zahlungsseite für den Tarif geöffnet"
   el: "Άνοιξε η σελίδα πληρωμής του προγράμματος"
   en: "Payment page for the plan opened"
-  es: "Página de pago del plan abierta"
-  es-419: "Página de pago del plan abierta"
-  es-MX: "Página de pago del plan abierta"
+  es: "Se abrió la página de pago del plan"
+  es-419: "Se abrió la página de pago del plan"
+  es-MX: "Se abrió la página de pago del plan"
   fa: "صفحهٔ پرداخت طرح باز شد"
   fr: "Page de paiement du forfait ouverte"
-  he: "דף התשלום של המסלול נפתח"
+  he: "נפתח דף התשלום לתוכנית"
   hi: "प्लान का भुगतान पेज खोला गया"
   id: "Halaman pembayaran paket dibuka"
-  it: "Pagina di pagamento del piano aperta"
-  ja: "プランの支払いページを表示"
+  it: "Aperta la pagina di pagamento del piano"
+  ja: "プランの支払いページを開いた"
   ko: "요금제 결제 페이지 열림"
   nl: "Betaalpagina voor het abonnement geopend"
   pl: "Otwarto stronę płatności za plan"
@@ -30,11 +30,11 @@ localizations:
   pt-BR: "Página de pagamento do plano aberta"
   pt-PT: "Página de pagamento do plano aberta"
   ru: "Открыта страница оплаты тарифа"
-  sv: "Betalningssidan för abonnemanget öppnad"
-  sw: "Ukurasa wa malipo ya mpango umefunguliwa"
-  th: "เปิดหน้าชำระเงินของแพ็กเกจแล้ว"
+  sv: "Betalningssidan för planen öppnades"
+  sw: "Ukurasa wa malipo ya mpango ulifunguliwa"
+  th: "เปิดหน้าชำระเงินของแพ็กเกจ"
   tr: "Planın ödeme sayfası açıldı"
   uk: "Відкрито сторінку оплати плану"
-  vi: "Đã mở trang thanh toán của gói"
-  zh: "已打开套餐的付款页面"
-  zh-HK: "已開啟計劃的付款頁面"
+  vi: "Đã mở trang thanh toán cho gói"
+  zh: "打开了套餐付款页面"
+  zh-HK: "打開了計劃付款頁面"

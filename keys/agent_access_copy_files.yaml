@@ -1,12 +1,12 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files were copied for the team, also 0 or 1."
 source: "Copied files: {count}"
-deprecated:
-  - android
 platforms:
   - apple
   - linux
   - windows
   - site
+deprecated:
+  - android
 table: Sidecar
 placeholders:
   - name: count
@@ -24,10 +24,10 @@ localizations:
   fr: "Fichiers copiés : {count}"
   he: "קבצים שהועתקו: {count}"
   hi: "कॉपी की गई फ़ाइलें: {count}"
-  id: "File yang disalin: {count}"
+  id: "File disalin: {count}"
   it: "File copiati: {count}"
   ja: "コピーしたファイル: {count}"
-  ko: "복사한 파일: {count}"
+  ko: "복사된 파일: {count}"
   nl: "Gekopieerde bestanden: {count}"
   pl: "Skopiowane pliki: {count}"
   pt: "Ficheiros copiados: {count}"

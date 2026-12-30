@@ -1,12 +1,11 @@
 description: "Settings > Automatic approvals: the title over what the check approved"
 source: "Approved automatically"
 deprecated:
-  - linux
   - android
   - windows
   - apple
   - site
-platforms: []
+  - linux
 localizations:
   ar: "تمت الموافقة تلقائيًا"
   cs: "Schváleno automaticky"

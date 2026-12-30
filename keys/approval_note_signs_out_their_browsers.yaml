@@ -16,99 +16,99 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا يسجّل هذا خروج أي متصفح لم يستخدمه هذا الشخص منذ {days} يومًا."
-    one: "يسجّل هذا أيضًا خروج متصفح واحد لم يستخدمه هذا الشخص منذ {days} يومًا."
-    two: "يسجّل هذا أيضًا خروج متصفحين لم يستخدمهما هذا الشخص منذ {days} يومًا."
-    few: "يسجّل هذا أيضًا خروج {count} متصفحات لم يستخدمها هذا الشخص منذ {days} يومًا."
-    many: "يسجّل هذا أيضًا خروج {count} متصفحًا لم يستخدمها هذا الشخص منذ {days} يومًا."
-    other: "يسجّل هذا أيضًا خروج {count} متصفح لم يستخدمها هذا الشخص منذ {days} يومًا."
+    zero: "يسجّل هذا الخروج أيضًا من {count} متصفح لم يستخدمه منذ {days} يومًا."
+    one: "يسجّل هذا الخروج أيضًا من متصفح واحد لم يستخدمه منذ {days} يومًا."
+    two: "يسجّل هذا الخروج أيضًا من متصفحين لم يستخدمهما منذ {days} يومًا."
+    few: "يسجّل هذا الخروج أيضًا من {count} متصفحات لم يستخدمها منذ {days} يومًا."
+    many: "يسجّل هذا الخروج أيضًا من {count} متصفحًا لم يستخدمها منذ {days} يومًا."
+    other: "يسجّل هذا الخروج أيضًا من {count} متصفح لم يستخدمها منذ {days} يومًا."
   cs:
-    one: "Tím se také odhlásí {count} prohlížeč, který tato osoba nepoužila {days} dní."
-    few: "Tím se také odhlásí {count} prohlížeče, které tato osoba nepoužila {days} dní."
-    many: "Tím se také odhlásí {count} prohlížeče, které tato osoba nepoužila {days} dní."
-    other: "Tím se také odhlásí {count} prohlížečů, které tato osoba nepoužila {days} dní."
+    one: "Tím se odhlásí také {count} prohlížeč, který tato osoba {days} dní nepoužila."
+    few: "Tím se odhlásí také {count} prohlížeče, které tato osoba {days} dní nepoužila."
+    many: "Tím se odhlásí také {count} prohlížeče, které tato osoba {days} dní nepoužila."
+    other: "Tím se odhlásí také {count} prohlížečů, které tato osoba {days} dní nepoužila."
   de:
-    one: "Das meldet auch {count} Browser dieser Person ab, der seit {days} Tagen nicht verwendet wurde."
-    other: "Das meldet auch {count} Browser dieser Person ab, die seit {days} Tagen nicht verwendet wurden."
+    one: "Damit wird auch {count} Browser abgemeldet, den die Person seit {days} Tagen nicht genutzt hat."
+    other: "Damit werden auch {count} Browser abgemeldet, die die Person seit {days} Tagen nicht genutzt hat."
   el:
-    one: "Αυτό αποσυνδέει επίσης {count} πρόγραμμα περιήγησης που αυτό το άτομο δεν έχει χρησιμοποιήσει εδώ και {days} ημέρες."
-    other: "Αυτό αποσυνδέει επίσης {count} προγράμματα περιήγησης που αυτό το άτομο δεν έχει χρησιμοποιήσει εδώ και {days} ημέρες."
+    one: "Αυτό αποσυνδέει επίσης {count} πρόγραμμα περιήγησης που δεν έχει χρησιμοποιήσει εδώ και {days} ημέρες."
+    other: "Αυτό αποσυνδέει επίσης {count} προγράμματα περιήγησης που δεν έχει χρησιμοποιήσει εδώ και {days} ημέρες."
   en:
     one: "This also signs out {count} browser they haven't used for {days} days."
     other: "This also signs out {count} browsers they haven't used for {days} days."
   es:
-    one: "Esto también cierra la sesión de {count} navegador que esa persona no usa desde hace {days} días."
-    other: "Esto también cierra la sesión de {count} navegadores que esa persona no usa desde hace {days} días."
+    one: "Esto también cierra la sesión de {count} navegador que no ha usado desde hace {days} días."
+    other: "Esto también cierra la sesión de {count} navegadores que no ha usado desde hace {days} días."
   es-419:
-    one: "Esto también cierra la sesión de {count} navegador que esa persona no usa desde hace {days} días."
-    other: "Esto también cierra la sesión de {count} navegadores que esa persona no usa desde hace {days} días."
+    one: "Esto también cierra la sesión de {count} navegador que no ha usado desde hace {days} días."
+    other: "Esto también cierra la sesión de {count} navegadores que no ha usado desde hace {days} días."
   es-MX:
-    one: "Esto también cierra la sesión de {count} navegador que esa persona no usa desde hace {days} días."
-    other: "Esto también cierra la sesión de {count} navegadores que esa persona no usa desde hace {days} días."
+    one: "Esto también cierra la sesión de {count} navegador que no ha usado desde hace {days} días."
+    other: "Esto también cierra la sesión de {count} navegadores que no ha usado desde hace {days} días."
   fa:
-    one: "این کار {count} مرورگر را هم که این شخص {days} روز از آن استفاده نکرده است خارج می‌کند."
-    other: "این کار {count} مرورگر را هم که این شخص {days} روز از آن‌ها استفاده نکرده است خارج می‌کند."
+    one: "این کار {count} مرورگری را که او {days} روز استفاده نکرده هم از حساب خارج می‌کند."
+    other: "این کار {count} مرورگری را که او {days} روز استفاده نکرده هم از حساب خارج می‌کند."
   fr:
     one: "Cela déconnecte aussi {count} navigateur que cette personne n’a pas utilisé depuis {days} jours."
     other: "Cela déconnecte aussi {count} navigateurs que cette personne n’a pas utilisés depuis {days} jours."
   he:
-    one: "זה גם מנתק דפדפן אחד שהאדם הזה לא השתמש בו {days} ימים."
-    two: "זה גם מנתק שני דפדפנים שהאדם הזה לא השתמש בהם {days} ימים."
-    many: "זה גם מנתק {count} דפדפנים שהאדם הזה לא השתמש בהם {days} ימים."
-    other: "זה גם מנתק {count} דפדפנים שהאדם הזה לא השתמש בהם {days} ימים."
+    one: "זה ינתק גם דפדפן אחד שהוא לא השתמש בו {days} ימים."
+    two: "זה ינתק גם {count} דפדפנים שהוא לא השתמש בהם {days} ימים."
+    many: "זה ינתק גם {count} דפדפנים שהוא לא השתמש בהם {days} ימים."
+    other: "זה ינתק גם {count} דפדפנים שהוא לא השתמש בהם {days} ימים."
   hi:
-    one: "इससे {count} ब्राउज़र भी साइन आउट हो जाता है जिसे उन्होंने {days} दिन से इस्तेमाल नहीं किया।"
-    other: "इससे {count} ब्राउज़र भी साइन आउट हो जाते हैं जिन्हें उन्होंने {days} दिन से इस्तेमाल नहीं किया।"
+    one: "इससे {count} ऐसा ब्राउज़र भी साइन आउट हो जाता है जिसका उन्होंने {days} दिनों से उपयोग नहीं किया है।"
+    other: "इससे {count} ऐसे ब्राउज़र भी साइन आउट हो जाते हैं जिनका उन्होंने {days} दिनों से उपयोग नहीं किया है।"
   id:
-    other: "Ini juga mengeluarkan {count} browser yang tidak dipakai orang ini selama {days} hari."
+    other: "Ini juga mengeluarkan {count} browser yang tidak mereka pakai selama {days} hari."
   it:
-    one: "Questo disconnette anche {count} browser che quella persona non usa da {days} giorni."
-    other: "Questo disconnette anche {count} browser che quella persona non usa da {days} giorni."
+    one: "Disconnette anche {count} browser che non usa da {days} giorni."
+    other: "Disconnette anche {count} browser che non usa da {days} giorni."
   ja:
-    other: "本人が {days} 日間使っていないブラウザ {count} 個もサインアウトされます。"
+    other: "相手が {days} 日間使用していないブラウザ {count} 件もサインアウトされます。"
   ko:
-    other: "이 사람이 {days}일 동안 사용하지 않은 브라우저 {count}개도 로그아웃됩니다."
+    other: "상대방이 {days}일 동안 사용하지 않은 브라우저 {count}개도 로그아웃됩니다."
   nl:
     one: "Dit logt ook {count} browser uit die deze persoon {days} dagen niet heeft gebruikt."
     other: "Dit logt ook {count} browsers uit die deze persoon {days} dagen niet heeft gebruikt."
   pl:
-    one: "To wylogowuje też {count} przeglądarkę nieużywaną przez tę osobę od {days} dni."
-    few: "To wylogowuje też {count} przeglądarki nieużywane przez tę osobę od {days} dni."
-    many: "To wylogowuje też {count} przeglądarek nieużywanych przez tę osobę od {days} dni."
-    other: "To wylogowuje też {count} przeglądarki nieużywanej przez tę osobę od {days} dni."
+    one: "Wylogowuje to też {count} przeglądarkę nieużywaną przez tę osobę od {days} dni."
+    few: "Wylogowuje to też {count} przeglądarki nieużywane przez tę osobę od {days} dni."
+    many: "Wylogowuje to też {count} przeglądarek nieużywanych przez tę osobę od {days} dni."
+    other: "Wylogowuje to też {count} przeglądarki nieużywanej przez tę osobę od {days} dni."
   pt:
-    one: "Isto também termina a sessão de {count} navegador que essa pessoa não usa há {days} dias."
-    other: "Isto também termina a sessão de {count} navegadores que essa pessoa não usa há {days} dias."
+    one: "Isto também termina a sessão em {count} navegador que essa pessoa não usa há {days} dias."
+    other: "Isto também termina a sessão em {count} navegadores que essa pessoa não usa há {days} dias."
   pt-BR:
-    one: "Isso também encerra a sessão de {count} navegador que essa pessoa não usa há {days} dias."
-    other: "Isso também encerra a sessão de {count} navegadores que essa pessoa não usa há {days} dias."
+    one: "Isto também encerra o login em {count} navegador que essa pessoa não usa há {days} dias."
+    other: "Isto também encerra o login em {count} navegadores que essa pessoa não usa há {days} dias."
   pt-PT:
-    one: "Isto também termina a sessão de {count} navegador que essa pessoa não usa há {days} dias."
-    other: "Isto também termina a sessão de {count} navegadores que essa pessoa não usa há {days} dias."
+    one: "Isto também termina a sessão em {count} navegador que essa pessoa não usa há {days} dias."
+    other: "Isto também termina a sessão em {count} navegadores que essa pessoa não usa há {days} dias."
   ru:
-    one: "Это также завершит сеанс в {count} браузере, которым этот человек не пользовался столько дней: {days}."
-    few: "Это также завершит сеанс в {count} браузерах, которыми этот человек не пользовался столько дней: {days}."
-    many: "Это также завершит сеанс в {count} браузерах, которыми этот человек не пользовался столько дней: {days}."
-    other: "Это также завершит сеанс в {count} браузера, которыми этот человек не пользовался столько дней: {days}."
+    one: "Также будет выполнен выход в {count} браузере, которым этот человек не пользовался столько дней или дольше: {days}."
+    few: "Также будет выполнен выход в {count} браузерах, которыми этот человек не пользовался столько дней или дольше: {days}."
+    many: "Также будет выполнен выход в {count} браузерах, которыми этот человек не пользовался столько дней или дольше: {days}."
+    other: "Также будет выполнен выход в {count} браузерах, которыми этот человек не пользовался столько дней или дольше: {days}."
   sv:
-    one: "Detta loggar även ut {count} webbläsare som personen inte har använt på {days} dagar."
-    other: "Detta loggar även ut {count} webbläsare som personen inte har använt på {days} dagar."
+    one: "Detta loggar också ut {count} webbläsare som personen inte har använt på {days} dagar."
+    other: "Detta loggar också ut {count} webbläsare som personen inte har använt på {days} dagar."
   sw:
-    one: "Hii pia huondoa kwenye akaunti kivinjari {count} ambacho mtu huyu hajakitumia kwa siku {days}."
-    other: "Hii pia huondoa kwenye akaunti vivinjari {count} ambavyo mtu huyu hajavitumia kwa siku {days}."
+    one: "Hii pia inaondoa kuingia kwenye kivinjari {count} ambacho hajatumia kwa siku {days}."
+    other: "Hii pia inaondoa kuingia kwenye vivinjari {count} ambavyo hajatumia kwa siku {days}."
   th:
-    other: "การดำเนินการนี้จะทำให้เบราว์เซอร์ {count} ตัวที่บุคคลนี้ไม่ได้ใช้มา {days} วันออกจากระบบด้วย"
+    other: "การดำเนินการนี้จะออกจากระบบเบราว์เซอร์ {count} รายการที่บุคคลนั้นไม่ได้ใช้มา {days} วันด้วย"
   tr:
-    one: "Bu, kişinin {days} gündür kullanmadığı {count} tarayıcının oturumunu da kapatır."
-    other: "Bu, kişinin {days} gündür kullanmadığı {count} tarayıcının oturumunu da kapatır."
+    one: "Bu, onun {days} gündür kullanmadığı {count} tarayıcıda da oturumu kapatır."
+    other: "Bu, onun {days} gündür kullanmadığı {count} tarayıcıda da oturumu kapatır."
   uk:
-    one: "Це також завершить сеанс у {count} браузері, яким ця людина не користувалася стільки днів: {days}."
-    few: "Це також завершить сеанс у {count} браузерах, якими ця людина не користувалася стільки днів: {days}."
-    many: "Це також завершить сеанс у {count} браузерах, якими ця людина не користувалася стільки днів: {days}."
-    other: "Це також завершить сеанс у {count} браузера, якими ця людина не користувалася стільки днів: {days}."
+    one: "Також буде виконано вихід у {count} браузері, яким ця людина не користувалася стільки днів або довше: {days}."
+    few: "Також буде виконано вихід у {count} браузерах, якими ця людина не користувалася стільки днів або довше: {days}."
+    many: "Також буде виконано вихід у {count} браузерах, якими ця людина не користувалася стільки днів або довше: {days}."
+    other: "Також буде виконано вихід у {count} браузерах, якими ця людина не користувалася стільки днів або довше: {days}."
   vi:
-    other: "Thao tác này cũng đăng xuất {count} trình duyệt mà người này không dùng trong {days} ngày."
+    other: "Việc này cũng đăng xuất {count} trình duyệt họ đã không dùng trong {days} ngày."
   zh:
-    other: "这还会让 {count} 个对方已 {days} 天未使用的浏览器退出登录。"
+    other: "这也会让对方 {days} 天未使用的 {count} 个浏览器退出登录。"
   zh-HK:
-    other: "這還會讓 {count} 個對方已 {days} 天未使用的瀏覽器登出。"
+    other: "這亦會登出對方 {days} 日沒有使用的 {count} 個瀏覽器。"

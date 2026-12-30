@@ -14,20 +14,20 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا ملفات مختلفة ({count})"
-    one: "ملف واحد مختلف ({count})"
-    two: "ملفان مختلفان ({count})"
-    few: "{count} ملفات مختلفة"
-    many: "{count} ملفًا مختلفًا"
-    other: "{count} ملف مختلف"
+    zero: "يختلف {count} ملف"
+    one: "يختلف ملف واحد"
+    two: "يختلف ملفان"
+    few: "تختلف {count} ملفات"
+    many: "يختلف {count} ملفًا"
+    other: "يختلف {count} ملف"
   cs:
     one: "{count} soubor se liší"
     few: "{count} soubory se liší"
     many: "{count} souboru se liší"
     other: "{count} souborů se liší"
   de:
-    one: "{count} Datei weicht ab"
-    other: "{count} Dateien weichen ab"
+    one: "{count} Datei unterscheidet sich"
+    other: "{count} Dateien unterscheiden sich"
   el:
     one: "{count} αρχείο διαφέρει"
     other: "{count} αρχεία διαφέρουν"
@@ -44,13 +44,13 @@ localizations:
     one: "{count} archivo es distinto"
     other: "{count} archivos son distintos"
   fa:
-    one: "{count} فایل فرق دارد"
-    other: "{count} فایل فرق دارند"
+    one: "{count} فایل متفاوت است"
+    other: "{count} فایل متفاوت‌اند"
   fr:
     one: "{count} fichier diffère"
     other: "{count} fichiers diffèrent"
   he:
-    one: "קובץ {count} שונה"
+    one: "קובץ אחד שונה"
     two: "{count} קבצים שונים"
     many: "{count} קבצים שונים"
     other: "{count} קבצים שונים"
@@ -65,7 +65,7 @@ localizations:
   ja:
     other: "{count} 件のファイルが異なります"
   ko:
-    other: "파일 {count}개가 다름"
+    other: "파일 {count}개가 다릅니다"
   nl:
     one: "{count} bestand verschilt"
     other: "{count} bestanden verschillen"
@@ -75,14 +75,14 @@ localizations:
     many: "{count} plików się różni"
     other: "{count} pliku się różni"
   pt:
-    one: "{count} ficheiro é diferente"
-    other: "{count} ficheiros são diferentes"
+    one: "{count} ficheiro difere"
+    other: "{count} ficheiros diferem"
   pt-BR:
     one: "{count} arquivo é diferente"
     other: "{count} arquivos são diferentes"
   pt-PT:
-    one: "{count} ficheiro é diferente"
-    other: "{count} ficheiros são diferentes"
+    one: "{count} ficheiro difere"
+    other: "{count} ficheiros diferem"
   ru:
     one: "{count} файл отличается"
     few: "{count} файла отличаются"
@@ -95,7 +95,7 @@ localizations:
     one: "Faili {count} inatofautiana"
     other: "Faili {count} zinatofautiana"
   th:
-    other: "{count} ไฟล์แตกต่างกัน"
+    other: "ไฟล์ต่างกัน {count} ไฟล์"
   tr:
     one: "{count} dosya farklı"
     other: "{count} dosya farklı"

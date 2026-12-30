@@ -11,17 +11,17 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا رسائل بريد تنتظر موافقتك ({count})"
-    one: "رسالة بريد واحدة تنتظر موافقتك ({count})"
-    two: "رسالتا بريد تنتظران موافقتك ({count})"
-    few: "{count} رسائل بريد تنتظر موافقتك"
-    many: "{count} رسالة بريد تنتظر موافقتك"
-    other: "{count} رسالة بريد تنتظر موافقتك"
+    zero: "{count} رسالة تنتظر موافقتك"
+    one: "رسالة واحدة تنتظر موافقتك"
+    two: "رسالتان تنتظران موافقتك"
+    few: "{count} رسائل تنتظر موافقتك"
+    many: "{count} رسالة تنتظر موافقتك"
+    other: "{count} رسالة تنتظر موافقتك"
   cs:
-    one: "Na vaše schválení čeká {count} zpráva"
-    few: "Na vaše schválení čekají {count} zprávy"
-    many: "Na vaše schválení čeká {count} zprávy"
-    other: "Na vaše schválení čeká {count} zpráv"
+    one: "{count} e-mail čeká na vaše schválení"
+    few: "{count} e-maily čekají na vaše schválení"
+    many: "{count} e-mailu čeká na vaše schválení"
+    other: "{count} e-mailů čeká na vaše schválení"
   de:
     one: "{count} E-Mail wartet auf deine Genehmigung"
     other: "{count} E-Mails warten auf deine Genehmigung"
@@ -42,27 +42,27 @@ localizations:
     other: "{count} correos esperan tu aprobación"
   fa:
     one: "{count} ایمیل منتظر تأیید شماست"
-    other: "{count} ایمیل منتظر تأیید شما هستند"
+    other: "{count} ایمیل منتظر تأیید شماست"
   fr:
     one: "{count} e-mail attend votre approbation"
     other: "{count} e-mails attendent votre approbation"
   he:
-    one: "הודעת דואר {count} ממתינה לאישורך"
-    two: "{count} הודעות דואר ממתינות לאישורך"
-    many: "{count} הודעות דואר ממתינות לאישורך"
-    other: "{count} הודעות דואר ממתינות לאישורך"
+    one: "הודעת דואר אחת מחכה לאישור שלכם"
+    two: "{count} הודעות דואר מחכות לאישור שלכם"
+    many: "{count} הודעות דואר מחכות לאישור שלכם"
+    other: "{count} הודעות דואר מחכות לאישור שלכם"
   hi:
-    one: "{count} मेल आपकी स्वीकृति का इंतज़ार कर रहा है"
-    other: "{count} मेल आपकी स्वीकृति का इंतज़ार कर रहे हैं"
+    one: "{count} मेल आपकी मंज़ूरी का इंतज़ार कर रहा है"
+    other: "{count} मेल आपकी मंज़ूरी का इंतज़ार कर रहे हैं"
   id:
     other: "{count} email menunggu persetujuan Anda"
   it:
-    one: "{count} e-mail attende la tua approvazione"
-    other: "{count} e-mail attendono la tua approvazione"
+    one: "{count} email aspetta la tua approvazione"
+    other: "{count} email aspettano la tua approvazione"
   ja:
-    other: "{count} 件のメールが承認を待っています"
+    other: "{count} 通のメールがあなたの承認を待っています"
   ko:
-    other: "메일 {count}개가 승인을 기다리고 있습니다"
+    other: "메일 {count}통이 내 승인을 기다립니다"
   nl:
     one: "{count} mail wacht op je goedkeuring"
     other: "{count} mails wachten op je goedkeuring"
@@ -75,8 +75,8 @@ localizations:
     one: "{count} e-mail aguarda a sua aprovação"
     other: "{count} e-mails aguardam a sua aprovação"
   pt-BR:
-    one: "{count} e-mail espera sua aprovação"
-    other: "{count} e-mails esperam sua aprovação"
+    one: "{count} e-mail aguarda sua aprovação"
+    other: "{count} e-mails aguardam sua aprovação"
   pt-PT:
     one: "{count} e-mail aguarda a sua aprovação"
     other: "{count} e-mails aguardam a sua aprovação"
@@ -86,16 +86,16 @@ localizations:
     many: "{count} писем ждут вашего одобрения"
     other: "{count} письма ждут вашего одобрения"
   sv:
-    one: "{count} mejl väntar på ditt godkännande"
-    other: "{count} mejl väntar på ditt godkännande"
+    one: "{count} e-postmeddelande väntar på ditt godkännande"
+    other: "{count} e-postmeddelanden väntar på ditt godkännande"
   sw:
     one: "Barua pepe {count} inasubiri idhini yako"
     other: "Barua pepe {count} zinasubiri idhini yako"
   th:
-    other: "มีอีเมล {count} ฉบับรอการอนุมัติจากคุณ"
+    other: "อีเมล {count} ฉบับรอการอนุมัติของคุณ"
   tr:
-    one: "{count} ileti onayınızı bekliyor"
-    other: "{count} ileti onayınızı bekliyor"
+    one: "{count} e-posta onayınızı bekliyor"
+    other: "{count} e-posta onayınızı bekliyor"
   uk:
     one: "{count} лист чекає на ваше схвалення"
     few: "{count} листи чекають на ваше схвалення"
@@ -104,6 +104,6 @@ localizations:
   vi:
     other: "{count} thư đang chờ bạn phê duyệt"
   zh:
-    other: "有 {count} 封邮件在等你批准"
+    other: "{count} 封邮件等待你批准"
   zh-HK:
-    other: "有 {count} 封郵件在等你批准"
+    other: "{count} 封郵件等待你批准"

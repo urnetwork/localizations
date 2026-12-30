@@ -3,5 +3,38 @@ source: "Tell your agent this name, never the secret itself."
 platforms:
   - windows
   - linux
+  - site
+  - android
+  - apple
+table: Sidecar
 localizations:
+  ar: "أخبر وكيلك بهذا الاسم، لا بالسر نفسه أبدًا."
+  cs: "Agentovi řekněte tento název, nikdy samotný tajný klíč."
+  de: "Nenne deinem Agenten diesen Namen, nie das Geheimnis selbst."
+  el: "Πείτε στον πράκτορά σας αυτό το όνομα, ποτέ το ίδιο το μυστικό."
   en: "Tell your agent this name, never the secret itself."
+  es: "Dile a tu agente este nombre, nunca el propio secreto."
+  es-419: "Dile a tu agente este nombre, nunca el propio secreto."
+  es-MX: "Dile a tu agente este nombre, nunca el propio secreto."
+  fa: "این نام را به عامل خود بگویید، هرگز خود کلید مخفی را نگویید."
+  fr: "Indiquez à votre agent ce nom, jamais le secret lui-même."
+  he: "אמרו לסוכן את השם הזה, לעולם לא את הסוד עצמו."
+  hi: "अपने एजेंट को यह नाम बताएँ, सीक्रेट खुद कभी नहीं।"
+  id: "Beri tahu agen Anda nama ini, jangan pernah rahasianya."
+  it: "Di’ al tuo agente questo nome, mai il segreto stesso."
+  ja: "エージェントに伝えるのはこの名前です。シークレットそのものは伝えないでください。"
+  ko: "에이전트에게는 이 이름을 알려 주고, 비밀 키 자체는 절대 알려 주지 마세요."
+  nl: "Vertel je agent deze naam, nooit het geheim zelf."
+  pl: "Podaj agentowi tę nazwę, nigdy sam sekret."
+  pt: "Diga ao seu agente este nome, nunca o próprio segredo."
+  pt-BR: "Diga ao seu agente este nome, nunca o segredo em si."
+  pt-PT: "Diga ao seu agente este nome, nunca o próprio segredo."
+  ru: "Сообщайте агенту это название, но никогда сам секрет."
+  sv: "Säg det här namnet till din agent, aldrig själva hemligheten."
+  sw: "Mwambie wakala wako jina hili, kamwe si siri yenyewe."
+  th: "บอกเอเจนต์เฉพาะชื่อนี้ อย่าบอกตัวรหัสลับ"
+  tr: "Ajanınıza bu adı söyleyin, gizli anahtarın kendisini asla söylemeyin."
+  uk: "Повідомляйте агенту цю назву, але ніколи сам секрет."
+  vi: "Cho tác nhân biết tên này, không bao giờ cho biết chính khóa bí mật."
+  zh: "请告诉你的智能体这个名称，绝不要告诉密钥本身。"
+  zh-HK: "請告訴智能體這個名稱，切勿告訴它金鑰本身。"

@@ -16,9 +16,9 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا أجهزة أخرى ({count}) حتى {time}"
-    one: "جهاز آخر ({count}) حتى {time}"
-    two: "جهازان آخران ({count}) حتى {time}"
+    zero: "{count} جهاز آخر حتى {time}"
+    one: "جهاز واحد آخر حتى {time}"
+    two: "جهازان آخران حتى {time}"
     few: "{count} أجهزة أخرى حتى {time}"
     many: "{count} جهازًا آخر حتى {time}"
     other: "{count} جهاز آخر حتى {time}"
@@ -37,22 +37,22 @@ localizations:
     one: "{count} more device until {time}"
     other: "{count} more devices until {time}"
   es:
-    one: "{count} dispositivo más hasta {time}"
-    other: "{count} dispositivos más hasta {time}"
+    one: "{count} dispositivo más hasta las {time}"
+    other: "{count} dispositivos más hasta las {time}"
   es-419:
-    one: "{count} dispositivo más hasta {time}"
-    other: "{count} dispositivos más hasta {time}"
+    one: "{count} dispositivo más hasta las {time}"
+    other: "{count} dispositivos más hasta las {time}"
   es-MX:
-    one: "{count} dispositivo más hasta {time}"
-    other: "{count} dispositivos más hasta {time}"
+    one: "{count} dispositivo más hasta las {time}"
+    other: "{count} dispositivos más hasta las {time}"
   fa:
     one: "{count} دستگاه دیگر تا {time}"
     other: "{count} دستگاه دیگر تا {time}"
   fr:
-    one: "{count} autre appareil jusqu’à {time}"
-    other: "{count} autres appareils jusqu’à {time}"
+    one: "{count} appareil de plus jusqu’à {time}"
+    other: "{count} appareils de plus jusqu’à {time}"
   he:
-    one: "עוד מכשיר {count} עד {time}"
+    one: "עוד מכשיר אחד עד {time}"
     two: "עוד {count} מכשירים עד {time}"
     many: "עוד {count} מכשירים עד {time}"
     other: "עוד {count} מכשירים עד {time}"
@@ -60,14 +60,14 @@ localizations:
     one: "{time} तक {count} और डिवाइस"
     other: "{time} तक {count} और डिवाइस"
   id:
-    other: "{count} perangkat lagi sampai {time}"
+    other: "{count} perangkat lagi hingga {time}"
   it:
-    one: "Ancora {count} dispositivo fino a {time}"
-    other: "Ancora {count} dispositivi fino a {time}"
+    one: "Ancora {count} dispositivo fino alle {time}"
+    other: "Ancora {count} dispositivi fino alle {time}"
   ja:
     other: "{time} まであと {count} 台"
   ko:
-    other: "{time}까지 기기 {count}대 더"
+    other: "{time}까지 {count}대 더"
   nl:
     one: "Nog {count} apparaat tot {time}"
     other: "Nog {count} apparaten tot {time}"
@@ -91,24 +91,24 @@ localizations:
     many: "Ещё {count} устройств до {time}"
     other: "Ещё {count} устройства до {time}"
   sv:
-    one: "Ytterligare {count} enhet till och med {time}"
-    other: "Ytterligare {count} enheter till och med {time}"
+    one: "{count} enhet till fram till {time}"
+    other: "{count} enheter till fram till {time}"
   sw:
     one: "Kifaa {count} zaidi hadi {time}"
     other: "Vifaa {count} zaidi hadi {time}"
   th:
-    other: "อีก {count} เครื่องจนถึง {time}"
+    other: "อุปกรณ์อีก {count} เครื่องจนถึง {time}"
   tr:
-    one: "{time} tarihine kadar {count} cihaz daha"
-    other: "{time} tarihine kadar {count} cihaz daha"
+    one: "{time} zamanına kadar {count} cihaz daha"
+    other: "{time} zamanına kadar {count} cihaz daha"
   uk:
     one: "Ще {count} пристрій до {time}"
     few: "Ще {count} пристрої до {time}"
     many: "Ще {count} пристроїв до {time}"
     other: "Ще {count} пристрою до {time}"
   vi:
-    other: "{count} thiết bị nữa đến {time}"
+    other: "Thêm {count} thiết bị nữa đến {time}"
   zh:
-    other: "在 {time} 之前还可加入 {count} 台设备"
+    other: "到 {time} 之前还可加入 {count} 台设备"
   zh-HK:
-    other: "在 {time} 之前還可加入 {count} 部裝置"
+    other: "直至 {time} 尚可加入 {count} 部裝置"

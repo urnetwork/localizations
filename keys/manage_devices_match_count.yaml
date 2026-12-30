@@ -13,12 +13,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا جهاز مطابق"
-    one: "جهاز واحد مطابق"
-    two: "جهازان مطابقان"
-    few: "{count} أجهزة مطابقة"
-    many: "{count} جهازًا مطابقًا"
-    other: "{count} جهاز مطابق"
+    zero: "يطابق {count} جهاز"
+    one: "يطابق جهاز واحد"
+    two: "يطابق جهازان"
+    few: "تطابق {count} أجهزة"
+    many: "يطابق {count} جهازًا"
+    other: "يطابق {count} جهاز"
   cs:
     one: "Odpovídá {count} zařízení"
     few: "Odpovídají {count} zařízení"
@@ -28,20 +28,20 @@ localizations:
     one: "{count} Gerät passt"
     other: "{count} Geräte passen"
   el:
-    one: "Ταιριάζει {count} συσκευή"
-    other: "Ταιριάζουν {count} συσκευές"
+    one: "{count} συσκευή ταιριάζει"
+    other: "{count} συσκευές ταιριάζουν"
   en:
     one: "{count} device matches"
     other: "{count} devices match"
   es:
-    one: "{count} dispositivo coincide"
-    other: "{count} dispositivos coinciden"
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
   es-419:
-    one: "{count} dispositivo coincide"
-    other: "{count} dispositivos coinciden"
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
   es-MX:
-    one: "{count} dispositivo coincide"
-    other: "{count} dispositivos coinciden"
+    one: "Coincide {count} dispositivo"
+    other: "Coinciden {count} dispositivos"
   fa:
     one: "{count} دستگاه مطابقت دارد"
     other: "{count} دستگاه مطابقت دارند"
@@ -50,12 +50,12 @@ localizations:
     other: "{count} appareils correspondent"
   he:
     one: "מכשיר אחד מתאים"
-    two: "שני מכשירים מתאימים"
+    two: "{count} מכשירים מתאימים"
     many: "{count} מכשירים מתאימים"
     other: "{count} מכשירים מתאימים"
   hi:
-    one: "{count} डिवाइस मेल खाता है"
-    other: "{count} डिवाइस मेल खाते हैं"
+    one: "{count} डिवाइस मिलता है"
+    other: "{count} डिवाइस मिलते हैं"
   id:
     other: "{count} perangkat cocok"
   it:
@@ -64,15 +64,15 @@ localizations:
   ja:
     other: "{count} 台のデバイスが一致"
   ko:
-    other: "기기 {count}대 일치"
+    other: "일치하는 기기 {count}대"
   nl:
     one: "{count} apparaat komt overeen"
     other: "{count} apparaten komen overeen"
   pl:
-    one: "Pasuje {count} urządzenie"
-    few: "Pasują {count} urządzenia"
-    many: "Pasuje {count} urządzeń"
-    other: "Pasuje {count} urządzenia"
+    one: "{count} urządzenie pasuje"
+    few: "{count} urządzenia pasują"
+    many: "{count} urządzeń pasuje"
+    other: "{count} urządzenia pasuje"
   pt:
     one: "{count} dispositivo corresponde"
     other: "{count} dispositivos correspondem"
@@ -83,10 +83,10 @@ localizations:
     one: "{count} dispositivo corresponde"
     other: "{count} dispositivos correspondem"
   ru:
-    one: "Подходит {count} устройство"
-    few: "Подходят {count} устройства"
-    many: "Подходят {count} устройств"
-    other: "Подходят {count} устройства"
+    one: "{count} устройство подходит"
+    few: "{count} устройства подходят"
+    many: "{count} устройств подходят"
+    other: "{count} устройства подходят"
   sv:
     one: "{count} enhet matchar"
     other: "{count} enheter matchar"
@@ -99,13 +99,13 @@ localizations:
     one: "{count} cihaz eşleşiyor"
     other: "{count} cihaz eşleşiyor"
   uk:
-    one: "Підходить {count} пристрій"
-    few: "Підходять {count} пристрої"
-    many: "Підходять {count} пристроїв"
-    other: "Підходять {count} пристрою"
+    one: "{count} пристрій відповідає"
+    few: "{count} пристрої відповідають"
+    many: "{count} пристроїв відповідають"
+    other: "{count} пристрою відповідають"
   vi:
     other: "{count} thiết bị khớp"
   zh:
     other: "{count} 台设备匹配"
   zh-HK:
-    other: "{count} 部裝置匹配"
+    other: "{count} 部裝置相符"

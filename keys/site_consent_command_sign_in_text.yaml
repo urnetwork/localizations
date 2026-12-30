@@ -6,9 +6,9 @@ placeholders:
   - name: minutes
     type: int
 localizations:
-  ar: "إلى أن ينتهي أمره، ولمدة لا تزيد عن {minutes} دقيقة، يستطيع أن يفعل في حسابك ما يستطيع ur فعله لك: القراءة والتغيير والشراء والحذف، حتى حذف الحساب بأكمله. وما يغيّره أو ينشئه يبقى، بما في ذلك مفتاح جديد لشبكتك."
-  de: "Bis der Befehl endet und höchstens {minutes} Minuten lang kann es in deinem Konto alles, was ur für dich kann: lesen, ändern, kaufen und löschen, sogar das ganze Konto. Was es ändert oder erstellt, bleibt, auch ein neuer Schlüssel zu deinem Netzwerk."
+  ar: "حتى ينتهي أمره، ولمدة لا تتجاوز {minutes} دقيقة، يمكنه أن يفعل في حسابك ما يستطيع ur فعله لك: القراءة والتغيير والشراء والحذف، حتى الحساب كله. ما يغيّره أو ينشئه يبقى، وكذلك مفتاح جديد لشبكتك."
+  de: "Bis sein Befehl endet, und nicht länger als {minutes} Minuten, kann es in deinem Konto tun, was ur für dich tun kann: lesen, ändern, kaufen und löschen, sogar das ganze Konto. Was es ändert oder erstellt, bleibt, auch ein neuer Schlüssel zu deinem Netzwerk."
   en: "Until its command ends, and no longer than {minutes} minutes, it can do in your account what ur can do for you: read, change, buy and delete, even the whole account. What it changes or makes stays, also a new key to your network."
-  es: "Hasta que termine su comando, y durante {minutes} minutos como máximo, puede hacer en tu cuenta lo que ur puede hacer por ti: leer, cambiar, comprar y eliminar, incluso la cuenta entera. Lo que cambie o cree se queda, también una clave nueva de tu red."
-  ru: "Пока его команда не завершится, но не дольше {minutes} мин., он может делать в вашем аккаунте то же, что ur может делать для вас: читать, изменять, покупать и удалять, даже весь аккаунт. То, что он изменит или создаст, останется, в том числе новый ключ к вашей сети."
-  zh: "在其命令结束之前，且不超过 {minutes} 分钟，它可以在你的账户中执行 ur 能为你执行的操作：读取、更改、购买和删除，甚至删除整个账户。它所更改或创建的内容会保留，包括你网络的新密钥。"
+  es: "Hasta que termine su comando, y no más de {minutes} minutos, puede hacer en tu cuenta lo que ur puede hacer por ti: leer, cambiar, comprar y eliminar, incluso la cuenta entera. Lo que cambie o cree se queda, también una clave nueva a tu red."
+  ru: "Пока его команда не завершится, но не дольше этого числа минут: {minutes}, он может делать в вашем аккаунте то, что ur может делать для вас: читать, менять, покупать и удалять, даже весь аккаунт. То, что он изменит или создаст, останется, в том числе новый ключ к вашей сети."
+  zh: "在其命令结束之前，且不超过 {minutes} 分钟，它可以在你的账户中做 ur 能为你做的一切：读取、更改、购买和删除，甚至整个账户。它更改或创建的内容会保留，包括通向你网络的新密钥。"

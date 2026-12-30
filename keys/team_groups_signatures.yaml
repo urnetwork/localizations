@@ -14,23 +14,23 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا يلزم توقيع أي مالك أو مشرف ({count})."
-    one: "يجب أن يوقّع مالك أو مشرف واحد ({count})."
-    two: "يجب أن يوقّع اثنان ({count}) من المالكين والمشرفين."
+    zero: "يجب أن يوقّع {count} مالك ومشرف."
+    one: "يجب أن يوقّع مالك أو مشرف واحد."
+    two: "يجب أن يوقّع اثنان من المالكين والمشرفين."
     few: "يجب أن يوقّع {count} من المالكين والمشرفين."
     many: "يجب أن يوقّع {count} من المالكين والمشرفين."
     other: "يجب أن يوقّع {count} من المالكين والمشرفين."
   cs:
     one: "Podepsat musí {count} vlastník nebo správce."
-    few: "Podepsat musí {count} vlastníci a správci."
-    many: "Podepsat musí {count} vlastníka a správce."
-    other: "Podepsat musí {count} vlastníků a správců."
+    few: "Podepsat musí {count} vlastníci nebo správci."
+    many: "Podepsat musí {count} vlastníka nebo správce."
+    other: "Podepsat musí {count} vlastníků nebo správců."
   de:
     one: "{count} Inhaber oder Admin muss signieren."
     other: "{count} Inhaber und Admins müssen signieren."
   el:
-    one: "Πρέπει να υπογράψει {count} ιδιοκτήτης ή διαχειριστής."
-    other: "Πρέπει να υπογράψουν {count} ιδιοκτήτες και διαχειριστές."
+    one: "{count} Ιδιοκτήτης ή Διαχειριστής πρέπει να υπογράψει."
+    other: "{count} Ιδιοκτήτες και Διαχειριστές πρέπει να υπογράψουν."
   en:
     one: "{count} Owner or Admin has to sign."
     other: "{count} Owners and Admins have to sign."
@@ -50,63 +50,63 @@ localizations:
     one: "{count} propriétaire ou administrateur doit signer."
     other: "{count} propriétaires et administrateurs doivent signer."
   he:
-    one: "בעלים או מנהל {count} צריך לחתום."
+    one: "בעלים או מנהל אחד צריך לחתום."
     two: "{count} בעלים ומנהלים צריכים לחתום."
     many: "{count} בעלים ומנהלים צריכים לחתום."
     other: "{count} בעלים ומנהלים צריכים לחתום."
   hi:
-    one: "{count} मालिक या व्यवस्थापक को हस्ताक्षर करना है।"
-    other: "{count} मालिकों और व्यवस्थापकों को हस्ताक्षर करना है।"
+    one: "{count} मालिक या व्यवस्थापक को हस्ताक्षर करने होंगे।"
+    other: "{count} मालिकों और व्यवस्थापकों को हस्ताक्षर करने होंगे।"
   id:
-    other: "{count} Pemilik atau Admin harus menandatangani."
+    other: "{count} Pemilik dan Admin harus menandatangani."
   it:
-    one: "{count} proprietario o amministratore deve firmare."
-    other: "{count} proprietari e amministratori devono firmare."
+    one: "Deve firmare {count} proprietario o amministratore."
+    other: "Devono firmare {count} proprietari e amministratori."
   ja:
-    other: "オーナーまたは管理者 {count} 人の署名が必要です。"
+    other: "{count} 人のオーナーと管理者の署名が必要です。"
   ko:
-    other: "소유자나 관리자 {count}명이 서명해야 합니다."
+    other: "소유자와 관리자 {count}명이 서명해야 합니다."
   nl:
     one: "{count} eigenaar of beheerder moet ondertekenen."
-    other: "{count} eigenaars en beheerders moeten ondertekenen."
+    other: "{count} eigenaren en beheerders moeten ondertekenen."
   pl:
     one: "Musi podpisać {count} właściciel lub administrator."
-    few: "Muszą podpisać {count} właściciele i administratorzy."
-    many: "Musi podpisać {count} właścicieli i administratorów."
-    other: "Musi podpisać {count} właściciela i administratora."
+    few: "Muszą podpisać {count} właściciele lub administratorzy."
+    many: "Musi podpisać {count} właścicieli lub administratorów."
+    other: "Musi podpisać {count} właściciela lub administratora."
   pt:
-    one: "{count} proprietário ou administrador tem de assinar."
-    other: "{count} proprietários e administradores têm de assinar."
+    one: "{count} Proprietário ou Administrador tem de assinar."
+    other: "{count} Proprietários e Administradores têm de assinar."
   pt-BR:
-    one: "{count} proprietário ou administrador precisa assinar."
-    other: "{count} proprietários e administradores precisam assinar."
+    one: "{count} Proprietário ou Administrador precisa assinar."
+    other: "{count} Proprietários e Administradores precisam assinar."
   pt-PT:
-    one: "{count} proprietário ou administrador tem de assinar."
-    other: "{count} proprietários e administradores têm de assinar."
+    one: "{count} Proprietário ou Administrador tem de assinar."
+    other: "{count} Proprietários e Administradores têm de assinar."
   ru:
-    one: "Подписать должен {count} владелец или администратор."
-    few: "Подписать должны {count} владельца и администратора."
-    many: "Подписать должны {count} владельцев и администраторов."
-    other: "Подписать должны {count} владельца и администратора."
+    one: "Подписать должен {count} Владелец или Администратор."
+    few: "Подписать должны {count} Владельца и Администратора."
+    many: "Подписать должны {count} Владельцев и Администраторов."
+    other: "Подписать должны {count} Владельца и Администратора."
   sv:
     one: "{count} ägare eller administratör måste signera."
     other: "{count} ägare och administratörer måste signera."
   sw:
-    one: "Mmiliki au msimamizi {count} lazima atie sahihi."
-    other: "Wamiliki na wasimamizi {count} lazima watie sahihi."
+    one: "Mmiliki au Msimamizi {count} anahitaji kutia saini."
+    other: "Wamiliki na Wasimamizi {count} wanahitaji kutia saini."
   th:
-    other: "เจ้าของหรือผู้ดูแลระบบ {count} คนต้องลงลายเซ็น"
+    other: "เจ้าของและผู้ดูแลระบบ {count} คนต้องลงนาม"
   tr:
-    one: "{count} sahip veya yönetici imzalamalı."
-    other: "{count} sahip ve yönetici imzalamalı."
+    one: "{count} Sahip veya Yöneticinin imzalaması gerekiyor."
+    other: "{count} Sahip ve Yöneticinin imzalaması gerekiyor."
   uk:
-    one: "Підписати має {count} власник або адміністратор."
-    few: "Підписати мають {count} власники й адміністратори."
-    many: "Підписати мають {count} власників і адміністраторів."
-    other: "Підписати мають {count} власника й адміністратора."
+    one: "Підписати має {count} Власник або Адміністратор."
+    few: "Підписати мають {count} Власники та Адміністратори."
+    many: "Підписати мають {count} Власників та Адміністраторів."
+    other: "Підписати мають {count} Власника та Адміністратора."
   vi:
-    other: "{count} chủ sở hữu hoặc quản trị viên phải ký."
+    other: "{count} Chủ sở hữu và Quản trị viên phải ký."
   zh:
-    other: "需要 {count} 位所有者或管理员签名。"
+    other: "需要 {count} 名所有者和管理员签名。"
   zh-HK:
-    other: "需要 {count} 位擁有人或管理員簽名。"
+    other: "需要 {count} 名擁有人及管理員簽署。"

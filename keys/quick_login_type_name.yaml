@@ -1,23 +1,23 @@
 description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a login, an action on a login: types it into the window that was in front."
 source: "Type user name"
-deprecated:
-  - linux
-  - apple
 platforms:
   - windows
+deprecated:
+  - apple
+  - linux
 localizations:
   ar: "كتابة اسم المستخدم"
   cs: "Napsat uživatelské jméno"
-  de: "Benutzernamen eintippen"
+  de: "Benutzernamen tippen"
   el: "Πληκτρολόγηση ονόματος χρήστη"
   en: "Type user name"
   es: "Escribir nombre de usuario"
   es-419: "Escribir nombre de usuario"
   es-MX: "Escribir nombre de usuario"
-  fa: "نوشتن نام کاربری"
-  fr: "Taper le nom d’utilisateur"
+  fa: "تایپ نام کاربری"
+  fr: "Saisir le nom d’utilisateur"
   he: "הקלדת שם המשתמש"
-  hi: "यूज़रनेम टाइप करें"
+  hi: "उपयोगकर्ता नाम टाइप करें"
   id: "Ketik nama pengguna"
   it: "Digita nome utente"
   ja: "ユーザー名を入力"
@@ -28,11 +28,11 @@ localizations:
   pt-BR: "Digitar nome de usuário"
   pt-PT: "Escrever nome de utilizador"
   ru: "Ввести имя пользователя"
-  sv: "Skriv in användarnamn"
+  sv: "Skriv användarnamnet"
   sw: "Andika jina la mtumiaji"
   th: "พิมพ์ชื่อผู้ใช้"
   tr: "Kullanıcı adını yaz"
   uk: "Ввести ім’я користувача"
   vi: "Gõ tên người dùng"
   zh: "输入用户名"
-  zh-HK: "輸入使用者名稱"
+  zh-HK: "輸入用戶名稱"

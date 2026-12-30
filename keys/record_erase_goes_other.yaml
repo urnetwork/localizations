@@ -14,17 +14,17 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا إدخالات أخرى"
+    zero: "{count} إدخال آخر"
     one: "إدخال واحد آخر"
     two: "إدخالان آخران"
     few: "{count} إدخالات أخرى"
     many: "{count} إدخالًا آخر"
     other: "{count} إدخال آخر"
   cs:
-    one: "{count} jiný záznam"
-    few: "{count} jiné záznamy"
-    many: "{count} jiného záznamu"
-    other: "{count} jiných záznamů"
+    one: "{count} další položka"
+    few: "{count} další položky"
+    many: "{count} další položky"
+    other: "{count} dalších položek"
   de:
     one: "{count} anderer Eintrag"
     other: "{count} andere Einträge"
@@ -44,26 +44,26 @@ localizations:
     one: "{count} entrada más"
     other: "{count} entradas más"
   fa:
-    one: "{count} مدخل دیگر"
-    other: "{count} مدخل دیگر"
+    one: "{count} مورد دیگر"
+    other: "{count} مورد دیگر"
   fr:
     one: "{count} autre entrée"
     other: "{count} autres entrées"
   he:
-    one: "רישום אחד אחר"
-    two: "שני רישומים אחרים"
-    many: "{count} רישומים אחרים"
-    other: "{count} רישומים אחרים"
+    one: "רשומה אחת נוספת"
+    two: "{count} רשומות נוספות"
+    many: "{count} רשומות נוספות"
+    other: "{count} רשומות נוספות"
   hi:
-    one: "{count} अन्य एंट्री"
-    other: "{count} अन्य एंट्री"
+    one: "{count} अन्य प्रविष्टि"
+    other: "{count} अन्य प्रविष्टियाँ"
   id:
     other: "{count} entri lain"
   it:
     one: "{count} altra voce"
     other: "{count} altre voci"
   ja:
-    other: "その他の項目 {count} 件"
+    other: "ほかの項目 {count} 件"
   ko:
     other: "다른 항목 {count}개"
   nl:
@@ -92,7 +92,7 @@ localizations:
     one: "{count} annan post"
     other: "{count} andra poster"
   sw:
-    one: "Ingizo lingine {count}"
+    one: "Ingizo jingine {count}"
     other: "Maingizo mengine {count}"
   th:
     other: "รายการอื่น {count} รายการ"
@@ -107,6 +107,6 @@ localizations:
   vi:
     other: "{count} mục khác"
   zh:
-    other: "{count} 个其他条目"
+    other: "另外 {count} 个条目"
   zh-HK:
-    other: "{count} 個其他項目"
+    other: "另外 {count} 個項目"

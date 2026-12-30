@@ -1,0 +1,11 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). ur.io in a browser, where the apps offer calendar_add_over_device."
+source: "A browser always goes through URnetwork. To use a device’s own connection, add the calendar in one of your apps."
+platforms:
+  - site
+localizations:
+  ar: "يمر المتصفح دائمًا عبر URnetwork. لاستخدام اتصال جهاز، أضف التقويم في أحد تطبيقاتك."
+  de: "Ein Browser geht immer durch URnetwork. Um die eigene Verbindung eines Geräts zu nutzen, füge den Kalender in einer deiner Apps hinzu."
+  en: "A browser always goes through URnetwork. To use a device’s own connection, add the calendar in one of your apps."
+  es: "Un navegador siempre pasa por URnetwork. Para usar la conexión propia de un dispositivo, añade el calendario en una de tus apps."
+  ru: "Браузер всегда работает через URnetwork. Чтобы использовать собственное подключение устройства, добавьте календарь в одном из своих приложений."
+  zh: "浏览器始终经由 URnetwork。若要使用设备自己的连接，请在你的某个应用中添加该日历。"

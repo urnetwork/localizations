@@ -1,21 +1,21 @@
 description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a login, an action on a login: types the one-time code into the window that was in front."
 source: "Type code"
-deprecated:
-  - linux
-  - apple
 platforms:
   - windows
+deprecated:
+  - apple
+  - linux
 localizations:
   ar: "كتابة الرمز"
   cs: "Napsat kód"
-  de: "Code eintippen"
+  de: "Code tippen"
   el: "Πληκτρολόγηση κωδικού"
   en: "Type code"
   es: "Escribir código"
   es-419: "Escribir código"
   es-MX: "Escribir código"
-  fa: "نوشتن کد"
-  fr: "Taper le code"
+  fa: "تایپ کد"
+  fr: "Saisir le code"
   he: "הקלדת הקוד"
   hi: "कोड टाइप करें"
   id: "Ketik kode"
@@ -28,7 +28,7 @@ localizations:
   pt-BR: "Digitar código"
   pt-PT: "Escrever código"
   ru: "Ввести код"
-  sv: "Skriv in kod"
+  sv: "Skriv koden"
   sw: "Andika msimbo"
   th: "พิมพ์รหัส"
   tr: "Kodu yaz"

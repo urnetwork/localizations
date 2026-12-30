@@ -1,44 +1,44 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. How many files weren't copied for the team, 1 or more: too large, too many, or with a password, key or other secret that the device knows. Only shown when there are any."
 source: "Files left out because of their size, their number, or a secret in them: {count}"
-deprecated:
-  - android
 platforms:
   - apple
   - linux
   - windows
   - site
+deprecated:
+  - android
 table: Sidecar
 placeholders:
   - name: count
     type: int
 localizations:
-  ar: "الملفات المستبعدة بسبب حجمها أو عددها أو سر بداخلها: {count}"
-  cs: "Soubory vynechané kvůli velikosti, počtu nebo tajnému údaji v nich: {count}"
-  de: "Wegen Größe, Anzahl oder eines enthaltenen Geheimnisses ausgelassene Dateien: {count}"
-  el: "Αρχεία που παραλείφθηκαν λόγω μεγέθους, πλήθους ή μυστικού μέσα τους: {count}"
+  ar: "ملفات استُبعدت بسبب حجمها أو عددها أو وجود سر فيها: {count}"
+  cs: "Soubory vynechané kvůli velikosti, počtu nebo tajnému klíči v nich: {count}"
+  de: "Dateien, die wegen ihrer Größe, ihrer Anzahl oder eines Geheimnisses darin ausgelassen wurden: {count}"
+  el: "Αρχεία που έμειναν εκτός λόγω του μεγέθους τους, του αριθμού τους ή μυστικού που περιέχουν: {count}"
   en: "Files left out because of their size, their number, or a secret in them: {count}"
-  es: "Archivos omitidos por su tamaño, por su número o por contener un secreto: {count}"
-  es-419: "Archivos omitidos por su tamaño, por su número o por contener un secreto: {count}"
-  es-MX: "Archivos omitidos por su tamaño, por su número o por contener un secreto: {count}"
-  fa: "فایل‌هایی که به دلیل اندازه، تعداد یا رمزی در آن‌ها کنار گذاشته شدند: {count}"
-  fr: "Fichiers exclus à cause de leur taille, de leur nombre ou d’un secret qu’ils contiennent : {count}"
-  he: "קבצים שהושמטו בגלל הגודל, הכמות או סוד שיש בהם: {count}"
-  hi: "आकार, संख्या या किसी गोपनीय जानकारी के कारण छोड़ी गई फ़ाइलें: {count}"
-  id: "File yang dilewati karena ukuran, jumlah, atau rahasia di dalamnya: {count}"
-  it: "File esclusi per dimensione, numero o perché contengono un segreto: {count}"
-  ja: "サイズ、数、または含まれる機密情報のために除外したファイル: {count}"
-  ko: "크기, 개수 또는 포함된 비밀 정보 때문에 제외된 파일: {count}"
-  nl: "Bestanden weggelaten vanwege hun grootte, hun aantal of een geheim erin: {count}"
+  es: "Archivos excluidos por su tamaño, su número o un secreto que contienen: {count}"
+  es-419: "Archivos excluidos por su tamaño, su número o un secreto que contienen: {count}"
+  es-MX: "Archivos excluidos por su tamaño, su número o un secreto que contienen: {count}"
+  fa: "فایل‌هایی که به‌دلیل اندازه، تعداد یا داشتن کلید مخفی کنار گذاشته شدند: {count}"
+  fr: "Fichiers non inclus à cause de leur taille, de leur nombre ou d’un secret qu’ils contiennent : {count}"
+  he: "קבצים שנשארו בחוץ בגלל גודלם, מספרם או סוד שבהם: {count}"
+  hi: "आकार, संख्या या उनमें मौजूद किसी सीक्रेट के कारण छोड़ी गई फ़ाइलें: {count}"
+  id: "File yang tidak disertakan karena ukurannya, jumlahnya, atau rahasia di dalamnya: {count}"
+  it: "File esclusi per le dimensioni, il numero o un segreto al loro interno: {count}"
+  ja: "サイズ、数、または含まれるシークレットのために除外されたファイル: {count}"
+  ko: "크기, 개수 또는 안에 든 비밀 키 때문에 제외된 파일: {count}"
+  nl: "Weggelaten bestanden vanwege hun grootte, hun aantal of een geheim erin: {count}"
   pl: "Pliki pominięte z powodu rozmiaru, liczby lub zawartego w nich sekretu: {count}"
-  pt: "Ficheiros excluídos por causa do tamanho, da quantidade ou de um segredo que contêm: {count}"
+  pt: "Ficheiros deixados de fora pelo tamanho, pelo número ou por conterem um segredo: {count}"
   pt-BR: "Arquivos deixados de fora por causa do tamanho, da quantidade ou de um segredo neles: {count}"
-  pt-PT: "Ficheiros excluídos por causa do tamanho, da quantidade ou de um segredo que contêm: {count}"
+  pt-PT: "Ficheiros deixados de fora pelo tamanho, pelo número ou por conterem um segredo: {count}"
   ru: "Файлы, пропущенные из-за размера, количества или секрета в них: {count}"
-  sv: "Filer som utelämnats på grund av storlek, antal eller en hemlighet i dem: {count}"
-  sw: "Faili zilizoachwa kwa sababu ya ukubwa, idadi, au siri iliyomo: {count}"
-  th: "ไฟล์ที่เว้นไว้เพราะขนาด จำนวน หรือมีข้อมูลลับอยู่ในไฟล์: {count}"
-  tr: "Boyutu, sayısı veya içindeki bir sır nedeniyle dışarıda bırakılan dosyalar: {count}"
+  sv: "Filer som utelämnats på grund av sin storlek, sitt antal eller en hemlighet i dem: {count}"
+  sw: "Faili zilizoachwa kwa sababu ya ukubwa wake, idadi yake, au siri iliyomo ndani: {count}"
+  th: "ไฟล์ที่ไม่ได้รวมเพราะขนาด จำนวน หรือมีความลับอยู่ข้างใน: {count}"
+  tr: "Boyutları, sayıları veya içlerindeki bir gizli anahtar nedeniyle dışarıda bırakılan dosyalar: {count}"
   uk: "Файли, пропущені через розмір, кількість або секрет у них: {count}"
-  vi: "Tệp bị bỏ qua do kích thước, số lượng hoặc chứa thông tin bí mật: {count}"
-  zh: "因大小、数量或包含机密而未复制的文件：{count}"
-  zh-HK: "因大小、數量或包含機密而未複製的檔案：{count}"
+  vi: "Tệp bị bỏ ra do kích thước, số lượng hoặc có khóa bí mật bên trong: {count}"
+  zh: "因大小、数量或含有密钥而未包含的文件：{count}"
+  zh-HK: "因大小、數量或含有金鑰而沒有包括的檔案：{count}"

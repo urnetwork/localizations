@@ -11,7 +11,7 @@ placeholders:
   - name: cloud
     type: string
 localizations:
-  ar: "فتح في {cloud}"
+  ar: "فتح لدى {cloud}"
   cs: "Otevřít v {cloud}"
   de: "Bei {cloud} öffnen"
   el: "Άνοιγμα στο {cloud}"
@@ -24,7 +24,7 @@ localizations:
   he: "פתיחה ב-{cloud}"
   hi: "{cloud} पर खोलें"
   id: "Buka di {cloud}"
-  it: "Apri su {cloud}"
+  it: "Apri in {cloud}"
   ja: "{cloud} で開く"
   ko: "{cloud}에서 열기"
   nl: "Openen bij {cloud}"
@@ -34,10 +34,10 @@ localizations:
   pt-PT: "Abrir em {cloud}"
   ru: "Открыть в {cloud}"
   sv: "Öppna hos {cloud}"
-  sw: "Fungua kwenye {cloud}"
+  sw: "Fungua katika {cloud}"
   th: "เปิดที่ {cloud}"
   tr: "{cloud} üzerinde aç"
   uk: "Відкрити в {cloud}"
   vi: "Mở tại {cloud}"
-  zh: "在 {cloud} 中打开"
-  zh-HK: "在 {cloud} 中開啟"
+  zh: "在 {cloud} 打开"
+  zh-HK: "在 {cloud} 打開"

@@ -10,23 +10,23 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا ملف يمكن الحجب فيه"
-    one: "يمكن الحجب في ملف واحد"
-    two: "يمكن الحجب في ملفين"
-    few: "يمكن الحجب في {count} ملفات"
-    many: "يمكن الحجب في {count} ملفًا"
-    other: "يمكن الحجب في {count} ملف"
+    zero: "يمكن حجب {count} ملف"
+    one: "يمكن حجب ملف واحد"
+    two: "يمكن حجب ملفين"
+    few: "يمكن حجب {count} ملفات"
+    many: "يمكن حجب {count} ملفًا"
+    other: "يمكن حجب {count} ملف"
   cs:
-    one: "Skrýt lze v {count} souboru"
-    few: "Skrýt lze v {count} souborech"
-    many: "Skrýt lze v {count} souboru"
-    other: "Skrýt lze v {count} souborech"
+    one: "{count} soubor lze skrýt"
+    few: "{count} soubory lze skrýt"
+    many: "{count} souboru lze skrýt"
+    other: "{count} souborů lze skrýt"
   de:
     one: "{count} Datei kann geschwärzt werden"
     other: "{count} Dateien können geschwärzt werden"
   el:
-    one: "Μπορεί να γίνει απόκρυψη σε {count} αρχείο"
-    other: "Μπορεί να γίνει απόκρυψη σε {count} αρχεία"
+    one: "Σε {count} αρχείο μπορεί να γίνει απόκρυψη"
+    other: "Σε {count} αρχεία μπορεί να γίνει απόκρυψη"
   en:
     one: "{count} file can be redacted"
     other: "{count} files can be redacted"
@@ -40,14 +40,14 @@ localizations:
     one: "Se puede ocultar en {count} archivo"
     other: "Se puede ocultar en {count} archivos"
   fa:
-    one: "{count} فایل را می‌توان پنهان کرد"
-    other: "{count} فایل را می‌توان پنهان کرد"
+    one: "{count} فایل قابل پنهان‌سازی است"
+    other: "{count} فایل قابل پنهان‌سازی است"
   fr:
     one: "{count} fichier peut être masqué"
     other: "{count} fichiers peuvent être masqués"
   he:
     one: "אפשר להסתיר בקובץ אחד"
-    two: "אפשר להסתיר בשני קבצים"
+    two: "אפשר להסתיר ב-{count} קבצים"
     many: "אפשר להסתיר ב-{count} קבצים"
     other: "אפשר להסתיר ב-{count} קבצים"
   hi:
@@ -56,34 +56,34 @@ localizations:
   id:
     other: "{count} file dapat disamarkan"
   it:
-    one: "È possibile oscurare {count} file"
-    other: "È possibile oscurare {count} file"
+    one: "Si può oscurare {count} file"
+    other: "Si possono oscurare {count} file"
   ja:
     other: "{count} 件のファイルをマスクできます"
   ko:
-    other: "파일 {count}개를 가릴 수 있음"
+    other: "파일 {count}개를 가릴 수 있습니다"
   nl:
     one: "{count} bestand kan worden afgeschermd"
     other: "{count} bestanden kunnen worden afgeschermd"
   pl:
-    one: "Można ukryć w {count} pliku"
-    few: "Można ukryć w {count} plikach"
-    many: "Można ukryć w {count} plikach"
-    other: "Można ukryć w {count} pliku"
+    one: "W {count} pliku można ukryć wartość"
+    few: "W {count} plikach można ukryć wartość"
+    many: "W {count} plikach można ukryć wartość"
+    other: "W {count} pliku można ukryć wartość"
   pt:
-    one: "É possível ocultar em {count} ficheiro"
-    other: "É possível ocultar em {count} ficheiros"
+    one: "{count} ficheiro pode ser ocultado"
+    other: "{count} ficheiros podem ser ocultados"
   pt-BR:
-    one: "É possível ocultar em {count} arquivo"
-    other: "É possível ocultar em {count} arquivos"
+    one: "{count} arquivo pode ser ocultado"
+    other: "{count} arquivos podem ser ocultados"
   pt-PT:
-    one: "É possível ocultar em {count} ficheiro"
-    other: "É possível ocultar em {count} ficheiros"
+    one: "{count} ficheiro pode ser ocultado"
+    other: "{count} ficheiros podem ser ocultados"
   ru:
     one: "Можно скрыть в {count} файле"
     few: "Можно скрыть в {count} файлах"
     many: "Можно скрыть в {count} файлах"
-    other: "Можно скрыть в {count} файла"
+    other: "Можно скрыть в {count} файлах"
   sv:
     one: "{count} fil kan maskeras"
     other: "{count} filer kan maskeras"
@@ -93,16 +93,16 @@ localizations:
   th:
     other: "ปิดบังได้ {count} ไฟล์"
   tr:
-    one: "{count} dosyada gizlenebilir"
-    other: "{count} dosyada gizlenebilir"
+    one: "{count} dosyada gizleme yapılabilir"
+    other: "{count} dosyada gizleme yapılabilir"
   uk:
     one: "Можна приховати в {count} файлі"
     few: "Можна приховати в {count} файлах"
     many: "Можна приховати в {count} файлах"
-    other: "Можна приховати в {count} файлу"
+    other: "Можна приховати в {count} файлах"
   vi:
-    other: "Có thể che {count} tệp"
+    other: "{count} tệp che được"
   zh:
-    other: "可在 {count} 个文件中遮盖"
+    other: "可遮盖 {count} 个文件"
   zh-HK:
-    other: "可在 {count} 個檔案中遮蓋"
+    other: "{count} 個檔案可遮蓋"

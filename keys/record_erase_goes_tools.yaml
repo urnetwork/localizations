@@ -14,20 +14,20 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا استدعاءات للأدوات"
+    zero: "{count} استدعاء أداة"
     one: "استدعاء أداة واحد"
-    two: "استدعاءان للأدوات"
-    few: "{count} استدعاءات للأدوات"
+    two: "استدعاءا أداة"
+    few: "{count} استدعاءات أدوات"
     many: "{count} استدعاءً للأدوات"
-    other: "{count} استدعاء للأدوات"
+    other: "{count} استدعاء أداة"
   cs:
     one: "{count} volání nástroje"
     few: "{count} volání nástrojů"
     many: "{count} volání nástroje"
     other: "{count} volání nástrojů"
   de:
-    one: "{count} Werkzeugaufruf"
-    other: "{count} Werkzeugaufrufe"
+    one: "{count} Tool-Aufruf"
+    other: "{count} Tool-Aufrufe"
   el:
     one: "{count} κλήση εργαλείου"
     other: "{count} κλήσεις εργαλείων"
@@ -35,13 +35,13 @@ localizations:
     one: "{count} tool call"
     other: "{count} tool calls"
   es:
-    one: "{count} llamada a herramienta"
+    one: "{count} llamada a una herramienta"
     other: "{count} llamadas a herramientas"
   es-419:
-    one: "{count} llamada a herramienta"
+    one: "{count} llamada a una herramienta"
     other: "{count} llamadas a herramientas"
   es-MX:
-    one: "{count} llamada a herramienta"
+    one: "{count} llamada a una herramienta"
     other: "{count} llamadas a herramientas"
   fa:
     one: "{count} فراخوانی ابزار"
@@ -51,7 +51,7 @@ localizations:
     other: "{count} appels d’outils"
   he:
     one: "קריאה אחת לכלי"
-    two: "שתי קריאות לכלים"
+    two: "{count} קריאות לכלים"
     many: "{count} קריאות לכלים"
     other: "{count} קריאות לכלים"
   hi:
@@ -60,20 +60,20 @@ localizations:
   id:
     other: "{count} panggilan alat"
   it:
-    one: "{count} chiamata a strumenti"
+    one: "{count} chiamata a uno strumento"
     other: "{count} chiamate a strumenti"
   ja:
-    other: "ツール呼び出し {count} 件"
+    other: "{count} 件のツール呼び出し"
   ko:
     other: "도구 호출 {count}회"
   nl:
-    one: "{count} gereedschapsaanroep"
-    other: "{count} gereedschapsaanroepen"
+    one: "{count} toolaanroep"
+    other: "{count} toolaanroepen"
   pl:
     one: "{count} wywołanie narzędzia"
     few: "{count} wywołania narzędzi"
     many: "{count} wywołań narzędzi"
-    other: "{count} wywołania narzędzia"
+    other: "{count} wywołania narzędzi"
   pt:
     one: "{count} chamada de ferramenta"
     other: "{count} chamadas de ferramentas"
@@ -87,13 +87,13 @@ localizations:
     one: "{count} вызов инструмента"
     few: "{count} вызова инструментов"
     many: "{count} вызовов инструментов"
-    other: "{count} вызова инструмента"
+    other: "{count} вызова инструментов"
   sv:
     one: "{count} verktygsanrop"
     other: "{count} verktygsanrop"
   sw:
-    one: "Mwito {count} wa zana"
-    other: "Miito {count} ya zana"
+    one: "Ombi {count} la zana"
+    other: "Maombi {count} ya zana"
   th:
     other: "การเรียกเครื่องมือ {count} ครั้ง"
   tr:
@@ -103,9 +103,9 @@ localizations:
     one: "{count} виклик інструмента"
     few: "{count} виклики інструментів"
     many: "{count} викликів інструментів"
-    other: "{count} виклику інструмента"
+    other: "{count} виклику інструментів"
   vi:
-    other: "{count} lệnh gọi công cụ"
+    other: "{count} lượt gọi công cụ"
   zh:
     other: "{count} 次工具调用"
   zh-HK:

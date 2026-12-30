@@ -14,9 +14,9 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا مستودعات ({count})"
-    one: "مستودع واحد ({count})"
-    two: "مستودعان ({count})"
+    zero: "{count} مستودع"
+    one: "مستودع واحد"
+    two: "مستودعان"
     few: "{count} مستودعات"
     many: "{count} مستودعًا"
     other: "{count} مستودع"
@@ -50,7 +50,7 @@ localizations:
     one: "{count} dépôt"
     other: "{count} dépôts"
   he:
-    one: "מאגר {count}"
+    one: "מאגר אחד"
     two: "{count} מאגרים"
     many: "{count} מאגרים"
     other: "{count} מאגרים"
@@ -63,7 +63,7 @@ localizations:
     one: "{count} repository"
     other: "{count} repository"
   ja:
-    other: "リポジトリ {count} 件"
+    other: "{count} 件のリポジトリ"
   ko:
     other: "저장소 {count}개"
   nl:
@@ -95,7 +95,7 @@ localizations:
     one: "Hazina {count}"
     other: "Hazina {count}"
   th:
-    other: "{count} ที่เก็บ"
+    other: "ที่เก็บ {count} รายการ"
   tr:
     one: "{count} depo"
     other: "{count} depo"

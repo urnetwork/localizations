@@ -1,45 +1,44 @@
 description: "Shown for 90 days where somebody buys for a network by its name, opens an invitation or a share, or signs in to a site with URnetwork: another network had this name before. Say no more than that."
 source: "This name changed hands on {date}."
-deprecated:
-  - android
-  - apple
-  - linux
-  - windows
 platforms:
   - apple
   - site
+deprecated:
+  - android
+  - linux
+  - windows
 table: Sidecar
 placeholders:
   - name: date
     type: string
 localizations:
   ar: "انتقل هذا الاسم إلى صاحب آخر في {date}."
-  cs: "Tento název změnil držitele {date}."
-  de: "Dieser Name hat am {date} den Inhaber gewechselt."
-  el: "Αυτό το όνομα άλλαξε κάτοχο στις {date}."
+  cs: "Tento název změnil majitele {date}."
+  de: "Dieser Name hat am {date} den Besitzer gewechselt."
+  el: "Αυτό το όνομα άλλαξε χέρια στις {date}."
   en: "This name changed hands on {date}."
   es: "Este nombre cambió de manos el {date}."
   es-419: "Este nombre cambió de manos el {date}."
   es-MX: "Este nombre cambió de manos el {date}."
-  fa: "دارندهٔ این نام در {date} عوض شد."
-  fr: "Ce nom a changé de titulaire le {date}."
-  he: "השם הזה עבר לבעלים אחרים ב-{date}."
-  hi: "यह नाम {date} को दूसरे के पास गया।"
+  fa: "این نام در {date} دست‌به‌دست شد."
+  fr: "Ce nom a changé de mains le {date}."
+  he: "השם הזה עבר לידיים אחרות ב-{date}."
+  hi: "इस नाम का धारक {date} को बदला।"
   id: "Nama ini berpindah tangan pada {date}."
-  it: "Questo nome è passato di mano il {date}."
-  ja: "この名前は {date} に所有者が変わりました。"
-  ko: "이 이름은 {date}에 보유자가 바뀌었습니다."
-  nl: "Deze naam is op {date} van houder gewisseld."
-  pl: "Ta nazwa zmieniła posiadacza {date}."
+  it: "Questo nome ha cambiato proprietario il {date}."
+  ja: "この名前は {date} に持ち主が変わりました。"
+  ko: "이 이름은 {date}에 주인이 바뀌었습니다."
+  nl: "Deze naam is op {date} van eigenaar gewisseld."
+  pl: "Ta nazwa zmieniła właściciela {date}."
   pt: "Este nome mudou de mãos a {date}."
-  pt-BR: "Este nome mudou de mãos em {date}."
+  pt-BR: "Este nome mudou de dono em {date}."
   pt-PT: "Este nome mudou de mãos a {date}."
-  ru: "Это имя сменило владельца {date}."
-  sv: "Det här namnet bytte innehavare {date}."
-  sw: "Jina hili lilibadilisha mmiliki {date}."
-  th: "ชื่อนี้เปลี่ยนผู้ถือในวันที่ {date}"
+  ru: "{date} это имя перешло в другие руки."
+  sv: "Det här namnet bytte ägare {date}."
+  sw: "Jina hili lilibadilisha mmiliki tarehe {date}."
+  th: "ชื่อนี้เปลี่ยนเจ้าของเมื่อ {date}"
   tr: "Bu ad {date} tarihinde el değiştirdi."
-  uk: "Ця назва змінила власника {date}."
-  vi: "Tên này đã đổi người giữ vào {date}."
-  zh: "此名称已于 {date} 更换持有人。"
-  zh-HK: "此名稱已於 {date} 更換持有人。"
+  uk: "{date} це ім’я перейшло в інші руки."
+  vi: "Tên này đã đổi chủ vào {date}."
+  zh: "此名称已于 {date} 易主。"
+  zh-HK: "此名稱已於 {date} 易手。"

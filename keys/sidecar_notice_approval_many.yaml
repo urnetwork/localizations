@@ -11,17 +11,17 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا توجد موافقات في انتظارك ({count})"
-    one: "موافقة واحدة في انتظارك ({count})"
-    two: "موافقتان في انتظارك ({count})"
+    zero: "{count} موافقة في انتظارك"
+    one: "موافقة واحدة في انتظارك"
+    two: "موافقتان في انتظارك"
     few: "{count} موافقات في انتظارك"
     many: "{count} موافقة في انتظارك"
     other: "{count} موافقة في انتظارك"
   cs:
-    one: "Čeká na vás {count} schválení"
-    few: "Čekají na vás {count} schválení"
-    many: "Čeká na vás {count} schválení"
-    other: "Čeká na vás {count} schválení"
+    one: "{count} schválení čeká na vás"
+    few: "{count} schválení čekají na vás"
+    many: "{count} schválení čeká na vás"
+    other: "{count} schválení čeká na vás"
   de:
     one: "{count} Genehmigung wartet auf dich"
     other: "{count} Genehmigungen warten auf dich"
@@ -47,22 +47,22 @@ localizations:
     one: "{count} approbation vous attend"
     other: "{count} approbations vous attendent"
   he:
-    one: "אישור {count} ממתין לך"
-    two: "{count} אישורים ממתינים לך"
-    many: "{count} אישורים ממתינים לך"
-    other: "{count} אישורים ממתינים לך"
+    one: "אישור אחד מחכה לכם"
+    two: "{count} אישורים מחכים לכם"
+    many: "{count} אישורים מחכים לכם"
+    other: "{count} אישורים מחכים לכם"
   hi:
     one: "{count} स्वीकृति आपका इंतज़ार कर रही है"
     other: "{count} स्वीकृतियाँ आपका इंतज़ार कर रही हैं"
   id:
     other: "{count} persetujuan menunggu Anda"
   it:
-    one: "{count} approvazione ti attende"
-    other: "{count} approvazioni ti attendono"
+    one: "{count} approvazione ti aspetta"
+    other: "{count} approvazioni ti aspettano"
   ja:
-    other: "{count} 件の承認が待っています"
+    other: "{count} 件の承認があなたを待っています"
   ko:
-    other: "승인 {count}건이 기다리고 있습니다"
+    other: "승인 {count}건이 나를 기다립니다"
   nl:
     one: "{count} goedkeuring wacht op je"
     other: "{count} goedkeuringen wachten op je"
@@ -75,8 +75,8 @@ localizations:
     one: "{count} aprovação aguarda por si"
     other: "{count} aprovações aguardam por si"
   pt-BR:
-    one: "{count} aprovação espera por você"
-    other: "{count} aprovações esperam por você"
+    one: "{count} aprovação aguarda você"
+    other: "{count} aprovações aguardam você"
   pt-PT:
     one: "{count} aprovação aguarda por si"
     other: "{count} aprovações aguardam por si"
@@ -92,7 +92,7 @@ localizations:
     one: "Idhini {count} inakusubiri"
     other: "Idhini {count} zinakusubiri"
   th:
-    other: "มี {count} การอนุมัติรอคุณอยู่"
+    other: "การอนุมัติ {count} รายการรอคุณอยู่"
   tr:
     one: "{count} onay sizi bekliyor"
     other: "{count} onay sizi bekliyor"
@@ -104,6 +104,6 @@ localizations:
   vi:
     other: "{count} phê duyệt đang chờ bạn"
   zh:
-    other: "有 {count} 个审批在等你处理"
+    other: "{count} 项审批等待你处理"
   zh-HK:
-    other: "有 {count} 個審批在等你處理"
+    other: "{count} 項審批等待你處理"

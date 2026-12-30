@@ -10,12 +10,12 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا يحتوي على القيمة في أي موضع"
-    one: "يحتوي على القيمة في موضع واحد"
-    two: "يحتوي على القيمة في موضعين"
-    few: "يحتوي على القيمة في {count} مواضع"
-    many: "يحتوي على القيمة في {count} موضعًا"
-    other: "يحتوي على القيمة في {count} موضع"
+    zero: "يحتفظ بالقيمة في {count} موضع"
+    one: "يحتفظ بالقيمة في موضع واحد"
+    two: "يحتفظ بالقيمة في موضعين"
+    few: "يحتفظ بالقيمة في {count} مواضع"
+    many: "يحتفظ بالقيمة في {count} موضعًا"
+    other: "يحتفظ بالقيمة في {count} موضع"
   cs:
     one: "Obsahuje hodnotu na {count} místě"
     few: "Obsahuje hodnotu na {count} místech"
@@ -31,14 +31,14 @@ localizations:
     one: "Holds the value in {count} place"
     other: "Holds the value in {count} places"
   es:
-    one: "Contiene el valor en {count} lugar"
-    other: "Contiene el valor en {count} lugares"
+    one: "Contiene el valor en {count} sitio"
+    other: "Contiene el valor en {count} sitios"
   es-419:
-    one: "Contiene el valor en {count} lugar"
-    other: "Contiene el valor en {count} lugares"
+    one: "Contiene el valor en {count} sitio"
+    other: "Contiene el valor en {count} sitios"
   es-MX:
-    one: "Contiene el valor en {count} lugar"
-    other: "Contiene el valor en {count} lugares"
+    one: "Contiene el valor en {count} sitio"
+    other: "Contiene el valor en {count} sitios"
   fa:
     one: "مقدار را در {count} جا دارد"
     other: "مقدار را در {count} جا دارد"
@@ -47,21 +47,21 @@ localizations:
     other: "Contient la valeur à {count} endroits"
   he:
     one: "מכיל את הערך במקום אחד"
-    two: "מכיל את הערך בשני מקומות"
+    two: "מכיל את הערך ב-{count} מקומות"
     many: "מכיל את הערך ב-{count} מקומות"
     other: "מכיל את הערך ב-{count} מקומות"
   hi:
-    one: "{count} जगह पर वैल्यू है"
-    other: "{count} जगहों पर वैल्यू है"
+    one: "{count} जगह पर मान मौजूद है"
+    other: "{count} जगहों पर मान मौजूद है"
   id:
-    other: "Memuat nilai di {count} tempat"
+    other: "Menyimpan nilai itu di {count} tempat"
   it:
     one: "Contiene il valore in {count} punto"
     other: "Contiene il valore in {count} punti"
   ja:
-    other: "{count} か所に値が含まれています"
+    other: "{count} か所に値があります"
   ko:
-    other: "{count}곳에 값이 들어 있음"
+    other: "{count}곳에 값이 있습니다"
   nl:
     one: "Bevat de waarde op {count} plaats"
     other: "Bevat de waarde op {count} plaatsen"
@@ -71,38 +71,38 @@ localizations:
     many: "Zawiera wartość w {count} miejscach"
     other: "Zawiera wartość w {count} miejsca"
   pt:
-    one: "Contém o valor em {count} local"
-    other: "Contém o valor em {count} locais"
+    one: "Contém o valor em {count} sítio"
+    other: "Contém o valor em {count} sítios"
   pt-BR:
     one: "Contém o valor em {count} lugar"
     other: "Contém o valor em {count} lugares"
   pt-PT:
-    one: "Contém o valor em {count} local"
-    other: "Contém o valor em {count} locais"
+    one: "Contém o valor em {count} sítio"
+    other: "Contém o valor em {count} sítios"
   ru:
     one: "Содержит значение в {count} месте"
     few: "Содержит значение в {count} местах"
     many: "Содержит значение в {count} местах"
-    other: "Содержит значение в {count} места"
+    other: "Содержит значение в {count} местах"
   sv:
     one: "Innehåller värdet på {count} ställe"
     other: "Innehåller värdet på {count} ställen"
   sw:
-    one: "Ina thamani mahali {count}"
-    other: "Ina thamani mahali {count}"
+    one: "Ina thamani hiyo mahali {count}"
+    other: "Ina thamani hiyo mahali {count}"
   th:
-    other: "มีค่านี้อยู่ {count} แห่ง"
+    other: "มีค่านี้อยู่ {count} ตำแหน่ง"
   tr:
-    one: "Değer {count} yerde var"
-    other: "Değer {count} yerde var"
+    one: "Değeri {count} yerde tutuyor"
+    other: "Değeri {count} yerde tutuyor"
   uk:
     one: "Містить значення в {count} місці"
     few: "Містить значення в {count} місцях"
     many: "Містить значення в {count} місцях"
-    other: "Містить значення в {count} місця"
+    other: "Містить значення в {count} місцях"
   vi:
     other: "Chứa giá trị ở {count} chỗ"
   zh:
-    other: "{count} 处包含该值"
+    other: "{count} 处含有该值"
   zh-HK:
-    other: "{count} 處包含該值"
+    other: "{count} 處含有該值"

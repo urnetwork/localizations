@@ -1,0 +1,43 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. A row: what was signed, a person’s own word that a new device is theirs. {device} is its name."
+source: "Confirm {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "تأكيد {device}"
+  cs: "Potvrdit {device}"
+  de: "{device} bestätigen"
+  el: "Επιβεβαίωση {device}"
+  en: "Confirm {device}"
+  es: "Confirmar {device}"
+  es-419: "Confirmar {device}"
+  es-MX: "Confirmar {device}"
+  fa: "تأیید {device}"
+  fr: "Confirmer {device}"
+  he: "אישור {device}"
+  hi: "{device} की पुष्टि करें"
+  id: "Konfirmasi {device}"
+  it: "Conferma {device}"
+  ja: "{device} を確認"
+  ko: "{device} 확인"
+  nl: "{device} bevestigen"
+  pl: "Potwierdź {device}"
+  pt: "Confirmar {device}"
+  pt-BR: "Confirmar {device}"
+  pt-PT: "Confirmar {device}"
+  ru: "Подтвердить {device}"
+  sv: "Bekräfta {device}"
+  sw: "Thibitisha {device}"
+  th: "ยืนยัน {device}"
+  tr: "{device} cihazını onayla"
+  uk: "Підтвердити {device}"
+  vi: "Xác nhận {device}"
+  zh: "确认 {device}"
+  zh-HK: "確認 {device}"

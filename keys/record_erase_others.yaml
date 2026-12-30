@@ -14,23 +14,23 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم يكتب أشخاص آخرون أيًا منها."
+    zero: "كتب أشخاص آخرون {count} منها."
     one: "كتب شخص آخر واحدًا منها."
     two: "كتب أشخاص آخرون اثنين منها."
     few: "كتب أشخاص آخرون {count} منها."
     many: "كتب أشخاص آخرون {count} منها."
     other: "كتب أشخاص آخرون {count} منها."
   cs:
-    one: "{count} z nich napsal někdo jiný."
-    few: "{count} z nich napsali jiní lidé."
-    many: "{count} z nich napsali jiní lidé."
-    other: "{count} z nich napsali jiní lidé."
+    one: "Jiný člověk napsal {count} z nich."
+    few: "Jiní lidé napsali {count} z nich."
+    many: "Jiní lidé napsali {count} z nich."
+    other: "Jiní lidé napsali {count} z nich."
   de:
     one: "Eine andere Person hat {count} davon geschrieben."
     other: "Andere Personen haben {count} davon geschrieben."
   el:
-    one: "Κάποιος άλλος έγραψε {count} από αυτές."
-    other: "Άλλοι άνθρωποι έγραψαν {count} από αυτές."
+    one: "Άλλο άτομο έγραψε {count} από αυτά."
+    other: "Άλλα άτομα έγραψαν {count} από αυτά."
   en:
     one: "Another person wrote {count} of them."
     other: "Other people wrote {count} of them."
@@ -44,36 +44,36 @@ localizations:
     one: "Otra persona escribió {count} de ellas."
     other: "Otras personas escribieron {count} de ellas."
   fa:
-    one: "{count} مورد از آنها را شخص دیگری نوشته است."
-    other: "{count} مورد از آنها را افراد دیگری نوشته‌اند."
+    one: "شخص دیگری {count} تای آن‌ها را نوشته است."
+    other: "افراد دیگر {count} تای آن‌ها را نوشته‌اند."
   fr:
-    one: "Une autre personne en a écrit {count}."
-    other: "D’autres personnes en ont écrit {count}."
+    one: "Une autre personne a écrit {count} d’entre eux."
+    other: "D’autres personnes ont écrit {count} d’entre eux."
   he:
     one: "אדם אחר כתב אחד מהם."
-    two: "אנשים אחרים כתבו שניים מהם."
+    two: "אנשים אחרים כתבו {count} מהם."
     many: "אנשים אחרים כתבו {count} מהם."
     other: "אנשים אחרים כתבו {count} מהם."
   hi:
-    one: "इनमें से {count} किसी और व्यक्ति ने लिखी।"
-    other: "इनमें से {count} दूसरे लोगों ने लिखीं।"
+    one: "उनमें से {count} किसी दूसरे व्यक्ति ने लिखा।"
+    other: "उनमें से {count} दूसरे लोगों ने लिखे।"
   id:
     other: "Orang lain menulis {count} di antaranya."
   it:
-    one: "Un’altra persona ne ha scritta {count}."
+    one: "Un’altra persona ne ha scritte {count}."
     other: "Altre persone ne hanno scritte {count}."
   ja:
-    other: "そのうち {count} 件はほかの人が書いたものです。"
+    other: "そのうち {count} 件はほかの人が書きました。"
   ko:
     other: "그중 {count}개는 다른 사람이 작성했습니다."
   nl:
-    one: "Iemand anders heeft er {count} van geschreven."
+    one: "Een andere persoon heeft er {count} van geschreven."
     other: "Andere mensen hebben er {count} van geschreven."
   pl:
-    one: "{count} z nich napisała inna osoba."
-    few: "{count} z nich napisały inne osoby."
-    many: "{count} z nich napisały inne osoby."
-    other: "{count} z nich napisały inne osoby."
+    one: "Inna osoba napisała {count} z nich."
+    few: "Inne osoby napisały {count} z nich."
+    many: "Inne osoby napisały {count} z nich."
+    other: "Inne osoby napisały {count} z nich."
   pt:
     one: "Outra pessoa escreveu {count} delas."
     other: "Outras pessoas escreveram {count} delas."
@@ -84,29 +84,29 @@ localizations:
     one: "Outra pessoa escreveu {count} delas."
     other: "Outras pessoas escreveram {count} delas."
   ru:
-    one: "{count} из них сделал другой человек."
-    few: "{count} из них сделали другие люди."
-    many: "{count} из них сделали другие люди."
-    other: "{count} из них сделали другие люди."
+    one: "{count} из них написал другой человек."
+    few: "{count} из них написали другие люди."
+    many: "{count} из них написали другие люди."
+    other: "{count} из них написали другие люди."
   sv:
-    one: "Någon annan har skrivit {count} av dem."
+    one: "En annan person har skrivit {count} av dem."
     other: "Andra personer har skrivit {count} av dem."
   sw:
-    one: "Mtu mwingine aliandika {count} kati ya hayo."
-    other: "Watu wengine waliandika {count} kati ya hayo."
+    one: "Mtu mwingine aliandika {count} kati yake."
+    other: "Watu wengine waliandika {count} kati yake."
   th:
-    other: "คนอื่นเขียน {count} รายการในจำนวนนี้"
+    other: "คนอื่นเขียน {count} รายการในนั้น"
   tr:
-    one: "Bunların {count} tanesini başka biri yazdı."
-    other: "Bunların {count} tanesini başkaları yazdı."
+    one: "Bunların {count} tanesini başka bir kişi yazdı."
+    other: "Bunların {count} tanesini başka kişiler yazdı."
   uk:
-    one: "{count} із них зробила інша людина."
-    few: "{count} із них зробили інші люди."
-    many: "{count} із них зробили інші люди."
-    other: "{count} із них зробили інші люди."
+    one: "{count} з них написала інша людина."
+    few: "{count} з них написали інші люди."
+    many: "{count} з них написали інші люди."
+    other: "{count} з них написали інші люди."
   vi:
-    other: "Người khác đã viết {count} mục trong số đó."
+    other: "Người khác đã viết {count} mục trong đó."
   zh:
-    other: "其中 {count} 个由其他人编写。"
+    other: "其中 {count} 个由其他人撰写。"
   zh-HK:
-    other: "其中 {count} 個由其他人編寫。"
+    other: "其中 {count} 個由其他人撰寫。"

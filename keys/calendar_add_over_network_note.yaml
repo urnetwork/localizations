@@ -1,0 +1,39 @@
+description: "Adding a calendar for the person’s AI agents to use (calendar_add; B18 in DESIGN-UI.md). Under calendar_add_over_network. An exit: a device in URnetwork through which traffic leaves."
+source: "The calendar’s server sees an exit’s IP address, not yours."
+platforms:
+  - android
+  - apple
+  - linux
+  - windows
+table: Sidecar
+localizations:
+  ar: "يرى خادم التقويم عنوان IP لنقطة خروج، لا عنوانك."
+  cs: "Server kalendáře vidí IP adresu výstupu, ne vaši."
+  de: "Der Server des Kalenders sieht die IP-Adresse eines Ausgangs, nicht deine."
+  el: "Ο διακομιστής του ημερολογίου βλέπει τη διεύθυνση IP μιας εξόδου, όχι τη δική σας."
+  en: "The calendar’s server sees an exit’s IP address, not yours."
+  es: "El servidor del calendario ve la dirección IP de una salida, no la tuya."
+  es-419: "El servidor del calendario ve la dirección IP de una salida, no la tuya."
+  es-MX: "El servidor del calendario ve la dirección IP de una salida, no la tuya."
+  fa: "سرور تقویم نشانی IP یک خروجی را می‌بیند، نه نشانی شما را."
+  fr: "Le serveur du calendrier voit l’adresse IP d’un point de sortie, pas la vôtre."
+  he: "השרת של היומן רואה כתובת IP של נקודת יציאה, לא את שלכם."
+  hi: "कैलेंडर का सर्वर किसी एग्ज़िट का IP पता देखता है, आपका नहीं।"
+  id: "Server kalender melihat alamat IP sebuah exit, bukan alamat Anda."
+  it: "Il server del calendario vede l’indirizzo IP di un’uscita, non il tuo."
+  ja: "カレンダーのサーバーに見えるのは出口の IP アドレスで、あなたのものではありません。"
+  ko: "캘린더 서버에는 내 주소가 아니라 출구의 IP 주소가 보입니다."
+  nl: "De server van de agenda ziet het IP-adres van een exit, niet dat van jou."
+  pl: "Serwer kalendarza widzi adres IP wyjścia, nie Twój."
+  pt: "O servidor do calendário vê o endereço IP de um ponto de saída, não o seu."
+  pt-BR: "O servidor do calendário vê o endereço IP de um ponto de saída, não o seu."
+  pt-PT: "O servidor do calendário vê o endereço IP de um ponto de saída, não o seu."
+  ru: "Сервер календаря видит IP-адрес выходного узла, а не ваш."
+  sv: "Kalenderns server ser en utgångs IP-adress, inte din."
+  sw: "Seva ya kalenda inaona anwani ya IP ya njia ya kutoka, si yako."
+  th: "เซิร์ฟเวอร์ของปฏิทินเห็นที่อยู่ IP ของจุดออก ไม่ใช่ของคุณ"
+  tr: "Takvimin sunucusu sizinkini değil, bir çıkışın IP adresini görür."
+  uk: "Сервер календаря бачить IP-адресу вихідного вузла, а не вашу."
+  vi: "Máy chủ của lịch thấy địa chỉ IP của một điểm thoát, không phải của bạn."
+  zh: "日历的服务器看到的是出口节点的 IP 地址，而不是你的。"
+  zh-HK: "日曆的伺服器看到的是出口節點的 IP 地址，而不是你的。"

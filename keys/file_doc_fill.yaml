@@ -11,7 +11,7 @@ placeholders:
   - name: count
     type: int
 localizations:
-  ar: "تعبئة ({count})"
+  ar: "ملء ({count})"
   cs: "Vyplnit ({count})"
   de: "Ausfüllen ({count})"
   el: "Συμπλήρωση ({count})"
@@ -26,7 +26,7 @@ localizations:
   id: "Isi ({count})"
   it: "Compila ({count})"
   ja: "入力（{count}）"
-  ko: "작성 ({count})"
+  ko: "입력({count})"
   nl: "Invullen ({count})"
   pl: "Wypełnij ({count})"
   pt: "Preencher ({count})"
@@ -35,7 +35,7 @@ localizations:
   ru: "Заполнить ({count})"
   sv: "Fyll i ({count})"
   sw: "Jaza ({count})"
-  th: "กรอก ({count})"
+  th: "กรอกข้อมูล ({count})"
   tr: "Doldur ({count})"
   uk: "Заповнити ({count})"
   vi: "Điền ({count})"

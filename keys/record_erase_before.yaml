@@ -14,58 +14,58 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم يُمحَ أي من إدخالاته."
-    one: "مُحي إدخال واحد منه بالفعل."
-    two: "مُحي إدخالان منه بالفعل."
-    few: "مُحيت {count} إدخالات منه بالفعل."
-    many: "مُحي {count} إدخالًا منه بالفعل."
-    other: "مُحي {count} إدخال منه بالفعل."
+    zero: "{count} إدخال منه محي بالفعل."
+    one: "إدخال واحد منه محي بالفعل."
+    two: "إدخالان منه محيا بالفعل."
+    few: "{count} إدخالات منه محيت بالفعل."
+    many: "{count} إدخالًا منه محي بالفعل."
+    other: "{count} إدخال منه محي بالفعل."
   cs:
-    one: "{count} jeho záznam už je vymazán."
-    few: "{count} jeho záznamy už jsou vymazány."
-    many: "{count} jeho záznamu už je vymazáno."
-    other: "{count} jeho záznamů už je vymazáno."
+    one: "{count} jeho položka už je vymazaná."
+    few: "{count} jeho položky už jsou vymazané."
+    many: "{count} jeho položky už je vymazáno."
+    other: "{count} jeho položek už je vymazáno."
   de:
-    one: "{count} Eintrag davon ist bereits gelöscht."
-    other: "{count} Einträge davon sind bereits gelöscht."
+    one: "{count} Eintrag davon ist schon gelöscht."
+    other: "{count} Einträge davon sind schon gelöscht."
   el:
-    one: "{count} καταχώρισή της έχει ήδη διαγραφεί."
-    other: "{count} καταχωρίσεις της έχουν ήδη διαγραφεί."
+    one: "{count} καταχώρισή του έχει ήδη διαγραφεί."
+    other: "{count} καταχωρίσεις του έχουν ήδη διαγραφεί."
   en:
     one: "{count} entry of it is erased already."
     other: "{count} entries of it are erased already."
   es:
-    one: "{count} entrada de ella ya está borrada."
-    other: "{count} entradas de ella ya están borradas."
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
   es-419:
-    one: "{count} entrada de ella ya está borrada."
-    other: "{count} entradas de ella ya están borradas."
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
   es-MX:
-    one: "{count} entrada de ella ya está borrada."
-    other: "{count} entradas de ella ya están borradas."
+    one: "{count} entrada ya está borrada."
+    other: "{count} entradas ya están borradas."
   fa:
-    one: "{count} مدخل آن پیش‌تر پاک شده است."
-    other: "{count} مدخل آن پیش‌تر پاک شده‌اند."
+    one: "{count} مورد از آن از پیش پاک شده است."
+    other: "{count} مورد از آن از پیش پاک شده‌اند."
   fr:
-    one: "{count} de ses entrées est déjà effacée."
-    other: "{count} de ses entrées sont déjà effacées."
+    one: "{count} entrée en est déjà effacée."
+    other: "{count} entrées en sont déjà effacées."
   he:
-    one: "רישום אחד שלו כבר נמחק."
-    two: "שני רישומים שלו כבר נמחקו."
-    many: "{count} רישומים שלו כבר נמחקו."
-    other: "{count} רישומים שלו כבר נמחקו."
+    one: "רשומה אחת ממנו כבר נמחקה."
+    two: "{count} רשומות ממנו כבר נמחקו."
+    many: "{count} רשומות ממנו כבר נמחקו."
+    other: "{count} רשומות ממנו כבר נמחקו."
   hi:
-    one: "इसकी {count} एंट्री पहले ही मिटाई जा चुकी है।"
-    other: "इसकी {count} एंट्री पहले ही मिटाई जा चुकी हैं।"
+    one: "इसकी {count} प्रविष्टि पहले ही मिटाई जा चुकी है।"
+    other: "इसकी {count} प्रविष्टियाँ पहले ही मिटाई जा चुकी हैं।"
   id:
-    other: "{count} entrinya sudah dihapus."
+    other: "{count} entri darinya sudah dihapus."
   it:
     one: "{count} sua voce è già cancellata."
     other: "{count} sue voci sono già cancellate."
   ja:
-    other: "そのうち {count} 件の項目はすでに消去されています。"
+    other: "そのうち {count} 件はすでに消去されています。"
   ko:
-    other: "항목 {count}개는 이미 지워졌습니다."
+    other: "그중 {count}개는 이미 지워졌습니다."
   nl:
     one: "{count} vermelding ervan is al gewist."
     other: "{count} vermeldingen ervan zijn al gewist."
@@ -75,19 +75,19 @@ localizations:
     many: "{count} jego wpisów jest już wymazanych."
     other: "{count} jego wpisu jest już wymazane."
   pt:
-    one: "{count} entrada dela já está apagada."
-    other: "{count} entradas dela já estão apagadas."
+    one: "{count} entrada já está apagada."
+    other: "{count} entradas já estão apagadas."
   pt-BR:
-    one: "{count} entrada dela já foi apagada."
-    other: "{count} entradas dela já foram apagadas."
+    one: "{count} entrada dele já está apagada."
+    other: "{count} entradas dele já estão apagadas."
   pt-PT:
-    one: "{count} entrada dela já está apagada."
-    other: "{count} entradas dela já estão apagadas."
+    one: "{count} entrada já está apagada."
+    other: "{count} entradas já estão apagadas."
   ru:
-    one: "{count} его запись уже стёрта."
-    few: "{count} его записи уже стёрты."
-    many: "{count} его записей уже стёрты."
-    other: "{count} его записи уже стёрты."
+    one: "{count} запись из этого уже стёрта."
+    few: "{count} записи из этого уже стёрты."
+    many: "{count} записей из этого уже стёрты."
+    other: "{count} записи из этого уже стёрты."
   sv:
     one: "{count} post i den är redan raderad."
     other: "{count} poster i den är redan raderade."
@@ -95,18 +95,18 @@ localizations:
     one: "Ingizo {count} lake tayari limefutwa."
     other: "Maingizo {count} yake tayari yamefutwa."
   th:
-    other: "{count} รายการถูกลบไปแล้ว"
+    other: "รายการของสิ่งนี้ {count} รายการถูกลบไปแล้ว"
   tr:
-    one: "{count} girdisi zaten silinmiş."
-    other: "{count} girdisi zaten silinmiş."
+    one: "Bunun {count} girdisi zaten silindi."
+    other: "Bunun {count} girdisi zaten silindi."
   uk:
-    one: "{count} його запис уже стерто."
-    few: "{count} його записи вже стерто."
-    many: "{count} його записів уже стерто."
-    other: "{count} його запису вже стерто."
+    one: "{count} запис із цього вже стерто."
+    few: "{count} записи з цього вже стерто."
+    many: "{count} записів із цього вже стерто."
+    other: "{count} запису з цього вже стерто."
   vi:
-    other: "{count} mục của nó đã được xóa rồi."
+    other: "{count} mục của nó đã bị xóa từ trước."
   zh:
-    other: "其中 {count} 个条目已被清除。"
+    other: "其中 {count} 个条目已经清除。"
   zh-HK:
-    other: "其中 {count} 個項目已被清除。"
+    other: "其中 {count} 個項目已經清除。"

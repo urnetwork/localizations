@@ -1,0 +1,43 @@
+description: "A Team’s audit log, for its owners (TM1 in DESIGN-UI.md). The network’s log was shortened, and of a few old signed changes nothing shows any more whether they took effect; the shortened log’s own list decides those. A row: what was signed. {device} is a device’s name."
+source: "Remove {device}"
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: device
+    type: string
+localizations:
+  ar: "إزالة {device}"
+  cs: "Odebrat {device}"
+  de: "{device} entfernen"
+  el: "Αφαίρεση {device}"
+  en: "Remove {device}"
+  es: "Quitar {device}"
+  es-419: "Quitar {device}"
+  es-MX: "Quitar {device}"
+  fa: "حذف {device}"
+  fr: "Supprimer {device}"
+  he: "הסרת {device}"
+  hi: "{device} हटाएँ"
+  id: "Hapus {device}"
+  it: "Rimuovi {device}"
+  ja: "{device} を削除"
+  ko: "{device} 삭제"
+  nl: "{device} verwijderen"
+  pl: "Usuń {device}"
+  pt: "Remover {device}"
+  pt-BR: "Remover {device}"
+  pt-PT: "Remover {device}"
+  ru: "Удалить {device}"
+  sv: "Ta bort {device}"
+  sw: "Ondoa {device}"
+  th: "นำ {device} ออก"
+  tr: "{device} cihazını kaldır"
+  uk: "Видалити {device}"
+  vi: "Gỡ {device}"
+  zh: "移除 {device}"
+  zh-HK: "移除 {device}"

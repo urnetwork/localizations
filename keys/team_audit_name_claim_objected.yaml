@@ -1,11 +1,11 @@
 description: "Team, the audit log. What an event was, as the title of its row: another network claimed the name of this one, and a member of this one objected."
 source: "Objected to a claim on the network’s name"
 platforms:
-  - linux
   - android
-  - windows
   - apple
+  - linux
   - site
+  - windows
 table: Sidecar
 localizations:
   ar: "اعتُرض على مطالبة باسم الشبكة"

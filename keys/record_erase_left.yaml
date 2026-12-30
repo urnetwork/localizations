@@ -14,20 +14,20 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لم يبقَ أي إدخال على حاله."
-    one: "بقي إدخال واحد على حاله."
-    two: "بقي إدخالان على حالهما."
-    few: "بقيت {count} إدخالات على حالها."
-    many: "بقي {count} إدخالًا على حاله."
-    other: "بقي {count} إدخال على حاله."
+    zero: "{count} إدخال كما كان."
+    one: "إدخال واحد كما كان."
+    two: "إدخالان كما كانا."
+    few: "{count} إدخالات كما كانت."
+    many: "{count} إدخالًا كما كانت."
+    other: "{count} إدخال كما كان."
   cs:
-    one: "{count} záznam je, jak byl."
-    few: "{count} záznamy jsou, jak byly."
-    many: "{count} záznamu je, jak bylo."
-    other: "{count} záznamů je, jak bylo."
+    one: "{count} položka je, jak byla."
+    few: "{count} položky jsou, jak byly."
+    many: "{count} položky je, jak bylo."
+    other: "{count} položek je, jak bylo."
   de:
-    one: "{count} Eintrag ist, wie er war."
-    other: "{count} Einträge sind, wie sie waren."
+    one: "{count} Eintrag ist wie zuvor."
+    other: "{count} Einträge sind wie zuvor."
   el:
     one: "{count} καταχώριση είναι όπως ήταν."
     other: "{count} καταχωρίσεις είναι όπως ήταν."
@@ -35,45 +35,45 @@ localizations:
     one: "{count} entry is as it was."
     other: "{count} entries are as they were."
   es:
-    one: "{count} entrada sigue como estaba."
-    other: "{count} entradas siguen como estaban."
+    one: "{count} entrada está como estaba."
+    other: "{count} entradas están como estaban."
   es-419:
-    one: "{count} entrada sigue como estaba."
-    other: "{count} entradas siguen como estaban."
+    one: "{count} entrada está como estaba."
+    other: "{count} entradas están como estaban."
   es-MX:
-    one: "{count} entrada sigue como estaba."
-    other: "{count} entradas siguen como estaban."
+    one: "{count} entrada está como estaba."
+    other: "{count} entradas están como estaban."
   fa:
-    one: "{count} مدخل همان‌طور که بود ماند."
-    other: "{count} مدخل همان‌طور که بودند ماندند."
+    one: "{count} مورد همان‌طور که بود است."
+    other: "{count} مورد همان‌طور که بودند هستند."
   fr:
-    one: "{count} entrée est restée telle quelle."
-    other: "{count} entrées sont restées telles quelles."
+    one: "{count} entrée est telle qu’elle était."
+    other: "{count} entrées sont telles qu’elles étaient."
   he:
-    one: "רישום אחד נשאר כפי שהיה."
-    two: "שני רישומים נשארו כפי שהיו."
-    many: "{count} רישומים נשארו כפי שהיו."
-    other: "{count} רישומים נשארו כפי שהיו."
+    one: "רשומה אחת נשארה כפי שהייתה."
+    two: "{count} רשומות נשארו כפי שהיו."
+    many: "{count} רשומות נשארו כפי שהיו."
+    other: "{count} רשומות נשארו כפי שהיו."
   hi:
-    one: "{count} एंट्री वैसी ही है जैसी थी।"
-    other: "{count} एंट्री वैसी ही हैं जैसी थीं।"
+    one: "{count} प्रविष्टि वैसी ही है जैसी थी।"
+    other: "{count} प्रविष्टियाँ वैसी ही हैं जैसी थीं।"
   id:
     other: "{count} entri tetap seperti semula."
   it:
-    one: "{count} voce è rimasta com’era."
-    other: "{count} voci sono rimaste com’erano."
+    one: "{count} voce è come prima."
+    other: "{count} voci sono come prima."
   ja:
-    other: "{count} 件の項目は元のままです。"
+    other: "{count} 件の項目はそのままです。"
   ko:
     other: "항목 {count}개는 그대로입니다."
   nl:
-    one: "{count} vermelding is zoals die was."
+    one: "{count} vermelding is zoals ze was."
     other: "{count} vermeldingen zijn zoals ze waren."
   pl:
     one: "{count} wpis jest taki, jaki był."
     few: "{count} wpisy są takie, jakie były."
     many: "{count} wpisów jest takich, jakie były."
-    other: "{count} wpisu jest takie, jakie było."
+    other: "{count} wpisu jest takich, jakie były."
   pt:
     one: "{count} entrada está como estava."
     other: "{count} entradas estão como estavam."
@@ -84,29 +84,29 @@ localizations:
     one: "{count} entrada está como estava."
     other: "{count} entradas estão como estavam."
   ru:
-    one: "{count} запись осталась прежней."
-    few: "{count} записи остались прежними."
-    many: "{count} записей остались прежними."
-    other: "{count} записи остались прежними."
+    one: "{count} запись осталась как была."
+    few: "{count} записи остались как были."
+    many: "{count} записей остались как были."
+    other: "{count} записи остались как были."
   sv:
-    one: "{count} post är som den var."
-    other: "{count} poster är som de var."
+    one: "{count} post är som förut."
+    other: "{count} poster är som förut."
   sw:
     one: "Ingizo {count} liko kama lilivyokuwa."
     other: "Maingizo {count} yako kama yalivyokuwa."
   th:
-    other: "{count} รายการยังเหมือนเดิม"
+    other: "{count} รายการยังคงเดิม"
   tr:
-    one: "{count} girdi olduğu gibi."
-    other: "{count} girdi olduğu gibi."
+    one: "{count} girdi olduğu gibi duruyor."
+    other: "{count} girdi olduğu gibi duruyor."
   uk:
-    one: "{count} запис лишився таким, як був."
-    few: "{count} записи лишилися такими, як були."
-    many: "{count} записів лишилися такими, як були."
-    other: "{count} запису лишилися такими, як були."
+    one: "{count} запис залишився як був."
+    few: "{count} записи залишилися як були."
+    many: "{count} записів залишилися як були."
+    other: "{count} запису залишилися як були."
   vi:
     other: "{count} mục vẫn như cũ."
   zh:
     other: "{count} 个条目保持原样。"
   zh-HK:
-    other: "{count} 個項目保持原樣。"
+    other: "{count} 個項目維持原樣。"

@@ -1,0 +1,43 @@
+description: "Writing a mail. Send was pressed, and the same message went out before. {date} is a date and time."
+source: "Not sent now. This same message was sent on {date}."
+platforms:
+  - android
+  - apple
+  - linux
+  - site
+  - windows
+table: Sidecar
+placeholders:
+  - name: date
+    type: string
+localizations:
+  ar: "لم تُرسل الآن. أُرسلت هذه الرسالة نفسها في {date}."
+  cs: "Teď neodesláno. Tato stejná zpráva byla odeslána {date}."
+  de: "Jetzt nicht gesendet. Genau diese Nachricht wurde am {date} gesendet."
+  el: "Δεν στάλθηκε τώρα. Αυτό το ίδιο μήνυμα στάλθηκε στις {date}."
+  en: "Not sent now. This same message was sent on {date}."
+  es: "No se ha enviado ahora. Este mismo mensaje se envió el {date}."
+  es-419: "No se ha enviado ahora. Este mismo mensaje se envió el {date}."
+  es-MX: "No se ha enviado ahora. Este mismo mensaje se envió el {date}."
+  fa: "اکنون ارسال نشد. همین پیام در {date} ارسال شده بود."
+  fr: "Non envoyé maintenant. Ce même message a été envoyé le {date}."
+  he: "לא נשלח עכשיו. אותה הודעה בדיוק נשלחה ב-{date}."
+  hi: "अभी नहीं भेजा गया। यही संदेश {date} को भेजा गया था।"
+  id: "Tidak dikirim sekarang. Pesan yang sama ini sudah dikirim pada {date}."
+  it: "Non inviato ora. Questo stesso messaggio è stato inviato il {date}."
+  ja: "今回は送信していません。同じメッセージは {date} に送信済みです。"
+  ko: "이번에는 보내지 않았습니다. 같은 메시지를 {date}에 보냈습니다."
+  nl: "Nu niet verzonden. Ditzelfde bericht is op {date} verzonden."
+  pl: "Teraz nie wysłano. Ta sama wiadomość została wysłana {date}."
+  pt: "Não enviada agora. Esta mesma mensagem foi enviada a {date}."
+  pt-BR: "Não enviado agora. Esta mesma mensagem foi enviada em {date}."
+  pt-PT: "Não enviada agora. Esta mesma mensagem foi enviada a {date}."
+  ru: "Сейчас не отправлено. Это же письмо уже отправляли {date}."
+  sv: "Skickades inte nu. Samma meddelande skickades {date}."
+  sw: "Haijatumwa sasa. Ujumbe huu huu ulitumwa tarehe {date}."
+  th: "ครั้งนี้ไม่ได้ส่ง ข้อความเดียวกันนี้ส่งไปแล้วเมื่อ {date}"
+  tr: "Şimdi gönderilmedi. Bu aynı mesaj {date} tarihinde gönderildi."
+  uk: "Зараз не надіслано. Цей самий лист уже надсилали {date}."
+  vi: "Lần này chưa gửi. Chính thư này đã được gửi vào {date}."
+  zh: "现在未发送。这封完全相同的邮件已于 {date} 发送过。"
+  zh-HK: "現在沒有傳送。這封一模一樣的郵件已於 {date} 傳送。"

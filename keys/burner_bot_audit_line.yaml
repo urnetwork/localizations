@@ -1,11 +1,10 @@
 description: "The line at the foot of the Burner and Bot pages, until Burner and Bot are audited. Burner and Bot are product names, never translated. Cure53 is an audit firm; the line names its audit only by what it covered."
 source: "Burner and Bot are new and haven’t been audited yet. Cure53’s November 2026 audit covered URnetwork’s connect protocol, data plane, session encryption and peer identity, with 9 findings fixed and verified."
-deprecated:
-  - android
-  - apple
 platforms:
   - apple
   - site
+deprecated:
+  - android
 localizations:
   ar: "Burner وBot جديدان ولم يخضعا للتدقيق بعد. شمل تدقيق Cure53 في نوفمبر 2026 بروتوكول connect ومستوى البيانات وتشفير الجلسات وهوية النظراء في URnetwork، مع إصلاح 9 ملاحظات والتحقق منها."
   cs: "Burner a Bot jsou nové a zatím neprošly auditem. Audit společnosti Cure53 z listopadu 2026 zahrnoval protokol connect, datovou rovinu, šifrování relací a identitu protějšků v URnetwork; 9 nálezů bylo opraveno a ověřeno."

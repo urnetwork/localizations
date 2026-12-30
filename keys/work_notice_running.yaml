@@ -11,9 +11,9 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا جلسات مستمرة ({count})"
-    one: "جلسة واحدة مستمرة ({count})"
-    two: "جلستان مستمرتان ({count})"
+    zero: "{count} جلسة مستمرة"
+    one: "جلسة واحدة مستمرة"
+    two: "جلستان مستمرتان"
     few: "{count} جلسات مستمرة"
     many: "{count} جلسة مستمرة"
     other: "{count} جلسة مستمرة"
@@ -47,22 +47,22 @@ localizations:
     one: "{count} session continue"
     other: "{count} sessions continuent"
   he:
-    one: "סשן {count} ממשיך"
-    two: "{count} סשנים ממשיכים"
-    many: "{count} סשנים ממשיכים"
-    other: "{count} סשנים ממשיכים"
+    one: "סשן אחד נמשך"
+    two: "{count} סשנים נמשכים"
+    many: "{count} סשנים נמשכים"
+    other: "{count} סשנים נמשכים"
   hi:
     one: "{count} सत्र जारी है"
     other: "{count} सत्र जारी हैं"
   id:
-    other: "{count} sesi terus berjalan"
+    other: "{count} sesi berlanjut"
   it:
-    one: "{count} sessione continua"
-    other: "{count} sessioni continuano"
+    one: "{count} sessione prosegue"
+    other: "{count} sessioni proseguono"
   ja:
-    other: "{count} 件のセッションが続行中"
+    other: "{count} 件のセッションが進行中"
   ko:
-    other: "세션 {count}개 계속 진행 중"
+    other: "세션 {count}개가 계속 진행 중"
   nl:
     one: "{count} sessie gaat door"
     other: "{count} sessies gaan door"
@@ -81,10 +81,10 @@ localizations:
     one: "{count} sessão continua"
     other: "{count} sessões continuam"
   ru:
-    one: "{count} сеанс продолжается"
-    few: "{count} сеанса продолжаются"
-    many: "{count} сеансов продолжаются"
-    other: "{count} сеанса продолжаются"
+    one: "Продолжается {count} сеанс"
+    few: "Продолжаются {count} сеанса"
+    many: "Продолжаются {count} сеансов"
+    other: "Продолжаются {count} сеанса"
   sv:
     one: "{count} session fortsätter"
     other: "{count} sessioner fortsätter"
@@ -92,18 +92,18 @@ localizations:
     one: "Kipindi {count} kinaendelea"
     other: "Vipindi {count} vinaendelea"
   th:
-    other: "{count} เซสชันทำงานต่อ"
+    other: "{count} เซสชันกำลังทำต่อ"
   tr:
     one: "{count} oturum devam ediyor"
     other: "{count} oturum devam ediyor"
   uk:
-    one: "{count} сеанс триває"
-    few: "{count} сеанси тривають"
-    many: "{count} сеансів тривають"
-    other: "{count} сеансу тривають"
+    one: "Триває {count} сеанс"
+    few: "Тривають {count} сеанси"
+    many: "Тривають {count} сеансів"
+    other: "Тривають {count} сеансу"
   vi:
-    other: "{count} phiên vẫn tiếp tục"
+    other: "{count} phiên đang tiếp tục"
   zh:
-    other: "{count} 个会话继续运行"
+    other: "{count} 个会话继续进行"
   zh-HK:
-    other: "{count} 個工作階段繼續執行"
+    other: "{count} 個工作階段繼續進行"

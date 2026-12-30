@@ -3,9 +3,9 @@ source: "This is for everyone in the team below. While members’ own keys are o
 platforms:
   - site
 localizations:
-  ar: "هذا لكل من في الفريق أدناه. ما دامت مفاتيح الأعضاء الخاصة مفعّلة، يحاسب المزوّد العضو لا الفريق. وعند إيقافها، تتوقف الجلسة التي تعمل بمفتاح أحد الأعضاء قبل طلبها التالي إلى نموذج. ويحتفظ الأعضاء بمفاتيحهم."
-  de: "Das gilt für alle im Team unten. Solange eigene Schlüssel der Mitglieder eingeschaltet sind, rechnet der Anbieter mit dem Mitglied ab, nicht mit dem Team. Sobald sie ausgeschaltet sind, endet eine Sitzung mit dem eigenen Schlüssel eines Mitglieds vor ihrer nächsten Anfrage an ein Modell. Die Mitglieder behalten ihre Schlüssel."
+  ar: "هذا للجميع في الفريق أدناه. ما دامت مفاتيح الأعضاء الخاصة مُشغّلة، يرسل المزوّد الفاتورة إلى العضو لا إلى الفريق. وعند إيقافها، تتوقف الجلسة التي تعمل بمفتاح عضو قبل طلبها التالي إلى نموذج. يحتفظ الأعضاء بمفاتيحهم."
+  de: "Das gilt für alle im Team unten. Solange die eigenen Schlüssel der Mitglieder an sind, stellt der Anbieter dem Mitglied die Kosten in Rechnung, nicht dem Team. Sobald sie aus sind, hält eine Sitzung mit dem eigenen Schlüssel eines Mitglieds vor ihrer nächsten Anfrage an ein Modell an. Die Mitglieder behalten ihre Schlüssel."
   en: "This is for everyone in the team below. While members’ own keys are on, the provider bills the member, not the team. Once they’re off, a session on a member’s own key stops before its next request to a model. Members keep their keys."
-  es: "Esto vale para todas las personas del equipo de abajo. Mientras las claves propias de los miembros están activadas, el proveedor cobra al miembro, no al equipo. Una vez desactivadas, una sesión con la clave propia de un miembro se detiene antes de su siguiente petición a un modelo. Los miembros conservan sus claves."
-  ru: "Это касается всех в указанной ниже команде. Пока включены собственные ключи участников, провайдер выставляет счёт участнику, а не команде. Когда они выключены, сеанс с собственным ключом участника останавливается перед следующим запросом к модели. Ключи остаются у участников."
-  zh: "此设置适用于下面团队中的所有人。成员自己的密钥开启时，提供商向成员而非团队收费。关闭后，使用成员自己密钥的会话会在向模型发出下一个请求之前停止。成员仍保留自己的密钥。"
+  es: "Esto es para todos los del equipo de abajo. Mientras las claves propias de los miembros estén activadas, el proveedor cobra al miembro, no al equipo. Cuando se desactiven, una sesión con la clave de un miembro se detiene antes de su siguiente solicitud a un modelo. Los miembros conservan sus claves."
+  ru: "Это относится ко всем в команде ниже. Пока собственные ключи участников включены, провайдер выставляет счёт участнику, а не команде. Когда они отключены, сеанс с ключом участника останавливается перед следующим запросом к модели. Ключи остаются у участников."
+  zh: "这适用于下面团队中的所有人。成员自带密钥开启时，提供商向成员收费，而不是团队。关闭后，使用成员密钥的会话会在向模型发出下一次请求之前停止。成员保留自己的密钥。"

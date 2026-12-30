@@ -1,12 +1,12 @@
 description: "Writing an email in the Burner tab, in the five-tab app: a new one, a reply or one sent on. Burner, a product name, is the app's private email and password manager. The person is sending on an email that came with files. Only its words go."
 source: "The files that came with it don’t go along yet."
-deprecated:
-  - android
-  - linux
-  - windows
-  - apple
 platforms:
   - site
+deprecated:
+  - windows
+  - apple
+  - android
+  - linux
 localizations:
   ar: "الملفات التي جاءت معها لا تُرسل معها بعد."
   cs: "Soubory, které s ní přišly, se zatím neposílají."

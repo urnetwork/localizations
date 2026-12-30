@@ -14,20 +14,20 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا توجد طلبات تنتظر ضمن الموافقات"
-    one: "طلب واحد ينتظر ضمن الموافقات"
-    two: "طلبان ينتظران ضمن الموافقات"
-    few: "{count} طلبات تنتظر ضمن الموافقات"
-    many: "{count} طلبًا ينتظر ضمن الموافقات"
-    other: "{count} طلب ينتظر ضمن الموافقات"
+    zero: "{count} طلب ينتظر ضمن «الموافقات»"
+    one: "طلب واحد ينتظر ضمن «الموافقات»"
+    two: "طلبان ينتظران ضمن «الموافقات»"
+    few: "{count} طلبات تنتظر ضمن «الموافقات»"
+    many: "{count} طلبًا ينتظر ضمن «الموافقات»"
+    other: "{count} طلب ينتظر ضمن «الموافقات»"
   cs:
     one: "{count} žádost čeká v části Schvalování"
     few: "{count} žádosti čekají v části Schvalování"
     many: "{count} žádosti čeká v části Schvalování"
     other: "{count} žádostí čeká v části Schvalování"
   de:
-    one: "{count} Anfrage wartet unter „Genehmigungen“"
-    other: "{count} Anfragen warten unter „Genehmigungen“"
+    one: "{count} Anfrage wartet unter Genehmigungen"
+    other: "{count} Anfragen warten unter Genehmigungen"
   el:
     one: "{count} αίτημα περιμένει στις Εγκρίσεις"
     other: "{count} αιτήματα περιμένουν στις Εγκρίσεις"
@@ -44,16 +44,16 @@ localizations:
     one: "{count} solicitud espera en Aprobaciones"
     other: "{count} solicitudes esperan en Aprobaciones"
   fa:
-    one: "{count} درخواست در بخش تأییدها منتظر است"
-    other: "{count} درخواست در بخش تأییدها منتظرند"
+    one: "{count} درخواست زیر «تأییدها» منتظر است"
+    other: "{count} درخواست زیر «تأییدها» منتظرند"
   fr:
-    one: "{count} demande attend dans Approbations"
-    other: "{count} demandes attendent dans Approbations"
+    one: "{count} demande attend sous Approbations"
+    other: "{count} demandes attendent sous Approbations"
   he:
-    one: "בקשה אחת ממתינה תחת ״אישורים״"
-    two: "שתי בקשות ממתינות תחת ״אישורים״"
-    many: "{count} בקשות ממתינות תחת ״אישורים״"
-    other: "{count} בקשות ממתינות תחת ״אישורים״"
+    one: "בקשה אחת ממתינה תחת “אישורים”"
+    two: "{count} בקשות ממתינות תחת “אישורים”"
+    many: "{count} בקשות ממתינות תחת “אישורים”"
+    other: "{count} בקשות ממתינות תחת “אישורים”"
   hi:
     one: "{count} अनुरोध स्वीकृतियाँ में इंतज़ार कर रहा है"
     other: "{count} अनुरोध स्वीकृतियाँ में इंतज़ार कर रहे हैं"
@@ -63,9 +63,9 @@ localizations:
     one: "{count} richiesta in attesa in Approvazioni"
     other: "{count} richieste in attesa in Approvazioni"
   ja:
-    other: "{count} 件の依頼が「承認」で待っています"
+    other: "「承認」で {count} 件のリクエストが待っています"
   ko:
-    other: "요청 {count}개가 ‘승인’에서 기다리고 있습니다"
+    other: "승인에서 요청 {count}개가 대기 중입니다"
   nl:
     one: "{count} verzoek wacht onder Goedkeuringen"
     other: "{count} verzoeken wachten onder Goedkeuringen"
@@ -97,16 +97,16 @@ localizations:
   th:
     other: "คำขอ {count} รายการรออยู่ในการอนุมัติ"
   tr:
-    one: "{count} istek Onaylar altında bekliyor"
-    other: "{count} istek Onaylar altında bekliyor"
+    one: "Onaylar bölümünde {count} istek bekliyor"
+    other: "Onaylar bölümünde {count} istek bekliyor"
   uk:
     one: "{count} запит чекає в розділі «Схвалення»"
     few: "{count} запити чекають у розділі «Схвалення»"
     many: "{count} запитів чекають у розділі «Схвалення»"
-    other: "{count} запиту чекає в розділі «Схвалення»"
+    other: "{count} запиту чекають у розділі «Схвалення»"
   vi:
     other: "{count} yêu cầu đang chờ trong mục Phê duyệt"
   zh:
-    other: "{count} 个请求正在“审批”中等待"
+    other: "“审批”中有 {count} 个请求在等待"
   zh-HK:
-    other: "{count} 個要求正在「審批」中等待"
+    other: "「審批」有 {count} 個要求正在等待"
