@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: night balance."
+source: "Enclaves draw on a compute balance that you top up. {link}"
+platforms:
+  - site
+placeholders:
+  - name: link
+    type: string
+localizations:
+  ar: "تُخصم البيئات المعزولة من رصيد حوسبة تشحنه أنت. {link}"
+  de: "Enklaven werden aus einem Compute-Guthaben bezahlt, das du auflädst. {link}"
+  en: "Enclaves draw on a compute balance that you top up. {link}"
+  es: "Los enclaves consumen un saldo de cómputo que tú recargas. {link}"
+  ru: "Анклавы оплачиваются с баланса вычислений, который вы пополняете. {link}"
+  zh: "飞地使用您充值的计算余额。{link}"

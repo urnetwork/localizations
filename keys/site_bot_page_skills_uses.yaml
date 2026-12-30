@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: skills uses."
+source: "Uses the skill {skill}"
+platforms:
+  - site
+placeholders:
+  - name: skill
+    type: string
+localizations:
+  ar: "يستخدم مهارة {skill}"
+  de: "Nutzt den Skill {skill}"
+  en: "Uses the skill {skill}"
+  es: "Usa la habilidad {skill}"
+  ru: "Использует навык «{skill}»"
+  zh: "使用技能“{skill}”"
