@@ -1,0 +1,42 @@
+description: "Button of trial_refused_pay_title that opens the payment. {price} is the same price as in the title."
+source: "Pay %@ now"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "ادفع {price} الآن"
+  cs: "Zaplatit {price} hned"
+  de: "{price} jetzt bezahlen"
+  el: "Πληρωμή {price} τώρα"
+  en: "Pay {price} now"
+  es: "Pagar {price} ahora"
+  es-419: "Pagar {price} ahora"
+  es-MX: "Pagar {price} ahora"
+  fa: "پرداخت {price} همین حالا"
+  fr: "Payer {price} maintenant"
+  he: "תשלום של {price} עכשיו"
+  hi: "अभी {price} का भुगतान करें"
+  id: "Bayar {price} sekarang"
+  it: "Paga {price} ora"
+  ja: "今すぐ {price} を支払う"
+  ko: "지금 {price} 결제"
+  nl: "Nu {price} betalen"
+  pl: "Zapłać {price} teraz"
+  pt: "Pagar {price} agora"
+  pt-BR: "Pagar {price} agora"
+  pt-PT: "Pagar {price} agora"
+  ru: "Оплатить {price} сейчас"
+  sv: "Betala {price} nu"
+  sw: "Lipa {price} sasa"
+  th: "ชำระ {price} ตอนนี้"
+  tr: "Şimdi {price} öde"
+  uk: "Сплатити {price} зараз"
+  vi: "Thanh toán {price} ngay"
+  zh: "立即支付 {price}"
+  zh-HK: "立即支付 {price}"

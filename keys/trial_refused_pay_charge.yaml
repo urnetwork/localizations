@@ -1,0 +1,42 @@
+description: "Second line under trial_refused_pay_title: the yearly plan without the free trial. {price} is the same price as in the title."
+source: "If you pay now, %@ is charged today, then every year."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "إذا دفعت الآن، فسيُخصم {price} اليوم، ثم كل عام."
+  cs: "Pokud zaplatíte teď, {price} se vám naúčtuje dnes a pak každý rok."
+  de: "Wenn du jetzt bezahlst, werden {price} heute abgebucht, danach jedes Jahr."
+  el: "Αν πληρώσετε τώρα, θα χρεωθείτε {price} σήμερα και μετά κάθε χρόνο."
+  en: "If you pay now, {price} is charged today, then every year."
+  es: "Si pagas ahora, se te cobrarán {price} hoy y después cada año."
+  es-419: "Si pagas ahora, se te cobrarán {price} hoy y después cada año."
+  es-MX: "Si pagas ahora, se te cobrarán {price} hoy y después cada año."
+  fa: "اگر اکنون پرداخت کنید، {price} امروز و سپس هر سال از شما دریافت می‌شود."
+  fr: "Si vous payez maintenant, {price} seront débités aujourd’hui, puis chaque année."
+  he: "אם תשלמו עכשיו, תחויבו ב-{price} היום, ואחר כך מדי שנה."
+  hi: "अगर आप अभी भुगतान करते हैं, तो आज {price} का शुल्क लिया जाएगा और फिर हर साल।"
+  id: "Jika Anda membayar sekarang, {price} ditagih hari ini, lalu setiap tahun."
+  it: "Se paghi ora, ti vengono addebitati {price} oggi e poi ogni anno."
+  ja: "今すぐ支払うと、本日 {price} が請求され、以降は毎年請求されます。"
+  ko: "지금 결제하면 오늘 {price}가 청구되고, 이후 매년 청구됩니다."
+  nl: "Als je nu betaalt, wordt {price} vandaag in rekening gebracht en daarna elk jaar."
+  pl: "Jeśli zapłacisz teraz, {price} zostanie pobrane dziś, a potem co roku."
+  pt: "Se pagar agora, são cobrados {price} hoje e depois todos os anos."
+  pt-BR: "Se você pagar agora, serão cobrados {price} hoje e depois todo ano."
+  pt-PT: "Se pagar agora, são cobrados {price} hoje e depois todos os anos."
+  ru: "Если оплатить сейчас, {price} спишется сегодня, затем каждый год."
+  sv: "Om du betalar nu debiteras {price} i dag och sedan varje år."
+  sw: "Ukilipa sasa, utatozwa {price} leo, kisha kila mwaka."
+  th: "หากคุณชำระเงินตอนนี้ ระบบจะเรียกเก็บ {price} วันนี้ จากนั้นทุกปี"
+  tr: "Şimdi öderseniz {price} bugün, ardından her yıl tahsil edilir."
+  uk: "Якщо сплатити зараз, {price} буде списано сьогодні, а потім щороку."
+  vi: "Nếu bạn thanh toán bây giờ, {price} sẽ được tính hôm nay, sau đó hằng năm."
+  zh: "如果现在支付，今天收取 {price}，之后每年收取。"
+  zh-HK: "如果現在支付，今天收取 {price}，之後每年收取。"

@@ -37,16 +37,11 @@ test("the free trial's sentences are the approved ones", () => {
 	assert.equal(byId.get("plan_terms_yearly_billed_today").localizations.en, "{yearly_price} billed today, then every year. Cancel anytime.");
 });
 
-// The Windows and Linux builds refuse a key tagged for them that they don't look
-// up, so these two get their tag with the app version that shows the sentences.
-test("the site and the phone apps have the free trial's sentences, and Swift finds them", () => {
+test("every app has the free trial's sentences, and Swift finds them", () => {
 	for (const id of Object.keys(approved)) {
 		const key = byId.get(id);
-		for (const platform of ["android", "apple", "site"]) {
+		for (const platform of ["android", "apple", "windows", "linux", "site"]) {
 			assert.ok(key.platforms.includes(platform), `${id} ${platform}`);
-		}
-		for (const platform of ["windows", "linux"]) {
-			assert.ok(!key.platforms.includes(platform), `${id} ${platform}`);
 		}
 		assert.deepEqual(appleConversions(key), (key.placeholders ?? []).map(() => "@"), `${id}: ${key.source}`);
 	}

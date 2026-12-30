@@ -1,0 +1,42 @@
+description: "Title of the question that plan_skip_trial_pay_now asks after the server refused to start the free trial, before the payment opens. {price} is what is charged today, a formatted price, for example $40."
+source: "Pay %@ today, without the free trial?"
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "هل تريد دفع {price} اليوم بدون التجربة المجانية؟"
+  cs: "Zaplatit dnes {price} bez zkušebního období zdarma?"
+  de: "Heute {price} bezahlen, ohne die kostenlose Testphase?"
+  el: "Πληρωμή {price} σήμερα, χωρίς τη δωρεάν δοκιμή;"
+  en: "Pay {price} today, without the free trial?"
+  es: "¿Pagar {price} hoy, sin la prueba gratuita?"
+  es-419: "¿Pagar {price} hoy, sin la prueba gratuita?"
+  es-MX: "¿Pagar {price} hoy, sin la prueba gratuita?"
+  fa: "امروز {price} بدون دورهٔ آزمایشی رایگان پرداخت شود؟"
+  fr: "Payer {price} aujourd’hui, sans l’essai gratuit ?"
+  he: "לשלם {price} היום, בלי תקופת הניסיון בחינם?"
+  hi: "मुफ़्त ट्रायल के बिना आज {price} का भुगतान करें?"
+  id: "Bayar {price} hari ini, tanpa uji coba gratis?"
+  it: "Pagare {price} oggi, senza la prova gratuita?"
+  ja: "無料トライアルなしで本日 {price} を支払いますか？"
+  ko: "무료 체험 없이 오늘 {price}를 결제할까요?"
+  nl: "Vandaag {price} betalen, zonder de gratis proefperiode?"
+  pl: "Zapłacić dziś {price}, bez bezpłatnego okresu próbnego?"
+  pt: "Pagar {price} hoje, sem o teste grátis?"
+  pt-BR: "Pagar {price} hoje, sem o teste grátis?"
+  pt-PT: "Pagar {price} hoje, sem o teste grátis?"
+  ru: "Оплатить {price} сегодня, без бесплатного пробного периода?"
+  sv: "Betala {price} i dag, utan den gratis provperioden?"
+  sw: "Ulipe {price} leo, bila jaribio la bila malipo?"
+  th: "ชำระ {price} วันนี้โดยไม่ใช้การทดลองใช้ฟรีใช่ไหม"
+  tr: "Ücretsiz deneme olmadan bugün {price} ödensin mi?"
+  uk: "Сплатити {price} сьогодні, без безкоштовного пробного періоду?"
+  vi: "Thanh toán {price} hôm nay mà không dùng thử miễn phí?"
+  zh: "今天支付 {price}，不使用免费试用？"
+  zh-HK: "今天支付 {price}，不使用免費試用？"
