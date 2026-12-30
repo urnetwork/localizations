@@ -1,5 +1,10 @@
 description: "Device list: the line above the list of a network with more devices and providers than an app can list. The list then holds only its newest devices, without its providers."
 source: "You have too many devices and providers to list them all. These are your newest devices; providers aren't shown."
+deprecated:
+  - android
+  - apple
+  - windows
+  - linux
 platforms:
   - android
   - apple
