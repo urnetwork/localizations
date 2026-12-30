@@ -1,0 +1,14 @@
+description: "ur.io/burner, the Burner page: email that comes straight to the person's own phone or computer, an address of its own for each shop that they can switch off, a password manager, spam sorted on the device, dates put in the calendar, and mail taken in at night (words approved by the owner, 2026-12-29). Burner, Bot and URnetwork are names, never translated; addresses, codes, shop, device and model names stay as they are. The place on the page: alias strangers."
+source: "14 emails today, none from {shop}"
+platforms:
+  - site
+placeholders:
+  - name: shop
+    type: string
+localizations:
+  ar: "14 رسالة اليوم، ولا واحدة من {shop}"
+  de: "14 E-Mails heute, keine von {shop}"
+  en: "14 emails today, none from {shop}"
+  es: "14 correos hoy, ninguno de {shop}"
+  ru: "14 писем сегодня, ни одного от {shop}"
+  zh: "今天 14 封邮件，没有一封来自 {shop}"

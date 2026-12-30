@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: hub does."
+source: "Uses {skill}: asks for the funder’s form, then drafts all six answers."
+platforms:
+  - site
+placeholders:
+  - name: skill
+    type: string
+localizations:
+  ar: "يستخدم {skill}: يطلب نموذج الجهة المانحة، ثم يكتب مسودة الإجابات الست كلها."
+  de: "Nutzt {skill}: fragt nach dem Formular des Geldgebers und entwirft dann alle sechs Antworten."
+  en: "Uses {skill}: asks for the funder’s form, then drafts all six answers."
+  es: "Usa {skill}: pide el formulario del financiador y luego redacta las seis respuestas."
+  ru: "Использует {skill}: просит форму фонда, затем пишет черновики всех шести ответов."
+  zh: "使用 {skill}：索取资助方的表格，然后起草全部六个回答。"

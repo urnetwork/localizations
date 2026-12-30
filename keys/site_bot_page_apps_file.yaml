@@ -1,0 +1,14 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: apps file."
+source: "{file}, one file for all your devices"
+platforms:
+  - site
+placeholders:
+  - name: file
+    type: string
+localizations:
+  ar: "‏{file}، ملف واحد لكل أجهزتك"
+  de: "{file}, eine Datei für alle deine Geräte"
+  en: "{file}, one file for all your devices"
+  es: "{file}, un archivo para todos tus dispositivos"
+  ru: "{file}, один файл для всех ваших устройств"
+  zh: "{file}，一个文件适用于您的所有设备"

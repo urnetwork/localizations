@@ -1,0 +1,14 @@
+description: "ur.io/burner, the Burner page: email that comes straight to the person's own phone or computer, an address of its own for each shop that they can switch off, a password manager, spam sorted on the device, dates put in the calendar, and mail taken in at night (words approved by the owner, 2026-12-29). Burner, Bot and URnetwork are names, never translated; addresses, codes, shop, device and model names stay as they are. The place on the page: own."
+source: "Pick a name, like {address}, or bring a domain that you already own."
+platforms:
+  - site
+placeholders:
+  - name: address
+    type: string
+localizations:
+  ar: "اختر اسمًا، مثل {address}، أو استخدم نطاقًا تملكه من قبل."
+  de: "Wähle einen Namen, zum Beispiel {address}, oder bring eine Domain mit, die du schon hast."
+  en: "Pick a name, like {address}, or bring a domain that you already own."
+  es: "Elige un nombre, como {address}, o trae un dominio que ya sea tuyo."
+  ru: "Выберите имя, например {address}, или используйте домен, который у вас уже есть."
+  zh: "选一个名称，例如 {address}，或使用您已有的域名。"

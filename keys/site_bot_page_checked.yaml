@@ -1,0 +1,11 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: checked."
+source: "Tests are run and files read back. If a check fails, it tries again with what went wrong, up to 3 times."
+platforms:
+  - site
+localizations:
+  ar: "تُشغَّل الاختبارات وتُعاد قراءة الملفات. إذا فشل فحص، يحاول من جديد مستفيدًا مما حدث، حتى 3 مرات."
+  de: "Tests laufen, und Dateien werden zurückgelesen. Schlägt eine Prüfung fehl, versucht Bot es mit dem, was schiefging, noch einmal, bis zu 3 Mal."
+  en: "Tests are run and files read back. If a check fails, it tries again with what went wrong, up to 3 times."
+  es: "Se ejecutan pruebas y se releen los archivos. Si una comprobación falla, lo intenta de nuevo con lo que salió mal, hasta 3 veces."
+  ru: "Тесты запускаются, файлы перечитываются. Если проверка не прошла, Bot пробует снова с учётом ошибки, до 3 раз."
+  zh: "会运行测试并重新读取文件。如果检查失败，它会根据出错之处再试，最多 3 次。"

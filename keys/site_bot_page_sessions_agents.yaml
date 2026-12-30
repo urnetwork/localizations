@@ -1,0 +1,20 @@
+description: "ur.io/bot, the Bot page: AI agents that do a task on the person's devices and in their enclave, on models they choose by how private they are, and finish it (words approved by the owner, 2026-12-29). Bot, URnetwork, SkillHub and NVIDIA are names, never translated; commands, paths, addresses, agent, model and person names stay as they are. The place on the page: sessions agents."
+source: "{first}, {second}, {third} and {fourth}"
+platforms:
+  - site
+placeholders:
+  - name: first
+    type: string
+  - name: second
+    type: string
+  - name: third
+    type: string
+  - name: fourth
+    type: string
+localizations:
+  ar: "{first} و{second} و{third} و{fourth}"
+  de: "{first}, {second}, {third} und {fourth}"
+  en: "{first}, {second}, {third} and {fourth}"
+  es: "{first}, {second}, {third} y {fourth}"
+  ru: "{first}, {second}, {third} и {fourth}"
+  zh: "{first}、{second}、{third} 和 {fourth}"
