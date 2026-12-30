@@ -1,4 +1,4 @@
-description: "A task sent from Bot to an attached session on a device. Title."
+description: "A task sent from Bot to a connected harness on a device. Title."
 source: "Connected harnesses"
 platforms:
   - linux
@@ -22,7 +22,7 @@ localizations:
   hi: "जुड़े हार्नेस"
   id: "Harness terhubung"
   it: "Harness collegati"
-  ja: "接続中のハーネス"
+  ja: "接続したハーネス"
   ko: "연결된 하네스"
   nl: "Gekoppelde harnesses"
   pl: "Połączone harnessy"
@@ -32,7 +32,7 @@ localizations:
   ru: "Подключённые оболочки"
   sv: "Anslutna harnesses"
   sw: "Harness zilizounganishwa"
-  th: "Harness ที่เชื่อมต่อ"
+  th: "harness ที่เชื่อมต่อ"
   tr: "Bağlı harness’ler"
   uk: "Підключені оболонки"
   vi: "Harness đã kết nối"

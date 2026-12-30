@@ -1,0 +1,11 @@
+description: "Account > Storage, under where the network’s data lives: a full copy took the lost device’s place, and this device has read later changes than that copy has, so it doesn’t follow it by itself"
+source: "Another device keeps your network’s storage now. It doesn’t have everything this one has read, so this device stays with what it has. To use the storage there, first save elsewhere what only this device has, then sign out and sign in again."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+localizations:
+  en: "Another device keeps your network’s storage now. It doesn’t have everything this one has read, so this device stays with what it has. To use the storage there, first save elsewhere what only this device has, then sign out and sign in again."

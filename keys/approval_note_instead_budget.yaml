@@ -1,0 +1,11 @@
+description: "Pending approvals, one request (T6 in DESIGN-UI.md): a sentence in place of Approve, on a computer where nobody can say yes to an agent’s request for a higher spending budget. ‘ur compute budget raise’ is a command that the person types in a terminal, and is not translated."
+source: "Another device can approve this, or raise the budget yourself in a terminal: ur compute budget raise."
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  en: "Another device can approve this, or raise the budget yourself in a terminal: ur compute budget raise."

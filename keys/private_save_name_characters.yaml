@@ -1,0 +1,10 @@
+description: "The sheet where the person saves a secret: the name has characters that can't be used, or is too long. {count} is 48."
+source: "Use up to {count} letters, digits, spaces, dots, hyphens and underscores."
+platforms:
+  - windows
+  - linux
+placeholders:
+  - name: count
+    type: int
+localizations:
+  en: "Use up to {count} letters, digits, spaces, dots, hyphens and underscores."

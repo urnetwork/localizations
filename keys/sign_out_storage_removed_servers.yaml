@@ -1,0 +1,10 @@
+description: "As sign_out_storage_removed, where only URnetwork's servers say that the device was removed, by refusing its sign-in, and the network's own records on the device don't. They may be wrong, so the sentence says whose word it is"
+source: "URnetwork says that this device was removed from your network. Its own records don’t say so. Signing out deletes the storage on it for good: files, mail, saved logins and sessions. URnetwork has no copy. To keep what was saved only here, export it first."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+table: Sidecar
+localizations:
+  en: "URnetwork says that this device was removed from your network. Its own records don’t say so. Signing out deletes the storage on it for good: files, mail, saved logins and sessions. URnetwork has no copy. To keep what was saved only here, export it first."

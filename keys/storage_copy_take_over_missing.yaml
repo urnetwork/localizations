@@ -1,5 +1,5 @@
-description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question, above the names of the repositories that this copy doesn't have"
-source: "{count} repositories aren’t in this copy. If you use the copy, they’re gone."
+description: "Account > Storage > Full copies: further devices that keep everything the network stores. The question, above the names of the repositories that this copy doesn't have whole"
+source: "{count} repositories aren’t whole in this copy. What’s missing stays on the lost device."
 platforms:
   - android
   - apple
@@ -14,99 +14,99 @@ plurals:
   select: count
 localizations:
   ar:
-    zero: "لا مستودعات ناقصة من هذه النسخة ({count})."
-    one: "مستودع واحد ليس في هذه النسخة ({count}). إذا استخدمت النسخة فسيضيع."
-    two: "مستودعان ليسا في هذه النسخة ({count}). إذا استخدمت النسخة فسيضيعان."
-    few: "{count} مستودعات ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
-    many: "{count} مستودعًا ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
-    other: "{count} مستودع ليست في هذه النسخة. إذا استخدمت النسخة فستضيع."
+    zero: "لا مستودعات ناقصة في هذه النسخة ({count})."
+    one: "مستودع واحد غير كامل في هذه النسخة ({count}). ما ينقصه يبقى على الجهاز المفقود."
+    two: "مستودعان غير كاملين في هذه النسخة ({count}). ما ينقصهما يبقى على الجهاز المفقود."
+    few: "{count} مستودعات غير كاملة في هذه النسخة. ما ينقصها يبقى على الجهاز المفقود."
+    many: "{count} مستودعًا غير كامل في هذه النسخة. ما ينقصها يبقى على الجهاز المفقود."
+    other: "{count} مستودع غير كامل في هذه النسخة. ما ينقصها يبقى على الجهاز المفقود."
   cs:
-    one: "{count} repozitář v této kopii není. Pokud kopii použijete, bude ztracen."
-    few: "{count} repozitáře v této kopii nejsou. Pokud kopii použijete, budou ztraceny."
-    many: "{count} repozitáře v této kopii není. Pokud kopii použijete, budou ztraceny."
-    other: "{count} repozitářů v této kopii není. Pokud kopii použijete, budou ztraceny."
+    one: "{count} repozitář není v této kopii celý. Co chybí, zůstává na ztraceném zařízení."
+    few: "{count} repozitáře nejsou v této kopii celé. Co chybí, zůstává na ztraceném zařízení."
+    many: "{count} repozitáře není v této kopii celé. Co chybí, zůstává na ztraceném zařízení."
+    other: "{count} repozitářů není v této kopii celých. Co chybí, zůstává na ztraceném zařízení."
   de:
-    one: "{count} Repository fehlt in dieser Kopie. Wenn du die Kopie verwendest, ist es verloren."
-    other: "{count} Repositorys fehlen in dieser Kopie. Wenn du die Kopie verwendest, sind sie verloren."
+    one: "{count} Repository ist in dieser Kopie nicht vollständig. Was fehlt, bleibt auf dem verlorenen Gerät."
+    other: "{count} Repositorys sind in dieser Kopie nicht vollständig. Was fehlt, bleibt auf dem verlorenen Gerät."
   el:
-    one: "{count} αποθετήριο δεν υπάρχει σε αυτό το αντίγραφο. Αν χρησιμοποιήσετε το αντίγραφο, θα χαθεί."
-    other: "{count} αποθετήρια δεν υπάρχουν σε αυτό το αντίγραφο. Αν χρησιμοποιήσετε το αντίγραφο, θα χαθούν."
+    one: "{count} αποθετήριο δεν είναι ολόκληρο σε αυτό το αντίγραφο. Ό,τι λείπει μένει στη χαμένη συσκευή."
+    other: "{count} αποθετήρια δεν είναι ολόκληρα σε αυτό το αντίγραφο. Ό,τι λείπει μένει στη χαμένη συσκευή."
   en:
-    one: "{count} repository isn’t in this copy. If you use the copy, it’s gone."
-    other: "{count} repositories aren’t in this copy. If you use the copy, they’re gone."
+    one: "{count} repository isn’t whole in this copy. What’s missing stays on the lost device."
+    other: "{count} repositories aren’t whole in this copy. What’s missing stays on the lost device."
   es:
-    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
-    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
   es-419:
-    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
-    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
   es-MX:
-    one: "{count} repositorio no está en esta copia. Si usas la copia, se pierde."
-    other: "{count} repositorios no están en esta copia. Si usas la copia, se pierden."
+    one: "{count} repositorio no está completo en esta copia. Lo que falta se queda en el dispositivo perdido."
+    other: "{count} repositorios no están completos en esta copia. Lo que falta se queda en el dispositivo perdido."
   fa:
-    one: "{count} مخزن در این نسخه نیست. اگر از این نسخه استفاده کنید، از دست می‌رود."
-    other: "{count} مخزن در این نسخه نیستند. اگر از این نسخه استفاده کنید، از دست می‌روند."
+    one: "{count} مخزن در این نسخه کامل نیست. آنچه کم است در دستگاه گم‌شده می‌ماند."
+    other: "{count} مخزن در این نسخه کامل نیستند. آنچه کم است در دستگاه گم‌شده می‌ماند."
   fr:
-    one: "{count} dépôt n’est pas dans cette copie. Si vous utilisez la copie, il est perdu."
-    other: "{count} dépôts ne sont pas dans cette copie. Si vous utilisez la copie, ils sont perdus."
+    one: "{count} dépôt n’est pas complet dans cette copie. Ce qui manque reste sur l’appareil perdu."
+    other: "{count} dépôts ne sont pas complets dans cette copie. Ce qui manque reste sur l’appareil perdu."
   he:
-    one: "מאגר {count} אינו בעותק הזה. אם ייעשה שימוש בעותק, הוא יאבד."
-    two: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
-    many: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
-    other: "{count} מאגרים אינם בעותק הזה. אם ייעשה שימוש בעותק, הם יאבדו."
+    one: "מאגר {count} אינו שלם בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    two: "{count} מאגרים אינם שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    many: "{count} מאגרים אינם שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
+    other: "{count} מאגרים אינם שלמים בעותק הזה. מה שחסר נשאר במכשיר שאבד."
   hi:
-    one: "{count} रिपॉज़िटरी इस कॉपी में नहीं है। अगर आप यह कॉपी इस्तेमाल करते हैं, तो वह चली जाएगी।"
-    other: "{count} रिपॉज़िटरी इस कॉपी में नहीं हैं। अगर आप यह कॉपी इस्तेमाल करते हैं, तो वे चली जाएँगी।"
+    one: "{count} रिपॉज़िटरी इस कॉपी में पूरी नहीं है। जो कमी है, वह खोए हुए डिवाइस पर रहती है।"
+    other: "{count} रिपॉज़िटरी इस कॉपी में पूरी नहीं हैं। जो कमी है, वह खोए हुए डिवाइस पर रहती है।"
   id:
-    other: "{count} repositori tidak ada di salinan ini. Jika Anda menggunakan salinan ini, repositori itu hilang."
+    other: "{count} repositori tidak utuh di salinan ini. Yang kurang tetap berada di perangkat yang hilang."
   it:
-    one: "{count} repository non è in questa copia. Se usi la copia, va perso."
-    other: "{count} repository non sono in questa copia. Se usi la copia, vanno persi."
+    one: "{count} repository non è completo in questa copia. Ciò che manca resta sul dispositivo perso."
+    other: "{count} repository non sono completi in questa copia. Ciò che manca resta sul dispositivo perso."
   ja:
-    other: "{count} 件のリポジトリがこのコピーにありません。このコピーを使うと失われます。"
+    other: "{count} 件のリポジトリがこのコピーでは完全ではありません。足りないものは紛失したデバイスに残ります。"
   ko:
-    other: "저장소 {count}개가 이 사본에 없습니다. 이 사본을 사용하면 사라집니다."
+    other: "저장소 {count}개가 이 사본에 온전히 들어 있지 않습니다. 빠진 것은 분실한 기기에 남아 있습니다."
   nl:
-    one: "{count} repository zit niet in deze kopie. Als je de kopie gebruikt, is die weg."
-    other: "{count} repository’s zitten niet in deze kopie. Als je de kopie gebruikt, zijn ze weg."
+    one: "{count} repository is niet compleet in deze kopie. Wat ontbreekt, blijft op het verloren apparaat."
+    other: "{count} repository’s zijn niet compleet in deze kopie. Wat ontbreekt, blijft op het verloren apparaat."
   pl:
-    one: "{count} repozytorium nie ma w tej kopii. Jeśli użyjesz kopii, przepadnie."
-    few: "{count} repozytoriów nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
-    many: "{count} repozytoriów nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
-    other: "{count} repozytorium nie ma w tej kopii. Jeśli użyjesz kopii, przepadną."
+    one: "{count} repozytorium nie jest w tej kopii kompletne. To, czego brakuje, pozostaje na utraconym urządzeniu."
+    few: "{count} repozytoria nie są w tej kopii kompletne. To, czego brakuje, pozostaje na utraconym urządzeniu."
+    many: "{count} repozytoriów nie jest w tej kopii kompletnych. To, czego brakuje, pozostaje na utraconym urządzeniu."
+    other: "{count} repozytorium nie jest w tej kopii kompletne. To, czego brakuje, pozostaje na utraconym urządzeniu."
   pt:
-    one: "{count} repositório não está nesta cópia. Se usar a cópia, perde-se."
-    other: "{count} repositórios não estão nesta cópia. Se usar a cópia, perdem-se."
+    one: "{count} repositório não está completo nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão completos nesta cópia. O que falta fica no dispositivo perdido."
   pt-BR:
-    one: "{count} repositório não está nesta cópia. Se você usar a cópia, ele se perde."
-    other: "{count} repositórios não estão nesta cópia. Se você usar a cópia, eles se perdem."
+    one: "{count} repositório não está completo nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão completos nesta cópia. O que falta fica no dispositivo perdido."
   pt-PT:
-    one: "{count} repositório não está nesta cópia. Se usar a cópia, perde-se."
-    other: "{count} repositórios não estão nesta cópia. Se usar a cópia, perdem-se."
+    one: "{count} repositório não está completo nesta cópia. O que falta fica no dispositivo perdido."
+    other: "{count} repositórios não estão completos nesta cópia. O que falta fica no dispositivo perdido."
   ru:
-    one: "{count} репозитория нет в этой копии. Если вы используете копию, он пропадёт."
-    few: "{count} репозиториев нет в этой копии. Если вы используете копию, они пропадут."
-    many: "{count} репозиториев нет в этой копии. Если вы используете копию, они пропадут."
-    other: "{count} репозитория нет в этой копии. Если вы используете копию, они пропадут."
+    one: "{count} репозиторий в этой копии неполный. То, чего не хватает, остаётся на потерянном устройстве."
+    few: "{count} репозитория в этой копии неполные. То, чего не хватает, остаётся на потерянном устройстве."
+    many: "{count} репозиториев в этой копии неполные. То, чего не хватает, остаётся на потерянном устройстве."
+    other: "{count} репозитория в этой копии неполные. То, чего не хватает, остаётся на потерянном устройстве."
   sv:
-    one: "{count} kodförråd finns inte i den här kopian. Om du använder kopian är det borta."
-    other: "{count} kodförråd finns inte i den här kopian. Om du använder kopian är de borta."
+    one: "{count} kodförråd är inte komplett i den här kopian. Det som saknas blir kvar på den förlorade enheten."
+    other: "{count} kodförråd är inte kompletta i den här kopian. Det som saknas blir kvar på den förlorade enheten."
   sw:
-    one: "Hazina {count} haimo katika nakala hii. Ukitumia nakala, itapotea."
-    other: "Hazina {count} hazimo katika nakala hii. Ukitumia nakala, zitapotea."
+    one: "Hazina {count} haijakamilika katika nakala hii. Kinachokosekana kinabaki kwenye kifaa kilichopotea."
+    other: "Hazina {count} hazijakamilika katika nakala hii. Kinachokosekana kinabaki kwenye kifaa kilichopotea."
   th:
-    other: "{count} ที่เก็บไม่อยู่ในสำเนานี้ หากคุณใช้สำเนานี้ ที่เก็บจะหายไป"
+    other: "{count} ที่เก็บไม่ครบถ้วนในสำเนานี้ สิ่งที่ขาดไปยังคงอยู่ในอุปกรณ์ที่หายไป"
   tr:
-    one: "{count} depo bu kopyada yok. Kopyayı kullanırsanız kaybolur."
-    other: "{count} depo bu kopyada yok. Kopyayı kullanırsanız kaybolurlar."
+    one: "{count} depo bu kopyada eksik. Eksik olanlar kayıp cihazda kalır."
+    other: "{count} depo bu kopyada eksik. Eksik olanlar kayıp cihazda kalır."
   uk:
-    one: "{count} репозиторію немає в цій копії. Якщо ви використаєте копію, він зникне."
-    few: "{count} репозиторіїв немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
-    many: "{count} репозиторіїв немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
-    other: "{count} репозиторію немає в цій копії. Якщо ви використаєте копію, вони зникнуть."
+    one: "{count} репозиторій у цій копії неповний. Те, чого бракує, залишається на втраченому пристрої."
+    few: "{count} репозиторії в цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
+    many: "{count} репозиторіїв у цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
+    other: "{count} репозиторію в цій копії неповні. Те, чого бракує, залишається на втраченому пристрої."
   vi:
-    other: "{count} kho không có trong bản sao này. Nếu bạn dùng bản sao, chúng sẽ mất."
+    other: "{count} kho không đầy đủ trong bản sao này. Những gì còn thiếu vẫn ở trên thiết bị bị mất."
   zh:
-    other: "有 {count} 个仓库不在此副本中。如果使用此副本，这些仓库将会丢失。"
+    other: "有 {count} 个仓库在此副本中不完整。缺少的内容仍保留在丢失的设备上。"
   zh-HK:
-    other: "有 {count} 個儲存庫不在此副本中。如果使用此副本，這些儲存庫將會遺失。"
+    other: "有 {count} 個儲存庫在此副本中不完整。缺少的內容仍保留在遺失的裝置上。"
