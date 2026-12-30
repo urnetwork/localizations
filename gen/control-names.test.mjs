@@ -36,6 +36,8 @@ const NAMES_CONTROL = {
 	connect_pill_toast_speed: "window_type_auto",
 	// the line under Dark, Light and Auto
 	appearance_auto_note: "appearance_auto",
+	// a refused restore that can work later: the reader taps the same button again
+	restore_account_used_lately: "restore_purchases",
 };
 
 test("a line that names a control names it in every locale", () => {
