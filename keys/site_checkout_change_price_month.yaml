@@ -1,0 +1,14 @@
+description: "The same title for the monthly plan. {price} is formatted, for example $5."
+source: "The price is {price} a month"
+platforms:
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "السعر هو {price} شهريًا"
+  de: "Der Preis beträgt {price} pro Monat"
+  en: "The price is {price} a month"
+  es: "El precio es de {price} al mes"
+  ru: "Цена: {price} в месяц"
+  zh: "价格为每月 {price}"

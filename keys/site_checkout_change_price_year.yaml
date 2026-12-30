@@ -1,0 +1,14 @@
+description: "ur.io, the title of the question before Stripe's page opens at a higher price than the page showed: the yearly plan's price. {price} is formatted, for example $40."
+source: "The price is {price} a year"
+platforms:
+  - site
+placeholders:
+  - name: price
+    type: string
+localizations:
+  ar: "السعر هو {price} سنويًا"
+  de: "Der Preis beträgt {price} pro Jahr"
+  en: "The price is {price} a year"
+  es: "El precio es de {price} al año"
+  ru: "Цена: {price} в год"
+  zh: "价格为每年 {price}"
