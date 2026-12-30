@@ -1,8 +1,9 @@
 description: "Dashboard widget provider chart label when providing is off."
 source: "Not providing"
+deprecated:
+  - android
 platforms:
   - apple
-  - android
 localizations:
   ar: "لا يوفّر"
   cs: "Neposkytuje"

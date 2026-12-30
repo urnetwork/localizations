@@ -1,12 +1,10 @@
 description: "One flagged entry of the Team’s record, to an Owner or Admin. The command follows, with a button Copy"
 source: "To erase this entry, run this command in a terminal on a computer that has ur:"
 deprecated:
-  - windows
-  - linux
-platforms:
   - android
   - apple
-table: Sidecar
+  - windows
+  - linux
 localizations:
   ar: "لمحو هذا الإدخال، شغّل هذا الأمر في طرفية على كمبيوتر فيه ur:"
   cs: "Chcete-li tuto položku vymazat, spusťte tento příkaz v terminálu na počítači, který má ur:"

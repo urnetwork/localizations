@@ -1,11 +1,12 @@
 description: "Shown for 90 days where somebody buys for a network by its name, opens an invitation or a share, or signs in to a site with URnetwork: another network had this name before. Say no more than that."
 source: "This name changed hands on {date}."
 platforms:
-  - android
   - apple
+  - site
+deprecated:
+  - android
   - linux
   - windows
-  - site
 table: Sidecar
 placeholders:
   - name: date

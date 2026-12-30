@@ -1,10 +1,10 @@
 description: "The compute plan sheets (T63 to T67 in DESIGN-UI.md), where a network buys the plan or the credit that remote AI models and enclaves run on: a payment for credit finished. {amount} is money, such as $25."
 source: "Paid. {amount} of credit was added."
-platforms:
+deprecated:
   - android
   - apple
   - site
-table: Sidecar
+platforms: []
 placeholders:
   - name: amount
     type: string

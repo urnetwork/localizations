@@ -127,14 +127,14 @@ test("the new keys are tagged for the site, apple, android, windows and linux", 
 	}
 });
 
-test("the desktop apps read the USDC tab as USDC on Solana, so the bare USDC label is retired there", () => {
-	// windows and linux label the tab by the sdk's key (pay_method_usdc_solana), as the site does
+test("every app reads the USDC tab as USDC on Solana, so the bare USDC label is retired there", () => {
+	// they label the tab by the sdk's key (pay_method_usdc_solana), as the site does
 	const usdc = keys.get("pay_method_usdc");
-	for (const p of ["windows", "linux"]) {
+	for (const p of ["android", "apple", "windows", "linux"]) {
 		assert.ok(!isTaggedFor(usdc, p), `pay_method_usdc is not tagged ${p}`);
 		assert.ok(usdc.deprecated.includes(p), `pay_method_usdc is deprecated for ${p}`);
 	}
-	for (const p of ["android", "apple", "site"]) assert.ok(isTaggedFor(usdc, p), `pay_method_usdc keeps ${p}`);
+	assert.ok(isTaggedFor(usdc, "site"), "pay_method_usdc keeps site");
 });
 
 test("apple reads the USDC tab from the invoice line, so the two read the same in every locale", () => {

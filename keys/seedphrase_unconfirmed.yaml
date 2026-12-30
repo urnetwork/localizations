@@ -1,5 +1,7 @@
 description: "Account, after a restart: a new account's sign-in was saved before its recovery phrase was confirmed as saved, and the phrase itself is never kept (owner decision 10). Shown with Show recovery phrase."
 source: "You haven't confirmed that you saved your recovery phrase. Without it, you can't recover this account."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

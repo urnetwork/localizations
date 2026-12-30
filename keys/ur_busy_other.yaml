@@ -1,5 +1,7 @@
 description: "The app's connection to ur, the program of URnetwork that runs in the background on a computer (`ur daemon`), on the desktop apps. In the place of the Burner, Bot, Support and Account screens while the app has no connection to it. Another person who was signed in to the app before pressed something that still runs, for example a setup. Says neither what runs nor for whom."
 source: "This computer is busy for a moment"
+deprecated:
+  - apple
 platforms:
   - apple
   - windows

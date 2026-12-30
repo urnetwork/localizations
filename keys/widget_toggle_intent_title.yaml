@@ -1,8 +1,9 @@
 description: "Title of the Set-Value intent behind the quick connect control and widget toggle (shown by the system in Shortcuts/debug UI)."
 source: "Toggle URnetwork VPN"
+deprecated:
+  - android
 platforms:
   - apple
-  - android
 localizations:
   ar: "تبديل URnetwork VPN"
   cs: "Zapnout/vypnout VPN URnetwork"

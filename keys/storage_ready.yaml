@@ -1,0 +1,45 @@
+description: "The migration bar (ST13 in DESIGN-UI.md), once the network’s plan keeps storage with our servers and one of the person’s devices still holds what is stored: {size} is how much that is, {device} the device that holds it. Nothing has moved yet. Beside it stands the button Move (migration_bar_move), on that device alone."
+source: "Your hosted storage is ready. Move {size} from {device}."
+platforms:
+  - android
+  - apple
+  - windows
+  - linux
+  - site
+table: Sidecar
+placeholders:
+  - name: size
+    type: string
+  - name: device
+    type: string
+localizations:
+  ar: "مساحة تخزينك المستضافة جاهزة. انقل {size} من {device}."
+  cs: "Vaše hostované úložiště je připravené. Přesuňte {size} ze zařízení {device}."
+  de: "Dein gehosteter Speicher ist bereit. Verschiebe {size} von {device}."
+  el: "Ο φιλοξενούμενος χώρος αποθήκευσής σας είναι έτοιμος. Μετακινήστε {size} από τη συσκευή {device}."
+  en: "Your hosted storage is ready. Move {size} from {device}."
+  es: "Tu almacenamiento alojado está listo. Mueve {size} desde {device}."
+  es-419: "Tu almacenamiento alojado está listo. Mueve {size} desde {device}."
+  es-MX: "Tu almacenamiento alojado está listo. Mueve {size} desde {device}."
+  fa: "فضای ذخیره‌سازی میزبانی‌شدهٔ شما آماده است. {size} را از {device} منتقل کنید."
+  fr: "Votre stockage hébergé est prêt. Déplacez {size} depuis {device}."
+  he: "האחסון המתארח שלכם מוכן. העבירו {size} מהמכשיר {device}."
+  hi: "आपका होस्टेड स्टोरेज तैयार है। {device} से {size} ले जाएँ।"
+  id: "Penyimpanan terkelola Anda sudah siap. Pindahkan {size} dari {device}."
+  it: "Il tuo spazio di archiviazione ospitato è pronto. Sposta {size} da {device}."
+  ja: "ホスト型ストレージの準備ができました。{device} から {size} を移動してください。"
+  ko: "호스팅 저장 공간이 준비되었습니다. {device}에서 {size}을(를) 옮기세요."
+  nl: "Je gehoste opslag is klaar. Verplaats {size} vanaf {device}."
+  pl: "Twoja hostowana pamięć jest gotowa. Przenieś {size} z urządzenia {device}."
+  pt: "O seu armazenamento alojado está pronto. Mova {size} de {device}."
+  pt-BR: "Seu armazenamento hospedado está pronto. Mova {size} de {device}."
+  pt-PT: "O seu armazenamento alojado está pronto. Mova {size} de {device}."
+  ru: "Ваше размещённое хранилище готово. Перенесите {size} с устройства {device}."
+  sv: "Din hanterade lagring är redo. Flytta {size} från {device}."
+  sw: "Hifadhi yako iliyopangishwa iko tayari. Hamisha {size} kutoka {device}."
+  th: "ที่เก็บข้อมูลแบบโฮสต์ของคุณพร้อมแล้ว ย้าย {size} จาก {device}"
+  tr: "Barındırılan depolamanız hazır. {device} cihazından {size} taşıyın."
+  uk: "Ваше розміщене сховище готове. Перенесіть {size} з пристрою {device}."
+  vi: "Bộ nhớ được lưu trữ hộ của bạn đã sẵn sàng. Hãy chuyển {size} từ {device}."
+  zh: "你的托管存储已就绪。请从 {device} 移动 {size}。"
+  zh-HK: "你的代管儲存空間已就緒。請從 {device} 移動 {size}。"

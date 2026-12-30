@@ -1,11 +1,12 @@
 description: "A session's own page, the part about the team, for a session whose program isn't ours. What the team gets when the session is shown. Under the switch, always visible; agent_access_copy_folder or agent_access_copy_no_folder follows it. \"Session\" is work with an AI in the Bot area, never a sign-in on a device. {harness} is the program that the person works with, for example Claude Code."
 source: "What teammates ask for is worked on by URnetwork's harness, on a copy that is made when you show this session: the conversation so far, which it can quote in an answer. It doesn't use {harness}, and your session and your files stay as they are."
 platforms:
-  - android
   - apple
   - linux
   - windows
   - site
+deprecated:
+  - android
 table: Sidecar
 placeholders:
   - name: harness

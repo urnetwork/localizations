@@ -1,7 +1,8 @@
 description: "Accessibility announcement while Android B18 Calendars reads links for the current member."
 source: "Loading calendars"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "جارٍ تحميل التقويمات"
   cs: "Načítají se kalendáře"

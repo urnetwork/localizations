@@ -1,7 +1,8 @@
 description: "Call to action"
 source: "Allow local traffic when disconnected"
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "السماح بحركة المرور المحلية عند قطع الاتصال"
   cs: "Povolení místní sítě při odpojení"

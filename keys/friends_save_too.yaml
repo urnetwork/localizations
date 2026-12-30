@@ -1,7 +1,9 @@
 description: "Call to action"
 source: "Your friends save too -- everyone wins."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
 localizations:
   ar: "أصدقاؤك يوفرون أيضًا -- الجميع يفوز."

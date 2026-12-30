@@ -2,12 +2,11 @@ description: "Bot thread review (T35 through T37). Runs reporting this problem Â
 source: "Runs reporting this problem Â· {count}"
 deprecated:
   - windows
-platforms:
   - android
-  - linux
   - apple
   - site
-table: Sidecar
+platforms:
+  - linux
 placeholders:
   - name: count
     type: int

@@ -1,7 +1,8 @@
 description: "Go apps (T73 in DESIGN-UI.md): small programs a person writes in the Go language, builds in the app and runs on their own devices. \"Go\" is the name of the language; keep it. Stands where the Build button would be, only in the Android app from F-Droid or from a downloaded APK file, which comes without the compiler. Google Play is the name of the store. A file that another device built still runs here."
 source: "This version of the app can't build Go apps. The version from Google Play can, and so can URnetwork on a computer."
-platforms:
+deprecated:
   - android
+platforms: []
 localizations:
   ar: "هذا الإصدار من التطبيق لا يمكنه بناء تطبيقات Go. الإصدار من Google Play يمكنه ذلك، وكذلك URnetwork على جهاز كمبيوتر."
   cs: "Tato verze aplikace neumí sestavovat aplikace Go. Verze z Google Play to umí a URnetwork na počítači také."

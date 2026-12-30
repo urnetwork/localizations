@@ -1,13 +1,11 @@
 description: "Line of the offer: the storage can't be moved home."
 source: "The apps can’t move it back to your own devices yet."
-platforms:
+deprecated:
   - android
   - apple
   - windows
   - site
-deprecated:
   - linux
-table: Sidecar
 localizations:
   ar: "لا تستطيع التطبيقات بعد إعادتها إلى أجهزتك."
   cs: "Aplikace ho zatím neumějí přesunout zpět na vaše vlastní zařízení."

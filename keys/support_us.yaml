@@ -1,7 +1,9 @@
 description: "Upgrade subscription overlay"
 source: "Support us in building a new kind of network that gives instead of takes."
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
 localizations:
   ar: "ادعمنا في بناء نوع جديد من الشبكات التي تعطي بدلاً من أن تأخذ."

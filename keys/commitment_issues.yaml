@@ -1,7 +1,9 @@
 description: "Login initial"
 source: "Commitment issues?"
-platforms:
+deprecated:
   - android
+  - apple
+platforms:
   - apple
 localizations:
   ar: "مشاكل في الالتزام؟"

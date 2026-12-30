@@ -1,9 +1,9 @@
 description: "Guest mode overlay"
 source: "To start earning, join the network"
-platforms:
-  - android
-  - windows
 deprecated:
+  - windows
+  - android
+platforms:
   - windows
 localizations:
   ar: "للبدء في الربح، انضم إلى الشبكة"

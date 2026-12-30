@@ -2,10 +2,10 @@ description: "What the app can't do on any device yet, though its page is alread
 source: "This isn’t available yet."
 platforms:
   - android
-  - site
   - apple
   - windows
 deprecated:
+  - site
   - linux
 table: Sidecar
 localizations:

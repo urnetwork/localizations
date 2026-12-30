@@ -1,5 +1,7 @@
 description: "dns settings"
 source: "There are unapplied recommended settings for {country}"
+deprecated:
+  - apple
 platforms:
   - android
   - apple

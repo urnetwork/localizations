@@ -1,5 +1,7 @@
 description: "Settings, recovery phrase: Generate's outcome was unknown, and the account read after it shows a phrase exists, so one was made but its words were lost with the answer. The action turns to Regenerate, which makes and shows a new one."
 source: "A recovery phrase was made, but it couldn't be shown. Make a new one now to see it."
+deprecated:
+  - apple
 platforms:
   - android
   - apple

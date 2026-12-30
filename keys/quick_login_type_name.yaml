@@ -2,10 +2,9 @@ description: "The desktop apps (Windows, Linux, Mac), Burner. The window Find a 
 source: "Type user name"
 platforms:
   - windows
-  - apple
 deprecated:
+  - apple
   - linux
-table: Sidecar
 localizations:
   ar: "كتابة اسم المستخدم"
   cs: "Napsat uživatelské jméno"

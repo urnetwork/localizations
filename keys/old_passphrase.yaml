@@ -1,7 +1,8 @@
 description: "The label of a password field on the page \"Go back to the old device\": the passphrase that the person had set for the old device's keys on this computer."
 source: "Old passphrase"
-platforms:
+deprecated:
   - android
+platforms:
   - apple
   - windows
   - linux

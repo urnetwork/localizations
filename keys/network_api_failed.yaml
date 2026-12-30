@@ -1,7 +1,8 @@
 description: "Error shown when switching the network API fails. The argument is the error message."
 source: "Failed: {error}"
-platforms:
+deprecated:
   - android
+platforms: []
 placeholders:
   - name: error
     type: string
