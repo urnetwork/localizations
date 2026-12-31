@@ -4,6 +4,8 @@ platforms:
   - apple
   - linux
   - windows
+deprecated:
+  - apple
 table: Sidecar
 placeholders:
   - name: browser
