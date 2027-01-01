@@ -1,0 +1,40 @@
+description: "An agent asks to send an email. This button sends the email shown and grants no permission to send another one during this session."
+source: "Send only this one"
+platforms:
+  - linux
+  - android
+  - windows
+  - apple
+  - site
+table: Sidecar
+localizations:
+  ar: "إرسال هذه الرسالة فقط"
+  cs: "Odeslat jen tento e-mail"
+  de: "Nur diese E-Mail senden"
+  el: "Αποστολή μόνο αυτού του μηνύματος"
+  en: "Send only this one"
+  es: "Enviar solo este correo"
+  es-419: "Enviar solo este correo"
+  es-MX: "Enviar solo este correo"
+  fa: "فقط همین ایمیل را بفرست"
+  fr: "Envoyer seulement cet e-mail"
+  he: "לשלוח רק את ההודעה הזאת"
+  hi: "सिर्फ़ यह ईमेल भेजें"
+  id: "Kirim email ini saja"
+  it: "Invia solo questa email"
+  ja: "このメールのみ送信"
+  ko: "이 이메일만 보내기"
+  nl: "Alleen deze e-mail versturen"
+  pl: "Wyślij tylko ten e-mail"
+  pt: "Enviar apenas este e-mail"
+  pt-BR: "Enviar só este e-mail"
+  pt-PT: "Enviar apenas este e-mail"
+  ru: "Отправить только это письмо"
+  sv: "Skicka bara det här mejlet"
+  sw: "Tuma barua pepe hii pekee"
+  th: "ส่งเฉพาะอีเมลนี้"
+  tr: "Yalnızca bu e-postayı gönder"
+  uk: "Надіслати лише цей лист"
+  vi: "Chỉ gửi email này"
+  zh: "仅发送这封邮件"
+  zh-HK: "只傳送這封電郵"
