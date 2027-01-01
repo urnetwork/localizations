@@ -1,0 +1,14 @@
+description: "Account › API keys on ur.io. The key name is chosen by its owner."
+source: "Revoke “{name}” and end its sessions and proxies? You can still see its usage."
+platforms:
+  - site
+placeholders:
+  - name: name
+    type: string
+localizations:
+  ar: "هل تريد إلغاء «{name}» وإنهاء جلساته واتصالات الوكيل؟ سيظل بإمكانك الاطلاع على استخدامه."
+  de: "„{name}“ widerrufen und alle zugehörigen Sitzungen und Proxys beenden? Die Nutzung bleibt sichtbar."
+  en: "Revoke “{name}” and end its sessions and proxies? You can still see its usage."
+  es: "¿Revocar «{name}» y cerrar sus sesiones y proxies? Podrás seguir viendo su uso."
+  ru: "Отозвать «{name}» и завершить его сеансы и прокси? Данные об использовании останутся доступны."
+  zh: "撤销“{name}”并结束其会话和代理连接？仍可查看用量。"
